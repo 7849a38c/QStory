@@ -1,0 +1,53 @@
+package net.bytebuddy.implementation;
+
+import net.bytebuddy.description.field.FieldDescription;
+import net.bytebuddy.description.method.MethodDescription;
+import net.bytebuddy.description.modifier.Visibility;
+import net.bytebuddy.implementation.Implementation;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public interface MethodAccessorFactory {
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    public enum AccessType {
+        PUBLIC(Visibility.PUBLIC),
+        DEFAULT(Visibility.PACKAGE_PRIVATE);
+
+        private final Visibility visibility;
+
+        AccessType(Visibility visibility) {
+            this.visibility = visibility;
+        }
+
+        public Visibility getVisibility() {
+            return this.visibility;
+        }
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    public enum Illegal implements MethodAccessorFactory {
+        INSTANCE;
+
+        @Override // net.bytebuddy.implementation.MethodAccessorFactory
+        public MethodDescription.InDefinedShape registerAccessorFor(Implementation.SpecialMethodInvocation specialMethodInvocation, AccessType accessType) {
+            throw new IllegalStateException("It is illegal to register an accessor for this type");
+        }
+
+        @Override // net.bytebuddy.implementation.MethodAccessorFactory
+        public MethodDescription.InDefinedShape registerGetterFor(FieldDescription fieldDescription, AccessType accessType) {
+            throw new IllegalStateException("It is illegal to register a field getter for this type");
+        }
+
+        @Override // net.bytebuddy.implementation.MethodAccessorFactory
+        public MethodDescription.InDefinedShape registerSetterFor(FieldDescription fieldDescription, AccessType accessType) {
+            throw new IllegalStateException("It is illegal to register a field setter for this type");
+        }
+    }
+
+    MethodDescription.InDefinedShape registerAccessorFor(Implementation.SpecialMethodInvocation specialMethodInvocation, AccessType accessType);
+
+    MethodDescription.InDefinedShape registerGetterFor(FieldDescription fieldDescription, AccessType accessType);
+
+    MethodDescription.InDefinedShape registerSetterFor(FieldDescription fieldDescription, AccessType accessType);
+}

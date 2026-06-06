@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:theme="@style/AppTheme"
+    android:orientation="vertical"
+    android:id="@+id/activity_plugin_root"
+    android:padding="10dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:padding="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/desc"/>
+    <ProgressBar
+        android:id="@+id/pb_loading"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <top.suzhelan.plugin.sdk.online.widget.CustomChipGroup
+        android:id="@+id/cg_tags"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:chipSpacing="0dp"
+        app:singleSelection="true"/>
+    <FrameLayout
+        android:id="@+id/box"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"/>
+</LinearLayout>

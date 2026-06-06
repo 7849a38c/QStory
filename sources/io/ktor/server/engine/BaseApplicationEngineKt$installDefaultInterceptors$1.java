@@ -1,0 +1,76 @@
+package io.ktor.server.engine;
+
+import io.ktor.server.application.AbstractC4065;
+import io.ktor.server.application.InterfaceC4064;
+import io.ktor.server.routing.AbstractC4143;
+import io.ktor.util.pipeline.AbstractC4193;
+import kotlin.AbstractC5184;
+import kotlin.C5175;
+import kotlin.Metadata;
+import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import kotlin.jvm.internal.AbstractC4395;
+import kotlin.reflect.InterfaceC5086;
+import kotlin.reflect.InterfaceC5092;
+import p052.InterfaceC6547;
+import p059.C6853;
+import p063.InterfaceC6858;
+import p236.C8092;
+import top.suzhelan.qstory.hook.item.C5880;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+@InterfaceC6858(c = "io.ktor.server.engine.BaseApplicationEngineKt$installDefaultInterceptors$1", f = "BaseApplicationEngine.kt", l = {131}, m = "invokeSuspend")
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u0001*\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/util/pipeline/飘花落叶言子楪世哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "Lio/ktor/server/application/飘花落叶言子楪哲苏世兰;", "it", "<anonymous>", "(Lio/ktor/util/pipeline/PipelineContext;V)V"}, k = 3, mv = {2, 0, 0})
+final class BaseApplicationEngineKt$installDefaultInterceptors$1 extends SuspendLambda implements InterfaceC6547 {
+    private /* synthetic */ Object L$0;
+    int label;
+
+    public BaseApplicationEngineKt$installDefaultInterceptors$1(InterfaceC4356<? super BaseApplicationEngineKt$installDefaultInterceptors$1> interfaceC4356) {
+        super(3, interfaceC4356);
+    }
+
+    @Override // p052.InterfaceC6547
+    public final Object invoke(AbstractC4193 abstractC4193, C5175 c5175, InterfaceC4356<? super C5175> interfaceC4356) {
+        BaseApplicationEngineKt$installDefaultInterceptors$1 baseApplicationEngineKt$installDefaultInterceptors$1 = new BaseApplicationEngineKt$installDefaultInterceptors$1(interfaceC4356);
+        baseApplicationEngineKt$installDefaultInterceptors$1.L$0 = abstractC4193;
+        return baseApplicationEngineKt$installDefaultInterceptors$1.invokeSuspend(C5175.f14739);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        int i = this.label;
+        InterfaceC5086 interfaceC5086M8922 = null;
+        C5175 c5175 = C5175.f14739;
+        if (i != 0) {
+            if (i == 1) {
+                AbstractC5184.m10206(obj);
+                return c5175;
+            }
+            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            return null;
+        }
+        AbstractC5184.m10206(obj);
+        Object obj2 = ((AbstractC4193) this.L$0).f12660;
+        if (!AbstractC4065.m8479((InterfaceC4064) obj2)) {
+            InterfaceC4064 interfaceC4064 = (InterfaceC4064) obj2;
+            C8092 c8092Mo398 = interfaceC4064.mo8471().mo398();
+            if (c8092Mo398 == null && (c8092Mo398 = (C8092) interfaceC4064.getAttributes().m8597(AbstractC4143.f12558)) == null) {
+                c8092Mo398 = C8092.f22345;
+            }
+            InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C8092.class);
+            try {
+                interfaceC5086M8922 = AbstractC4395.m8922(C8092.class);
+            } catch (Throwable unused) {
+            }
+            C6853 c6853 = new C6853(interfaceC5092Mo8927, interfaceC5086M8922);
+            this.label = 1;
+            if (interfaceC4064.mo8472(c8092Mo398, c6853, this) == coroutineSingletons) {
+                return coroutineSingletons;
+            }
+        }
+        return c5175;
+    }
+}

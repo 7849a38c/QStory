@@ -1,0 +1,22 @@
+package org.luckypray.dexkit;
+
+import androidx.activity.AbstractC0053;
+import kotlin.Metadata;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import org.luckypray.dexkit.result.C5726;
+import p052.InterfaceC6554;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+@Metadata(k = 3, mv = {1, 5, 1}, xi = 48)
+final /* synthetic */ class DexKitCacheBridge$RecyclableBridge$toBridgeQuery$3 extends FunctionReferenceImpl implements InterfaceC6554 {
+    public DexKitCacheBridge$RecyclableBridge$toBridgeQuery$3(Object obj) {
+        super(1, obj, InterfaceC5738.class, "build", "build(Lorg/luckypray/dexkit/DexKitBridge;)Lorg/luckypray/dexkit/result/FieldData;", 0);
+    }
+
+    @Override // p052.InterfaceC6554
+    public final C5726 invoke(DexKitBridge dexKitBridge) {
+        dexKitBridge.getClass();
+        throw AbstractC0053.m158(this.receiver);
+    }
+}

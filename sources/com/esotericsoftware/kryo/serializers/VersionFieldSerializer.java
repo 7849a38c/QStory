@@ -1,0 +1,147 @@
+package com.esotericsoftware.kryo.serializers;
+
+import androidx.activity.AbstractC0053;
+import com.esotericsoftware.kryo.Kryo;
+import com.esotericsoftware.kryo.KryoException;
+import com.esotericsoftware.kryo.io.Input;
+import com.esotericsoftware.kryo.io.Output;
+import com.esotericsoftware.kryo.serializers.FieldSerializer;
+import com.esotericsoftware.minlog.Log;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public class VersionFieldSerializer<T> extends FieldSerializer<T> {
+    private final VersionFieldSerializerConfig config;
+    private int[] fieldVersion;
+    private int typeVersion;
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    @Target({ElementType.FIELD})
+    @Retention(RetentionPolicy.RUNTIME)
+    public @interface Since {
+        int value() default 0;
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    public static class VersionFieldSerializerConfig extends FieldSerializer.FieldSerializerConfig {
+        boolean compatible = true;
+
+        @Override // com.esotericsoftware.kryo.serializers.FieldSerializer.FieldSerializerConfig
+        /* JADX INFO: renamed from: clone */
+        public VersionFieldSerializerConfig mo6906clone() {
+            return (VersionFieldSerializerConfig) super.mo6906clone();
+        }
+
+        public boolean getCompatible() {
+            return this.compatible;
+        }
+
+        public void setCompatible(boolean z) {
+            this.compatible = z;
+            if (Log.TRACE) {
+                Log.trace("kryo", "VersionFieldSerializerConfig setCompatible: " + z);
+            }
+        }
+    }
+
+    public VersionFieldSerializer(Kryo kryo, Class cls, VersionFieldSerializerConfig versionFieldSerializerConfig) {
+        super(kryo, cls, versionFieldSerializerConfig);
+        this.config = versionFieldSerializerConfig;
+        setAcceptsNull(true);
+        initializeCachedFields();
+    }
+
+    public VersionFieldSerializerConfig getVersionFieldSerializerConfig() {
+        return this.config;
+    }
+
+    @Override // com.esotericsoftware.kryo.serializers.FieldSerializer
+    public void initializeCachedFields() {
+        FieldSerializer.CachedField[] cachedFieldArr = this.cachedFields.fields;
+        this.fieldVersion = new int[cachedFieldArr.length];
+        int length = cachedFieldArr.length;
+        for (int i = 0; i < length; i++) {
+            Since since = (Since) cachedFieldArr[i].field.getAnnotation(Since.class);
+            int[] iArr = this.fieldVersion;
+            if (since != null) {
+                iArr[i] = since.value();
+                this.typeVersion = Math.max(this.fieldVersion[i], this.typeVersion);
+            } else {
+                iArr[i] = 0;
+            }
+        }
+        if (Log.DEBUG) {
+            Log.debug("Version for type " + getType().getName() + ": " + this.typeVersion);
+        }
+    }
+
+    @Override // com.esotericsoftware.kryo.serializers.FieldSerializer, com.esotericsoftware.kryo.Serializer
+    public T read(Kryo kryo, Input input, Class<? extends T> cls) {
+        int varInt = input.readVarInt(true);
+        if (varInt == 0) {
+            return null;
+        }
+        int i = varInt - 1;
+        if (!this.config.compatible && i != this.typeVersion) {
+            StringBuilder sbM148 = AbstractC0053.m148(i, "Version is not compatible: ", " != ");
+            sbM148.append(this.typeVersion);
+            throw new KryoException(sbM148.toString());
+        }
+        int iPushTypeVariables = pushTypeVariables();
+        T tCreate = create(kryo, input, cls);
+        kryo.reference(tCreate);
+        FieldSerializer.CachedField[] cachedFieldArr = this.cachedFields.fields;
+        int length = cachedFieldArr.length;
+        for (int i2 = 0; i2 < length; i2++) {
+            if (this.fieldVersion[i2] <= i) {
+                if (Log.TRACE) {
+                    log("Read", cachedFieldArr[i2], input.position());
+                }
+                cachedFieldArr[i2].read(input, tCreate);
+            } else if (Log.DEBUG) {
+                Log.debug("Skip field: " + cachedFieldArr[i2].field.getName());
+            }
+        }
+        popTypeVariables(iPushTypeVariables);
+        return tCreate;
+    }
+
+    @Override // com.esotericsoftware.kryo.serializers.FieldSerializer
+    public void removeField(String str) {
+        super.removeField(str);
+        initializeCachedFields();
+    }
+
+    @Override // com.esotericsoftware.kryo.serializers.FieldSerializer, com.esotericsoftware.kryo.Serializer
+    public void write(Kryo kryo, Output output, T t) {
+        if (t == null) {
+            output.writeByte((byte) 0);
+            return;
+        }
+        int iPushTypeVariables = pushTypeVariables();
+        FieldSerializer.CachedField[] cachedFieldArr = this.cachedFields.fields;
+        output.writeVarInt(this.typeVersion + 1, true);
+        int length = cachedFieldArr.length;
+        for (int i = 0; i < length; i++) {
+            if (Log.TRACE) {
+                log("Write", cachedFieldArr[i], output.position());
+            }
+            cachedFieldArr[i].write(output, t);
+        }
+        popTypeVariables(iPushTypeVariables);
+    }
+
+    @Override // com.esotericsoftware.kryo.serializers.FieldSerializer
+    public void removeField(FieldSerializer.CachedField cachedField) {
+        super.removeField(cachedField);
+        initializeCachedFields();
+    }
+
+    public VersionFieldSerializer(Kryo kryo, Class cls) {
+        this(kryo, cls, new VersionFieldSerializerConfig());
+    }
+}

@@ -1,0 +1,102 @@
+package net.bytebuddy.build;
+
+import java.lang.annotation.Annotation;
+import java.lang.annotation.Documented;
+import java.lang.annotation.ElementType;
+import java.lang.annotation.Retention;
+import java.lang.annotation.RetentionPolicy;
+import java.lang.annotation.Target;
+import net.bytebuddy.build.HashCodeAndEqualsPlugin;
+import net.bytebuddy.build.Plugin;
+import net.bytebuddy.description.annotation.AnnotationDescription;
+import net.bytebuddy.description.method.MethodDescription;
+import net.bytebuddy.description.method.MethodList;
+import net.bytebuddy.description.type.TypeDescription;
+import net.bytebuddy.dynamic.ClassFileLocator;
+import net.bytebuddy.dynamic.DynamicType;
+import net.bytebuddy.implementation.ToStringMethod;
+import net.bytebuddy.matcher.ElementMatchers;
+import net.bytebuddy.utility.nullability.MaybeNull;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+@HashCodeAndEqualsPlugin.Enhance
+public class ToStringPlugin implements Plugin, Plugin.Factory {
+    private static final MethodDescription.InDefinedShape ENHANCE_INCLUDE_SYNTHETIC_FIELDS;
+    private static final MethodDescription.InDefinedShape ENHANCE_PREFIX;
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    @Target({ElementType.TYPE})
+    @Documented
+    @Retention(RetentionPolicy.RUNTIME)
+    public @interface Enhance {
+
+        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        public enum Prefix {
+            FULLY_QUALIFIED(ToStringMethod.PrefixResolver.Default.FULLY_QUALIFIED_CLASS_NAME),
+            CANONICAL(ToStringMethod.PrefixResolver.Default.CANONICAL_CLASS_NAME),
+            SIMPLE(ToStringMethod.PrefixResolver.Default.SIMPLE_CLASS_NAME);
+
+            private final ToStringMethod.PrefixResolver.Default prefixResolver;
+
+            Prefix(ToStringMethod.PrefixResolver.Default r3) {
+                this.prefixResolver = r3;
+            }
+
+            public ToStringMethod.PrefixResolver.Default getPrefixResolver() {
+                return this.prefixResolver;
+            }
+        }
+
+        boolean includeSyntheticFields() default false;
+
+        Prefix prefix() default Prefix.SIMPLE;
+    }
+
+    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    @Target({ElementType.FIELD})
+    @Documented
+    @Retention(RetentionPolicy.RUNTIME)
+    public @interface Exclude {
+    }
+
+    static {
+        MethodList<MethodDescription.InDefinedShape> declaredMethods = TypeDescription.ForLoadedType.of(Enhance.class).getDeclaredMethods();
+        ENHANCE_PREFIX = (MethodDescription.InDefinedShape) declaredMethods.filter(ElementMatchers.named("prefix")).getOnly();
+        ENHANCE_INCLUDE_SYNTHETIC_FIELDS = (MethodDescription.InDefinedShape) declaredMethods.filter(ElementMatchers.named("includeSyntheticFields")).getOnly();
+    }
+
+    @Override // net.bytebuddy.build.Plugin
+    public DynamicType.Builder<?> apply(DynamicType.Builder<?> builder, TypeDescription typeDescription, ClassFileLocator classFileLocator) {
+        AnnotationDescription.Loadable loadableOfType = typeDescription.getDeclaredAnnotations().ofType(Enhance.class);
+        if (typeDescription.getDeclaredMethods().filter(ElementMatchers.isToString()).isEmpty()) {
+            return builder.method(ElementMatchers.isToString()).intercept(ToStringMethod.prefixedBy(((Enhance.Prefix) loadableOfType.getValue(ENHANCE_PREFIX).load(Enhance.class.getClassLoader()).resolve(Enhance.Prefix.class)).getPrefixResolver()).withIgnoredFields(((Boolean) loadableOfType.getValue(ENHANCE_INCLUDE_SYNTHETIC_FIELDS).resolve(Boolean.class)).booleanValue() ? ElementMatchers.none() : ElementMatchers.isSynthetic()).withIgnoredFields(ElementMatchers.isAnnotatedWith((Class<? extends Annotation>) Exclude.class)));
+        }
+        return builder;
+    }
+
+    public boolean equals(@MaybeNull Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return obj != null && getClass() == obj.getClass();
+    }
+
+    public int hashCode() {
+        return getClass().hashCode();
+    }
+
+    @Override // net.bytebuddy.matcher.ElementMatcher
+    public boolean matches(@MaybeNull TypeDescription typeDescription) {
+        return typeDescription != null && typeDescription.getDeclaredAnnotations().isAnnotationPresent(Enhance.class);
+    }
+
+    @Override // java.io.Closeable, java.lang.AutoCloseable
+    public void close() {
+    }
+
+    @Override // net.bytebuddy.build.Plugin.Factory
+    public Plugin make() {
+        return this;
+    }
+}

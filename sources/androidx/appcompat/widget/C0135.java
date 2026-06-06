@@ -1,0 +1,203 @@
+package androidx.appcompat.widget;
+
+import android.R;
+import android.content.Context;
+import android.content.res.ColorStateList;
+import android.content.res.TypedArray;
+import android.graphics.PorterDuff;
+import android.graphics.drawable.Drawable;
+import android.text.method.KeyListener;
+import android.text.method.NumberKeyListener;
+import android.util.AttributeSet;
+import android.view.inputmethod.EditorInfo;
+import android.view.inputmethod.InputConnection;
+import android.widget.MultiAutoCompleteTextView;
+import androidx.appcompat.app.C0108;
+import com.bumptech.glide.AbstractC3054;
+import p316.C8672;
+
+/* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class C0135 extends MultiAutoCompleteTextView {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public static final int[] f587 = {R.attr.popupBackground};
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final C0212 f588;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C0133 f589;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final C0191 f590;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C0135(Context context, AttributeSet attributeSet) {
+        super(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        AbstractC0141.m596(context);
+        AbstractC0152.m606(getContext(), this);
+        C0108 c0108M353 = C0108.m353(com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle, 0, getContext(), attributeSet, f587);
+        if (((TypedArray) c0108M353.f320).hasValue(0)) {
+            setDropDownBackgroundDrawable(c0108M353.m389(0));
+        }
+        c0108M353.m362();
+        C0191 c0191 = new C0191(this);
+        this.f590 = c0191;
+        c0191.m665(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        C0212 c0212 = new C0212(this);
+        this.f588 = c0212;
+        c0212.m706(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        c0212.m709();
+        C0133 c0133 = new C0133(this);
+        this.f589 = c0133;
+        c0133.mo530(attributeSet, com.davemorrissey.labs.subscaleview.R.attr.autoCompleteTextViewStyle);
+        KeyListener keyListener = getKeyListener();
+        if (keyListener instanceof NumberKeyListener) {
+            return;
+        }
+        boolean zIsFocusable = isFocusable();
+        boolean zIsClickable = isClickable();
+        boolean zIsLongClickable = isLongClickable();
+        int inputType = getInputType();
+        KeyListener keyListenerM558 = c0133.m558(keyListener);
+        if (keyListenerM558 == keyListener) {
+            return;
+        }
+        super.setKeyListener(keyListenerM558);
+        setRawInputType(inputType);
+        setFocusable(zIsFocusable);
+        setClickable(zIsClickable);
+        setLongClickable(zIsLongClickable);
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public final void drawableStateChanged() {
+        super.drawableStateChanged();
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            c0191.m677();
+        }
+        C0212 c0212 = this.f588;
+        if (c0212 != null) {
+            c0212.m709();
+        }
+    }
+
+    public ColorStateList getSupportBackgroundTintList() {
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            return c0191.m680();
+        }
+        return null;
+    }
+
+    public PorterDuff.Mode getSupportBackgroundTintMode() {
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            return c0191.m681();
+        }
+        return null;
+    }
+
+    public ColorStateList getSupportCompoundDrawablesTintList() {
+        return this.f588.m708();
+    }
+
+    public PorterDuff.Mode getSupportCompoundDrawablesTintMode() {
+        return this.f588.m707();
+    }
+
+    @Override // android.widget.TextView, android.view.View
+    public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
+        InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
+        C8672.m14346(editorInfo, inputConnectionOnCreateInputConnection, this);
+        return this.f589.m557(inputConnectionOnCreateInputConnection, editorInfo);
+    }
+
+    @Override // android.view.View
+    public void setBackgroundDrawable(Drawable drawable) {
+        super.setBackgroundDrawable(drawable);
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            c0191.m663();
+        }
+    }
+
+    @Override // android.view.View
+    public void setBackgroundResource(int i) {
+        super.setBackgroundResource(i);
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            c0191.m662(i);
+        }
+    }
+
+    @Override // android.widget.TextView
+    public final void setCompoundDrawables(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
+        super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
+        C0212 c0212 = this.f588;
+        if (c0212 != null) {
+            c0212.m709();
+        }
+    }
+
+    @Override // android.widget.TextView
+    public final void setCompoundDrawablesRelative(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
+        super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
+        C0212 c0212 = this.f588;
+        if (c0212 != null) {
+            c0212.m709();
+        }
+    }
+
+    @Override // android.widget.AutoCompleteTextView
+    public void setDropDownBackgroundResource(int i) {
+        setDropDownBackgroundDrawable(AbstractC3054.m6607(getContext(), i));
+    }
+
+    public void setEmojiCompatEnabled(boolean z) {
+        this.f589.m556(z);
+    }
+
+    @Override // android.widget.TextView
+    public void setKeyListener(KeyListener keyListener) {
+        super.setKeyListener(this.f589.m558(keyListener));
+    }
+
+    public void setSupportBackgroundTintList(ColorStateList colorStateList) {
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            c0191.m657(colorStateList);
+        }
+    }
+
+    public void setSupportBackgroundTintMode(PorterDuff.Mode mode) {
+        C0191 c0191 = this.f590;
+        if (c0191 != null) {
+            c0191.m660(mode);
+        }
+    }
+
+    public void setSupportCompoundDrawablesTintList(ColorStateList colorStateList) {
+        C0212 c0212 = this.f588;
+        c0212.m711(colorStateList);
+        c0212.m709();
+    }
+
+    public void setSupportCompoundDrawablesTintMode(PorterDuff.Mode mode) {
+        C0212 c0212 = this.f588;
+        c0212.m713(mode);
+        c0212.m709();
+    }
+
+    @Override // android.widget.TextView
+    public final void setTextAppearance(Context context, int i) {
+        super.setTextAppearance(context, i);
+        C0212 c0212 = this.f588;
+        if (c0212 != null) {
+            c0212.m712(context, i);
+        }
+    }
+}

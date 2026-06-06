@@ -1,0 +1,29 @@
+package kotlin.reflect.jvm.internal;
+
+import kotlin.reflect.InterfaceC5100;
+import kotlin.reflect.InterfaceC5101;
+
+/* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰哲世苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public class C4970 extends AbstractC4974 implements InterfaceC5101 {
+    @Override // kotlin.reflect.InterfaceC5101
+    public final Object get(Object obj) {
+        return ((InterfaceC5101) m9966()).get(obj);
+    }
+
+    @Override // kotlin.reflect.InterfaceC5101
+    public final Object getDelegate(Object obj) {
+        return ((InterfaceC5101) m9966()).getDelegate(obj);
+    }
+
+    @Override // kotlin.reflect.InterfaceC5087
+    public final InterfaceC5100 getGetter() {
+        return ((InterfaceC5101) m9966()).getGetter();
+    }
+
+    @Override // p052.InterfaceC6554
+    public final Object invoke(Object obj) {
+        return ((InterfaceC5101) m9966()).invoke(obj);
+    }
+}

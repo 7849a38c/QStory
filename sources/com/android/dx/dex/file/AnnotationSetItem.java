@@ -1,0 +1,96 @@
+package com.android.dx.dex.file;
+
+import androidx.profileinstaller.AbstractC2442;
+import bsh.C2632;
+import com.android.dx.rop.annotation.Annotation;
+import com.android.dx.rop.annotation.Annotations;
+import com.android.dx.util.AnnotatedOutput;
+import com.android.dx.util.Hex;
+import java.util.Iterator;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class AnnotationSetItem extends OffsettedItem {
+    private static final int ALIGNMENT = 4;
+    private static final int ENTRY_WRITE_SIZE = 4;
+    private final Annotations annotations;
+    private final AnnotationItem[] items;
+
+    public AnnotationSetItem(Annotations annotations, DexFile dexFile) {
+        super(4, writeSize(annotations));
+        this.annotations = annotations;
+        this.items = new AnnotationItem[annotations.size()];
+        Iterator<Annotation> it = annotations.getAnnotations().iterator();
+        int i = 0;
+        while (it.hasNext()) {
+            this.items[i] = new AnnotationItem(it.next(), dexFile);
+            i++;
+        }
+    }
+
+    private static int writeSize(Annotations annotations) {
+        try {
+            return (annotations.size() * 4) + 4;
+        } catch (NullPointerException unused) {
+            C2632.m5298("list == null");
+            return 0;
+        }
+    }
+
+    @Override // com.android.dx.dex.file.Item
+    public void addContents(DexFile dexFile) {
+        MixedItemSection byteData = dexFile.getByteData();
+        int length = this.items.length;
+        for (int i = 0; i < length; i++) {
+            AnnotationItem[] annotationItemArr = this.items;
+            annotationItemArr[i] = (AnnotationItem) byteData.intern(annotationItemArr[i]);
+        }
+    }
+
+    @Override // com.android.dx.dex.file.OffsettedItem
+    public int compareTo0(OffsettedItem offsettedItem) {
+        return this.annotations.compareTo(((AnnotationSetItem) offsettedItem).annotations);
+    }
+
+    public Annotations getAnnotations() {
+        return this.annotations;
+    }
+
+    public int hashCode() {
+        return this.annotations.hashCode();
+    }
+
+    @Override // com.android.dx.dex.file.Item
+    public ItemType itemType() {
+        return ItemType.TYPE_ANNOTATION_SET_ITEM;
+    }
+
+    @Override // com.android.dx.dex.file.OffsettedItem
+    public void place0(Section section, int i) {
+        AnnotationItem.sortByTypeIdIndex(this.items);
+    }
+
+    @Override // com.android.dx.dex.file.OffsettedItem
+    public String toHuman() {
+        return this.annotations.toString();
+    }
+
+    @Override // com.android.dx.dex.file.OffsettedItem
+    public void writeTo0(DexFile dexFile, AnnotatedOutput annotatedOutput) {
+        boolean zAnnotates = annotatedOutput.annotates();
+        int length = this.items.length;
+        if (zAnnotates) {
+            annotatedOutput.annotate(0, offsetString() + " annotation set");
+            AbstractC2442.m4552(length, new StringBuilder("  size: "), annotatedOutput, 4);
+        }
+        annotatedOutput.writeInt(length);
+        for (int i = 0; i < length; i++) {
+            int absoluteOffset = this.items[i].getAbsoluteOffset();
+            if (zAnnotates) {
+                annotatedOutput.annotate(4, "  entries[" + Integer.toHexString(i) + "]: " + Hex.u4(absoluteOffset));
+                this.items[i].annotateTo(annotatedOutput, "    ");
+            }
+            annotatedOutput.writeInt(absoluteOffset);
+        }
+    }
+}

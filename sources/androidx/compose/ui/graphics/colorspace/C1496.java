@@ -1,0 +1,93 @@
+package androidx.compose.ui.graphics.colorspace;
+
+import top.suzhelan.qstory.hook.item.C5880;
+
+/* JADX INFO: renamed from: androidx.compose.ui.graphics.colorspace.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class C1496 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final double f4260;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final double f4261;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final double f4262;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final double f4263;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final double f4264;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final double f4265;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final double f4266;
+
+    public C1496(double d, double d2, double d3, double d4, double d5, double d6, double d7) {
+        this.f4265 = d;
+        this.f4264 = d2;
+        this.f4263 = d3;
+        this.f4262 = d4;
+        this.f4261 = d5;
+        this.f4260 = d6;
+        this.f4266 = d7;
+        if (Double.isNaN(d2) || Double.isNaN(d3) || Double.isNaN(d4) || Double.isNaN(d5) || Double.isNaN(d6) || Double.isNaN(d7) || Double.isNaN(d)) {
+            C5880.m11230("Parameters cannot be NaN");
+            throw null;
+        }
+        if (d == -2.0d || d == -3.0d) {
+            return;
+        }
+        if (d5 < 0.0d || d5 > 1.0d) {
+            throw new IllegalArgumentException("Parameter d must be in the range [0..1], was " + d5);
+        }
+        if (d5 == 0.0d && (d2 == 0.0d || d == 0.0d)) {
+            C5880.m11230("Parameter a or g is zero, the transfer function is constant");
+            throw null;
+        }
+        if (d5 >= 1.0d && d4 == 0.0d) {
+            C5880.m11230("Parameter c is zero, the transfer function is constant");
+            throw null;
+        }
+        if ((d2 == 0.0d || d == 0.0d) && d4 == 0.0d) {
+            C5880.m11230("Parameter a or g is zero, and c is zero, the transfer function is constant");
+            throw null;
+        }
+        if (d4 < 0.0d) {
+            C5880.m11230("The transfer function must be increasing");
+            throw null;
+        }
+        if (d2 < 0.0d || d < 0.0d) {
+            C5880.m11230("The transfer function must be positive or increasing");
+            throw null;
+        }
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C1496)) {
+            return false;
+        }
+        C1496 c1496 = (C1496) obj;
+        return Double.compare(this.f4265, c1496.f4265) == 0 && Double.compare(this.f4264, c1496.f4264) == 0 && Double.compare(this.f4263, c1496.f4263) == 0 && Double.compare(this.f4262, c1496.f4262) == 0 && Double.compare(this.f4261, c1496.f4261) == 0 && Double.compare(this.f4260, c1496.f4260) == 0 && Double.compare(this.f4266, c1496.f4266) == 0;
+    }
+
+    public final int hashCode() {
+        return Double.hashCode(this.f4266) + ((Double.hashCode(this.f4260) + ((Double.hashCode(this.f4261) + ((Double.hashCode(this.f4262) + ((Double.hashCode(this.f4263) + ((Double.hashCode(this.f4264) + (Double.hashCode(this.f4265) * 31)) * 31)) * 31)) * 31)) * 31)) * 31);
+    }
+
+    public final String toString() {
+        return "TransferParameters(gamma=" + this.f4265 + ", a=" + this.f4264 + ", b=" + this.f4263 + ", c=" + this.f4262 + ", d=" + this.f4261 + ", e=" + this.f4260 + ", f=" + this.f4266 + ')';
+    }
+
+    public /* synthetic */ C1496(double d, double d2, double d3, double d4, double d5) {
+        this(d, d2, d3, d4, d5, 0.0d, 0.0d);
+    }
+}

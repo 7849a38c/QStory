@@ -1,0 +1,179 @@
+package com.alibaba.fastjson2.reader;
+
+import com.alibaba.fastjson2.schema.JSONSchema;
+import java.util.function.Function;
+import java.util.function.Supplier;
+
+/* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class C2789 extends C2771 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
+    public final long f8606;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
+    public final long f8607;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public final long f8608;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+    public final long f8609;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
+    public final long f8610;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
+    public final long f8611;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
+    public final long f8612;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+    public final long f8613;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
+    public final long f8614;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
+    public final long f8615;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
+    public final long f8616;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+    public final long f8617;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public final AbstractC2761 f8618;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public final AbstractC2761 f8619;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public final AbstractC2761 f8620;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final AbstractC2761 f8621;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final AbstractC2761 f8622;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final AbstractC2761 f8623;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+    public final long f8624;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+    public final long f8625;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+    public final long f8626;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+    public final long f8627;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+    public final AbstractC2761 f8628;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final AbstractC2761 f8629;
+
+    public C2789(Class cls, long j, JSONSchema jSONSchema, Supplier supplier, Function function, AbstractC2761... abstractC2761Arr) {
+        super(cls, null, null, j, jSONSchema, supplier, function, abstractC2761Arr);
+        AbstractC2761 abstractC2761 = abstractC2761Arr[0];
+        this.f8623 = abstractC2761;
+        AbstractC2761 abstractC27612 = abstractC2761Arr[1];
+        this.f8622 = abstractC27612;
+        AbstractC2761 abstractC27613 = abstractC2761Arr[2];
+        this.f8621 = abstractC27613;
+        AbstractC2761 abstractC27614 = abstractC2761Arr[3];
+        this.f8620 = abstractC27614;
+        AbstractC2761 abstractC27615 = abstractC2761Arr[4];
+        this.f8619 = abstractC27615;
+        AbstractC2761 abstractC27616 = abstractC2761Arr[5];
+        this.f8618 = abstractC27616;
+        AbstractC2761 abstractC27617 = abstractC2761Arr[6];
+        this.f8629 = abstractC27617;
+        AbstractC2761 abstractC27618 = abstractC2761Arr[7];
+        this.f8628 = abstractC27618;
+        this.f8627 = abstractC2761.f8409;
+        this.f8626 = abstractC27612.f8409;
+        this.f8625 = abstractC27613.f8409;
+        this.f8624 = abstractC27614.f8409;
+        this.f8615 = abstractC27615.f8409;
+        this.f8614 = abstractC27616.f8409;
+        this.f8617 = abstractC27617.f8409;
+        this.f8616 = abstractC27618.f8409;
+        this.f8612 = abstractC2761.f8408;
+        this.f8613 = abstractC27612.f8408;
+        this.f8609 = abstractC27613.f8408;
+        this.f8608 = abstractC27614.f8408;
+        this.f8611 = abstractC27615.f8408;
+        this.f8610 = abstractC27616.f8408;
+        this.f8606 = abstractC27617.f8408;
+        this.f8607 = abstractC27618.f8408;
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2771, com.alibaba.fastjson2.reader.InterfaceC2787
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final AbstractC2761 mo5419(long j) {
+        if (j == this.f8612) {
+            return this.f8623;
+        }
+        if (j == this.f8613) {
+            return this.f8622;
+        }
+        if (j == this.f8609) {
+            return this.f8621;
+        }
+        if (j == this.f8608) {
+            return this.f8620;
+        }
+        if (j == this.f8611) {
+            return this.f8619;
+        }
+        if (j == this.f8610) {
+            return this.f8618;
+        }
+        if (j == this.f8606) {
+            return this.f8629;
+        }
+        if (j == this.f8607) {
+            return this.f8628;
+        }
+        return null;
+    }
+
+    @Override // com.alibaba.fastjson2.reader.C2771, com.alibaba.fastjson2.reader.InterfaceC2787
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
+    public final AbstractC2761 mo5420(long j) {
+        if (j == this.f8627) {
+            return this.f8623;
+        }
+        if (j == this.f8626) {
+            return this.f8622;
+        }
+        if (j == this.f8625) {
+            return this.f8621;
+        }
+        if (j == this.f8624) {
+            return this.f8620;
+        }
+        if (j == this.f8615) {
+            return this.f8619;
+        }
+        if (j == this.f8614) {
+            return this.f8618;
+        }
+        if (j == this.f8617) {
+            return this.f8629;
+        }
+        if (j == this.f8616) {
+            return this.f8628;
+        }
+        return null;
+    }
+}

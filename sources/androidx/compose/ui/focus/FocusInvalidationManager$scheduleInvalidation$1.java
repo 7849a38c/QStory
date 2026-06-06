@@ -1,0 +1,36 @@
+package androidx.compose.ui.focus;
+
+import kotlin.C5175;
+import kotlin.Metadata;
+import kotlin.jvm.internal.FunctionReferenceImpl;
+import p052.InterfaceC6539;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
+final /* synthetic */ class FocusInvalidationManager$scheduleInvalidation$1 extends FunctionReferenceImpl implements InterfaceC6539 {
+    public FocusInvalidationManager$scheduleInvalidation$1(Object obj) {
+        super(0, obj, C1480.class, "invalidateNodes", "invalidateNodes()V", 0);
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:16:0x0058  */
+    /* JADX WARN: Removed duplicated region for block: B:65:0x010f  */
+    /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void m2578invoke() {
+        /*
+            Method dump skipped, instruction units count: 304
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.focus.FocusInvalidationManager$scheduleInvalidation$1.m2578invoke():void");
+    }
+
+    @Override // p052.InterfaceC6539
+    public /* bridge */ /* synthetic */ Object invoke() {
+        m2578invoke();
+        return C5175.f14739;
+    }
+}

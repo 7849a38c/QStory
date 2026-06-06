@@ -1,0 +1,23 @@
+package com.google.android.flexbox;
+
+import android.os.Parcel;
+import android.os.Parcelable;
+import com.google.android.flexbox.FlexboxLayoutManager;
+
+/* JADX INFO: renamed from: com.google.android.flexbox.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class C3086 implements Parcelable.Creator {
+    @Override // android.os.Parcelable.Creator
+    public final Object createFromParcel(Parcel parcel) {
+        FlexboxLayoutManager.SavedState savedState = new FlexboxLayoutManager.SavedState();
+        savedState.f9889 = parcel.readInt();
+        savedState.f9888 = parcel.readInt();
+        return savedState;
+    }
+
+    @Override // android.os.Parcelable.Creator
+    public final Object[] newArray(int i) {
+        return new FlexboxLayoutManager.SavedState[i];
+    }
+}

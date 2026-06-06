@@ -1,0 +1,27 @@
+package kotlinx.coroutines.flow.internal;
+
+import kotlin.C5175;
+import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlinx.coroutines.channels.InterfaceC5195;
+import kotlinx.coroutines.channels.InterfaceC5199;
+import kotlinx.coroutines.flow.InterfaceC5317;
+
+/* JADX INFO: renamed from: kotlinx.coroutines.flow.internal.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C5220 implements InterfaceC5317 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final InterfaceC5199 f14813;
+
+    public C5220(InterfaceC5195 interfaceC5195) {
+        this.f14813 = interfaceC5195;
+    }
+
+    @Override // kotlinx.coroutines.flow.InterfaceC5317
+    public final Object emit(Object obj, InterfaceC4356 interfaceC4356) {
+        Object objMo8443 = this.f14813.mo8443(obj, interfaceC4356);
+        return objMo8443 == CoroutineSingletons.COROUTINE_SUSPENDED ? objMo8443 : C5175.f14739;
+    }
+}

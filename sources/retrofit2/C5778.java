@@ -1,0 +1,23 @@
+package retrofit2;
+
+import java.util.Arrays;
+import java.util.Collections;
+import java.util.List;
+import java.util.concurrent.Executor;
+
+/* JADX INFO: renamed from: retrofit2.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C5778 extends C5780 {
+    @Override // retrofit2.C5780
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final List mo11111() {
+        return Collections.singletonList(new C5779(1));
+    }
+
+    @Override // retrofit2.C5780
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final List mo11112(Executor executor) {
+        return Arrays.asList(new C5797(), new C5793(executor));
+    }
+}

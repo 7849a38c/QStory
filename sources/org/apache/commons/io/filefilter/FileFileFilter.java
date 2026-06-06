@@ -1,0 +1,60 @@
+package org.apache.commons.io.filefilter;
+
+import java.io.File;
+import java.io.Serializable;
+import java.nio.file.FileVisitResult;
+import java.nio.file.Files;
+import java.nio.file.LinkOption;
+import java.nio.file.Path;
+import java.nio.file.attribute.BasicFileAttributes;
+import p359.AbstractC8922;
+import p359.InterfaceC8918;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public class FileFileFilter extends AbstractC8922 implements Serializable {
+
+    @Deprecated
+    public static final InterfaceC8918 FILE;
+    public static final InterfaceC8918 INSTANCE;
+    private static final long serialVersionUID = 5345244090827540862L;
+
+    static {
+        FileFileFilter fileFileFilter = new FileFileFilter();
+        INSTANCE = fileFileFilter;
+        FILE = fileFileFilter;
+    }
+
+    @Override // p359.InterfaceC8918
+    public FileVisitResult accept(Path path, BasicFileAttributes basicFileAttributes) {
+        boolean z = false;
+        if (path != null && Files.isRegularFile(path, new LinkOption[0])) {
+            z = true;
+        }
+        return toFileVisitResult(z);
+    }
+
+    @Override // p359.InterfaceC8918
+    public InterfaceC8918 and(InterfaceC8918 interfaceC8918) {
+        return new AndFileFilter(this, interfaceC8918);
+    }
+
+    @Override // p359.InterfaceC8918, java.nio.file.PathMatcher
+    public /* bridge */ /* synthetic */ boolean matches(Path path) {
+        return super.matches(path);
+    }
+
+    @Override // p359.InterfaceC8918
+    public InterfaceC8918 negate() {
+        return new NotFileFilter(this);
+    }
+
+    public InterfaceC8918 or(InterfaceC8918 interfaceC8918) {
+        return new OrFileFilter(this, interfaceC8918);
+    }
+
+    @Override // p359.AbstractC8922, p359.InterfaceC8918, java.io.FileFilter
+    public boolean accept(File file) {
+        return isFile(file);
+    }
+}

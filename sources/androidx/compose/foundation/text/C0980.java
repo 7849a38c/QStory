@@ -1,0 +1,53 @@
+package androidx.compose.foundation.text;
+
+import androidx.compose.foundation.text.selection.C0882;
+import androidx.compose.runtime.AbstractC1367;
+import androidx.compose.runtime.InterfaceC1373;
+import androidx.compose.runtime.internal.C1242;
+import kotlin.C5175;
+import p052.InterfaceC6550;
+
+/* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class C0980 implements InterfaceC6550 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final /* synthetic */ int f2824;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ C0882 f2825;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ C1242 f2826;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f2827;
+
+    public /* synthetic */ C0980(C0882 c0882, C1242 c1242, int i, int i2) {
+        this.f2827 = i2;
+        this.f2825 = c0882;
+        this.f2826 = c1242;
+        this.f2824 = i;
+    }
+
+    @Override // p052.InterfaceC6550
+    public final Object invoke(Object obj, Object obj2) {
+        int i = this.f2827;
+        C5175 c5175 = C5175.f14739;
+        int i2 = this.f2824;
+        C1242 c1242 = this.f2826;
+        C0882 c0882 = this.f2825;
+        InterfaceC1373 interfaceC1373 = (InterfaceC1373) obj;
+        ((Integer) obj2).getClass();
+        switch (i) {
+            case 0:
+                AbstractC0983.m1883(c0882, c1242, interfaceC1373, AbstractC1367.m2460(i2 | 1));
+                break;
+            default:
+                AbstractC0983.m1882(c0882, c1242, interfaceC1373, AbstractC1367.m2460(i2 | 1));
+                break;
+        }
+        return c5175;
+    }
+}

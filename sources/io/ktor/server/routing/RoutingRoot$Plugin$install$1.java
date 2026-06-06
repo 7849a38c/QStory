@@ -1,0 +1,57 @@
+package io.ktor.server.routing;
+
+import io.ktor.util.pipeline.AbstractC4193;
+import kotlin.AbstractC5184;
+import kotlin.C5175;
+import kotlin.Metadata;
+import kotlin.coroutines.InterfaceC4356;
+import kotlin.coroutines.intrinsics.CoroutineSingletons;
+import kotlin.coroutines.jvm.internal.SuspendLambda;
+import p052.InterfaceC6547;
+import p063.InterfaceC6858;
+import top.suzhelan.qstory.hook.item.C5880;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+@InterfaceC6858(c = "io.ktor.server.routing.RoutingRoot$Plugin$install$1", f = "RoutingRoot.kt", l = {143}, m = "invokeSuspend")
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u0001*\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/util/pipeline/飘花落叶言子楪世哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "Lio/ktor/server/application/飘花落叶言子楪哲苏世兰;", "it", "<anonymous>", "(Lio/ktor/util/pipeline/PipelineContext;V)V"}, k = 3, mv = {2, 0, 0})
+final class RoutingRoot$Plugin$install$1 extends SuspendLambda implements InterfaceC6547 {
+    final /* synthetic */ C4144 $routingRoot;
+    private /* synthetic */ Object L$0;
+    int label;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public RoutingRoot$Plugin$install$1(C4144 c4144, InterfaceC4356<? super RoutingRoot$Plugin$install$1> interfaceC4356) {
+        super(3, interfaceC4356);
+        this.$routingRoot = c4144;
+    }
+
+    @Override // p052.InterfaceC6547
+    public final Object invoke(AbstractC4193 abstractC4193, C5175 c5175, InterfaceC4356<? super C5175> interfaceC4356) {
+        RoutingRoot$Plugin$install$1 routingRoot$Plugin$install$1 = new RoutingRoot$Plugin$install$1(this.$routingRoot, interfaceC4356);
+        routingRoot$Plugin$install$1.L$0 = abstractC4193;
+        return routingRoot$Plugin$install$1.invokeSuspend(C5175.f14739);
+    }
+
+    @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
+    public final Object invokeSuspend(Object obj) {
+        CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
+        int i = this.label;
+        if (i == 0) {
+            AbstractC5184.m10206(obj);
+            AbstractC4193 abstractC4193 = (AbstractC4193) this.L$0;
+            C4144 c4144 = this.$routingRoot;
+            this.label = 1;
+            if (c4144.m8543(abstractC4193, this) == coroutineSingletons) {
+                return coroutineSingletons;
+            }
+        } else {
+            if (i != 1) {
+                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                return null;
+            }
+            AbstractC5184.m10206(obj);
+        }
+        return C5175.f14739;
+    }
+}

@@ -1,0 +1,40 @@
+package org.apache.commons.lang3.compare;
+
+import java.io.Serializable;
+import java.util.Comparator;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public final class ObjectToStringComparator implements Comparator<Object>, Serializable {
+    public static final ObjectToStringComparator INSTANCE = new ObjectToStringComparator();
+    private static final long serialVersionUID = 1;
+
+    @Deprecated
+    public ObjectToStringComparator() {
+    }
+
+    @Override // java.util.Comparator
+    public int compare(Object obj, Object obj2) {
+        if (obj == null && obj2 == null) {
+            return 0;
+        }
+        if (obj == null) {
+            return 1;
+        }
+        if (obj2 == null) {
+            return -1;
+        }
+        String string = obj.toString();
+        String string2 = obj2.toString();
+        if (string == null && string2 == null) {
+            return 0;
+        }
+        if (string == null) {
+            return 1;
+        }
+        if (string2 == null) {
+            return -1;
+        }
+        return string.compareTo(string2);
+    }
+}

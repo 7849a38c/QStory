@@ -1,0 +1,144 @@
+package androidx.compose.animation;
+
+import android.view.View;
+import androidx.core.view.AbstractC2270;
+import androidx.profileinstaller.AbstractC2442;
+import com.bumptech.glide.AbstractC3056;
+import java.io.File;
+import java.util.Comparator;
+import java.util.Locale;
+import java.util.Map;
+import java.util.WeakHashMap;
+import org.luckypray.dexkit.result.C5723;
+import org.luckypray.dexkit.result.C5726;
+import org.luckypray.dexkit.result.C5727;
+import p150.C7574;
+import p175.AbstractC7734;
+import p206.C7904;
+import p324.C8741;
+import p388.C9096;
+
+/* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+public final class C0426 implements Comparator {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f1388;
+
+    public /* synthetic */ C0426(int i) {
+        this.f1388 = i;
+    }
+
+    @Override // java.util.Comparator
+    public final int compare(Object obj, Object obj2) {
+        switch (this.f1388) {
+            case 0:
+                ((AbstractC0441) obj).getClass();
+                throw null;
+            case 1:
+                return ((View) obj).getTop() - ((View) obj2).getTop();
+            case 2:
+                return ((Comparable) obj).compareTo((Comparable) obj2);
+            case 3:
+                return Integer.compare(((Integer) ((Map.Entry) obj).getKey()).intValue(), ((Integer) ((Map.Entry) obj2).getKey()).intValue());
+            case 4:
+                String str = (String) obj;
+                int i = 0;
+                for (int i2 = 0; i2 < str.length(); i2++) {
+                    if (str.charAt(i2) == '/') {
+                        i++;
+                    }
+                }
+                Integer numValueOf = Integer.valueOf(i);
+                String str2 = (String) obj2;
+                int i3 = 0;
+                for (int i4 = 0; i4 < str2.length(); i4++) {
+                    if (str2.charAt(i4) == '/') {
+                        i3++;
+                    }
+                }
+                return AbstractC7734.m13027(numValueOf, Integer.valueOf(i3));
+            case 5:
+                return AbstractC7734.m13027(((C5723) obj).f15689, ((C5723) obj2).f15689);
+            case 6:
+                return AbstractC7734.m13027(((C5726) obj).f15701, ((C5726) obj2).f15701);
+            case 7:
+                return AbstractC7734.m13027(((C5727) obj).f15706, ((C5727) obj2).f15706);
+            case 8:
+                return ((C7574) obj).f20515 - ((C7574) obj2).f20515;
+            case 9:
+                WeakHashMap weakHashMap = AbstractC2270.f6593;
+                float z = ((View) obj).getZ();
+                float z2 = ((View) obj2).getZ();
+                if (z > z2) {
+                    return -1;
+                }
+                return z < z2 ? 1 : 0;
+            case 10:
+                return ((C7904) obj).f21891 - ((C7904) obj2).f21891;
+            case 11:
+                Locale locale = Locale.ROOT;
+                String strM4563 = AbstractC2442.m4563((String) obj, locale, -3540423362358824627L);
+                String lowerCase = ((String) obj2).toLowerCase(locale);
+                AbstractC3056.m6668(-3540423362358824627L);
+                lowerCase.getClass();
+                return AbstractC7734.m13027(strM4563, lowerCase);
+            case 12:
+                Locale locale2 = Locale.ROOT;
+                String strM45632 = AbstractC2442.m4563((String) obj, locale2, -3540423362358824627L);
+                String lowerCase2 = ((String) obj2).toLowerCase(locale2);
+                AbstractC3056.m6668(-3540423362358824627L);
+                lowerCase2.getClass();
+                return AbstractC7734.m13027(strM45632, lowerCase2);
+            case 13:
+                Locale locale3 = Locale.ROOT;
+                String strM45633 = AbstractC2442.m4563((String) obj2, locale3, -3540423362358824627L);
+                String lowerCase3 = ((String) obj).toLowerCase(locale3);
+                AbstractC3056.m6668(-3540423362358824627L);
+                lowerCase3.getClass();
+                return AbstractC7734.m13027(strM45633, lowerCase3);
+            case 14:
+                String str3 = ((C8741) obj).f24646;
+                Locale locale4 = Locale.ROOT;
+                String strM45634 = AbstractC2442.m4563(str3, locale4, -3540423362358824627L);
+                String lowerCase4 = ((C8741) obj2).f24646.toLowerCase(locale4);
+                AbstractC3056.m6668(-3540423362358824627L);
+                lowerCase4.getClass();
+                return AbstractC7734.m13027(strM45634, lowerCase4);
+            case 15:
+                return AbstractC7734.m13027(Long.valueOf(((C8741) obj).f24643), Long.valueOf(((C8741) obj2).f24643));
+            case 16:
+                String str4 = ((C8741) obj2).f24646;
+                Locale locale5 = Locale.ROOT;
+                String strM45635 = AbstractC2442.m4563(str4, locale5, -3540423362358824627L);
+                String lowerCase5 = ((C8741) obj).f24646.toLowerCase(locale5);
+                AbstractC3056.m6668(-3540423362358824627L);
+                lowerCase5.getClass();
+                return AbstractC7734.m13027(strM45635, lowerCase5);
+            case 17:
+                return AbstractC7734.m13027(Long.valueOf(((C8741) obj2).f24643), Long.valueOf(((C8741) obj).f24643));
+            case 18:
+                return AbstractC7734.m13027(((File) obj).getName(), ((File) obj2).getName());
+            case 19:
+                String name = ((File) obj).getName();
+                name.getClass();
+                Locale locale6 = Locale.ROOT;
+                String lowerCase6 = name.toLowerCase(locale6);
+                lowerCase6.getClass();
+                String name2 = ((File) obj2).getName();
+                name2.getClass();
+                String lowerCase7 = name2.toLowerCase(locale6);
+                lowerCase7.getClass();
+                return AbstractC7734.m13027(lowerCase6, lowerCase7);
+            case 20:
+                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj).getDownloadCount()), Integer.valueOf(((C9096) obj2).getDownloadCount()));
+            case 21:
+                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj2).getDownloadCount()), Integer.valueOf(((C9096) obj).getDownloadCount()));
+            case 22:
+                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj).getDownloadCount()), Integer.valueOf(((C9096) obj2).getDownloadCount()));
+            default:
+                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj2).getDownloadCount()), Integer.valueOf(((C9096) obj).getDownloadCount()));
+        }
+    }
+}

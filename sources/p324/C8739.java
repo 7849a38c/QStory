@@ -1,0 +1,14 @@
+package p324;
+
+import java.io.File;
+import java.io.FilenameFilter;
+
+/* JADX INFO: renamed from: 飘花落叶言苏世兰楪子哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class C8739 implements FilenameFilter {
+    @Override // java.io.FilenameFilter
+    public final boolean accept(File file, String str) {
+        return file.isDirectory();
+    }
+}

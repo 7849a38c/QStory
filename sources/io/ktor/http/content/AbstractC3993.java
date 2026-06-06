@@ -1,0 +1,11 @@
+package io.ktor.http.content;
+
+import io.ktor.utils.io.InterfaceC4251;
+
+/* JADX INFO: renamed from: io.ktor.http.content.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes2.dex */
+public abstract class AbstractC3993 extends AbstractC3986 {
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public abstract InterfaceC4251 mo8296();
+}

@@ -1,0 +1,33 @@
+package androidx.fragment.app;
+
+import android.view.View;
+import androidx.core.view.AbstractC2270;
+import java.util.Collection;
+import java.util.Map;
+import java.util.WeakHashMap;
+import kotlin.Metadata;
+import kotlin.collections.AbstractC4343;
+import kotlin.jvm.internal.Lambda;
+import p052.InterfaceC6554;
+
+/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: loaded from: classes.dex */
+@Metadata(d1 = {"\u0000\u001a\n\u0000\n\u0002\u0010\u000b\n\u0000\n\u0002\u0010'\n\u0002\u0010\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0000\u001a\u00020\u00012\"\u0010\u0002\u001a\u001e\u0012\f\u0012\n \u0005*\u0004\u0018\u00010\u00040\u0004\u0012\f\u0012\n \u0005*\u0004\u0018\u00010\u00060\u00060\u0003H\n¢\u0006\u0004\b\u0007\u0010\b"}, d2 = {"<anonymous>", "", "entry", "", "", "kotlin.jvm.PlatformType", "Landroid/view/View;", "invoke", "(Ljava/util/Map$Entry;)Ljava/lang/Boolean;"}, k = 3, mv = {1, 8, 0}, xi = 48)
+final class DefaultSpecialEffectsController$retainMatchingViews$1 extends Lambda implements InterfaceC6554 {
+    final /* synthetic */ Collection<String> $names;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public DefaultSpecialEffectsController$retainMatchingViews$1(Collection<String> collection) {
+        super(1);
+        this.$names = collection;
+    }
+
+    @Override // p052.InterfaceC6554
+    public final Boolean invoke(Map.Entry<String, View> entry) {
+        entry.getClass();
+        Collection<String> collection = this.$names;
+        View value = entry.getValue();
+        WeakHashMap weakHashMap = AbstractC2270.f6593;
+        return Boolean.valueOf(AbstractC4343.m8789(collection, value.getTransitionName()));
+    }
+}
