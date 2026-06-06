@@ -12,7 +12,7 @@ import java.time.chrono.ChronoZonedDateTime;
 import java.time.format.DateTimeFormatter;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2835 extends C2740 {
     @Override // com.alibaba.fastjson2.reader.C2740, com.alibaba.fastjson2.reader.InterfaceC2787
@@ -21,7 +21,7 @@ public final class C2835 extends C2740 {
         long epochMilli;
         ChronoZonedDateTime<LocalDate> chronoZonedDateTimeMo6196;
         boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23068;
+        boolean z = this.f23070;
         if (zMo6135) {
             long jMo6164 = abstractC2898.mo6164();
             if (z) {
@@ -31,19 +31,19 @@ public final class C2835 extends C2740 {
         }
         LocalTime localTimeOf = null;
         if (!abstractC2898.mo6073()) {
-            if (this.f23066 || this.f23067) {
+            if (this.f23068 || this.f23069) {
                 return new Time(abstractC2898.m6159());
             }
             if (z) {
                 return new Time(abstractC2898.mo6165().longValue() * 1000);
             }
-            if (this.f23069 != null) {
+            if (this.f23071 != null) {
                 abstractC2898.m6061();
-                DateTimeFormatter dateTimeFormatterM13849 = m13849();
-                if (dateTimeFormatterM13849 != null) {
+                DateTimeFormatter dateTimeFormatterM13851 = m13851();
+                if (dateTimeFormatterM13851 != null) {
                     String strMo6139 = abstractC2898.mo6139();
                     if (!strMo6139.isEmpty()) {
-                        chronoZonedDateTimeMo6196 = (!this.f23075 ? LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13849), LocalTime.MIN) : !this.f23065 ? LocalDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13849)) : LocalDateTime.parse(strMo6139, dateTimeFormatterM13849)).atZone(abstractC2898.f9199.m6351());
+                        chronoZonedDateTimeMo6196 = (!this.f23077 ? LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13851), LocalTime.MIN) : !this.f23067 ? LocalDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13851)) : LocalDateTime.parse(strMo6139, dateTimeFormatterM13851)).atZone(abstractC2898.f9199.m6351());
                     }
                 } else {
                     chronoZonedDateTimeMo6196 = abstractC2898.mo6196();

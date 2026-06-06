@@ -1,132 +1,88 @@
 package p271;
 
 import com.google.gson.AbstractC3250;
-import com.google.gson.C3252;
-import com.google.gson.InterfaceC3246;
-import com.google.gson.ToNumberPolicy;
-import com.google.gson.internal.LinkedTreeMap;
+import com.google.gson.JsonSyntaxException;
+import com.google.gson.internal.InterfaceC3237;
 import com.google.gson.stream.JsonToken;
 import java.io.IOException;
-import java.io.Serializable;
-import java.util.ArrayDeque;
-import java.util.ArrayList;
-import java.util.List;
-import java.util.Map;
-import p251.C8173;
-import p259.C8240;
-import p259.C8241;
-import p260.C8242;
+import java.util.Collection;
+import java.util.Iterator;
+import p259.C8243;
+import p259.C8244;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8305 extends AbstractC3250 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C8316 f22921 = new C8316(ToNumberPolicy.DOUBLE, 1);
+    public final Object f22917;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC3246 f22922;
+    public final Object f22918;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C3252 f22923;
+    public final /* synthetic */ int f22919 = 1;
 
-    public C8305(C3252 c3252, InterfaceC3246 interfaceC3246) {
-        this.f22923 = c3252;
-        this.f22922 = interfaceC3246;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static Serializable m13826(C8241 c8241, JsonToken jsonToken) throws IOException {
-        int i = AbstractC8306.f22924[jsonToken.ordinal()];
-        if (i == 1) {
-            c8241.m13777();
-            return new ArrayList();
-        }
-        if (i != 2) {
-            return null;
-        }
-        c8241.m13776();
-        return new LinkedTreeMap();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Serializable m13827(C8241 c8241, JsonToken jsonToken) {
-        int i = AbstractC8306.f22924[jsonToken.ordinal()];
-        if (i == 3) {
-            return c8241.m13769();
-        }
-        if (i == 4) {
-            return this.f22922.readNumber(c8241);
-        }
-        if (i == 5) {
-            return Boolean.valueOf(c8241.m13781());
-        }
-        if (i == 6) {
-            c8241.m13773();
-            return null;
-        }
-        C8173.m13643(jsonToken, "Unexpected token: ");
-        return null;
+    public C8305(C8318 c8318, InterfaceC3237 interfaceC3237) {
+        this.f22918 = c8318;
+        this.f22917 = interfaceC3237;
     }
 
     @Override // com.google.gson.AbstractC3250
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8240 c8240, Object obj) throws IOException {
-        if (obj == null) {
-            c8240.m13760();
-            return;
-        }
-        Class<?> cls = obj.getClass();
-        C3252 c3252 = this.f22923;
-        c3252.getClass();
-        AbstractC3250 abstractC3250M7353 = c3252.m7353(new C8242(cls));
-        if (!(abstractC3250M7353 instanceof C8305)) {
-            abstractC3250M7353.mo7335(c8240, obj);
-        } else {
-            c8240.m13753();
-            c8240.m13766();
+    public final void mo7335(C8243 c8243, Object obj) throws IOException {
+        switch (this.f22919) {
+            case 0:
+                Collection collection = (Collection) obj;
+                if (collection != null) {
+                    c8243.m13756();
+                    Iterator it = collection.iterator();
+                    while (it.hasNext()) {
+                        ((C8318) this.f22918).mo7335(c8243, it.next());
+                    }
+                    c8243.m13764();
+                } else {
+                    c8243.m13762();
+                }
+                break;
+            default:
+                ((C8278) this.f22917).f22904.mo7335(c8243, obj);
+                break;
         }
     }
 
     @Override // com.google.gson.AbstractC3250
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8241 c8241) throws IOException {
-        JsonToken jsonTokenM13768 = c8241.m13768();
-        Object objM13826 = m13826(c8241, jsonTokenM13768);
-        if (objM13826 == null) {
-            return m13827(c8241, jsonTokenM13768);
+    public final Object mo7336(C8244 c8244) throws IOException {
+        int i = this.f22919;
+        Object obj = this.f22917;
+        Object obj2 = this.f22918;
+        switch (i) {
+            case 0:
+                if (c8244.m13770() == JsonToken.NULL) {
+                    c8244.m13775();
+                    return null;
+                }
+                Collection collection = (Collection) ((InterfaceC3237) obj).mo4472();
+                c8244.m13779();
+                while (c8244.m13784()) {
+                    collection.add(((C8318) obj2).f22947.mo7336(c8244));
+                }
+                c8244.m13786();
+                return collection;
+            default:
+                Class cls = (Class) obj2;
+                Object objMo7336 = ((C8278) obj).f22904.mo7336(c8244);
+                if (objMo7336 == null || cls.isInstance(objMo7336)) {
+                    return objMo7336;
+                }
+                throw new JsonSyntaxException("Expected a " + cls.getName() + " but was " + objMo7336.getClass().getName() + "; at path " + c8244.m13789(true));
         }
-        ArrayDeque arrayDeque = new ArrayDeque();
-        while (true) {
-            if (c8241.m13782()) {
-                String strM13771 = objM13826 instanceof Map ? c8241.m13771() : null;
-                JsonToken jsonTokenM137682 = c8241.m13768();
-                Serializable serializableM13826 = m13826(c8241, jsonTokenM137682);
-                boolean z = serializableM13826 != null;
-                if (serializableM13826 == null) {
-                    serializableM13826 = m13827(c8241, jsonTokenM137682);
-                }
-                if (objM13826 instanceof List) {
-                    ((List) objM13826).add(serializableM13826);
-                } else {
-                    ((Map) objM13826).put(strM13771, serializableM13826);
-                }
-                if (z) {
-                    arrayDeque.addLast(objM13826);
-                    objM13826 = serializableM13826;
-                }
-            } else {
-                if (objM13826 instanceof List) {
-                    c8241.m13784();
-                } else {
-                    c8241.m13788();
-                }
-                if (arrayDeque.isEmpty()) {
-                    return objM13826;
-                }
-                objM13826 = arrayDeque.removeLast();
-            }
-        }
+    }
+
+    public C8305(C8278 c8278, Class cls) {
+        this.f22917 = c8278;
+        this.f22918 = cls;
     }
 }

@@ -6,15 +6,15 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.nio.ByteOrder;
 import kotlinx.serialization.protobuf.internal.C5516;
-import p357.C8909;
-import p357.C8910;
-import p357.C8911;
-import p362.C8936;
-import p376.AbstractC8974;
-import top.suzhelan.qstory.hook.item.C5880;
+import p357.C8912;
+import p357.C8913;
+import p357.C8914;
+import p362.C8939;
+import p376.AbstractC8977;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5596 extends InputStream {
 
@@ -47,11 +47,11 @@ public final class C5596 extends InputStream {
 
     public C5596(int i, int i2, C5582 c5582) {
         if (i != 4096 && i != 8192) {
-            C5880.m11230("The dictionary size must be 4096 or 8192");
+            C5919.m11249("The dictionary size must be 4096 or 8192");
             throw null;
         }
         if (i2 != 2 && i2 != 3) {
-            C5880.m11230("The number of trees must be 2 or 3");
+            C5919.m11249("The number of trees must be 2 or 3");
             throw null;
         }
         this.f15417 = i;
@@ -70,7 +70,7 @@ public final class C5596 extends InputStream {
         C5516 c5516 = this.f15413;
         if (c5516.f15247 == c5516.f15246) {
             try {
-                m10908();
+                m10909();
             } catch (IllegalArgumentException e) {
                 throw new IOException("bad IMPLODE stream", e);
             }
@@ -85,39 +85,39 @@ public final class C5596 extends InputStream {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m10908() throws IOException {
+    public final void m10909() throws IOException {
         if (this.f15416 == null) {
-            C8911 c8911M14530 = C8910.m14530();
+            C8914 c8914M14532 = C8913.m14532();
             C5582 c5582 = this.f15418;
-            c8911M14530.f25142 = new C8936(new C8909(c5582));
-            C8910 c8910 = new C8910(c8911M14530);
+            c8914M14532.f25144 = new C8939(new C8912(c5582));
+            C8913 c8913 = new C8913(c8914M14532);
             try {
                 if (this.f15411 == 3) {
-                    this.f15414 = C2242.m4130(c8910, 256);
+                    this.f15414 = C2242.m4130(c8913, 256);
                 }
-                this.f15415 = C2242.m4130(c8910, 64);
-                this.f15412 = C2242.m4130(c8910, 64);
-                c8910.m14532();
-                c8910.close();
+                this.f15415 = C2242.m4130(c8913, 64);
+                this.f15412 = C2242.m4130(c8913, 64);
+                c8913.m14534();
+                c8913.close();
                 this.f15416 = new C5597(c5582, ByteOrder.LITTLE_ENDIAN);
             } catch (Throwable th) {
                 try {
-                    c8910.close();
+                    c8913.close();
                 } catch (Throwable th2) {
                     th.addSuppressed(th2);
                 }
                 throw th;
             }
         }
-        int iM14565 = (int) this.f15416.m14565(1);
-        if (iM14565 == -1) {
+        int iM14567 = (int) this.f15416.m14567(1);
+        if (iM14567 == -1) {
             return;
         }
         C5516 c5516 = this.f15413;
-        if (iM14565 == 1) {
+        if (iM14567 == 1) {
             C2242 c2242 = this.f15414;
             C5597 c5597 = this.f15416;
-            int iM4132 = c2242 != null ? c2242.m4132(c5597) : (int) c5597.m14565(8);
+            int iM4132 = c2242 != null ? c2242.m4132(c5597) : (int) c5597.m14567(8);
             if (iM4132 == -1) {
                 return;
             }
@@ -128,17 +128,17 @@ public final class C5596 extends InputStream {
             return;
         }
         int i2 = this.f15417 == 4096 ? 6 : 7;
-        int iM10909 = (int) this.f15416.m10909(i2);
+        int iM10910 = (int) this.f15416.m10910(i2);
         int iM41322 = this.f15412.m4132(this.f15416);
-        if (iM41322 != -1 || iM10909 > 0) {
-            int i3 = (iM41322 << i2) | iM10909;
+        if (iM41322 != -1 || iM10910 > 0) {
+            int i3 = (iM41322 << i2) | iM10910;
             int iM41323 = this.f15415.m4132(this.f15416);
             if (iM41323 == 63) {
-                long jM10909 = this.f15416.m10909(8);
-                if (jM10909 == -1) {
+                long jM10910 = this.f15416.m10910(8);
+                if (jM10910 == -1) {
                     return;
                 } else {
-                    iM41323 = AbstractC8974.m14563(iM41323, jM10909);
+                    iM41323 = AbstractC8977.m14565(iM41323, jM10910);
                 }
             }
             int i4 = iM41323 + this.f15410;

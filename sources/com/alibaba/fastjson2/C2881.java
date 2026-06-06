@@ -1,7 +1,7 @@
 package com.alibaba.fastjson2;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2881 extends AbstractC2879 {
 
@@ -75,7 +75,7 @@ public final class C2881 extends AbstractC2879 {
             if (r4 > 0) goto L5f
             goto L5e
         L4c:
-            lin.xposed.hook.javaplugin.C5553.m10824()
+            lin.xposed.hook.javaplugin.C5553.m10825()
             return r0
         L50:
             if (r4 >= 0) goto L5f
@@ -96,7 +96,7 @@ public final class C2881 extends AbstractC2879 {
         L5f:
             return r0
         L60:
-            lin.xposed.hook.javaplugin.C5553.m10824()
+            lin.xposed.hook.javaplugin.C5553.m10825()
             return r0
         */
         throw new UnsupportedOperationException("Method not decompiled: com.alibaba.fastjson2.C2881.mo5912(java.lang.Object):boolean");

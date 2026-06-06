@@ -18,18 +18,18 @@ import io.ktor.client.plugins.AbstractC3932;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6133;
-import p218.C7965;
-import p222.AbstractC7981;
-import p222.AbstractC7984;
-import p222.ExecutorC7975;
-import p224.C7992;
-import p225.InterfaceC7994;
-import p343.C8828;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p218.C7969;
+import p222.AbstractC7985;
+import p222.AbstractC7988;
+import p222.ExecutorC7979;
+import p224.C7996;
+import p225.InterfaceC7998;
+import p343.C8832;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.request.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3047 implements InterfaceC3050 {
 
@@ -61,7 +61,7 @@ public final class C3047 implements InterfaceC3050 {
     public final Object f9703;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7965 f9704;
+    public final C7969 f9704;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final String f9705;
@@ -88,7 +88,7 @@ public final class C3047 implements InterfaceC3050 {
     public final List f9712;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final InterfaceC7994 f9713;
+    public final InterfaceC7998 f9713;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public InterfaceC2988 f9714;
@@ -97,10 +97,10 @@ public final class C3047 implements InterfaceC3050 {
     public C0108 f9715;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public final C7992 f9716;
+    public final C7996 f9716;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final ExecutorC7975 f9717;
+    public final ExecutorC7979 f9717;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final Class f9718;
@@ -120,10 +120,10 @@ public final class C3047 implements InterfaceC3050 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final int f9723;
 
-    public C3047(Context context, C3068 c3068, Object obj, Object obj2, Class cls, AbstractC3052 abstractC3052, int i, int i2, Priority priority, InterfaceC7994 interfaceC7994, ArrayList arrayList, InterfaceC3049 interfaceC3049, C3007 c3007, C7992 c7992) {
-        ExecutorC7975 executorC7975 = AbstractC7984.f22069;
+    public C3047(Context context, C3068 c3068, Object obj, Object obj2, Class cls, AbstractC3052 abstractC3052, int i, int i2, Priority priority, InterfaceC7998 interfaceC7998, ArrayList arrayList, InterfaceC3049 interfaceC3049, C3007 c3007, C7996 c7996) {
+        ExecutorC7979 executorC7979 = AbstractC7988.f22071;
         this.f9705 = f9695 ? String.valueOf(hashCode()) : null;
-        this.f9704 = new C7965();
+        this.f9704 = new C7969();
         this.f9703 = obj;
         this.f9701 = context;
         this.f9700 = c3068;
@@ -133,12 +133,12 @@ public final class C3047 implements InterfaceC3050 {
         this.f9723 = i;
         this.f9720 = i2;
         this.f9721 = priority;
-        this.f9713 = interfaceC7994;
+        this.f9713 = interfaceC7998;
         this.f9712 = arrayList;
         this.f9702 = interfaceC3049;
         this.f9706 = c3007;
-        this.f9716 = c7992;
-        this.f9717 = executorC7975;
+        this.f9716 = c7996;
+        this.f9717 = executorC7979;
         this.f9710 = SingleRequest$Status.PENDING;
         if (this.f9696 == null && ((Map) c3068.f9817.f6536).containsKey(AbstractC3055.class)) {
             this.f9696 = new RuntimeException("Glide request origin trace");
@@ -152,7 +152,7 @@ public final class C3047 implements InterfaceC3050 {
                 if (this.f9697) {
                     throw new IllegalStateException("You can't start or clear loads in RequestListener or Target callbacks. If you're trying to start a fallback request when a load fails, use RequestBuilder#error(RequestBuilder). Otherwise consider posting your into() or clear() calls to the main thread using a Handler instead.");
                 }
-                this.f9704.m13420();
+                this.f9704.m13432();
                 SingleRequest$Status singleRequest$Status = this.f9710;
                 SingleRequest$Status singleRequest$Status2 = SingleRequest$Status.CLEARED;
                 if (singleRequest$Status == singleRequest$Status2) {
@@ -306,10 +306,10 @@ public final class C3047 implements InterfaceC3050 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final void m6536() {
         if (this.f9697) {
-            C5880.m11233("You can't start or clear loads in RequestListener or Target callbacks. If you're trying to start a fallback request when a load fails, use RequestBuilder#error(RequestBuilder). Otherwise consider posting your into() or clear() calls to the main thread using a Handler instead.");
+            C5919.m11250("You can't start or clear loads in RequestListener or Target callbacks. If you're trying to start a fallback request when a load fails, use RequestBuilder#error(RequestBuilder). Otherwise consider posting your into() or clear() calls to the main thread using a Handler instead.");
             return;
         }
-        this.f9704.m13420();
+        this.f9704.m13432();
         this.f9713.mo6729(this);
         C0108 c0108 = this.f9715;
         if (c0108 != null) {
@@ -334,14 +334,14 @@ public final class C3047 implements InterfaceC3050 {
     public final void m6538(int i, int i2) throws Throwable {
         Object obj;
         int iRound = i;
-        this.f9704.m13420();
+        this.f9704.m13432();
         Object obj2 = this.f9703;
         synchronized (obj2) {
             try {
                 try {
                     boolean z = f9695;
                     if (z) {
-                        m6540("Got onSizeReady in " + AbstractC7981.m13427(this.f9707));
+                        m6540("Got onSizeReady in " + AbstractC7985.m13439(this.f9707));
                     }
                     if (this.f9710 != SingleRequest$Status.WAITING_FOR_SIZE) {
                         return;
@@ -355,7 +355,7 @@ public final class C3047 implements InterfaceC3050 {
                     this.f9699 = iRound;
                     this.f9698 = i2 == Integer.MIN_VALUE ? i2 : Math.round(1.0f * i2);
                     if (z) {
-                        m6540("finished setup for calling load in " + AbstractC7981.m13427(this.f9707));
+                        m6540("finished setup for calling load in " + AbstractC7985.m13439(this.f9707));
                     }
                     C3007 c3007 = this.f9706;
                     C3068 c3068 = this.f9700;
@@ -370,7 +370,7 @@ public final class C3047 implements InterfaceC3050 {
                                         this.f9715 = null;
                                     }
                                     if (z) {
-                                        m6540("finished onSizeReady in " + AbstractC7981.m13427(this.f9707));
+                                        m6540("finished onSizeReady in " + AbstractC7985.m13439(this.f9707));
                                     }
                                 } catch (Throwable th) {
                                     th = th;
@@ -407,11 +407,11 @@ public final class C3047 implements InterfaceC3050 {
                 if (this.f9697) {
                     throw new IllegalStateException("You can't start or clear loads in RequestListener or Target callbacks. If you're trying to start a fallback request when a load fails, use RequestBuilder#error(RequestBuilder). Otherwise consider posting your into() or clear() calls to the main thread using a Handler instead.");
                 }
-                this.f9704.m13420();
-                int i = AbstractC7981.f22065;
+                this.f9704.m13432();
+                int i = AbstractC7985.f22067;
                 this.f9707 = SystemClock.elapsedRealtimeNanos();
                 if (this.f9719 == null) {
-                    if (AbstractC7984.m13437(this.f9723, this.f9720)) {
+                    if (AbstractC7988.m13449(this.f9723, this.f9720)) {
                         this.f9699 = this.f9723;
                         this.f9698 = this.f9720;
                     }
@@ -430,14 +430,14 @@ public final class C3047 implements InterfaceC3050 {
                     m6541(this.f9714, DataSource.MEMORY_CACHE);
                     return;
                 }
-                List<C8828> list = this.f9712;
+                List<C8832> list = this.f9712;
                 if (list != null) {
-                    for (C8828 c8828 : list) {
+                    for (C8832 c8832 : list) {
                     }
                 }
                 SingleRequest$Status singleRequest$Status2 = SingleRequest$Status.WAITING_FOR_SIZE;
                 this.f9710 = singleRequest$Status2;
-                if (AbstractC7984.m13437(this.f9723, this.f9720)) {
+                if (AbstractC7988.m13449(this.f9723, this.f9720)) {
                     m6538(this.f9723, this.f9720);
                 } else {
                     this.f9713.mo6733(this);
@@ -450,7 +450,7 @@ public final class C3047 implements InterfaceC3050 {
                     }
                 }
                 if (f9695) {
-                    m6540("finished run method in " + AbstractC7981.m13427(this.f9707));
+                    m6540("finished run method in " + AbstractC7985.m13439(this.f9707));
                 }
             } catch (Throwable th) {
                 throw th;
@@ -460,14 +460,14 @@ public final class C3047 implements InterfaceC3050 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final void m6540(String str) {
-        StringBuilder sbM11553 = AbstractC6133.m11553(str, " this: ");
+        StringBuilder sbM11553 = AbstractC6136.m11553(str, " this: ");
         sbM11553.append(this.f9705);
         Log.v("GlideRequest", sbM11553.toString());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public final void m6541(InterfaceC2988 interfaceC2988, DataSource dataSource) {
-        this.f9704.m13420();
+        this.f9704.m13432();
         InterfaceC2988 interfaceC29882 = null;
         try {
             synchronized (this.f9703) {
@@ -533,20 +533,20 @@ public final class C3047 implements InterfaceC3050 {
         int i = this.f9700.f9819;
         Object obj2 = this.f9719;
         if (i <= 3) {
-            Log.d("Glide", "Finished loading " + obj.getClass().getSimpleName() + " from " + dataSource + " for " + obj2 + " with size [" + this.f9699 + "x" + this.f9698 + "] in " + AbstractC7981.m13427(this.f9707) + " ms");
+            Log.d("Glide", "Finished loading " + obj.getClass().getSimpleName() + " from " + dataSource + " for " + obj2 + " with size [" + this.f9699 + "x" + this.f9698 + "] in " + AbstractC7985.m13439(this.f9707) + " ms");
         }
         if (interfaceC3049 != null) {
             interfaceC3049.mo6549(this);
         }
         this.f9697 = true;
         try {
-            List<C8828> list = this.f9712;
+            List<C8832> list = this.f9712;
             if (list != null) {
-                for (C8828 c8828 : list) {
-                    c8828.getClass();
+                for (C8832 c8832 : list) {
+                    c8832.getClass();
                     obj2.getClass();
                     dataSource.getClass();
-                    c8828.f24837.setVisibility(8);
+                    c8832.f24840.setVisibility(8);
                 }
             }
             this.f9716.getClass();
@@ -561,7 +561,7 @@ public final class C3047 implements InterfaceC3050 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final void m6543(GlideException glideException, int i) {
         Drawable drawableM6532;
-        this.f9704.m13420();
+        this.f9704.m13432();
         synchronized (this.f9703) {
             try {
                 glideException.setOrigin(this.f9696);
@@ -581,17 +581,17 @@ public final class C3047 implements InterfaceC3050 {
                 boolean z = true;
                 this.f9697 = true;
                 try {
-                    List<C8828> list = this.f9712;
+                    List<C8832> list = this.f9712;
                     if (list != null) {
-                        for (C8828 c8828 : list) {
-                            InterfaceC7994 interfaceC7994 = this.f9713;
+                        for (C8832 c8832 : list) {
+                            InterfaceC7998 interfaceC7998 = this.f9713;
                             InterfaceC3049 interfaceC30492 = this.f9702;
                             if (interfaceC30492 != null) {
                                 interfaceC30492.getRoot().mo6537();
                             }
-                            c8828.getClass();
-                            interfaceC7994.getClass();
-                            c8828.f24837.setVisibility(8);
+                            c8832.getClass();
+                            interfaceC7998.getClass();
+                            c8832.f24840.setVisibility(8);
                         }
                     }
                     InterfaceC3049 interfaceC30493 = this.f9702;

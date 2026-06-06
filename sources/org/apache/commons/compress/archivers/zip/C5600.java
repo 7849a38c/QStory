@@ -5,10 +5,10 @@ import java.math.MathContext;
 import java.nio.file.attribute.FileTime;
 import java.time.Instant;
 import java.util.Objects;
-import p360.AbstractC8926;
+import p360.AbstractC8929;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5600 implements InterfaceC5588 {
 
@@ -38,20 +38,20 @@ public final class C5600 implements InterfaceC5588 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static FileTime m10912(ZipEightByteInteger zipEightByteInteger) {
+    public static FileTime m10913(ZipEightByteInteger zipEightByteInteger) {
         if (zipEightByteInteger == null || ZipEightByteInteger.ZERO.equals(zipEightByteInteger)) {
             return null;
         }
         long longValue = zipEightByteInteger.getLongValue();
-        MathContext mathContext = AbstractC8926.f25126;
-        BigDecimal[] bigDecimalArrDivideAndRemainder = BigDecimal.valueOf(longValue).add(AbstractC8926.f25124).divideAndRemainder(AbstractC8926.f25123, AbstractC8926.f25126);
-        return FileTime.from(Instant.ofEpochSecond(bigDecimalArrDivideAndRemainder[0].longValueExact(), bigDecimalArrDivideAndRemainder[1].multiply(AbstractC8926.f25122).longValueExact()));
+        MathContext mathContext = AbstractC8929.f25128;
+        BigDecimal[] bigDecimalArrDivideAndRemainder = BigDecimal.valueOf(longValue).add(AbstractC8929.f25126).divideAndRemainder(AbstractC8929.f25125, AbstractC8929.f25128);
+        return FileTime.from(Instant.ofEpochSecond(bigDecimalArrDivideAndRemainder[0].longValueExact(), bigDecimalArrDivideAndRemainder[1].multiply(AbstractC8929.f25124).longValueExact()));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static ZipEightByteInteger m10913(FileTime fileTime) {
-        MathContext mathContext = AbstractC8926.f25126;
-        return new ZipEightByteInteger(BigDecimal.valueOf(fileTime.toInstant().getEpochSecond()).multiply(AbstractC8926.f25123).add(BigDecimal.valueOf(r4.getNano() / 100)).subtract(AbstractC8926.f25124).longValueExact());
+    public static ZipEightByteInteger m10914(FileTime fileTime) {
+        MathContext mathContext = AbstractC8929.f25128;
+        return new ZipEightByteInteger(BigDecimal.valueOf(fileTime.toInstant().getEpochSecond()).multiply(AbstractC8929.f25125).add(BigDecimal.valueOf(r4.getNano() / 100)).subtract(AbstractC8929.f25126).longValueExact());
     }
 
     public final boolean equals(Object obj) {
@@ -138,6 +138,6 @@ public final class C5600 implements InterfaceC5588 {
     }
 
     public final String toString() {
-        return "0x000A Zip Extra Field: Modify:[" + m10912(this.f15434) + "]  Access:[" + m10912(this.f15432) + "]  Create:[" + m10912(this.f15433) + "] ";
+        return "0x000A Zip Extra Field: Modify:[" + m10913(this.f15434) + "]  Access:[" + m10913(this.f15432) + "]  Create:[" + m10913(this.f15433) + "] ";
     }
 }

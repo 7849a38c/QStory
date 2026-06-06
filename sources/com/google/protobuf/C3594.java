@@ -8,10 +8,10 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪世苏兰哲子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3594 extends AbstractC3532 {
     private final C3679 fields;
@@ -52,14 +52,14 @@ public final class C3594 extends AbstractC3532 {
         if (c3656.f11341 == this.type) {
             return;
         }
-        C5880.m11230("FieldDescriptor does not match message type.");
+        C5919.m11249("FieldDescriptor does not match message type.");
     }
 
     private void verifyOneofContainingType(C3593 c3593) {
         if (c3593.f11222 == this.type) {
             return;
         }
-        C5880.m11230("OneofDescriptor does not match message type.");
+        C5919.m11249("OneofDescriptor does not match message type.");
     }
 
     @Override // com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441
@@ -189,7 +189,7 @@ public final class C3594 extends AbstractC3532 {
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪世苏兰哲子$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class C3595 extends AbstractC3532.AbstractC3533 {
         private C3684 fields;
         private final C3656[] oneofCases;
@@ -233,14 +233,14 @@ public final class C3594 extends AbstractC3532 {
             if (c3656.f11341 == this.type) {
                 return;
             }
-            C5880.m11230("FieldDescriptor does not match message type.");
+            C5919.m11249("FieldDescriptor does not match message type.");
         }
 
         private void verifyOneofContainingType(C3593 c3593) {
             if (c3593.f11222 == this.type) {
                 return;
             }
-            C5880.m11230("OneofDescriptor does not match message type.");
+            C5919.m11249("OneofDescriptor does not match message type.");
         }
 
         private void verifySingularValueType(C3656 c3656, Object obj) {
@@ -254,7 +254,7 @@ public final class C3594 extends AbstractC3532 {
                 if (obj instanceof C3663) {
                     return;
                 }
-                C5880.m11230("DynamicMessage should use EnumValueDescriptor to set Enum Value.");
+                C5919.m11249("DynamicMessage should use EnumValueDescriptor to set Enum Value.");
             }
         }
 
@@ -381,11 +381,11 @@ public final class C3594 extends AbstractC3532 {
         public InterfaceC3453 getFieldBuilder(C3656 c3656) {
             verifyContainingType(c3656);
             if (c3656.m7872()) {
-                C5880.m11227("Nested builder not supported for map fields.");
+                C5919.m11247("Nested builder not supported for map fields.");
                 return null;
             }
             if (c3656.m7876() != Descriptors$FieldDescriptor$JavaType.MESSAGE) {
-                C5880.m11227("getFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getFieldBuilder() called on a non-Message type.");
                 return null;
             }
             Object objM7954 = this.fields.m7954(c3656);
@@ -414,11 +414,11 @@ public final class C3594 extends AbstractC3532 {
         public InterfaceC3453 getRepeatedFieldBuilder(C3656 c3656, int i) {
             verifyContainingType(c3656);
             if (c3656.m7872()) {
-                C5880.m11227("Map fields cannot be repeated");
+                C5919.m11247("Map fields cannot be repeated");
                 return null;
             }
             if (c3656.m7876() != Descriptors$FieldDescriptor$JavaType.MESSAGE) {
-                C5880.m11227("getRepeatedFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getRepeatedFieldBuilder() called on a non-Message type.");
                 return null;
             }
             InterfaceC3453 messageBuilder = toMessageBuilder(this.fields.m7953(c3656, i));
@@ -466,7 +466,7 @@ public final class C3594 extends AbstractC3532 {
             }
             C3594 c3594 = (C3594) interfaceC3452;
             if (c3594.type != this.type) {
-                C5880.m11230("mergeFrom(Message) can only merge messages of the same type.");
+                C5919.m11249("mergeFrom(Message) can only merge messages of the same type.");
                 return null;
             }
             this.fields.m7956(c3594.fields);
@@ -501,7 +501,7 @@ public final class C3594 extends AbstractC3532 {
             if (c3656.m7876() == Descriptors$FieldDescriptor$JavaType.MESSAGE) {
                 return new C3595(c3656.m7871());
             }
-            C5880.m11230("newBuilderForField is only valid for fields with message type.");
+            C5919.m11249("newBuilderForField is only valid for fields with message type.");
             return null;
         }
 

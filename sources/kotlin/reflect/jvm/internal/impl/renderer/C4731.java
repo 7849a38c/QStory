@@ -4,11 +4,11 @@ import kotlin.reflect.jvm.internal.impl.types.AbstractC4869;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.Variance;
 import org.slf4j.Marker;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.renderer.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4731 implements InterfaceC6554 {
+public final class C4731 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4743 f13810;
@@ -21,7 +21,7 @@ public final class C4731 implements InterfaceC6554 {
         this.f13810 = c4743;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f13811;
         C4743 c4743 = this.f13810;

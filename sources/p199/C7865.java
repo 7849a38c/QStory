@@ -1,306 +1,239 @@
 package p199;
 
+import android.view.View;
 import android.view.ViewGroup;
-import java.util.Arrays;
-import java.util.HashMap;
+import androidx.constraintlayout.core.widgets.ConstraintWidget$DimensionBehaviour;
+import androidx.constraintlayout.core.widgets.analyzer.C2149;
+import androidx.constraintlayout.widget.ConstraintLayout;
+import p203.AbstractC7886;
+import p203.C7877;
+import p203.C7878;
+import p203.C7880;
+import p203.C7883;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7865 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public HashMap f21639;
+    public int f21543;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C7854 f21640;
+    public int f21544;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C7862 f21641;
+    public int f21545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7863 f21642;
+    public int f21546;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7855 f21643;
+    public int f21547;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int f21644;
+    public final ConstraintLayout f21548;
 
-    public C7865() {
-        C7855 c7855 = new C7855();
-        c7855.f21519 = 0;
-        c7855.f21518 = 0;
-        c7855.f21517 = 1.0f;
-        c7855.f21516 = Float.NaN;
-        this.f21643 = c7855;
-        C7863 c7863 = new C7863();
-        c7863.f21623 = -1;
-        c7863.f21622 = 0;
-        c7863.f21621 = -1;
-        c7863.f21620 = Float.NaN;
-        c7863.f21619 = Float.NaN;
-        c7863.f21618 = Float.NaN;
-        c7863.f21625 = -1;
-        c7863.f21624 = null;
-        c7863.f21626 = -1;
-        this.f21642 = c7863;
-        C7862 c7862 = new C7862();
-        c7862.f21579 = false;
-        c7862.f21576 = -1;
-        c7862.f21575 = -1;
-        c7862.f21574 = -1.0f;
-        c7862.f21593 = true;
-        c7862.f21592 = -1;
-        c7862.f21596 = -1;
-        c7862.f21597 = -1;
-        c7862.f21594 = -1;
-        c7862.f21595 = -1;
-        c7862.f21587 = -1;
-        c7862.f21586 = -1;
-        c7862.f21590 = -1;
-        c7862.f21591 = -1;
-        c7862.f21588 = -1;
-        c7862.f21589 = -1;
-        c7862.f21581 = -1;
-        c7862.f21580 = -1;
-        c7862.f21584 = -1;
-        c7862.f21585 = -1;
-        c7862.f21582 = 0.5f;
-        c7862.f21583 = 0.5f;
-        c7862.f21567 = null;
-        c7862.f21566 = -1;
-        c7862.f21565 = 0;
-        c7862.f21564 = 0.0f;
-        c7862.f21563 = -1;
-        c7862.f21562 = -1;
-        c7862.f21573 = -1;
-        c7862.f21572 = 0;
-        c7862.f21571 = 0;
-        c7862.f21570 = 0;
-        c7862.f21569 = 0;
-        c7862.f21568 = 0;
-        c7862.f21559 = 0;
-        c7862.f21558 = 0;
-        c7862.f21561 = Integer.MIN_VALUE;
-        c7862.f21560 = Integer.MIN_VALUE;
-        c7862.f21556 = Integer.MIN_VALUE;
-        c7862.f21557 = Integer.MIN_VALUE;
-        c7862.f21553 = Integer.MIN_VALUE;
-        c7862.f21552 = Integer.MIN_VALUE;
-        c7862.f21555 = Integer.MIN_VALUE;
-        c7862.f21554 = -1.0f;
-        c7862.f21550 = -1.0f;
-        c7862.f21551 = 0;
-        c7862.f21612 = 0;
-        c7862.f21611 = 0;
-        c7862.f21615 = 0;
-        c7862.f21616 = 0;
-        c7862.f21613 = 0;
-        c7862.f21614 = 0;
-        c7862.f21603 = 0;
-        c7862.f21602 = 1.0f;
-        c7862.f21601 = 1.0f;
-        c7862.f21600 = -1;
-        c7862.f21599 = 0;
-        c7862.f21598 = -1;
-        c7862.f21605 = false;
-        c7862.f21608 = false;
-        c7862.f21607 = true;
-        c7862.f21604 = 0;
-        this.f21641 = c7862;
-        C7854 c7854 = new C7854();
-        c7854.f21508 = 0.0f;
-        c7854.f21507 = 0.0f;
-        c7854.f21506 = 0.0f;
-        c7854.f21505 = 1.0f;
-        c7854.f21504 = 1.0f;
-        c7854.f21503 = Float.NaN;
-        c7854.f21511 = Float.NaN;
-        c7854.f21510 = -1;
-        c7854.f21514 = 0.0f;
-        c7854.f21515 = 0.0f;
-        c7854.f21512 = 0.0f;
-        c7854.f21513 = false;
-        c7854.f21509 = 0.0f;
-        this.f21640 = c7854;
-        this.f21639 = new HashMap();
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final /* synthetic */ ConstraintLayout f21549;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public int f21550;
+
+    public C7865(ConstraintLayout constraintLayout, ConstraintLayout constraintLayout2) {
+        this.f21549 = constraintLayout;
+        this.f21548 = constraintLayout2;
     }
 
-    public final Object clone() {
-        C7865 c7865 = new C7865();
-        C7862 c7862 = c7865.f21641;
-        c7862.getClass();
-        C7862 c78622 = this.f21641;
-        c7862.f21579 = c78622.f21579;
-        c7862.f21578 = c78622.f21578;
-        c7862.f21577 = c78622.f21577;
-        c7862.f21576 = c78622.f21576;
-        c7862.f21575 = c78622.f21575;
-        c7862.f21574 = c78622.f21574;
-        c7862.f21593 = c78622.f21593;
-        c7862.f21592 = c78622.f21592;
-        c7862.f21596 = c78622.f21596;
-        c7862.f21597 = c78622.f21597;
-        c7862.f21594 = c78622.f21594;
-        c7862.f21595 = c78622.f21595;
-        c7862.f21587 = c78622.f21587;
-        c7862.f21586 = c78622.f21586;
-        c7862.f21590 = c78622.f21590;
-        c7862.f21591 = c78622.f21591;
-        c7862.f21588 = c78622.f21588;
-        c7862.f21589 = c78622.f21589;
-        c7862.f21581 = c78622.f21581;
-        c7862.f21580 = c78622.f21580;
-        c7862.f21584 = c78622.f21584;
-        c7862.f21585 = c78622.f21585;
-        c7862.f21582 = c78622.f21582;
-        c7862.f21583 = c78622.f21583;
-        c7862.f21567 = c78622.f21567;
-        c7862.f21566 = c78622.f21566;
-        c7862.f21565 = c78622.f21565;
-        c7862.f21564 = c78622.f21564;
-        c7862.f21563 = c78622.f21563;
-        c7862.f21562 = c78622.f21562;
-        c7862.f21573 = c78622.f21573;
-        c7862.f21572 = c78622.f21572;
-        c7862.f21571 = c78622.f21571;
-        c7862.f21570 = c78622.f21570;
-        c7862.f21569 = c78622.f21569;
-        c7862.f21568 = c78622.f21568;
-        c7862.f21559 = c78622.f21559;
-        c7862.f21558 = c78622.f21558;
-        c7862.f21561 = c78622.f21561;
-        c7862.f21560 = c78622.f21560;
-        c7862.f21556 = c78622.f21556;
-        c7862.f21557 = c78622.f21557;
-        c7862.f21553 = c78622.f21553;
-        c7862.f21552 = c78622.f21552;
-        c7862.f21555 = c78622.f21555;
-        c7862.f21554 = c78622.f21554;
-        c7862.f21550 = c78622.f21550;
-        c7862.f21551 = c78622.f21551;
-        c7862.f21612 = c78622.f21612;
-        c7862.f21611 = c78622.f21611;
-        c7862.f21615 = c78622.f21615;
-        c7862.f21616 = c78622.f21616;
-        c7862.f21613 = c78622.f21613;
-        c7862.f21614 = c78622.f21614;
-        c7862.f21603 = c78622.f21603;
-        c7862.f21602 = c78622.f21602;
-        c7862.f21601 = c78622.f21601;
-        c7862.f21600 = c78622.f21600;
-        c7862.f21599 = c78622.f21599;
-        c7862.f21598 = c78622.f21598;
-        c7862.f21606 = c78622.f21606;
-        int[] iArr = c78622.f21609;
-        if (iArr == null || c78622.f21610 != null) {
-            c7862.f21609 = null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static boolean m13195(int i, int i2, int i3) {
+        if (i == i2) {
+            return true;
+        }
+        int mode = View.MeasureSpec.getMode(i);
+        int mode2 = View.MeasureSpec.getMode(i2);
+        int size = View.MeasureSpec.getSize(i2);
+        if (mode2 == 1073741824) {
+            return (mode == Integer.MIN_VALUE || mode == 0) && i3 == size;
+        }
+        return false;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m13196(C7878 c7878, C2149 c2149) {
+        int iMakeMeasureSpec;
+        int iMakeMeasureSpec2;
+        int baseline;
+        int iMax;
+        int iMax2;
+        boolean z;
+        int i;
+        int childMeasureSpec;
+        if (c7878 == null) {
+            return;
+        }
+        C7880 c7880 = c7878.f21703;
+        C7880 c78802 = c7878.f21713;
+        if (c7878.f21742 == 8) {
+            c2149.f6343 = 0;
+            c2149.f6342 = 0;
+            c2149.f6349 = 0;
+            return;
+        }
+        if (c7878.f21694 == null) {
+            return;
+        }
+        C7857 c7857 = ConstraintLayout.f6380;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour = c2149.f6347;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour2 = c2149.f6346;
+        int i2 = c2149.f6345;
+        int i3 = c2149.f6344;
+        int i4 = this.f21547 + this.f21546;
+        int i5 = this.f21545;
+        View view = c7878.f21743;
+        int[] iArr = AbstractC7852.f21484;
+        int i6 = iArr[constraintWidget$DimensionBehaviour.ordinal()];
+        if (i6 != 1) {
+            if (i6 == 2) {
+                childMeasureSpec = ViewGroup.getChildMeasureSpec(this.f21543, i5, -2);
+            } else if (i6 == 3) {
+                int i7 = this.f21543;
+                int i8 = c78802 != null ? c78802.f21770 : 0;
+                if (c7880 != null) {
+                    i8 += c7880.f21770;
+                }
+                childMeasureSpec = ViewGroup.getChildMeasureSpec(i7, i5 + i8, -1);
+            } else if (i6 != 4) {
+                iMakeMeasureSpec = 0;
+            } else {
+                iMakeMeasureSpec = ViewGroup.getChildMeasureSpec(this.f21543, i5, -2);
+                boolean z2 = c7878.f21733 == 1;
+                int i9 = c2149.f6351;
+                if (i9 == 1 || i9 == 2) {
+                    boolean z3 = view.getMeasuredHeight() == c7878.m13251();
+                    if (c2149.f6351 == 2 || !z2 || ((z2 && z3) || c7878.mo13228())) {
+                        childMeasureSpec = View.MeasureSpec.makeMeasureSpec(c7878.m13247(), 1073741824);
+                    }
+                }
+            }
+            iMakeMeasureSpec = childMeasureSpec;
         } else {
-            c7862.f21609 = Arrays.copyOf(iArr, iArr.length);
+            iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(i2, 1073741824);
         }
-        c7862.f21610 = c78622.f21610;
-        c7862.f21605 = c78622.f21605;
-        c7862.f21608 = c78622.f21608;
-        c7862.f21607 = c78622.f21607;
-        c7862.f21604 = c78622.f21604;
-        C7863 c7863 = c7865.f21642;
-        c7863.getClass();
-        C7863 c78632 = this.f21642;
-        c78632.getClass();
-        c7863.f21623 = c78632.f21623;
-        c7863.f21621 = c78632.f21621;
-        c7863.f21619 = c78632.f21619;
-        c7863.f21620 = c78632.f21620;
-        C7855 c7855 = this.f21643;
-        int i = c7855.f21519;
-        C7855 c78552 = c7865.f21643;
-        c78552.f21519 = i;
-        c78552.f21517 = c7855.f21517;
-        c78552.f21516 = c7855.f21516;
-        c78552.f21518 = c7855.f21518;
-        C7854 c7854 = c7865.f21640;
-        c7854.getClass();
-        C7854 c78542 = this.f21640;
-        c78542.getClass();
-        c7854.f21508 = c78542.f21508;
-        c7854.f21507 = c78542.f21507;
-        c7854.f21506 = c78542.f21506;
-        c7854.f21505 = c78542.f21505;
-        c7854.f21504 = c78542.f21504;
-        c7854.f21503 = c78542.f21503;
-        c7854.f21511 = c78542.f21511;
-        c7854.f21510 = c78542.f21510;
-        c7854.f21514 = c78542.f21514;
-        c7854.f21515 = c78542.f21515;
-        c7854.f21512 = c78542.f21512;
-        c7854.f21513 = c78542.f21513;
-        c7854.f21509 = c78542.f21509;
-        c7865.f21644 = this.f21644;
-        return c7865;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13190(C7846 c7846) {
-        C7862 c7862 = this.f21641;
-        c7846.f21438 = c7862.f21592;
-        c7846.f21437 = c7862.f21596;
-        c7846.f21456 = c7862.f21597;
-        c7846.f21455 = c7862.f21594;
-        c7846.f21459 = c7862.f21595;
-        c7846.f21460 = c7862.f21587;
-        c7846.f21457 = c7862.f21586;
-        c7846.f21458 = c7862.f21590;
-        c7846.f21450 = c7862.f21591;
-        c7846.f21449 = c7862.f21588;
-        c7846.f21453 = c7862.f21589;
-        c7846.f21444 = c7862.f21581;
-        c7846.f21443 = c7862.f21580;
-        c7846.f21447 = c7862.f21584;
-        c7846.f21448 = c7862.f21585;
-        ((ViewGroup.MarginLayoutParams) c7846).leftMargin = c7862.f21572;
-        ((ViewGroup.MarginLayoutParams) c7846).rightMargin = c7862.f21571;
-        ((ViewGroup.MarginLayoutParams) c7846).topMargin = c7862.f21570;
-        ((ViewGroup.MarginLayoutParams) c7846).bottomMargin = c7862.f21569;
-        c7846.f21428 = c7862.f21552;
-        c7846.f21427 = c7862.f21553;
-        c7846.f21446 = c7862.f21560;
-        c7846.f21429 = c7862.f21557;
-        c7846.f21436 = c7862.f21582;
-        c7846.f21435 = c7862.f21583;
-        c7846.f21454 = c7862.f21566;
-        c7846.f21451 = c7862.f21565;
-        c7846.f21452 = c7862.f21564;
-        c7846.f21434 = c7862.f21567;
-        c7846.f21417 = c7862.f21563;
-        c7846.f21413 = c7862.f21562;
-        c7846.f21432 = c7862.f21554;
-        c7846.f21433 = c7862.f21550;
-        c7846.f21422 = c7862.f21612;
-        c7846.f21431 = c7862.f21551;
-        c7846.f21476 = c7862.f21605;
-        c7846.f21475 = c7862.f21608;
-        c7846.f21421 = c7862.f21611;
-        c7846.f21424 = c7862.f21615;
-        c7846.f21420 = c7862.f21616;
-        c7846.f21416 = c7862.f21613;
-        c7846.f21423 = c7862.f21614;
-        c7846.f21419 = c7862.f21603;
-        c7846.f21415 = c7862.f21602;
-        c7846.f21418 = c7862.f21601;
-        c7846.f21414 = c7862.f21573;
-        c7846.f21440 = c7862.f21574;
-        c7846.f21442 = c7862.f21576;
-        c7846.f21441 = c7862.f21575;
-        ((ViewGroup.MarginLayoutParams) c7846).width = c7862.f21578;
-        ((ViewGroup.MarginLayoutParams) c7846).height = c7862.f21577;
-        String str = c7862.f21606;
-        if (str != null) {
-            c7846.f21479 = str;
+        int i10 = iArr[constraintWidget$DimensionBehaviour2.ordinal()];
+        if (i10 == 1) {
+            iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(i3, 1073741824);
+        } else if (i10 == 2) {
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.f21550, i4, -2);
+        } else if (i10 == 3) {
+            int i11 = this.f21550;
+            int i12 = c78802 != null ? c7878.f21712.f21770 : 0;
+            if (c7880 != null) {
+                i12 += c7878.f21702.f21770;
+            }
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(i11, i4 + i12, -1);
+        } else if (i10 != 4) {
+            iMakeMeasureSpec2 = 0;
+        } else {
+            iMakeMeasureSpec2 = ViewGroup.getChildMeasureSpec(this.f21550, i4, -2);
+            boolean z4 = c7878.f21725 == 1;
+            int i13 = c2149.f6351;
+            if (i13 == 1 || i13 == 2) {
+                boolean z5 = view.getMeasuredWidth() == c7878.m13247();
+                if (c2149.f6351 == 2 || !z4 || ((z4 && z5) || c7878.mo13227())) {
+                    iMakeMeasureSpec2 = View.MeasureSpec.makeMeasureSpec(c7878.m13251(), 1073741824);
+                }
+            }
         }
-        c7846.f21480 = c7862.f21604;
-        c7846.setMarginStart(c7862.f21559);
-        c7846.setMarginEnd(c7862.f21568);
-        c7846.m13161();
+        C7877 c7877 = (C7877) c7878.f21694;
+        ConstraintLayout constraintLayout = this.f21549;
+        if (c7877 != null && AbstractC7886.m13280(constraintLayout.f6390, 256) && view.getMeasuredWidth() == c7878.m13247() && view.getMeasuredWidth() < c7877.m13247() && view.getMeasuredHeight() == c7878.m13251() && view.getMeasuredHeight() < c7877.m13251() && view.getBaseline() == c7878.f21759 && !c7878.m13229() && m13195(c7878.f21715, iMakeMeasureSpec, c7878.m13247()) && m13195(c7878.f21714, iMakeMeasureSpec2, c7878.m13251())) {
+            c2149.f6343 = c7878.m13247();
+            c2149.f6342 = c7878.m13251();
+            c2149.f6349 = c7878.f21759;
+            return;
+        }
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour3 = ConstraintWidget$DimensionBehaviour.MATCH_CONSTRAINT;
+        boolean z6 = constraintWidget$DimensionBehaviour == constraintWidget$DimensionBehaviour3;
+        boolean z7 = constraintWidget$DimensionBehaviour2 == constraintWidget$DimensionBehaviour3;
+        ConstraintWidget$DimensionBehaviour constraintWidget$DimensionBehaviour4 = ConstraintWidget$DimensionBehaviour.MATCH_PARENT;
+        boolean z8 = constraintWidget$DimensionBehaviour2 == constraintWidget$DimensionBehaviour4 || constraintWidget$DimensionBehaviour2 == ConstraintWidget$DimensionBehaviour.FIXED;
+        boolean z9 = constraintWidget$DimensionBehaviour == constraintWidget$DimensionBehaviour4 || constraintWidget$DimensionBehaviour == ConstraintWidget$DimensionBehaviour.FIXED;
+        boolean z10 = z6 && c7878.f21756 > 0.0f;
+        boolean z11 = z7 && c7878.f21756 > 0.0f;
+        if (view == null) {
+            return;
+        }
+        C7850 c7850 = (C7850) view.getLayoutParams();
+        int i14 = c2149.f6351;
+        if (i14 != 1 && i14 != 2 && z6 && c7878.f21733 == 0 && z7 && c7878.f21725 == 0) {
+            i = -1;
+            z = false;
+            baseline = 0;
+            iMax = 0;
+            iMax2 = 0;
+        } else {
+            if ((view instanceof AbstractC7856) && (c7878 instanceof C7883)) {
+                ((AbstractC7856) view).mo3912((C7883) c7878, iMakeMeasureSpec, iMakeMeasureSpec2);
+            } else {
+                view.measure(iMakeMeasureSpec, iMakeMeasureSpec2);
+            }
+            c7878.f21715 = iMakeMeasureSpec;
+            c7878.f21714 = iMakeMeasureSpec2;
+            c7878.f21737 = false;
+            int measuredWidth = view.getMeasuredWidth();
+            int measuredHeight = view.getMeasuredHeight();
+            baseline = view.getBaseline();
+            int i15 = c7878.f21728;
+            iMax = i15 > 0 ? Math.max(i15, measuredWidth) : measuredWidth;
+            int i16 = c7878.f21729;
+            if (i16 > 0) {
+                iMax = Math.min(i16, iMax);
+            }
+            int i17 = c7878.f21727;
+            iMax2 = i17 > 0 ? Math.max(i17, measuredHeight) : measuredHeight;
+            int i18 = iMakeMeasureSpec2;
+            int i19 = c7878.f21711;
+            if (i19 > 0) {
+                iMax2 = Math.min(i19, iMax2);
+            }
+            if (!AbstractC7886.m13280(constraintLayout.f6390, 1)) {
+                if (z10 && z8) {
+                    iMax = (int) ((iMax2 * c7878.f21756) + 0.5f);
+                } else if (z11 && z9) {
+                    iMax2 = (int) ((iMax / c7878.f21756) + 0.5f);
+                }
+            }
+            if (measuredWidth == iMax && measuredHeight == iMax2) {
+                i = -1;
+                z = false;
+            } else {
+                if (measuredWidth != iMax) {
+                    iMakeMeasureSpec = View.MeasureSpec.makeMeasureSpec(iMax, 1073741824);
+                }
+                int iMakeMeasureSpec3 = measuredHeight != iMax2 ? View.MeasureSpec.makeMeasureSpec(iMax2, 1073741824) : i18;
+                view.measure(iMakeMeasureSpec, iMakeMeasureSpec3);
+                c7878.f21715 = iMakeMeasureSpec;
+                c7878.f21714 = iMakeMeasureSpec3;
+                z = false;
+                c7878.f21737 = false;
+                iMax = view.getMeasuredWidth();
+                iMax2 = view.getMeasuredHeight();
+                baseline = view.getBaseline();
+                i = -1;
+            }
+        }
+        boolean z12 = baseline != i ? true : z;
+        c2149.f6350 = (iMax == c2149.f6345 && iMax2 == c2149.f6344) ? z : true;
+        if (c7850.f21468) {
+            z12 = true;
+        }
+        if (z12 && baseline != -1 && c7878.f21759 != baseline) {
+            c2149.f6350 = true;
+        }
+        c2149.f6343 = iMax;
+        c2149.f6342 = iMax2;
+        c2149.f6348 = z12;
+        c2149.f6349 = baseline;
     }
 }

@@ -18,10 +18,10 @@ import org.apache.commons.io.IOCase;
 import org.apache.commons.io.comparator.C5626;
 import org.apache.commons.io.comparator.NameFileComparator;
 import org.apache.commons.io.filefilter.TrueFileFilter;
-import p362.C8936;
-import p377.AbstractC8978;
+import p362.C8939;
+import p377.AbstractC8981;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FileAlterationObserver implements Serializable {
     private static final long serialVersionUID = 1185122225658782848L;
@@ -32,12 +32,12 @@ public class FileAlterationObserver implements Serializable {
 
     private FileAlterationObserver(C5628 c5628) {
         c5628.getClass();
-        C8936 c8936 = c5628.f25142;
-        if (c8936 == null) {
+        C8939 c8939 = c5628.f25144;
+        if (c8939 == null) {
             throw new IllegalStateException("origin == null");
         }
-        String simpleName = C8936.class.getSimpleName();
-        InputStream inputStream = c8936.f25143;
+        String simpleName = C8939.class.getSimpleName();
+        InputStream inputStream = c8939.f25145;
         throw new UnsupportedOperationException(String.format("%s#getFile() for %s origin %s", simpleName, inputStream.getClass().getSimpleName(), inputStream));
     }
 
@@ -56,7 +56,7 @@ public class FileAlterationObserver implements Serializable {
                 i++;
             }
             if (i >= fileArr.length || this.comparator.compare(fileEntry2.getFile(), fileArr[i]) != 0) {
-                checkAndFire(fileEntry2, fileEntry2.getChildren(), AbstractC8978.f25227);
+                checkAndFire(fileEntry2, fileEntry2.getChildren(), AbstractC8981.f25229);
                 fireOnDelete(fileEntry2);
             } else {
                 fireOnChange(fileEntry2, fileArr[i]);
@@ -101,20 +101,20 @@ public class FileAlterationObserver implements Serializable {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$checkAndNotify$0(InterfaceC5632 interfaceC5632) {
-        interfaceC5632.m10961();
+        interfaceC5632.m10962();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$checkAndNotify$1(InterfaceC5632 interfaceC5632) {
-        interfaceC5632.m10962();
+        interfaceC5632.m10963();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$fireOnChange$2(FileEntry fileEntry, File file, InterfaceC5632 interfaceC5632) {
         if (fileEntry.isDirectory()) {
-            interfaceC5632.m10960();
+            interfaceC5632.m10961();
         } else {
-            interfaceC5632.m10963();
+            interfaceC5632.m10964();
         }
     }
 
@@ -122,10 +122,10 @@ public class FileAlterationObserver implements Serializable {
     public static /* synthetic */ void lambda$fireOnCreate$3(FileEntry fileEntry, InterfaceC5632 interfaceC5632) {
         if (fileEntry.isDirectory()) {
             fileEntry.getFile();
-            interfaceC5632.m10964();
+            interfaceC5632.m10965();
         } else {
             fileEntry.getFile();
-            interfaceC5632.m10965();
+            interfaceC5632.m10966();
         }
     }
 
@@ -133,10 +133,10 @@ public class FileAlterationObserver implements Serializable {
     public static /* synthetic */ void lambda$fireOnDelete$4(FileEntry fileEntry, InterfaceC5632 interfaceC5632) {
         if (fileEntry.isDirectory()) {
             fileEntry.getFile();
-            interfaceC5632.m10959();
+            interfaceC5632.m10960();
         } else {
             fileEntry.getFile();
-            interfaceC5632.m10958();
+            interfaceC5632.m10959();
         }
     }
 
@@ -150,12 +150,12 @@ public class FileAlterationObserver implements Serializable {
     }
 
     private File[] listFiles(File file) {
-        return file.isDirectory() ? sort(file.listFiles(this.fileFilter)) : AbstractC8978.f25227;
+        return file.isDirectory() ? sort(file.listFiles(this.fileFilter)) : AbstractC8981.f25229;
     }
 
     private File[] sort(File[] fileArr) {
         if (fileArr == null) {
-            return AbstractC8978.f25227;
+            return AbstractC8981.f25229;
         }
         if (fileArr.length > 1) {
             Arrays.sort(fileArr, this.comparator);
@@ -183,7 +183,7 @@ public class FileAlterationObserver implements Serializable {
             checkAndFire(fileEntry, fileEntry.getChildren(), listFiles(file));
         } else if (fileEntry.isExists()) {
             FileEntry fileEntry2 = this.rootEntry;
-            checkAndFire(fileEntry2, fileEntry2.getChildren(), AbstractC8978.f25227);
+            checkAndFire(fileEntry2, fileEntry2.getChildren(), AbstractC8981.f25229);
         }
         this.listeners.forEach(new C5630(this, 2));
     }

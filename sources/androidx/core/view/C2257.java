@@ -10,10 +10,10 @@ import androidx.lifecycle.compose.C2363;
 import java.io.Serializable;
 import java.util.concurrent.CopyOnWriteArrayList;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2257 implements InterfaceC2380 {
 
@@ -66,10 +66,10 @@ public final /* synthetic */ class C2257 implements InterfaceC2380 {
             default:
                 C2363 c2363 = (C2363) obj2;
                 Ref$ObjectRef ref$ObjectRef = (Ref$ObjectRef) serializable;
-                InterfaceC6554 interfaceC6554 = (InterfaceC6554) obj;
+                InterfaceC6557 interfaceC6557 = (InterfaceC6557) obj;
                 int i2 = AbstractC2364.f6994[lifecycle$Event.ordinal()];
                 if (i2 == 1) {
-                    ref$ObjectRef.element = interfaceC6554.invoke(c2363);
+                    ref$ObjectRef.element = interfaceC6557.invoke(c2363);
                     break;
                 } else if (i2 == 2) {
                     C0000 c0000 = (C0000) ref$ObjectRef.element;

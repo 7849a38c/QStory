@@ -1,13 +1,13 @@
 package androidx.compose.ui.platform;
 
 import android.os.Bundle;
-import p007.AbstractC6133;
-import p155.C7602;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p155.C7606;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1883 extends C5851 {
 
@@ -22,13 +22,13 @@ public final class C1883 extends C5851 {
 
     @Override // top.suzhelan.qstory.hook.item.chat.C5851
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final C7602 mo3495(int i) {
+    public final C7606 mo3495(int i) {
         ViewOnAttachStateChangeListenerC1885 viewOnAttachStateChangeListenerC1885 = this.f5410;
         if (i != 1) {
             if (i == 2) {
                 return mo3496(viewOnAttachStateChangeListenerC1885.f5522);
             }
-            C5880.m11230(AbstractC6133.m11556(i, "Unknown focus type: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Unknown focus type: "));
             return null;
         }
         int i2 = viewOnAttachStateChangeListenerC1885.f5521;
@@ -133,7 +133,7 @@ public final class C1883 extends C5851 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final p155.C7602 mo3496(int r48) {
+    public final p155.C7606 mo3496(int r48) {
         /*
             Method dump skipped, instruction units count: 3253
             To view this dump add '--comments-level debug' option
@@ -177,7 +177,7 @@ public final class C1883 extends C5851 {
 
     @Override // top.suzhelan.qstory.hook.item.chat.C5851
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final void mo3498(int i, C7602 c7602, String str, Bundle bundle) {
-        this.f5410.m3579(i, c7602, str, bundle);
+    public final void mo3498(int i, C7606 c7606, String str, Bundle bundle) {
+        this.f5410.m3579(i, c7606, str, bundle);
     }
 }

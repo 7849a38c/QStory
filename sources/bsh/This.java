@@ -12,9 +12,9 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.stream.Stream;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class This implements Serializable, Runnable {
     transient Interpreter declaringInterpreter;
@@ -26,7 +26,7 @@ public final class This implements Serializable, Runnable {
     private static final ThreadLocal<Interpreter> CONTEXT_INTERPRETER = new ThreadLocal<>();
     static final ThreadLocal<Map<String, Object[]>> CONTEXT_ARGS = ThreadLocal.withInitial(new C2631(1));
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class Handler implements InvocationHandler, Serializable {
         public Handler() {
         }
@@ -122,7 +122,7 @@ public final class This implements Serializable, Runnable {
             Class[] clsArrM5351 = AbstractC2661.m5351(constructorArgs);
             Object[] objArrUnwrap = Primitive.unwrap(constructorArgs);
             if (altConstructor.equals("super")) {
-                int iM5395 = AbstractC2666.m5395(clsArrM5351, ((C2655) C2659.f7958.m13851(cls)).m5316(cls.getName()));
+                int iM5395 = AbstractC2666.m5395(clsArrM5351, ((C2655) C2659.f7958.m13853(cls)).m5316(cls.getName()));
                 if (iM5395 != -1) {
                     return new ConstructorArgs(iM5395, objArrUnwrap);
                 }
@@ -134,7 +134,7 @@ public final class This implements Serializable, Runnable {
                 C2632.m5297("can't find this constructor for args!");
                 return null;
             }
-            int size = ((C2655) C2659.f7958.m13851(cls)).m5316(cls.getName()).size();
+            int size = ((C2655) C2659.f7958.m13853(cls)).m5316(cls.getName()).size();
             int i3 = iM5396 + size;
             if (i3 != size + i) {
                 return new ConstructorArgs(i3, objArrUnwrap);
@@ -253,7 +253,7 @@ public final class This implements Serializable, Runnable {
                 variable.validateFinalIsSet(true);
             }
         } catch (Exception e) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("Exception in static init block <clinit> for class ", simpleName, ". With message: ");
+            StringBuilder sbM11550 = AbstractC6136.m11550("Exception in static init block <clinit> for class ", simpleName, ". With message: ");
             sbM11550.append(e.getMessage());
             throw new UtilEvalError(sbM11550.toString(), e);
         }
@@ -440,7 +440,7 @@ public final class This implements Serializable, Runnable {
 
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
     /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Keys {
         public static final Keys BSHSTATIC = new AnonymousClass1();
         public static final Keys BSHTHIS = new AnonymousClass2();
@@ -471,7 +471,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$1, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass1 extends Keys {
             public /* synthetic */ AnonymousClass1() {
                 this("BSHSTATIC", 0);
@@ -488,7 +488,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$2, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass2 extends Keys {
             public /* synthetic */ AnonymousClass2() {
                 this("BSHTHIS", 1);
@@ -505,7 +505,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$3, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass3 extends Keys {
             public /* synthetic */ AnonymousClass3() {
                 this("BSHSUPER", 2);
@@ -522,7 +522,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$4, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass4 extends Keys {
             public /* synthetic */ AnonymousClass4() {
                 this("BSHINIT", 3);
@@ -539,7 +539,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$5, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass5 extends Keys {
             public /* synthetic */ AnonymousClass5() {
                 this("BSHCONSTRUCTORS", 4);
@@ -556,7 +556,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$6, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass6 extends Keys {
             public /* synthetic */ AnonymousClass6() {
                 this("BSHCLASSMODIFIERS", 5);
@@ -573,7 +573,7 @@ public final class This implements Serializable, Runnable {
         }
 
         /* JADX INFO: renamed from: bsh.This$Keys$7, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum AnonymousClass7 extends Keys {
             public /* synthetic */ AnonymousClass7() {
                 this("BSHEXTENSIONMETHODRECEIVER", 6);
@@ -590,7 +590,7 @@ public final class This implements Serializable, Runnable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ConstructorArgs {
         public static final ConstructorArgs DEFAULT = new ConstructorArgs();
         int arg;

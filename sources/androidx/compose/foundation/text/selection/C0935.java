@@ -10,15 +10,15 @@ import androidx.compose.ui.text.C2035;
 import kotlin.C5175;
 import kotlin.jvm.internal.Ref$BooleanRef;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6554;
-import p121.C7381;
-import p121.C7383;
-import p179.C7748;
+import p052.InterfaceC6557;
+import p121.C7384;
+import p121.C7386;
+import p179.C7752;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0935 implements InterfaceC6554 {
+public final /* synthetic */ class C0935 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final /* synthetic */ Object f2645;
@@ -39,7 +39,7 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
         this.f2645 = obj3;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f2648;
         C5175 c5175 = C5175.f14739;
@@ -51,11 +51,11 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 C0882 c0882 = (C0882) obj4;
                 InterfaceC5400 interfaceC5400 = (InterfaceC5400) obj3;
                 Context context = (Context) obj2;
-                C7748 c7748 = (C7748) obj;
-                C0244 c0244 = c7748.f21043;
-                C0244 c02442 = c7748.f21043;
-                C7381 c7381 = C7381.f20028;
-                c0244.m774(c7381);
+                C7752 c7752 = (C7752) obj;
+                C0244 c0244 = c7752.f21045;
+                C0244 c02442 = c7752.f21045;
+                C7384 c7384 = C7384.f20029;
+                c0244.m774(c7384);
                 TextContextMenuItems textContextMenuItems = TextContextMenuItems.Cut;
                 boolean zM1747 = c0882.m1747();
                 Object obj5 = null;
@@ -65,7 +65,7 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 int i3 = 2;
                 C0936 c0936 = new C0936(c0937, i3, obj5);
                 if (zM1747) {
-                    c02442.m774(new C7383(textContextMenuItems.getKey(), resources.getString(textContextMenuItems.getStringId()), textContextMenuItems.getDrawableId(), c0936));
+                    c02442.m774(new C7386(textContextMenuItems.getKey(), resources.getString(textContextMenuItems.getStringId()), textContextMenuItems.getDrawableId(), c0936));
                 }
                 TextContextMenuItems textContextMenuItems2 = TextContextMenuItems.Copy;
                 boolean z = (C2035.m3742(c0882.m1749().f5945) || c0882.f2503 == null) ? false : true;
@@ -73,7 +73,7 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 Resources resources2 = context.getResources();
                 C0936 c09362 = new C0936(c09372, i3, obj5);
                 if (z) {
-                    c02442.m774(new C7383(textContextMenuItems2.getKey(), resources2.getString(textContextMenuItems2.getStringId()), textContextMenuItems2.getDrawableId(), c09362));
+                    c02442.m774(new C7386(textContextMenuItems2.getKey(), resources2.getString(textContextMenuItems2.getStringId()), textContextMenuItems2.getDrawableId(), c09362));
                 }
                 TextContextMenuItems textContextMenuItems3 = TextContextMenuItems.Paste;
                 boolean zM1746 = c0882.m1746();
@@ -81,7 +81,7 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 Resources resources3 = context.getResources();
                 C0936 c09363 = new C0936(c09373, i3, obj5);
                 if (zM1746) {
-                    c02442.m774(new C7383(textContextMenuItems3.getKey(), resources3.getString(textContextMenuItems3.getStringId()), textContextMenuItems3.getDrawableId(), c09363));
+                    c02442.m774(new C7386(textContextMenuItems3.getKey(), resources3.getString(textContextMenuItems3.getStringId()), textContextMenuItems3.getDrawableId(), c09363));
                 }
                 TextContextMenuItems textContextMenuItems4 = TextContextMenuItems.SelectAll;
                 boolean zM1762 = c0882.m1762();
@@ -90,7 +90,7 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 Resources resources4 = context.getResources();
                 C0936 c09364 = new C0936(c08852, i3, c0885);
                 if (zM1762) {
-                    c02442.m774(new C7383(textContextMenuItems4.getKey(), resources4.getString(textContextMenuItems4.getStringId()), textContextMenuItems4.getDrawableId(), c09364));
+                    c02442.m774(new C7386(textContextMenuItems4.getKey(), resources4.getString(textContextMenuItems4.getStringId()), textContextMenuItems4.getDrawableId(), c09364));
                 }
                 TextContextMenuItems textContextMenuItems5 = TextContextMenuItems.Autofill;
                 boolean zM1748 = c0882.m1748();
@@ -98,9 +98,9 @@ public final /* synthetic */ class C0935 implements InterfaceC6554 {
                 Resources resources5 = context.getResources();
                 C0936 c09365 = new C0936(c08853, i3, obj5);
                 if (zM1748) {
-                    c02442.m774(new C7383(textContextMenuItems5.getKey(), resources5.getString(textContextMenuItems5.getStringId()), textContextMenuItems5.getDrawableId(), c09365));
+                    c02442.m774(new C7386(textContextMenuItems5.getKey(), resources5.getString(textContextMenuItems5.getStringId()), textContextMenuItems5.getDrawableId(), c09365));
                 }
-                c02442.m774(c7381);
+                c02442.m774(c7384);
                 break;
             default:
                 Ref$BooleanRef ref$BooleanRef = (Ref$BooleanRef) obj2;

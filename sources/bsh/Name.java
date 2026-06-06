@@ -7,11 +7,11 @@ import java.lang.reflect.Array;
 import java.util.Iterator;
 import java.util.WeakHashMap;
 import java.util.regex.Pattern;
-import p281.C8368;
-import p281.C8369;
-import p383.AbstractC9029;
+import p281.C8371;
+import p281.C8372;
+import p383.AbstractC9032;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class Name implements Serializable {
     private static String FINISHED;
@@ -115,7 +115,7 @@ class Name implements Serializable {
                 throw new UtilEvalError(AbstractC0053.m146(new StringBuilder(), name.value, " does not resolve to a class name."));
             }
             String strPrefix3 = prefix(name.evalName, 1);
-            Interpreter.mainSecurityGuard.m13856();
+            Interpreter.mainSecurityGuard.m13858();
             if (strPrefix3.equals("length") && name.evalBaseObject.getClass().isArray()) {
                 return name.completeRound(strPrefix3, suffix(name.evalName), new Primitive(Array.getLength(name.evalBaseObject)));
             }
@@ -134,9 +134,9 @@ class Name implements Serializable {
                     return name.completeRound(strPrefix4, suffix(name.evalName), parent.classInstance);
                 }
             }
-            throw new UtilEvalError(AbstractC9029.m14588(cls2, "Can't find enclosing 'this' instance of class: "));
+            throw new UtilEvalError(AbstractC9032.m14590(cls2, "Can't find enclosing 'this' instance of class: "));
         }
-        Interpreter.mainSecurityGuard.m13855(cls2, strPrefix4);
+        Interpreter.mainSecurityGuard.m13857(cls2, strPrefix4);
         try {
             Interpreter.debug("Name call to getStaticFieldValue, class: ", cls2, ", field:", strPrefix4);
             objM5408 = AbstractC2666.m5413(strPrefix4, cls2, null, true);
@@ -195,13 +195,13 @@ class Name implements Serializable {
         String str = this.value;
         Class<?>[] clsArrM5351 = AbstractC2661.m5351(objArr);
         try {
-            C8368 c8368 = Interpreter.mainSecurityGuard;
-            c8368.getClass();
+            C8371 c8371 = Interpreter.mainSecurityGuard;
+            c8371.getClass();
             Primitive.unwrap(objArr);
-            Iterator it = c8368.f23116.iterator();
+            Iterator it = c8371.f23118.iterator();
             while (it.hasNext()) {
                 try {
-                    ((C8369) it.next()).getClass();
+                    ((C8372) it.next()).getClass();
                 } catch (UtilEvalError e) {
                     utilEvalError = e;
                     callStack2 = callStack;
@@ -309,7 +309,7 @@ class Name implements Serializable {
         NameSpace pVar = callStack.top();
         Class<?> cls = this.classOfStaticMethod;
         if (cls != null) {
-            Interpreter.mainSecurityGuard.m13853(cls, strSuffix, objArr);
+            Interpreter.mainSecurityGuard.m13855(cls, strSuffix, objArr);
             return AbstractC2666.m5388(classManager, this.classOfStaticMethod, strSuffix, objArr, interfaceC2618);
         }
         if (!isCompound(this.value)) {
@@ -323,7 +323,7 @@ class Name implements Serializable {
             if (classNameSpace != null) {
                 Object classInstance = classNameSpace.getClassInstance();
                 Class<?> cls2 = classNameSpace.classStatic;
-                Interpreter.mainSecurityGuard.m13854(classInstance, strSuffix, objArr);
+                Interpreter.mainSecurityGuard.m13856(classInstance, strSuffix, objArr);
                 if (C2652.f7942 == null) {
                     C2652.f7942 = new C2652();
                 }
@@ -342,7 +342,7 @@ class Name implements Serializable {
             Interpreter.debug("invokeMethod: trying static - ", nameResolver);
             Class<?> cls3 = ((C2645) object).f7917;
             this.classOfStaticMethod = cls3;
-            Interpreter.mainSecurityGuard.m13853(cls3, strSuffix, objArr);
+            Interpreter.mainSecurityGuard.m13855(cls3, strSuffix, objArr);
             return AbstractC2666.m5388(classManager, cls3, strSuffix, objArr, interfaceC2618);
         }
         if ((object instanceof Primitive) && object == Primitive.NULL) {
@@ -351,7 +351,7 @@ class Name implements Serializable {
         if (object.getClass().isEnum() && (nameSpaceM5399 = AbstractC2666.m5399(object)) != null && (method = nameSpaceM5399.getMethod(strSuffix, AbstractC2661.m5351(objArr), true)) != null) {
             return method.invoke(objArr, interpreter, callStack, interfaceC2618);
         }
-        Interpreter.mainSecurityGuard.m13854(object, strSuffix, objArr);
+        Interpreter.mainSecurityGuard.m13856(object, strSuffix, objArr);
         return AbstractC2666.m5402(object, strSuffix, objArr, interpreter, callStack, interfaceC2618);
     }
 

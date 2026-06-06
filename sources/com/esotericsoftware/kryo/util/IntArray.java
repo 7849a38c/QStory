@@ -4,11 +4,11 @@ import androidx.activity.AbstractC0053;
 import io.ktor.util.C4210;
 import java.util.Arrays;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class IntArray {
     public int[] items;
@@ -71,7 +71,7 @@ public class IntArray {
 
     public int[] ensureCapacity(int i) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "additionalCapacity must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "additionalCapacity must be >= 0: "));
             return null;
         }
         int i2 = this.size + i;
@@ -107,7 +107,7 @@ public class IntArray {
         if (this.size != 0) {
             return this.items[0];
         }
-        C5880.m11233("Array is empty.");
+        C5919.m11250("Array is empty.");
         return 0;
     }
 
@@ -251,7 +251,7 @@ public class IntArray {
             return;
         }
         if (i > i2) {
-            C8173.m13642(AbstractC6133.m11559(i, i2, "start can't be > end: ", " > "));
+            C7546.m12743(AbstractC6136.m11559(i, i2, "start can't be > end: ", " > "));
             return;
         }
         int i4 = (i2 - i) + 1;
@@ -310,7 +310,7 @@ public class IntArray {
 
     public int[] setSize(int i) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "newSize must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "newSize must be >= 0: "));
             return null;
         }
         if (i > this.items.length) {
@@ -405,7 +405,7 @@ public class IntArray {
         if (i + i2 <= intArray.size) {
             addAll(intArray.items, i, i2);
         } else {
-            C8173.m13646(AbstractC0053.m151(i, i2, "offset + length must be <= size: ", " + ", " <= "), intArray.size);
+            C7546.m12747(AbstractC0053.m151(i, i2, "offset + length must be <= size: ", " + ", " <= "), intArray.size);
         }
     }
 

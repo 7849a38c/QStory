@@ -9,11 +9,11 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.Consumer;
 import java.util.stream.Collectors;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2957 implements Consumer {
 
@@ -65,9 +65,9 @@ public final class C2957 implements Consumer {
             return;
         }
         if (obj != null) {
-            InterfaceC8528 interfaceC8528M5982 = this.f9370.f9272.m6321().m5982(obj.getClass());
-            if (interfaceC8528M5982 instanceof C8529) {
-                List list = ((C8529) interfaceC8528M5982).f23720;
+            InterfaceC8531 interfaceC8531M5982 = this.f9370.f9272.m6321().m5982(obj.getClass());
+            if (interfaceC8531M5982 instanceof C8532) {
+                List list = ((C8532) interfaceC8531M5982).f23722;
                 m6366((list == null || list.isEmpty()) ? new ArrayList() : list.stream().filter(new C2602(1)).map(new C2668(obj, 2)).collect(Collectors.toList()), jSONArray, i + 1);
             }
         }

@@ -5,17 +5,17 @@ import androidx.compose.animation.core.C0364;
 import androidx.compose.animation.core.InterfaceC0311;
 import androidx.compose.animation.core.InterfaceC0353;
 import androidx.compose.ui.InterfaceC2118;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p205.AbstractC7892;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p205.AbstractC7896;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0397 extends AbstractC0381 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public final InterfaceC6554 f1326;
+    public final InterfaceC6557 f1326;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public long f1327 = -9223372034707292160L;
@@ -24,7 +24,7 @@ public final class C0397 extends AbstractC0381 {
     public C0391 f1328;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public final InterfaceC6554 f1329;
+    public final InterfaceC6557 f1329;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
     public InterfaceC2118 f1330;
@@ -33,7 +33,7 @@ public final class C0397 extends AbstractC0381 {
     public C0364 f1331;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public InterfaceC6539 f1332;
+    public InterfaceC6542 f1332;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
     public AbstractC0394 f1333;
@@ -50,22 +50,22 @@ public final class C0397 extends AbstractC0381 {
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     public C0354 f1337;
 
-    public C0397(C0364 c0364, C0354 c0354, C0354 c03542, C0354 c03543, AbstractC0396 abstractC0396, AbstractC0394 abstractC0394, InterfaceC6539 interfaceC6539, C0391 c0391) {
+    public C0397(C0364 c0364, C0354 c0354, C0354 c03542, C0354 c03543, AbstractC0396 abstractC0396, AbstractC0394 abstractC0394, InterfaceC6542 interfaceC6542, C0391 c0391) {
         this.f1331 = c0364;
         this.f1337 = c0354;
         this.f1336 = c03542;
         this.f1335 = c03543;
         this.f1334 = abstractC0396;
         this.f1333 = abstractC0394;
-        this.f1332 = interfaceC6539;
+        this.f1332 = interfaceC6542;
         this.f1328 = c0391;
-        AbstractC7892.m13283(0, 0, 0, 0, 15);
-        this.f1329 = new InterfaceC6554() { // from class: androidx.compose.animation.EnterExitTransitionModifierNode$sizeTransitionSpec$1
+        AbstractC7896.m13296(0, 0, 0, 0, 15);
+        this.f1329 = new InterfaceC6557() { // from class: androidx.compose.animation.EnterExitTransitionModifierNode$sizeTransitionSpec$1
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final InterfaceC0311 invoke(InterfaceC0353 interfaceC0353) {
                 EnterExitState enterExitState = EnterExitState.PreEnter;
                 EnterExitState enterExitState2 = EnterExitState.Visible;
@@ -86,12 +86,12 @@ public final class C0397 extends AbstractC0381 {
                 return interfaceC0311 == null ? AbstractC0387.f1299 : interfaceC0311;
             }
         };
-        this.f1326 = new InterfaceC6554() { // from class: androidx.compose.animation.EnterExitTransitionModifierNode$slideSpec$1
+        this.f1326 = new InterfaceC6557() { // from class: androidx.compose.animation.EnterExitTransitionModifierNode$slideSpec$1
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final InterfaceC0311 invoke(InterfaceC0353 interfaceC0353) {
                 EnterExitState enterExitState = EnterExitState.PreEnter;
                 EnterExitState enterExitState2 = EnterExitState.Visible;

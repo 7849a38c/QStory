@@ -18,9 +18,9 @@ import net.bytebuddy.implementation.bytecode.TypeCreation;
 import net.bytebuddy.implementation.bytecode.member.MethodInvocation;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p355.C8890;
+import p330.C8796;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class SerializedConstant extends StackManipulation.AbstractBase {
@@ -47,7 +47,7 @@ public class SerializedConstant extends StackManipulation.AbstractBase {
                 throw th;
             }
         } catch (IOException e) {
-            C5553.m10817("Cannot serialize ", serializable, e);
+            C5553.m10818("Cannot serialize ", serializable, e);
             return null;
         }
     }
@@ -66,7 +66,7 @@ public class SerializedConstant extends StackManipulation.AbstractBase {
             Duplication duplication = Duplication.SINGLE;
             return new StackManipulation.Compound(stackManipulationOf, duplication, stackManipulationOf2, duplication, textConstant, textConstant2, withImplicitInvocationTargetTypeInvoke, withImplicitInvocationTargetTypeInvoke2, withImplicitInvocationTargetTypeInvoke3, withImplicitInvocationTargetTypeInvoke4).apply(methodVisitor, context);
         } catch (NoSuchMethodException e) {
-            C8890.m14523("Could not locate Java API method", e);
+            C8796.m14449("Could not locate Java API method", e);
             return null;
         }
     }

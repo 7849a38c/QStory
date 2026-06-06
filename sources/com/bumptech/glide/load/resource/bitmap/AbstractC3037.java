@@ -19,10 +19,10 @@ import com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2978;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.concurrent.locks.Lock;
-import p222.AbstractC7984;
+import p222.AbstractC7988;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3037 {
 
@@ -42,7 +42,7 @@ public abstract class AbstractC3037 {
                 ColorMatrixColorFilter colorMatrixColorFilter = AbstractC3034.f9662;
                 Bitmap gainmapContents = gainmap.getGainmapContents();
                 if (gainmapContents.getConfig() == config2) {
-                    AbstractC7984.m13431("", gainmapContents.getConfig() == config2);
+                    AbstractC7988.m13443("", gainmapContents.getConfig() == config2);
                     Bitmap bitmapCreateBitmap = Bitmap.createBitmap(gainmapContents.getWidth(), gainmapContents.getHeight(), Bitmap.Config.ARGB_8888);
                     Canvas canvas = new Canvas(bitmapCreateBitmap);
                     Paint paint = new Paint();
@@ -96,7 +96,7 @@ public abstract class AbstractC3037 {
             if (((i == 34 && options.inPreferredConfig == Bitmap.Config.HARDWARE) ? ((Boolean) f9671.get()).booleanValue() : false) && m6517(c0108)) {
                 Bitmap.Config config = options.inPreferredConfig;
                 Bitmap.Config config2 = Bitmap.Config.HARDWARE;
-                AbstractC7984.m13431("", config == config2);
+                AbstractC7988.m13443("", config == config2);
                 options.inPreferredConfig = Bitmap.Config.ARGB_8888;
                 try {
                     Bitmap bitmapDecodeStream = BitmapFactory.decodeStream(inputStream, null, options);

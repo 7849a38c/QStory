@@ -33,10 +33,10 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p355.C8890;
+import p007.AbstractC6136;
+import p330.C8796;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDecorator {
@@ -59,7 +59,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
     private final String name;
     private final Set<String> packages;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractModuleFinder {
         private final Object moduleReference;
         private final String name;
@@ -79,14 +79,14 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.lang.module.Configuration")
     public interface Configuration {
         @JavaDispatcher.Proxied("resolve")
         Object resolve(Object obj, @JavaDispatcher.Proxied("java.lang.module.ModuleFinder") Object obj2, @JavaDispatcher.Proxied("java.lang.module.ModuleFinder") Object obj3, Collection<String> collection);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Factory implements ClassLoaderDecorator.Factory {
         INSTANCE;
 
@@ -99,13 +99,13 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
                 Object obj = ModuleLayerFromSingleClassLoaderDecorator.MODULE_DESCRIPTOR.read(new ByteArrayInputStream(map.get(ModuleDescription.MODULE_CLASS_NAME)));
                 return new ModuleLayerFromSingleClassLoaderDecorator(classLoader, ModuleLayerFromSingleClassLoaderDecorator.MODULE_LAYER_CONTROLLER.layer(ModuleLayerFromSingleClassLoaderDecorator.MODULE_LAYER.defineModulesWithOneLoader(ModuleLayerFromSingleClassLoaderDecorator.CONFIGURATION.resolve(ModuleLayerFromSingleClassLoaderDecorator.MODULE_LAYER.configuration(ModuleLayerFromSingleClassLoaderDecorator.MODULE_LAYER.boot()), ModuleLayerFromSingleClassLoaderDecorator.SIMPLE_MODULE_FINDER.newInstance(ModuleLayerFromSingleClassLoaderDecorator.MODULE_DESCRIPTOR.name(obj), ModuleLayerFromSingleClassLoaderDecorator.SIMPLE_MODULE_REFERENCE.newInstance(obj, null, map)), ModuleLayerFromSingleClassLoaderDecorator.MODULE_FINDER.of(ModuleLayerFromSingleClassLoaderDecorator.PATH.of(0)), Collections.singleton(ModuleLayerFromSingleClassLoaderDecorator.MODULE_DESCRIPTOR.name(obj))), Collections.singletonList(ModuleLayerFromSingleClassLoaderDecorator.MODULE_LAYER.boot()), classLoader)), ModuleLayerFromSingleClassLoaderDecorator.MODULE_DESCRIPTOR.name(obj), ModuleLayerFromSingleClassLoaderDecorator.MODULE_DESCRIPTOR.packages(obj));
             } catch (IOException e) {
-                C8890.m14523("Failed to create module layer", e);
+                C8796.m14449("Failed to create module layer", e);
                 return null;
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor")
     public interface ModuleDescriptor {
         @JavaDispatcher.Proxied("name")
@@ -119,7 +119,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object read(InputStream inputStream);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.lang.module.ModuleFinder")
     public interface ModuleFinder {
         @JavaDispatcher.IsStatic
@@ -127,7 +127,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object of(@JavaDispatcher.Proxied("java.nio.file.Path") Object[] objArr);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.lang.ModuleLayer")
     public interface ModuleLayer {
         @JavaDispatcher.IsStatic
@@ -146,14 +146,14 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         ClassLoader findLoader(Object obj, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.lang.ModuleLayer$Controller")
     public interface ModuleLayerController {
         @JavaDispatcher.Proxied("layer")
         Object layer(Object obj);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.util.Optional")
     public interface Optional {
         @JavaDispatcher.IsStatic
@@ -165,7 +165,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object of(Object obj);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.nio.file.Path")
     public interface Path {
         @JavaDispatcher.Container
@@ -173,11 +173,11 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object[] of(int i);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("net.bytebuddy.dynamic.loading.SimpleModuleFinder")
     public interface SimpleModuleFinder {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum CreationAction implements PrivilegedAction<ClassLoader> {
             INSTANCE;
 
@@ -202,11 +202,11 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object newInstance(String str, Object obj);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("net.bytebuddy.dynamic.loading.SimpleModuleReference")
     public interface SimpleModuleReference {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum CreationAction implements PrivilegedAction<ClassLoader> {
             INSTANCE;
 
@@ -235,7 +235,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         Object newInstance(@JavaDispatcher.Proxied("java.lang.module.ModuleDescriptor") Object obj, @MaybeNull URI uri, Map<String, byte[]> map);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @JavaDispatcher.Proxied("java.util.stream.Stream")
     public interface Stream {
         @JavaDispatcher.IsStatic
@@ -351,7 +351,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         if (classLoader != null) {
             iHashCode += classLoader.hashCode();
         }
-        return this.packages.hashCode() + AbstractC6133.m11539((this.moduleLayer.hashCode() + (iHashCode * 31)) * 31, 31, this.name);
+        return this.packages.hashCode() + AbstractC6136.m11539((this.moduleLayer.hashCode() + (iHashCode * 31)) * 31, 31, this.name);
     }
 
     @Override // net.bytebuddy.dynamic.loading.ClassLoaderDecorator
@@ -359,7 +359,7 @@ public class ModuleLayerFromSingleClassLoaderDecorator implements ClassLoaderDec
         return typeDescription.isModuleType();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractModuleReader implements Closeable {
         private final Map<String, byte[]> types;
 

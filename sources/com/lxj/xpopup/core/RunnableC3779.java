@@ -4,10 +4,10 @@ import androidx.appcompat.app.RunnableC0062;
 import androidx.lifecycle.Lifecycle$Event;
 import com.lxj.xpopup.enums.PopupStatus;
 import com.lxj.xpopup.util.AbstractC3787;
-import p276.AbstractC8353;
+import p276.AbstractC8356;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC3779 implements Runnable {
 
@@ -32,7 +32,7 @@ public final class RunnableC3779 implements Runnable {
                 abstractC3780.lifecycleRegistry.m4489(Lifecycle$Event.ON_STOP);
                 if (abstractC3780.popupInfo != null) {
                     abstractC3780.onDismiss();
-                    int i2 = AbstractC8353.f23037;
+                    int i2 = AbstractC8356.f23039;
                     abstractC3780.popupInfo.getClass();
                     Runnable runnable = abstractC3780.dismissWithRunnable;
                     if (runnable != null) {

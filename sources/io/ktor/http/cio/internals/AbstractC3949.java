@@ -10,12 +10,12 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4344;
-import p048.C6513;
-import p048.C6515;
-import p236.C8094;
+import p048.C6516;
+import p048.C6518;
+import p236.C8098;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.internals.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3949 {
 
@@ -33,16 +33,16 @@ public abstract class AbstractC3949 {
         long j2;
         long j3;
         int i = 13;
-        f12159 = AbstractC3056.m6680(C8094.f22373, new C3806(i), new C0753(i));
-        C6515 c6515 = new C6515(0, Opcodes.CONST_METHOD_TYPE, 1);
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c6515, 10));
-        Iterator it = c6515.iterator();
+        f12159 = AbstractC3056.m6680(C8098.f22375, new C3806(i), new C0753(i));
+        C6518 c6518 = new C6518(0, Opcodes.CONST_METHOD_TYPE, 1);
+        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c6518, 10));
+        Iterator it = c6518.iterator();
         while (true) {
-            C6513 c6513 = (C6513) it;
-            if (!c6513.f17826) {
+            C6516 c6516 = (C6516) it;
+            if (!c6516.f17827) {
                 break;
             }
-            int iNextInt = c6513.nextInt();
+            int iNextInt = c6516.nextInt();
             if (48 > iNextInt || iNextInt >= 58) {
                 j = iNextInt;
                 if (j >= 97 && j <= 102) {
@@ -61,16 +61,16 @@ public abstract class AbstractC3949 {
             arrayList.add(Long.valueOf(j2));
         }
         f12158 = AbstractC4343.m8805(arrayList);
-        C6515 c65152 = new C6515(0, 15, 1);
-        ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(c65152, 10));
-        Iterator it2 = c65152.iterator();
+        C6518 c65182 = new C6518(0, 15, 1);
+        ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(c65182, 10));
+        Iterator it2 = c65182.iterator();
         while (true) {
-            C6513 c65132 = (C6513) it2;
-            if (!c65132.f17826) {
+            C6516 c65162 = (C6516) it2;
+            if (!c65162.f17827) {
                 f12157 = AbstractC4343.m8802(arrayList2);
                 return;
             } else {
-                int iNextInt2 = c65132.nextInt();
+                int iNextInt2 = c65162.nextInt();
                 arrayList2.add(Byte.valueOf((byte) (iNextInt2 < 10 ? iNextInt2 + 48 : (char) (((char) (iNextInt2 + 97)) - '\n'))));
             }
         }
@@ -112,7 +112,7 @@ public abstract class AbstractC3949 {
             goto L30
         L2a:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             return r3
         L30:
             int r8 = r0.I$1
@@ -173,7 +173,7 @@ public abstract class AbstractC3949 {
             return r8
         L8b:
             java.lang.String r8 = "Does only work for positive numbers"
-            top.suzhelan.qstory.hook.item.C5880.m11230(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11249(r8)
             return r3
         */
         throw new UnsupportedOperationException("Method not decompiled: io.ktor.http.cio.internals.AbstractC3949.m8338(io.ktor.utils.io.飘花落叶言子楪哲苏世兰, int, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");

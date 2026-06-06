@@ -8,10 +8,10 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlinx.coroutines.AbstractC5428;
 import kotlinx.coroutines.JobCancellationException;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.channels.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5210 extends AbstractC5428 implements InterfaceC5206 {
 
@@ -32,8 +32,8 @@ public abstract class AbstractC5210 extends AbstractC5428 implements InterfaceC5
 
     @Override // kotlinx.coroutines.channels.InterfaceC5199
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public final void mo8442(InterfaceC6554 interfaceC6554) {
-        this.f14798.mo8442(interfaceC6554);
+    public final void mo8442(InterfaceC6557 interfaceC6557) {
+        this.f14798.mo8442(interfaceC6557);
     }
 
     @Override // kotlinx.coroutines.channels.InterfaceC5199

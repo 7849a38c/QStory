@@ -6,10 +6,10 @@ import io.ktor.util.C4210;
 import java.util.AbstractList;
 import java.util.Arrays;
 import java.util.RandomAccess;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世哲苏子楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3379 extends AbstractC3547 implements RandomAccess {
 
@@ -123,7 +123,7 @@ public final class C3379 extends AbstractC3547 implements RandomAccess {
         if (i >= this.f11025) {
             return new C3379(i == 0 ? f11023 : Arrays.copyOf(this.f11024, i), this.f11025, true);
         }
-        C5880.m11226();
+        C5919.m11245();
         return null;
     }
 

@@ -5,11 +5,11 @@ import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5091;
 import kotlin.reflect.InterfaceC5092;
-import p052.InterfaceC6539;
-import p053.AbstractC6557;
+import p052.InterfaceC6542;
+import p053.AbstractC6560;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.types.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4926 extends AbstractC4925 {
 
@@ -41,8 +41,8 @@ public final class C4926 extends AbstractC4925 {
     public final List f14270;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C4926(InterfaceC5091 interfaceC5091, List list, boolean z, List list2, InterfaceC5086 interfaceC5086, boolean z2, boolean z3, boolean z4, InterfaceC5092 interfaceC5092, InterfaceC6539 interfaceC6539) {
-        super(interfaceC6539);
+    public C4926(InterfaceC5091 interfaceC5091, List list, boolean z, List list2, InterfaceC5086 interfaceC5086, boolean z2, boolean z3, boolean z4, InterfaceC5092 interfaceC5092, InterfaceC6542 interfaceC6542) {
+        super(interfaceC6542);
         interfaceC5091.getClass();
         list.getClass();
         list2.getClass();
@@ -77,12 +77,12 @@ public final class C4926 extends AbstractC4925 {
         if (z2) {
             InterfaceC5092 interfaceC5092 = (InterfaceC5092) interfaceC5091;
             if (z) {
-                interfaceC5091Mo8927 = AbstractC4395.f12971.mo8927(AbstractC6557.m12027(interfaceC5092));
+                interfaceC5091Mo8927 = AbstractC4395.f12971.mo8927(AbstractC6560.m12026(interfaceC5092));
             } else {
-                Class clsM12028 = AbstractC6557.m12028(interfaceC5092);
+                Class clsM12027 = AbstractC6560.m12027(interfaceC5092);
                 interfaceC5091Mo8927 = interfaceC5092;
-                if (clsM12028 != null) {
-                    interfaceC5091Mo8927 = AbstractC4395.f12971.mo8927(clsM12028);
+                if (clsM12027 != null) {
+                    interfaceC5091Mo8927 = AbstractC4395.f12971.mo8927(clsM12027);
                 }
             }
         }

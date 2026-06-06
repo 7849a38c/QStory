@@ -9,10 +9,10 @@ import com.kongzue.dialogx.util.views.C3753;
 import com.kongzue.dialogx.util.views.DialogXBaseRelativeLayout;
 import com.kongzue.dialogx.util.views.MaxRelativeLayout;
 import com.lihang.ShadowLayout;
-import p257.C8219;
+import p257.C8222;
 
 /* JADX INFO: renamed from: com.google.android.material.bottomappbar.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnLayoutChangeListenerC3089 implements View.OnLayoutChangeListener {
 
@@ -47,21 +47,21 @@ public final class ViewOnLayoutChangeListenerC3089 implements View.OnLayoutChang
                     return;
                 }
             case 2:
-                C8219 c8219 = (C8219) obj;
-                MaxRelativeLayout maxRelativeLayout = c8219.f22683;
-                DialogXBaseRelativeLayout dialogXBaseRelativeLayout = c8219.f22685;
-                if (i8 - i6 == i4 - i2 || c8219.f22690 || dialogXBaseRelativeLayout.getFitSystemBarUtils().f11659) {
+                C8222 c8222 = (C8222) obj;
+                MaxRelativeLayout maxRelativeLayout = c8222.f22684;
+                DialogXBaseRelativeLayout dialogXBaseRelativeLayout = c8222.f22686;
+                if (i8 - i6 == i4 - i2 || c8222.f22691 || dialogXBaseRelativeLayout.getFitSystemBarUtils().f11659) {
                     return;
                 }
-                c8219.m13728();
-                float safeHeight = ((dialogXBaseRelativeLayout.getSafeHeight() - c8219.f22693.bottom) - c8219.f22692) - dialogXBaseRelativeLayout.getUnsafePlace().top;
+                c8222.m13729();
+                float safeHeight = ((dialogXBaseRelativeLayout.getSafeHeight() - c8222.f22694.bottom) - c8222.f22693) - dialogXBaseRelativeLayout.getUnsafePlace().top;
                 if (safeHeight < 0.0f) {
                     safeHeight = 0.0f;
                 }
-                if (safeHeight != c8219.f22688 && maxRelativeLayout.getY() != safeHeight) {
-                    float f = c8219.f22688;
-                    c8219.f22688 = safeHeight;
-                    c8219.m13730((int) f, (int) safeHeight, true);
+                if (safeHeight != c8222.f22689 && maxRelativeLayout.getY() != safeHeight) {
+                    float f = c8222.f22689;
+                    c8222.f22689 = safeHeight;
+                    c8222.m13731((int) f, (int) safeHeight, true);
                     return;
                 } else {
                     if (maxRelativeLayout.getY() == safeHeight || safeHeight == 0.0f) {

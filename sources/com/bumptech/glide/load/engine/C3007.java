@@ -17,21 +17,21 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.concurrent.Executor;
 import java.util.function.Supplier;
-import p007.AbstractC6133;
-import p193.C7823;
-import p222.AbstractC7981;
-import p222.C7978;
-import p222.C7985;
-import p222.ExecutorC7975;
-import p229.ExecutorServiceC8038;
-import p230.C8043;
-import p230.C8044;
-import p286.C8393;
-import p286.InterfaceC8389;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p193.C7827;
+import p222.AbstractC7985;
+import p222.C7982;
+import p222.C7989;
+import p222.ExecutorC7979;
+import p229.ExecutorServiceC8042;
+import p230.C8047;
+import p230.C8048;
+import p286.C8396;
+import p286.InterfaceC8392;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3007 {
 
@@ -48,7 +48,7 @@ public final class C3007 {
     public final C3004 f9544;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8043 f9545;
+    public final C8047 f9545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C3885 f9546;
@@ -59,9 +59,9 @@ public final class C3007 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final C0325 f9548;
 
-    public C3007(C8043 c8043, C8044 c8044, ExecutorServiceC8038 executorServiceC8038, ExecutorServiceC8038 executorServiceC80382, ExecutorServiceC8038 executorServiceC80383, ExecutorServiceC8038 executorServiceC80384) throws Throwable {
-        this.f9545 = c8043;
-        C3003 c3003 = new C3003(c8044);
+    public C3007(C8047 c8047, C8048 c8048, ExecutorServiceC8042 executorServiceC8042, ExecutorServiceC8042 executorServiceC80422, ExecutorServiceC8042 executorServiceC80423, ExecutorServiceC8042 executorServiceC80424) throws Throwable {
+        this.f9545 = c8047;
+        C3003 c3003 = new C3003(c8048);
         C0325 c0325 = new C0325(5);
         this.f9548 = c0325;
         synchronized (this) {
@@ -83,10 +83,10 @@ public final class C3007 {
                     }
                     this.f9546 = new C3885(15);
                     this.f9547 = new C3069(1);
-                    this.f9544 = new C3004(executorServiceC8038, executorServiceC80382, executorServiceC80383, executorServiceC80384, this, this);
+                    this.f9544 = new C3004(executorServiceC8042, executorServiceC80422, executorServiceC80423, executorServiceC80424, this, this);
                     this.f9542 = new C0137(c3003);
                     this.f9543 = new C0064(1);
-                    c8043.f22218 = this;
+                    c8047.f22220 = this;
                 } catch (Throwable th3) {
                     th = th3;
                     throw th;
@@ -103,24 +103,24 @@ public final class C3007 {
         if (interfaceC2988 instanceof C3001) {
             ((C3001) interfaceC2988).m6426();
         } else {
-            C5880.m11230("Cannot release anything but an EngineResource");
+            C5919.m11249("Cannot release anything but an EngineResource");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public static void m6437(String str, long j, C2997 c2997) {
-        StringBuilder sbM11553 = AbstractC6133.m11553(str, " in ");
-        sbM11553.append(AbstractC7981.m13427(j));
+        StringBuilder sbM11553 = AbstractC6136.m11553(str, " in ");
+        sbM11553.append(AbstractC7985.m13439(j));
         sbM11553.append("ms, key: ");
         sbM11553.append(c2997);
         Log.v("Engine", sbM11553.toString());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m6438(InterfaceC8389 interfaceC8389, C3001 c3001) {
+    public final void m6438(InterfaceC8392 interfaceC8392, C3001 c3001) {
         C0325 c0325 = this.f9548;
         synchronized (c0325) {
-            C2995 c2995 = (C2995) ((HashMap) c0325.f1096).remove(interfaceC8389);
+            C2995 c2995 = (C2995) ((HashMap) c0325.f1096).remove(interfaceC8392);
             if (c2995 != null) {
                 c2995.f9482 = null;
                 c2995.clear();
@@ -181,14 +181,14 @@ public final class C3007 {
                 }
                 return c3001;
             }
-            C8043 c8043 = this.f9545;
-            synchronized (c8043) {
-                C7985 c7985 = (C7985) ((LinkedHashMap) c8043.f9274).remove(c2997);
-                if (c7985 == null) {
+            C8047 c8047 = this.f9545;
+            synchronized (c8047) {
+                C7989 c7989 = (C7989) ((LinkedHashMap) c8047.f9274).remove(c2997);
+                if (c7989 == null) {
                     obj = null;
                 } else {
-                    c8043.f9275 -= (long) c7985.f22073;
-                    obj = c7985.f22074;
+                    c8047.f9275 -= (long) c7989.f22075;
+                    obj = c7989.f22076;
                 }
             }
             InterfaceC2988 interfaceC2988 = (InterfaceC2988) obj;
@@ -220,21 +220,21 @@ public final class C3007 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C0108 m6441(C3068 c3068, Object obj, InterfaceC8389 interfaceC8389, int i, int i2, Class cls, Class cls2, Priority priority, C3012 c3012, C7978 c7978, boolean z, boolean z2, C8393 c8393, boolean z3, boolean z4, C3047 c3047, ExecutorC7975 executorC7975) {
+    public final C0108 m6441(C3068 c3068, Object obj, InterfaceC8392 interfaceC8392, int i, int i2, Class cls, Class cls2, Priority priority, C3012 c3012, C7982 c7982, boolean z, boolean z2, C8396 c8396, boolean z3, boolean z4, C3047 c3047, ExecutorC7979 executorC7979) {
         long jElapsedRealtimeNanos;
         if (f9541) {
-            int i3 = AbstractC7981.f22065;
+            int i3 = AbstractC7985.f22067;
             jElapsedRealtimeNanos = SystemClock.elapsedRealtimeNanos();
         } else {
             jElapsedRealtimeNanos = 0;
         }
         this.f9546.getClass();
-        C2997 c2997 = new C2997(obj, interfaceC8389, i, i2, c7978, cls, cls2, c8393);
+        C2997 c2997 = new C2997(obj, interfaceC8392, i, i2, c7982, cls, cls2, c8396);
         synchronized (this) {
             try {
                 C3001 c3001M6440 = m6440(c2997, z3, jElapsedRealtimeNanos);
                 if (c3001M6440 == null) {
-                    return m6442(c3068, obj, interfaceC8389, i, i2, cls, cls2, priority, c3012, c7978, z, z2, c8393, z3, z4, c3047, executorC7975, c2997, jElapsedRealtimeNanos);
+                    return m6442(c3068, obj, interfaceC8392, i, i2, cls, cls2, priority, c3012, c7982, z, z2, c8396, z3, z4, c3047, executorC7979, c2997, jElapsedRealtimeNanos);
                 }
                 c3047.m6541(c3001M6440, DataSource.MEMORY_CACHE);
                 return null;
@@ -245,7 +245,7 @@ public final class C3007 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final C0108 m6442(C3068 c3068, Object obj, InterfaceC8389 interfaceC8389, int i, int i2, Class cls, Class cls2, Priority priority, C3012 c3012, Map map, boolean z, boolean z2, C8393 c8393, boolean z3, boolean z4, C3047 c3047, Executor executor, C2997 c2997, long j) {
+    public final C0108 m6442(C3068 c3068, Object obj, InterfaceC8392 interfaceC8392, int i, int i2, Class cls, Class cls2, Priority priority, C3012 c3012, Map map, boolean z, boolean z2, C8396 c8396, boolean z3, boolean z4, C3047 c3047, Executor executor, C2997 c2997, long j) {
         C2998 c2998 = (C2998) this.f9547.f9821.get(c2997);
         if (c2998 != null) {
             c2998.m6423(c3047, executor);
@@ -254,21 +254,21 @@ public final class C3007 {
             }
             return new C0108(this, c3047, c2998);
         }
-        C2998 c29982 = (C2998) ((C7823) this.f9544.f9534).acquire();
+        C2998 c29982 = (C2998) ((C7827) this.f9544.f9534).acquire();
         synchronized (c29982) {
             c29982.f9500 = c2997;
             c29982.f9499 = z3;
             c29982.f9498 = z4;
         }
         C0137 c0137 = this.f9542;
-        RunnableC3014 runnableC3014 = (RunnableC3014) ((C7823) c0137.f594).acquire();
+        RunnableC3014 runnableC3014 = (RunnableC3014) ((C7827) c0137.f594).acquire();
         int i3 = c0137.f596;
         c0137.f596 = i3 + 1;
         C3010 c3010 = runnableC3014.f9618;
         C3003 c3003 = runnableC3014.f9611;
         c3010.f9558 = c3068;
         c3010.f9557 = obj;
-        c3010.f9561 = interfaceC8389;
+        c3010.f9561 = interfaceC8392;
         c3010.f9556 = i;
         c3010.f9555 = i2;
         c3010.f9566 = c3012;
@@ -276,24 +276,24 @@ public final class C3007 {
         c3010.f9567 = c3003;
         c3010.f9569 = cls2;
         c3010.f9565 = priority;
-        c3010.f9571 = c8393;
+        c3010.f9571 = c8396;
         c3010.f9572 = map;
         c3010.f9563 = z;
         c3010.f9564 = z2;
         runnableC3014.f9612 = c3068;
-        runnableC3014.f9613 = interfaceC8389;
+        runnableC3014.f9613 = interfaceC8392;
         runnableC3014.f9603 = priority;
         runnableC3014.f9602 = c2997;
         runnableC3014.f9601 = i;
         runnableC3014.f9600 = i2;
         runnableC3014.f9599 = c3012;
-        runnableC3014.f9598 = c8393;
+        runnableC3014.f9598 = c8396;
         runnableC3014.f9609 = c29982;
         runnableC3014.f9608 = i3;
         runnableC3014.f9606 = DecodeJob$RunReason.INITIALIZE;
         runnableC3014.f9604 = obj;
         runnableC3014.f9595 = c3068.f9817;
-        runnableC3014.f9594 = (Supplier) c8393.m13945(RunnableC3014.f9585);
+        runnableC3014.f9594 = (Supplier) c8396.m13947(RunnableC3014.f9585);
         C3069 c3069 = this.f9547;
         c3069.getClass();
         c3069.f9821.put(c2997, c29982);

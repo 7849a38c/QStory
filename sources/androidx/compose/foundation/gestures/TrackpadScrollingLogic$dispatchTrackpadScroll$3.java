@@ -5,14 +5,14 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.TrackpadScrollingLogic$dispatchTrackpadScroll$3", f = "TrackpadScrollingLogic.kt", l = {178}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.TrackpadScrollingLogic$dispatchTrackpadScroll$3", f = "TrackpadScrollingLogic.kt", l = {178}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;)V"}, k = 3, mv = {2, 1, 0})
-final class TrackpadScrollingLogic$dispatchTrackpadScroll$3 extends SuspendLambda implements InterfaceC6550 {
+final class TrackpadScrollingLogic$dispatchTrackpadScroll$3 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ Ref$ObjectRef<C0505> $targetScrollDelta;
     final /* synthetic */ C0502 $this_dispatchTrackpadScroll;
     private /* synthetic */ Object L$0;
@@ -35,7 +35,7 @@ final class TrackpadScrollingLogic$dispatchTrackpadScroll$3 extends SuspendLambd
         return trackpadScrollingLogic$dispatchTrackpadScroll$3;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((TrackpadScrollingLogic$dispatchTrackpadScroll$3) create(interfaceC0557, interfaceC4356)).invokeSuspend(C5175.f14739);
     }

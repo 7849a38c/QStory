@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.concurrent.ConcurrentHashMap;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2655 {
 
@@ -26,7 +26,7 @@ public final class C2655 {
         while (superclass != null) {
             Object[] objArr = AbstractC2666.f8000;
             if ((C2654.m5315() || !AbstractC2666.f7996.matcher(superclass.getName()).matches()) && ((AbstractC2666.f7997.matcher(superclass.getName()).matches() && !Modifier.isPrivate(superclass.getModifiers())) || Modifier.isPublic(superclass.getModifiers()) || C2654.m5315())) {
-                C2655 c2655 = cls == superclass ? null : (C2655) C2659.f7958.m13851(superclass);
+                C2655 c2655 = cls == superclass ? null : (C2655) C2659.f7958.m13853(superclass);
                 for (Field field : superclass.getDeclaredFields()) {
                     if (Modifier.isPublic(field.getModifiers()) || C2654.m5315()) {
                         C2634 c2634 = new C2634(field);
@@ -150,7 +150,7 @@ public final class C2655 {
         for (Class cls : clsArr) {
             Object[] objArr = AbstractC2666.f8000;
             if (C2654.m5315() || !AbstractC2666.f7996.matcher(cls.getName()).matches()) {
-                C2655 c2655 = (C2655) C2659.f7958.m13851(cls);
+                C2655 c2655 = (C2655) C2659.f7958.m13853(cls);
                 for (Field field : cls.getDeclaredFields()) {
                     C2634 c2634 = new C2634(field);
                     ConcurrentHashMap concurrentHashMap = this.f7946;

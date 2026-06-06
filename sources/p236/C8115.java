@@ -1,49 +1,30 @@
 package p236;
 
-import androidx.activity.AbstractC0053;
-import java.util.Locale;
-import kotlin.text.AbstractC5138;
+import androidx.compose.runtime.AbstractC1332;
+import java.util.Map;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C8115 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f22416;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f22417;
-
-    public C8115(String str, String str2) {
+/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C8115 extends AbstractC1332 {
+    @Override // androidx.compose.runtime.AbstractC1332
+    /* JADX INFO: renamed from: 飘花落叶言子哲世楪兰苏 */
+    public final void mo2401(String str) {
         str.getClass();
-        str2.getClass();
-        this.f22417 = str;
-        this.f22416 = str2;
+        AbstractC8114.m13555(str);
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof C8115)) {
-            return false;
-        }
-        C8115 c8115 = (C8115) obj;
-        return AbstractC5138.m10130(c8115.f22417, this.f22417) && AbstractC5138.m10130(c8115.f22416, this.f22416);
+    /* JADX INFO: renamed from: 飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
+    public final C8116 m13556() {
+        Map map = (Map) this.f3894;
+        map.getClass();
+        return new C8116(map);
     }
 
-    public final int hashCode() {
-        Locale locale = Locale.ROOT;
-        String lowerCase = this.f22417.toLowerCase(locale);
-        lowerCase.getClass();
-        int iHashCode = lowerCase.hashCode();
-        String lowerCase2 = this.f22416.toLowerCase(locale);
-        lowerCase2.getClass();
-        return lowerCase2.hashCode() + (iHashCode * 31) + iHashCode;
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("HeaderValueParam(name=");
-        sb.append(this.f22417);
-        sb.append(", value=");
-        return AbstractC0053.m146(sb, this.f22416, ", escapeValue=false)");
+    @Override // androidx.compose.runtime.AbstractC1332
+    /* JADX INFO: renamed from: 飘花落叶言子哲世苏楪兰 */
+    public final void mo2402(String str) {
+        str.getClass();
+        AbstractC8114.m13554(str);
     }
 }

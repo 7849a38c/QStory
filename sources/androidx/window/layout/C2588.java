@@ -1,10 +1,10 @@
 package androidx.window.layout;
 
-import p147.C7562;
-import top.suzhelan.qstory.hook.item.C5880;
+import p147.C7566;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2588 {
 
@@ -15,20 +15,20 @@ public final class C2588 {
     public final C2589 f7762;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7562 f7763;
+    public final C7566 f7763;
 
-    public C2588(C7562 c7562, C2589 c2589, C2589 c25892) {
-        this.f7763 = c7562;
+    public C2588(C7566 c7566, C2589 c2589, C2589 c25892) {
+        this.f7763 = c7566;
         this.f7762 = c2589;
         this.f7761 = c25892;
-        if (c7562.m12751() == 0 && c7562.m12752() == 0) {
-            C5880.m11230("Bounds must be non zero");
+        if (c7566.m12764() == 0 && c7566.m12765() == 0) {
+            C5919.m11249("Bounds must be non zero");
             throw null;
         }
-        if (c7562.f20485 == 0 || c7562.f20484 == 0) {
+        if (c7566.f20487 == 0 || c7566.f20486 == 0) {
             return;
         }
-        C5880.m11230("Bounding rectangle must start at the top or left window edge for folding features");
+        C5919.m11249("Bounding rectangle must start at the top or left window edge for folding features");
         throw null;
     }
 

@@ -1,225 +1,198 @@
 package p015;
 
-import androidx.activity.AbstractC0053;
-import androidx.appcompat.widget.C0140;
+import java.net.URI;
+import java.net.URISyntaxException;
 import java.util.ArrayList;
-import java.util.Arrays;
 import java.util.List;
-import java.util.Objects;
-import javax.net.ssl.SSLSocket;
-import okhttp3.TlsVersion;
-import p017.AbstractC6230;
-import p055.C6564;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import kotlin.text.AbstractC5143;
+import kotlin.text.Regex;
+import p004.AbstractC6098;
+import p017.AbstractC6233;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C6222 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final List f17132;
+    public final ArrayList f17118;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final List f17133;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final C6222 f17134;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C6222 f17135;
+    public final int f17119;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final String[] f17136;
+    public final String f17120;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final String[] f17137;
+    public final String f17121;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean f17138;
+    public final String f17122;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean f17139;
+    public final String f17123;
 
-    static {
-        C6223 c6223 = C6223.f17150;
-        C6223 c62232 = C6223.f17146;
-        C6223 c62233 = C6223.f17145;
-        C6223 c62234 = C6223.f17156;
-        C6223 c62235 = C6223.f17147;
-        C6223 c62236 = C6223.f17148;
-        C6223 c62237 = C6223.f17151;
-        C6223 c62238 = C6223.f17149;
-        C6223 c62239 = C6223.f17152;
-        List listM13658 = AbstractC8186.m13658(c6223, c62232, c62233, c62234, c62235, c62236, c62237, c62238, c62239);
-        f17133 = listM13658;
-        List listM136582 = AbstractC8186.m13658(c6223, c62232, c62233, c62234, c62235, c62236, c62237, c62238, c62239, C6223.f17158, C6223.f17155, C6223.f17153, C6223.f17157, C6223.f17140, C6223.f17154, C6223.f17141);
-        f17132 = listM136582;
-        C0140 c0140 = new C0140();
-        C6223[] c6223Arr = (C6223[]) listM13658.toArray(new C6223[0]);
-        c0140.m593((C6223[]) Arrays.copyOf(c6223Arr, c6223Arr.length));
-        TlsVersion tlsVersion = TlsVersion.TLS_1_3;
-        TlsVersion tlsVersion2 = TlsVersion.TLS_1_2;
-        c0140.m595(tlsVersion, tlsVersion2);
-        c0140.f601 = true;
-        c0140.m594();
-        C0140 c01402 = new C0140();
-        C6223[] c6223Arr2 = (C6223[]) listM136582.toArray(new C6223[0]);
-        c01402.m593((C6223[]) Arrays.copyOf(c6223Arr2, c6223Arr2.length));
-        c01402.m595(tlsVersion, tlsVersion2);
-        c01402.f601 = true;
-        f17135 = c01402.m594();
-        C0140 c01403 = new C0140();
-        C6223[] c6223Arr3 = (C6223[]) listM136582.toArray(new C6223[0]);
-        c01403.m593((C6223[]) Arrays.copyOf(c6223Arr3, c6223Arr3.length));
-        c01403.m595(tlsVersion, tlsVersion2, TlsVersion.TLS_1_1, TlsVersion.TLS_1_0);
-        c01403.f601 = true;
-        c01403.m594();
-        f17134 = new C6222(false, false, null, null);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final String f17124;
 
-    public C6222(boolean z, boolean z2, String[] strArr, String[] strArr2) {
-        this.f17139 = z;
-        this.f17138 = z2;
-        this.f17137 = strArr;
-        this.f17136 = strArr2;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final List f17125;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final String f17126;
+
+    public C6222(String str, String str2, String str3, String str4, int i, ArrayList arrayList, ArrayList arrayList2, String str5, String str6) {
+        this.f17123 = str;
+        this.f17122 = str2;
+        this.f17121 = str3;
+        this.f17120 = str4;
+        this.f17119 = i;
+        this.f17118 = arrayList;
+        this.f17125 = arrayList2;
+        this.f17124 = str5;
+        this.f17126 = str6;
     }
 
     public final boolean equals(Object obj) {
-        if (!(obj instanceof C6222)) {
-            return false;
-        }
-        if (obj == this) {
-            return true;
-        }
-        C6222 c6222 = (C6222) obj;
-        boolean z = c6222.f17139;
-        boolean z2 = this.f17139;
-        if (z2 != z) {
-            return false;
-        }
-        if (z2) {
-            return Arrays.equals(this.f17137, c6222.f17137) && Arrays.equals(this.f17136, c6222.f17136) && this.f17138 == c6222.f17138;
-        }
-        return true;
+        return (obj instanceof C6222) && ((C6222) obj).f17126.equals(this.f17126);
     }
 
     public final int hashCode() {
-        if (!this.f17139) {
-            return 17;
-        }
-        String[] strArr = this.f17137;
-        int iHashCode = (527 + (strArr != null ? Arrays.hashCode(strArr) : 0)) * 31;
-        String[] strArr2 = this.f17136;
-        return ((iHashCode + (strArr2 != null ? Arrays.hashCode(strArr2) : 0)) * 31) + (!this.f17138 ? 1 : 0);
+        return this.f17126.hashCode();
     }
 
     public final String toString() {
-        if (!this.f17139) {
-            return "ConnectionSpec()";
+        return this.f17126;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final C6221 m11668() {
+        C6221 c6221 = new C6221(0);
+        ArrayList arrayList = (ArrayList) c6221.f17115;
+        String str = this.f17123;
+        c6221.f17112 = str;
+        c6221.f17111 = m11669();
+        c6221.f17110 = m11673();
+        c6221.f17109 = this.f17120;
+        str.getClass();
+        int i = str.equals("http") ? 80 : str.equals("https") ? 443 : -1;
+        int i2 = this.f17119;
+        c6221.f17113 = i2 != i ? i2 : -1;
+        arrayList.clear();
+        arrayList.addAll(m11671());
+        String strM11670 = m11670();
+        String strSubstring = null;
+        c6221.f17117 = strM11670 != null ? C6221.m11660(AbstractC6098.m11455(0, 0, strM11670, " \"'<>#", 83)) : null;
+        if (this.f17124 != null) {
+            String str2 = this.f17126;
+            strSubstring = str2.substring(AbstractC5143.m10151(str2, '#', 0, 6) + 1);
         }
-        StringBuilder sb = new StringBuilder("ConnectionSpec(cipherSuites=");
-        sb.append(Objects.toString(m11683(), "[all enabled]"));
-        sb.append(", tlsVersions=");
-        sb.append(Objects.toString(m11682(), "[all enabled]"));
-        sb.append(", supportsTlsExtensions=");
-        return AbstractC0053.m150(sb, this.f17138, ')');
+        c6221.f17116 = strSubstring;
+        return c6221;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final String m11669() {
+        if (this.f17122.length() == 0) {
+            return "";
+        }
+        int length = this.f17123.length() + 3;
+        String str = this.f17126;
+        return str.substring(length, AbstractC6233.m11689(length, str.length(), str, ":@"));
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final String m11670() {
+        if (this.f17125 == null) {
+            return null;
+        }
+        String str = this.f17126;
+        int iM10151 = AbstractC5143.m10151(str, '?', 0, 6) + 1;
+        return str.substring(iM10151, AbstractC6233.m11688(str, '#', iM10151, str.length()));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList m11682() {
-        String[] strArr = this.f17136;
-        if (strArr == null) {
-            return null;
-        }
-        ArrayList arrayList = new ArrayList(strArr.length);
-        for (String str : strArr) {
-            TlsVersion.Companion.getClass();
-            arrayList.add(C6189.m11643(str));
+    public final ArrayList m11671() {
+        int length = this.f17123.length() + 3;
+        String str = this.f17126;
+        int iM10151 = AbstractC5143.m10151(str, '/', length, 4);
+        int iM11689 = AbstractC6233.m11689(iM10151, str.length(), str, "?#");
+        ArrayList arrayList = new ArrayList();
+        while (iM10151 < iM11689) {
+            int i = iM10151 + 1;
+            int iM11688 = AbstractC6233.m11688(str, '/', i, iM11689);
+            arrayList.add(str.substring(i, iM11688));
+            iM10151 = iM11688;
         }
         return arrayList;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList m11683() {
-        String[] strArr = this.f17137;
-        if (strArr == null) {
-            return null;
-        }
-        ArrayList arrayList = new ArrayList(strArr.length);
-        for (String str : strArr) {
-            arrayList.add(C6223.f17144.m11655(str));
-        }
-        return arrayList;
+    public final String m11672() {
+        int length = this.f17123.length() + 3;
+        String str = this.f17126;
+        int iM10151 = AbstractC5143.m10151(str, '/', length, 4);
+        return str.substring(iM10151, AbstractC6233.m11689(iM10151, str.length(), str, "?#"));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m11684(SSLSocket sSLSocket, boolean z) {
-        String[] enabledProtocols;
-        String[] enabledCipherSuites = sSLSocket.getEnabledCipherSuites();
-        enabledCipherSuites.getClass();
-        String[] strArr = this.f17137;
-        if (strArr != null) {
-            enabledCipherSuites = AbstractC6230.m11697(strArr, enabledCipherSuites, C6223.f17143);
+    public final String m11673() {
+        if (this.f17121.length() == 0) {
+            return "";
         }
-        String[] strArr2 = this.f17136;
-        if (strArr2 != null) {
-            String[] enabledProtocols2 = sSLSocket.getEnabledProtocols();
-            enabledProtocols2.getClass();
-            enabledProtocols = AbstractC6230.m11697(enabledProtocols2, strArr2, C6564.f17941);
-        } else {
-            enabledProtocols = sSLSocket.getEnabledProtocols();
+        int length = this.f17123.length() + 3;
+        String str = this.f17126;
+        return str.substring(AbstractC5143.m10151(str, ':', length, 4) + 1, AbstractC5143.m10151(str, '@', 0, 6));
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final URI m11674() {
+        C6221 c6221M11668 = m11668();
+        ArrayList arrayList = (ArrayList) c6221M11668.f17115;
+        String str = (String) c6221M11668.f17109;
+        c6221M11668.f17109 = str != null ? new Regex("[\"<>^`{|}]").replace(str, "") : null;
+        int size = arrayList.size();
+        for (int i = 0; i < size; i++) {
+            arrayList.set(i, AbstractC6098.m11455(0, 0, (String) arrayList.get(i), "[]", 99));
         }
-        String[] supportedCipherSuites = sSLSocket.getSupportedCipherSuites();
-        supportedCipherSuites.getClass();
-        C6204 c6204 = C6223.f17143;
-        byte[] bArr = AbstractC6230.f17180;
-        int length = supportedCipherSuites.length;
-        int i = 0;
-        while (true) {
-            if (i >= length) {
-                i = -1;
-                break;
-            } else if (c6204.compare(supportedCipherSuites[i], "TLS_FALLBACK_SCSV") == 0) {
-                break;
-            } else {
-                i++;
+        ArrayList arrayList2 = (ArrayList) c6221M11668.f17117;
+        if (arrayList2 != null) {
+            int size2 = arrayList2.size();
+            for (int i2 = 0; i2 < size2; i2++) {
+                String str2 = (String) arrayList2.get(i2);
+                arrayList2.set(i2, str2 != null ? AbstractC6098.m11455(0, 0, str2, "\\^`{|}", 67) : null);
             }
         }
-        if (z && i != -1) {
-            String str = supportedCipherSuites[i];
-            str.getClass();
-            enabledCipherSuites.getClass();
-            enabledCipherSuites = (String[]) Arrays.copyOf(enabledCipherSuites, enabledCipherSuites.length + 1);
-            enabledCipherSuites[enabledCipherSuites.length - 1] = str;
+        String str3 = (String) c6221M11668.f17116;
+        c6221M11668.f17116 = str3 != null ? AbstractC6098.m11455(0, 0, str3, " \"#<>\\^`{|}", 35) : null;
+        String string = c6221M11668.toString();
+        try {
+            return new URI(string);
+        } catch (URISyntaxException e) {
+            try {
+                URI uriCreate = URI.create(new Regex("[\\u0000-\\u001F\\u007F-\\u009F\\p{javaWhitespace}]").replace(string, ""));
+                uriCreate.getClass();
+                return uriCreate;
+            } catch (Exception unused) {
+                C5919.m11252(e);
+                return null;
+            }
         }
-        String[] strArr3 = (String[]) Arrays.copyOf(enabledCipherSuites, enabledCipherSuites.length);
-        boolean z2 = this.f17139;
-        if (!z2) {
-            C5880.m11230("no cipher suites for cleartext connections");
-            return;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final String m11675() {
+        C6221 c6221;
+        try {
+            c6221 = new C6221(0);
+            c6221.m11667(this, "/...");
+        } catch (IllegalArgumentException unused) {
+            c6221 = null;
         }
-        if (strArr3.length == 0) {
-            C5880.m11230("At least one cipher suite is required");
-            return;
-        }
-        String[] strArr4 = (String[]) Arrays.copyOf(strArr3, strArr3.length);
-        String[] strArr5 = (String[]) Arrays.copyOf(enabledProtocols, enabledProtocols.length);
-        if (!z2) {
-            C5880.m11230("no TLS versions for cleartext connections");
-            return;
-        }
-        if (strArr5.length == 0) {
-            C5880.m11230("At least one TLS version is required");
-            return;
-        }
-        C6222 c6222 = new C6222(z2, this.f17138, strArr4, (String[]) Arrays.copyOf(strArr5, strArr5.length));
-        if (c6222.m11682() != null) {
-            sSLSocket.setEnabledProtocols(c6222.f17136);
-        }
-        if (c6222.m11683() != null) {
-            sSLSocket.setEnabledCipherSuites(c6222.f17137);
-        }
+        c6221.getClass();
+        c6221.f17111 = AbstractC6098.m11455(0, 0, "", " \"':;<=>@[]^`{}|/\\?#", 123);
+        c6221.f17110 = AbstractC6098.m11455(0, 0, "", " \"':;<=>@[]^`{}|/\\?#", 123);
+        return c6221.m11664().f17126;
     }
 }

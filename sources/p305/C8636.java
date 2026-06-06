@@ -1,26 +1,38 @@
 package p305;
 
-import android.graphics.Matrix;
-import android.graphics.Path;
+import android.graphics.RectF;
+import java.util.Arrays;
 
-/* JADX INFO: renamed from: 飘花落叶言楪苏兰世子哲.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪苏兰世子哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8636 extends AbstractC8637 {
+public final class C8636 implements InterfaceC8633 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public float f24235;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public float f24236;
-
-    @Override // p305.AbstractC8637
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void mo14293(Matrix matrix, Path path) {
-        Matrix matrix2 = this.f24237;
-        matrix.invert(matrix2);
-        path.transform(matrix2);
-        path.lineTo(this.f24236, this.f24235);
-        path.transform(matrix);
+    public final float f24233;
+
+    public C8636(float f) {
+        this.f24233 = f;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        return (obj instanceof C8636) && this.f24233 == ((C8636) obj).f24233;
+    }
+
+    public final int hashCode() {
+        return Arrays.hashCode(new Object[]{Float.valueOf(this.f24233)});
+    }
+
+    public final String toString() {
+        return this.f24233 + "px";
+    }
+
+    @Override // p305.InterfaceC8633
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final float mo14294(RectF rectF) {
+        return this.f24233;
     }
 }

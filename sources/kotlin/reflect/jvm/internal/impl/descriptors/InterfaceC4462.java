@@ -4,12 +4,12 @@ import java.util.List;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
 import kotlin.reflect.jvm.internal.impl.types.Variance;
-import p097.InterfaceC7224;
+import p097.InterfaceC7227;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public interface InterfaceC4462 extends InterfaceC4476, InterfaceC7224 {
+public interface InterfaceC4462 extends InterfaceC4476, InterfaceC7227 {
     int getIndex();
 
     List getUpperBounds();

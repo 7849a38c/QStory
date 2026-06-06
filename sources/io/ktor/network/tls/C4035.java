@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import io.ktor.network.tls.extensions.HashAlgorithm;
 import io.ktor.network.tls.extensions.SignatureAlgorithm;
 import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: io.ktor.network.tls.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4035 {
 
@@ -86,7 +86,7 @@ public final class C4035 {
     }
 
     public final int hashCode() {
-        return this.f12302.hashCode() + ((this.f12303.hashCode() + ((this.f12307.hashCode() + AbstractC0053.m143(this.f12306, AbstractC6133.m11539(AbstractC0053.m143(this.f12308, AbstractC0053.m143(this.f12304, AbstractC0053.m143(this.f12305, AbstractC0053.m143(this.f12296, AbstractC6133.m11539((this.f12298.hashCode() + AbstractC6133.m11539(AbstractC6133.m11539(Short.hashCode(this.f12301) * 31, 31, this.f12300), 31, this.f12299)) * 31, 31, this.f12297), 31), 31), 31), 31), 31, this.f12309), 31)) * 31)) * 31);
+        return this.f12302.hashCode() + ((this.f12303.hashCode() + ((this.f12307.hashCode() + AbstractC0053.m143(this.f12306, AbstractC6136.m11539(AbstractC0053.m143(this.f12308, AbstractC0053.m143(this.f12304, AbstractC0053.m143(this.f12305, AbstractC0053.m143(this.f12296, AbstractC6136.m11539((this.f12298.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(Short.hashCode(this.f12301) * 31, 31, this.f12300), 31, this.f12299)) * 31, 31, this.f12297), 31), 31), 31), 31), 31, this.f12309), 31)) * 31)) * 31);
     }
 
     public final String toString() {

@@ -6,12 +6,12 @@ import kotlin.text.AbstractC5143;
 import net.bytebuddy.asm.Advice;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 import net.bytebuddy.pool.TypePool;
-import p000.AbstractC6084;
-import p305.C8628;
-import top.suzhelan.qstory.hook.item.C5880;
+import p000.AbstractC6087;
+import p305.C8631;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.time.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5156 implements Comparable {
 
@@ -19,7 +19,7 @@ public final class C5156 implements Comparable {
     public final long f14714;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final C8628 f14712 = new C8628(21);
+    public static final C8631 f14712 = new C8631(21);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public static final long f14713 = AbstractC5159.m10196(4611686018427387903L);
@@ -125,14 +125,14 @@ public final class C5156 implements Comparable {
         }
         long jM10198 = AbstractC5159.m10198(j >> 1, j2 >> 1);
         if (jM10198 == 9223372036854759646L) {
-            C5880.m11230("Summing infinite durations of different signs yields an undefined result.");
+            C5919.m11249("Summing infinite durations of different signs yields an undefined result.");
             return 0L;
         }
         if (jM10198 == 4611686018427387903L || jM10198 == -4611686018427387903L) {
             return AbstractC5159.m10196(jM10198);
         }
         if (-4611686018426L > jM10198 || jM10198 >= 4611686018427L) {
-            return AbstractC5159.m10196(AbstractC6084.m11417(jM10198));
+            return AbstractC5159.m10196(AbstractC6087.m11417(jM10198));
         }
         long j5 = (jM10198 * 1000000) << 1;
         int i3 = AbstractC5155.f14709;

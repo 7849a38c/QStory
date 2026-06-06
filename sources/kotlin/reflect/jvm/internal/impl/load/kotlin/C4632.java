@@ -3,11 +3,11 @@ package kotlin.reflect.jvm.internal.impl.load.kotlin;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.AbstractC4807;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.AnnotatedCallableKind;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4632 implements InterfaceC6539 {
+public final class C4632 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final int f13542;
@@ -33,7 +33,7 @@ public final class C4632 implements InterfaceC6539 {
     }
 
     /* JADX WARN: Removed duplicated region for block: B:15:0x0030  */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

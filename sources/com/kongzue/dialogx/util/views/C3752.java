@@ -17,10 +17,10 @@ import com.google.android.material.bottomappbar.ViewOnLayoutChangeListenerC3089;
 import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.InterfaceC3744;
 import java.util.WeakHashMap;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.util.views.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3752 {
 
@@ -134,17 +134,17 @@ public final class C3752 {
             iM4208 = 0;
             iM42072 = 0;
         }
-        C7660 c7660Mo4042 = c2238.mo4042(527);
-        int i2 = c7660Mo4042.f20813;
-        int i3 = c7660Mo4042.f20812;
-        int i4 = c7660Mo4042.f20810;
-        int i5 = c7660Mo4042.f20811;
+        C7664 c7664Mo4042 = c2238.mo4042(527);
+        int i2 = c7664Mo4042.f20815;
+        int i3 = c7664Mo4042.f20814;
+        int i4 = c7664Mo4042.f20812;
+        int i5 = c7664Mo4042.f20813;
         int windowSystemUiVisibility = this.f11658.getRootView().getWindowSystemUiVisibility();
         int i6 = Build.VERSION.SDK_INT;
         boolean z = i6 >= 30 || (windowSystemUiVisibility & 4) == 0;
         int i7 = ((i6 >= 30 || (windowSystemUiVisibility & 2) == 0) && (c2238.mo4035(8) || c2238.mo4035(2))) ? i4 : 0;
         int i8 = (z && c2238.mo4035(1)) ? i3 : 0;
-        if (i3 == 0 && i4 == 0 && c7660Mo4042.f20813 == 0 && i5 == 0) {
+        if (i3 == 0 && i4 == 0 && c7664Mo4042.f20815 == 0 && i5 == 0) {
             int i9 = DialogXBaseRelativeLayout.f11618;
             AbstractC3737 abstractC3737 = this.f11656;
             Activity activityM8045 = abstractC3737 == null ? AbstractC3737.m8045() : abstractC3737.m8071();
@@ -230,23 +230,23 @@ public final class C3752 {
         if (dialogXBaseRelativeLayout2.f11620 == null) {
             dialogXBaseRelativeLayout2.f11620 = new Rect();
         }
-        C7660 c7660 = null;
+        C7664 c7664 = null;
         if (dialogXBaseRelativeLayout2.getRootWindowInsets() != null) {
             C2238 c2238 = C2225.m4053(null, dialogXBaseRelativeLayout2.getRootWindowInsets()).f6520;
             boolean zMo4035 = c2238.mo4035(2);
             if (!c2238.mo4035(8) && zMo4035) {
-                C7660 c7660Mo4042 = c2238.mo4042(519);
-                if (c7660Mo4042.f20810 != i10 || c7660Mo4042.f20812 != i5 || c7660Mo4042.f20813 != i4 || c7660Mo4042.f20811 != i6) {
-                    c7660 = c7660Mo4042;
+                C7664 c7664Mo4042 = c2238.mo4042(519);
+                if (c7664Mo4042.f20812 != i10 || c7664Mo4042.f20814 != i5 || c7664Mo4042.f20815 != i4 || c7664Mo4042.f20813 != i6) {
+                    c7664 = c7664Mo4042;
                 }
             }
         }
         Rect rect = dialogXBaseRelativeLayout2.f11620;
-        if (c7660 != null) {
-            rect.left = Math.max(c7660.f20813, i4);
-            dialogXBaseRelativeLayout2.f11620.top = Math.max(c7660.f20812, i5);
-            dialogXBaseRelativeLayout2.f11620.right = Math.max(c7660.f20811, i6);
-            dialogXBaseRelativeLayout2.f11620.bottom = Math.max(c7660.f20810, i10);
+        if (c7664 != null) {
+            rect.left = Math.max(c7664.f20815, i4);
+            dialogXBaseRelativeLayout2.f11620.top = Math.max(c7664.f20814, i5);
+            dialogXBaseRelativeLayout2.f11620.right = Math.max(c7664.f20813, i6);
+            dialogXBaseRelativeLayout2.f11620.bottom = Math.max(c7664.f20812, i10);
         } else {
             rect.left = i4;
             rect.top = i5;

@@ -17,14 +17,14 @@ import kotlin.jvm.internal.AbstractC4394;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p054.InterfaceC6559;
-import p316.C8672;
-import top.suzhelan.qstory.hook.item.C5880;
+import p054.InterfaceC6562;
+import p316.C8675;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000´\u0001\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010%\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0011\n\u0002\b\u0002\n\u0002\u0010\u0015\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0007\n\u0002\u0010$\n\u0002\b\u0002\n\u0002\u0010\u000b\n\u0002\b\f\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\u0000\n\u0002\b\u0004\n\u0002\u0010\u000e\n\u0002\b\t\n\u0002\u0010&\n\u0002\b\u0004\n\u0002\u0010\u001e\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\b&\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0005\n\u0002\u0010#\n\u0002\b\u0003\n\u0002\u0010\u001f\n\u0002\b\u0003\n\u0002\u0010'\n\u0002\b\u000b\b\u0000\u0018\u0000 \u0097\u0001*\u0004\b\u0000\u0010\u0001*\u0004\b\u0001\u0010\u00022\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u00032\u00060\u0004j\u0002`\u0005:\t\u0098\u0001\u0099\u0001GKO\u009a\u0001BG\b\u0002\u0012\f\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\u0006\u0012\u000e\u0010\b\u001a\n\u0012\u0004\u0012\u00028\u0001\u0018\u00010\u0006\u0012\u0006\u0010\n\u001a\u00020\t\u0012\u0006\u0010\u000b\u001a\u00020\t\u0012\u0006\u0010\r\u001a\u00020\f\u0012\u0006\u0010\u000e\u001a\u00020\f¢\u0006\u0004\b\u000f\u0010\u0010B\t\b\u0016¢\u0006\u0004\b\u000f\u0010\u0011B\u0011\b\u0016\u0012\u0006\u0010\u0012\u001a\u00020\f¢\u0006\u0004\b\u000f\u0010\u0013J\u0019\u0010\u0015\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0014¢\u0006\u0004\b\u0015\u0010\u0016J\u000f\u0010\u0018\u001a\u00020\u0017H\u0016¢\u0006\u0004\b\u0018\u0010\u0019J\u0017\u0010\u001b\u001a\u00020\u00172\u0006\u0010\u001a\u001a\u00028\u0000H\u0016¢\u0006\u0004\b\u001b\u0010\u001cJ\u0017\u0010\u001e\u001a\u00020\u00172\u0006\u0010\u001d\u001a\u00028\u0001H\u0016¢\u0006\u0004\b\u001e\u0010\u001cJ\u001a\u0010\u001f\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u001a\u001a\u00028\u0000H\u0096\u0002¢\u0006\u0004\b\u001f\u0010 J!\u0010!\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u001a\u001a\u00028\u00002\u0006\u0010\u001d\u001a\u00028\u0001H\u0016¢\u0006\u0004\b!\u0010\"J%\u0010%\u001a\u00020$2\u0014\u0010#\u001a\u0010\u0012\u0006\b\u0001\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0014H\u0016¢\u0006\u0004\b%\u0010&J\u0019\u0010'\u001a\u0004\u0018\u00018\u00012\u0006\u0010\u001a\u001a\u00028\u0000H\u0016¢\u0006\u0004\b'\u0010 J\u000f\u0010(\u001a\u00020$H\u0016¢\u0006\u0004\b(\u0010\u0011J\u001a\u0010+\u001a\u00020\u00172\b\u0010*\u001a\u0004\u0018\u00010)H\u0096\u0002¢\u0006\u0004\b+\u0010\u001cJ\u000f\u0010,\u001a\u00020\fH\u0016¢\u0006\u0004\b,\u0010-J\u000f\u0010/\u001a\u00020.H\u0016¢\u0006\u0004\b/\u00100J\u000f\u00102\u001a\u00020$H\u0000¢\u0006\u0004\b1\u0010\u0011J\u0017\u00105\u001a\u00020\f2\u0006\u0010\u001a\u001a\u00028\u0000H\u0000¢\u0006\u0004\b3\u00104J\u0017\u00107\u001a\u00020\u00172\u0006\u0010\u001a\u001a\u00028\u0000H\u0000¢\u0006\u0004\b6\u0010\u001cJ#\u0010<\u001a\u00020\u00172\u0012\u00109\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u000108H\u0000¢\u0006\u0004\b:\u0010;J\u001b\u0010A\u001a\u00020\u00172\n\u0010>\u001a\u0006\u0012\u0002\b\u00030=H\u0000¢\u0006\u0004\b?\u0010@J#\u0010C\u001a\u00020\u00172\u0012\u00109\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u000108H\u0000¢\u0006\u0004\bB\u0010;J\u0017\u0010F\u001a\u00020\u00172\u0006\u0010D\u001a\u00028\u0001H\u0000¢\u0006\u0004\bE\u0010\u001cJ\u001b\u0010J\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010GH\u0000¢\u0006\u0004\bH\u0010IJ\u001b\u0010N\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010KH\u0000¢\u0006\u0004\bL\u0010MJ\u001b\u0010R\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010OH\u0000¢\u0006\u0004\bP\u0010QJ\u000f\u0010S\u001a\u00020)H\u0002¢\u0006\u0004\bS\u0010TJ\u0017\u0010W\u001a\u00020$2\u0006\u0010V\u001a\u00020UH\u0002¢\u0006\u0004\bW\u0010XJ\u000f\u0010Y\u001a\u00020$H\u0002¢\u0006\u0004\bY\u0010\u0011J\u0017\u0010[\u001a\u00020$2\u0006\u0010Z\u001a\u00020\fH\u0002¢\u0006\u0004\b[\u0010\u0013J\u0017\u0010]\u001a\u00020\u00172\u0006\u0010\\\u001a\u00020\fH\u0002¢\u0006\u0004\b]\u0010^J\u0017\u0010`\u001a\u00020$2\u0006\u0010_\u001a\u00020\fH\u0002¢\u0006\u0004\b`\u0010\u0013J\u0015\u0010a\u001a\b\u0012\u0004\u0012\u00028\u00010\u0006H\u0002¢\u0006\u0004\ba\u0010bJ\u0017\u0010c\u001a\u00020\f2\u0006\u0010\u001a\u001a\u00028\u0000H\u0002¢\u0006\u0004\bc\u00104J\u0017\u0010e\u001a\u00020$2\u0006\u0010d\u001a\u00020\u0017H\u0002¢\u0006\u0004\be\u0010fJ\u0017\u0010h\u001a\u00020$2\u0006\u0010g\u001a\u00020\fH\u0002¢\u0006\u0004\bh\u0010\u0013J\u0017\u0010j\u001a\u00020\u00172\u0006\u0010i\u001a\u00020\fH\u0002¢\u0006\u0004\bj\u0010^J\u0017\u0010k\u001a\u00020\f2\u0006\u0010\u001a\u001a\u00028\u0000H\u0002¢\u0006\u0004\bk\u00104J\u0017\u0010l\u001a\u00020\f2\u0006\u0010\u001d\u001a\u00028\u0001H\u0002¢\u0006\u0004\bl\u00104J\u0017\u0010n\u001a\u00020$2\u0006\u0010m\u001a\u00020\fH\u0002¢\u0006\u0004\bn\u0010\u0013J\u0017\u0010p\u001a\u00020$2\u0006\u0010o\u001a\u00020\fH\u0002¢\u0006\u0004\bp\u0010\u0013J\u001f\u0010q\u001a\u00020\u00172\u000e\u0010*\u001a\n\u0012\u0002\b\u0003\u0012\u0002\b\u00030\u0014H\u0002¢\u0006\u0004\bq\u0010rJ#\u0010s\u001a\u00020\u00172\u0012\u00109\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u000108H\u0002¢\u0006\u0004\bs\u0010;J)\u0010t\u001a\u00020\u00172\u0018\u0010#\u001a\u0014\u0012\u0010\u0012\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u0001080=H\u0003¢\u0006\u0004\bt\u0010@R\u001c\u0010\u0007\u001a\b\u0012\u0004\u0012\u00028\u00000\u00068\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\u0007\u0010uR\u001e\u0010\b\u001a\n\u0012\u0004\u0012\u00028\u0001\u0018\u00010\u00068\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\b\u0010uR\u0016\u0010\n\u001a\u00020\t8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\n\u0010vR\u0016\u0010\u000b\u001a\u00020\t8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\u000b\u0010vR\u0016\u0010\r\u001a\u00020\f8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\r\u0010wR\u0016\u0010\u000e\u001a\u00020\f8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b\u000e\u0010wR\u0016\u0010x\u001a\u00020\f8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\bx\u0010wR\u0016\u0010y\u001a\u00020\f8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\by\u0010wR$\u0010z\u001a\u00020\f2\u0006\u0010\u001d\u001a\u00020\f8\u0016@RX\u0096\u000e¢\u0006\f\n\u0004\bz\u0010w\u001a\u0004\b{\u0010-R\u001e\u0010}\u001a\n\u0012\u0004\u0012\u00028\u0000\u0018\u00010|8\u0002@\u0002X\u0082\u000e¢\u0006\u0006\n\u0004\b}\u0010~R!\u0010\u0080\u0001\u001a\n\u0012\u0004\u0012\u00028\u0001\u0018\u00010\u007f8\u0002@\u0002X\u0082\u000e¢\u0006\b\n\u0006\b\u0080\u0001\u0010\u0081\u0001R(\u0010\u0083\u0001\u001a\u0011\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u0001\u0018\u00010\u0082\u00018\u0002@\u0002X\u0082\u000e¢\u0006\b\n\u0006\b\u0083\u0001\u0010\u0084\u0001R(\u0010\u0085\u0001\u001a\u00020\u00172\u0006\u0010\u001d\u001a\u00020\u00178\u0000@BX\u0080\u000e¢\u0006\u000f\n\u0006\b\u0085\u0001\u0010\u0086\u0001\u001a\u0005\b\u0087\u0001\u0010\u0019R\u001e\u0010\u008b\u0001\u001a\t\u0012\u0004\u0012\u00028\u00000\u0088\u00018VX\u0096\u0004¢\u0006\b\u001a\u0006\b\u0089\u0001\u0010\u008a\u0001R\u001e\u0010\u008f\u0001\u001a\t\u0012\u0004\u0012\u00028\u00010\u008c\u00018VX\u0096\u0004¢\u0006\b\u001a\u0006\b\u008d\u0001\u0010\u008e\u0001R+\u0010\u0092\u0001\u001a\u0016\u0012\u0011\u0012\u000f\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0090\u00010\u0088\u00018VX\u0096\u0004¢\u0006\b\u001a\u0006\b\u0091\u0001\u0010\u008a\u0001R\u0016\u0010\u0094\u0001\u001a\u00020\f8@X\u0080\u0004¢\u0006\u0007\u001a\u0005\b\u0093\u0001\u0010-R\u0016\u0010\u0096\u0001\u001a\u00020\f8BX\u0082\u0004¢\u0006\u0007\u001a\u0005\b\u0095\u0001\u0010-¨\u0006\u009b\u0001"}, d2 = {"Lkotlin/collections/builders/MapBuilder;", "K", "V", "", "Ljava/io/Serializable;", "Lkotlin/io/Serializable;", "", "keysArray", "valuesArray", "", "presenceArray", "hashArray", "", "maxProbeDistance", "length", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "([Ljava/lang/Object;[Ljava/lang/Object;[I[III)V", "()V", "initialCapacity", "(I)V", "", "build", "()Ljava/util/Map;", "", "isEmpty", "()Z", "key", "containsKey", "(Ljava/lang/Object;)Z", "value", "containsValue", "get", "(Ljava/lang/Object;)Ljava/lang/Object;", "put", "(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;", "from", "Lkotlin/飘花落叶言子楪兰苏哲世;", "putAll", "(Ljava/util/Map;)V", "remove", "clear", "", "other", "equals", "hashCode", "()I", "", "toString", "()Ljava/lang/String;", "checkIsMutable$kotlin_stdlib", "checkIsMutable", "addKey$kotlin_stdlib", "(Ljava/lang/Object;)I", "addKey", "removeKey$kotlin_stdlib", "removeKey", "", "entry", "containsEntry$kotlin_stdlib", "(Ljava/util/Map$Entry;)Z", "containsEntry", "", "m", "containsAllEntries$kotlin_stdlib", "(Ljava/util/Collection;)Z", "containsAllEntries", "removeEntry$kotlin_stdlib", "removeEntry", "element", "removeValue$kotlin_stdlib", "removeValue", "Lkotlin/collections/builders/飘花落叶言子楪世兰哲苏;", "keysIterator$kotlin_stdlib", "()Lkotlin/collections/builders/飘花落叶言子楪世兰哲苏;", "keysIterator", "Lkotlin/collections/builders/飘花落叶言子楪苏世哲兰;", "valuesIterator$kotlin_stdlib", "()Lkotlin/collections/builders/飘花落叶言子楪苏世哲兰;", "valuesIterator", "Lkotlin/collections/builders/飘花落叶言子楪世哲兰苏;", "entriesIterator$kotlin_stdlib", "()Lkotlin/collections/builders/飘花落叶言子楪世哲兰苏;", "entriesIterator", "writeReplace", "()Ljava/lang/Object;", "Ljava/io/ObjectInputStream;", "input", "readObject", "(Ljava/io/ObjectInputStream;)V", "registerModification", "n", "ensureExtraCapacity", "extraCapacity", "shouldCompact", "(I)Z", "minCapacity", "ensureCapacity", "allocateValuesArray", "()[Ljava/lang/Object;", "hash", "updateHashArray", "compact", "(Z)V", "newHashSize", "rehash", "i", "putRehash", "findKey", "findValue", "index", "removeEntryAt", "removedHash", "removeHashAt", "contentEquals", "(Ljava/util/Map;)Z", "putEntry", "putAllEntries", "[Ljava/lang/Object;", "[I", "I", "hashShift", "modCount", "size", "getSize", "Lkotlin/collections/builders/飘花落叶言子楪苏哲世兰;", "keysView", "Lkotlin/collections/builders/飘花落叶言子楪苏哲世兰;", "Lkotlin/collections/builders/飘花落叶言子楪苏哲兰世;", "valuesView", "Lkotlin/collections/builders/飘花落叶言子楪苏哲兰世;", "Lkotlin/collections/builders/飘花落叶言子楪苏世兰哲;", "entriesView", "Lkotlin/collections/builders/飘花落叶言子楪苏世兰哲;", "isReadOnly", "Z", "isReadOnly$kotlin_stdlib", "", "getKeys", "()Ljava/util/Set;", "keys", "", "getValues", "()Ljava/util/Collection;", "values", "", "getEntries", "entries", "getCapacity$kotlin_stdlib", "capacity", "getHashSize", "hashSize", "Companion", "kotlin/collections/builders/飘花落叶言子楪世哲苏兰", "androidx/core/view/飘花落叶言子世兰楪苏哲", "kotlin/collections/builders/飘花落叶言子楪世兰苏哲", "kotlin-stdlib"}, k = 1, mv = {2, 3, 0}, xi = 48)
-public final class MapBuilder<K, V> implements Map<K, V>, Serializable, InterfaceC6559 {
+public final class MapBuilder<K, V> implements Map<K, V>, Serializable, InterfaceC6562 {
     public static final C4315 Companion = new C4315();
     private static final MapBuilder Empty;
     private static final int INITIAL_CAPACITY = 8;
@@ -54,7 +54,7 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
     /* JADX WARN: Illegal instructions before constructor call */
     public MapBuilder(int i) {
         if (i < 0) {
-            C5880.m11230("capacity must be non-negative.");
+            C5919.m11249("capacity must be non-negative.");
             throw null;
         }
         Object[] objArr = new Object[i];
@@ -71,7 +71,7 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
         }
         int capacity$kotlin_stdlib = getCapacity$kotlin_stdlib();
         if (capacity$kotlin_stdlib < 0) {
-            C5880.m11230("capacity must be non-negative.");
+            C5919.m11249("capacity must be non-negative.");
             return null;
         }
         V[] vArr2 = (V[]) new Object[capacity$kotlin_stdlib];
@@ -105,9 +105,9 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
             }
             i2++;
         }
-        C8672.m14342(this.keysArray, i3, i);
+        C8675.m14344(this.keysArray, i3, i);
         if (vArr != null) {
-            C8672.m14342(vArr, i3, this.length);
+            C8675.m14344(vArr, i3, this.length);
         }
         this.length = i3;
     }
@@ -263,7 +263,7 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
         while (i < this.length) {
             int i2 = i + 1;
             if (!putRehash(i)) {
-                C5880.m11233("This cannot happen with fixed magic multiplier and grow-only hash array. Have object hashCodes changed?");
+                C5919.m11250("This cannot happen with fixed magic multiplier and grow-only hash array. Have object hashCodes changed?");
                 return;
             }
             i = i2;
@@ -383,7 +383,7 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
 
     public final void checkIsMutable$kotlin_stdlib() {
         if (this.isReadOnly) {
-            C5553.m10824();
+            C5553.m10825();
         }
     }
 
@@ -407,10 +407,10 @@ public final class MapBuilder<K, V> implements Map<K, V>, Serializable, Interfac
                 }
             }
         }
-        C8672.m14342(this.keysArray, 0, this.length);
+        C8675.m14344(this.keysArray, 0, this.length);
         V[] vArr = this.valuesArray;
         if (vArr != null) {
-            C8672.m14342(vArr, 0, this.length);
+            C8675.m14344(vArr, 0, this.length);
         }
         this.size = 0;
         this.length = 0;

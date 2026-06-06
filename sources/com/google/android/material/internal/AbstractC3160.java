@@ -8,10 +8,10 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.Gravity;
 import androidx.appcompat.widget.AbstractC0166;
-import p314.AbstractC8666;
+import p314.AbstractC8669;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3160 extends AbstractC0166 {
 
@@ -41,7 +41,7 @@ public abstract class AbstractC3160 extends AbstractC0166 {
         this.f10512 = true;
         this.f10511 = false;
         AbstractC3159.m7199(context, attributeSet, 0, 0);
-        int[] iArr = AbstractC8666.f24450;
+        int[] iArr = AbstractC8669.f24452;
         AbstractC3159.m7198(context, attributeSet, iArr, 0, 0, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, 0, 0);
         this.f10513 = typedArrayObtainStyledAttributes.getInt(1, this.f10513);

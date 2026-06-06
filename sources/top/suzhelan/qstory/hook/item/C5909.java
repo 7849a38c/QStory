@@ -1,195 +1,330 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.content.Context;
 import android.os.Bundle;
-import android.os.Process;
-import android.util.AttributeSet;
+import android.os.Handler;
+import android.os.Looper;
+import androidx.appcompat.app.RunnableC0062;
+import androidx.compose.runtime.internal.C1245;
+import com.alibaba.fastjson2.JSONObject;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
+import de.robv.android.xposed.XC_MethodHook;
 import de.robv.android.xposed.XposedHelpers;
-import java.lang.reflect.Field;
-import java.lang.reflect.Method;
-import java.lang.reflect.Modifier;
-import java.util.Iterator;
-import java.util.List;
-import java.util.concurrent.ConcurrentHashMap;
-import kotlin.Metadata;
+import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
-import net.bytebuddy.description.method.MethodDescription;
-import org.json.JSONObject;
-import p026.AbstractC6289;
-import p032.AbstractC6314;
+import lin.xposed.hook.javaplugin.PluginCallback;
+import lin.xposed.hook.util.qq.QQEnvTool;
+import p010.C6158;
+import p032.AbstractC6317;
+import p032.C6316;
+import p035.C6341;
+import p035.RunnableC6339;
+import p349.C8865;
+import top.suzhelan.qstory.hook.item.chat.C5828;
+import top.suzhelan.qstory.hook.item.chat.C5851;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子楪兰哲世苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5909 extends AbstractC6289 {
+public final class C5909 extends XC_MethodHook {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final ConcurrentHashMap f16095 = new ConcurrentHashMap();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16094;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static String m11246() {
-        Object next;
-        try {
-            int iMyPid = Process.myPid();
-            Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540617606549753523L));
-            Object objM11247 = m11247();
-            if (objM11247 != null) {
-                Object objInvoke = clsM11833.getMethod(AbstractC3056.m6668(-3540617486290669235L), null).invoke(objM11247, null);
-                List list = objInvoke instanceof List ? (List) objInvoke : null;
-                if (list != null) {
-                    Iterator it = list.iterator();
-                    while (true) {
-                        if (!it.hasNext()) {
-                            next = null;
-                            break;
+    public C5909(C5828 c5828) {
+        this.f16094 = 25;
+    }
+
+    public void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        int i = 0;
+        switch (this.f16094) {
+            case 0:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object result = methodHookParam.getResult();
+                if (result != null) {
+                    try {
+                        int intField = XposedHelpers.getIntField(result, AbstractC3056.m6668(-3937732214419359143L));
+                        if (intField == 201 || intField == 202) {
+                            XposedHelpers.setBooleanField(result, AbstractC3056.m6668(-3937732227304261031L), false);
+                            XposedHelpers.setIntField(result, AbstractC3056.m6668(-3937732214419359143L), 0);
                         }
-                        next = it.next();
-                        Field declaredField = next != null ? next.getClass().getDeclaredField(AbstractC3056.m6668(-3540619938716995251L)) : null;
-                        if (declaredField != null) {
-                            declaredField.setAccessible(true);
-                        }
-                        Object obj = declaredField != null ? declaredField.get(next) : null;
-                        Integer num = obj instanceof Integer ? (Integer) obj : null;
-                        if (num != null && num.intValue() == iMyPid) {
-                            break;
-                        }
+                    } catch (Exception unused) {
+                        return;
                     }
-                    if (next != null) {
-                        Field declaredField2 = next.getClass().getDeclaredField(AbstractC3056.m6668(-3540619921537126067L));
-                        declaredField2.setAccessible(true);
-                        Object obj2 = declaredField2.get(next);
-                        if (obj2 instanceof String) {
-                            return (String) obj2;
-                        }
-                    }
-                }
-            }
-        } catch (Exception unused) {
-        }
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static Object m11247() {
-        try {
-            Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540619869997518515L));
-            Field declaredField = clsM11833.getDeclaredField(AbstractC3056.m6668(-3540620316674117299L));
-            declaredField.setAccessible(true);
-            Object obj = declaredField.get(null);
-            String str = obj instanceof String ? (String) obj : null;
-            Context contextM11248 = m11248();
-            if (contextM11248 != null) {
-                return clsM11833.getMethod(AbstractC3056.m6668(-3540620243659673267L), String.class).invoke(contextM11248, str);
-            }
-        } catch (Exception unused) {
-        }
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static Context m11248() {
-        try {
-            Object objInvoke = Class.forName(AbstractC3056.m6668(-3540620153465360051L)).getDeclaredMethod(AbstractC3056.m6668(-3540620548602351283L), null).invoke(null, null);
-            Thread thread = objInvoke instanceof Thread ? (Thread) objInvoke : null;
-            if (thread != null) {
-                Field declaredField = thread.getClass().getDeclaredField(AbstractC3056.m6668(-3540620505652678323L));
-                declaredField.setAccessible(true);
-                Object obj = declaredField.get(thread);
-                Method declaredMethod = obj != null ? obj.getClass().getDeclaredMethod(AbstractC3056.m6668(-3540450339048410803L), null) : null;
-                if (declaredMethod != null) {
-                    declaredMethod.setAccessible(true);
-                }
-                Object objInvoke2 = declaredMethod != null ? declaredMethod.invoke(obj, null) : null;
-                if (objInvoke2 instanceof Context) {
-                    return (Context) objInvoke2;
-                }
-            }
-        } catch (Exception unused) {
-        }
-        return null;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static final String m11249(C5909 c5909, String str) {
-        try {
-            JSONObject jSONObject = new JSONObject(str);
-            String strOptString = jSONObject.optString(AbstractC3056.m6668(-3540617387506421427L), AbstractC3056.m6668(-3540498958078201523L));
-            String strOptString2 = jSONObject.optString(AbstractC3056.m6668(-3540653826008960691L), AbstractC3056.m6668(-3540498958078201523L));
-            String strM6668 = AbstractC3056.m6668(-3540620101925752499L);
-            jSONObject.put(AbstractC3056.m6668(-3540617387506421427L), strOptString + strM6668);
-            jSONObject.put(AbstractC3056.m6668(-3540653826008960691L), strOptString2 + AbstractC3056.m6668(-3540619994551570099L));
-            String string = jSONObject.toString();
-            string.getClass();
-            return string;
-        } catch (Exception unused) {
-            return str;
-        }
-    }
-
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        Method method;
-        AbstractC3056.m6668(-3540420089593745075L);
-        classLoader.getClass();
-        Method method2 = null;
-        try {
-            Method[] declaredMethods = AbstractC6314.m11833(AbstractC3056.m6668(-3540618628751969971L)).getDeclaredMethods();
-            AbstractC3056.m6668(-3540661110273494707L);
-            declaredMethods.getClass();
-            int length = declaredMethods.length;
-            int i = 0;
-            while (true) {
-                if (i >= length) {
-                    method = null;
                     break;
                 }
-                method = declaredMethods[i];
-                if (Modifier.isPublic(method.getModifiers()) && AbstractC4394.m8917(method.getName(), AbstractC3056.m6668(-3540507006846914227L)) && method.getParameterTypes().length == 1 && AbstractC4394.m8917(method.getParameterTypes()[0], Bundle.class)) {
+                break;
+            case 9:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(0);
+                break;
+            case 11:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                C6316 c6316M11825 = C6316.m11825(AbstractC3056.m6668(-3937741732066887079L));
+                AbstractC3056.m6668(-3937741495843685799L);
+                String strM6668 = AbstractC3056.m6668(-3937741504433620391L);
+                C1245 c1245 = c6316M11825.f17409;
+                c1245.f3617 = strM6668;
+                c1245.f3618 = new Class[]{String.class};
+                methodHookParam.setResult(c6316M11825.m11828(null, AbstractC3056.m6668(-3937741401354405287L)));
+                break;
+            case 24:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(AbstractC3056.m6668(-3937561979095614887L));
+                break;
+            case 26:
+                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC6339(methodHookParam, i), 200L);
+                break;
+            case 27:
+                C8865.m14509().m14504().mo11106(new C5851(new C6341(0), 5));
+                break;
+            case 28:
+                new Handler(Looper.getMainLooper()).post(new RunnableC0062(methodHookParam, 15));
+                break;
+            default:
+                super.afterHookedMethod(methodHookParam);
+                break;
+        }
+    }
+
+    public void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        switch (this.f16094) {
+            case 1:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object[] objArr = methodHookParam.args;
+                AbstractC3056.m6668(-3937732158584784295L);
+                objArr.getClass();
+                Object objM8845 = AbstractC4346.m8845(1, objArr);
+                if (objM8845 != null) {
+                    try {
+                        int intField = XposedHelpers.getIntField(objM8845, AbstractC3056.m6668(-3937732076980405671L));
+                        if (intField == 201 || intField == 202) {
+                            XposedHelpers.setIntField(objM8845, AbstractC3056.m6668(-3937732076980405671L), 0);
+                        }
+                    } catch (Exception unused) {
+                        return;
+                    }
                     break;
+                }
+                break;
+            case 2:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object obj = methodHookParam.args[0];
+                Bundle bundle = obj instanceof Bundle ? (Bundle) obj : null;
+                if (bundle != null && bundle.getInt(AbstractC3056.m6668(-3937609880865867175L), -1) == 0) {
+                    int i = bundle.getInt(AbstractC3056.m6668(-3937730019691070887L), 0);
+                    String string = bundle.getString(AbstractC3056.m6668(-3937730032575972775L));
+                    if (i != 0 && string != null && string.length() != 0) {
+                        bundle.putInt(AbstractC3056.m6668(-3937730019691070887L), 0);
+                        bundle.putString(AbstractC3056.m6668(-3937730032575972775L), AbstractC3056.m6668(-3937561979095614887L));
+                        break;
+                    }
+                }
+                break;
+            case 3:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 4:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 5:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 6:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 7:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 8:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 9:
+            case 11:
+            case 24:
+            case 26:
+            case 27:
+            case 28:
+            default:
+                super.beforeHookedMethod(methodHookParam);
+                break;
+            case 10:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(0);
+                break;
+            case 12:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 13:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 14:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 15:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object obj2 = methodHookParam.args[0];
+                AbstractC3056.m6668(-3937753135205057959L);
+                obj2.getClass();
+                if (((Integer) obj2).intValue() > 0) {
+                    methodHookParam.args[0] = 0;
+                }
+                break;
+            case 16:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(Boolean.TRUE);
+                break;
+            case 17:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object[] objArr2 = methodHookParam.args;
+                if (objArr2.length == 3) {
+                    Object obj3 = objArr2[2];
+                    AbstractC3056.m6668(-3937759461691884967L);
+                    obj3.getClass();
+                    if (!AbstractC4394.m8917(String.valueOf(((Long) obj3).longValue()), QQEnvTool.getCurrentUin())) {
+                        methodHookParam.setResult(Boolean.FALSE);
+                    }
+                }
+                break;
+            case 18:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object[] objArr3 = methodHookParam.args;
+                if (objArr3.length == 2) {
+                    Object obj4 = objArr3[0];
+                    AbstractC3056.m6668(-3937759461691884967L);
+                    obj4.getClass();
+                    if (!AbstractC4394.m8917(String.valueOf(((Long) obj4).longValue()), QQEnvTool.getCurrentUin())) {
+                        methodHookParam.setResult(Boolean.FALSE);
+                    }
+                }
+                break;
+            case 19:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult((Object) null);
+                break;
+            case 20:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                try {
+                    Object obj5 = methodHookParam.args[0];
+                    AbstractC3056.m6668(-3937753135205057959L);
+                    obj5.getClass();
+                    int iIntValue = ((Integer) obj5).intValue();
+                    Object obj6 = methodHookParam.thisObject;
+                    try {
+                        XposedHelpers.setIntField(obj6, AbstractC3056.m6668(-3937765431696426407L), iIntValue);
+                        XposedHelpers.setObjectField(obj6, AbstractC3056.m6668(-3937765418811524519L), String.valueOf(iIntValue));
+                        break;
+                    } catch (NoSuchFieldError unused2) {
+                    }
+                    methodHookParam.setResult((Object) null);
+                } catch (Exception unused3) {
+                    return;
+                }
+                break;
+            case 21:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.args[2] = Integer.MAX_VALUE;
+                break;
+            case 22:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(-1);
+                break;
+            case 23:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                methodHookParam.setResult(-1);
+                break;
+            case 25:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                Object obj7 = methodHookParam.args[0];
+                AbstractC3056.m6668(-3937759461691884967L);
+                obj7.getClass();
+                long jLongValue = ((Long) obj7).longValue();
+                if (jLongValue > 0) {
+                    long j = jLongValue / 86400;
+                    long j2 = (jLongValue % 86400) / 3600;
+                    long j3 = (jLongValue % 3600) / 60;
+                    long j4 = jLongValue % 60;
+                    StringBuilder sb = new StringBuilder();
+                    if (j > 0) {
+                        StringBuilder sb2 = new StringBuilder();
+                        sb2.append(j);
+                        sb2.append((char) 22825);
+                        sb.append(sb2.toString());
+                    }
+                    if (j2 > 0) {
+                        StringBuilder sb3 = new StringBuilder();
+                        sb3.append(j2);
+                        sb3.append((char) 26102);
+                        sb.append(sb3.toString());
+                    }
+                    if (j3 > 0) {
+                        StringBuilder sb4 = new StringBuilder();
+                        sb4.append(j3);
+                        sb4.append((char) 20998);
+                        sb.append(sb4.toString());
+                    }
+                    if (j4 > 0 || sb.length() == 0) {
+                        StringBuilder sb5 = new StringBuilder();
+                        sb5.append(j4);
+                        sb5.append((char) 31186);
+                        sb.append(sb5.toString());
+                    }
+                    methodHookParam.setResult(sb.toString());
                 } else {
-                    i++;
+                    methodHookParam.setResult(AbstractC3056.m6668(-3937797850109576615L));
                 }
-            }
-            if (method != null) {
-                XposedBridge.hookMethod(method, new C5912(this, 2));
-            }
-            XposedBridge.hookMethod(AbstractC6314.m11833(AbstractC3056.m6668(-3540616743261327027L)).getDeclaredConstructor(Context.class, AttributeSet.class), new C5912(this, 3));
-        } catch (Exception unused) {
-        }
-        try {
-            Method[] declaredMethods2 = AbstractC6314.m11833(AbstractC3056.m6668(-3540617039614070451L)).getDeclaredMethods();
-            AbstractC3056.m6668(-3540661110273494707L);
-            declaredMethods2.getClass();
-            int length2 = declaredMethods2.length;
-            int i2 = 0;
-            while (true) {
-                if (i2 >= length2) {
-                    break;
+                break;
+            case 29:
+                Object obj8 = methodHookParam.args[0];
+                if (AbstractC3056.m6668(-3937595844912743847L).equals((String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937595797668103591L), obj8))) {
+                    C6158 c6158 = new C6158();
+                    c6158.m11582(C6158.m11577((byte[]) AbstractC6317.m11831(byte[].class, AbstractC3056.m6668(-3937595595804640679L), obj8)));
+                    JSONObject jSONObjectM11583 = c6158.m11583();
+                    JSONObject jSONObject = jSONObjectM11583.getJSONObject(AbstractC3056.m6668(-3937595638754313639L)).getJSONObject(AbstractC3056.m6668(-3937595612984509863L));
+                    if (jSONObject.getIntValue(AbstractC3056.m6668(-3937595638754313639L)) == 732 && jSONObject.getIntValue(AbstractC3056.m6668(-3937595612984509863L)) == 12) {
+                        JSONObject jSONObject2 = jSONObjectM11583.getJSONObject(AbstractC3056.m6668(-3937595638754313639L)).getJSONObject(AbstractC3056.m6668(-3937595621574444455L)).getJSONObject(AbstractC3056.m6668(-3937595612984509863L));
+                        String strValueOf = String.valueOf(jSONObject2.getIntValue(AbstractC3056.m6668(-3937595638754313639L)));
+                        String string2 = jSONObject2.getString(AbstractC3056.m6668(-3937595527085163943L));
+                        JSONObject jSONObject3 = jSONObject2.getJSONObject(AbstractC3056.m6668(-3937595535675098535L)).getJSONObject(AbstractC3056.m6668(-3937595621574444455L));
+                        PluginCallback.onTroopBanInfo(strValueOf, QQEnvTool.getUinFromUid(jSONObject3.getString(AbstractC3056.m6668(-3937595638754313639L))), QQEnvTool.getUinFromUid(string2), jSONObject3.getLong(AbstractC3056.m6668(-3937595612984509863L)).longValue());
+                        break;
+                    }
                 }
-                Method method3 = declaredMethods2[i2];
-                if (Modifier.isPublic(method3.getModifiers()) && AbstractC4394.m8917(method3.getReturnType(), Void.TYPE) && method3.getParameterTypes().length == 1 && method3.getParameterTypes()[0].getName().equals(AbstractC3056.m6668(-3540463653447028403L))) {
-                    method2 = method3;
-                    break;
-                }
-                i2++;
-            }
-            if (method2 != null) {
-                XposedBridge.hookMethod(method2, new C5912(this, 1));
-            }
-        } catch (Exception unused2) {
+                break;
         }
-        try {
-            XposedHelpers.findAndHookMethod(AbstractC6314.m11833(AbstractC3056.m6668(-3540617361736617651L)), AbstractC3056.m6668(-3540617159873154739L), new Object[]{String.class, byte[].class, new C5912(this, 0)});
-        } catch (Exception unused3) {
-        }
-    }
-
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540618727536217779L);
     }
 }

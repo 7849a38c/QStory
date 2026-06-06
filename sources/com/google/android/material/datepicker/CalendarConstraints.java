@@ -4,9 +4,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import java.util.Arrays;
 import java.util.Objects;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CalendarConstraints implements Parcelable {
     public static final Parcelable.Creator<CalendarConstraints> CREATOR = new C3129();
@@ -32,7 +32,7 @@ public final class CalendarConstraints implements Parcelable {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final Month f10235;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface DateValidator extends Parcelable {
         /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
         boolean mo7104(long j);
@@ -48,15 +48,15 @@ public final class CalendarConstraints implements Parcelable {
         this.f10229 = i;
         this.f10234 = dateValidator;
         if (month3 != null && month.f10268.compareTo(month3.f10268) > 0) {
-            C5880.m11230("start Month cannot be after current Month");
+            C5919.m11249("start Month cannot be after current Month");
             throw null;
         }
         if (month3 != null && month3.f10268.compareTo(month2.f10268) > 0) {
-            C5880.m11230("current Month cannot be after end Month");
+            C5919.m11249("current Month cannot be after end Month");
             throw null;
         }
         if (i < 0 || i > AbstractC3120.m7148(null).getMaximum(7)) {
-            C5880.m11230("firstDayOfWeek is not valid");
+            C5919.m11249("firstDayOfWeek is not valid");
             throw null;
         }
         this.f10232 = month.m7129(month2) + 1;

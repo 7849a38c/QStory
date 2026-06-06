@@ -1,24 +1,25 @@
 package p056;
 
+import androidx.activity.AbstractC0053;
 import kotlin.jvm.internal.AbstractC4394;
-import p087.AbstractC7140;
-import p089.InterfaceC7177;
+import p087.AbstractC7143;
+import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪苏哲子兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪苏兰哲子, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6604 implements InterfaceC6809, InterfaceC6836 {
+@InterfaceC7180
+public final class C6604 implements InterfaceC6826 {
     public static final C6605 Companion = new C6605();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6812 f17986;
+    public final String f17985;
 
-    public /* synthetic */ C6604(int i, InterfaceC6812 interfaceC6812) {
+    public /* synthetic */ C6604(int i, String str) {
         if (1 == (i & 1)) {
-            this.f17986 = interfaceC6812;
+            this.f17985 = str;
         } else {
-            AbstractC7140.m12394(i, 1, C6606.f17987.getDescriptor());
+            AbstractC7143.m12393(i, 1, C6606.f17986.getDescriptor());
             throw null;
         }
     }
@@ -27,19 +28,14 @@ public final class C6604 implements InterfaceC6809, InterfaceC6836 {
         if (this == obj) {
             return true;
         }
-        return (obj instanceof C6604) && AbstractC4394.m8917(this.f17986, ((C6604) obj).f17986);
-    }
-
-    @Override // p056.InterfaceC6836
-    public final InterfaceC6812 getMethod() {
-        return this.f17986;
+        return (obj instanceof C6604) && AbstractC4394.m8917(this.f17985, ((C6604) obj).f17985);
     }
 
     public final int hashCode() {
-        return this.f17986.hashCode();
+        return this.f17985.hashCode();
     }
 
     public final String toString() {
-        return "UnknownMethodRequestOrNotification(method=" + this.f17986 + ')';
+        return AbstractC0053.m155(new StringBuilder("UnknownReference(type="), this.f17985, ')');
     }
 }

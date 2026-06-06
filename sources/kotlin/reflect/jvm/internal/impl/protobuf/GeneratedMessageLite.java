@@ -9,10 +9,10 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class GeneratedMessageLite extends AbstractC4712 implements Serializable {
     public GeneratedMessageLite() {
@@ -25,7 +25,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             String name = cls.getName();
             String strValueOf = String.valueOf(str);
             StringBuilder sb = new StringBuilder(strValueOf.length() + name.length() + 45);
-            AbstractC6133.m11530(sb, "Generated message class \"", name, "\" missing method \"", strValueOf);
+            AbstractC6136.m11530(sb, "Generated message class \"", name, "\" missing method \"", strValueOf);
             sb.append("\".");
             throw new RuntimeException(sb.toString(), e);
         }
@@ -96,7 +96,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
     public GeneratedMessageLite(AbstractC4728 abstractC4728) {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class ExtendableMessage<MessageType extends ExtendableMessage<MessageType>> extends GeneratedMessageLite implements InterfaceC4699 {
         private final C4730 extensions;
 
@@ -110,7 +110,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             if (c4724.f13798 == getDefaultInstanceForType()) {
                 return;
             }
-            C5880.m11230("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
+            C5919.m11249("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
         }
 
         public boolean extensionsAreInitialized() {
@@ -178,7 +178,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             C4723 c4723 = c4724.f13795;
             c4730.getClass();
             if (!c4723.f13790) {
-                C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+                C5919.m11249("getRepeatedField() can only be called on repeated fields.");
                 return 0;
             }
             Object obj = c4730.f13809.get(c4723);
@@ -199,7 +199,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
             if (!c4723.f13790) {
                 return c4730.f13809.get(c4723) != null;
             }
-            C5880.m11230("hasField() can only be called on non-repeated fields.");
+            C5919.m11249("hasField() can only be called on non-repeated fields.");
             return false;
         }
 
@@ -245,7 +245,7 @@ public abstract class GeneratedMessageLite extends AbstractC4712 implements Seri
                 }
                 throw new IndexOutOfBoundsException();
             }
-            C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
             return null;
         }
     }

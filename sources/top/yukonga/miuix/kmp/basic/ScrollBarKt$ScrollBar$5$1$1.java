@@ -13,21 +13,21 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "top.yukonga.miuix.kmp.basic.ScrollBarKt$ScrollBar$5$1$1", f = "ScrollBar.kt", l = {345, 368}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.yukonga.miuix.kmp.basic.ScrollBarKt$ScrollBar$5$1$1", f = "ScrollBar.kt", l = {345, 368}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 3, 0})
-final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implements InterfaceC6550 {
+final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
     final /* synthetic */ float $beforeTrackPaddingPx;
     final /* synthetic */ InterfaceC1395 $hideJob$delegate;
     final /* synthetic */ InterfaceC1395 $isDragging$delegate;
     final /* synthetic */ boolean $isVertical;
     final /* synthetic */ InterfaceC1397 $opacity$delegate;
-    final /* synthetic */ AbstractC5985 $sliderAdapter;
+    final /* synthetic */ AbstractC5988 $sliderAdapter;
     final /* synthetic */ float $touchTargetPx;
     float F$0;
     float F$1;
@@ -38,7 +38,7 @@ final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implemen
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ScrollBarKt$ScrollBar$5$1$1(boolean z, float f, AbstractC5985 abstractC5985, float f2, InterfaceC1395 interfaceC1395, InterfaceC1397 interfaceC1397, InterfaceC1395 interfaceC13952, InterfaceC4356<? super ScrollBarKt$ScrollBar$5$1$1> interfaceC4356) {
+    public ScrollBarKt$ScrollBar$5$1$1(boolean z, float f, AbstractC5988 abstractC5988, float f2, InterfaceC1395 interfaceC1395, InterfaceC1397 interfaceC1397, InterfaceC1395 interfaceC13952, InterfaceC4356<? super ScrollBarKt$ScrollBar$5$1$1> interfaceC4356) {
         super(2, interfaceC4356);
         this.$isVertical = z;
         this.$touchTargetPx = f;
@@ -48,7 +48,7 @@ final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implemen
         this.$hideJob$delegate = interfaceC13952;
     }
 
-    private static final C5175 invokeSuspend$lambda$0(AbstractC5985 abstractC5985, C1643 c1643) {
+    private static final C5175 invokeSuspend$lambda$0(AbstractC5988 abstractC5988, C1643 c1643) {
         AbstractC1646.m3021(c1643, false);
         throw null;
     }
@@ -60,7 +60,7 @@ final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implemen
         return scrollBarKt$ScrollBar$5$1$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ScrollBarKt$ScrollBar$5$1$1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -82,7 +82,7 @@ final class ScrollBarKt$ScrollBar$5$1$1 extends RestrictedSuspendLambda implemen
         } else {
             if (i != 1) {
                 if (i != 2) {
-                    C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                    C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 AbstractC5184.m10206(obj);

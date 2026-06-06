@@ -4,15 +4,15 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p056.InterfaceC6657;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p056.InterfaceC6660;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.shared.AbstractTransport$_onMessage$1", f = "Transport.kt", l = {65, 66}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.shared.AbstractTransport$_onMessage$1", f = "Transport.kt", l = {65, 66}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"L飘花落叶言世子楪兰苏哲/飘花落叶言子哲世楪兰苏;", "it", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(L飘花落叶言世子楪兰苏哲/飘花落叶言子哲世楪兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class AbstractTransport$_onMessage$1 extends SuspendLambda implements InterfaceC6550 {
+final class AbstractTransport$_onMessage$1 extends SuspendLambda implements InterfaceC6553 {
     /* synthetic */ Object L$0;
     int label;
     final /* synthetic */ AbstractC4305 this$0;
@@ -30,9 +30,9 @@ final class AbstractTransport$_onMessage$1 extends SuspendLambda implements Inte
         return abstractTransport$_onMessage$1;
     }
 
-    @Override // p052.InterfaceC6550
-    public final Object invoke(InterfaceC6657 interfaceC6657, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((AbstractTransport$_onMessage$1) create(interfaceC6657, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6553
+    public final Object invoke(InterfaceC6660 interfaceC6660, InterfaceC4356<? super C5175> interfaceC4356) {
+        return ((AbstractTransport$_onMessage$1) create(interfaceC6660, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:14:0x0042, code lost:
@@ -59,18 +59,18 @@ final class AbstractTransport$_onMessage$1 extends SuspendLambda implements Inte
             goto L45
         L11:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r2
         L17:
             java.lang.Object r1 = r5.L$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r1 = (p056.InterfaceC6657) r1
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r1 = (p056.InterfaceC6660) r1
             kotlin.AbstractC5184.m10206(r6)
             goto L36
         L1f:
             kotlin.AbstractC5184.m10206(r6)
             java.lang.Object r6 = r5.L$0
             r1 = r6
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r1 = (p056.InterfaceC6657) r1
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r1 = (p056.InterfaceC6660) r1
             io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪世苏哲兰 r6 = r5.this$0
             kotlinx.coroutines.飘花落叶言子楪哲兰世苏 r6 = r6.f12871
             r5.L$0 = r1

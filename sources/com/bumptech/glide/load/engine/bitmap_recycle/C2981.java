@@ -10,10 +10,10 @@ import java.util.Map;
 import java.util.NavigableMap;
 import java.util.TreeMap;
 import net.bytebuddy.pool.TypePool;
-import p222.AbstractC7984;
+import p222.AbstractC7988;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.bitmap_recycle.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2981 {
 
@@ -76,7 +76,7 @@ public final class C2981 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final void m6406(Bitmap bitmap) {
-        int iM13428 = AbstractC7984.m13428(bitmap);
+        int iM13440 = AbstractC7988.m13440(bitmap);
         Bitmap.Config config = bitmap.getConfig();
         C2974 c2974 = this.f9432;
         InterfaceC2979 interfaceC2979M6392 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
@@ -84,7 +84,7 @@ public final class C2981 {
             interfaceC2979M6392 = c2974.m6392();
         }
         C2983 c2983 = (C2983) interfaceC2979M6392;
-        c2983.f9435 = iM13428;
+        c2983.f9435 = iM13440;
         c2983.f9434 = config;
         this.f9431.m255(c2983, bitmap);
         NavigableMap navigableMapM6407 = m6407(bitmap.getConfig());
@@ -107,14 +107,14 @@ public final class C2981 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final Bitmap m6408(int i, int i2, Bitmap.Config config) {
         Bitmap.Config[] configArr;
-        int iM13435 = AbstractC7984.m13435(config) * i * i2;
+        int iM13447 = AbstractC7988.m13447(config) * i * i2;
         C2974 c2974 = this.f9432;
         InterfaceC2979 interfaceC2979M6392 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
         if (interfaceC2979M6392 == null) {
             interfaceC2979M6392 = c2974.m6392();
         }
         C2983 c2983 = (C2983) interfaceC2979M6392;
-        c2983.f9435 = iM13435;
+        c2983.f9435 = iM13447;
         c2983.f9434 = config;
         if (Bitmap.Config.RGBA_F16.equals(config)) {
             configArr = f9426;
@@ -129,10 +129,10 @@ public final class C2981 {
                 break;
             }
             Bitmap.Config config2 = configArr[i4];
-            Integer num = (Integer) m6407(config2).ceilingKey(Integer.valueOf(iM13435));
-            if (num == null || num.intValue() > iM13435 * 8) {
+            Integer num = (Integer) m6407(config2).ceilingKey(Integer.valueOf(iM13447));
+            if (num == null || num.intValue() > iM13447 * 8) {
                 i4++;
-            } else if (num.intValue() != iM13435 || (config2 != null ? !config2.equals(config) : config != null)) {
+            } else if (num.intValue() != iM13447 || (config2 != null ? !config2.equals(config) : config != null)) {
                 c2974.m2405(c2983);
                 int iIntValue = num.intValue();
                 InterfaceC2979 interfaceC2979M63922 = (InterfaceC2979) ((ArrayDeque) c2974.f3894).poll();
@@ -167,7 +167,7 @@ public final class C2981 {
         }
         StringBuilder sb = new StringBuilder("Tried to decrement empty size, size: ");
         sb.append(num);
-        String strM6405 = m6405(AbstractC7984.m13428(bitmap), bitmap.getConfig());
+        String strM6405 = m6405(AbstractC7988.m13440(bitmap), bitmap.getConfig());
         sb.append(", removed: ");
         sb.append(strM6405);
         sb.append(", this: ");

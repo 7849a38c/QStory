@@ -10,13 +10,13 @@ import androidx.compose.ui.node.InterfaceC1791;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import androidx.compose.ui.unit.LayoutDirection;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p205.InterfaceC7891;
-import p253.AbstractC8186;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p205.InterfaceC7895;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.draw.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1436 extends AbstractC2128 implements InterfaceC1791, InterfaceC1437, InterfaceC1781 {
 
@@ -24,7 +24,7 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
     public final C1435 f4116;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public InterfaceC6554 f4117;
+    public InterfaceC6557 f4117;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
     public C1444 f4118;
@@ -32,16 +32,16 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     public boolean f4119;
 
-    public C1436(C1435 c1435, InterfaceC6554 interfaceC6554) {
+    public C1436(C1435 c1435, InterfaceC6557 interfaceC6557) {
         this.f4116 = c1435;
-        this.f4117 = interfaceC6554;
+        this.f4117 = interfaceC6557;
         c1435.f4115 = this;
-        new InterfaceC6539() { // from class: androidx.compose.ui.draw.CacheDrawModifierNodeImpl$1
+        new InterfaceC6542() { // from class: androidx.compose.ui.draw.CacheDrawModifierNodeImpl$1
             {
                 super(0);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final InterfaceC1583 invoke() {
                 C1436 c1436 = this.this$0;
                 C1444 c1444 = c1436.f4118;
@@ -104,7 +104,7 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
 
     @Override // androidx.compose.ui.draw.InterfaceC1437
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC7891 mo2563() {
+    public final InterfaceC7895 mo2563() {
         return AbstractC1785.m3336(this).f5098;
     }
 
@@ -117,7 +117,7 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
     @Override // androidx.compose.ui.draw.InterfaceC1437
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final long mo2564() {
-        return AbstractC8186.m13653(AbstractC1785.m3338(this, 4).f4997);
+        return AbstractC8189.m13654(AbstractC1785.m3338(this, 4).f4997);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1791
@@ -133,7 +133,7 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
         final C1435 c1435 = this.f4116;
         if (!z) {
             c1435.f4114 = null;
-            AbstractC1785.m3334(this, new InterfaceC6539() { // from class: androidx.compose.ui.draw.CacheDrawModifierNodeImpl$getOrBuildCachedDrawBlock$1$1
+            AbstractC1785.m3334(this, new InterfaceC6542() { // from class: androidx.compose.ui.draw.CacheDrawModifierNodeImpl$getOrBuildCachedDrawBlock$1$1
                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                 {
                     super(0);
@@ -144,7 +144,7 @@ public final class C1436 extends AbstractC2128 implements InterfaceC1791, Interf
                     this.this$0.f4117.invoke(c1435);
                 }
 
-                @Override // p052.InterfaceC6539
+                @Override // p052.InterfaceC6542
                 public /* bridge */ /* synthetic */ Object invoke() {
                     m2559invoke();
                     return C5175.f14739;

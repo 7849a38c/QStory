@@ -4,13 +4,13 @@ import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.node.InterfaceC1787;
 import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6539;
-import p176.AbstractC7736;
+import p052.InterfaceC6542;
+import p176.AbstractC7740;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1055 implements InterfaceC6539 {
+public final /* synthetic */ class C1055 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ AbstractC1054 f3133;
@@ -23,7 +23,7 @@ public final /* synthetic */ class C1055 implements InterfaceC6539 {
         this.f3133 = abstractC1054;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         InterfaceC1787 interfaceC1787;
         int i = this.f3134;
@@ -32,7 +32,7 @@ public final /* synthetic */ class C1055 implements InterfaceC6539 {
             case 0:
                 InterfaceC1016 interfaceC1016 = (InterfaceC1016) AbstractC1785.m3346(abstractC1054, AbstractC1092.f3220);
                 if (!(interfaceC1016 instanceof InterfaceC1095)) {
-                    AbstractC7736.m13056("clickable only supports IndicationNodeFactory instances provided to LocalIndication, but Indication was provided instead. Either migrate the Indication implementation to implement IndicationNodeFactory, or use the other clickable overload that takes an Indication parameter, and explicitly pass LocalIndication.current there. The Indication instance provided here was: " + interfaceC1016);
+                    AbstractC7740.m13069("clickable only supports IndicationNodeFactory instances provided to LocalIndication, but Indication was provided instead. Either migrate the Indication implementation to implement IndicationNodeFactory, or use the other clickable overload that takes an Indication parameter, and explicitly pass LocalIndication.current there. The Indication instance provided here was: " + interfaceC1016);
                 }
                 InterfaceC1095 interfaceC1095 = abstractC1054.f3122;
                 InterfaceC1095 interfaceC10952 = (InterfaceC1095) interfaceC1016;

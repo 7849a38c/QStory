@@ -23,10 +23,10 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ToStringMethod implements Implementation {
@@ -39,7 +39,7 @@ public class ToStringMethod implements Implementation {
     private final String separator;
     private final String start;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final String definer;
@@ -61,11 +61,11 @@ public class ToStringMethod implements Implementation {
         @Override // net.bytebuddy.implementation.bytecode.ByteCodeAppender
         public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription) {
             if (methodDescription.isStatic()) {
-                C5880.m11233(AbstractC2442.m4562("toString method must not be static: ", methodDescription));
+                C5919.m11250(AbstractC2442.m4562("toString method must not be static: ", methodDescription));
                 return null;
             }
             if (!methodDescription.getReturnType().asErasure().isAssignableFrom(String.class)) {
-                C5880.m11233(AbstractC2442.m4562("toString method does not return String-compatible type: ", methodDescription));
+                C5919.m11250(AbstractC2442.m4562("toString method does not return String-compatible type: ", methodDescription));
                 return null;
             }
             ArrayList arrayList = new ArrayList(Math.max(0, (this.fieldDescriptions.size() * 7) - 2) + 10);
@@ -108,14 +108,14 @@ public class ToStringMethod implements Implementation {
         }
 
         public int hashCode() {
-            return this.fieldDescriptions.hashCode() + AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.prefix), 31, this.start), 31, this.end), 31, this.separator), 31, this.definer);
+            return this.fieldDescriptions.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.prefix), 31, this.start), 31, this.end), 31, this.separator), 31, this.definer);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface PrefixResolver {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Default implements PrefixResolver {
             FULLY_QUALIFIED_CLASS_NAME { // from class: net.bytebuddy.implementation.ToStringMethod.PrefixResolver.Default.1
                 @Override // net.bytebuddy.implementation.ToStringMethod.PrefixResolver
@@ -138,7 +138,7 @@ public class ToStringMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForFixedValue implements PrefixResolver {
             private final String prefix;
@@ -168,7 +168,7 @@ public class ToStringMethod implements Implementation {
         String resolve(TypeDescription typeDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum ValueConsumer implements StackManipulation {
         BOOLEAN { // from class: net.bytebuddy.implementation.ToStringMethod.ValueConsumer.1
             @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -332,7 +332,7 @@ public class ToStringMethod implements Implementation {
         if (str != null) {
             return prefixedBy(new PrefixResolver.ForFixedValue(str));
         }
-        C5880.m11230("Prefix cannot be null");
+        C5919.m11249("Prefix cannot be null");
         return null;
     }
 
@@ -358,7 +358,7 @@ public class ToStringMethod implements Implementation {
         if (strResolve != null) {
             return new Appender(strResolve, this.start, this.end, this.separator, this.definer, target.getInstrumentedType().getDeclaredFields().filter(ElementMatchers.not(ElementMatchers.isStatic().or(this.ignored))));
         }
-        C5880.m11233("Prefix for toString method cannot be null");
+        C5919.m11250("Prefix for toString method cannot be null");
         return null;
     }
 
@@ -374,7 +374,7 @@ public class ToStringMethod implements Implementation {
     }
 
     public int hashCode() {
-        return this.ignored.hashCode() + AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539((this.prefixResolver.hashCode() + (getClass().hashCode() * 31)) * 31, 31, this.start), 31, this.end), 31, this.separator), 31, this.definer);
+        return this.ignored.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539(AbstractC6136.m11539((this.prefixResolver.hashCode() + (getClass().hashCode() * 31)) * 31, 31, this.start), 31, this.end), 31, this.separator), 31, this.definer);
     }
 
     public ToStringMethod withIgnoredFields(ElementMatcher<? super FieldDescription.InDefinedShape> elementMatcher) {
@@ -385,7 +385,7 @@ public class ToStringMethod implements Implementation {
         if (str != null && str2 != null && str3 != null && str4 != null) {
             return new ToStringMethod(this.prefixResolver, str, str2, str3, str4, this.ignored);
         }
-        C5880.m11230("Token values cannot be null");
+        C5919.m11249("Token values cannot be null");
         return null;
     }
 

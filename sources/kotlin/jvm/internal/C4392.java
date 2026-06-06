@@ -3,10 +3,10 @@ package kotlin.jvm.internal;
 import java.util.Collections;
 import java.util.List;
 import kotlin.reflect.KVariance;
-import p253.AbstractC8186;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.jvm.internal.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4392 extends AbstractC4393 {
 
@@ -35,9 +35,9 @@ public final class C4392 extends AbstractC4393 {
             return list;
         }
         C4396 c4396 = AbstractC4395.f12971;
-        List listM13659 = AbstractC8186.m13659(c4396.mo8929(c4396.mo8927(Object.class), Collections.EMPTY_LIST, true));
-        this.f12966 = listM13659;
-        return listM13659;
+        List listM13660 = AbstractC8189.m13660(c4396.mo8929(c4396.mo8927(Object.class), Collections.EMPTY_LIST, true));
+        this.f12966 = listM13660;
+        return listM13660;
     }
 
     @Override // kotlin.jvm.internal.AbstractC4393

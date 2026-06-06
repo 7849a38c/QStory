@@ -1,10 +1,10 @@
 package androidx.compose.foundation.lazy.layout;
 
 import androidx.appcompat.app.C0108;
-import p176.AbstractC7736;
+import p176.AbstractC7740;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0720 {
 
@@ -22,11 +22,11 @@ public final class C0720 {
         this.f2027 = i2;
         this.f2026 = c0108;
         if (i < 0) {
-            AbstractC7736.m13056("startIndex should be >= 0");
+            AbstractC7740.m13069("startIndex should be >= 0");
         }
         if (i2 > 0) {
             return;
         }
-        AbstractC7736.m13056("size should be > 0");
+        AbstractC7740.m13069("size should be > 0");
     }
 }

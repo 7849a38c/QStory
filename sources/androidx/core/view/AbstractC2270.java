@@ -22,11 +22,11 @@ import java.lang.ref.WeakReference;
 import java.lang.reflect.Field;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p155.C7605;
-import p155.InterfaceC7610;
+import p155.C7609;
+import p155.InterfaceC7614;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2270 {
 
@@ -183,16 +183,16 @@ public abstract class AbstractC2270 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static void m4229(View view, C7605 c7605, InterfaceC7610 interfaceC7610) {
-        C7605 c76052 = new C7605(null, c7605.f20649, null, interfaceC7610, c7605.f20648);
+    public static void m4229(View view, C7609 c7609, InterfaceC7614 interfaceC7614) {
+        C7609 c76092 = new C7609(null, c7609.f20651, null, interfaceC7614, c7609.f20650);
         View.AccessibilityDelegate accessibilityDelegateM4224 = m4224(view);
         C2246 c2246 = accessibilityDelegateM4224 == null ? null : accessibilityDelegateM4224 instanceof C2247 ? ((C2247) accessibilityDelegateM4224).f6547 : new C2246(accessibilityDelegateM4224);
         if (c2246 == null) {
             c2246 = new C2246();
         }
         m4234(view, c2246);
-        m4238(view, c76052.m12807());
-        m4236(view).add(c76052);
+        m4238(view, c76092.m12820());
+        m4236(view).add(c76092);
         m4239(view, 0);
     }
 
@@ -326,7 +326,7 @@ public abstract class AbstractC2270 {
     public static void m4238(View view, int i) {
         ArrayList arrayListM4236 = m4236(view);
         for (int i2 = 0; i2 < arrayListM4236.size(); i2++) {
-            if (((C7605) arrayListM4236.get(i2)).m12807() == i) {
+            if (((C7609) arrayListM4236.get(i2)).m12820() == i) {
                 arrayListM4236.remove(i2);
                 return;
             }

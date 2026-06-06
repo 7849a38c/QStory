@@ -12,14 +12,14 @@ import java.util.WeakHashMap;
 import org.luckypray.dexkit.result.C5723;
 import org.luckypray.dexkit.result.C5726;
 import org.luckypray.dexkit.result.C5727;
-import p150.C7574;
-import p175.AbstractC7734;
-import p206.C7904;
-import p324.C8741;
-import p388.C9096;
+import p150.C7578;
+import p175.AbstractC7738;
+import p206.C7908;
+import p324.C8744;
+import p388.C9099;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0426 implements Comparator {
 
@@ -58,15 +58,15 @@ public final class C0426 implements Comparator {
                         i3++;
                     }
                 }
-                return AbstractC7734.m13027(numValueOf, Integer.valueOf(i3));
+                return AbstractC7738.m13040(numValueOf, Integer.valueOf(i3));
             case 5:
-                return AbstractC7734.m13027(((C5723) obj).f15689, ((C5723) obj2).f15689);
+                return AbstractC7738.m13040(((C5723) obj).f15689, ((C5723) obj2).f15689);
             case 6:
-                return AbstractC7734.m13027(((C5726) obj).f15701, ((C5726) obj2).f15701);
+                return AbstractC7738.m13040(((C5726) obj).f15701, ((C5726) obj2).f15701);
             case 7:
-                return AbstractC7734.m13027(((C5727) obj).f15706, ((C5727) obj2).f15706);
+                return AbstractC7738.m13040(((C5727) obj).f15706, ((C5727) obj2).f15706);
             case 8:
-                return ((C7574) obj).f20515 - ((C7574) obj2).f20515;
+                return ((C7578) obj).f20517 - ((C7578) obj2).f20517;
             case 9:
                 WeakHashMap weakHashMap = AbstractC2270.f6593;
                 float z = ((View) obj).getZ();
@@ -76,50 +76,50 @@ public final class C0426 implements Comparator {
                 }
                 return z < z2 ? 1 : 0;
             case 10:
-                return ((C7904) obj).f21891 - ((C7904) obj2).f21891;
+                return ((C7908) obj).f21893 - ((C7908) obj2).f21893;
             case 11:
                 Locale locale = Locale.ROOT;
-                String strM4563 = AbstractC2442.m4563((String) obj, locale, -3540423362358824627L);
+                String strM4563 = AbstractC2442.m4563((String) obj, locale, -3937688152349869479L);
                 String lowerCase = ((String) obj2).toLowerCase(locale);
-                AbstractC3056.m6668(-3540423362358824627L);
+                AbstractC3056.m6668(-3937688152349869479L);
                 lowerCase.getClass();
-                return AbstractC7734.m13027(strM4563, lowerCase);
+                return AbstractC7738.m13040(strM4563, lowerCase);
             case 12:
                 Locale locale2 = Locale.ROOT;
-                String strM45632 = AbstractC2442.m4563((String) obj, locale2, -3540423362358824627L);
+                String strM45632 = AbstractC2442.m4563((String) obj, locale2, -3937688152349869479L);
                 String lowerCase2 = ((String) obj2).toLowerCase(locale2);
-                AbstractC3056.m6668(-3540423362358824627L);
+                AbstractC3056.m6668(-3937688152349869479L);
                 lowerCase2.getClass();
-                return AbstractC7734.m13027(strM45632, lowerCase2);
+                return AbstractC7738.m13040(strM45632, lowerCase2);
             case 13:
                 Locale locale3 = Locale.ROOT;
-                String strM45633 = AbstractC2442.m4563((String) obj2, locale3, -3540423362358824627L);
+                String strM45633 = AbstractC2442.m4563((String) obj2, locale3, -3937688152349869479L);
                 String lowerCase3 = ((String) obj).toLowerCase(locale3);
-                AbstractC3056.m6668(-3540423362358824627L);
+                AbstractC3056.m6668(-3937688152349869479L);
                 lowerCase3.getClass();
-                return AbstractC7734.m13027(strM45633, lowerCase3);
+                return AbstractC7738.m13040(strM45633, lowerCase3);
             case 14:
-                String str3 = ((C8741) obj).f24646;
+                String str3 = ((C8744) obj).f24648;
                 Locale locale4 = Locale.ROOT;
-                String strM45634 = AbstractC2442.m4563(str3, locale4, -3540423362358824627L);
-                String lowerCase4 = ((C8741) obj2).f24646.toLowerCase(locale4);
-                AbstractC3056.m6668(-3540423362358824627L);
+                String strM45634 = AbstractC2442.m4563(str3, locale4, -3937688152349869479L);
+                String lowerCase4 = ((C8744) obj2).f24648.toLowerCase(locale4);
+                AbstractC3056.m6668(-3937688152349869479L);
                 lowerCase4.getClass();
-                return AbstractC7734.m13027(strM45634, lowerCase4);
+                return AbstractC7738.m13040(strM45634, lowerCase4);
             case 15:
-                return AbstractC7734.m13027(Long.valueOf(((C8741) obj).f24643), Long.valueOf(((C8741) obj2).f24643));
+                return AbstractC7738.m13040(Long.valueOf(((C8744) obj).f24645), Long.valueOf(((C8744) obj2).f24645));
             case 16:
-                String str4 = ((C8741) obj2).f24646;
+                String str4 = ((C8744) obj2).f24648;
                 Locale locale5 = Locale.ROOT;
-                String strM45635 = AbstractC2442.m4563(str4, locale5, -3540423362358824627L);
-                String lowerCase5 = ((C8741) obj).f24646.toLowerCase(locale5);
-                AbstractC3056.m6668(-3540423362358824627L);
+                String strM45635 = AbstractC2442.m4563(str4, locale5, -3937688152349869479L);
+                String lowerCase5 = ((C8744) obj).f24648.toLowerCase(locale5);
+                AbstractC3056.m6668(-3937688152349869479L);
                 lowerCase5.getClass();
-                return AbstractC7734.m13027(strM45635, lowerCase5);
+                return AbstractC7738.m13040(strM45635, lowerCase5);
             case 17:
-                return AbstractC7734.m13027(Long.valueOf(((C8741) obj2).f24643), Long.valueOf(((C8741) obj).f24643));
+                return AbstractC7738.m13040(Long.valueOf(((C8744) obj2).f24645), Long.valueOf(((C8744) obj).f24645));
             case 18:
-                return AbstractC7734.m13027(((File) obj).getName(), ((File) obj2).getName());
+                return AbstractC7738.m13040(((File) obj).getName(), ((File) obj2).getName());
             case 19:
                 String name = ((File) obj).getName();
                 name.getClass();
@@ -130,15 +130,15 @@ public final class C0426 implements Comparator {
                 name2.getClass();
                 String lowerCase7 = name2.toLowerCase(locale6);
                 lowerCase7.getClass();
-                return AbstractC7734.m13027(lowerCase6, lowerCase7);
+                return AbstractC7738.m13040(lowerCase6, lowerCase7);
             case 20:
-                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj).getDownloadCount()), Integer.valueOf(((C9096) obj2).getDownloadCount()));
+                return AbstractC7738.m13040(Integer.valueOf(((C9099) obj).getDownloadCount()), Integer.valueOf(((C9099) obj2).getDownloadCount()));
             case 21:
-                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj2).getDownloadCount()), Integer.valueOf(((C9096) obj).getDownloadCount()));
+                return AbstractC7738.m13040(Integer.valueOf(((C9099) obj2).getDownloadCount()), Integer.valueOf(((C9099) obj).getDownloadCount()));
             case 22:
-                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj).getDownloadCount()), Integer.valueOf(((C9096) obj2).getDownloadCount()));
+                return AbstractC7738.m13040(Integer.valueOf(((C9099) obj).getDownloadCount()), Integer.valueOf(((C9099) obj2).getDownloadCount()));
             default:
-                return AbstractC7734.m13027(Integer.valueOf(((C9096) obj2).getDownloadCount()), Integer.valueOf(((C9096) obj).getDownloadCount()));
+                return AbstractC7738.m13040(Integer.valueOf(((C9099) obj2).getDownloadCount()), Integer.valueOf(((C9099) obj).getDownloadCount()));
         }
     }
 }

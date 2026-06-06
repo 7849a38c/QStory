@@ -1,14 +1,14 @@
 package com.android.dx.dex.code;
 
 import com.android.dx.util.FixedSizeList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CatchTable extends FixedSizeList implements Comparable<CatchTable> {
     public static final CatchTable EMPTY = new CatchTable(0);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entry implements Comparable<Entry> {
         private final int end;
         private final CatchHandlerList handlers;
@@ -16,15 +16,15 @@ public final class CatchTable extends FixedSizeList implements Comparable<CatchT
 
         public Entry(int i, int i2, CatchHandlerList catchHandlerList) {
             if (i < 0) {
-                C5880.m11230("start < 0");
+                C5919.m11249("start < 0");
                 throw null;
             }
             if (i2 <= i) {
-                C5880.m11230("end <= start");
+                C5919.m11249("end <= start");
                 throw null;
             }
             if (catchHandlerList.isMutable()) {
-                C5880.m11230("handlers.isMutable()");
+                C5919.m11249("handlers.isMutable()");
                 throw null;
             }
             this.start = i;

@@ -11,10 +11,10 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.reflect.InterfaceC5107;
 import kotlin.reflect.KParameter$Kind;
 import kotlin.reflect.full.IllegalCallableAccessException;
-import p047.InterfaceC6485;
+import p047.InterfaceC6488;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5062 implements InterfaceC5063 {
 
@@ -56,13 +56,13 @@ public abstract class AbstractC5062 implements InterfaceC5063 {
                 }
                 arrayList.add(objM10045);
             }
-            InterfaceC6485 interfaceC6485Mo9942 = mo9942();
-            if (interfaceC6485Mo9942 == null) {
+            InterfaceC6488 interfaceC6488Mo9942 = mo9942();
+            if (interfaceC6488Mo9942 == null) {
                 C4210.m8605(this, "This callable does not support a default call: ");
                 return null;
             }
             try {
-                return interfaceC6485Mo9942.call(arrayList.toArray(new Object[0]));
+                return interfaceC6488Mo9942.call(arrayList.toArray(new Object[0]));
             } catch (IllegalAccessException e) {
                 throw new IllegalCallableAccessException(e);
             }
@@ -105,13 +105,13 @@ public abstract class AbstractC5062 implements InterfaceC5063 {
                 throw new IllegalCallableAccessException(e3);
             }
         }
-        InterfaceC6485 interfaceC6485Mo99422 = mo9942();
-        if (interfaceC6485Mo99422 == null) {
+        InterfaceC6488 interfaceC6488Mo99422 = mo9942();
+        if (interfaceC6488Mo99422 == null) {
             C4210.m8605(this, "This callable does not support a default call: ");
             return null;
         }
         try {
-            return interfaceC6485Mo99422.call(objArr);
+            return interfaceC6488Mo99422.call(objArr);
         } catch (IllegalAccessException e4) {
             throw new IllegalCallableAccessException(e4);
         }

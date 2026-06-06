@@ -25,15 +25,15 @@ import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.PropertyReference0Impl;
 import kotlinx.coroutines.AbstractC5398;
-import p230.C8044;
 import p230.C8048;
-import p240.C8130;
-import p252.AbstractC8183;
-import p400.InterfaceC9153;
-import top.suzhelan.qstory.hook.item.C5880;
+import p230.C8052;
+import p240.C8134;
+import p252.AbstractC8186;
+import p400.InterfaceC9156;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.server.engine.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4101 {
 
@@ -50,7 +50,7 @@ public final class C4101 {
     public final C4091 f12451;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8044 f12452;
+    public final C8048 f12452;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final C4058 f12453;
@@ -85,8 +85,8 @@ public final class C4101 {
     public C4101(C4058 c4058, C1067 c1067) {
         this.f12453 = c4058;
         C4091 c4091 = c4058.f12348;
-        C8044 c8044 = c4091.f12431;
-        this.f12452 = c8044;
+        C8048 c8048 = c4091.f12431;
+        this.f12452 = c8048;
         this.f12451 = c4091;
         C4081 c4081 = new C4081();
         Runtime.getRuntime().availableProcessors();
@@ -96,32 +96,32 @@ public final class C4101 {
         c1067.invoke(c4081);
         this.f12450 = c4081;
         this.f12449 = new ReentrantReadWriteLock();
-        List listM13504 = EmptyList.INSTANCE;
-        this.f12457 = listM13504;
-        C8048 c8048 = c4091.f12432;
-        C8048 c8048M13501 = c8048.m13501("ktor.deployment.watch");
-        List listM135042 = c8048M13501 != null ? c8048M13501.m13504() : null;
-        listM135042 = listM135042 == null ? listM13504 : listM135042;
-        this.f12461 = listM135042;
-        this.f12462 = AbstractC4343.m8825(c4058.f12346, listM135042);
-        C8048 c8048M135012 = c8048.m13501("ktor.application.modules");
-        listM13504 = c8048M135012 != null ? c8048M135012.m13504() : listM13504;
-        this.f12459 = listM13504;
-        this.f12460 = listM13504;
-        this.f12455 = new C4057(c4091, c4058.f12344, c4058.f12345, c8044, c4058.f12343, new PropertyReference0Impl(this) { // from class: io.ktor.server.engine.EmbeddedServer$_applicationInstance$1
+        List listM13516 = EmptyList.INSTANCE;
+        this.f12457 = listM13516;
+        C8052 c8052 = c4091.f12432;
+        C8052 c8052M13513 = c8052.m13513("ktor.deployment.watch");
+        List listM135162 = c8052M13513 != null ? c8052M13513.m13516() : null;
+        listM135162 = listM135162 == null ? listM13516 : listM135162;
+        this.f12461 = listM135162;
+        this.f12462 = AbstractC4343.m8825(c4058.f12346, listM135162);
+        C8052 c8052M135132 = c8052.m13513("ktor.application.modules");
+        listM13516 = c8052M135132 != null ? c8052M135132.m13516() : listM13516;
+        this.f12459 = listM13516;
+        this.f12460 = listM13516;
+        this.f12455 = new C4057(c4091, c4058.f12344, c4058.f12345, c8048, c4058.f12343, new PropertyReference0Impl(this) { // from class: io.ktor.server.engine.EmbeddedServer$_applicationInstance$1
             @Override // kotlin.jvm.internal.PropertyReference0Impl, kotlin.jvm.internal.PropertyReference0
             public Object get() {
                 return ((C4101) this.receiver).f12454;
             }
         });
-        this.f12454 = new C4080(c4091, c8044, c4058.f12344, c4081, new EmbeddedServer$engine$1(this));
+        this.f12454 = new C4080(c4091, c8048, c4058.f12344, c4081, new EmbeddedServer$engine$1(this));
         this.f12456 = AbstractC5186.m10210(new C2558(5));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public static void m8512(String str, ClassLoader classLoader, C4057 c4057) {
         C0755 c0755 = new C0755(classLoader, str, c4057, 5);
-        ThreadLocal threadLocal = AbstractC8183.f22560;
+        ThreadLocal threadLocal = AbstractC8186.f22561;
         Object arrayList = threadLocal.get();
         if (arrayList == null) {
             arrayList = new ArrayList(1);
@@ -129,7 +129,7 @@ public final class C4101 {
         }
         List list = (List) arrayList;
         if (list.contains(str)) {
-            C5880.m11228(AbstractC0053.m156("Module startup is already in progress for function ", str, " (recursive module startup from module main?)"));
+            C5919.m11251(AbstractC0053.m156("Module startup is already in progress for function ", str, " (recursive module startup from module main?)"));
             return;
         }
         list.add(str);
@@ -145,7 +145,7 @@ public final class C4101 {
     public final void m8513() {
         C1030 c1030 = new C1030(this, 11);
         if (AbstractC4087.f12420) {
-            this.f12452.m13492(AbstractC4059.f12354, new C4090(this, 2, c1030));
+            this.f12452.m13504(AbstractC4059.f12354, new C4090(this, 2, c1030));
         }
         ReentrantReadWriteLock reentrantReadWriteLock = this.f12449;
         ReentrantReadWriteLock.ReadLock lock = reentrantReadWriteLock.readLock();
@@ -204,24 +204,24 @@ public final class C4101 {
         } else {
             this.f12448 = true;
         }
-        C8130 c8130 = AbstractC4059.f12354;
-        C8044 c8044 = this.f12452;
-        c8044.getClass();
+        C8134 c8134 = AbstractC4059.f12354;
+        C8048 c8048 = this.f12452;
+        c8048.getClass();
         try {
-            c8044.m13493(c8130, c4057);
+            c8048.m13505(c8134, c4057);
         } catch (Throwable unused) {
         }
         try {
             new C0755(this, classLoader, c4057, 4).invoke();
-            ThreadLocal threadLocal = AbstractC8183.f22560;
+            ThreadLocal threadLocal = AbstractC8186.f22561;
             List list = (List) threadLocal.get();
             if (list != null && list.isEmpty()) {
                 threadLocal.remove();
             }
-            C8130 c81302 = AbstractC4059.f12353;
-            c8044.getClass();
+            C8134 c81342 = AbstractC4059.f12353;
+            c8048.getClass();
             try {
-                c8044.m13493(c81302, c4057);
+                c8048.m13505(c81342, c4057);
             } catch (Throwable unused2) {
             }
             return c4057;
@@ -236,11 +236,11 @@ public final class C4101 {
         this.f12455 = null;
         this.f12458 = null;
         if (c4057 != null) {
-            C8130 c8130 = AbstractC4059.f12350;
-            C8044 c8044 = this.f12452;
-            c8044.getClass();
+            C8134 c8134 = AbstractC4059.f12350;
+            C8048 c8048 = this.f12452;
+            c8048.getClass();
             try {
-                c8044.m13493(c8130, c4057);
+                c8048.m13505(c8134, c4057);
             } catch (Throwable unused) {
             }
             try {
@@ -252,10 +252,10 @@ public final class C4101 {
             } catch (Throwable th) {
                 this.f12451.f12433.error("Failed to destroy application instance.", th);
             }
-            C8130 c81302 = AbstractC4059.f12349;
-            c8044.getClass();
+            C8134 c81342 = AbstractC4059.f12349;
+            c8048.getClass();
             try {
-                c8044.m13493(c81302, c4057);
+                c8048.m13505(c81342, c4057);
             } catch (Throwable unused2) {
             }
         }
@@ -269,7 +269,7 @@ public final class C4101 {
     /* JADX WARN: Finally extract failed */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C4057 m8516() {
-        InterfaceC9153 interfaceC9153 = this.f12451.f12433;
+        InterfaceC9156 interfaceC9156 = this.f12451.f12433;
         ReentrantReadWriteLock reentrantReadWriteLock = this.f12449;
         ReentrantReadWriteLock.ReadLock lock = reentrantReadWriteLock.readLock();
         lock.lock();
@@ -288,7 +288,7 @@ public final class C4101 {
                     AbstractC4343.m8794(listPollEvents, arrayList);
                 }
                 if (!arrayList.isEmpty()) {
-                    interfaceC9153.info("Changes in application detected.");
+                    interfaceC9156.info("Changes in application detected.");
                     int size = arrayList.size();
                     while (true) {
                         Thread.sleep(200L);
@@ -303,13 +303,13 @@ public final class C4101 {
                         if (arrayList2.isEmpty()) {
                             break;
                         }
-                        interfaceC9153.debug("Waiting for more changes.");
+                        interfaceC9156.debug("Waiting for more changes.");
                         size += arrayList2.size();
                     }
-                    interfaceC9153.debug("Changes to " + size + " files caused application restart.");
+                    interfaceC9156.debug("Changes to " + size + " files caused application restart.");
                     Iterator it3 = AbstractC4343.m8816(5, arrayList).iterator();
                     while (it3.hasNext()) {
-                        interfaceC9153.debug("...  " + ((WatchEvent) it3.next()).context());
+                        interfaceC9156.debug("...  " + ((WatchEvent) it3.next()).context());
                     }
                     ReentrantReadWriteLock.ReadLock lock2 = reentrantReadWriteLock.readLock();
                     int i = 0;

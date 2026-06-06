@@ -6,9 +6,9 @@ import com.android.dx.rop.code.RegisterSpecSet;
 import com.android.dx.util.MutabilityControl;
 import java.util.ArrayList;
 import java.util.HashMap;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class LocalVariableInfo extends MutabilityControl {
     private final RegisterSpecSet[] blockStarts;
@@ -35,7 +35,7 @@ public class LocalVariableInfo extends MutabilityControl {
         try {
             return this.blockStarts[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5880.m11230("bogus index");
+            C5919.m11249("bogus index");
             return null;
         }
     }
@@ -113,7 +113,7 @@ public class LocalVariableInfo extends MutabilityControl {
         try {
             this.blockStarts[i] = registerSpecSet;
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5880.m11230("bogus index");
+            C5919.m11249("bogus index");
         }
     }
 

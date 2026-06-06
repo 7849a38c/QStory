@@ -3,7 +3,7 @@ package androidx.compose.foundation.gestures;
 import androidx.compose.ui.input.nestedscroll.InterfaceC1620;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲世兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0494 implements InterfaceC1620 {
 
@@ -67,7 +67,7 @@ public final class C0494 implements InterfaceC1620 {
             goto L4b
         L29:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             r4 = 0
             return r4
         L30:
@@ -86,10 +86,10 @@ public final class C0494 implements InterfaceC1620 {
             if (r6 != r9) goto L4b
             return r9
         L4b:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r6 = (p205.C7897) r6
-            long r2 = r6.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r6 = (p205.C7901) r6
+            long r2 = r6.f21874
         L4f:
-            long r2 = p205.C7897.m13308(r7, r2)
+            long r2 = p205.C7901.m13321(r7, r2)
         L53:
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r4 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世
             r4.<init>(r2)

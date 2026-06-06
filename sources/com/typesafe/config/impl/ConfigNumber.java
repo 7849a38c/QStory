@@ -4,16 +4,16 @@ import androidx.profileinstaller.AbstractC2442;
 import com.typesafe.config.ConfigException;
 import com.typesafe.config.ConfigValueType;
 import java.io.Serializable;
-import p250.InterfaceC8156;
+import p250.InterfaceC8160;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 abstract class ConfigNumber extends AbstractC3842 implements Serializable {
     private static final long serialVersionUID = 2;
     protected final String originalText;
 
-    public ConfigNumber(InterfaceC8156 interfaceC8156, String str) {
-        super(interfaceC8156);
+    public ConfigNumber(InterfaceC8160 interfaceC8160, String str) {
+        super(interfaceC8160);
         this.originalText = str;
     }
 
@@ -21,8 +21,8 @@ abstract class ConfigNumber extends AbstractC3842 implements Serializable {
         return ((double) longValue()) == doubleValue();
     }
 
-    public static ConfigNumber newNumber(InterfaceC8156 interfaceC8156, long j, String str) {
-        return (j > 2147483647L || j < -2147483648L) ? new ConfigLong(interfaceC8156, j, str) : new ConfigInt(interfaceC8156, (int) j, str);
+    public static ConfigNumber newNumber(InterfaceC8160 interfaceC8160, long j, String str) {
+        return (j > 2147483647L || j < -2147483648L) ? new ConfigLong(interfaceC8160, j, str) : new ConfigInt(interfaceC8160, (int) j, str);
     }
 
     private Object writeReplace() {
@@ -71,17 +71,17 @@ abstract class ConfigNumber extends AbstractC3842 implements Serializable {
         return this.originalText;
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public abstract Number unwrapped();
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public abstract /* synthetic */ ConfigValueType valueType();
 
-    public static ConfigNumber newNumber(InterfaceC8156 interfaceC8156, double d, String str) {
+    public static ConfigNumber newNumber(InterfaceC8160 interfaceC8160, double d, String str) {
         long j = (long) d;
         if (j == d) {
-            return newNumber(interfaceC8156, j, str);
+            return newNumber(interfaceC8160, j, str);
         }
-        return new ConfigDouble(interfaceC8156, d, str);
+        return new ConfigDouble(interfaceC8160, d, str);
     }
 }

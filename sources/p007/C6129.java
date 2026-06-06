@@ -1,272 +1,262 @@
 package p007;
 
+import android.content.Context;
+import android.graphics.drawable.GradientDrawable;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.EditText;
-import android.widget.LinearLayout;
+import android.view.ViewStub;
+import android.widget.CompoundButton;
+import android.widget.Switch;
 import android.widget.TextView;
-import androidx.compose.foundation.text.input.internal.RunnableC0876;
-import androidx.fragment.app.AbstractComponentCallbacksC2338;
-import androidx.profileinstaller.AbstractC2442;
-import androidx.recyclerview.widget.AbstractC2450;
-import androidx.recyclerview.widget.AbstractC2519;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
+import androidx.recyclerview.widget.AbstractC2484;
+import androidx.recyclerview.widget.C2518;
+import com.bumptech.glide.AbstractC3054;
 import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
-import com.google.android.flexbox.FlexboxLayout;
-import com.google.gson.C3252;
-import java.util.ArrayList;
+import com.google.android.material.textfield.ViewOnClickListenerC3182;
 import java.util.List;
-import java.util.Locale;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.EmptyList;
-import kotlin.text.AbstractC5143;
-import lin.xposed.hook.view.main.SearchHelper$MatchType;
-import lin.xposed.hook.view.main.itemview.info.BaseItemUiInfo;
+import lin.xposed.hook.loader.config.AbstractC5554;
+import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
 import lin.xposed.hook.view.main.itemview.info.DirectoryUiInfo;
 import lin.xposed.hook.view.main.itemview.info.ItemUiInfo;
 import lin.xposed.hook.view.main.itemview.info.ItemUiInfoGroupWrapper;
-import lin.xposed.hook.view.main.itemview.info.ItemUiInfoManager;
-import p026.AbstractC6289;
-import p026.AbstractC6292;
-import p391.C9111;
+import p026.AbstractC6293;
+import p026.AbstractC6296;
+import p217.InterfaceC7965;
+import p336.AbstractC8805;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6129 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C3252 f16712;
+public final class C6129 implements InterfaceC7965 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C9111 f16713;
+    public final /* synthetic */ C6148 f16708;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6129 f16714;
+    public final /* synthetic */ int f16709;
 
-    static {
-        AbstractC3056.m6668(-3540423714546142899L);
-        AbstractC3056.m6668(-3540423667301502643L);
-        AbstractC3056.m6668(-3540423396718562995L);
-        f16714 = new C6129();
-        f16713 = new C9111(AbstractC3056.m6668(-3540424105388166835L), 0);
-        f16712 = new C3252();
+    public /* synthetic */ C6129(C6148 c6148, int i) {
+        this.f16709 = i;
+        this.f16708 = c6148;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static void m11524(FlexboxLayout flexboxLayout, LinearLayout linearLayout, TextView textView, EditText editText) {
-        flexboxLayout.removeAllViews();
-        List<String> listM11528 = m11528();
-        if (listM11528.isEmpty()) {
-            linearLayout.setVisibility(8);
-            return;
-        }
-        linearLayout.setVisibility(0);
-        textView.setVisibility(0);
-        for (String str : listM11528) {
-            TextView textView2 = new TextView(flexboxLayout.getContext());
-            textView2.setText(str);
-            textView2.setTextSize(12.0f);
-            textView2.setTextColor(-13421773);
-            textView2.setPadding(16, 8, 16, 8);
-            textView2.setBackgroundResource(R.drawable.bg_tag_directory);
-            textView2.setOnClickListener(new ViewOnClickListenerC6135(editText, str, 0));
-            FlexboxLayout.LayoutParams layoutParams = new FlexboxLayout.LayoutParams(new ViewGroup.LayoutParams(-2, -2));
-            layoutParams.f9853 = 1;
-            layoutParams.f9851 = 0.0f;
-            layoutParams.f9852 = 1.0f;
-            layoutParams.f9846 = -1;
-            layoutParams.f9845 = -1.0f;
-            layoutParams.f9849 = -1;
-            layoutParams.f9850 = -1;
-            layoutParams.f9847 = 16777215;
-            layoutParams.f9848 = 16777215;
-            layoutParams.setMargins(8, 8, 8, 8);
-            flexboxLayout.addView(textView2, layoutParams);
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static List m11525(String str) {
-        DirectoryUiInfo directoryUiInfo;
-        DirectoryUiInfo directoryUiInfo2;
-        long j;
-        long j2;
-        String str2;
-        String strMo11177;
-        String strMo111772;
-        AbstractC3056.m6668(-3540423431078301363L);
-        str.getClass();
-        if (AbstractC5143.m10164(str)) {
-            return EmptyList.INSTANCE;
-        }
-        ArrayList arrayList = new ArrayList();
-        String strM4563 = AbstractC2442.m4563(str, Locale.ROOT, -3540423362358824627L);
-        for (Object obj : ItemUiInfoManager.rootContainer) {
-            ItemUiInfoGroupWrapper itemUiInfoGroupWrapper = obj instanceof ItemUiInfoGroupWrapper ? (ItemUiInfoGroupWrapper) obj : null;
-            if (itemUiInfoGroupWrapper != null) {
-                String groupName = itemUiInfoGroupWrapper.getGroupName();
-                long j3 = -3540423821920325299L;
-                AbstractC3056.m6668(-3540423821920325299L);
-                groupName.getClass();
-                if (AbstractC5143.m10171(AbstractC2442.m4563(groupName, Locale.ROOT, -3540423362358824627L), strM4563, false)) {
-                    String groupName2 = itemUiInfoGroupWrapper.getGroupName();
-                    AbstractC3056.m6668(-3540423821920325299L);
-                    groupName2.getClass();
-                    arrayList.add(new C6140(groupName2, AbstractC3056.m6668(-3540423761790783155L), AbstractC3056.m6668(-3540475529031601843L), -1, SearchHelper$MatchType.GROUP, itemUiInfoGroupWrapper));
-                }
-                for (BaseItemUiInfo baseItemUiInfo : itemUiInfoGroupWrapper.getDirectoryUIInfoList()) {
-                    DirectoryUiInfo directoryUiInfo3 = baseItemUiInfo instanceof DirectoryUiInfo ? (DirectoryUiInfo) baseItemUiInfo : null;
-                    if (directoryUiInfo3 != null) {
-                        String itemName = directoryUiInfo3.getItemName();
-                        long j4 = -3540420871277792947L;
-                        AbstractC3056.m6668(-3540420871277792947L);
-                        itemName.getClass();
-                        if (AbstractC5143.m10171(AbstractC2442.m4563(itemName, Locale.ROOT, -3540423362358824627L), strM4563, false)) {
-                            String itemName2 = directoryUiInfo3.getItemName();
-                            AbstractC3056.m6668(-3540420871277792947L);
-                            itemName2.getClass();
-                            String strM6668 = AbstractC3056.m6668(-3540423744610913971L);
-                            String groupName3 = itemUiInfoGroupWrapper.getGroupName();
-                            AbstractC3056.m6668(j3);
-                            groupName3.getClass();
-                            String itemName3 = directoryUiInfo3.getItemName();
-                            AbstractC3056.m6668(-3540420871277792947L);
-                            itemName3.getClass();
-                            C6140 c6140 = new C6140(itemName2, strM6668, m11529(groupName3, itemName3), -1, SearchHelper$MatchType.DIRECTORY, directoryUiInfo3);
-                            directoryUiInfo = directoryUiInfo3;
-                            arrayList.add(c6140);
-                        } else {
-                            directoryUiInfo = directoryUiInfo3;
+    @Override // p217.InterfaceC7965
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final void mo11521(AbstractC2484 abstractC2484, int i, Object obj) {
+        int i2 = this.f16709;
+        final C6148 c6148 = this.f16708;
+        switch (i2) {
+            case 0:
+                C6127 c6127 = (C6127) abstractC2484;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c6127.getClass();
+                final C6144 c6144 = c6127.f16706;
+                ItemUiInfo itemUiInfo = obj instanceof ItemUiInfo ? (ItemUiInfo) obj : null;
+                if (itemUiInfo != null) {
+                    AbstractC6296 abstractC6296 = itemUiInfo.item;
+                    final AbstractC6293 abstractC6293 = abstractC6296 instanceof AbstractC6293 ? (AbstractC6293) abstractC6296 : null;
+                    if (abstractC6293 != null) {
+                        View view = c6144.f16749;
+                        TextView textView = c6144.f16748;
+                        Switch r4 = c6144.f16746;
+                        C6148.m11560(c6148, view, i, itemUiInfo);
+                        if (textView != null) {
+                            textView.setText(itemUiInfo.getItemName());
                         }
-                        int i = -1;
-                        for (BaseItemUiInfo baseItemUiInfo2 : directoryUiInfo.uiInfoList) {
-                            int i2 = i + 1;
-                            ItemUiInfo itemUiInfo = baseItemUiInfo2 instanceof ItemUiInfo ? (ItemUiInfo) baseItemUiInfo2 : null;
-                            if (itemUiInfo != null) {
-                                String itemName4 = itemUiInfo.getItemName();
-                                AbstractC3056.m6668(j4);
-                                itemName4.getClass();
-                                j = j4;
-                                Locale locale = Locale.ROOT;
-                                boolean zM10171 = AbstractC5143.m10171(AbstractC2442.m4563(itemName4, locale, -3540423362358824627L), strM4563, false);
-                                String str3 = itemUiInfo.tips;
-                                boolean z = str3 != null && AbstractC5143.m10171(AbstractC2442.m4563(str3, locale, -3540423362358824627L), strM4563, false);
-                                j2 = j3;
-                                AbstractC6292 abstractC6292 = itemUiInfo.item;
-                                AbstractC6289 abstractC6289 = abstractC6292 instanceof AbstractC6289 ? (AbstractC6289) abstractC6292 : null;
-                                boolean z2 = (abstractC6289 == null || (strMo111772 = abstractC6289.mo11177()) == null || !AbstractC5143.m10171(AbstractC2442.m4563(strMo111772, locale, -3540423362358824627L), strM4563, false)) ? false : true;
-                                if (zM10171 || z || z2) {
-                                    if (z2) {
-                                        AbstractC6292 abstractC62922 = itemUiInfo.item;
-                                        AbstractC6289 abstractC62892 = abstractC62922 instanceof AbstractC6289 ? (AbstractC6289) abstractC62922 : null;
-                                        if (abstractC62892 == null || (strMo11177 = abstractC62892.mo11177()) == null) {
-                                            strMo11177 = itemUiInfo.tips;
-                                        }
-                                    } else if (z) {
-                                        strMo11177 = itemUiInfo.tips;
-                                    } else {
-                                        str2 = null;
-                                        String itemName5 = itemUiInfo.getItemName();
-                                        AbstractC3056.m6668(j);
-                                        itemName5.getClass();
-                                        String groupName4 = itemUiInfoGroupWrapper.getGroupName();
-                                        AbstractC3056.m6668(j2);
-                                        groupName4.getClass();
-                                        String itemName6 = directoryUiInfo.getItemName();
-                                        AbstractC3056.m6668(j);
-                                        itemName6.getClass();
-                                        directoryUiInfo2 = directoryUiInfo;
-                                        arrayList.add(new C6140(itemName5, str2, m11529(groupName4, itemName6), i2, SearchHelper$MatchType.FUNCTION, directoryUiInfo2));
-                                    }
-                                    str2 = strMo11177;
-                                    String itemName52 = itemUiInfo.getItemName();
-                                    AbstractC3056.m6668(j);
-                                    itemName52.getClass();
-                                    String groupName42 = itemUiInfoGroupWrapper.getGroupName();
-                                    AbstractC3056.m6668(j2);
-                                    groupName42.getClass();
-                                    String itemName62 = directoryUiInfo.getItemName();
-                                    AbstractC3056.m6668(j);
-                                    itemName62.getClass();
-                                    directoryUiInfo2 = directoryUiInfo;
-                                    arrayList.add(new C6140(itemName52, str2, m11529(groupName42, itemName62), i2, SearchHelper$MatchType.FUNCTION, directoryUiInfo2));
-                                } else {
-                                    directoryUiInfo2 = directoryUiInfo;
-                                }
+                        TextView textView2 = c6144.f16747;
+                        if (textView2 != null) {
+                            String strMo11178 = abstractC6293.mo11178();
+                            if (strMo11178 != null) {
+                                textView2.setText(strMo11178);
+                                textView2.setVisibility(0);
                             } else {
-                                directoryUiInfo2 = directoryUiInfo;
-                                j = j4;
-                                j2 = j3;
+                                textView2.setVisibility(8);
                             }
-                            i = i2;
-                            directoryUiInfo = directoryUiInfo2;
-                            j4 = j;
-                            j3 = j2;
                         }
+                        if (textView != null) {
+                            textView.setTextColor(c6148.m13431().getColor(R.color.text_color));
+                        }
+                        if (r4 != null) {
+                            r4.setOnCheckedChangeListener(null);
+                        }
+                        if (r4 != null) {
+                            r4.setChecked(abstractC6293.f17376.booleanValue());
+                        }
+                        if (r4 != null) {
+                            r4.setClickable(true);
+                        }
+                        if (abstractC6293 instanceof AbstractC8805) {
+                            AbstractC8805 abstractC8805 = (AbstractC8805) abstractC6293;
+                            if (!abstractC8805.mo11255(AbstractC3054.m6612())) {
+                                view.setVisibility(8);
+                                ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
+                                AbstractC3056.m6668(-3937690274063713703L);
+                                layoutParams.getClass();
+                                C2518 c2518 = (C2518) layoutParams;
+                                ((ViewGroup.MarginLayoutParams) c2518).width = 0;
+                                ((ViewGroup.MarginLayoutParams) c2518).height = 0;
+                                view.setLayoutParams(c2518);
+                            } else {
+                                boolean zMo11257 = abstractC8805.mo11257(AbstractC3054.m6612());
+                                View view2 = c6144.f16756;
+                                if (!zMo11257) {
+                                    if (view2 == null) {
+                                        ViewStub viewStub = c6144.f16745;
+                                        c6144.f16756 = viewStub != null ? viewStub.inflate() : null;
+                                    }
+                                    View view3 = c6144.f16756;
+                                    if (view3 != null) {
+                                        ((TextView) view3.findViewById(R.id.limit_text)).setText(AbstractC3056.m6668(-3937674795001578919L));
+                                    }
+                                    if (r4 != null) {
+                                        r4.setClickable(false);
+                                    }
+                                    GradientDrawable gradientDrawable = new GradientDrawable();
+                                    gradientDrawable.setColor(c6148.m13431().getColor(R.color.___res_0x2406048c));
+                                    gradientDrawable.setAlpha(130);
+                                    view.setBackground(gradientDrawable);
+                                } else if (view2 != null) {
+                                    view2.setVisibility(8);
+                                }
+                            }
+                        }
+                        c6144.f16753 = abstractC6293;
+                        if ((abstractC6293.getExceptionCollectionToolInstance().f17381 != null ? !r11.isEmpty() : false) && textView != null) {
+                            textView.setTextColor(c6148.m13431().getColor(R.color.____res_0x2406048a));
+                        }
+                        if (r4 != null) {
+                            r4.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: 飘花落叶言世兰子哲楪苏.飘花落叶言子楪世苏兰哲
+                                @Override // android.widget.CompoundButton.OnCheckedChangeListener
+                                public final void onCheckedChanged(CompoundButton compoundButton, boolean z) {
+                                    AbstractC3056.m6668(-3937690725035279783L);
+                                    compoundButton.getClass();
+                                    Boolean boolValueOf = Boolean.valueOf(z);
+                                    AbstractC6293 abstractC62932 = abstractC6293;
+                                    abstractC62932.f17376 = boolValueOf;
+                                    AbstractC5554.m10833(abstractC62932);
+                                    if (z) {
+                                        try {
+                                            abstractC62932.startLoadHook();
+                                        } catch (Exception e) {
+                                            abstractC62932.getExceptionCollectionToolInstance().m11804(e);
+                                            TextView textView3 = c6144.f16748;
+                                            if (textView3 != null) {
+                                                textView3.setTextColor(c6148.m13431().getColor(R.color.____res_0x2406048a));
+                                            }
+                                        }
+                                    }
+                                }
+                            });
+                        }
+                        break;
                     }
                 }
-            }
+                break;
+            case 1:
+                C6128 c6128 = (C6128) abstractC2484;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c6128.getClass();
+                C6144 c61442 = c6128.f16707;
+                DirectoryUiInfo directoryUiInfo = obj instanceof DirectoryUiInfo ? (DirectoryUiInfo) obj : null;
+                if (directoryUiInfo != null) {
+                    C6148.m11560(c6148, c61442.f16749, i, directoryUiInfo);
+                    TextView textView3 = c61442.f16751;
+                    if (textView3 != null) {
+                        textView3.setText(directoryUiInfo.getItemName());
+                    }
+                    c61442.f16749.setOnClickListener(new ViewOnClickListenerC3182(directoryUiInfo, 9));
+                    break;
+                }
+                break;
+            case 2:
+                C6126 c6126 = (C6126) abstractC2484;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c6126.getClass();
+                C6144 c61443 = c6126.f16705;
+                ItemUiInfoGroupWrapper itemUiInfoGroupWrapper = obj instanceof ItemUiInfoGroupWrapper ? (ItemUiInfoGroupWrapper) obj : null;
+                if (itemUiInfoGroupWrapper != null) {
+                    C6148.m11560(c6148, c61443.f16749, i, itemUiInfoGroupWrapper);
+                    TextView textView4 = c61443.f16755;
+                    if (textView4 != null) {
+                        textView4.setText(itemUiInfoGroupWrapper.getGroupName());
+                    }
+                    break;
+                }
+                break;
+            default:
+                C6145 c6145 = (C6145) abstractC2484;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c6145.getClass();
+                C6144 c61444 = c6145.f16757;
+                OtherViewItemInfo otherViewItemInfo = obj instanceof OtherViewItemInfo ? (OtherViewItemInfo) obj : null;
+                if (otherViewItemInfo != null) {
+                    C6148.m11560(c6148, c61444.f16749, i, otherViewItemInfo);
+                    TextView textView5 = c61444.f16744;
+                    if (textView5 != null) {
+                        textView5.setText(otherViewItemInfo.getLeftText());
+                    }
+                    TextView textView6 = c61444.f16752;
+                    if (textView6 != null) {
+                        textView6.setText(otherViewItemInfo.getTips());
+                    }
+                    c61444.f16749.setOnClickListener(otherViewItemInfo.getOnClick());
+                    break;
+                }
+                break;
         }
-        return arrayList;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static void m11526(int i, AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
-        if (i < 0) {
-            return;
-        }
-        View view = abstractComponentCallbacksC2338.f6880;
-        RecyclerView recyclerView = view != null ? (RecyclerView) view.findViewById(R.id.item_list_view) : null;
-        AbstractC2519 layoutManager = recyclerView != null ? recyclerView.getLayoutManager() : null;
-        LinearLayoutManager linearLayoutManager = layoutManager instanceof LinearLayoutManager ? (LinearLayoutManager) layoutManager : null;
-        AbstractC2450 adapter = recyclerView != null ? recyclerView.getAdapter() : null;
-        if (linearLayoutManager == null || adapter == null || i >= adapter.mo4784()) {
-            return;
-        }
-        linearLayoutManager.m4674(i, 0);
-        recyclerView.postDelayed(new RunnableC0876(recyclerView, i, 2), 400L);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static void m11527(String str) {
-        AbstractC3056.m6668(-3540423431078301363L);
-        str.getClass();
-        if (AbstractC5143.m10164(str)) {
-            return;
-        }
-        ArrayList arrayListM8799 = AbstractC4343.m8799(m11528());
-        arrayListM8799.remove(str);
-        arrayListM8799.add(0, str);
-        if (arrayListM8799.size() > 10) {
-            arrayListM8799.remove(10);
-        }
-        String strM7351 = f16712.m7351(arrayListM8799);
-        String strM6668 = AbstractC3056.m6668(-3540423396718562995L);
-        strM7351.getClass();
-        f16713.m14638(strM7351, strM6668);
-    }
-
+    @Override // p217.InterfaceC7965
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static List m11528() {
-        String strM14639 = f16713.m14639(AbstractC3056.m6668(-3540423396718562995L), AbstractC3056.m6668(-3540498958078201523L));
-        if (AbstractC5143.m10164(strM14639)) {
-            return EmptyList.INSTANCE;
-        }
-        try {
-            List list = (List) f16712.m7354(strM14639, new C6138().f22813);
-            return list == null ? EmptyList.INSTANCE : list;
-        } catch (Exception unused) {
-            return EmptyList.INSTANCE;
+    public final AbstractC2484 mo11522(Context context, ViewGroup viewGroup) {
+        switch (this.f16709) {
+            case 0:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                View viewInflate = LayoutInflater.from(context).inflate(R.layout.item_withtips_layout, viewGroup, false);
+                viewInflate.getClass();
+                C6144 c6144 = new C6144(viewInflate);
+                viewInflate.setOnClickListener(new ViewOnClickListenerC3182(c6144, 8));
+                return new C6127(c6144);
+            case 1:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                View viewInflate2 = LayoutInflater.from(context).inflate(R.layout.directory_item_root_layout, viewGroup, false);
+                viewInflate2.getClass();
+                return new C6128(new C6144(viewInflate2));
+            case 2:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                View viewInflate3 = LayoutInflater.from(context).inflate(R.layout.group_name_layout, viewGroup, false);
+                viewInflate3.getClass();
+                return new C6126(new C6144(viewInflate3));
+            default:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                View viewInflate4 = LayoutInflater.from(context).inflate(R.layout.main_base_item_layout, viewGroup, false);
+                viewInflate4.getClass();
+                return new C6145(new C6144(viewInflate4));
         }
     }
 
+    @Override // p217.InterfaceC7965
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static String m11529(String str, String str2) {
-        StringBuilder sb = new StringBuilder();
-        AbstractC6133.m11544(-3540423714546142899L, sb, str);
-        return AbstractC6133.m11557(-3540423667301502643L, sb, str2);
+    public final /* bridge */ void mo11523(AbstractC2484 abstractC2484, int i, Object obj, List list) {
+        switch (this.f16709) {
+            case 0:
+                super.mo11523((C6127) abstractC2484, i, obj, list);
+                break;
+            case 1:
+                super.mo11523((C6128) abstractC2484, i, obj, list);
+                break;
+            case 2:
+                super.mo11523((C6126) abstractC2484, i, obj, list);
+                break;
+            default:
+                super.mo11523((C6145) abstractC2484, i, obj, list);
+                break;
+        }
     }
 }

@@ -1,9 +1,9 @@
 package bsh;
 
 import androidx.activity.AbstractC0053;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class EvalError extends Exception {
     private final CallStack callstack;
@@ -69,11 +69,11 @@ public class EvalError extends Exception {
             NameSpace nameSpacePop = callStackCopy.pop();
             InterfaceC2618 node = nameSpacePop.getNode();
             if (nameSpacePop.isMethod) {
-                StringBuilder sbM11553 = AbstractC6133.m11553(string, "\nCalled from method: ");
+                StringBuilder sbM11553 = AbstractC6136.m11553(string, "\nCalled from method: ");
                 sbM11553.append(nameSpacePop.getName());
                 string = sbM11553.toString();
                 if (node != null) {
-                    StringBuilder sbM115532 = AbstractC6133.m11553(string, "\n\tat ");
+                    StringBuilder sbM115532 = AbstractC6136.m11553(string, "\n\tat ");
                     sbM115532.append(node.getText());
                     sbM115532.append(" (");
                     sbM115532.append(node.getSourceFile());
@@ -95,7 +95,7 @@ public class EvalError extends Exception {
             this.message = str;
             return;
         }
-        StringBuilder sbM11553 = AbstractC6133.m11553(str, " : ");
+        StringBuilder sbM11553 = AbstractC6136.m11553(str, " : ");
         sbM11553.append(this.message);
         this.message = sbM11553.toString();
     }

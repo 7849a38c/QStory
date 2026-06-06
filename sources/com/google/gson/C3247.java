@@ -6,10 +6,10 @@ import java.io.Serializable;
 import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.util.Objects;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3247 extends AbstractC3256 {
 
@@ -102,7 +102,7 @@ public final class C3247 extends AbstractC3256 {
         if (serializable instanceof String) {
             return new LazilyParsedNumber((String) serializable);
         }
-        C5880.m11227("Primitive is neither a number nor a string");
+        C5919.m11247("Primitive is neither a number nor a string");
         return null;
     }
 

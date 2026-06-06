@@ -8,9 +8,9 @@ import net.bytebuddy.implementation.bytecode.constant.JavaConstantValue;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class Invokedynamic extends StackManipulation.AbstractBase {
@@ -49,6 +49,6 @@ public class Invokedynamic extends StackManipulation.AbstractBase {
     }
 
     public int hashCode() {
-        return this.arguments.hashCode() + ((this.bootstrap.hashCode() + ((this.type.hashCode() + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name)) * 31)) * 31);
+        return this.arguments.hashCode() + ((this.bootstrap.hashCode() + ((this.type.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name)) * 31)) * 31);
     }
 }

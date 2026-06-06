@@ -9,10 +9,10 @@ import android.util.TypedValue;
 import androidx.collection.C0282;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
-import p129.C7491;
+import p129.C7494;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲兰苏世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0171 {
 
@@ -100,7 +100,7 @@ public final class C0171 {
             if (!this.f683) {
                 this.f683 = true;
                 Drawable drawableM633 = m633(context, R.drawable.abc_vector_test);
-                if (drawableM633 == null || (!(drawableM633 instanceof C7491) && !"android.graphics.drawable.VectorDrawable".equals(drawableM633.getClass().getName()))) {
+                if (drawableM633 == null || (!(drawableM633 instanceof C7494) && !"android.graphics.drawable.VectorDrawable".equals(drawableM633.getClass().getName()))) {
                     this.f683 = false;
                     throw new IllegalStateException("This app has been built with an incorrect configuration. Please configure your build for VectorDrawableCompat.");
                 }

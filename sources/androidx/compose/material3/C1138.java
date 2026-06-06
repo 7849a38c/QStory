@@ -6,10 +6,10 @@ import androidx.compose.foundation.InterfaceC1095;
 import androidx.compose.foundation.interaction.InterfaceC0579;
 import androidx.compose.ui.graphics.C1599;
 import androidx.compose.ui.node.InterfaceC1787;
-import p205.C7888;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1138 implements InterfaceC1095 {
 
@@ -36,7 +36,7 @@ public final class C1138 implements InterfaceC1095 {
             return false;
         }
         C1138 c1138 = (C1138) obj;
-        if (this.f3277 == c1138.f3277 && C7888.m13277(this.f3276, c1138.f3276)) {
+        if (this.f3277 == c1138.f3277 && C7892.m13290(this.f3276, c1138.f3276)) {
             return C1599.m2939(this.f3275, c1138.f3275);
         }
         return false;

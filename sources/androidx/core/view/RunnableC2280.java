@@ -3,14 +3,14 @@ package androidx.core.view;
 import android.animation.ValueAnimator;
 import android.view.View;
 import androidx.appcompat.app.C0076;
-import p190.C7777;
-import p190.C7795;
-import p190.MenuC7797;
-import p190.ViewOnKeyListenerC7776;
+import p190.C7781;
+import p190.C7799;
+import p190.MenuC7801;
+import p190.ViewOnKeyListenerC7780;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC2280 implements Runnable {
 
@@ -29,11 +29,11 @@ public final class RunnableC2280 implements Runnable {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f6625 = 0;
 
-    public RunnableC2280(C5851 c5851, C7777 c7777, C7795 c7795, MenuC7797 menuC7797) {
+    public RunnableC2280(C5851 c5851, C7781 c7781, C7799 c7799, MenuC7801 menuC7801) {
         this.f6621 = c5851;
-        this.f6623 = c7777;
-        this.f6624 = c7795;
-        this.f6622 = menuC7797;
+        this.f6623 = c7781;
+        this.f6624 = c7799;
+        this.f6622 = menuC7801;
     }
 
     @Override // java.lang.Runnable
@@ -49,16 +49,16 @@ public final class RunnableC2280 implements Runnable {
                 ((ValueAnimator) obj4).start();
                 break;
             default:
-                ViewOnKeyListenerC7776 viewOnKeyListenerC7776 = (ViewOnKeyListenerC7776) ((C5851) obj4).f16007;
-                C7795 c7795 = (C7795) obj3;
-                C7777 c7777 = (C7777) obj2;
-                if (c7777 != null) {
-                    viewOnKeyListenerC7776.f21141 = true;
-                    c7777.f21167.m13113(false);
-                    viewOnKeyListenerC7776.f21141 = false;
+                ViewOnKeyListenerC7780 viewOnKeyListenerC7780 = (ViewOnKeyListenerC7780) ((C5851) obj4).f16007;
+                C7799 c7799 = (C7799) obj3;
+                C7781 c7781 = (C7781) obj2;
+                if (c7781 != null) {
+                    viewOnKeyListenerC7780.f21143 = true;
+                    c7781.f21169.m13126(false);
+                    viewOnKeyListenerC7780.f21143 = false;
                 }
-                if (c7795.isEnabled() && c7795.hasSubMenu()) {
-                    ((MenuC7797) obj).m13121(c7795, null, 4);
+                if (c7799.isEnabled() && c7799.hasSubMenu()) {
+                    ((MenuC7801) obj).m13134(c7799, null, 4);
                     break;
                 }
                 break;

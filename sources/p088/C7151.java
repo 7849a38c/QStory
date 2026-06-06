@@ -1,53 +1,156 @@
 package p088;
 
-import java.util.Iterator;
-import java.util.List;
-import p087.C7099;
-import p087.C7100;
+import io.ktor.util.C4206;
+import java.util.Collection;
+import java.util.Map;
+import java.util.Set;
+import java.util.function.BiFunction;
+import java.util.function.Function;
+import kotlin.collections.AbstractC4343;
+import kotlin.jvm.internal.AbstractC4394;
+import p054.InterfaceC6566;
 import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p090.InterfaceC7184;
-import p091.InterfaceC7187;
-import p392.AbstractC9121;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7151 implements InterfaceC7180 {
+@InterfaceC7180(with = C7149.class)
+public final class C7151 extends AbstractC7175 implements Map<String, AbstractC7175>, InterfaceC6566 {
+    public static final C7152 Companion = new C7152();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7151 f19124 = new C7151();
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final Map f19121;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7152 f19123 = C7152.f19126;
-
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        AbstractC9121.m14659(interfaceC7183);
-        return new C7153((List) new C7099(C7167.f19143, 0).m12376(interfaceC7183, null));
+    public C7151(Map map) {
+        map.getClass();
+        this.f19121 = map;
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return f19123;
+    @Override // java.util.Map
+    public final void clear() {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        C7153 c7153 = (C7153) obj;
-        c7153.getClass();
-        AbstractC9121.m14661(interfaceC7182);
-        C7167 c7167 = C7167.f19143;
-        InterfaceC7187 descriptor = c7167.getDescriptor();
-        descriptor.getClass();
-        C7100 c7100 = new C7100(descriptor, 1);
-        int size = c7153.size();
-        InterfaceC7184 interfaceC7184Mo10712 = interfaceC7182.mo10712(c7100, size);
-        Iterator<AbstractC7172> it = c7153.iterator();
-        for (int i = 0; i < size; i++) {
-            interfaceC7184Mo10712.mo6791(c7100, i, c7167, it.next());
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 compute(String str, BiFunction<? super String, ? super AbstractC7175, ? extends AbstractC7175> biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 computeIfAbsent(String str, Function<? super String, ? extends AbstractC7175> function) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 computeIfPresent(String str, BiFunction<? super String, ? super AbstractC7175, ? extends AbstractC7175> biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final boolean containsKey(Object obj) {
+        if (!(obj instanceof String)) {
+            return false;
         }
-        interfaceC7184Mo10712.mo6801(c7100);
+        return this.f19121.containsKey((String) obj);
+    }
+
+    @Override // java.util.Map
+    public final boolean containsValue(Object obj) {
+        if (!(obj instanceof AbstractC7175)) {
+            return false;
+        }
+        return this.f19121.containsValue((AbstractC7175) obj);
+    }
+
+    @Override // java.util.Map
+    public final Set<Map.Entry<String, AbstractC7175>> entrySet() {
+        return this.f19121.entrySet();
+    }
+
+    @Override // java.util.Map
+    public final boolean equals(Object obj) {
+        return AbstractC4394.m8917(this.f19121, obj);
+    }
+
+    @Override // java.util.Map
+    public final AbstractC7175 get(Object obj) {
+        if (!(obj instanceof String)) {
+            return null;
+        }
+        return (AbstractC7175) this.f19121.get((String) obj);
+    }
+
+    @Override // java.util.Map
+    public final int hashCode() {
+        return this.f19121.hashCode();
+    }
+
+    @Override // java.util.Map
+    public final boolean isEmpty() {
+        return this.f19121.isEmpty();
+    }
+
+    @Override // java.util.Map
+    public final Set<String> keySet() {
+        return this.f19121.keySet();
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 merge(String str, AbstractC7175 abstractC7175, BiFunction<? super AbstractC7175, ? super AbstractC7175, ? extends AbstractC7175> biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 put(String str, AbstractC7175 abstractC7175) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final void putAll(Map<? extends String, ? extends AbstractC7175> map) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 putIfAbsent(String str, AbstractC7175 abstractC7175) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final AbstractC7175 remove(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ AbstractC7175 replace(String str, AbstractC7175 abstractC7175) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final void replaceAll(BiFunction<? super String, ? super AbstractC7175, ? extends AbstractC7175> biFunction) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final int size() {
+        return this.f19121.size();
+    }
+
+    public final String toString() {
+        return AbstractC4343.m8813(this.f19121.entrySet(), ",", "{", "}", new C4206(28), 24);
+    }
+
+    @Override // java.util.Map
+    public final Collection<AbstractC7175> values() {
+        return this.f19121.values();
+    }
+
+    @Override // java.util.Map
+    public final boolean remove(Object obj, Object obj2) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    @Override // java.util.Map
+    public final /* bridge */ /* synthetic */ boolean replace(String str, AbstractC7175 abstractC7175, AbstractC7175 abstractC71752) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
     }
 }

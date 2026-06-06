@@ -1,10 +1,10 @@
 package androidx.compose.ui.node;
 
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1756 {
 
@@ -125,8 +125,8 @@ public final class C1756 {
             c1756.f5157 = false;
             c1747.f5071 = j;
             C1803 snapshotObserver = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).getSnapshotObserver();
-            InterfaceC6539 interfaceC6539 = c1747.f5070;
-            snapshotObserver.f5273.m2236(c1748, snapshotObserver.f5272, interfaceC6539);
+            InterfaceC6542 interfaceC6542 = c1747.f5070;
+            snapshotObserver.f5273.m2236(c1748, snapshotObserver.f5272, interfaceC6542);
             c1756.f5156 = true;
             c1756.f5168 = true;
             boolean zM3335 = AbstractC1785.m3335(c1748);

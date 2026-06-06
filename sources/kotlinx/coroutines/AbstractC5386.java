@@ -8,12 +8,12 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlin.reflect.jvm.internal.impl.descriptors.C4484;
 import kotlinx.coroutines.internal.C5354;
 import kotlinx.coroutines.internal.C5363;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5405 {
 
@@ -36,7 +36,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
     private volatile /* synthetic */ Object _queue$volatile;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f15013 = unsafe.objectFieldOffset(AbstractC5386.class.getDeclaredField("_queue$volatile"));
         f15017 = AtomicReferenceFieldUpdater.newUpdater(AbstractC5386.class, Object.class, "_delayed$volatile");
         f15015 = unsafe.objectFieldOffset(AbstractC5386.class.getDeclaredField("_delayed$volatile"));
@@ -82,7 +82,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         C4350 c4350 = this.f15026;
         if (((c4350 == null || c4350.isEmpty()) ? Long.MAX_VALUE : 0L) != 0) {
             f15016.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             Object objectVolatile = unsafe.getObjectVolatile(this, f15013);
             if (objectVolatile != null) {
                 if (objectVolatile instanceof C5363) {
@@ -120,7 +120,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         Unsafe unsafe3;
         loop0: while (true) {
             f15016.getClass();
-            Unsafe unsafe4 = AbstractC8498.f23598;
+            Unsafe unsafe4 = AbstractC8501.f23600;
             long j = f15013;
             Object objectVolatile = unsafe4.getObjectVolatile(this, j);
             if (f15014.get(this) == 1) {
@@ -128,7 +128,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
             }
             if (objectVolatile == null) {
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(this, f15013, (Object) null, runnable)) {
                         break loop0;
                     }
@@ -142,7 +142,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
                 if (iM10402 == 1) {
                     C5363 c5363M10399 = c5363.m10399();
                     do {
-                        unsafe2 = AbstractC8498.f23598;
+                        unsafe2 = AbstractC8501.f23600;
                         if (unsafe2.compareAndSwapObject(this, f15013, objectVolatile, c5363M10399)) {
                             break;
                         }
@@ -158,7 +158,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
                 c53632.m10402((Runnable) objectVolatile);
                 c53632.m10402(runnable);
                 do {
-                    unsafe3 = AbstractC8498.f23598;
+                    unsafe3 = AbstractC8501.f23600;
                     if (unsafe3.compareAndSwapObject(this, f15013, objectVolatile, c53632)) {
                         break loop0;
                     }
@@ -172,7 +172,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
     public final void m10439() {
         AbstractRunnableC5391 abstractRunnableC5391M10374;
         f15017.getClass();
-        C5390 c5390 = (C5390) AbstractC8498.f23598.getObjectVolatile(this, f15015);
+        C5390 c5390 = (C5390) AbstractC8501.f23600.getObjectVolatile(this, f15015);
         if (c5390 == null || C5354.f14937.get(c5390) == 0) {
             return;
         }
@@ -214,7 +214,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         Unsafe unsafe;
         while (true) {
             f15016.getClass();
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             long j = f15013;
             Object objectVolatile = unsafe2.getObjectVolatile(this, j);
             if (objectVolatile == null) {
@@ -228,7 +228,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
                 }
                 C5363 c5363M10399 = c5363.m10399();
                 while (true) {
-                    Unsafe unsafe3 = AbstractC8498.f23598;
+                    Unsafe unsafe3 = AbstractC8501.f23600;
                     abstractC5386 = this;
                     if (!unsafe3.compareAndSwapObject(abstractC5386, f15013, objectVolatile, c5363M10399) && unsafe3.getObjectVolatile(abstractC5386, j) == objectVolatile) {
                         this = abstractC5386;
@@ -240,7 +240,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
                     return null;
                 }
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(abstractC5386, f15013, objectVolatile, (Object) null)) {
                         return (Runnable) objectVolatile;
                     }
@@ -257,12 +257,12 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         C4484 c4484 = AbstractC5398.f15036;
         while (true) {
             f15016.getClass();
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             long j = f15013;
             Object objectVolatile = unsafe2.getObjectVolatile(this, j);
             if (objectVolatile == null) {
                 while (true) {
-                    Unsafe unsafe3 = AbstractC8498.f23598;
+                    Unsafe unsafe3 = AbstractC8501.f23600;
                     abstractC5386 = this;
                     if (unsafe3.compareAndSwapObject(abstractC5386, f15013, (Object) null, c4484)) {
                         return;
@@ -285,7 +285,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
                 C5363 c5363 = new C5363(8, true);
                 c5363.m10402((Runnable) objectVolatile);
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(abstractC5386, f15013, objectVolatile, c5363)) {
                         return;
                     }
@@ -303,14 +303,14 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
             return 1;
         }
         f15017.getClass();
-        Unsafe unsafe2 = AbstractC8498.f23598;
+        Unsafe unsafe2 = AbstractC8501.f23600;
         long j2 = f15015;
         C5390 c5390 = (C5390) unsafe2.getObjectVolatile(this, j2);
         if (c5390 == null) {
             C5390 c53902 = new C5390();
             c53902.f15021 = j;
             while (true) {
-                unsafe = AbstractC8498.f23598;
+                unsafe = AbstractC8501.f23600;
                 abstractC5386 = this;
                 if (unsafe.compareAndSwapObject(abstractC5386, f15015, (Object) null, c53902) || unsafe.getObjectVolatile(abstractC5386, j2) != null) {
                     break;
@@ -329,7 +329,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
     public final boolean m10444(AbstractRunnableC5391 abstractRunnableC5391) {
         f15017.getClass();
-        C5390 c5390 = (C5390) AbstractC8498.f23598.getObjectVolatile(this, f15015);
+        C5390 c5390 = (C5390) AbstractC8501.f23600.getObjectVolatile(this, f15015);
         if (c5390 != null) {
             synchronized (c5390) {
                 AbstractRunnableC5391[] abstractRunnableC5391Arr = c5390.f14938;
@@ -345,7 +345,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         long jNanoTime = System.nanoTime();
         while (true) {
             f15017.getClass();
-            C5390 c5390 = (C5390) AbstractC8498.f23598.getObjectVolatile(this, f15015);
+            C5390 c5390 = (C5390) AbstractC8501.f23600.getObjectVolatile(this, f15015);
             if (c5390 == null) {
                 return;
             }
@@ -382,14 +382,14 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
             if (iM10443 == 2) {
                 return;
             }
-            C5880.m11233("unexpected result");
+            C5919.m11250("unexpected result");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
     public final void m10448() {
         f15016.getClass();
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         unsafe.putObjectVolatile(this, f15013, (Object) null);
         f15017.getClass();
         unsafe.putObjectVolatile(this, f15015, (Object) null);
@@ -403,7 +403,7 @@ public abstract class AbstractC5386 extends AbstractC5393 implements InterfaceC5
         C4350 c4350 = this.f15026;
         if (c4350 != null ? c4350.isEmpty() : true) {
             f15017.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             C5390 c5390 = (C5390) unsafe.getObjectVolatile(this, f15015);
             if (c5390 != null && C5354.f14937.get(c5390) != 0) {
                 return false;

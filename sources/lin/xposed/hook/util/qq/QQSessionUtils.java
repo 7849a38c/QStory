@@ -8,22 +8,22 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.util.Stack;
-import p000.AbstractC6084;
-import p010.AbstractC6154;
-import p032.AbstractC6310;
-import p032.AbstractC6313;
+import p000.AbstractC6087;
+import p010.AbstractC6157;
 import p032.AbstractC6314;
-import p032.C6312;
-import p035.AbstractC6336;
-import p037.C6359;
-import p053.AbstractC6557;
-import top.suzhelan.qstory.hook.item.C5880;
+import p032.AbstractC6317;
+import p032.AbstractC6318;
+import p032.C6316;
+import p035.AbstractC6340;
+import p037.C6362;
+import p053.AbstractC6560;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQSessionUtils {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     /* JADX INFO: loaded from: classes.dex */
     public static class LegacyQQ {
         public static Parcelable createSessionInfo(String str, int i) {
@@ -38,7 +38,7 @@ public class QQSessionUtils {
             parcelObtain.setDataPosition(0);
             try {
                 try {
-                    Constructor declaredConstructor = AbstractC6314.m11833(AbstractC3056.m6668(-3540467737960926899L)).getDeclaredConstructor(Parcel.class);
+                    Constructor declaredConstructor = AbstractC6318.m11838(AbstractC3056.m6668(-3937591309427279271L)).getDeclaredConstructor(Parcel.class);
                     declaredConstructor.setAccessible(true);
                     return (Parcelable) declaredConstructor.newInstance(parcelObtain);
                 } catch (ReflectiveOperationException e) {
@@ -50,11 +50,11 @@ public class QQSessionUtils {
         }
 
         public static Object getAppInterface() {
-            return C6359.f17488;
+            return C6362.f17489;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class QSContact {
         public int chatType;
         public String peerUid;
@@ -66,55 +66,55 @@ public class QQSessionUtils {
     }
 
     public static QSContact AIOContactToQSContact(Object obj) {
-        int i = AbstractC6336.f17459;
+        int i = AbstractC6340.f17461;
         Class cls = Integer.TYPE;
         if (i >= 9898) {
-            String str = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540525217508249267L), obj);
-            int iIntValue = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540517460797312691L), obj)).intValue();
+            String str = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937586589258220967L), obj);
+            int iIntValue = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937578832547284391L), obj)).intValue();
             return new QSContact(iIntValue, str);
         }
         if (i >= 8496) {
-            String str2 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540462708554223283L), obj);
-            int iIntValue2 = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540525217508249267L), obj)).intValue();
+            String str2 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937596167035291047L), obj);
+            int iIntValue2 = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937586589258220967L), obj)).intValue();
             return new QSContact(iIntValue2, str2);
         }
-        String str3 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540462708554223283L), obj);
-        int iIntValue3 = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540525217508249267L), obj)).intValue();
+        String str3 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937596167035291047L), obj);
+        int iIntValue3 = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937586589258220967L), obj)).intValue();
         return new QSContact(iIntValue3, str3);
     }
 
     public static Object getContactFromAIOContact(Object obj) {
-        int i = AbstractC6336.f17459;
+        int i = AbstractC6340.f17461;
         Class cls = Integer.TYPE;
         if (i >= 9898) {
-            String str = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540525217508249267L), obj);
-            int iIntValue = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540517460797312691L), obj)).intValue();
-            String str2 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540462708554223283L), obj);
+            String str = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937586589258220967L), obj);
+            int iIntValue = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937578832547284391L), obj)).intValue();
+            String str2 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937596167035291047L), obj);
             return QQNT.getContact(iIntValue, str, str2);
         }
         if (i >= 8496) {
-            String str3 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540462708554223283L), obj);
-            int iIntValue2 = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540525217508249267L), obj)).intValue();
-            String str4 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540517452207378099L), obj);
+            String str3 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937596167035291047L), obj);
+            int iIntValue2 = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937586589258220967L), obj)).intValue();
+            String str4 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937578823957349799L), obj);
             return QQNT.getContact(iIntValue2, str3, str4);
         }
-        String str5 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540462708554223283L), obj);
-        int iIntValue3 = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540525217508249267L), obj)).intValue();
-        String str6 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540396213870546611L), obj);
+        String str5 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937596167035291047L), obj);
+        int iIntValue3 = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937586589258220967L), obj)).intValue();
+        String str6 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937664843562354087L), obj);
         return QQNT.getContact(iIntValue3, str5, str6);
     }
 
     public static Object getCurrentContact() {
-        Object obj = C6359.f17490;
-        return AbstractC6557.m12012() ? getContactFromAIOContact(obj) : obj;
+        Object obj = C6362.f17491;
+        return AbstractC6560.m12011() ? getContactFromAIOContact(obj) : obj;
     }
 
     public static Object getCurrentSessionInfo() {
-        Stack stack = C6359.f17491;
-        return AbstractC6557.m12012() ? C6359.f17490 : C6359.f17489;
+        Stack stack = C6362.f17492;
+        return AbstractC6560.m12011() ? C6362.f17491 : C6362.f17490;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class QQNT {
         public static Object getAIOContact(int i, String str, String str2, String str3) {
             try {
@@ -124,26 +124,26 @@ public class QQSessionUtils {
                 if (i != 2 && i != 4 && isNumericUin(str)) {
                     str = QQEnvTool.getUidFromUin(str);
                 }
-                return AbstractC6084.m11389(new Object[]{numValueOf, str, str2, str3}, clsArr, aIOContactClass);
+                return AbstractC6087.m11389(new Object[]{numValueOf, str, str2, str3}, clsArr, aIOContactClass);
             } catch (Exception e) {
-                C5880.m11235(e);
+                C5919.m11252(e);
                 return null;
             }
         }
 
         public static Object getContact(int i, String str, String str2) {
-            Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540513286089100979L));
+            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L));
             if (i != 2 && i != 4) {
                 try {
                     if (isNumericUin(str)) {
                         str = QQEnvTool.getUidFromUin(str);
                     }
                 } catch (Exception e) {
-                    C5880.m11235(e);
+                    C5919.m11252(e);
                     return null;
                 }
             }
-            return AbstractC6084.m11389(new Object[]{Integer.valueOf(i), str, str2}, new Class[]{Integer.TYPE, String.class, String.class}, clsM11833);
+            return AbstractC6087.m11389(new Object[]{Integer.valueOf(i), str, str2}, new Class[]{Integer.TYPE, String.class, String.class}, clsM11838);
         }
 
         public static Object getFriendContact(String str) {
@@ -151,15 +151,15 @@ public class QQSessionUtils {
         }
 
         public static String getFriendNickName(String str, String str2) {
-            Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540395956172508851L));
-            Object qRouteApi = QQEnvTool.getQRouteApi(clsM11833);
-            C6312 c6312M11821 = C6312.m11821(clsM11833);
-            String strM6668 = AbstractC3056.m6668(-3540453031992905395L);
-            C1245 c1245 = c6312M11821.f17407;
+            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937665135620130215L));
+            Object qRouteApi = QQEnvTool.getQRouteApi(clsM11838);
+            C6316 c6316M11826 = C6316.m11826(clsM11838);
+            String strM6668 = AbstractC3056.m6668(-3937643123912738215L);
+            C1245 c1245 = c6316M11826.f17409;
             c1245.f3617 = strM6668;
             c1245.f3618 = new Class[]{String.class, String.class};
             c1245.f3616 = String.class;
-            return (String) c6312M11821.m11823(qRouteApi, str, str2);
+            return (String) c6316M11826.m11828(qRouteApi, str, str2);
         }
 
         public static Object getGroupContact(String str) {
@@ -192,22 +192,22 @@ public class QQSessionUtils {
             if (iIntValue == 0) {
                 return null;
             }
-            AbstractC6154.m11573(str, AbstractC3056.m6668(-3540395840208391859L));
+            AbstractC6157.m11573(str, AbstractC3056.m6668(-3937665096965424551L));
             return null;
         }
 
         public static void prepareTroopMemberStrangerTempChat(String str, String str2) {
             try {
                 Object msgServiceOfKernel = QQServiceTool.getMsgServiceOfKernel();
-                Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540393241753177779L));
-                AbstractC6310.m11814(msgServiceOfKernel, AbstractC3056.m6668(-3540396024891985587L), Void.TYPE, new Class[]{AbstractC6314.m11833(AbstractC3056.m6668(-3540393241753177779L)), AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))}, AbstractC6084.m11389(new Object[]{100, str2, AbstractC3056.m6668(-3540498958078201523L), str, new byte[0], QQEnvTool.getUidFromUin(QQEnvTool.getCurrentUin()), AbstractC3056.m6668(-3540498958078201523L), AbstractC6314.m11833(AbstractC3056.m6668(-3540395732834209459L)).newInstance()}, new Class[]{Integer.TYPE, String.class, String.class, String.class, byte[].class, String.class, String.class, AbstractC6314.m11833(AbstractC3056.m6668(-3540395732834209459L))}, clsM11833), Proxy.newProxyInstance(AbstractC6314.f17409, new Class[]{AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))}, new C5556(1)));
+                Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937665788455159207L));
+                AbstractC6314.m11819(msgServiceOfKernel, AbstractC3056.m6668(-3937665204339606951L), Void.TYPE, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937665788455159207L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, AbstractC6087.m11389(new Object[]{100, str2, AbstractC3056.m6668(-3937561979095614887L), str, new byte[0], QQEnvTool.getUidFromUin(QQEnvTool.getCurrentUin()), AbstractC3056.m6668(-3937561979095614887L), AbstractC6318.m11838(AbstractC3056.m6668(-3937665462037644711L)).newInstance()}, new Class[]{Integer.TYPE, String.class, String.class, String.class, byte[].class, String.class, String.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937665462037644711L))}, clsM11838), Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new C5556(1)));
             } catch (Exception e) {
-                C5880.m11235(e);
+                C5919.m11252(e);
             }
         }
 
         public static Object getContact(int i, String str) {
-            return getContact(i, str, AbstractC3056.m6668(-3540498958078201523L));
+            return getContact(i, str, AbstractC3056.m6668(-3937561979095614887L));
         }
     }
 }

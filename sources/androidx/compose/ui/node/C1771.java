@@ -12,10 +12,10 @@ import androidx.compose.ui.layout.AbstractC1689;
 import androidx.compose.ui.layout.AbstractC1724;
 import androidx.compose.ui.layout.InterfaceC1658;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1771 extends AbstractC1794 {
 
@@ -252,13 +252,13 @@ public final class C1771 extends AbstractC1794 {
 
     @Override // androidx.compose.ui.layout.AbstractC1724
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
-    public final void mo3118(long j, float f, InterfaceC6554 interfaceC6554) {
+    public final void mo3118(long j, float f, InterfaceC6557 interfaceC6557) {
         if (this.f5257) {
             AbstractC1745 abstractC1745Mo3275 = mo3275();
             abstractC1745Mo3275.getClass();
-            m3385(abstractC1745Mo3275.f5061, f, interfaceC6554);
+            m3385(abstractC1745Mo3275.f5061, f, interfaceC6557);
         } else {
-            m3385(j, f, interfaceC6554);
+            m3385(j, f, interfaceC6557);
         }
         if (this.f5147) {
             return;

@@ -15,7 +15,7 @@ import io.ktor.util.C4210;
 import kotlin.jvm.internal.AbstractC4394;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.drawscope.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1507 implements InterfaceC1504 {
 
@@ -166,7 +166,7 @@ public final class C1507 implements InterfaceC1504 {
         return c1609M2702;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return this.f4285.f4289.mo1246();
@@ -200,7 +200,7 @@ public final class C1507 implements InterfaceC1504 {
         this.f4285.f4287.mo2682(Float.intBitsToFloat(i2), Float.intBitsToFloat(i3), Float.intBitsToFloat((int) (j3 >> 32)) + Float.intBitsToFloat(i2), Float.intBitsToFloat((int) (4294967295L & j3)) + Float.intBitsToFloat(i3), m2701(this, j, abstractC1505, f, i));
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return this.f4285.f4289.mo1247();

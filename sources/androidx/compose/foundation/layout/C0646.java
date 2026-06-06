@@ -10,10 +10,10 @@ import androidx.compose.ui.layout.InterfaceC1653;
 import androidx.compose.ui.platform.AbstractC1835;
 import androidx.compose.ui.unit.LayoutDirection;
 import java.util.WeakHashMap;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0646 implements InterfaceC0645, InterfaceC0650 {
 
@@ -31,7 +31,7 @@ public final class C0646 implements InterfaceC0645, InterfaceC0650 {
             objM2335 = new C0002(c0625M1449, 9, view);
             c1324.m2376(objM2335);
         }
-        AbstractC1367.m2475(c0625M1449, (InterfaceC6554) objM2335, c1324);
+        AbstractC1367.m2475(c0625M1449, (InterfaceC6557) objM2335, c1324);
         return c0625M1449;
     }
 

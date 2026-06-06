@@ -12,9 +12,9 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.material.checkbox.C3106;
 import com.google.android.material.textfield.C3187;
 import com.google.android.material.textview.MaterialTextView;
-import p311.C8663;
+import p311.C8666;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialComponentsViewInflater extends C0066 {
     @Override // androidx.appcompat.app.C0066
@@ -26,7 +26,7 @@ public class MaterialComponentsViewInflater extends C0066 {
     @Override // androidx.appcompat.app.C0066
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final C0132 mo207(Context context, AttributeSet attributeSet) {
-        return new C8663(context, attributeSet);
+        return new C8666(context, attributeSet);
     }
 
     @Override // androidx.appcompat.app.C0066

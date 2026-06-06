@@ -1,65 +1,70 @@
 package p209;
 
-import androidx.activity.AbstractC0053;
-import androidx.compose.ui.graphics.AbstractC1574;
-import androidx.compose.ui.graphics.AbstractC1598;
-import androidx.compose.ui.graphics.C1599;
-import kotlin.jvm.internal.AbstractC4394;
+import p195.AbstractC7833;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7916 implements InterfaceC7918 {
+public final class C7916 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final float f21937;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final float f21938;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float f21943;
+    public static final float f21939;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final AbstractC1574 f21944;
+    public final float f21940;
 
-    public C7916(AbstractC1574 abstractC1574, float f) {
-        this.f21944 = abstractC1574;
-        this.f21943 = f;
+    static {
+        m13385(0.0f);
+        m13385(0.5f);
+        f21939 = 0.5f;
+        m13385(-1.0f);
+        f21938 = -1.0f;
+        m13385(1.0f);
+        f21937 = 1.0f;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static String m13384(float f) {
+        if (f == 0.0f) {
+            return "LineHeightStyle.Alignment.Top";
+        }
+        if (f == f21939) {
+            return "LineHeightStyle.Alignment.Center";
+        }
+        if (f == f21938) {
+            return "LineHeightStyle.Alignment.Proportional";
+        }
+        if (f == f21937) {
+            return "LineHeightStyle.Alignment.Bottom";
+        }
+        return "LineHeightStyle.Alignment(topPercentage = " + f + ')';
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static void m13385(float f) {
+        if ((0.0f > f || f > 1.0f) && f != -1.0f) {
+            AbstractC7833.m13169("topRatio should be in [0..1] range or -1");
+        }
     }
 
     public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+        if (obj instanceof C7916) {
+            return Float.compare(this.f21940, ((C7916) obj).f21940) == 0;
         }
-        if (!(obj instanceof C7916)) {
-            return false;
-        }
-        C7916 c7916 = (C7916) obj;
-        return AbstractC4394.m8917(this.f21944, c7916.f21944) && Float.compare(this.f21943, c7916.f21943) == 0;
+        return false;
     }
 
     public final int hashCode() {
-        return Float.hashCode(this.f21943) + (this.f21944.hashCode() * 31);
+        return Float.hashCode(this.f21940);
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder("BrushStyle(value=");
-        sb.append(this.f21944);
-        sb.append(", alpha=");
-        return AbstractC0053.m157(sb, this.f21943, ')');
-    }
-
-    @Override // p209.InterfaceC7918
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final AbstractC1598 mo13375() {
-        return this.f21944;
-    }
-
-    @Override // p209.InterfaceC7918
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final long mo13376() {
-        int i = C1599.f4698;
-        return C1599.f4696;
-    }
-
-    @Override // p209.InterfaceC7918
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final float mo13377() {
-        return this.f21943;
+        return m13384(this.f21940);
     }
 }

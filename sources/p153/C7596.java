@@ -1,34 +1,53 @@
 package p153;
 
-import java.util.List;
-import java.util.Objects;
+import androidx.collection.C0283;
+import androidx.core.util.InterfaceC2188;
+import java.util.ArrayList;
+import kotlin.reflect.jvm.internal.impl.types.C4870;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲世楪苏兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子哲世楪苏兰.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7596 {
+public final class C7596 implements InterfaceC2188 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public List f20613;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ Object f20599;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public String f20614;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f20600;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public String f20615;
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C7596)) {
-            return false;
-        }
-        C7596 c7596 = (C7596) obj;
-        return Objects.equals(this.f20615, c7596.f20615) && Objects.equals(this.f20614, c7596.f20614) && Objects.equals(this.f20613, c7596.f20613);
+    public /* synthetic */ C7596(Object obj, int i) {
+        this.f20600 = i;
+        this.f20599 = obj;
     }
 
-    public final int hashCode() {
-        return Objects.hash(this.f20615, this.f20614, this.f20613);
+    @Override // androidx.core.util.InterfaceC2188
+    public final void accept(Object obj) {
+        switch (this.f20600) {
+            case 0:
+                C7595 c7595 = (C7595) obj;
+                if (c7595 == null) {
+                    c7595 = new C7595(-3);
+                }
+                ((C4870) this.f20599).m9759(c7595);
+                return;
+            default:
+                C7595 c75952 = (C7595) obj;
+                synchronized (AbstractC7602.f20625) {
+                    try {
+                        C0283 c0283 = AbstractC7602.f20624;
+                        ArrayList arrayList = (ArrayList) c0283.get((String) this.f20599);
+                        if (arrayList == null) {
+                            return;
+                        }
+                        c0283.remove((String) this.f20599);
+                        for (int i = 0; i < arrayList.size(); i++) {
+                            ((InterfaceC2188) arrayList.get(i)).accept(c75952);
+                        }
+                        return;
+                    } finally {
+                    }
+                }
+        }
     }
 }

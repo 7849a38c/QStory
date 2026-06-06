@@ -1,11 +1,11 @@
 package kotlin.reflect.jvm.internal;
 
 import com.bumptech.glide.AbstractC3056;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4958 implements InterfaceC6539 {
+public final class C4958 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4948 f14335;
@@ -18,7 +18,7 @@ public final class C4958 implements InterfaceC6539 {
         this.f14335 = c4948;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14336;
         C4948 c4948 = this.f14335;

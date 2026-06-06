@@ -4,9 +4,9 @@ import android.content.Context;
 import android.graphics.Canvas;
 import android.util.AttributeSet;
 import android.view.View;
-import p199.C7846;
+import p199.C7850;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Guideline extends View {
 
@@ -29,30 +29,30 @@ public class Guideline extends View {
     }
 
     public void setGuidelineBegin(int i) {
-        C7846 c7846 = (C7846) getLayoutParams();
-        if (this.f6396 && c7846.f21442 == i) {
+        C7850 c7850 = (C7850) getLayoutParams();
+        if (this.f6396 && c7850.f21444 == i) {
             return;
         }
-        c7846.f21442 = i;
-        setLayoutParams(c7846);
+        c7850.f21444 = i;
+        setLayoutParams(c7850);
     }
 
     public void setGuidelineEnd(int i) {
-        C7846 c7846 = (C7846) getLayoutParams();
-        if (this.f6396 && c7846.f21441 == i) {
+        C7850 c7850 = (C7850) getLayoutParams();
+        if (this.f6396 && c7850.f21443 == i) {
             return;
         }
-        c7846.f21441 = i;
-        setLayoutParams(c7846);
+        c7850.f21443 = i;
+        setLayoutParams(c7850);
     }
 
     public void setGuidelinePercent(float f) {
-        C7846 c7846 = (C7846) getLayoutParams();
-        if (this.f6396 && c7846.f21440 == f) {
+        C7850 c7850 = (C7850) getLayoutParams();
+        if (this.f6396 && c7850.f21442 == f) {
             return;
         }
-        c7846.f21440 = f;
-        setLayoutParams(c7846);
+        c7850.f21442 = f;
+        setLayoutParams(c7850);
     }
 
     public Guideline(Context context, AttributeSet attributeSet) {

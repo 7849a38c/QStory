@@ -97,13 +97,13 @@ import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.visitor.ExceptionTableSensitiveMethodVisitor;
 import net.bytebuddy.utility.visitor.LineNumberPrependingMethodVisitor;
 import net.bytebuddy.utility.visitor.StackAwareMethodVisitor;
-import p007.AbstractC6133;
-import p251.C8173;
-import p355.C8890;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import p330.C8796;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisitorWrapper, Implementation {
@@ -127,7 +127,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
     private final Dispatcher.Resolved.ForMethodEnter methodEnter;
     private final Dispatcher.Resolved.ForMethodExit methodExit;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -141,7 +141,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -155,21 +155,21 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         int value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface BootstrapArgumentResolver {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             BootstrapArgumentResolver resolve(MethodDescription.InDefinedShape inDefinedShape, boolean z);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDefaultValues implements BootstrapArgumentResolver {
             private final MethodDescription.InDefinedShape adviceMethod;
             private final boolean exit;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -210,22 +210,22 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         List<JavaConstant> resolve(TypeDescription typeDescription, MethodDescription methodDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Delegator {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             Delegator make(MethodDescription.InDefinedShape inDefinedShape, boolean z);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDynamicInvocation implements Delegator {
             private final MethodDescription.InDefinedShape bootstrapMethod;
             private final BootstrapArgumentResolver resolver;
             private final MethodDescription.SignatureToken signatureToken;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final MethodDescription.InDefinedShape bootstrapMethod;
@@ -281,7 +281,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (zIsInvokeBootstrap) {
                     return MethodInvocation.invoke(inDefinedShape).dynamic(this.signatureToken.getName(), this.signatureToken.getReturnType(), this.signatureToken.getParameterTypes(), listResolve);
                 }
-                C5553.m10829("Cannot invoke ", inDefinedShape, " with arguments: ", listResolve);
+                C5553.m10830("Cannot invoke ", inDefinedShape, " with arguments: ", listResolve);
                 return null;
             }
 
@@ -290,7 +290,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (this.bootstrapMethod.isVisibleTo(typeDescription)) {
                     return;
                 }
-                C5553.m10808(this.bootstrapMethod, " is not visible to ", typeDescription);
+                C5553.m10809(this.bootstrapMethod, " is not visible to ", typeDescription);
             }
 
             public boolean equals(@MaybeNull Object obj) {
@@ -314,12 +314,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForRegularInvocation implements Delegator {
             private final MethodDescription.InDefinedShape adviceMethod;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -343,7 +343,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (this.adviceMethod.isVisibleTo(typeDescription)) {
                     return;
                 }
-                C5553.m10808(this.adviceMethod, " is not visible to ", typeDescription);
+                C5553.m10809(this.adviceMethod, " is not visible to ", typeDescription);
             }
 
             public boolean equals(@MaybeNull Object obj) {
@@ -370,7 +370,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         MethodDescription.TypeToken getTypeToken();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -390,7 +390,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String name() default "_";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -400,10 +400,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ExceptionHandler {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Default implements ExceptionHandler {
             SUPPRESSING { // from class: net.bytebuddy.asm.Advice.ExceptionHandler.Default.1
                 @Override // net.bytebuddy.asm.Advice.ExceptionHandler
@@ -417,7 +417,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     try {
                         return MethodInvocation.invoke((MethodDescription.InDefinedShape) new MethodDescription.ForLoadedMethod(Throwable.class.getMethod("printStackTrace", null)));
                     } catch (NoSuchMethodException unused) {
-                        C5880.m11233("Cannot locate Throwable::printStackTrace");
+                        C5919.m11250("Cannot locate Throwable::printStackTrace");
                         return null;
                     }
                 }
@@ -430,7 +430,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements ExceptionHandler {
             private final StackManipulation stackManipulation;
@@ -459,7 +459,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         StackManipulation resolve(MethodDescription methodDescription, TypeDescription typeDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -469,7 +469,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -479,7 +479,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -489,7 +489,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -503,7 +503,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -519,7 +519,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         JavaConstant.MethodHandle.HandleType type();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -527,7 +527,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class NoExceptionHandler extends Throwable {
         private static final TypeDescription DESCRIPTION = TypeDescription.ForLoadedType.of(NoExceptionHandler.class);
         private static final long serialVersionUID = 1;
@@ -537,14 +537,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class OnDefaultValue {
         private OnDefaultValue() {
             throw new UnsupportedOperationException("This class only serves as a marker type and should not be instantiated");
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -560,7 +560,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Class<? extends Throwable> suppress() default NoExceptionHandler.class;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -578,14 +578,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Class<? extends Throwable> suppress() default NoExceptionHandler.class;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class OnNonDefaultValue {
         private OnNonDefaultValue() {
             throw new UnsupportedOperationException("This class only serves as a marker type and should not be instantiated");
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -595,7 +595,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         String value() default "";
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -605,7 +605,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -613,14 +613,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         boolean bound() default true;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface StubValue {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -632,7 +632,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.STATIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -642,7 +642,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         Assigner.Typing typing() default Assigner.Typing.DYNAMIC;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -679,13 +679,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             return unresolved;
         }
         if (unresolved.isAlive()) {
-            C5553.m10829("Duplicate advice for ", unresolved, " and ", inDefinedShape2);
+            C5553.m10830("Duplicate advice for ", unresolved, " and ", inDefinedShape2);
             return null;
         }
         if (inDefinedShape2.isStatic()) {
             return ((Boolean) loadableOfType.getValue(inDefinedShape).resolve(Boolean.class)).booleanValue() ? new Dispatcher.Inlining(inDefinedShape2) : new Dispatcher.Delegating(inDefinedShape2, factory);
         }
-        C5553.m10825(inDefinedShape2, "Advice for ", " is not static");
+        C5553.m10826(inDefinedShape2, "Advice for ", " is not static");
         return null;
     }
 
@@ -697,7 +697,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             unresolvedLocate2 = locate(OnMethodEnter.class, INLINE_ENTER, unresolvedLocate2, it.next(), factory2);
         }
         if (!unresolvedLocate2.isAlive()) {
-            C5880.m11230(AbstractC2442.m4566("No enter advice defined by ", typeDescription));
+            C5919.m11249(AbstractC2442.m4566("No enter advice defined by ", typeDescription));
             return null;
         }
         Iterator<MethodDescription.InDefinedShape> it2 = typeDescription2.getDeclaredMethods().iterator();
@@ -705,7 +705,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             unresolvedLocate = locate(OnMethodExit.class, INLINE_EXIT, unresolvedLocate, it2.next(), factory2);
         }
         if (!unresolvedLocate.isAlive()) {
-            C5880.m11230(AbstractC2442.m4566("No exit advice defined by ", typeDescription2));
+            C5919.m11249(AbstractC2442.m4566("No exit advice defined by ", typeDescription2));
             return null;
         }
         try {
@@ -733,7 +733,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             return new AdviceVisitor.WithExitAdvice.WithoutExceptionHandling(lineNumberPrependingMethodVisitor, context, this.assigner, this.exceptionHandler.resolve(methodDescription, typeDescription), typeDescription, methodDescription, this.methodEnter, this.methodExit, i, i2);
         }
         if (methodDescription.isConstructor()) {
-            C5880.m11233(AbstractC2442.m4562("Cannot catch exception during constructor call for ", methodDescription));
+            C5919.m11250(AbstractC2442.m4562("Cannot catch exception during constructor call for ", methodDescription));
             return null;
         }
         Assigner assigner = this.assigner;
@@ -784,13 +784,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         return (methodDescription.isAbstract() || methodDescription.isNative()) ? methodVisitor : doWrap(typeDescription, methodDescription, methodVisitor, context, i, i2);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OffsetMapping {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory<T extends Annotation> {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum AdviceType {
                 DELEGATION(true),
                 INLINING(false);
@@ -806,7 +806,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Illegal<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -837,7 +837,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Simple<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -879,7 +879,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             OffsetMapping make(ParameterDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<T> loadable, AdviceType adviceType);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDynamicConstant implements OffsetMapping {
             private final List<JavaConstant> arguments;
@@ -892,7 +892,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final String name;
             private final TypeDescription typeDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<DynamicConstant> {
                 INSTANCE;
 
@@ -950,7 +950,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
 
             public int hashCode() {
-                return AbstractC0053.m159(this.arguments, AbstractC0053.m159(this.bootstrapParameterTypes, AbstractC2442.m4574(this.bootstrapReturnType, AbstractC6133.m11539(AbstractC2442.m4574(this.bootstrapOwner, (this.bootstrapType.hashCode() + AbstractC2442.m4574(this.typeDescription, AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name), 31)) * 31, 31), 31, this.bootstrapName), 31), 31), 31) + (this.invokedynamic ? 1 : 0);
+                return AbstractC0053.m159(this.arguments, AbstractC0053.m159(this.bootstrapParameterTypes, AbstractC2442.m4574(this.bootstrapReturnType, AbstractC6136.m11539(AbstractC2442.m4574(this.bootstrapOwner, (this.bootstrapType.hashCode() + AbstractC2442.m4574(this.typeDescription, AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name), 31)) * 31, 31), 31, this.bootstrapName), 31), 31), 31) + (this.invokedynamic ? 1 : 0);
             }
 
             @Override // net.bytebuddy.asm.Advice.OffsetMapping
@@ -965,12 +965,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class ForFieldHandle implements OffsetMapping {
             private final Access access;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Access {
                 GETTER { // from class: net.bytebuddy.asm.Advice.OffsetMapping.ForFieldHandle.Access.1
                     @Override // net.bytebuddy.asm.Advice.OffsetMapping.ForFieldHandle.Access
@@ -988,12 +988,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 public abstract JavaConstant.MethodHandle resolve(FieldDescription.InDefinedShape inDefinedShape);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved extends ForFieldHandle {
                 private final FieldDescription fieldDescription;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Factory<T extends Annotation> implements Factory<T> {
                     private final Access access;
@@ -1031,7 +1031,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                             return new Resolved(this.access, this.fieldDescription);
                         }
-                        C8173.m13643(inDefinedShape, "Cannot assign method handle to ");
+                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
                         return null;
                     }
                 }
@@ -1060,7 +1060,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.ForFieldHandle
                 public FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription) {
                     if (!this.fieldDescription.isStatic() && !this.fieldDescription.getDeclaringType().asErasure().isAssignableFrom(typeDescription)) {
-                        C5553.m10808(this.fieldDescription, " is no member of ", typeDescription);
+                        C5553.m10809(this.fieldDescription, " is no member of ", typeDescription);
                         return null;
                     }
                     boolean zIsVisibleTo = this.fieldDescription.isVisibleTo(typeDescription);
@@ -1068,18 +1068,18 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (zIsVisibleTo) {
                         return fieldDescription;
                     }
-                    C5553.m10829("Cannot access ", fieldDescription, " from ", typeDescription);
+                    C5553.m10830("Cannot access ", fieldDescription, " from ", typeDescription);
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Unresolved extends ForFieldHandle {
                 protected static final String BEAN_PROPERTY = "";
                 private final String name;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ReaderFactory implements Factory<FieldGetterHandle> {
                     INSTANCE;
 
@@ -1103,12 +1103,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                             TypeDescription typeDescription = (TypeDescription) loadable.getValue(FIELD_GETTER_HANDLE_DECLARING_TYPE).resolve(TypeDescription.class);
                             return typeDescription.represents(Void.TYPE) ? new WithImplicitType(Access.GETTER, (String) loadable.getValue(FIELD_GETTER_HANDLE_VALUE).resolve(String.class)) : new WithExplicitType(Access.GETTER, (String) loadable.getValue(FIELD_GETTER_HANDLE_VALUE).resolve(String.class), typeDescription);
                         }
-                        C8173.m13643(inDefinedShape, "Cannot assign method handle to ");
+                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
                         return null;
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithExplicitType extends Unresolved {
                     private final TypeDescription declaringType;
@@ -1134,7 +1134,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (this.declaringType.represents(TargetType.class) || typeDescription.isAssignableTo(this.declaringType)) {
                             return new FieldLocator.ForExactType(TargetType.resolve(this.declaringType, typeDescription));
                         }
-                        C5553.m10808(this.declaringType, " is no super type of ", typeDescription);
+                        C5553.m10809(this.declaringType, " is no super type of ", typeDescription);
                         return null;
                     }
 
@@ -1144,7 +1144,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WithImplicitType extends Unresolved {
                     public WithImplicitType(Access access, String str) {
                         super(access, str);
@@ -1156,7 +1156,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum WriterFactory implements Factory<FieldSetterHandle> {
                     INSTANCE;
 
@@ -1180,7 +1180,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                             TypeDescription typeDescription = (TypeDescription) loadable.getValue(FIELD_SETTER_HANDLE_DECLARING_TYPE).resolve(TypeDescription.class);
                             return typeDescription.represents(Void.TYPE) ? new WithImplicitType(Access.SETTER, (String) loadable.getValue(FIELD_SETTER_HANDLE_VALUE).resolve(String.class)) : new WithExplicitType(Access.SETTER, (String) loadable.getValue(FIELD_SETTER_HANDLE_VALUE).resolve(String.class), typeDescription);
                         }
-                        C8173.m13643(inDefinedShape, "Cannot assign method handle to ");
+                        C7546.m12745(inDefinedShape, "Cannot assign method handle to ");
                         return null;
                     }
                 }
@@ -1239,11 +1239,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             public Target resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, Sort sort) {
                 FieldDescription fieldDescriptionResolve = resolve(typeDescription, methodDescription);
                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                    C5553.m10829("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
+                    C5553.m10830("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
                     return null;
                 }
                 if (sort.isPremature(methodDescription) && !fieldDescriptionResolve.isStatic()) {
-                    C5553.m10825(fieldDescriptionResolve, "Cannot access ", " before super constructor call");
+                    C5553.m10826(fieldDescriptionResolve, "Cannot access ", " before super constructor call");
                     return null;
                 }
                 boolean zIsStatic = fieldDescriptionResolve.isStatic();
@@ -1260,7 +1260,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             public abstract FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForHandle implements OffsetMapping {
             private final String name;
@@ -1269,7 +1269,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription returnType;
             private final JavaConstant.MethodHandle.HandleType type;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<Handle> {
                 INSTANCE;
 
@@ -1298,7 +1298,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                         return new ForHandle((JavaConstant.MethodHandle.HandleType) ((EnumerationDescription) loadable.getValue(TYPE).resolve(EnumerationDescription.class)).load(JavaConstant.MethodHandle.HandleType.class), (TypeDescription) loadable.getValue(OWNER).resolve(TypeDescription.class), (String) loadable.getValue(NAME).resolve(String.class), (TypeDescription) loadable.getValue(RETURN_TYPE).resolve(TypeDescription.class), Arrays.asList((Object[]) loadable.getValue(PARAMETER_TYPES).resolve(TypeDescription[].class)));
                     }
-                    C8173.m13643(inDefinedShape, "Cannot assign a MethodHandle to ");
+                    C7546.m12745(inDefinedShape, "Cannot assign a MethodHandle to ");
                     return null;
                 }
             }
@@ -1323,7 +1323,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
 
             public int hashCode() {
-                return this.parameterTypes.hashCode() + AbstractC2442.m4574(this.returnType, AbstractC6133.m11539(AbstractC2442.m4574(this.owner, (this.type.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31, this.name), 31);
+                return this.parameterTypes.hashCode() + AbstractC2442.m4574(this.returnType, AbstractC6136.m11539(AbstractC2442.m4574(this.owner, (this.type.hashCode() + (getClass().hashCode() * 31)) * 31, 31), 31, this.name), 31);
             }
 
             @Override // net.bytebuddy.asm.Advice.OffsetMapping
@@ -1336,7 +1336,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForInstrumentedMethod implements OffsetMapping {
             METHOD { // from class: net.bytebuddy.asm.Advice.OffsetMapping.ForInstrumentedMethod.1
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.ForInstrumentedMethod
@@ -1414,12 +1414,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (isRepresentable(methodDescription)) {
                     return resolve(methodDescription.asDefined());
                 }
-                C5553.m10825(methodDescription, "Cannot represent ", " as the specified constant");
+                C5553.m10826(methodDescription, "Cannot represent ", " as the specified constant");
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForInstrumentedType implements OffsetMapping {
             INSTANCE;
 
@@ -1429,14 +1429,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForLocalValue implements OffsetMapping {
             private final TypeDescription.Generic localType;
             private final String name;
             private final TypeDescription.Generic target;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory<Local> {
                 protected static final MethodDescription.InDefinedShape LOCAL_VALUE = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Local.class).getDeclaredMethods().filter(ElementMatchers.named("value")).getOnly();
@@ -1469,7 +1469,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (typeDefinition != null) {
                         return new ForLocalValue(inDefinedShape.getType(), typeDefinition.asGenericType(), str);
                     }
-                    C5880.m11233(AbstractC0053.m152("Named local variable is unknown: ", str));
+                    C5919.m11250(AbstractC0053.m152("Named local variable is unknown: ", str));
                     return null;
                 }
             }
@@ -1507,19 +1507,19 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb = new StringBuilder("Cannot assign ");
                 sb.append(this.localType);
-                C5553.m10823(sb, " to ", this.target);
+                C5553.m10824(sb, " to ", this.target);
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForOrigin implements OffsetMapping {
             private static final char DELIMITER = '#';
             private static final char ESCAPE = '\\';
             private final List<Renderer> renderers;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<Origin> {
                 INSTANCE;
 
@@ -1565,10 +1565,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Renderer {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForConstantValue implements Renderer {
                     private final String value;
@@ -1594,7 +1594,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForDescriptor implements Renderer {
                     INSTANCE;
 
@@ -1606,7 +1606,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForJavaSignature implements Renderer {
                     INSTANCE;
 
@@ -1629,7 +1629,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForMethodName implements Renderer {
                     INSTANCE;
 
@@ -1641,7 +1641,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForPropertyName implements Renderer {
                     INSTANCE;
 
@@ -1653,7 +1653,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForReturnTypeName implements Renderer {
                     INSTANCE;
 
@@ -1665,7 +1665,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForStringRepresentation implements Renderer {
                     INSTANCE;
 
@@ -1675,7 +1675,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForTypeName implements Renderer {
                     INSTANCE;
 
@@ -1729,7 +1729,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForSelfCallHandle implements OffsetMapping {
             BOUND { // from class: net.bytebuddy.asm.Advice.OffsetMapping.ForSelfCallHandle.1
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.ForSelfCallHandle
@@ -1764,7 +1764,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             };
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<SelfCallHandle> {
                 INSTANCE;
 
@@ -1780,7 +1780,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (inDefinedShape.getType().asErasure().isAssignableFrom(JavaType.METHOD_HANDLE.getTypeStub())) {
                         return ((Boolean) loadable.getValue(SELF_CALL_HANDLE_BOUND).resolve(Boolean.class)).booleanValue() ? ForSelfCallHandle.BOUND : ForSelfCallHandle.UNBOUND;
                     }
-                    C8173.m13643(inDefinedShape, "Cannot assign a MethodHandle to ");
+                    C7546.m12745(inDefinedShape, "Cannot assign a MethodHandle to ");
                     return null;
                 }
             }
@@ -1797,14 +1797,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForSerializedValue implements OffsetMapping {
             private final StackManipulation deserialization;
             private final TypeDescription.Generic target;
             private final TypeDescription typeDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -1821,7 +1821,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (cls2.isInstance(u)) {
                         return new Factory(cls, TypeDescription.ForLoadedType.of(cls2), SerializedConstant.of(u));
                     }
-                    C5553.m10807(u, " is no instance of ", cls2);
+                    C5553.m10808(u, " is no instance of ", cls2);
                     return null;
                 }
 
@@ -1880,12 +1880,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb = new StringBuilder("Cannot assign ");
                 sb.append(this.typeDescription);
-                C5553.m10823(sb, " to ", this.target);
+                C5553.m10824(sb, " to ", this.target);
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForStubValue implements OffsetMapping, Factory<StubValue> {
             INSTANCE;
 
@@ -1899,7 +1899,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (inDefinedShape.getType().represents(Object.class)) {
                     return this;
                 }
-                C8173.m13643(inDefinedShape, "Cannot use StubValue on non-Object parameter type ");
+                C7546.m12745(inDefinedShape, "Cannot use StubValue on non-Object parameter type ");
                 return null;
             }
 
@@ -1909,12 +1909,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForUnusedValue implements OffsetMapping {
             private final TypeDefinition target;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<Unused> {
                 INSTANCE;
 
@@ -1950,7 +1950,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Sort {
             ENTER { // from class: net.bytebuddy.asm.Advice.OffsetMapping.Sort.1
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.Sort
@@ -1970,10 +1970,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         Target resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, Sort sort);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Target {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class AbstractReadOnlyAdapter implements Target {
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.Target
                 public StackManipulation resolveIncrement(int i) {
@@ -1986,13 +1986,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class ForArray implements Target {
                 protected final TypeDescription.Generic target;
                 protected final List<? extends StackManipulation> valueReads;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ReadOnly extends ForArray {
                     public ReadOnly(TypeDescription.Generic generic, List<? extends StackManipulation> list) {
                         super(generic, list);
@@ -2004,7 +2004,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ReadWrite extends ForArray {
                     private final List<? extends StackManipulation> valueWrites;
@@ -2073,7 +2073,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
             StackManipulation resolveWrite();
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class ForDefaultValue implements Target {
                 protected final StackManipulation readAssignment;
@@ -2104,7 +2104,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     return new StackManipulation.Compound(DefaultValue.of(this.typeDefinition), this.readAssignment);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ReadOnly extends ForDefaultValue {
                     public ReadOnly(TypeDefinition typeDefinition) {
                         this(typeDefinition, StackManipulation.Trivial.INSTANCE);
@@ -2125,7 +2125,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ReadWrite extends ForDefaultValue {
                     public ReadWrite(TypeDefinition typeDefinition) {
                         this(typeDefinition, StackManipulation.Trivial.INSTANCE);
@@ -2147,13 +2147,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class ForField implements Target {
                 protected final FieldDescription fieldDescription;
                 protected final StackManipulation readAssignment;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WriteOnly implements Target {
                     private final FieldDescription fieldDescription;
@@ -2220,7 +2220,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     return new StackManipulation.Compound(this.fieldDescription.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), FieldAccess.forField(this.fieldDescription).read(), this.readAssignment);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ReadOnly extends ForField {
                     public ReadOnly(FieldDescription fieldDescription) {
                         this(fieldDescription, StackManipulation.Trivial.INSTANCE);
@@ -2241,7 +2241,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ReadWrite extends ForField {
                     private final StackManipulation writeAssignment;
@@ -2285,7 +2285,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class ForVariable implements Target {
                 protected final int offset;
@@ -2318,7 +2318,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     return new StackManipulation.Compound(MethodVariableAccess.of(this.typeDefinition).loadFrom(this.offset), this.readAssignment);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ReadOnly extends ForVariable {
                     public ReadOnly(TypeDefinition typeDefinition, int i) {
                         this(typeDefinition, i, StackManipulation.Trivial.INSTANCE);
@@ -2339,7 +2339,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ReadWrite extends ForVariable {
                     private final StackManipulation writeAssignment;
@@ -2383,12 +2383,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForStackManipulation implements Target {
                 private final StackManipulation stackManipulation;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Writable implements Target {
                     private final StackManipulation read;
@@ -2474,7 +2474,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class ForArgument implements OffsetMapping {
             protected final boolean readOnly;
@@ -2509,7 +2509,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (!stackManipulationAssign.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(parameterDescriptionResolve);
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 if (this.readOnly) {
@@ -2521,13 +2521,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot assign ");
                 sb2.append(parameterDescriptionResolve);
-                C5553.m10823(sb2, " to ", this.target);
+                C5553.m10824(sb2, " to ", this.target);
                 return null;
             }
 
             public abstract ParameterDescription resolve(MethodDescription methodDescription);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved extends ForArgument {
                 private final ParameterDescription parameterDescription;
@@ -2560,11 +2560,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (zEquals) {
                         return parameterDescription;
                     }
-                    C5553.m10815(parameterDescription, " is not a parameter of ", methodDescription);
+                    C5553.m10816(parameterDescription, " is not a parameter of ", methodDescription);
                     return null;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Factory<T extends Annotation> implements Factory<T> {
                     private final Class<T> annotationType;
@@ -2610,13 +2610,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Unresolved extends ForArgument {
                 private final int index;
                 private final boolean optional;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Factory<Argument> {
                     INSTANCE;
 
@@ -2643,7 +2643,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(ARGUMENT_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                             return new Unresolved(inDefinedShape.getType(), loadable);
                         }
-                        C5553.m10825(inDefinedShape, "Cannot define writable field access for ", " when using delegation");
+                        C5553.m10826(inDefinedShape, "Cannot define writable field access for ", " when using delegation");
                         return null;
                     }
                 }
@@ -2692,7 +2692,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                     StringBuilder sb = new StringBuilder();
                     sb.append(methodDescription);
-                    C5553.m10828(sb, " does not define an index ", this.index);
+                    C5553.m10829(sb, " does not define an index ", this.index);
                     return null;
                 }
 
@@ -2712,7 +2712,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class ForField implements OffsetMapping {
             private static final MethodDescription.InDefinedShape FIELD_DECLARING_TYPE;
@@ -2756,12 +2756,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             public Target resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, Sort sort) {
                 FieldDescription fieldDescriptionResolve = resolve(typeDescription, methodDescription);
                 if (!fieldDescriptionResolve.isStatic() && methodDescription.isStatic()) {
-                    C5553.m10829("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
+                    C5553.m10830("Cannot access non-static field ", fieldDescriptionResolve, " from static method ", methodDescription);
                     return null;
                 }
                 if (sort.isPremature(methodDescription) && !fieldDescriptionResolve.isStatic()) {
                     if (this.readOnly) {
-                        C5553.m10825(fieldDescriptionResolve, "Cannot read ", " before super constructor call");
+                        C5553.m10826(fieldDescriptionResolve, "Cannot read ", " before super constructor call");
                         return null;
                     }
                     StackManipulation stackManipulationAssign = assigner.assign(this.target, fieldDescriptionResolve.getType(), this.typing);
@@ -2775,7 +2775,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (!stackManipulationAssign2.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(fieldDescriptionResolve);
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 if (this.readOnly) {
@@ -2791,7 +2791,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
             public abstract FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved extends ForField {
                 private final FieldDescription fieldDescription;
@@ -2820,7 +2820,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.ForField
                 public FieldDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription) {
                     if (!this.fieldDescription.isStatic() && !this.fieldDescription.getDeclaringType().asErasure().isAssignableFrom(typeDescription)) {
-                        C5553.m10808(this.fieldDescription, " is no member of ", typeDescription);
+                        C5553.m10809(this.fieldDescription, " is no member of ", typeDescription);
                         return null;
                     }
                     boolean zIsVisibleTo = this.fieldDescription.isVisibleTo(typeDescription);
@@ -2828,11 +2828,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (zIsVisibleTo) {
                         return fieldDescription;
                     }
-                    C5553.m10829("Cannot access ", fieldDescription, " from ", typeDescription);
+                    C5553.m10830("Cannot access ", fieldDescription, " from ", typeDescription);
                     return null;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Factory<T extends Annotation> implements Factory<T> {
                     private final Class<T> annotationType;
@@ -2878,13 +2878,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Unresolved extends ForField {
                 protected static final String BEAN_PROPERTY = "";
                 private final String name;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Factory<FieldValue> {
                     INSTANCE;
 
@@ -2899,7 +2899,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                             TypeDescription typeDescription = (TypeDescription) loadable.getValue(ForField.FIELD_DECLARING_TYPE).resolve(TypeDescription.class);
                             return typeDescription.represents(Void.TYPE) ? new WithImplicitType(inDefinedShape.getType(), loadable) : new WithExplicitType(inDefinedShape.getType(), loadable, typeDescription);
                         }
-                        C5553.m10825(inDefinedShape, "Cannot write to field for ", " in read-only context");
+                        C5553.m10826(inDefinedShape, "Cannot write to field for ", " in read-only context");
                         return null;
                     }
                 }
@@ -2938,7 +2938,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     return null;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WithImplicitType extends Unresolved {
                     public WithImplicitType(TypeDescription.Generic generic, AnnotationDescription.Loadable<FieldValue> loadable) {
                         this(generic, ((Boolean) loadable.getValue(ForField.FIELD_READ_ONLY).resolve(Boolean.class)).booleanValue(), (Assigner.Typing) ((EnumerationDescription) loadable.getValue(ForField.FIELD_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class), (String) loadable.getValue(ForField.FIELD_VALUE).resolve(String.class));
@@ -2954,7 +2954,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithExplicitType extends Unresolved {
                     private final TypeDescription declaringType;
@@ -2979,7 +2979,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (this.declaringType.represents(TargetType.class) || typeDescription.isAssignableTo(this.declaringType)) {
                             return new FieldLocator.ForExactType(TargetType.resolve(this.declaringType, typeDescription));
                         }
-                        C5553.m10808(this.declaringType, " is no super type of ", typeDescription);
+                        C5553.m10809(this.declaringType, " is no super type of ", typeDescription);
                         return null;
                     }
 
@@ -2996,7 +2996,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForStackManipulation implements OffsetMapping {
             private final StackManipulation stackManipulation;
@@ -3004,7 +3004,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription.Generic typeDescription;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfAnnotationProperty<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -3017,7 +3017,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                 public static <S extends Annotation> Factory<S> of(Class<S> cls, String str) {
                     if (!cls.isAnnotation()) {
-                        C5880.m11230(AbstractC9029.m14588(cls, "Not an annotation type: "));
+                        C5919.m11249(AbstractC9032.m14590(cls, "Not an annotation type: "));
                         return null;
                     }
                     try {
@@ -3058,7 +3058,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfDefaultValue<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -3089,7 +3089,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfDynamicInvocation<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -3125,22 +3125,22 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.Factory
                 public OffsetMapping make(ParameterDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<T> loadable, Factory.AdviceType adviceType) {
                     if (!inDefinedShape.getType().isInterface()) {
-                        C5553.m10809(inDefinedShape.getType(), " is not an interface");
+                        C5553.m10810(inDefinedShape.getType(), " is not an interface");
                         return null;
                     }
                     if (!inDefinedShape.getType().getInterfaces().isEmpty()) {
-                        C5553.m10809(inDefinedShape.getType(), " must not extend other interfaces");
+                        C5553.m10810(inDefinedShape.getType(), " must not extend other interfaces");
                         return null;
                     }
                     if (!inDefinedShape.getType().isPublic()) {
-                        C5553.m10809(inDefinedShape.getType(), " is mot public");
+                        C5553.m10810(inDefinedShape.getType(), " is mot public");
                         return null;
                     }
                     MethodList methodListFilter = inDefinedShape.getType().getDeclaredMethods().filter(ElementMatchers.isAbstract());
                     if (methodListFilter.size() == 1) {
                         return new ForStackManipulation(MethodInvocation.invoke(this.bootstrapMethod).dynamic(((MethodDescription) methodListFilter.getOnly()).getInternalName(), inDefinedShape.getType().asErasure(), Collections.EMPTY_LIST, this.arguments), inDefinedShape.getType(), inDefinedShape.getType(), Assigner.Typing.STATIC);
                     }
-                    C5553.m10809(inDefinedShape.getType(), " must declare exactly one abstract method");
+                    C5553.m10810(inDefinedShape.getType(), " must declare exactly one abstract method");
                     return null;
                 }
             }
@@ -3175,11 +3175,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb = new StringBuilder("Cannot assign ");
                 sb.append(this.typeDescription);
-                C5553.m10823(sb, " to ", this.targetType);
+                C5553.m10824(sb, " to ", this.targetType);
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory<T extends Annotation> implements Factory<T> {
                 private final Class<T> annotationType;
@@ -3235,7 +3235,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForEnterValue implements OffsetMapping {
             private final TypeDescription.Generic enterType;
@@ -3243,7 +3243,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory<Enter> {
                 private static final MethodDescription.InDefinedShape ENTER_READ_ONLY;
@@ -3285,7 +3285,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(ENTER_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForEnterValue(inDefinedShape.getType(), this.enterType.asGenericType(), loadable);
                     }
-                    C5553.m10825(inDefinedShape, "Cannot use writable ", " on read-only parameter");
+                    C5553.m10826(inDefinedShape, "Cannot use writable ", " on read-only parameter");
                     return null;
                 }
             }
@@ -3315,7 +3315,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (!stackManipulationAssign.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(this.enterType);
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 boolean z = this.readOnly;
@@ -3331,7 +3331,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot assign ");
                 sb2.append(generic2);
-                C5553.m10823(sb2, " to ", this.enterType);
+                C5553.m10824(sb2, " to ", this.enterType);
                 return null;
             }
 
@@ -3343,7 +3343,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForExitValue implements OffsetMapping {
             private final TypeDescription.Generic exitType;
@@ -3351,7 +3351,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory<Exit> {
                 private static final MethodDescription.InDefinedShape EXIT_READ_ONLY;
@@ -3393,7 +3393,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(EXIT_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForExitValue(inDefinedShape.getType(), this.exitType.asGenericType(), loadable);
                     }
-                    C5553.m10825(inDefinedShape, "Cannot use writable ", " on read-only parameter");
+                    C5553.m10826(inDefinedShape, "Cannot use writable ", " on read-only parameter");
                     return null;
                 }
             }
@@ -3423,7 +3423,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (!stackManipulationAssign.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(this.exitType);
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 boolean z = this.readOnly;
@@ -3439,7 +3439,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot assign ");
                 sb2.append(generic2);
-                C5553.m10823(sb2, " to ", this.exitType);
+                C5553.m10824(sb2, " to ", this.exitType);
                 return null;
             }
 
@@ -3451,14 +3451,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForReturnValue implements OffsetMapping {
             private final boolean readOnly;
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<Return> {
                 INSTANCE;
 
@@ -3481,7 +3481,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(RETURN_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForReturnValue(inDefinedShape.getType(), loadable);
                     }
-                    C5553.m10825(inDefinedShape, "Cannot write return value for ", " in read-only context");
+                    C5553.m10826(inDefinedShape, "Cannot write return value for ", " in read-only context");
                     return null;
                 }
             }
@@ -3511,7 +3511,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (!stackManipulationAssign.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(methodDescription.getReturnType());
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 boolean z = this.readOnly;
@@ -3525,7 +3525,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot assign ");
                 sb2.append(this.target);
-                C5553.m10823(sb2, " to ", methodDescription.getReturnType());
+                C5553.m10824(sb2, " to ", methodDescription.getReturnType());
                 return null;
             }
 
@@ -3536,14 +3536,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForThrowable implements OffsetMapping {
             private final boolean readOnly;
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<Thrown> {
                 INSTANCE;
 
@@ -3570,7 +3570,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(THROWN_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForThrowable(inDefinedShape.getType(), loadable);
                     }
-                    C5553.m10825(inDefinedShape, "Cannot use writable ", " on read-only parameter");
+                    C5553.m10826(inDefinedShape, "Cannot use writable ", " on read-only parameter");
                     return null;
                 }
             }
@@ -3619,7 +3619,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForThisReference implements OffsetMapping {
             private final boolean optional;
@@ -3627,7 +3627,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<This> {
                 INSTANCE;
 
@@ -3652,7 +3652,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(THIS_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForThisReference(inDefinedShape.getType(), loadable);
                     }
-                    C5553.m10825(inDefinedShape, "Cannot write to this reference for ", " in read-only context");
+                    C5553.m10826(inDefinedShape, "Cannot write to this reference for ", " in read-only context");
                     return null;
                 }
             }
@@ -3682,14 +3682,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (this.optional) {
                         return this.readOnly ? new Target.ForDefaultValue.ReadOnly(typeDescription) : new Target.ForDefaultValue.ReadWrite(typeDescription);
                     }
-                    C5880.m11233(AbstractC2442.m4562("Cannot map this reference for static method or constructor start: ", methodDescription));
+                    C5919.m11250(AbstractC2442.m4562("Cannot map this reference for static method or constructor start: ", methodDescription));
                     return null;
                 }
                 StackManipulation stackManipulationAssign = assigner.assign(typeDescription.asGenericType(), this.target, this.typing);
                 if (!stackManipulationAssign.isValid()) {
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(typeDescription);
-                    C5553.m10823(sb, " to ", this.target);
+                    C5553.m10824(sb, " to ", this.target);
                     return null;
                 }
                 if (this.readOnly) {
@@ -3711,7 +3711,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForAllArguments implements OffsetMapping {
             private final boolean includeSelf;
@@ -3720,7 +3720,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final TypeDescription.Generic target;
             private final Assigner.Typing typing;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory<AllArguments> {
                 INSTANCE;
 
@@ -3745,13 +3745,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 @Override // net.bytebuddy.asm.Advice.OffsetMapping.Factory
                 public OffsetMapping make(ParameterDescription.InDefinedShape inDefinedShape, AnnotationDescription.Loadable<AllArguments> loadable, Factory.AdviceType adviceType) {
                     if (!inDefinedShape.getType().represents(Object.class) && !inDefinedShape.getType().isArray()) {
-                        C5880.m11233("Cannot use AllArguments annotation on a non-array type");
+                        C5919.m11250("Cannot use AllArguments annotation on a non-array type");
                         return null;
                     }
                     if (!adviceType.isDelegation() || ((Boolean) loadable.getValue(ALL_ARGUMENTS_READ_ONLY).resolve(Boolean.class)).booleanValue()) {
                         return new ForAllArguments(inDefinedShape.getType().represents(Object.class) ? TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class) : inDefinedShape.getType().getComponentType(), loadable);
                     }
-                    C8173.m13643(inDefinedShape, "Cannot define writable field access for ");
+                    C7546.m12745(inDefinedShape, "Cannot define writable field access for ");
                     return null;
                 }
             }
@@ -3783,14 +3783,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 ArrayList arrayList = new ArrayList(methodDescription.getParameters().size() + ((!this.includeSelf || methodDescription.isStatic()) ? 0 : 1));
                 if (this.includeSelf && !methodDescription.isStatic()) {
                     if (sort.isPremature(methodDescription) && methodDescription.isConstructor()) {
-                        C5880.m11233(AbstractC2442.m4562("Cannot include self in all arguments array from ", methodDescription));
+                        C5919.m11250(AbstractC2442.m4562("Cannot include self in all arguments array from ", methodDescription));
                         return null;
                     }
                     StackManipulation stackManipulationAssign = assigner.assign(methodDescription.getDeclaringType().asGenericType(), this.target, this.typing);
                     if (!stackManipulationAssign.isValid()) {
                         StringBuilder sb = new StringBuilder("Cannot assign ");
                         sb.append(methodDescription.getDeclaringType());
-                        C5553.m10823(sb, " to ", this.target);
+                        C5553.m10824(sb, " to ", this.target);
                         return null;
                     }
                     arrayList.add(new StackManipulation.Compound(MethodVariableAccess.REFERENCE.loadFrom(argumentHandler.argument(0)), stackManipulationAssign));
@@ -3802,7 +3802,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!stackManipulationAssign2.isValid()) {
                         StringBuilder sb2 = new StringBuilder("Cannot assign ");
                         sb2.append(parameterDescription);
-                        C5553.m10823(sb2, " to ", this.target);
+                        C5553.m10824(sb2, " to ", this.target);
                         return null;
                     }
                     arrayList.add(new StackManipulation.Compound(MethodVariableAccess.of(parameterDescription.getType()).loadFrom(argumentHandler.argument(parameterDescription.getOffset())), stackManipulationAssign2));
@@ -3816,7 +3816,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!stackManipulationAssign3.isValid()) {
                         StringBuilder sb3 = new StringBuilder("Cannot assign ");
                         sb3.append(this.target);
-                        C5553.m10823(sb3, " to ", methodDescription.getDeclaringType());
+                        C5553.m10824(sb3, " to ", methodDescription.getDeclaringType());
                         return null;
                     }
                     arrayList2.add(new StackManipulation.Compound(stackManipulationAssign3, MethodVariableAccess.REFERENCE.storeAt(argumentHandler.argument(0))));
@@ -3844,7 +3844,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class WithCustomMapping {
         private final AsmClassReader.Factory classReaderFactory;
@@ -3858,7 +3858,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         public <T extends Annotation> WithCustomMapping bind(Class<T> cls, Method method, int i) {
             if (i < 0) {
-                C5880.m11230(AbstractC6133.m11556(i, "A parameter cannot be negative: "));
+                C5919.m11249(AbstractC6136.m11556(i, "A parameter cannot be negative: "));
                 return null;
             }
             if (method.getParameterTypes().length > i) {
@@ -3872,18 +3872,18 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             if (inDefinedShape.isInvokeBootstrap(TypeList.Explicit.of((List<? extends JavaConstant>) listWrap))) {
                 return bind(new OffsetMapping.ForStackManipulation.OfDynamicInvocation(cls, inDefinedShape, listWrap));
             }
-            C5553.m10816("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
+            C5553.m10817("Not a valid bootstrap method ", inDefinedShape, " for ", listWrap);
             return null;
         }
 
         public <T extends Annotation> WithCustomMapping bindLambda(Class<T> cls, MethodDescription.InDefinedShape inDefinedShape, TypeDescription typeDescription, MethodGraph.Compiler compiler) {
             if (!typeDescription.isInterface()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not an interface type"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface type"));
                 return null;
             }
             MethodList methodListFilter = compiler.compile((TypeDefinition) typeDescription).listNodes().asMethodList().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() != 1) {
-                C5553.m10807(typeDescription, " does not define exactly one abstract method: ", methodListFilter);
+                C5553.m10808(typeDescription, " does not define exactly one abstract method: ", methodListFilter);
                 return null;
             }
             TypeDescription.Latent latent = new TypeDescription.Latent("java.lang.invoke.LambdaMetafactory", 1, TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class), new TypeDescription.Generic[0]);
@@ -4038,7 +4038,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
                 throw new IllegalArgumentException(constructor + " does not declare a parameter with index " + i);
             }
-            C5880.m11230(AbstractC6133.m11556(i, "A parameter cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i, "A parameter cannot be negative: "));
             return null;
         }
 
@@ -4088,10 +4088,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (linkedHashMap.put(factory.getAnnotationType(), factory) == null) {
                     return new WithCustomMapping(this.postProcessorFactory, linkedHashMap, this.delegatorFactory, this.classReaderFactory);
                 }
-                C8173.m13636(factory.getAnnotationType(), "Annotation type already mapped: ");
+                C7546.m12735(factory.getAnnotationType(), "Annotation type already mapped: ");
                 return null;
             }
-            C8173.m13636(factory.getAnnotationType(), "Not an annotation type: ");
+            C7546.m12735(factory.getAnnotationType(), "Not an annotation type: ");
             return null;
         }
 
@@ -4116,7 +4116,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class AssignReturned implements PostProcessor {
         public static final int NO_INDEX = -1;
@@ -4125,7 +4125,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         protected final boolean skipOnDefaultValue;
         protected final TypeDescription typeDescription;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
@@ -4133,7 +4133,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             boolean skipOnDefaultValue() default true;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class DefaultValueSkip implements StackManipulation {
             private final Dispatcher dispatcher;
@@ -4141,7 +4141,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             private final StackManipulation stackManipulation;
             private final StackMapFrameHandler.ForPostProcessor stackMapFrameHandler;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Dispatcher {
                 INTEGER { // from class: net.bytebuddy.asm.Advice.AssignReturned.DefaultValueSkip.Dispatcher.1
                     @Override // net.bytebuddy.asm.Advice.AssignReturned.DefaultValueSkip.Dispatcher
@@ -4252,7 +4252,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForArray extends AssignReturned {
             private final Map<Handler, Integer> handlers;
@@ -4265,7 +4265,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     for (Handler handler : it.next()) {
                         int index = handler.getIndex();
                         if (index <= -1) {
-                            C8173.m13643(handler, "Handler on array requires positive index for ");
+                            C7546.m12745(handler, "Handler on array requires positive index for ");
                             throw null;
                         }
                         this.handlers.put(handler, Integer.valueOf(index));
@@ -4305,7 +4305,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForScalar extends AssignReturned {
             private final List<Handler> handlers;
@@ -4317,7 +4317,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 while (it.hasNext()) {
                     for (Handler handler : it.next()) {
                         if (handler.getIndex() > -1) {
-                            C8173.m13643(handler, "Handler on array requires negative index for ");
+                            C7546.m12745(handler, "Handler on array requires negative index for ");
                             throw null;
                         }
                         this.handlers.add(handler);
@@ -4357,13 +4357,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Handler {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Factory<T extends Annotation> {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple<S extends Annotation> implements Factory<S> {
                     private final List<Handler> handlers;
@@ -4410,19 +4410,19 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             StackManipulation resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, TypeDescription typeDescription2, StackManipulation stackManipulation);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToAllArguments {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final int index;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToAllArguments> {
                     INSTANCE;
 
@@ -4483,7 +4483,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     } else {
                         StackManipulation stackManipulationAssign = assigner.assign(typeDescription2.asGenericType(), TypeDefinition.Sort.describe(Object[].class), this.typing);
                         if (!stackManipulationAssign.isValid()) {
-                            C5553.m10829("Cannot assign ", typeDescription2, " to ", Object[].class);
+                            C5553.m10830("Cannot assign ", typeDescription2, " to ", Object[].class);
                             return null;
                         }
                         typeDescriptionOf = TypeDescription.ForLoadedType.of(Object[].class);
@@ -4510,20 +4510,20 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             Assigner.Typing typing() default Assigner.Typing.STATIC;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToArguments {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final int index;
                 private final Assigner.Typing typing;
                 private final int value;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToArguments> {
                     INSTANCE;
 
@@ -4550,7 +4550,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         for (AnnotationDescription annotationDescription : (AnnotationDescription[]) loadable.getValue(TO_ARGUMENTS_VALUE).resolve(AnnotationDescription[].class)) {
                             int iIntValue = ((Integer) annotationDescription.getValue(TO_ARGUMENT_VALUE).resolve(Integer.class)).intValue();
                             if (iIntValue < 0) {
-                                C5880.m11233(AbstractC2442.m4566("An argument cannot have a negative index for ", typeDescription));
+                                C5919.m11250(AbstractC2442.m4566("An argument cannot have a negative index for ", typeDescription));
                                 return null;
                             }
                             arrayList.add(new Handler(iIntValue, ((Integer) annotationDescription.getValue(TO_ARGUMENT_INDEX).resolve(Integer.class)).intValue(), (Assigner.Typing) ((EnumerationDescription) annotationDescription.getValue(TO_ARGUMENT_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class)));
@@ -4591,7 +4591,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         StringBuilder sb = new StringBuilder();
                         sb.append(methodDescription);
                         sb.append(" declares less then ");
-                        C5880.m11233(AbstractC0053.m147(sb, " parameters", this.value));
+                        C5919.m11250(AbstractC0053.m147(sb, " parameters", this.value));
                         return null;
                     }
                     StackManipulation stackManipulationAssign = assigner.assign(typeDescription2.asGenericType(), ((ParameterDescription) methodDescription.getParameters().get(this.value)).getType(), this.typing);
@@ -4600,12 +4600,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                     StringBuilder sb2 = new StringBuilder("Cannot assign ");
                     sb2.append(typeDescription2);
-                    C5553.m10823(sb2, " to ", ((ParameterDescription) methodDescription.getParameters().get(this.value)).getType());
+                    C5553.m10824(sb2, " to ", ((ParameterDescription) methodDescription.getParameters().get(this.value)).getType());
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @Target({})
             @RepeatedAnnotationPlugin.Enhance(ToArguments.class)
             @Repeatable(ToArguments.class)
@@ -4620,13 +4620,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             ToArgument[] value();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToFields {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final TypeDescription declaringType;
@@ -4634,7 +4634,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 private final String name;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToFields> {
                     INSTANCE;
 
@@ -4692,7 +4692,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
 
                 public int hashCode() {
-                    return this.typing.hashCode() + AbstractC2442.m4574(this.declaringType, AbstractC6133.m11539(((getClass().hashCode() * 31) + this.index) * 31, 31, this.name), 31);
+                    return this.typing.hashCode() + AbstractC2442.m4574(this.declaringType, AbstractC6136.m11539(((getClass().hashCode() * 31) + this.index) * 31, 31, this.name), 31);
                 }
 
                 @Override // net.bytebuddy.asm.Advice.AssignReturned.Handler
@@ -4705,7 +4705,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         return null;
                     }
                     if (!resolutionOfBeanAccessor.getField().isVisibleTo(typeDescription)) {
-                        C5553.m10808(resolutionOfBeanAccessor.getField(), " is not visible to ", typeDescription);
+                        C5553.m10809(resolutionOfBeanAccessor.getField(), " is not visible to ", typeDescription);
                         return null;
                     }
                     if (resolutionOfBeanAccessor.getField().isStatic()) {
@@ -4718,7 +4718,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (!typeDescription.isAssignableTo(resolutionOfBeanAccessor.getField().getDeclaringType().asErasure())) {
                             StringBuilder sb = new StringBuilder();
                             sb.append(typeDescription);
-                            C5553.m10823(sb, " does not define ", resolutionOfBeanAccessor.getField());
+                            C5553.m10824(sb, " does not define ", resolutionOfBeanAccessor.getField());
                             return null;
                         }
                         stackManipulationLoadThis = MethodVariableAccess.loadThis();
@@ -4729,12 +4729,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                     StringBuilder sb2 = new StringBuilder("Cannot assign ");
                     sb2.append(typeDescription2);
-                    C5553.m10823(sb2, " to ", resolutionOfBeanAccessor.getField());
+                    C5553.m10824(sb2, " to ", resolutionOfBeanAccessor.getField());
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @Target({})
             @RepeatedAnnotationPlugin.Enhance(ToFields.class)
             @Repeatable(ToFields.class)
@@ -4751,19 +4751,19 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             ToField[] value();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToReturned {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final int index;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToReturned> {
                     INSTANCE;
 
@@ -4786,7 +4786,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (z) {
                             return Collections.singletonList(new Handler(((Integer) loadable.getValue(TO_RETURNED_INDEX).resolve(Integer.class)).intValue(), (Assigner.Typing) ((EnumerationDescription) loadable.getValue(TO_RETURNED_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class)));
                         }
-                        C5880.m11233(AbstractC2442.m4566("Cannot write returned value from enter advice for ", typeDescription));
+                        C5919.m11250(AbstractC2442.m4566("Cannot write returned value from enter advice for ", typeDescription));
                         return null;
                     }
                 }
@@ -4827,7 +4827,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(typeDescription2);
-                    C5553.m10823(sb, " to ", methodDescription.getReturnType());
+                    C5553.m10824(sb, " to ", methodDescription.getReturnType());
                     return null;
                 }
             }
@@ -4837,20 +4837,20 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             Assigner.Typing typing() default Assigner.Typing.STATIC;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToThis {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final boolean exit;
                 private final int index;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToThis> {
                     INSTANCE;
 
@@ -4903,18 +4903,18 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 @Override // net.bytebuddy.asm.Advice.AssignReturned.Handler
                 public StackManipulation resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, TypeDescription typeDescription2, StackManipulation stackManipulation) {
                     if (methodDescription.isStatic()) {
-                        C5880.m11233(AbstractC2442.m4562("Cannot assign this reference for static method ", methodDescription));
+                        C5919.m11250(AbstractC2442.m4562("Cannot assign this reference for static method ", methodDescription));
                         return null;
                     }
                     if (!this.exit && methodDescription.isConstructor()) {
-                        C5880.m11233(AbstractC2442.m4562("Cannot assign this reference in constructor prior to initialization for ", methodDescription));
+                        C5919.m11250(AbstractC2442.m4562("Cannot assign this reference in constructor prior to initialization for ", methodDescription));
                         return null;
                     }
                     StackManipulation stackManipulationAssign = assigner.assign(typeDescription2.asGenericType(), typeDescription.asGenericType(), this.typing);
                     if (stackManipulationAssign.isValid()) {
                         return new StackManipulation.Compound(stackManipulation, stackManipulationAssign, MethodVariableAccess.REFERENCE.storeAt(argumentHandler.argument(0)));
                     }
-                    C5553.m10829("Cannot assign ", typeDescription2, " to ", typeDescription);
+                    C5553.m10830("Cannot assign ", typeDescription2, " to ", typeDescription);
                     return null;
                 }
             }
@@ -4924,19 +4924,19 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             Assigner.Typing typing() default Assigner.Typing.STATIC;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Target({ElementType.METHOD})
         @Documented
         @Retention(RetentionPolicy.RUNTIME)
         public @interface ToThrown {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Handler implements Handler {
                 private final int index;
                 private final Assigner.Typing typing;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Factory implements Handler.Factory<ToThrown> {
                     INSTANCE;
 
@@ -4959,7 +4959,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (z) {
                             return Collections.singletonList(new Handler(((Integer) loadable.getValue(TO_THROWN_INDEX).resolve(Integer.class)).intValue(), (Assigner.Typing) ((EnumerationDescription) loadable.getValue(TO_THROWN_TYPING).resolve(EnumerationDescription.class)).load(Assigner.Typing.class)));
                         }
-                        C5880.m11233(AbstractC2442.m4566("Cannot assign thrown value from enter advice for ", typeDescription));
+                        C5919.m11250(AbstractC2442.m4566("Cannot assign thrown value from enter advice for ", typeDescription));
                         return null;
                     }
                 }
@@ -4998,7 +4998,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     StringBuilder sb = new StringBuilder("Cannot assign ");
                     sb.append(typeDescription2);
                     sb.append(" to ");
-                    C5880.m11233(AbstractC6133.m11549(Throwable.class, sb));
+                    C5919.m11250(AbstractC6136.m11549(Throwable.class, sb));
                     return null;
                 }
             }
@@ -5049,7 +5049,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         public abstract StackManipulation toLoadInstruction(Handler handler, int i);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Factory implements PostProcessor.Factory {
             private static final MethodDescription.InDefinedShape SKIP_ON_DEFAULT_VALUE = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(AsScalar.class).getDeclaredMethods().filter(ElementMatchers.named("skipOnDefaultValue")).getOnly();
@@ -5113,7 +5113,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 if (typeDescription.isAssignableTo(Throwable.class)) {
                     return new Factory(this.factories, new ExceptionHandler.Factory.Enabled(typeDescription));
                 }
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not a throwable type"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not a throwable type"));
                 return null;
             }
 
@@ -5135,7 +5135,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ExceptionHandler implements StackManipulation {
             private final StackManipulation exceptionHandler;
@@ -5187,10 +5187,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 return this.stackManipulation.isValid() && this.exceptionHandler.isValid();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Factory {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Enabled implements Factory {
                     private final TypeDescription exceptionType;
@@ -5218,7 +5218,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                 StackManipulation wrap(StackManipulation stackManipulation, StackManipulation stackManipulation2, StackMapFrameHandler.ForPostProcessor forPostProcessor);
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum NoOp implements Factory {
                     INSTANCE;
 
@@ -5235,7 +5235,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         this(forMethodEnter, forMethodExit, Assigner.DEFAULT, ExceptionHandler.Default.SUPPRESSING, SuperMethodCall.INSTANCE);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Dispatcher {
 
         @AlwaysNull
@@ -5244,7 +5244,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         @AlwaysNull
         public static final MethodVisitor IGNORE_METHOD = null;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Bound {
             void apply();
 
@@ -5253,10 +5253,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             void prepare();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Resolved extends Dispatcher {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class AbstractBase implements Resolved {
                 protected final Map<Integer, OffsetMapping> offsetMappings;
@@ -5278,7 +5278,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                             if (factory2 != null) {
                                 OffsetMapping offsetMappingMake = factory2.make(inDefinedShape2, annotationDescription.prepare(factory2.getAnnotationType()), adviceType);
                                 if (unresolved != null) {
-                                    C5553.m10822(inDefinedShape2, offsetMappingMake, unresolved);
+                                    C5553.m10823(inDefinedShape2, offsetMappingMake, unresolved);
                                     throw null;
                                 }
                                 unresolved = offsetMappingMake;
@@ -5307,7 +5307,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
 
                 public int hashCode() {
-                    return this.relocationHandler.hashCode() + ((this.suppressionHandler.hashCode() + AbstractC6133.m11538(this.offsetMappings, (this.postProcessor.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31);
+                    return this.relocationHandler.hashCode() + ((this.suppressionHandler.hashCode() + AbstractC6136.m11538(this.offsetMappings, (this.postProcessor.hashCode() + (getClass().hashCode() * 31)) * 31, 31)) * 31);
                 }
 
                 @Override // net.bytebuddy.asm.Advice.Dispatcher
@@ -5316,14 +5316,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface ForMethodEnter extends Resolved {
                 TypeDefinition getActualAdviceType();
 
                 boolean isPrependLineNumber();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface ForMethodExit extends Resolved {
                 ArgumentHandler.Factory getArgumentHandlerFactory();
 
@@ -5335,7 +5335,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             Map<String, TypeDefinition> getNamedTypes();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Unresolved extends Dispatcher {
             Resolved.ForMethodEnter asMethodEnter(List<? extends OffsetMapping.Factory<?>> list, @MaybeNull AsmClassReader asmClassReader, Unresolved unresolved, PostProcessor.Factory factory);
 
@@ -5350,7 +5350,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         boolean isAlive();
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Delegating implements Unresolved {
             protected final MethodDescription.InDefinedShape adviceMethod;
@@ -5377,7 +5377,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         String str = (String) loadableOfType.getValue(OffsetMapping.ForLocalValue.Factory.LOCAL_VALUE).resolve(String.class);
                         TypeDefinition typeDefinition = namedTypes.get(str);
                         if (typeDefinition == null) {
-                            C5553.m10808(this.adviceMethod, " attempts use of undeclared local variable ", str);
+                            C5553.m10809(this.adviceMethod, " attempts use of undeclared local variable ", str);
                             return null;
                         }
                         if (!typeDefinition.equals(inDefinedShape.getType())) {
@@ -5429,17 +5429,17 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 return "Delegate to " + this.adviceMethod;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Resolved extends Resolved.AbstractBase {
                 protected final Delegator delegator;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class ForMethodEnter extends Resolved implements Resolved.ForMethodEnter {
                     private final boolean prependLineNumber;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithDiscardedEnterType extends ForMethodEnter {
                         public WithDiscardedEnterType(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, List<? extends OffsetMapping.Factory<?>> list, TypeDefinition typeDefinition, Delegator delegator) {
                             super(inDefinedShape, postProcessor, list, typeDefinition, delegator);
@@ -5457,7 +5457,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithRetainedEnterType extends ForMethodEnter {
                         public WithRetainedEnterType(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, List<? extends OffsetMapping.Factory<?>> list, TypeDefinition typeDefinition, Delegator delegator) {
                             super(inDefinedShape, postProcessor, list, typeDefinition, delegator);
@@ -5519,12 +5519,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class ForMethodExit extends Resolved implements Resolved.ForMethodExit {
                     private final boolean backupArguments;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class WithExceptionHandler extends ForMethodExit {
                         private final TypeDescription throwable;
@@ -5556,7 +5556,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithoutExceptionHandler extends ForMethodExit {
                         public WithoutExceptionHandler(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, Map<String, TypeDefinition> map, List<? extends OffsetMapping.Factory<?>> list, TypeDefinition typeDefinition, Delegator delegator) {
                             super(inDefinedShape, postProcessor, map, list, typeDefinition, delegator);
@@ -5653,7 +5653,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                 public abstract Bound resolve(TypeDescription typeDescription, MethodDescription methodDescription, MethodVisitor methodVisitor, Implementation.Context context, Assigner assigner, ArgumentHandler.ForInstrumentedMethod forInstrumentedMethod, MethodSizeHandler.ForInstrumentedMethod forInstrumentedMethod2, StackMapFrameHandler.ForInstrumentedMethod forInstrumentedMethod3, StackManipulation stackManipulation, RelocationHandler.Relocation relocation);
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static abstract class AdviceMethodWriter implements Bound {
                     protected final ArgumentHandler.ForAdvice argumentHandler;
                     private final Assigner assigner;
@@ -5671,7 +5671,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     private final SuppressionHandler.Bound suppressionHandler;
                     protected final MethodDescription.TypeToken typeToken;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class ForMethodExit extends AdviceMethodWriter {
                         public ForMethodExit(MethodDescription.TypeToken typeToken, TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, PostProcessor postProcessor, List<OffsetMapping.Target> list, MethodVisitor methodVisitor, Implementation.Context context, ArgumentHandler.ForAdvice forAdvice, MethodSizeHandler.ForAdvice forAdvice2, StackMapFrameHandler.ForAdvice forAdvice3, SuppressionHandler.Bound bound, RelocationHandler.Bound bound2, StackManipulation stackManipulation, Delegator delegator) {
                             super(typeToken, typeDescription, methodDescription, assigner, postProcessor, list, methodVisitor, context, forAdvice, forAdvice2, forAdvice3, bound, bound2, stackManipulation, delegator);
@@ -5786,7 +5786,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         this.suppressionHandler.onPrepare(this.methodVisitor);
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class ForMethodEnter extends AdviceMethodWriter {
                         public ForMethodEnter(MethodDescription.TypeToken typeToken, TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, PostProcessor postProcessor, List<OffsetMapping.Target> list, MethodVisitor methodVisitor, Implementation.Context context, ArgumentHandler.ForAdvice forAdvice, MethodSizeHandler.ForAdvice forAdvice2, StackMapFrameHandler.ForAdvice forAdvice3, SuppressionHandler.Bound bound, RelocationHandler.Bound bound2, StackManipulation stackManipulation, Delegator delegator) {
                             super(typeToken, typeDescription, methodDescription, assigner, postProcessor, list, methodVisitor, context, forAdvice, forAdvice2, forAdvice3, bound, bound2, stackManipulation, delegator);
@@ -5805,7 +5805,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Inactive implements Unresolved, Resolved.ForMethodEnter, Resolved.ForMethodExit, Bound {
             INSTANCE;
 
@@ -5877,7 +5877,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Inlining implements Unresolved {
             protected final MethodDescription.InDefinedShape adviceMethod;
@@ -5890,7 +5890,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 for (ParameterDescription.InDefinedShape inDefinedShape2 : inDefinedShape.getParameters()) {
                     AnnotationDescription.Loadable loadableOfType = inDefinedShape2.getDeclaredAnnotations().ofType(Local.class);
                     if (loadableOfType != null && (typeDefinitionPut = this.namedTypes.put((str = (String) loadableOfType.getValue(OffsetMapping.ForLocalValue.Factory.LOCAL_VALUE).resolve(String.class)), inDefinedShape2.getType())) != null && !typeDefinitionPut.equals(inDefinedShape2.getType())) {
-                        C5880.m11233(AbstractC0053.m156("Local variable for ", str, " is defined with inconsistent types"));
+                        C5919.m11250(AbstractC0053.m156("Local variable for ", str, " is defined with inconsistent types"));
                         throw null;
                     }
                 }
@@ -5902,7 +5902,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     MethodDescription.InDefinedShape inDefinedShape = this.adviceMethod;
                     return Resolved.ForMethodEnter.of(inDefinedShape, factory.make(inDefinedShape.getDeclaredAnnotations(), this.adviceMethod.getReturnType().asErasure(), false), this.namedTypes, list, unresolved.getAdviceType(), asmClassReader, unresolved.isAlive());
                 }
-                C5880.m11233("Class reader not expected null");
+                C5919.m11250("Class reader not expected null");
                 return null;
             }
 
@@ -5921,7 +5921,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                             typeDefinition = typeDefinition2;
                         }
                         if (!typeDefinition.equals(entry.getValue())) {
-                            C5880.m11233(AbstractC0053.m146(new StringBuilder("Local variable for "), entry.getKey(), " is defined with inconsistent types"));
+                            C5919.m11250(AbstractC0053.m146(new StringBuilder("Local variable for "), entry.getKey(), " is defined with inconsistent types"));
                             return null;
                         }
                     }
@@ -5969,19 +5969,19 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 return "Delegate to " + this.adviceMethod;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class Resolved extends Resolved.AbstractBase {
                 protected final MethodDescription.InDefinedShape adviceMethod;
                 protected final AsmClassReader classReader;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class ForMethodEnter extends Resolved implements Resolved.ForMethodEnter {
                     private final Map<String, TypeDefinition> namedTypes;
                     private final boolean prependLineNumber;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithDiscardedEnterType extends ForMethodEnter {
                         public WithDiscardedEnterType(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, Map<String, TypeDefinition> map, List<? extends OffsetMapping.Factory<?>> list, TypeDefinition typeDefinition, AsmClassReader asmClassReader) {
                             super(inDefinedShape, postProcessor, map, list, typeDefinition, asmClassReader);
@@ -5999,7 +5999,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithRetainedEnterType extends ForMethodEnter {
                         public WithRetainedEnterType(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, Map<String, TypeDefinition> map, List<? extends OffsetMapping.Factory<?>> list, TypeDefinition typeDefinition, AsmClassReader asmClassReader) {
                             super(inDefinedShape, postProcessor, map, list, typeDefinition, asmClassReader);
@@ -6067,7 +6067,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                     @Override // net.bytebuddy.asm.Advice.Dispatcher.Inlining.Resolved, net.bytebuddy.asm.Advice.Dispatcher.Resolved.AbstractBase
                     public int hashCode() {
-                        return AbstractC6133.m11538(this.namedTypes, super.hashCode() * 31, 31) + (this.prependLineNumber ? 1 : 0);
+                        return AbstractC6136.m11538(this.namedTypes, super.hashCode() * 31, 31) + (this.prependLineNumber ? 1 : 0);
                     }
 
                     @Override // net.bytebuddy.asm.Advice.Dispatcher.Resolved.ForMethodEnter
@@ -6085,13 +6085,13 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class ForMethodExit extends Resolved implements Resolved.ForMethodExit {
                     private final boolean backupArguments;
                     private final Map<String, TypeDefinition> uninitializedNamedTypes;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class WithExceptionHandler extends ForMethodExit {
                         private final TypeDescription throwable;
@@ -6123,7 +6123,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class WithoutExceptionHandler extends ForMethodExit {
                         public WithoutExceptionHandler(MethodDescription.InDefinedShape inDefinedShape, PostProcessor postProcessor, Map<String, TypeDefinition> map, Map<String, TypeDefinition> map2, List<? extends OffsetMapping.Factory<?>> list, AsmClassReader asmClassReader, TypeDefinition typeDefinition) {
                             super(inDefinedShape, postProcessor, map, map2, list, asmClassReader, typeDefinition);
@@ -6197,7 +6197,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                     @Override // net.bytebuddy.asm.Advice.Dispatcher.Inlining.Resolved, net.bytebuddy.asm.Advice.Dispatcher.Resolved.AbstractBase
                     public int hashCode() {
-                        return AbstractC6133.m11538(this.uninitializedNamedTypes, super.hashCode() * 31, 31) + (this.backupArguments ? 1 : 0);
+                        return AbstractC6136.m11538(this.uninitializedNamedTypes, super.hashCode() * 31, 31) + (this.backupArguments ? 1 : 0);
                     }
 
                     @Override // net.bytebuddy.asm.Advice.Dispatcher.Inlining.Resolved
@@ -6243,7 +6243,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
                 public abstract Map<Integer, TypeDefinition> resolveInitializationTypes(ArgumentHandler argumentHandler);
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public class AdviceMethodInliner extends ClassVisitor implements Bound {
                     protected final ArgumentHandler.ForInstrumentedMethod argumentHandler;
                     protected final Assigner assigner;
@@ -6259,7 +6259,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     protected final StackMapFrameHandler.ForInstrumentedMethod stackMapFrameHandler;
                     protected final SuppressionHandler.Bound suppressionHandler;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class ExceptionTableCollector extends MethodVisitor {
                         private final MethodVisitor methodVisitor;
 
@@ -6281,7 +6281,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class ExceptionTableExtractor extends ClassVisitor {
                         public ExceptionTableExtractor() {
                             super(OpenedClassReader.ASM_API);
@@ -6359,7 +6359,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         return (Resolved.this.adviceMethod.getInternalName().equals(str) && Resolved.this.adviceMethod.getDescriptor().equals(str2)) ? new ExceptionTableSubstitutor(Resolved.this.apply(this.methodVisitor, this.implementationContext, this.assigner, this.argumentHandler, this.methodSizeHandler, this.stackMapFrameHandler, this.instrumentedType, this.instrumentedMethod, this.suppressionHandler, this.relocationHandler, this.exceptionHandler)) : Dispatcher.IGNORE_METHOD;
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class ExceptionTableSubstitutor extends MethodVisitor {
                         private int index;
                         private final Map<Label, Label> substitutions;
@@ -6436,7 +6436,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class CodeTranslationVisitor extends MethodVisitor {
                 protected final MethodDescription.InDefinedShape adviceMethod;
                 protected final ArgumentHandler.ForAdvice argumentHandler;
@@ -6634,7 +6634,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                                     stackSize = StackSize.ZERO;
                                     break;
                                 default:
-                                    C5880.m11233(AbstractC6133.m11556(i, "Unexpected opcode: "));
+                                    C5919.m11250(AbstractC6136.m11556(i, "Unexpected opcode: "));
                                     return;
                             }
                             break;
@@ -6656,10 +6656,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface SuppressionHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Bound {
                 void onEnd(MethodVisitor methodVisitor, Implementation.Context context, MethodSizeHandler.ForAdvice forAdvice, StackMapFrameHandler.ForAdvice forAdvice2, TypeDefinition typeDefinition);
 
@@ -6670,12 +6670,12 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 void onStart(MethodVisitor methodVisitor);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Suppressing implements SuppressionHandler {
                 private final TypeDescription suppressedType;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class Bound implements Bound {
                     private final StackManipulation exceptionHandler;
                     private final TypeDescription suppressedType;
@@ -6761,7 +6761,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
             Bound bind(StackManipulation stackManipulation);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum NoOp implements SuppressionHandler, Bound {
                 INSTANCE;
 
@@ -6788,23 +6788,23 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface RelocationHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Bound {
                 public static final int NO_REQUIRED_SIZE = 0;
 
                 int apply(MethodVisitor methodVisitor, Implementation.Context context, int i);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForType implements RelocationHandler {
                 private final int index;
                 private final TypeDescription typeDescription;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Bound implements Bound {
                     private final MethodDescription instrumentedMethod;
@@ -6861,7 +6861,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 public static RelocationHandler of(TypeDescription typeDescription, int i, TypeDefinition typeDefinition) {
                     if (i >= 0) {
                         if (!typeDefinition.isArray()) {
-                            C5553.m10821(typeDefinition, " is not an array type but an index for a relocation is defined");
+                            C5553.m10822(typeDefinition, " is not an array type but an index for a relocation is defined");
                             return null;
                         }
                         typeDefinition = typeDefinition.getComponentType();
@@ -6878,7 +6878,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     if (!typeDescription.isPrimitive() && !typeDefinition.isPrimitive()) {
                         return new ForType(typeDescription, i);
                     }
-                    C5880.m11233("Cannot relocate execution by instance type for primitive type");
+                    C5919.m11250("Cannot relocate execution by instance type for primitive type");
                     return null;
                 }
 
@@ -6903,7 +6903,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForValue {
                 BOOLEAN(21, 51, 154, 153, 0) { // from class: net.bytebuddy.asm.Advice.Dispatcher.RelocationHandler.ForValue.1
                     @Override // net.bytebuddy.asm.Advice.Dispatcher.RelocationHandler.ForValue
@@ -6962,7 +6962,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 private final int nonDefaultJump;
                 private final int requiredSize;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Bound implements Bound {
                     private final int index;
@@ -7020,7 +7020,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class OfDefault implements RelocationHandler {
                     private final int index;
@@ -7050,7 +7050,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class OfNonDefault implements RelocationHandler {
                     private final int index;
@@ -7108,7 +7108,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         forValue = DOUBLE;
                     } else {
                         if (typeDefinition.represents(Void.TYPE)) {
-                            C5880.m11233("Cannot skip on default value for void return type");
+                            C5919.m11250("Cannot skip on default value for void return type");
                             return null;
                         }
                         forValue = REFERENCE;
@@ -7124,10 +7124,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 public abstract void convertValue(MethodVisitor methodVisitor);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Relocation {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForLabel implements Relocation {
                     private final Label label;
@@ -7158,7 +7158,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
             Bound bind(MethodDescription methodDescription, Relocation relocation);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Disabled implements RelocationHandler, Bound {
                 INSTANCE;
 
@@ -7179,7 +7179,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         return withExceptionHandler(new ExceptionHandler.Simple(stackManipulation));
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AdviceVisitor extends ExceptionTableSensitiveMethodVisitor implements Dispatcher.RelocationHandler.Relocation {
         private static final int THIS_VARIABLE_INDEX = 0;
         private static final String THIS_VARIABLE_NAME = "this";
@@ -7275,11 +7275,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             this.mv.visitMaxs(this.methodSizeHandler.compoundStackSize(i), this.methodSizeHandler.compoundLocalVariableLength(i2));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class WithExitAdvice extends AdviceVisitor {
             protected final Label returnHandler;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithExceptionHandling extends WithExitAdvice {
                 private final Label exceptionHandler;
                 private final TypeDescription throwable;
@@ -7451,7 +7451,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 this.mv.visitJumpInsn(167, this.returnHandler);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithoutExceptionHandling extends WithExitAdvice {
                 public WithoutExceptionHandling(MethodVisitor methodVisitor, Implementation.Context context, Assigner assigner, StackManipulation stackManipulation, TypeDescription typeDescription, MethodDescription methodDescription, Dispatcher.Resolved.ForMethodEnter forMethodEnter, Dispatcher.Resolved.ForMethodExit forMethodExit, int i, int i2) {
                     super(methodVisitor, context, assigner, stackManipulation, typeDescription, methodDescription, forMethodEnter, forMethodExit, methodDescription.getReturnType().represents(Void.TYPE) ? Collections.EMPTY_LIST : Collections.singletonList(methodDescription.getReturnType().asErasure()), i, i2);
@@ -7498,7 +7498,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class WithoutExitAdvice extends AdviceVisitor {
             public WithoutExitAdvice(MethodVisitor methodVisitor, Implementation.Context context, Assigner assigner, StackManipulation stackManipulation, TypeDescription typeDescription, MethodDescription methodDescription, Dispatcher.Resolved.ForMethodEnter forMethodEnter, int i, int i2) {
                 super(methodVisitor, context, assigner, stackManipulation, typeDescription, methodDescription, forMethodEnter, Dispatcher.Inactive.INSTANCE, Collections.EMPTY_LIST, i, i2);
@@ -7544,7 +7544,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final Advice advice;
@@ -7578,7 +7578,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             return this.delegate.hashCode() + ((this.implementationTarget.hashCode() + ((this.advice.hashCode() + (getClass().hashCode() * 31)) * 31)) * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class EmulatingMethodVisitor extends MethodVisitor {
             private final ByteCodeAppender delegate;
             private int localVariableLength;
@@ -7613,14 +7613,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface StackMapFrameHandler {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForAdvice extends StackMapFrameHandler, ForPostProcessor {
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForInstrumentedMethod extends StackMapFrameHandler {
             ForAdvice bindEnter(MethodDescription.TypeToken typeToken);
 
@@ -7635,7 +7635,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             void injectStartFrame(MethodVisitor methodVisitor);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForPostProcessor {
             void injectIntermediateFrame(MethodVisitor methodVisitor, List<? extends TypeDescription> list);
         }
@@ -7648,7 +7648,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         void translateFrame(MethodVisitor methodVisitor, int i, int i2, @MaybeNull Object[] objArr, int i3, @MaybeNull Object[] objArr2);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class Default implements ForInstrumentedMethod {
             protected static final Object[] EMPTY = new Object[0];
             protected int currentFrameDivergence;
@@ -7660,7 +7660,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             protected final List<? extends TypeDescription> postMethodTypes;
             protected final List<? extends TypeDescription> preMethodTypes;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class ForAdvice implements ForAdvice {
                 protected final List<? extends TypeDescription> endTypes;
                 private final Initialization initialization;
@@ -7792,7 +7792,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Initialization {
                 UNITIALIZED { // from class: net.bytebuddy.asm.Advice.StackMapFrameHandler.Default.Initialization.1
                     @Override // net.bytebuddy.asm.Advice.StackMapFrameHandler.Default.Initialization
@@ -7800,7 +7800,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (!typeDescription.isPrimitive()) {
                             return Opcodes.UNINITIALIZED_THIS;
                         }
-                        C5880.m11230(AbstractC2442.m4566("Cannot assume primitive uninitialized value: ", typeDescription));
+                        C5919.m11249(AbstractC2442.m4566("Cannot assume primitive uninitialized value: ", typeDescription));
                         return null;
                     }
                 },
@@ -7814,7 +7814,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 public abstract Object toFrame(TypeDescription typeDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum TranslationMode {
                 COPY { // from class: net.bytebuddy.asm.Advice.StackMapFrameHandler.Default.TranslationMode.1
                     @Override // net.bytebuddy.asm.Advice.StackMapFrameHandler.Default.TranslationMode
@@ -7982,7 +7982,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (!translationMode.isPossibleThisFrameValue(this.instrumentedType, this.instrumentedMethod, objArr4[0])) {
                             StringBuilder sb = new StringBuilder();
                             sb.append(typeToken);
-                            C5553.m10823(sb, " is inconsistent for 'this' reference: ", objArr4[0]);
+                            C5553.m10824(sb, " is inconsistent for 'this' reference: ", objArr4[0]);
                             return;
                         }
                         i4 = 1;
@@ -8025,11 +8025,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         if (i8 < 0) {
                             StringBuilder sb3 = new StringBuilder();
                             sb3.append(typeToken);
-                            C5553.m10819(sb3, " dropped ", Math.abs(this.currentFrameDivergence), " implicit frames");
+                            C5553.m10820(sb3, " dropped ", Math.abs(this.currentFrameDivergence), " implicit frames");
                             return;
                         }
                     } else if (i != 3 && i != 4) {
-                        C5880.m11230(AbstractC6133.m11556(i, "Unexpected frame type: "));
+                        C5919.m11249(AbstractC6136.m11556(i, "Unexpected frame type: "));
                         return;
                     }
                     methodVisitor2 = methodVisitor;
@@ -8039,11 +8039,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 methodVisitor2.visitFrame(i, size, objArr4, i5, objArr3);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class WithPreservedArguments extends Default {
                 protected boolean allowCompactCompletionFrame;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WithArgumentCopy extends WithPreservedArguments {
                     public WithArgumentCopy(TypeDescription typeDescription, MethodDescription methodDescription, List<? extends TypeDescription> list, List<? extends TypeDescription> list2, List<? extends TypeDescription> list3, List<? extends TypeDescription> list4, boolean z) {
                         super(typeDescription, methodDescription, list, list2, list3, list4, z, true);
@@ -8122,7 +8122,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                         } else if (i == 2) {
                             this.currentFrameDivergence -= i2;
                         } else if (i != 3 && i != 4) {
-                            C5880.m11230(AbstractC6133.m11556(i, "Unexpected frame type: "));
+                            C5919.m11249(AbstractC6136.m11556(i, "Unexpected frame type: "));
                             return;
                         }
                         if (!this.instrumentedMethod.isConstructor() || this.currentFrameDivergence >= this.instrumentedMethod.getStackSize()) {
@@ -8253,7 +8253,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     super.translateFrame(methodVisitor, translationMode, z, typeToken, list, i, i2, objArr, i3, objArr2);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WithoutArgumentCopy extends WithPreservedArguments {
                     public WithoutArgumentCopy(TypeDescription typeDescription, MethodDescription methodDescription, List<? extends TypeDescription> list, List<? extends TypeDescription> list2, List<? extends TypeDescription> list3, List<? extends TypeDescription> list4, boolean z, boolean z2) {
                         super(typeDescription, methodDescription, list, list2, list3, list4, z, z2);
@@ -8270,7 +8270,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Trivial extends Default {
                 /* JADX WARN: Illegal instructions before constructor call */
                 public Trivial(TypeDescription typeDescription, MethodDescription methodDescription, List<? extends TypeDescription> list, boolean z) {
@@ -8318,7 +8318,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NoOp implements ForInstrumentedMethod, ForAdvice {
             INSTANCE;
 
@@ -8371,11 +8371,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ArgumentHandler {
         public static final int THIS_REFERENCE = 0;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Factory {
             SIMPLE { // from class: net.bytebuddy.asm.Advice.ArgumentHandler.Factory.1
                 @Override // net.bytebuddy.asm.Advice.ArgumentHandler.Factory
@@ -8393,17 +8393,17 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             public abstract ForInstrumentedMethod resolve(MethodDescription methodDescription, TypeDefinition typeDefinition, TypeDefinition typeDefinition2, SortedMap<String, TypeDefinition> sortedMap);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForInstrumentedMethod extends ArgumentHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class Default implements ForInstrumentedMethod {
                 protected final TypeDefinition enterType;
                 protected final TypeDefinition exitType;
                 protected final MethodDescription instrumentedMethod;
                 protected final SortedMap<String, TypeDefinition> namedTypes;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Copying extends Default {
                     public Copying(MethodDescription methodDescription, TypeDefinition typeDefinition, SortedMap<String, TypeDefinition> sortedMap, TypeDefinition typeDefinition2) {
@@ -8453,7 +8453,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple extends Default {
                     public Simple(MethodDescription methodDescription, TypeDefinition typeDefinition, SortedMap<String, TypeDefinition> sortedMap, TypeDefinition typeDefinition2) {
@@ -8566,18 +8566,18 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         int thrown();
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForAdvice extends ArgumentHandler {
             int mapped(int i);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class Default implements ForAdvice {
                 protected final TypeDefinition exitType;
                 protected final MethodDescription instrumentedMethod;
                 protected final SortedMap<String, TypeDefinition> namedTypes;
                 protected final MethodDescription.TypeToken typeToken;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForMethodEnter extends Default {
                     public ForMethodEnter(MethodDescription methodDescription, MethodDescription.TypeToken typeToken, TypeDefinition typeDefinition, SortedMap<String, TypeDefinition> sortedMap) {
@@ -8611,7 +8611,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForMethodExit extends Default {
                     private final TypeDefinition enterType;
@@ -8688,11 +8688,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         return new Advice(this.methodEnter, this.methodExit, this.assigner, this.exceptionHandler, implementation);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodSizeHandler {
         public static final int UNDEFINED_SIZE = 32767;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class Default implements ForInstrumentedMethod {
             protected final List<? extends TypeDescription> initialTypes;
             protected final MethodDescription instrumentedMethod;
@@ -8701,7 +8701,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             protected final List<? extends TypeDescription> preMethodTypes;
             protected int stackSize;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class ForAdvice implements ForAdvice {
                 private final int baseLocalVariableLength;
                 private int localVariableLengthPadding;
@@ -8740,7 +8740,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithCopiedArguments extends Default {
                 public WithCopiedArguments(MethodDescription methodDescription, List<? extends TypeDescription> list, List<? extends TypeDescription> list2, List<? extends TypeDescription> list3) {
                     super(methodDescription, list, list2, list3);
@@ -8757,7 +8757,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithRetainedArguments extends Default {
                 public WithRetainedArguments(MethodDescription methodDescription, List<? extends TypeDescription> list, List<? extends TypeDescription> list2, List<? extends TypeDescription> list3) {
                     super(methodDescription, list, list2, list3);
@@ -8811,7 +8811,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForAdvice extends MethodSizeHandler {
             void recordMaxima(int i, int i2);
 
@@ -8820,7 +8820,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             void requireStackSizePadding(int i);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ForInstrumentedMethod extends MethodSizeHandler {
             ForAdvice bindEnter(MethodDescription.TypeToken typeToken);
 
@@ -8835,7 +8835,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         void requireStackSize(int i);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NoOp implements ForInstrumentedMethod, ForAdvice {
             INSTANCE;
 
@@ -8881,10 +8881,10 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface PostProcessor {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements PostProcessor {
             private final List<PostProcessor> postProcessors;
@@ -8919,11 +8919,11 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
 
         StackManipulation resolve(TypeDescription typeDescription, MethodDescription methodDescription, Assigner assigner, ArgumentHandler argumentHandler, StackMapFrameHandler.ForPostProcessor forPostProcessor, StackManipulation stackManipulation);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             PostProcessor make(List<? extends AnnotationDescription> list, TypeDescription typeDescription, boolean z);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Compound implements Factory {
                 private final List<Factory> factories;
@@ -8966,7 +8966,7 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NoOp implements PostProcessor, Factory {
             INSTANCE;
 
@@ -9002,14 +9002,14 @@ public class Advice implements AsmVisitorWrapper.ForDeclaredMethods.MethodVisito
             unresolvedLocate2 = locate(OnMethodExit.class, INLINE_EXIT, unresolvedLocate2, inDefinedShape, factory2);
         }
         if (!unresolvedLocate.isAlive() && !unresolvedLocate2.isAlive()) {
-            C5880.m11230(AbstractC2442.m4566("No advice defined by ", typeDescription));
+            C5919.m11249(AbstractC2442.m4566("No advice defined by ", typeDescription));
             return null;
         }
         try {
             AsmClassReader asmClassReaderMake = (unresolvedLocate.isBinary() || unresolvedLocate2.isBinary()) ? factory3.make(classFileLocator.locate(typeDescription.getName()).resolve()) : UNDEFINED;
             return new Advice(unresolvedLocate.asMethodEnter(list, asmClassReaderMake, unresolvedLocate2, factory), unresolvedLocate2.asMethodExit(list, asmClassReaderMake, unresolvedLocate, factory));
         } catch (IOException e) {
-            C8890.m14523(AbstractC2442.m4566("Error reading class file of ", typeDescription), e);
+            C8796.m14449(AbstractC2442.m4566("Error reading class file of ", typeDescription), e);
             return null;
         }
     }

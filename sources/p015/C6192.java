@@ -1,42 +1,43 @@
 package p015;
 
-import p005.InterfaceC6117;
+import okhttp3.TlsVersion;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6192 extends AbstractC6203 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ byte[] f16942;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16943;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C6214 f16944;
-
-    public C6192(C6214 c6214, int i, byte[] bArr) {
-        this.f16944 = c6214;
-        this.f16943 = i;
-        this.f16942 = bArr;
-    }
-
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11094(InterfaceC6117 interfaceC6117) {
-        interfaceC6117.mo11470(this.f16942, this.f16943);
-    }
-
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final C6214 mo11095() {
-        return this.f16944;
-    }
-
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final long mo11096() {
-        return this.f16943;
+public final class C6192 {
+    /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static TlsVersion m11643(String str) {
+        str.getClass();
+        int iHashCode = str.hashCode();
+        if (iHashCode != 79201641) {
+            if (iHashCode != 79923350) {
+                switch (iHashCode) {
+                    case -503070503:
+                        if (str.equals("TLSv1.1")) {
+                            return TlsVersion.TLS_1_1;
+                        }
+                        break;
+                    case -503070502:
+                        if (str.equals("TLSv1.2")) {
+                            return TlsVersion.TLS_1_2;
+                        }
+                        break;
+                    case -503070501:
+                        if (str.equals("TLSv1.3")) {
+                            return TlsVersion.TLS_1_3;
+                        }
+                        break;
+                }
+            } else if (str.equals("TLSv1")) {
+                return TlsVersion.TLS_1_0;
+            }
+        } else if (str.equals("SSLv3")) {
+            return TlsVersion.SSL_3_0;
+        }
+        C5919.m11249("Unexpected TLS version: ".concat(str));
+        return null;
     }
 }

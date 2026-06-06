@@ -3,15 +3,15 @@ package org.apache.commons.compress.compressors.deflate64;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.IOException;
 import java.io.InputStream;
-import p007.AbstractC6133;
-import p377.AbstractC8982;
-import p378.AbstractC8985;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p377.AbstractC8985;
+import p378.AbstractC8988;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.compressors.deflate64.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5622 extends AbstractC8985 {
+public final class C5622 extends AbstractC8988 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public C5618 f15505;
@@ -42,7 +42,7 @@ public final class C5622 extends AbstractC8985 {
     public final void close() throws IOException {
         try {
             C5618 c5618 = this.f15505;
-            byte[] bArr = AbstractC8982.f25234;
+            byte[] bArr = AbstractC8985.f25236;
             if (c5618 != null) {
                 try {
                     c5618.close();
@@ -57,7 +57,7 @@ public final class C5622 extends AbstractC8985 {
             this.f15507 = null;
         } catch (Throwable th) {
             InputStream inputStream2 = this.f15507;
-            byte[] bArr2 = AbstractC8982.f25234;
+            byte[] bArr2 = AbstractC8985.f25236;
             if (inputStream2 != null) {
                 inputStream2.close();
             }
@@ -76,11 +76,11 @@ public final class C5622 extends AbstractC8985 {
             return -1;
         }
         try {
-            int iM10923 = c5618.m10923(i, bArr, i2);
-            this.f15505.f15492.f25222.m14532();
-            if (iM10923 == -1) {
+            int iM10924 = c5618.m10924(i, bArr, i2);
+            this.f15505.f15492.f25224.m14534();
+            if (iM10924 == -1) {
                 C5618 c56182 = this.f15505;
-                byte[] bArr2 = AbstractC8982.f25234;
+                byte[] bArr2 = AbstractC8985.f25236;
                 if (c56182 != null) {
                     try {
                         c56182.close();
@@ -89,7 +89,7 @@ public final class C5622 extends AbstractC8985 {
                 }
                 this.f15505 = null;
             }
-            return iM10923;
+            return iM10924;
         } catch (RuntimeException e) {
             throw new IOException("Invalid Deflate64 input", e);
         }
@@ -109,7 +109,7 @@ public final class C5622 extends AbstractC8985 {
         if (i == 1) {
             return bArr[0] & DefaultClassResolver.NAME;
         }
-        C5880.m11233(AbstractC6133.m11556(i, "Invalid return value from read: "));
+        C5919.m11250(AbstractC6136.m11556(i, "Invalid return value from read: "));
         return 0;
     }
 }

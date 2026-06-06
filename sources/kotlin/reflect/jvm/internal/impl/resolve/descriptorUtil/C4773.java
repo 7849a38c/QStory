@@ -3,29 +3,29 @@ package kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil;
 import java.io.Serializable;
 import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
-import p052.InterfaceC6554;
-import p103.AbstractC7271;
+import p052.InterfaceC6557;
+import p103.AbstractC7274;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4773 extends AbstractC7271 {
+public final class C4773 extends AbstractC7274 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final /* synthetic */ Serializable f13906;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC6554 f13907;
+    public final /* synthetic */ InterfaceC6557 f13907;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final /* synthetic */ int f13908 = 0;
 
-    public C4773(InterfaceC6554 interfaceC6554, Ref$ObjectRef ref$ObjectRef) {
+    public C4773(InterfaceC6557 interfaceC6557, Ref$ObjectRef ref$ObjectRef) {
         this.f13906 = ref$ObjectRef;
-        this.f13907 = interfaceC6554;
+        this.f13907 = interfaceC6557;
     }
 
-    @Override // p103.AbstractC7271
+    @Override // p103.AbstractC7274
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public final boolean mo8965(Object obj) {
         int i = this.f13908;
@@ -55,7 +55,7 @@ public final class C4773 extends AbstractC7271 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p103.AbstractC7271
+    @Override // p103.AbstractC7274
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public void mo9517(Object obj) {
         switch (this.f13908) {
@@ -71,7 +71,7 @@ public final class C4773 extends AbstractC7271 {
         }
     }
 
-    @Override // p103.AbstractC7271
+    @Override // p103.AbstractC7274
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
     public final Object mo8966() {
         int i = this.f13908;
@@ -85,8 +85,8 @@ public final class C4773 extends AbstractC7271 {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    public C4773(InterfaceC6554 interfaceC6554, boolean[] zArr) {
-        this.f13907 = interfaceC6554;
+    public C4773(InterfaceC6557 interfaceC6557, boolean[] zArr) {
+        this.f13907 = interfaceC6557;
         this.f13906 = zArr;
     }
 }

@@ -1,9 +1,9 @@
 package bsh.classpath;
 
-import p138.AbstractC7526;
+import p138.AbstractC7529;
 
 /* JADX INFO: renamed from: bsh.classpath.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2610 extends C2606 {
 
@@ -21,9 +21,9 @@ public final class C2610 extends C2606 {
         }
         byte[] bArrMo5099 = abstractC2607.mo5099(str);
         ClassManagerImpl classManagerImpl = (ClassManagerImpl) this.f7798;
-        Class clsM12726 = AbstractC7526.m12726(str, bArrMo5099, classManagerImpl.f7961);
-        classManagerImpl.f7961.f20409.put(str, clsM12726);
-        return clsM12726;
+        Class clsM12725 = AbstractC7529.m12725(str, bArrMo5099, classManagerImpl.f7961);
+        classManagerImpl.f7961.f20410.put(str, clsM12725);
+        return clsM12725;
     }
 
     public final String toString() {

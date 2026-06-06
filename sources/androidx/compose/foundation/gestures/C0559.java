@@ -1,10 +1,10 @@
 package androidx.compose.foundation.gestures;
 
 import androidx.activity.AbstractC0053;
-import p112.C7325;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0559 {
 
@@ -31,7 +31,7 @@ public final class C0559 {
             return false;
         }
         C0559 c0559 = (C0559) obj;
-        return C7325.m12502(this.f1609, c0559.f1609) && this.f1608 == c0559.f1608 && this.f1607 == c0559.f1607;
+        return C7328.m12501(this.f1609, c0559.f1609) && this.f1608 == c0559.f1608 && this.f1607 == c0559.f1607;
     }
 
     public final int hashCode() {
@@ -40,7 +40,7 @@ public final class C0559 {
 
     public final String toString() {
         StringBuilder sb = new StringBuilder("MouseWheelScrollDelta(value=");
-        sb.append((Object) C7325.m12505(this.f1609));
+        sb.append((Object) C7328.m12504(this.f1609));
         sb.append(", timeMillis=");
         sb.append(this.f1608);
         sb.append(", shouldApplyImmediately=");
@@ -49,6 +49,6 @@ public final class C0559 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final C0559 m1342(C0559 c0559) {
-        return new C0559(C7325.m12499(this.f1609, c0559.f1609), Math.max(this.f1608, c0559.f1608), this.f1607);
+        return new C0559(C7328.m12498(this.f1609, c0559.f1609), Math.max(this.f1608, c0559.f1608), this.f1607);
     }
 }

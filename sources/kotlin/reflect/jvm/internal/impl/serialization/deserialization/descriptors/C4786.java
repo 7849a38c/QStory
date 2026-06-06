@@ -16,17 +16,17 @@ import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4809;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4823;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.reflect.jvm.internal.impl.types.Variance;
-import p046.C6478;
-import p046.InterfaceC6477;
-import p070.AbstractC6905;
-import p079.AbstractC6995;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
+import p046.C6481;
+import p046.InterfaceC6480;
+import p070.AbstractC6908;
+import p079.AbstractC6998;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4786 extends AbstractC6995 {
+public final class C4786 extends AbstractC6998 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
     public final C4785 f13932;
@@ -42,7 +42,7 @@ public final class C4786 extends AbstractC6995 {
         Variance variance;
         C4844 c4844 = c4823.f14058.f14088;
         InterfaceC4498 interfaceC4498 = c4823.f14056;
-        C4690 c4690M13034 = AbstractC7734.m13034(c4823.f14057, protoBuf$TypeParameter.getName());
+        C4690 c4690M13047 = AbstractC7738.m13047(c4823.f14057, protoBuf$TypeParameter.getName());
         ProtoBuf$TypeParameter.Variance variance2 = protoBuf$TypeParameter.getVariance();
         variance2.getClass();
         int i2 = AbstractC4806.f14010[variance2.ordinal()];
@@ -58,28 +58,28 @@ public final class C4786 extends AbstractC6995 {
             variance = Variance.INVARIANT;
         }
         Variance variance3 = variance;
-        super(c4844, interfaceC4498, C6478.f17771, c4690M13034, variance3, protoBuf$TypeParameter.getReified(), i, C4460.f13085);
+        super(c4844, interfaceC4498, C6481.f17772, c4690M13047, variance3, protoBuf$TypeParameter.getReified(), i, C4460.f13085);
         this.f13934 = c4823;
         this.f13933 = protoBuf$TypeParameter;
         this.f13932 = new C4785(c4844, new C4781(this, 4));
     }
 
-    @Override // androidx.compose.runtime.AbstractC1332, p046.InterfaceC6475
-    public final InterfaceC6477 getAnnotations() {
+    @Override // androidx.compose.runtime.AbstractC1332, p046.InterfaceC6478
+    public final InterfaceC6480 getAnnotations() {
         return this.f13932;
     }
 
-    @Override // p079.AbstractC7010
+    @Override // p079.AbstractC7013
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪世兰 */
     public final List mo9184() {
         C4823 c4823 = this.f13934;
-        List listM12166 = AbstractC6905.m12166(this.f13933, c4823.f14055);
-        if (listM12166.isEmpty()) {
-            return AbstractC8186.m13659(AbstractC4772.m9509(this).m11991());
+        List listM12165 = AbstractC6908.m12165(this.f13933, c4823.f14055);
+        if (listM12165.isEmpty()) {
+            return AbstractC8189.m13660(AbstractC4772.m9509(this).m11990());
         }
         C4809 c4809 = c4823.f14059;
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM12166, 10));
-        Iterator it = listM12166.iterator();
+        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM12165, 10));
+        Iterator it = listM12165.iterator();
         while (it.hasNext()) {
             arrayList.add(c4809.m9561((ProtoBuf$Type) it.next()));
         }

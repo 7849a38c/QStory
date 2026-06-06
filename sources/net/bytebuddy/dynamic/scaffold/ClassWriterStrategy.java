@@ -8,12 +8,12 @@ import net.bytebuddy.utility.AsmClassReader;
 import net.bytebuddy.utility.AsmClassWriter;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Deprecated
 public interface ClassWriterStrategy {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Deprecated
     public enum Default implements ClassWriterStrategy {
         CONSTANT_POOL_RETAINING { // from class: net.bytebuddy.dynamic.scaffold.ClassWriterStrategy.Default.1
@@ -39,7 +39,7 @@ public interface ClassWriterStrategy {
 
     ClassWriter resolve(int i, TypePool typePool, ClassReader classReader);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Deprecated
     public static class FrameComputingClassWriter extends AsmClassWriter.FrameComputingClassWriter {
         public FrameComputingClassWriter(int i, TypePool typePool) {
@@ -51,7 +51,7 @@ public interface ClassWriterStrategy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Delegating implements AsmClassWriter.Factory {
         private final ClassWriterStrategy classWriterStrategy;

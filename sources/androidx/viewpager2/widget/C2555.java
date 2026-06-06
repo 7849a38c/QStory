@@ -2,12 +2,12 @@ package androidx.viewpager2.widget;
 
 import android.view.View;
 import androidx.compose.animation.core.C0325;
-import p155.InterfaceC7610;
+import p155.InterfaceC7614;
 
 /* JADX INFO: renamed from: androidx.viewpager2.widget.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2555 implements InterfaceC7610 {
+public final class C2555 implements InterfaceC7614 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ C0325 f7696;
@@ -20,7 +20,7 @@ public final class C2555 implements InterfaceC7610 {
         this.f7696 = c0325;
     }
 
-    @Override // p155.InterfaceC7610
+    @Override // p155.InterfaceC7614
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final boolean mo340(View view) {
         int i = this.f7697;

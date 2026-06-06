@@ -1,56 +1,95 @@
 package p164;
 
-import android.graphics.Color;
-import androidx.activity.AbstractC0053;
-import com.android.dx.io.Opcodes;
-import top.suzhelan.qstory.hook.item.C5880;
+import android.content.res.Resources;
+import android.graphics.Paint;
+import android.graphics.Typeface;
+import android.graphics.fonts.Font;
+import android.graphics.text.PositionedGlyphs;
+import android.graphics.text.TextRunShaper;
+import android.os.Build;
+import android.os.Trace;
+import androidx.collection.C0268;
+import kotlin.reflect.jvm.internal.types.AbstractC4921;
+import net.bytebuddy.jar.asm.signature.SignatureVisitor;
+import p000.AbstractC6087;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲楪苏世兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子哲楪苏世兰.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC7662 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static Paint f20806;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C0268 f20807;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final ThreadLocal f20814 = new ThreadLocal();
+    public static final AbstractC4921 f20808;
+
+    static {
+        AbstractC6087.m11401("TypefaceCompat static init");
+        int i = Build.VERSION.SDK_INT;
+        if (i >= 31) {
+            f20808 = new C7669();
+        } else if (i >= 29) {
+            f20808 = new C7667();
+        } else if (i >= 28) {
+            f20808 = new C7668();
+        } else {
+            f20808 = new C7661();
+        }
+        f20807 = new C0268(16);
+        f20806 = null;
+        Trace.endSection();
+    }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static int m12931(int i, int i2) {
-        if (i2 >= 0 && i2 <= 255) {
-            return (i & 16777215) | (i2 << 24);
+    public static Font m12903(Typeface typeface) {
+        if (f20806 == null) {
+            f20806 = new Paint();
         }
-        C5880.m11230("alpha must be between 0 and 255.");
-        return 0;
+        f20806.setTextSize(10.0f);
+        f20806.setTypeface(typeface);
+        PositionedGlyphs positionedGlyphsShapeTextRun = TextRunShaper.shapeTextRun((CharSequence) " ", 0, 1, 0, 1, 0.0f, 0.0f, false, f20806);
+        if (positionedGlyphsShapeTextRun.glyphCount() == 0) {
+            return null;
+        }
+        return positionedGlyphsShapeTextRun.getFont(0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static int m12932(int i, int i2, int i3, int i4, int i5) {
-        if (i5 == 0) {
-            return 0;
+    public static Typeface m12904(String str) {
+        if (str != null && !str.isEmpty()) {
+            Typeface typefaceCreate = Typeface.create(str, 0);
+            Typeface typefaceCreate2 = Typeface.create(Typeface.DEFAULT, 0);
+            if (typefaceCreate != null && !typefaceCreate.equals(typefaceCreate2)) {
+                return typefaceCreate;
+            }
         }
-        return AbstractC0053.m142(Opcodes.CONST_METHOD_TYPE, i2, i3 * i4, (i * Opcodes.CONST_METHOD_TYPE) * i2) / (i5 * Opcodes.CONST_METHOD_TYPE);
+        return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static int m12933(int i, int i2) {
-        int iAlpha = Color.alpha(i2);
-        int iAlpha2 = Color.alpha(i);
-        int i3 = 255 - (((255 - iAlpha2) * (255 - iAlpha)) / Opcodes.CONST_METHOD_TYPE);
-        return Color.argb(i3, m12932(Color.red(i), iAlpha2, Color.red(i2), iAlpha, i3), m12932(Color.green(i), iAlpha2, Color.green(i2), iAlpha, i3), m12932(Color.blue(i), iAlpha2, Color.blue(i2), iAlpha, i3));
+    public static String m12905(Resources resources, int i, String str, int i2, int i3) {
+        return resources.getResourcePackageName(i) + SignatureVisitor.SUPER + str + SignatureVisitor.SUPER + i2 + SignatureVisitor.SUPER + i + SignatureVisitor.SUPER + i3;
     }
 
+    /* JADX WARN: Code restructure failed: missing block: B:43:0x00e6, code lost:
+    
+        r7 = r12.build();
+     */
+    /* JADX WARN: Multi-variable type inference failed */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static int m12934(double d, double d2, double d3) {
-        double d4 = (((-0.4986d) * d3) + (((-1.5372d) * d2) + (3.2406d * d))) / 100.0d;
-        double d5 = ((0.0415d * d3) + ((1.8758d * d2) + ((-0.9689d) * d))) / 100.0d;
-        double d6 = ((1.057d * d3) + (((-0.204d) * d2) + (0.0557d * d))) / 100.0d;
-        double dPow = d4 > 0.0031308d ? (Math.pow(d4, 0.4166666666666667d) * 1.055d) - 0.055d : d4 * 12.92d;
-        double dPow2 = d5 > 0.0031308d ? (Math.pow(d5, 0.4166666666666667d) * 1.055d) - 0.055d : d5 * 12.92d;
-        double dPow3 = d6 > 0.0031308d ? (Math.pow(d6, 0.4166666666666667d) * 1.055d) - 0.055d : d6 * 12.92d;
-        int iRound = (int) Math.round(dPow * 255.0d);
-        int iMin = iRound < 0 ? 0 : Math.min(iRound, Opcodes.CONST_METHOD_TYPE);
-        int iRound2 = (int) Math.round(dPow2 * 255.0d);
-        int iMin2 = iRound2 < 0 ? 0 : Math.min(iRound2, Opcodes.CONST_METHOD_TYPE);
-        int iRound3 = (int) Math.round(dPow3 * 255.0d);
-        return Color.rgb(iMin, iMin2, iRound3 >= 0 ? Math.min(iRound3, Opcodes.CONST_METHOD_TYPE) : 0);
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public static android.graphics.Typeface m12906(android.content.Context r16, p161.InterfaceC7639 r17, android.content.res.Resources r18, int r19, java.lang.String r20, int r21, int r22, p161.AbstractC7641 r23, boolean r24) {
+        /*
+            Method dump skipped, instruction units count: 654
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p164.AbstractC7662.m12906(android.content.Context, 飘花落叶言子哲楪世兰苏.飘花落叶言子楪世哲兰苏, android.content.res.Resources, int, java.lang.String, int, int, 飘花落叶言子哲楪世兰苏.飘花落叶言子楪世苏兰哲, boolean):android.graphics.Typeface");
     }
 }

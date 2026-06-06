@@ -11,11 +11,11 @@ import kotlinx.coroutines.C5416;
 import kotlinx.coroutines.channels.AbstractC5204;
 import kotlinx.coroutines.channels.C5189;
 import kotlinx.coroutines.channels.C5209;
-import p052.InterfaceC6550;
-import p205.InterfaceC7891;
+import p052.InterfaceC6553;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲兰苏世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0504 extends AbstractC0556 {
 
@@ -25,8 +25,8 @@ public final class C0504 extends AbstractC0556 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public C5416 f1501;
 
-    public C0504(C0502 c0502, InterfaceC6550 interfaceC6550, InterfaceC7891 interfaceC7891) {
-        super(c0502, interfaceC6550, interfaceC7891);
+    public C0504(C0502 c0502, InterfaceC6553 interfaceC6553, InterfaceC7895 interfaceC7895) {
+        super(c0502, interfaceC6553, interfaceC7895);
         this.f1500 = AbstractC5204.m10278(Integer.MAX_VALUE, 6, null);
     }
 

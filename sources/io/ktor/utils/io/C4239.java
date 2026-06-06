@@ -4,11 +4,11 @@ import java.nio.ByteBuffer;
 import kotlinx.io.AbstractC5477;
 import kotlinx.io.C5471;
 import kotlinx.io.InterfaceC5480;
-import p058.AbstractC6851;
-import p392.AbstractC9121;
+import p058.AbstractC6854;
+import p392.AbstractC9124;
 
 /* JADX INFO: renamed from: io.ktor.utils.io.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4239 {
 
@@ -23,7 +23,7 @@ public final class C4239 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final ByteBuffer m8663(int i, int i2) throws Exception {
         InterfaceC4251 interfaceC4251 = this.f12740;
-        if (AbstractC6851.m12052(interfaceC4251.mo8653()) < i2 + i) {
+        if (AbstractC6854.m12051(interfaceC4251.mo8653()) < i2 + i) {
             return null;
         }
         InterfaceC5480 interfaceC5480Mo8653 = interfaceC4251.mo8653();
@@ -31,7 +31,7 @@ public final class C4239 {
         C5471 c5471Peek = interfaceC5480Mo8653.mo10600().peek();
         try {
             ByteBuffer byteBufferWrap = ByteBuffer.wrap(AbstractC5477.m10625(c5471Peek, -1));
-            AbstractC9121.m14658(c5471Peek, null);
+            AbstractC9124.m14660(c5471Peek, null);
             if (i > 0) {
                 byteBufferWrap.position(byteBufferWrap.position() + i);
             }
@@ -77,14 +77,14 @@ public final class C4239 {
             goto L56
         L2d:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             r8 = 0
             return r8
         L34:
             kotlin.AbstractC5184.m10206(r10)
             io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r10 = r8.f12740
             kotlinx.io.飘花落叶言子楪苏兰世哲 r2 = r10.mo8653()
-            long r4 = p058.AbstractC6851.m12052(r2)
+            long r4 = p058.AbstractC6854.m12051(r2)
             long r6 = (long) r9
             int r2 = (r4 > r6 ? 1 : (r4 == r6 ? 0 : -1))
             if (r2 < 0) goto L49
@@ -100,7 +100,7 @@ public final class C4239 {
         L56:
             io.ktor.utils.io.飘花落叶言子楪苏兰哲世 r8 = r8.f12740
             kotlinx.io.飘花落叶言子楪苏兰世哲 r8 = r8.mo8653()
-            long r0 = p058.AbstractC6851.m12052(r8)
+            long r0 = p058.AbstractC6854.m12051(r8)
             long r8 = (long) r9
             int r8 = (r0 > r8 ? 1 : (r0 == r8 ? 0 : -1))
             if (r8 < 0) goto L66

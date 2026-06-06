@@ -1,9 +1,9 @@
 package com.google.protobuf;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪兰世哲苏子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3602 extends AbstractC3581 {
 
@@ -21,11 +21,11 @@ public final class C3602 extends AbstractC3581 {
 
     public C3602(InterfaceC3440 interfaceC3440, Object obj, InterfaceC3440 interfaceC34402, C3601 c3601) {
         if (interfaceC3440 == null) {
-            C5880.m11230("Null containingTypeDefaultInstance");
+            C5919.m11249("Null containingTypeDefaultInstance");
             throw null;
         }
         if (c3601.f11235 == WireFormat$FieldType.MESSAGE && interfaceC34402 == null) {
-            C5880.m11230("Null messageDefaultInstance");
+            C5919.m11249("Null messageDefaultInstance");
             throw null;
         }
         this.f11240 = interfaceC3440;

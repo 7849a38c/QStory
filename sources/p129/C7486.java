@@ -1,37 +1,84 @@
 package p129;
 
-import android.content.res.ColorStateList;
-import android.graphics.drawable.Animatable2;
+import android.content.res.Resources;
 import android.graphics.drawable.Drawable;
-import com.google.android.material.checkbox.C3106;
-import com.google.android.material.checkbox.C3110;
+import p234.C8081;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰世哲苏楪.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子兰世哲苏楪.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7486 extends Animatable2.AnimationCallback {
+public final class C7486 extends Drawable.ConstantState {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Object f20287;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ C3110 f20293;
+    public final /* synthetic */ int f20288;
 
-    public C7486(C3110 c3110) {
-        this.f20293 = c3110;
+    public /* synthetic */ C7486(Object obj, int i) {
+        this.f20288 = i;
+        this.f20287 = obj;
     }
 
-    @Override // android.graphics.drawable.Animatable2.AnimationCallback
-    public final void onAnimationEnd(Drawable drawable) {
-        ColorStateList colorStateList = this.f20293.f10205.f10188;
-        if (colorStateList != null) {
-            drawable.setTintList(colorStateList);
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public boolean canApplyTheme() {
+        switch (this.f20288) {
+            case 0:
+                return ((Drawable.ConstantState) this.f20287).canApplyTheme();
+            default:
+                return super.canApplyTheme();
         }
     }
 
-    @Override // android.graphics.drawable.Animatable2.AnimationCallback
-    public final void onAnimationStart(Drawable drawable) {
-        C3106 c3106 = this.f20293.f10205;
-        ColorStateList colorStateList = c3106.f10188;
-        if (colorStateList != null) {
-            drawable.setTint(colorStateList.getColorForState(c3106.f10196, colorStateList.getDefaultColor()));
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final int getChangingConfigurations() {
+        switch (this.f20288) {
+            case 0:
+                return ((Drawable.ConstantState) this.f20287).getChangingConfigurations();
+            default:
+                return 0;
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable() {
+        switch (this.f20288) {
+            case 0:
+                C7485 c7485 = new C7485(null);
+                Drawable drawableNewDrawable = ((Drawable.ConstantState) this.f20287).newDrawable();
+                c7485.f20339 = drawableNewDrawable;
+                drawableNewDrawable.setCallback(c7485.f20284);
+                return c7485;
+            default:
+                return new C8081(this);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public final Drawable newDrawable(Resources resources) {
+        switch (this.f20288) {
+            case 0:
+                C7485 c7485 = new C7485(null);
+                Drawable drawableNewDrawable = ((Drawable.ConstantState) this.f20287).newDrawable(resources);
+                c7485.f20339 = drawableNewDrawable;
+                drawableNewDrawable.setCallback(c7485.f20284);
+                return c7485;
+            default:
+                return new C8081(this);
+        }
+    }
+
+    @Override // android.graphics.drawable.Drawable.ConstantState
+    public Drawable newDrawable(Resources resources, Resources.Theme theme) {
+        switch (this.f20288) {
+            case 0:
+                C7485 c7485 = new C7485(null);
+                Drawable drawableNewDrawable = ((Drawable.ConstantState) this.f20287).newDrawable(resources, theme);
+                c7485.f20339 = drawableNewDrawable;
+                drawableNewDrawable.setCallback(c7485.f20284);
+                return c7485;
+            default:
+                return super.newDrawable(resources, theme);
         }
     }
 }

@@ -1,41 +1,33 @@
 package p257;
 
-import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.ComponentCallbacks2C3057;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
-import com.kongzue.dialogx.interfaces.AbstractC3746;
-import java.util.concurrent.ExecutorService;
-import p035.AbstractC6336;
-import p319.AbstractC8696;
+import android.animation.ValueAnimator;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C8217 extends AbstractC3746 {
+/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C8217 implements ValueAnimator.AnimatorUpdateListener {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ int f22679;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C8216 f22674;
 
-    public /* synthetic */ C8217(int i) {
-        this.f22679 = i;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f22675;
+
+    public /* synthetic */ C8217(C8216 c8216, int i) {
+        this.f22675 = i;
+        this.f22674 = c8216;
     }
 
-    @Override // com.kongzue.dialogx.interfaces.AbstractC3746
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public void mo8080(AbstractC3737 abstractC3737) {
-        switch (this.f22679) {
-            case 6:
-                AbstractC3056.m6668(-3540417199080754867L);
-                ((C8204) abstractC3737).getClass();
-                ExecutorService executorService = AbstractC8696.f24526;
-                try {
-                    ComponentCallbacks2C3057.m6722(AbstractC6336.f17458).m6723();
-                } catch (Exception unused) {
-                    return;
-                }
+    @Override // android.animation.ValueAnimator.AnimatorUpdateListener
+    public final void onAnimationUpdate(ValueAnimator valueAnimator) {
+        int i = this.f22675;
+        C8216 c8216 = this.f22674;
+        switch (i) {
+            case 0:
+                ((C8238) c8216.f22673).f22742.m8087(((Float) valueAnimator.getAnimatedValue()).floatValue());
                 break;
             default:
-                super.mo8080(abstractC3737);
+                ((C8238) c8216.f22673).f22742.m8087(((Float) valueAnimator.getAnimatedValue()).floatValue());
                 break;
         }
     }

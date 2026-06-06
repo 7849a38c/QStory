@@ -4,15 +4,15 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p056.InterfaceC6657;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p056.InterfaceC6660;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.shared.Protocol$connect$4", f = "Protocol.kt", l = {166, 167}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.shared.Protocol$connect$4", f = "Protocol.kt", l = {166, 167}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"L飘花落叶言世子楪兰苏哲/飘花落叶言子哲世楪兰苏;", "message", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(L飘花落叶言世子楪兰苏哲/飘花落叶言子哲世楪兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class Protocol$connect$4 extends SuspendLambda implements InterfaceC6550 {
+final class Protocol$connect$4 extends SuspendLambda implements InterfaceC6553 {
     /* synthetic */ Object L$0;
     int label;
     final /* synthetic */ AbstractC4306 this$0;
@@ -30,18 +30,18 @@ final class Protocol$connect$4 extends SuspendLambda implements InterfaceC6550 {
         return protocol$connect$4;
     }
 
-    @Override // p052.InterfaceC6550
-    public final Object invoke(InterfaceC6657 interfaceC6657, InterfaceC4356<? super C5175> interfaceC4356) {
-        return ((Protocol$connect$4) create(interfaceC6657, interfaceC4356)).invokeSuspend(C5175.f14739);
+    @Override // p052.InterfaceC6553
+    public final Object invoke(InterfaceC6660 interfaceC6660, InterfaceC4356<? super C5175> interfaceC4356) {
+        return ((Protocol$connect$4) create(interfaceC6660, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:16:0x0039, code lost:
     
-        if (io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8745(r5.this$0, (p056.C6674) r6, r5) == r0) goto L22;
+        if (io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8745(r5.this$0, (p056.C6677) r6, r5) == r0) goto L22;
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x004a, code lost:
     
-        if (io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8746(r5.this$0, (p056.C6656) r6, r5) == r0) goto L22;
+        if (io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8746(r5.this$0, (p056.C6659) r6, r5) == r0) goto L22;
      */
     /* JADX WARN: Code restructure failed: missing block: B:22:0x004c, code lost:
     
@@ -66,7 +66,7 @@ final class Protocol$connect$4 extends SuspendLambda implements InterfaceC6550 {
             goto L14
         Le:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r2
         L14:
             kotlin.AbstractC5184.m10206(r6)
@@ -74,37 +74,37 @@ final class Protocol$connect$4 extends SuspendLambda implements InterfaceC6550 {
         L18:
             kotlin.AbstractC5184.m10206(r6)
             java.lang.Object r6 = r5.L$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r6 = (p056.InterfaceC6657) r6
-            boolean r1 = r6 instanceof p056.C6675
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r6 = (p056.InterfaceC6660) r6
+            boolean r1 = r6 instanceof p056.C6678
             if (r1 == 0) goto L2b
             io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪苏世兰哲 r5 = r5.this$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲苏兰世楪 r6 = (p056.C6675) r6
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲苏兰世楪 r6 = (p056.C6678) r6
             io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8744(r5, r6, r2)
             goto L58
         L2b:
-            boolean r1 = r6 instanceof p056.C6674
+            boolean r1 = r6 instanceof p056.C6677
             if (r1 == 0) goto L3c
             io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪苏世兰哲 r1 = r5.this$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲苏世楪兰 r6 = (p056.C6674) r6
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲苏世楪兰 r6 = (p056.C6677) r6
             r5.label = r4
             java.lang.Object r5 = io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8745(r1, r6, r5)
             if (r5 != r0) goto L58
             goto L4c
         L3c:
-            boolean r1 = r6 instanceof p056.C6656
+            boolean r1 = r6 instanceof p056.C6659
             if (r1 == 0) goto L4d
             io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪苏世兰哲 r1 = r5.this$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世兰苏楪 r6 = (p056.C6656) r6
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世兰苏楪 r6 = (p056.C6659) r6
             r5.label = r3
             java.lang.Object r5 = io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8746(r1, r6, r5)
             if (r5 != r0) goto L58
         L4c:
             return r0
         L4d:
-            boolean r0 = r6 instanceof p056.C6670
+            boolean r0 = r6 instanceof p056.C6673
             if (r0 == 0) goto L5b
             io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪苏世兰哲 r5 = r5.this$0
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲楪兰苏世 r6 = (p056.C6670) r6
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲楪兰苏世 r6 = (p056.C6673) r6
             io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306.m8744(r5, r2, r6)
         L58:
             kotlin.飘花落叶言子楪兰苏哲世 r5 = kotlin.C5175.f14739

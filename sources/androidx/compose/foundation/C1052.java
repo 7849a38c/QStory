@@ -15,13 +15,13 @@ import androidx.compose.ui.input.pointer.C1652;
 import androidx.compose.ui.node.AbstractC1788;
 import androidx.compose.ui.node.InterfaceC1787;
 import kotlin.C5175;
-import p000.AbstractC6084;
-import p053.AbstractC6557;
-import p112.C7322;
-import p205.InterfaceC7891;
+import p000.AbstractC6087;
+import p053.AbstractC6560;
+import p112.C7325;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1052 implements InterfaceC1084 {
 
@@ -41,7 +41,7 @@ public final class C1052 implements InterfaceC1084 {
     public long f3105 = 9205357640488583168L;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7891 f3106;
+    public final InterfaceC7895 f3106;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public long f3107;
@@ -52,8 +52,8 @@ public final class C1052 implements InterfaceC1084 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final AbstractC1788 f3109;
 
-    public C1052(Context context, InterfaceC7891 interfaceC7891, long j, InterfaceC0664 interfaceC0664) {
-        this.f3106 = interfaceC7891;
+    public C1052(Context context, InterfaceC7895 interfaceC7895, long j, InterfaceC0664 interfaceC0664) {
+        this.f3106 = interfaceC7895;
         C1034 c1034 = new C1034(context, AbstractC1581.m2863(j));
         this.f3104 = c1034;
         this.f3103 = AbstractC1367.m2466(C5175.f14739, C1353.f3919);
@@ -70,7 +70,7 @@ public final class C1052 implements InterfaceC1084 {
     public final long m1943() {
         long jM11406 = this.f3105;
         if ((9223372034707292159L & jM11406) == 9205357640488583168L) {
-            jM11406 = AbstractC6084.m11406(this.f3108);
+            jM11406 = AbstractC6087.m11406(this.f3108);
         }
         float fIntBitsToFloat = Float.intBitsToFloat((int) (jM11406 >> 32)) / Float.intBitsToFloat((int) (this.f3108 >> 32));
         return (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (jM11406 & 4294967295L)) / Float.intBitsToFloat((int) (this.f3108 & 4294967295L)))) & 4294967295L) | (Float.floatToRawIntBits(fIntBitsToFloat) << 32);
@@ -183,7 +183,7 @@ public final class C1052 implements InterfaceC1084 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo1948(long r19, p052.InterfaceC6550 r21, kotlin.coroutines.jvm.internal.ContinuationImpl r22) {
+    public final java.lang.Object mo1948(long r19, p052.InterfaceC6553 r21, kotlin.coroutines.jvm.internal.ContinuationImpl r22) {
         /*
             Method dump skipped, instruction units count: 469
             To view this dump add '--comments-level debug' option
@@ -232,48 +232,48 @@ public final class C1052 implements InterfaceC1084 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final void m1952(long j) {
-        boolean zM12489 = C7322.m12489(this.f3108, 0L);
-        boolean zM124892 = C7322.m12489(j, this.f3108);
+        boolean zM12488 = C7325.m12488(this.f3108, 0L);
+        boolean zM124882 = C7325.m12488(j, this.f3108);
         this.f3108 = j;
-        if (!zM124892) {
-            int iM12007 = AbstractC6557.m12007(Float.intBitsToFloat((int) (j >> 32)));
-            long jM12007 = (((long) AbstractC6557.m12007(Float.intBitsToFloat((int) (j & 4294967295L)))) & 4294967295L) | (((long) iM12007) << 32);
+        if (!zM124882) {
+            int iM12006 = AbstractC6560.m12006(Float.intBitsToFloat((int) (j >> 32)));
+            long jM12006 = (((long) AbstractC6560.m12006(Float.intBitsToFloat((int) (j & 4294967295L)))) & 4294967295L) | (((long) iM12006) << 32);
             C1034 c1034 = this.f3104;
-            c1034.f3032 = jM12007;
+            c1034.f3032 = jM12006;
             EdgeEffect edgeEffect = c1034.f3031;
             if (edgeEffect != null) {
-                edgeEffect.setSize((int) (jM12007 >> 32), (int) (jM12007 & 4294967295L));
+                edgeEffect.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
             }
             EdgeEffect edgeEffect2 = c1034.f3030;
             if (edgeEffect2 != null) {
-                edgeEffect2.setSize((int) (jM12007 >> 32), (int) (jM12007 & 4294967295L));
+                edgeEffect2.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
             }
             EdgeEffect edgeEffect3 = c1034.f3029;
             if (edgeEffect3 != null) {
-                edgeEffect3.setSize((int) (jM12007 & 4294967295L), (int) (jM12007 >> 32));
+                edgeEffect3.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
             }
             EdgeEffect edgeEffect4 = c1034.f3036;
             if (edgeEffect4 != null) {
-                edgeEffect4.setSize((int) (jM12007 & 4294967295L), (int) (jM12007 >> 32));
+                edgeEffect4.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
             }
             EdgeEffect edgeEffect5 = c1034.f3035;
             if (edgeEffect5 != null) {
-                edgeEffect5.setSize((int) (jM12007 >> 32), (int) (jM12007 & 4294967295L));
+                edgeEffect5.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
             }
             EdgeEffect edgeEffect6 = c1034.f3038;
             if (edgeEffect6 != null) {
-                edgeEffect6.setSize((int) (jM12007 >> 32), (int) (jM12007 & 4294967295L));
+                edgeEffect6.setSize((int) (jM12006 >> 32), (int) (jM12006 & 4294967295L));
             }
             EdgeEffect edgeEffect7 = c1034.f3039;
             if (edgeEffect7 != null) {
-                edgeEffect7.setSize((int) (jM12007 & 4294967295L), (int) (jM12007 >> 32));
+                edgeEffect7.setSize((int) (jM12006 & 4294967295L), (int) (jM12006 >> 32));
             }
             EdgeEffect edgeEffect8 = c1034.f3037;
             if (edgeEffect8 != null) {
-                edgeEffect8.setSize((int) (4294967295L & jM12007), (int) (jM12007 >> 32));
+                edgeEffect8.setSize((int) (4294967295L & jM12006), (int) (jM12006 >> 32));
             }
         }
-        if (zM12489 || zM124892) {
+        if (zM12488 || zM124882) {
             return;
         }
         m1944();

@@ -2,10 +2,10 @@ package kotlinx.io;
 
 import androidx.profileinstaller.AbstractC2442;
 import java.io.EOFException;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.io.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5471 implements InterfaceC5480 {
 
@@ -38,7 +38,7 @@ public final class C5471 implements InterfaceC5480 {
         if (!this.f15131) {
             return new C5471(new C5474(this));
         }
-        C5880.m11233("Source is closed.");
+        C5919.m11250("Source is closed.");
         return null;
     }
 
@@ -126,11 +126,11 @@ public final class C5471 implements InterfaceC5480 {
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public final long mo10598(C5476 c5476, long j) {
         if (this.f15131) {
-            C5880.m11233("Source is closed.");
+            C5919.m11250("Source is closed.");
             return 0L;
         }
         if (j < 0) {
-            C5880.m11232(AbstractC2442.m4572(j, "byteCount: "));
+            C5919.m11253(AbstractC2442.m4572(j, "byteCount: "));
             return 0L;
         }
         C5476 c54762 = this.f15132;
@@ -145,11 +145,11 @@ public final class C5471 implements InterfaceC5480 {
     public final boolean mo10599(long j) {
         C5476 c5476;
         if (this.f15131) {
-            C5880.m11233("Source is closed.");
+            C5919.m11250("Source is closed.");
             return false;
         }
         if (j < 0) {
-            C5880.m11232(AbstractC2442.m4572(j, "byteCount: "));
+            C5919.m11253(AbstractC2442.m4572(j, "byteCount: "));
             return false;
         }
         do {
@@ -171,7 +171,7 @@ public final class C5471 implements InterfaceC5480 {
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final boolean mo10601() {
         if (this.f15131) {
-            C5880.m11233("Source is closed.");
+            C5919.m11250("Source is closed.");
             return false;
         }
         C5476 c5476 = this.f15132;

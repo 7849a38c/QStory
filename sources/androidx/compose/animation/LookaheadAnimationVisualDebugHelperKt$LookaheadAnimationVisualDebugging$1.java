@@ -9,15 +9,15 @@ import androidx.compose.ui.graphics.AbstractC1581;
 import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Lambda;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1 extends Lambda implements InterfaceC6550 {
+final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1 extends Lambda implements InterfaceC6553 {
     final /* synthetic */ int $$changed;
     final /* synthetic */ int $$default;
-    final /* synthetic */ InterfaceC6550 $content;
+    final /* synthetic */ InterfaceC6553 $content;
     final /* synthetic */ boolean $isEnabled;
     final /* synthetic */ boolean $isShowKeyLabelEnabled;
     final /* synthetic */ long $multipleMatchesColor;
@@ -25,14 +25,14 @@ final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugg
     final /* synthetic */ long $unmatchedElementColor;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1(boolean z, long j, long j2, long j3, boolean z2, InterfaceC6550 interfaceC6550, int i, int i2) {
+    public LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1(boolean z, long j, long j2, long j3, boolean z2, InterfaceC6553 interfaceC6553, int i, int i2) {
         super(2);
         this.$isEnabled = z;
         this.$overlayColor = j;
         this.$multipleMatchesColor = j2;
         this.$unmatchedElementColor = j3;
         this.$isShowKeyLabelEnabled = z2;
-        this.$content = interfaceC6550;
+        this.$content = interfaceC6553;
         this.$$changed = i;
         this.$$default = i2;
     }
@@ -50,7 +50,7 @@ final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugg
         long jM28702 = this.$multipleMatchesColor;
         long jM28703 = this.$unmatchedElementColor;
         boolean z4 = this.$isShowKeyLabelEnabled;
-        InterfaceC6550 interfaceC6550 = this.$content;
+        InterfaceC6553 interfaceC6553 = this.$content;
         int iM2460 = AbstractC1367.m2460(this.$$changed | 1);
         int i5 = this.$$default;
         int i6 = AbstractC0377.f1286;
@@ -97,7 +97,7 @@ final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugg
             }
         }
         if ((196608 & iM2460) == 0) {
-            i2 |= c1324.m2368(interfaceC6550) ? 131072 : 65536;
+            i2 |= c1324.m2368(interfaceC6553) ? 131072 : 65536;
         }
         if (c1324.m2333(i2 & 1, (74899 & i2) != 74898)) {
             boolean z5 = i7 != 0 ? true : z3;
@@ -114,7 +114,7 @@ final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugg
             }
             long j5 = jM28703;
             boolean z6 = i4 != 0 ? false : z4;
-            AbstractC1367.m2478(((AbstractC1390) AbstractC0410.f1359.getValue()).mo2418(new C0382(z5, j3, j4, j5, z6)), interfaceC6550, c1324, ((i2 >> 12) & 112) | 8);
+            AbstractC1367.m2478(((AbstractC1390) AbstractC0410.f1359.getValue()).mo2418(new C0382(z5, j3, j4, j5, z6)), interfaceC6553, c1324, ((i2 >> 12) & 112) | 8);
             z = z5;
             jM2870 = j3;
             j = j4;
@@ -129,11 +129,11 @@ final class LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugg
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1(z, jM2870, j, j2, z2, interfaceC6550, iM2460, i3);
+            c1389M2365.f4033 = new LookaheadAnimationVisualDebugHelperKt$LookaheadAnimationVisualDebugging$1(z, jM2870, j, j2, z2, interfaceC6553, iM2460, i3);
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
         return C5175.f14739;

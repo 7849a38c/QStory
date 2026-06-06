@@ -9,15 +9,15 @@ import androidx.compose.ui.InterfaceC2129;
 import androidx.compose.ui.graphics.C1599;
 import androidx.compose.ui.graphics.vector.AbstractC1547;
 import androidx.compose.ui.graphics.vector.C1543;
-import p118.AbstractC7355;
+import p118.AbstractC7358;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1153 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final InterfaceC2129 f3312 = AbstractC0619.m1369(C2125.f6275, AbstractC7355.f19695);
+    public static final InterfaceC2129 f3312 = AbstractC0619.m1369(C2125.f6275, AbstractC7358.f19696);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static final void m2011(C1543 c1543, InterfaceC2129 interfaceC2129, long j, InterfaceC1373 interfaceC1373, int i, int i2) {

@@ -6,11 +6,11 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.IdentityHashMap;
 import java.util.Set;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3660 {
 
@@ -33,7 +33,7 @@ public final class C3660 {
             try {
                 m7885(c36552, c36552.f11334.getPackage());
             } catch (Descriptors$DescriptorValidationException e) {
-                C5880.m11224(e);
+                C5919.m11243(e);
                 throw null;
             }
         }
@@ -201,7 +201,7 @@ public final class C3660 {
         if (abstractC36572 != null) {
             map.put(strMo7814, abstractC36572);
             if (abstractC3657.mo7815() != abstractC36572.mo7815()) {
-                StringBuilder sbM11550 = AbstractC6133.m11550("\"", strMo7814, "\" is already defined in file \"");
+                StringBuilder sbM11550 = AbstractC6136.m11550("\"", strMo7814, "\" is already defined in file \"");
                 sbM11550.append(abstractC36572.mo7815().f11334.getName());
                 sbM11550.append("\".");
                 throw new Descriptors$DescriptorValidationException(abstractC3657, sbM11550.toString());
@@ -232,7 +232,7 @@ public final class C3660 {
             if (abstractC3657 instanceof C3659) {
                 return;
             }
-            StringBuilder sbM11550 = AbstractC6133.m11550("\"", strSubstring, "\" is already defined (as something other than a package) in file \"");
+            StringBuilder sbM11550 = AbstractC6136.m11550("\"", strSubstring, "\" is already defined (as something other than a package) in file \"");
             sbM11550.append(abstractC3657.mo7815().f11334.getName());
             sbM11550.append("\".");
             throw new Descriptors$DescriptorValidationException(c3655, sbM11550.toString());

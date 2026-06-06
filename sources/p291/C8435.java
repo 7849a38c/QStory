@@ -1,63 +1,59 @@
 package p291;
 
 import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.C2941;
 import com.alibaba.fastjson2.JSONWriter$Feature;
-import com.alibaba.fastjson2.util.AbstractC2853;
 import java.lang.reflect.Field;
-import p251.C8173;
+import java.lang.reflect.Method;
+import java.lang.reflect.Type;
+import java.time.LocalDate;
+import java.util.function.Function;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8435 extends AbstractC8438 {
-    /* JADX WARN: Illegal instructions before constructor call */
-    public C8435(String str, int i, long j, String str2, String str3, Field field) {
-        Class cls = Integer.TYPE;
-        super(str, i, j, str2, str3, cls, cls, field, null);
+public final class C8435 extends AbstractC8426 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
+    public final Function f23345;
+
+    public C8435(int i, long j, Class cls, String str, String str2, String str3, Field field, Method method, Type type, Function function) {
+        super(str, i, j, str2, str3, type, cls, field, method);
+        this.f23345 = function;
     }
 
-    @Override // p291.AbstractC8499
+    @Override // p291.AbstractC8502
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Function mo13981() {
+        return this.f23345;
+    }
+
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13974(Object obj) {
-        return Integer.valueOf(m13985(obj));
+    public final Object mo13976(Object obj) {
+        return this.f23345.apply(obj);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final int m13985(Object obj) {
-        String str = this.f23625;
-        if (obj == null) {
-            C2941.m6346(str, "field.get error, ");
-            return 0;
-        }
-        try {
-            long j = this.f23609;
-            return j != -1 ? AbstractC2853.f8919.getInt(obj, j) : this.f23620.getInt(obj);
-        } catch (IllegalAccessException e) {
-            e = e;
-            C8173.m13645("field.get error, ", str, e);
-            return 0;
-        } catch (IllegalArgumentException e2) {
-            e = e2;
-            C8173.m13645("field.get error, ", str, e);
-            return 0;
-        }
-    }
-
-    @Override // p291.AbstractC8438, p291.AbstractC8499
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public final void mo13977(AbstractC2896 abstractC2896, Object obj) {
-        abstractC2896.mo5928(m13985(obj));
-    }
-
-    @Override // p291.AbstractC8438, p291.AbstractC8499
+    @Override // p291.AbstractC8426, p291.C8429, p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo13978(AbstractC2896 abstractC2896, Object obj) {
-        int iM13985 = m13985(obj);
-        if (iM13985 == 0 && abstractC2896.m6030(JSONWriter$Feature.NotWriteDefaultValue)) {
-            return false;
+    public final boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
+        LocalDate localDate = (LocalDate) this.f23345.apply(obj);
+        if (localDate == null) {
+            if (((this.f23620 | abstractC2896.f9176.f9151) & JSONWriter$Feature.WriteNulls.mask) == 0) {
+                return false;
+            }
+            m14059(abstractC2896);
+            abstractC2896.mo5922();
+            return true;
         }
-        m13986(abstractC2896, iM13985);
+        m14059(abstractC2896);
+        if (this.f23333 == null) {
+            this.f23333 = mo13975(abstractC2896, LocalDate.class);
+        }
+        if (this.f23333 != C8472.f23456) {
+            this.f23333.mo5634(abstractC2896, localDate, this.f23627, this.f23332, this.f23620);
+            return true;
+        }
+        abstractC2896.mo5916(localDate);
         return true;
     }
 }

@@ -11,17 +11,17 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.animation.core.Transition$animateTo$1$1$1", f = "Transition.kt", l = {1222}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.animation.core.Transition$animateTo$1$1$1", f = "Transition.kt", l = {1222}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class Transition$animateTo$1$1$1 extends SuspendLambda implements InterfaceC6550 {
+final class Transition$animateTo$1$1$1 extends SuspendLambda implements InterfaceC6553 {
     float F$0;
     private /* synthetic */ Object L$0;
     int label;
@@ -44,7 +44,7 @@ final class Transition$animateTo$1$1$1 extends SuspendLambda implements Interfac
             }
             long jM2387 = j - abstractC1327.m2387();
             if (f != 0.0f) {
-                jM2387 = AbstractC6557.m12006(jM2387 / ((double) f));
+                jM2387 = AbstractC6560.m12005(jM2387 / ((double) f));
             }
             if (c0364.f1243 == null) {
                 c0364.f1239.m2388(jM2387);
@@ -61,7 +61,7 @@ final class Transition$animateTo$1$1$1 extends SuspendLambda implements Interfac
         return transition$animateTo$1$1$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((Transition$animateTo$1$1$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -79,7 +79,7 @@ final class Transition$animateTo$1$1$1 extends SuspendLambda implements Interfac
             interfaceC5400 = interfaceC54002;
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             fM1021 = this.F$0;
@@ -88,8 +88,8 @@ final class Transition$animateTo$1$1$1 extends SuspendLambda implements Interfac
         }
         while (AbstractC5398.m10491(interfaceC5400)) {
             final C0364 c0364 = this.this$0;
-            InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.compose.animation.core.飘花落叶言子苏哲楪世兰
-                @Override // p052.InterfaceC6554
+            InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.compose.animation.core.飘花落叶言子苏哲楪世兰
+                @Override // p052.InterfaceC6557
                 public final Object invoke(Object obj2) {
                     return Transition$animateTo$1$1$1.invokeSuspend$lambda$0(c0364, fM1021, ((Long) obj2).longValue());
                 }
@@ -97,7 +97,7 @@ final class Transition$animateTo$1$1$1 extends SuspendLambda implements Interfac
             this.L$0 = interfaceC5400;
             this.F$0 = fM1021;
             this.label = 1;
-            if (AbstractC1367.m2482(getContext()).mo2295(interfaceC6554, this) == coroutineSingletons) {
+            if (AbstractC1367.m2482(getContext()).mo2295(interfaceC6557, this) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         }

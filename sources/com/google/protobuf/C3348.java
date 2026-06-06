@@ -6,12 +6,12 @@ import java.util.Iterator;
 import java.util.Map;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4696;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4718;
-import p292.C8545;
-import p292.C8562;
-import p292.C8563;
+import p292.C8548;
+import p292.C8565;
+import p292.C8566;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰楪子哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3348 implements Iterator {
 
@@ -49,7 +49,7 @@ public final class C3348 implements Iterator {
                 }
                 break;
             default:
-                if (this.f10983 < ((C8563) this.f10982).f23896.f23846.f23852) {
+                if (this.f10983 < ((C8566) this.f10982).f23898.f23848.f23854) {
                 }
                 break;
         }
@@ -79,9 +79,9 @@ public final class C3348 implements Iterator {
                     return null;
                 }
                 this.f10983++;
-                C8562 c8562 = (C8562) this.f10984;
-                ByteBuffer byteBuffer = c8562.f23889;
-                return new C8545(c8562.f23887, byteBuffer.position(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt());
+                C8565 c8565 = (C8565) this.f10984;
+                ByteBuffer byteBuffer = c8565.f23891;
+                return new C8548(c8565.f23889, byteBuffer.position(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt(), byteBuffer.getInt());
         }
     }
 
@@ -111,10 +111,10 @@ public final class C3348 implements Iterator {
         this.f10983 = c3349.f10990;
     }
 
-    public C3348(C8563 c8563) {
+    public C3348(C8566 c8566) {
         this.f10985 = 2;
-        this.f10982 = c8563;
-        this.f10984 = c8563.m14112(c8563.f23896.f23846.f23853);
+        this.f10982 = c8566;
+        this.f10984 = c8566.m14114(c8566.f23898.f23848.f23855);
         this.f10983 = 0;
     }
 }

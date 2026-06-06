@@ -9,12 +9,12 @@ import java.nio.ByteBuffer;
 import kotlin.jvm.internal.MutablePropertyReference0Impl;
 import kotlin.jvm.internal.Ref$IntRef;
 import net.bytebuddy.asm.Advice;
-import p000.AbstractC6084;
-import p052.InterfaceC6539;
-import top.suzhelan.qstory.hook.item.C5880;
+import p000.AbstractC6087;
+import p052.InterfaceC6542;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.io.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5477 {
 
@@ -39,11 +39,11 @@ public abstract class AbstractC5477 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public static final int m10614(C5478 c5478, byte b, int i, int i2) {
         if (i < 0 || i >= c5478.m10633()) {
-            C5880.m11232(String.valueOf(i));
+            C5919.m11253(String.valueOf(i));
             return 0;
         }
         if (i > i2 || i2 > c5478.m10633()) {
-            C5880.m11232(String.valueOf(i2));
+            C5919.m11253(String.valueOf(i2));
             return 0;
         }
         int i3 = c5478.f15149;
@@ -64,16 +64,16 @@ public abstract class AbstractC5477 {
         }
         C5478 c5478 = c5476.f15143;
         if (c5478 == null) {
-            C5880.m11233("Unreacheable");
+            C5919.m11250("Unreacheable");
             return null;
         }
         if (c5478.m10633() < j) {
             byte[] bArrM10628 = m10628(c5476, (int) j);
-            return AbstractC6084.m11418(0, bArrM10628, bArrM10628.length);
+            return AbstractC6087.m11418(0, bArrM10628, bArrM10628.length);
         }
         byte[] bArr = c5478.f15150;
         int i = c5478.f15149;
-        String strM11418 = AbstractC6084.m11418(i, bArr, Math.min(c5478.f15148, ((int) j) + i));
+        String strM11418 = AbstractC6087.m11418(i, bArr, Math.min(c5478.f15148, ((int) j) + i));
         c5476.skip(j);
         return strM11418;
     }
@@ -98,7 +98,7 @@ public abstract class AbstractC5477 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static final C5481 m10618(final InterfaceC5480 interfaceC5480) {
-        InterfaceC6539 c2558;
+        InterfaceC6542 c2558;
         if (interfaceC5480 instanceof C5471) {
             c2558 = new MutablePropertyReference0Impl(interfaceC5480) { // from class: kotlinx.io.SourcesJvmKt$asInputStream$isClosed$1
                 @Override // kotlin.jvm.internal.MutablePropertyReference0Impl, kotlin.jvm.internal.MutablePropertyReference0
@@ -276,7 +276,7 @@ public abstract class AbstractC5477 {
             return -1;
         }
         if (c5476Mo10600.mo10601()) {
-            C5880.m11230("Buffer is empty");
+            C5919.m11249("Buffer is empty");
             return 0;
         }
         C5478 c5478 = c5476Mo10600.f15143;
@@ -289,14 +289,14 @@ public abstract class AbstractC5477 {
             return iMin;
         }
         if (iMin < 0) {
-            C5880.m11233("Returned negative read bytes count");
+            C5919.m11250("Returned negative read bytes count");
             return 0;
         }
         if (iMin <= c5478.m10633()) {
             c5476Mo10600.skip(iMin);
             return iMin;
         }
-        C5880.m11233("Returned too many bytes");
+        C5919.m11250("Returned too many bytes");
         return 0;
     }
 

@@ -11,13 +11,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6946;
+import p071.C6916;
+import p075.C6949;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$CompilerPluginData extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(6);
+    public static InterfaceC4698 PARSER = new C6916(6);
     private static final ProtoBuf$CompilerPluginData defaultInstance;
     private int bitField0_;
     private AbstractC4709 data_;
@@ -92,10 +92,10 @@ public final class ProtoBuf$CompilerPluginData extends GeneratedMessageLite impl
         this.data_ = AbstractC4709.f13770;
     }
 
-    public static C6946 newBuilder() {
-        C6946 c6946 = new C6946();
-        c6946.f18554 = AbstractC4709.f13770;
-        return c6946;
+    public static C6949 newBuilder() {
+        C6949 c6949 = new C6949();
+        c6949.f18555 = AbstractC4709.f13770;
+        return c6949;
     }
 
     public AbstractC4709 getData() {
@@ -177,19 +177,19 @@ public final class ProtoBuf$CompilerPluginData extends GeneratedMessageLite impl
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6946 newBuilderForType() {
+    public C6949 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6946 toBuilder() {
+    public C6949 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6946 newBuilder(ProtoBuf$CompilerPluginData protoBuf$CompilerPluginData) {
-        C6946 c6946NewBuilder = newBuilder();
-        c6946NewBuilder.m12217(protoBuf$CompilerPluginData);
-        return c6946NewBuilder;
+    public static C6949 newBuilder(ProtoBuf$CompilerPluginData protoBuf$CompilerPluginData) {
+        C6949 c6949NewBuilder = newBuilder();
+        c6949NewBuilder.m12216(protoBuf$CompilerPluginData);
+        return c6949NewBuilder;
     }
 
     private ProtoBuf$CompilerPluginData(AbstractC4728 abstractC4728) {

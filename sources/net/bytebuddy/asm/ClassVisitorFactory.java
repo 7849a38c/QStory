@@ -39,7 +39,7 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class ClassVisitorFactory<T> {
@@ -49,7 +49,7 @@ public abstract class ClassVisitorFactory<T> {
     private static final String WRAP = "wrap";
     private final Class<?> type;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class AttributeTranslator implements ByteCodeAppender {
         protected static final String NAME = "attribute";
@@ -108,7 +108,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantArrayTranslator implements ByteCodeAppender {
         protected static final String NAME = "constants";
@@ -164,7 +164,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantDynamicTranslator implements ByteCodeAppender {
         protected static final String NAME = "constantDyanmic";
@@ -241,7 +241,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConstantTranslator implements ByteCodeAppender {
         protected static final String NAME = "constant";
@@ -477,7 +477,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class CreateClassVisitorFactory<S> implements PrivilegedAction<ClassVisitorFactory<S>> {
         private final ByteBuddy byteBuddy;
@@ -521,7 +521,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class FrameTranslator implements ByteCodeAppender {
         protected static final String NAME = "frames";
@@ -608,7 +608,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class HandleTranslator implements ByteCodeAppender {
         protected static final String NAME = "handle";
@@ -666,7 +666,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LabelArrayTranslator implements ByteCodeAppender {
         protected static final String NAME = "labels";
@@ -734,7 +734,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LabelTranslator implements ByteCodeAppender {
         protected static final String NAME = "label";
@@ -791,7 +791,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class NullCheckedConstruction implements ByteCodeAppender {
         private final Class<?> type;
@@ -829,7 +829,7 @@ public abstract class ClassVisitorFactory<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class TypePathTranslator implements ByteCodeAppender {
         protected static final String NAME = "typePath";

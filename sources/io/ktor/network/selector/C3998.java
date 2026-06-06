@@ -1,11 +1,11 @@
 package io.ktor.network.selector;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: io.ktor.network.selector.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C3998 {
     private volatile /* synthetic */ Object _cur = new C4004(8);
@@ -14,7 +14,7 @@ public final class C3998 {
     public static final /* synthetic */ AtomicReferenceFieldUpdater f12246 = AtomicReferenceFieldUpdater.newUpdater(C3998.class, Object.class, "_cur");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final /* synthetic */ long f12245 = AbstractC8498.f23598.objectFieldOffset(C3998.class.getDeclaredField("_cur"));
+    public static final /* synthetic */ long f12245 = AbstractC8501.f23600.objectFieldOffset(C3998.class.getDeclaredField("_cur"));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final Object m8394() {
@@ -29,7 +29,7 @@ public final class C3998 {
             C4004 c4004M8419 = c4004.m8419();
             while (true) {
                 atomicReferenceFieldUpdater.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f12245;
                 c3998 = this;
                 if (!unsafe.compareAndSwapObject(c3998, j, c4004, c4004M8419) && unsafe.getObjectVolatile(c3998, j) == c4004) {
@@ -57,7 +57,7 @@ public final class C3998 {
             C4004 c4004M8419 = c4004.m8419();
             while (true) {
                 atomicReferenceFieldUpdater.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f12245;
                 c3998 = this;
                 if (!unsafe.compareAndSwapObject(c3998, j, c4004, c4004M8419) && unsafe.getObjectVolatile(c3998, j) == c4004) {
@@ -83,7 +83,7 @@ public final class C3998 {
                 C4004 c4004M8419 = c4004.m8419();
                 while (true) {
                     atomicReferenceFieldUpdater.getClass();
-                    Unsafe unsafe = AbstractC8498.f23598;
+                    Unsafe unsafe = AbstractC8501.f23600;
                     long j = f12245;
                     c3998 = this;
                     if (!unsafe.compareAndSwapObject(c3998, j, c4004, c4004M8419) && unsafe.getObjectVolatile(c3998, j) == c4004) {

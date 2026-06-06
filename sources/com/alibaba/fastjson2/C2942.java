@@ -6,10 +6,10 @@ import com.alibaba.fastjson2.reader.InterfaceC2787;
 import com.alibaba.fastjson2.util.AbstractC2865;
 import java.lang.reflect.Type;
 import java.time.ZoneId;
-import p107.C7308;
+import p107.C7311;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏兰哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2942 {
 
@@ -24,8 +24,8 @@ public final class C2942 {
 
     public C2942() {
         VelocityTracker1D$Strategy velocityTracker1D$Strategy = VelocityTracker1D$Strategy.Lsq2;
-        this.f9317 = new C7308(false, velocityTracker1D$Strategy);
-        this.f9316 = new C7308(false, velocityTracker1D$Strategy);
+        this.f9317 = new C7311(false, velocityTracker1D$Strategy);
+        this.f9316 = new C7311(false, velocityTracker1D$Strategy);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -55,8 +55,8 @@ public final class C2942 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public void m6355(long j, long j2) {
-        ((C7308) this.f9317).m12482(Float.intBitsToFloat((int) (j2 >> 32)), j);
-        ((C7308) this.f9316).m12482(Float.intBitsToFloat((int) (j2 & 4294967295L)), j);
+        ((C7311) this.f9317).m12481(Float.intBitsToFloat((int) (j2 >> 32)), j);
+        ((C7311) this.f9316).m12481(Float.intBitsToFloat((int) (j2 & 4294967295L)), j);
     }
 
     public C2942(C2801 c2801) {

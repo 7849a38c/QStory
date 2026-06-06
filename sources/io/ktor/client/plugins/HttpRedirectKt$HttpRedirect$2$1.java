@@ -10,16 +10,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6547;
-import p063.InterfaceC6858;
-import p241.C8135;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6550;
+import p063.InterfaceC6861;
+import p241.C8139;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "io.ktor.client.plugins.HttpRedirectKt$HttpRedirect$2$1", f = "HttpRedirect.kt", l = {97, 102}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.client.plugins.HttpRedirectKt$HttpRedirect$2$1", f = "HttpRedirect.kt", l = {97, 102}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/client/plugins/api/飘花落叶言子楪世兰苏哲;", "L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏兰哲;", "request", "Lio/ktor/client/call/飘花落叶言子楪世苏哲兰;", "<anonymous>", "(Lio/ktor/client/plugins/api/飘花落叶言子楪世兰苏哲;L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏兰哲;)Lio/ktor/client/call/飘花落叶言子楪世苏哲兰;"}, k = 3, mv = {2, 0, 0})
-final class HttpRedirectKt$HttpRedirect$2$1 extends SuspendLambda implements InterfaceC6547 {
+final class HttpRedirectKt$HttpRedirect$2$1 extends SuspendLambda implements InterfaceC6550 {
     final /* synthetic */ boolean $allowHttpsDowngrade;
     final /* synthetic */ boolean $checkHttpMethod;
     final /* synthetic */ AbstractC3886 $this_createClientPlugin;
@@ -34,11 +34,11 @@ final class HttpRedirectKt$HttpRedirect$2$1 extends SuspendLambda implements Int
         this.$allowHttpsDowngrade = z2;
     }
 
-    @Override // p052.InterfaceC6547
-    public final Object invoke(AbstractC3882 abstractC3882, C8135 c8135, InterfaceC4356<? super C3867> interfaceC4356) {
+    @Override // p052.InterfaceC6550
+    public final Object invoke(AbstractC3882 abstractC3882, C8139 c8139, InterfaceC4356<? super C3867> interfaceC4356) {
         HttpRedirectKt$HttpRedirect$2$1 httpRedirectKt$HttpRedirect$2$1 = new HttpRedirectKt$HttpRedirect$2$1(this.$checkHttpMethod, this.$allowHttpsDowngrade, null, interfaceC4356);
         httpRedirectKt$HttpRedirect$2$1.L$0 = abstractC3882;
-        httpRedirectKt$HttpRedirect$2$1.L$1 = c8135;
+        httpRedirectKt$HttpRedirect$2$1.L$1 = c8139;
         return httpRedirectKt$HttpRedirect$2$1.invokeSuspend(C5175.f14739);
     }
 
@@ -52,9 +52,9 @@ final class HttpRedirectKt$HttpRedirect$2$1 extends SuspendLambda implements Int
                 C2941.m6336();
                 return null;
             }
-            C8135 c8135 = (C8135) this.L$1;
+            C8139 c8139 = (C8139) this.L$1;
             this.L$0 = null;
-            this.L$1 = c8135;
+            this.L$1 = c8139;
             this.label = 1;
             throw null;
         }
@@ -63,7 +63,7 @@ final class HttpRedirectKt$HttpRedirect$2$1 extends SuspendLambda implements Int
                 AbstractC5184.m10206(obj);
                 return obj;
             }
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         if (this.L$0 != null) {

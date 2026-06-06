@@ -6,7 +6,7 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlinx.coroutines.sync.C5379;
 
 /* JADX INFO: renamed from: io.ktor.server.sse.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4174 implements InterfaceC4171 {
 
@@ -43,7 +43,7 @@ public final class C4174 implements InterfaceC4171 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object m8549(io.ktor.utils.io.InterfaceC4246 r6, p245.C8148 r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
+    public final java.lang.Object m8549(io.ktor.utils.io.InterfaceC4246 r6, p245.C8152 r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
         /*
             r5 = this;
             boolean r0 = r8 instanceof io.ktor.server.sse.DefaultServerSSESession$writeSSE$1
@@ -74,7 +74,7 @@ public final class C4174 implements InterfaceC4171 {
             goto L65
         L2b:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r2
         L31:
             java.lang.Object r6 = r0.L$0
@@ -151,7 +151,7 @@ public final class C4174 implements InterfaceC4171 {
             goto L77
         L31:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r5
         L37:
             java.lang.Object r7 = r0.L$1

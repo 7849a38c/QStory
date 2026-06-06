@@ -14,13 +14,13 @@ import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final /* synthetic */ class FocusableNode$focusTargetNode$1 extends FunctionReferenceImpl implements InterfaceC6550 {
+final /* synthetic */ class FocusableNode$focusTargetNode$1 extends FunctionReferenceImpl implements InterfaceC6553 {
     public FocusableNode$focusTargetNode$1(Object obj) {
         super(2, obj, C1024.class, "onFocusStateChange", "onFocusStateChange(Landroidx/compose/ui/focus/FocusState;Landroidx/compose/ui/focus/FocusState;)V", 0);
     }
@@ -30,9 +30,9 @@ final /* synthetic */ class FocusableNode$focusTargetNode$1 extends FunctionRefe
         C0701 c0701;
         C1024 c1024 = (C1024) this.receiver;
         if (c1024.f6278 && (zIsFocused = interfaceC14562.isFocused()) != interfaceC1456.isFocused()) {
-            InterfaceC6554 interfaceC6554 = c1024.f2999;
-            if (interfaceC6554 != null) {
-                interfaceC6554.invoke(Boolean.valueOf(zIsFocused));
+            InterfaceC6557 interfaceC6557 = c1024.f2999;
+            if (interfaceC6557 != null) {
+                interfaceC6557.invoke(Boolean.valueOf(zIsFocused));
             }
             C1086 c1086 = AbstractC1023.f2993;
             if (zIsFocused) {
@@ -84,7 +84,7 @@ final /* synthetic */ class FocusableNode$focusTargetNode$1 extends FunctionRefe
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1456) obj, (InterfaceC1456) obj2);
         return C5175.f14739;

@@ -13,16 +13,16 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.jvm.internal.Ref$LongRef;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.text.selection.SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1", f = "SelectionGestures.kt", l = {195}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.text.selection.SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1", f = "SelectionGestures.kt", l = {195}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Landroidx/compose/foundation/text/selection/DownResolution;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)Landroidx/compose/foundation/text/selection/DownResolution;"}, k = 3, mv = {2, 1, 0})
-final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 extends RestrictedSuspendLambda implements InterfaceC6550 {
+final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
     final /* synthetic */ Ref$LongRef $overSlop;
     final /* synthetic */ long $pointerId;
     private /* synthetic */ Object L$0;
@@ -36,9 +36,9 @@ final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 e
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final C5175 invokeSuspend$lambda$0(Ref$LongRef ref$LongRef, C1643 c1643, C7325 c7325) {
+    public static final C5175 invokeSuspend$lambda$0(Ref$LongRef ref$LongRef, C1643 c1643, C7328 c7328) {
         c1643.m3014();
-        ref$LongRef.element = c7325.f19545;
+        ref$LongRef.element = c7328.f19546;
         return C5175.f14739;
     }
 
@@ -49,7 +49,7 @@ final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 e
         return selectionGesturesKt$touchSelectionSubsequentPress$downResolution$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super DownResolution> interfaceC4356) {
         return ((SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -65,10 +65,10 @@ final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 e
             InterfaceC1633 interfaceC16332 = (InterfaceC1633) this.L$0;
             long j = this.$pointerId;
             final Ref$LongRef ref$LongRef = this.$overSlop;
-            ?? r5 = new InterfaceC6550() { // from class: androidx.compose.foundation.text.selection.飘花落叶言子世楪苏兰哲
-                @Override // p052.InterfaceC6550
+            ?? r5 = new InterfaceC6553() { // from class: androidx.compose.foundation.text.selection.飘花落叶言子世楪苏兰哲
+                @Override // p052.InterfaceC6553
                 public final Object invoke(Object obj2, Object obj3) {
-                    return SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1.invokeSuspend$lambda$0(ref$LongRef, (C1643) obj2, (C7325) obj3);
+                    return SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1.invokeSuspend$lambda$0(ref$LongRef, (C1643) obj2, (C7328) obj3);
                 }
             };
             this.L$0 = interfaceC16332;
@@ -81,7 +81,7 @@ final class SelectionGesturesKt$touchSelectionSubsequentPress$downResolution$1 e
             obj = objM1226;
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             interfaceC1633 = (InterfaceC1633) this.L$0;

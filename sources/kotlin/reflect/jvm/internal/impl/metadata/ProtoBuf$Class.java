@@ -17,13 +17,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6947;
+import p071.C6916;
+import p075.C6950;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Class extends GeneratedMessageLite.ExtendableMessage<ProtoBuf$Class> {
-    public static InterfaceC4698 PARSER = new C6913(5);
+    public static InterfaceC4698 PARSER = new C6916(5);
     private static final ProtoBuf$Class defaultInstance;
     private List<ProtoBuf$Annotation> annotation_;
     private int bitField0_;
@@ -57,7 +57,7 @@ public final class ProtoBuf$Class extends GeneratedMessageLite.ExtendableMessage
     private ProtoBuf$VersionRequirementTable versionRequirementTable_;
     private List<Integer> versionRequirement_;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Kind implements InterfaceC4721 {
         CLASS(0, 0),
         INTERFACE(1, 1),
@@ -153,10 +153,10 @@ public final class ProtoBuf$Class extends GeneratedMessageLite.ExtendableMessage
         this.compilerPluginData_ = list;
     }
 
-    public static C6947 newBuilder(ProtoBuf$Class protoBuf$Class) {
-        C6947 c6947NewBuilder = newBuilder();
-        c6947NewBuilder.m12220(protoBuf$Class);
-        return c6947NewBuilder;
+    public static C6950 newBuilder(ProtoBuf$Class protoBuf$Class) {
+        C6950 c6950NewBuilder = newBuilder();
+        c6950NewBuilder.m12219(protoBuf$Class);
+        return c6950NewBuilder;
     }
 
     public static ProtoBuf$Class parseFrom(InputStream inputStream, C4725 c4725) throws InvalidProtocolBufferException {
@@ -672,17 +672,17 @@ public final class ProtoBuf$Class extends GeneratedMessageLite.ExtendableMessage
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6947 newBuilderForType() {
+    public C6950 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6947 toBuilder() {
+    public C6950 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6947 newBuilder() {
-        return C6947.m12219();
+    public static C6950 newBuilder() {
+        return C6950.m12218();
     }
 
     private ProtoBuf$Class(AbstractC4720 abstractC4720) {

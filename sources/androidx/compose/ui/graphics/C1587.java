@@ -3,10 +3,10 @@ package androidx.compose.ui.graphics;
 import java.util.Arrays;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5144;
-import p112.C7326;
+import p112.C7329;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1587 {
 
@@ -143,7 +143,7 @@ public final class C1587 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final void m2895(float[] fArr, C7326 c7326) {
+    public static final void m2895(float[] fArr, C7329 c7329) {
         if (fArr.length < 16) {
             return;
         }
@@ -156,10 +156,10 @@ public final class C1587 {
         float f7 = fArr[12];
         float f8 = fArr[13];
         float f9 = fArr[15];
-        float f10 = c7326.f19549;
-        float f11 = c7326.f19548;
-        float f12 = c7326.f19547;
-        float f13 = c7326.f19546;
+        float f10 = c7329.f19550;
+        float f11 = c7329.f19549;
+        float f12 = c7329.f19548;
+        float f13 = c7329.f19547;
         float f14 = f3 * f10;
         float f15 = f6 * f11;
         float f16 = 1.0f / ((f14 + f15) + f9);
@@ -194,10 +194,10 @@ public final class C1587 {
         float f36 = (Float.floatToRawIntBits(f35) & Integer.MAX_VALUE) < 2139095040 ? f35 : 0.0f;
         float f37 = (f31 + f25 + f7) * f36;
         float f38 = (f33 + f27 + f8) * f36;
-        c7326.f19549 = Math.min(f19, Math.min(f26, Math.min(f32, f37)));
-        c7326.f19548 = Math.min(f22, Math.min(f28, Math.min(f34, f38)));
-        c7326.f19547 = Math.max(f19, Math.max(f26, Math.max(f32, f37)));
-        c7326.f19546 = Math.max(f22, Math.max(f28, Math.max(f34, f38)));
+        c7329.f19550 = Math.min(f19, Math.min(f26, Math.min(f32, f37)));
+        c7329.f19549 = Math.min(f22, Math.min(f28, Math.min(f34, f38)));
+        c7329.f19548 = Math.max(f19, Math.max(f26, Math.max(f32, f37)));
+        c7329.f19547 = Math.max(f22, Math.max(f28, Math.max(f34, f38)));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */

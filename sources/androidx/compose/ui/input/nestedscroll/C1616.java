@@ -11,13 +11,13 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6554;
-import p112.C7325;
-import p210.AbstractC7931;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p112.C7328;
+import p210.AbstractC7935;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.nestedscroll.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1616 extends AbstractC2128 implements InterfaceC1764, InterfaceC1620 {
 
@@ -44,7 +44,7 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
     public final long mo2976(int i, long j) {
         C1616 c1616M2978 = this.f6278 ? m2978() : null;
         long jMo2976 = c1616M2978 != null ? c1616M2978.mo2976(i, j) : 0L;
-        return C7325.m12499(jMo2976, this.f4728.mo2976(i, C7325.m12500(j, jMo2976)));
+        return C7328.m12498(jMo2976, this.f4728.mo2976(i, C7328.m12499(j, jMo2976)));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
@@ -58,7 +58,7 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
         if (interfaceC5400 != null) {
             return interfaceC5400;
         }
-        C5880.m11233("in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first.");
+        C5919.m11250("in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first.");
         return null;
     }
 
@@ -70,7 +70,7 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
             return null;
         }
         if (!this.f6291.f6278) {
-            AbstractC7931.m13382("visitAncestors called on an unattached node");
+            AbstractC7935.m13395("visitAncestors called on an unattached node");
         }
         AbstractC2128 abstractC2128 = this.f6291.f6283;
         C1748 c1748M3336 = AbstractC1785.m3336(this);
@@ -130,21 +130,21 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
     public final long mo1244(long j, long j2, int i) {
         long jMo1244 = this.f4728.mo1244(j, j2, i);
         C1616 c1616M2978 = this.f6278 ? m2978() : null;
-        return C7325.m12499(jMo1244, c1616M2978 != null ? c1616M2978.mo1244(C7325.m12499(j, jMo1244), C7325.m12500(j2, jMo1244), i) : 0L);
+        return C7328.m12498(jMo1244, c1616M2978 != null ? c1616M2978.mo1244(C7328.m12498(j, jMo1244), C7328.m12499(j2, jMo1244), i) : 0L);
     }
 
     @Override // androidx.compose.ui.AbstractC2128
     /* JADX INFO: renamed from: 飘花落叶言子哲苏世楪兰 */
     public final void mo1125() {
         final Ref$ObjectRef ref$ObjectRef = new Ref$ObjectRef();
-        AbstractC1785.m3325(this, new InterfaceC6554() { // from class: androidx.compose.ui.input.nestedscroll.NestedScrollNodeKt$findNearestAttachedAncestor$1
+        AbstractC1785.m3325(this, new InterfaceC6557() { // from class: androidx.compose.ui.input.nestedscroll.NestedScrollNodeKt$findNearestAttachedAncestor$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
             }
 
             /* JADX WARN: Multi-variable type inference failed */
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final Boolean invoke(InterfaceC1764 interfaceC1764) {
                 boolean z;
                 if (((AbstractC2128) interfaceC1764).f6291.f6278) {
@@ -226,7 +226,7 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
             goto L6a
         L2d:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L33:
             long r7 = r0.J$0
@@ -245,14 +245,14 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
             if (r9 != r1) goto L51
             goto L68
         L51:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r9 = (p205.C7897) r9
-            long r2 = r9.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r9 = (p205.C7901) r9
+            long r2 = r9.f21874
             goto L58
         L56:
             r2 = 0
         L58:
             androidx.compose.ui.input.nestedscroll.飘花落叶言子楪世苏哲兰 r6 = r6.f4728
-            long r7 = p205.C7897.m13308(r7, r2)
+            long r7 = p205.C7901.m13321(r7, r2)
             r0.J$0 = r2
             r0.label = r4
             java.lang.Object r9 = r6.mo2979(r7, r0)
@@ -262,9 +262,9 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
         L69:
             r6 = r2
         L6a:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r9 = (p205.C7897) r9
-            long r8 = r9.f21872
-            long r6 = p205.C7897.m13307(r6, r8)
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r9 = (p205.C7901) r9
+            long r8 = r9.f21874
+            long r6 = p205.C7901.m13320(r6, r8)
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r8 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世
             r8.<init>(r6)
             return r8
@@ -315,7 +315,7 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
             goto L83
         L31:
             java.lang.String r12 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r12)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r12)
             return r8
         L37:
             long r13 = r7.J$1
@@ -339,8 +339,8 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
         L56:
             r2 = r15
         L57:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7897) r0
-            long r4 = r0.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7901) r0
+            long r4 = r0.f21874
             boolean r0 = r12.f6278
             if (r0 == 0) goto L67
             if (r0 == 0) goto L65
@@ -353,8 +353,8 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
             goto L65
         L6a:
             if (r12 == 0) goto L89
-            long r13 = p205.C7897.m13307(r13, r4)
-            long r2 = p205.C7897.m13308(r2, r4)
+            long r13 = p205.C7901.m13320(r13, r4)
+            long r2 = p205.C7901.m13321(r2, r4)
             r7.J$0 = r4
             r7.label = r9
             r15 = r2
@@ -366,14 +366,14 @@ public final class C1616 extends AbstractC2128 implements InterfaceC1764, Interf
         L82:
             r12 = r4
         L83:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7897) r0
-            long r0 = r0.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7901) r0
+            long r0 = r0.f21874
             r4 = r12
             goto L8b
         L89:
             r0 = 0
         L8b:
-            long r12 = p205.C7897.m13307(r4, r0)
+            long r12 = p205.C7901.m13320(r4, r0)
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r14 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世
             r14.<init>(r12)
             return r14

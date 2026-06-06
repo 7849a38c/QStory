@@ -5,10 +5,10 @@ import android.util.Log;
 import android.view.WindowInsets;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Field;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2231 extends AbstractC2223 {
 
@@ -25,7 +25,7 @@ public final class C2231 extends AbstractC2223 {
     public static boolean f6525 = false;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C7660 f6526;
+    public C7664 f6526;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public WindowInsets f6527;
@@ -76,8 +76,8 @@ public final class C2231 extends AbstractC2223 {
 
     @Override // androidx.core.view.AbstractC2223
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public void mo4044(C7660 c7660) {
-        this.f6526 = c7660;
+    public void mo4044(C7664 c7664) {
+        this.f6526 = c7664;
     }
 
     @Override // androidx.core.view.AbstractC2223
@@ -85,9 +85,9 @@ public final class C2231 extends AbstractC2223 {
     public C2225 mo4046() {
         m4047();
         C2225 c2225M4053 = C2225.m4053(null, this.f6527);
-        C7660[] c7660Arr = this.f6517;
+        C7664[] c7664Arr = this.f6517;
         C2238 c2238 = c2225M4053.f6520;
-        c2238.mo4033(c7660Arr);
+        c2238.mo4033(c7664Arr);
         c2238.mo4006(this.f6526);
         c2238.mo4036(null);
         c2238.mo4025(this.f6516);
@@ -97,10 +97,10 @@ public final class C2231 extends AbstractC2223 {
 
     @Override // androidx.core.view.AbstractC2223
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public void mo4048(C7660 c7660) {
+    public void mo4048(C7664 c7664) {
         WindowInsets windowInsets = this.f6527;
         if (windowInsets != null) {
-            this.f6527 = windowInsets.replaceSystemWindowInsets(c7660.f20813, c7660.f20812, c7660.f20811, c7660.f20810);
+            this.f6527 = windowInsets.replaceSystemWindowInsets(c7664.f20815, c7664.f20814, c7664.f20813, c7664.f20812);
         }
     }
 

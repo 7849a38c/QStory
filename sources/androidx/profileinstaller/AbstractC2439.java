@@ -24,11 +24,11 @@ import java.util.zip.DataFormatException;
 import java.util.zip.Deflater;
 import java.util.zip.DeflaterOutputStream;
 import java.util.zip.Inflater;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.profileinstaller.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2439 {
 
@@ -69,7 +69,7 @@ public abstract class AbstractC2439 {
         while (i2 < i) {
             int i3 = inputStream.read(bArr, i2, i - i2);
             if (i3 < 0) {
-                C5880.m11233(AbstractC6133.m11556(i, "Not enough bytes to read: "));
+                C5919.m11250(AbstractC6136.m11556(i, "Not enough bytes to read: "));
                 return null;
             }
             i2 += i3;
@@ -341,7 +341,7 @@ public abstract class AbstractC2439 {
             int i10 = i2;
             int i11 = i4;
             if (byteArrayInputStream.available() != i7) {
-                C5880.m11233("Read too much data during profile line parse");
+                C5919.m11250("Read too much data during profile line parse");
                 return null;
             }
             c2443.f7117 = m4545(byteArrayInputStream, c2443.f7112);
@@ -718,7 +718,7 @@ public abstract class AbstractC2439 {
             return new C2443[0];
         }
         if (i != c2443Arr.length) {
-            C5880.m11233("Mismatched number of dex files found in metadata");
+            C5919.m11250("Mismatched number of dex files found in metadata");
             return null;
         }
         for (int i2 = 0; i2 < i; i2++) {
@@ -743,7 +743,7 @@ public abstract class AbstractC2439 {
                 c2443 = null;
             }
             if (c2443 == null) {
-                C5880.m11233("Missing profile key: ".concat(str));
+                C5919.m11250("Missing profile key: ".concat(str));
                 return null;
             }
             c2443.f7113 = jM4539;
@@ -759,13 +759,13 @@ public abstract class AbstractC2439 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public static C2443[] m4547(FileInputStream fileInputStream, byte[] bArr, String str) throws IOException {
         if (!Arrays.equals(bArr, f7102)) {
-            C5880.m11233("Unsupported version");
+            C5919.m11250("Unsupported version");
             return null;
         }
         int iM4539 = (int) m4539(fileInputStream, 1);
         byte[] bArrM4544 = m4544(fileInputStream, (int) m4539(fileInputStream, 4), (int) m4539(fileInputStream, 4));
         if (fileInputStream.read() > 0) {
-            C5880.m11233("Content found after the end of file");
+            C5919.m11250("Content found after the end of file");
             return null;
         }
         ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(bArrM4544);
@@ -788,13 +788,13 @@ public abstract class AbstractC2439 {
         byte[] bArr3 = f7109;
         if (!Arrays.equals(bArr, bArr3)) {
             if (!Arrays.equals(bArr, f7110)) {
-                C5880.m11233("Unsupported meta version");
+                C5919.m11250("Unsupported meta version");
                 return null;
             }
             int iM4539 = (int) m4539(fileInputStream, 2);
             byte[] bArrM4544 = m4544(fileInputStream, (int) m4539(fileInputStream, 4), (int) m4539(fileInputStream, 4));
             if (fileInputStream.read() > 0) {
-                C5880.m11233("Content found after the end of file");
+                C5919.m11250("Content found after the end of file");
                 return null;
             }
             ByteArrayInputStream byteArrayInputStream = new ByteArrayInputStream(bArrM4544);
@@ -812,17 +812,17 @@ public abstract class AbstractC2439 {
             }
         }
         if (Arrays.equals(f7103, bArr2)) {
-            C5880.m11233("Requires new Baseline Profile Metadata. Please rebuild the APK with Android Gradle Plugin 7.2 Canary 7 or higher");
+            C5919.m11250("Requires new Baseline Profile Metadata. Please rebuild the APK with Android Gradle Plugin 7.2 Canary 7 or higher");
             return null;
         }
         if (!Arrays.equals(bArr, bArr3)) {
-            C5880.m11233("Unsupported meta version");
+            C5919.m11250("Unsupported meta version");
             return null;
         }
         int iM45392 = (int) m4539(fileInputStream, 1);
         byte[] bArrM45442 = m4544(fileInputStream, (int) m4539(fileInputStream, 4), (int) m4539(fileInputStream, 4));
         if (fileInputStream.read() > 0) {
-            C5880.m11233("Content found after the end of file");
+            C5919.m11250("Content found after the end of file");
             return null;
         }
         ByteArrayInputStream byteArrayInputStream2 = new ByteArrayInputStream(bArrM45442);
@@ -846,7 +846,7 @@ public abstract class AbstractC2439 {
             return new C2443[0];
         }
         if (i != c2443Arr.length) {
-            C5880.m11233("Mismatched number of dex files found in metadata");
+            C5919.m11250("Mismatched number of dex files found in metadata");
             return null;
         }
         String[] strArr = new String[i];
@@ -859,7 +859,7 @@ public abstract class AbstractC2439 {
         for (int i3 = 0; i3 < i; i3++) {
             C2443 c2443 = c2443Arr[i3];
             if (!c2443.f7115.equals(strArr[i3])) {
-                C5880.m11233("Order of dexfiles in metadata did not match baseline");
+                C5919.m11250("Order of dexfiles in metadata did not match baseline");
                 return null;
             }
             int i4 = iArr[i3];

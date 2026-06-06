@@ -4,9 +4,6 @@ import androidx.activity.AbstractC0053;
 import java.io.Serializable;
 import kotlin.InterfaceC5167;
 import kotlin.InterfaceC5168;
-import p052.InterfaceC6534;
-import p052.InterfaceC6535;
-import p052.InterfaceC6536;
 import p052.InterfaceC6537;
 import p052.InterfaceC6538;
 import p052.InterfaceC6539;
@@ -27,12 +24,15 @@ import p052.InterfaceC6553;
 import p052.InterfaceC6554;
 import p052.InterfaceC6555;
 import p052.InterfaceC6556;
+import p052.InterfaceC6557;
+import p052.InterfaceC6558;
+import p052.InterfaceC6559;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @InterfaceC5168
 @Deprecated
-public abstract class FunctionImpl implements InterfaceC5167, Serializable, InterfaceC6539, InterfaceC6554, InterfaceC6550, InterfaceC6547, InterfaceC6548, InterfaceC6541, InterfaceC6540, InterfaceC6543, InterfaceC6544, InterfaceC6542, InterfaceC6538, InterfaceC6537, InterfaceC6536, InterfaceC6535, InterfaceC6534, InterfaceC6552, InterfaceC6551, InterfaceC6555, InterfaceC6556, InterfaceC6553, InterfaceC6546, InterfaceC6545, InterfaceC6549 {
+public abstract class FunctionImpl implements InterfaceC5167, Serializable, InterfaceC6542, InterfaceC6557, InterfaceC6553, InterfaceC6550, InterfaceC6551, InterfaceC6544, InterfaceC6543, InterfaceC6546, InterfaceC6547, InterfaceC6545, InterfaceC6541, InterfaceC6540, InterfaceC6539, InterfaceC6538, InterfaceC6537, InterfaceC6555, InterfaceC6554, InterfaceC6558, InterfaceC6559, InterfaceC6556, InterfaceC6549, InterfaceC6548, InterfaceC6552 {
     private void checkArity(int i) {
         if (getArity() != i) {
             throwWrongArity(i);
@@ -47,7 +47,7 @@ public abstract class FunctionImpl implements InterfaceC5167, Serializable, Inte
 
     public abstract int getArity();
 
-    @Override // p052.InterfaceC6544
+    @Override // p052.InterfaceC6547
     public Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7, Object obj8) {
         checkArity(8);
         return invokeVararg(obj, obj2, obj3, obj4, obj5, obj6, obj7, obj8);
@@ -57,49 +57,49 @@ public abstract class FunctionImpl implements InterfaceC5167, Serializable, Inte
         throw new UnsupportedOperationException();
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public Object invoke(Object obj) {
         checkArity(1);
         return invokeVararg(obj);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public Object invoke(Object obj, Object obj2) {
         checkArity(2);
         return invokeVararg(obj, obj2);
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public Object invoke(Object obj, Object obj2, Object obj3) {
         checkArity(3);
         return invokeVararg(obj, obj2, obj3);
     }
 
-    @Override // p052.InterfaceC6548
+    @Override // p052.InterfaceC6551
     public Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {
         checkArity(4);
         return invokeVararg(obj, obj2, obj3, obj4);
     }
 
-    @Override // p052.InterfaceC6541
+    @Override // p052.InterfaceC6544
     public Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5) {
         checkArity(5);
         return invokeVararg(obj, obj2, obj3, obj4, obj5);
     }
 
-    @Override // p052.InterfaceC6540
+    @Override // p052.InterfaceC6543
     public Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6) {
         checkArity(6);
         return invokeVararg(obj, obj2, obj3, obj4, obj5, obj6);
     }
 
-    @Override // p052.InterfaceC6543
+    @Override // p052.InterfaceC6546
     public Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7) {
         checkArity(7);
         return invokeVararg(obj, obj2, obj3, obj4, obj5, obj6, obj7);
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public Object invoke() {
         checkArity(0);
         return invokeVararg(new Object[0]);

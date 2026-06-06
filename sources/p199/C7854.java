@@ -2,119 +2,135 @@ package p199;
 
 import android.content.Context;
 import android.content.res.TypedArray;
-import android.util.AttributeSet;
-import android.util.SparseIntArray;
+import android.content.res.XmlResourceParser;
+import android.util.TypedValue;
+import android.util.Xml;
+import androidx.constraintlayout.widget.ConstraintAttribute$AttributeType;
+import java.util.HashMap;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7854 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static final SparseIntArray f21502;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public float f21503;
+    public boolean f21492;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public float f21504;
+    public String f21493;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public float f21505;
+    public float f21494;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public float f21506;
+    public int f21495;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public float f21507;
+    public ConstraintAttribute$AttributeType f21496;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public float f21508;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public float f21509;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public int f21510;
+    public boolean f21497 = false;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public float f21511;
+    public int f21498;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public float f21512;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public boolean f21513;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public float f21514;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public float f21515;
-
-    static {
-        SparseIntArray sparseIntArray = new SparseIntArray();
-        f21502 = sparseIntArray;
-        sparseIntArray.append(6, 1);
-        sparseIntArray.append(7, 2);
-        sparseIntArray.append(8, 3);
-        sparseIntArray.append(4, 4);
-        sparseIntArray.append(5, 5);
-        sparseIntArray.append(0, 6);
-        sparseIntArray.append(1, 7);
-        sparseIntArray.append(2, 8);
-        sparseIntArray.append(3, 9);
-        sparseIntArray.append(9, 10);
-        sparseIntArray.append(10, 11);
-        sparseIntArray.append(11, 12);
+    public C7854(C7854 c7854, Object obj) {
+        c7854.getClass();
+        this.f21496 = c7854.f21496;
+        m13184(obj);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13172(Context context, AttributeSet attributeSet) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7857.f21528);
+    public static void m13183(Context context, XmlResourceParser xmlResourceParser, HashMap map) {
+        ConstraintAttribute$AttributeType constraintAttribute$AttributeType;
+        Object objValueOf;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlResourceParser), AbstractC7861.f21524);
         int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
+        String string = null;
+        Object objValueOf2 = null;
+        ConstraintAttribute$AttributeType constraintAttribute$AttributeType2 = null;
+        boolean z = false;
         for (int i = 0; i < indexCount; i++) {
             int index = typedArrayObtainStyledAttributes.getIndex(i);
-            switch (f21502.get(index)) {
-                case 1:
-                    this.f21508 = typedArrayObtainStyledAttributes.getFloat(index, this.f21508);
-                    break;
-                case 2:
-                    this.f21507 = typedArrayObtainStyledAttributes.getFloat(index, this.f21507);
-                    break;
-                case 3:
-                    this.f21506 = typedArrayObtainStyledAttributes.getFloat(index, this.f21506);
-                    break;
-                case 4:
-                    this.f21505 = typedArrayObtainStyledAttributes.getFloat(index, this.f21505);
-                    break;
-                case 5:
-                    this.f21504 = typedArrayObtainStyledAttributes.getFloat(index, this.f21504);
-                    break;
-                case 6:
-                    this.f21503 = typedArrayObtainStyledAttributes.getDimension(index, this.f21503);
-                    break;
-                case 7:
-                    this.f21511 = typedArrayObtainStyledAttributes.getDimension(index, this.f21511);
-                    break;
-                case 8:
-                    this.f21514 = typedArrayObtainStyledAttributes.getDimension(index, this.f21514);
-                    break;
-                case 9:
-                    this.f21515 = typedArrayObtainStyledAttributes.getDimension(index, this.f21515);
-                    break;
-                case 10:
-                    this.f21512 = typedArrayObtainStyledAttributes.getDimension(index, this.f21512);
-                    break;
-                case 11:
-                    this.f21513 = true;
-                    this.f21509 = typedArrayObtainStyledAttributes.getDimension(index, this.f21509);
-                    break;
-                case 12:
-                    this.f21510 = C7858.m13174(typedArrayObtainStyledAttributes, index, this.f21510);
-                    break;
+            if (index == 0) {
+                string = typedArrayObtainStyledAttributes.getString(index);
+                if (string != null && string.length() > 0) {
+                    string = Character.toUpperCase(string.charAt(0)) + string.substring(1);
+                }
+            } else if (index == 10) {
+                string = typedArrayObtainStyledAttributes.getString(index);
+                z = true;
+            } else if (index == 1) {
+                objValueOf2 = Boolean.valueOf(typedArrayObtainStyledAttributes.getBoolean(index, false));
+                constraintAttribute$AttributeType2 = ConstraintAttribute$AttributeType.BOOLEAN_TYPE;
+            } else {
+                if (index == 3) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.COLOR_TYPE;
+                    objValueOf = Integer.valueOf(typedArrayObtainStyledAttributes.getColor(index, 0));
+                } else if (index == 2) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.COLOR_DRAWABLE_TYPE;
+                    objValueOf = Integer.valueOf(typedArrayObtainStyledAttributes.getColor(index, 0));
+                } else if (index == 7) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.DIMENSION_TYPE;
+                    objValueOf = Float.valueOf(TypedValue.applyDimension(1, typedArrayObtainStyledAttributes.getDimension(index, 0.0f), context.getResources().getDisplayMetrics()));
+                } else if (index == 4) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.DIMENSION_TYPE;
+                    objValueOf = Float.valueOf(typedArrayObtainStyledAttributes.getDimension(index, 0.0f));
+                } else if (index == 5) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.FLOAT_TYPE;
+                    objValueOf = Float.valueOf(typedArrayObtainStyledAttributes.getFloat(index, Float.NaN));
+                } else if (index == 6) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.INT_TYPE;
+                    objValueOf = Integer.valueOf(typedArrayObtainStyledAttributes.getInteger(index, -1));
+                } else if (index == 9) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.STRING_TYPE;
+                    objValueOf = typedArrayObtainStyledAttributes.getString(index);
+                } else if (index == 8) {
+                    constraintAttribute$AttributeType = ConstraintAttribute$AttributeType.REFERENCE_TYPE;
+                    int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, -1);
+                    if (resourceId == -1) {
+                        resourceId = typedArrayObtainStyledAttributes.getInt(index, -1);
+                    }
+                    objValueOf = Integer.valueOf(resourceId);
+                }
+                Object obj = objValueOf;
+                constraintAttribute$AttributeType2 = constraintAttribute$AttributeType;
+                objValueOf2 = obj;
             }
         }
+        if (string != null && objValueOf2 != null) {
+            C7854 c7854 = new C7854();
+            c7854.f21496 = constraintAttribute$AttributeType2;
+            c7854.f21497 = z;
+            c7854.m13184(objValueOf2);
+            map.put(string, c7854);
+        }
         typedArrayObtainStyledAttributes.recycle();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m13184(Object obj) {
+        switch (this.f21496) {
+            case INT_TYPE:
+            case REFERENCE_TYPE:
+                this.f21495 = ((Integer) obj).intValue();
+                break;
+            case FLOAT_TYPE:
+                this.f21494 = ((Float) obj).floatValue();
+                break;
+            case COLOR_TYPE:
+            case COLOR_DRAWABLE_TYPE:
+                this.f21498 = ((Integer) obj).intValue();
+                break;
+            case STRING_TYPE:
+                this.f21493 = (String) obj;
+                break;
+            case BOOLEAN_TYPE:
+                this.f21492 = ((Boolean) obj).booleanValue();
+                break;
+            case DIMENSION_TYPE:
+                this.f21494 = ((Float) obj).floatValue();
+                break;
+        }
     }
 }

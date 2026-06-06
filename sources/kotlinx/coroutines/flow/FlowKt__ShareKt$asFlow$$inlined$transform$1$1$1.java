@@ -3,10 +3,10 @@ package kotlinx.coroutines.flow;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "kotlinx.coroutines.flow.FlowKt__ShareKt$asFlow$$inlined$transform$1$1", f = "Share.kt", l = {39}, m = "emit", v = 1)
+@InterfaceC6861(c = "kotlinx.coroutines.flow.FlowKt__ShareKt$asFlow$$inlined$transform$1$1", f = "Share.kt", l = {39}, m = "emit", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 public final class FlowKt__ShareKt$asFlow$$inlined$transform$1$1$1 extends ContinuationImpl {
     int I$0;

@@ -8,23 +8,23 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.List;
 import java.util.Map;
-import p250.InterfaceC8156;
-import p250.InterfaceC8157;
-import p250.InterfaceC8158;
+import p250.InterfaceC8160;
+import p250.InterfaceC8161;
 import p250.InterfaceC8162;
+import p250.InterfaceC8166;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8157, InterfaceC3860 {
+public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8161, InterfaceC3860 {
     private final SimpleConfig config;
 
-    public AbstractC3845(InterfaceC8156 interfaceC8156) {
-        super(interfaceC8156);
+    public AbstractC3845(InterfaceC8160 interfaceC8160) {
+        super(interfaceC8160);
         this.config = new SimpleConfig(this);
     }
 
-    public static InterfaceC8156 mergeOrigins(Collection<? extends AbstractC3842> collection) {
+    public static InterfaceC8160 mergeOrigins(Collection<? extends AbstractC3842> collection) {
         C3837 c3837Origin = null;
         if (collection.isEmpty()) {
             C2941.m6350("can't merge origins on empty list");
@@ -32,12 +32,12 @@ public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8
         }
         ArrayList arrayList = new ArrayList();
         int i = 0;
-        for (InterfaceC8162 interfaceC8162 : collection) {
+        for (InterfaceC8166 interfaceC8166 : collection) {
             if (c3837Origin == null) {
-                c3837Origin = interfaceC8162.origin();
+                c3837Origin = interfaceC8166.origin();
             }
-            if (!(interfaceC8162 instanceof AbstractC3845) || ((AbstractC3845) interfaceC8162).resolveStatus() != ResolveStatus.RESOLVED || !((InterfaceC8157) interfaceC8162).isEmpty()) {
-                arrayList.add(interfaceC8162.origin());
+            if (!(interfaceC8166 instanceof AbstractC3845) || ((AbstractC3845) interfaceC8166).resolveStatus() != ResolveStatus.RESOLVED || !((InterfaceC8161) interfaceC8166).isEmpty()) {
+                arrayList.add(interfaceC8166.origin());
                 i++;
             }
         }
@@ -76,17 +76,17 @@ public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public AbstractC3845 constructDelayedMerge(InterfaceC8156 interfaceC8156, List<AbstractC3842> list) {
-        return new C3859(interfaceC8156, list);
+    public AbstractC3845 constructDelayedMerge(InterfaceC8160 interfaceC8160, List<AbstractC3842> list) {
+        return new C3859(interfaceC8160, list);
     }
 
     public abstract AbstractC3842 get(Object obj);
 
-    public abstract AbstractC3845 newCopy(ResolveStatus resolveStatus, InterfaceC8156 interfaceC8156);
+    public abstract AbstractC3845 newCopy(ResolveStatus resolveStatus, InterfaceC8160 interfaceC8160);
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public AbstractC3845 newCopy(InterfaceC8156 interfaceC8156) {
-        return newCopy(resolveStatus(), interfaceC8156);
+    public AbstractC3845 newCopy(InterfaceC8160 interfaceC8160) {
+        return newCopy(resolveStatus(), interfaceC8160);
     }
 
     public final AbstractC3842 peekAssumingResolved(String str, C3857 c3857) {
@@ -102,24 +102,24 @@ public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8
     }
 
     @Override // java.util.Map
-    public void putAll(Map<? extends String, ? extends InterfaceC8162> map) {
+    public void putAll(Map<? extends String, ? extends InterfaceC8166> map) {
         throw weAreImmutable("putAll");
     }
 
     @Override // java.util.Map
-    public InterfaceC8162 remove(Object obj) {
+    public InterfaceC8166 remove(Object obj) {
         throw weAreImmutable("remove");
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public ConfigValueType valueType() {
         return ConfigValueType.OBJECT;
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
     /* JADX INFO: renamed from: withFallback, reason: merged with bridge method [inline-methods] */
-    public AbstractC3845 mo8233withFallback(InterfaceC8158 interfaceC8158) {
-        return (AbstractC3845) super.mo8233withFallback(interfaceC8158);
+    public AbstractC3845 mo8233withFallback(InterfaceC8162 interfaceC8162) {
+        return (AbstractC3845) super.mo8233withFallback(interfaceC8162);
     }
 
     public abstract AbstractC3845 withOnlyPath(C3857 c3857);
@@ -128,15 +128,15 @@ public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8
 
     @Override // com.typesafe.config.impl.AbstractC3842
     /* JADX INFO: renamed from: withOrigin */
-    public AbstractC3845 mo8234withOrigin(InterfaceC8156 interfaceC8156) {
-        return (AbstractC3845) super.mo8234withOrigin(interfaceC8156);
+    public AbstractC3845 mo8234withOrigin(InterfaceC8160 interfaceC8160) {
+        return (AbstractC3845) super.mo8234withOrigin(interfaceC8160);
     }
 
-    public abstract AbstractC3845 withValue(C3857 c3857, InterfaceC8162 interfaceC8162);
+    public abstract AbstractC3845 withValue(C3857 c3857, InterfaceC8166 interfaceC8166);
 
     public abstract AbstractC3845 withoutPath(C3857 c3857);
 
-    @Override // p250.InterfaceC8157
+    @Override // p250.InterfaceC8161
     public SimpleConfig toConfig() {
         return this.config;
     }
@@ -147,16 +147,16 @@ public abstract class AbstractC3845 extends AbstractC3842 implements InterfaceC8
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public /* bridge */ /* synthetic */ AbstractC3842 constructDelayedMerge(InterfaceC8156 interfaceC8156, List list) {
-        return constructDelayedMerge(interfaceC8156, (List<AbstractC3842>) list);
+    public /* bridge */ /* synthetic */ AbstractC3842 constructDelayedMerge(InterfaceC8160 interfaceC8160, List list) {
+        return constructDelayedMerge(interfaceC8160, (List<AbstractC3842>) list);
     }
 
     @Override // java.util.Map
-    public InterfaceC8162 put(String str, InterfaceC8162 interfaceC8162) {
+    public InterfaceC8166 put(String str, InterfaceC8166 interfaceC8166) {
         throw weAreImmutable("put");
     }
 
-    public static InterfaceC8156 mergeOrigins(AbstractC3845... abstractC3845Arr) {
+    public static InterfaceC8160 mergeOrigins(AbstractC3845... abstractC3845Arr) {
         return mergeOrigins(Arrays.asList(abstractC3845Arr));
     }
 }

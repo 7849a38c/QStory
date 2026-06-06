@@ -5,15 +5,15 @@ import androidx.compose.ui.input.pointer.InterfaceC1635;
 import kotlin.C5175;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.contextmenu.gestures.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0785 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Object m1579(InterfaceC1635 interfaceC1635, InterfaceC6554 interfaceC6554, InterfaceC4356 interfaceC4356) {
-        Object objM1301 = AbstractC0521.m1301(interfaceC1635, new RightClickGesturesKt$onRightClickDown$2(interfaceC6554, null), interfaceC4356);
+    public static final Object m1579(InterfaceC1635 interfaceC1635, InterfaceC6557 interfaceC6557, InterfaceC4356 interfaceC4356) {
+        Object objM1301 = AbstractC0521.m1301(interfaceC1635, new RightClickGesturesKt$onRightClickDown$2(interfaceC6557, null), interfaceC4356);
         return objM1301 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM1301 : C5175.f14739;
     }
 
@@ -61,7 +61,7 @@ public abstract class AbstractC0785 {
             goto L40
         L2b:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             r7 = 0
             return r7
         L32:

@@ -4,11 +4,11 @@ import com.alibaba.fastjson2.C2941;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.jvm.internal.PropertyReference0Impl;
 import kotlinx.coroutines.AbstractC5398;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5361 {
 
@@ -34,7 +34,7 @@ public class C5361 {
     private volatile /* synthetic */ Object _removedRef$volatile;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f14946 = unsafe.objectFieldOffset(C5361.class.getDeclaredField("_next$volatile"));
         f14948 = AtomicReferenceFieldUpdater.newUpdater(C5361.class, Object.class, "_prev$volatile");
         f14945 = unsafe.objectFieldOffset(C5361.class.getDeclaredField("_prev$volatile"));
@@ -46,7 +46,7 @@ public class C5361 {
     public static C5361 m10386(C5361 c5361) {
         while (c5361.mo10392()) {
             f14948.getClass();
-            c5361 = (C5361) AbstractC8498.f23598.getObjectVolatile(c5361, f14945);
+            c5361 = (C5361) AbstractC8501.f23600.getObjectVolatile(c5361, f14945);
         }
         return c5361;
     }
@@ -75,7 +75,7 @@ public class C5361 {
         L0:
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r0 = kotlinx.coroutines.internal.C5361.f14948
             r0.getClass()
-            sun.misc.Unsafe r0 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r0 = p291.AbstractC8501.f23600
             long r1 = kotlinx.coroutines.internal.C5361.f14945
             java.lang.Object r0 = r0.getObjectVolatile(r15, r1)
             r7 = r0
@@ -87,14 +87,14 @@ public class C5361 {
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r3 = kotlinx.coroutines.internal.C5361.f14950
             r3.getClass()
             if (r8 == 0) goto L85
-            sun.misc.Unsafe r3 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r3 = p291.AbstractC8501.f23600
             long r4 = kotlinx.coroutines.internal.C5361.f14946
             java.lang.Object r6 = r3.getObjectVolatile(r8, r4)
             if (r6 != r15) goto L40
             if (r7 != r8) goto L27
             goto L34
         L27:
-            sun.misc.Unsafe r3 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r3 = p291.AbstractC8501.f23600
             long r5 = kotlinx.coroutines.internal.C5361.f14945
             r4 = r15
             boolean r15 = r3.compareAndSwapObject(r4, r5, r7, r8)
@@ -127,7 +127,7 @@ public class C5361 {
             kotlinx.coroutines.internal.飘花落叶言子楪苏世兰哲 r13 = r6.f14939
         L53:
             r12 = r8
-            sun.misc.Unsafe r8 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r8 = p291.AbstractC8501.f23600
             long r10 = kotlinx.coroutines.internal.C5361.f14946
             boolean r15 = r8.compareAndSwapObject(r9, r10, r12, r13)
             r3 = r8
@@ -183,7 +183,7 @@ public class C5361 {
             r9 = this;
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r0 = kotlinx.coroutines.internal.C5361.f14948
             r0.getClass()
-            sun.misc.Unsafe r0 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r0 = p291.AbstractC8501.f23600
             long r1 = kotlinx.coroutines.internal.C5361.f14945
             r0.putObjectVolatile(r10, r1, r9)
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r1 = kotlinx.coroutines.internal.C5361.f14950
@@ -195,7 +195,7 @@ public class C5361 {
             if (r0 == r9) goto L1d
             return
         L1d:
-            sun.misc.Unsafe r3 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r3 = p291.AbstractC8501.f23600
             long r5 = kotlinx.coroutines.internal.C5361.f14946
             r7 = r9
             r4 = r9
@@ -221,13 +221,13 @@ public class C5361 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean m10389(C5361 c5361, C5361 c53612) {
         f14948.getClass();
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         unsafe.putObjectVolatile(c5361, f14945, this);
         f14950.getClass();
         long j = f14946;
         unsafe.putObjectVolatile(c5361, j, c53612);
         while (true) {
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             C5361 c53613 = this;
             C5361 c53614 = c5361;
             C5361 c53615 = c53612;
@@ -272,7 +272,7 @@ public class C5361 {
             C5356 c5356M10393 = c53612.m10393();
             while (true) {
                 f14950.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f14946;
                 c5361 = this;
                 if (unsafe.compareAndSwapObject(c5361, j, objM10397, c5356M10393)) {
@@ -296,7 +296,7 @@ public class C5361 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
     public final C5356 m10393() {
         f14949.getClass();
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         long j = f14947;
         C5356 c5356 = (C5356) unsafe.getObjectVolatile(this, j);
         if (c5356 != null) {
@@ -325,7 +325,7 @@ public class C5361 {
             return c5361M10387;
         }
         f14948.getClass();
-        return m10386((C5361) AbstractC8498.f23598.getObjectVolatile(this, f14945));
+        return m10386((C5361) AbstractC8501.f23600.getObjectVolatile(this, f14945));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
@@ -337,14 +337,14 @@ public class C5361 {
                 C2941.m6336();
                 return;
             }
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14945;
             C5361 c53613 = (C5361) unsafe.getObjectVolatile(c5361, j);
             if (this.m10397() != c5361) {
                 return;
             }
             while (c5361 != null) {
-                Unsafe unsafe2 = AbstractC8498.f23598;
+                Unsafe unsafe2 = AbstractC8501.f23600;
                 c53612 = this;
                 C5361 c53614 = c5361;
                 if (unsafe2.compareAndSwapObject(c53614, f14945, c53613, c53612)) {
@@ -375,6 +375,6 @@ public class C5361 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final Object m10397() {
         f14950.getClass();
-        return AbstractC8498.f23598.getObjectVolatile(this, f14946);
+        return AbstractC8501.f23600.getObjectVolatile(this, f14946);
     }
 }

@@ -39,14 +39,14 @@ import java.util.function.Consumer;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import p278.C8359;
-import p278.C8361;
-import p291.InterfaceC8528;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p278.C8362;
+import p278.C8364;
+import p291.InterfaceC8531;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2864 {
 
@@ -154,7 +154,7 @@ public abstract class AbstractC2864 {
             }
             return methodArr;
         } catch (Exception e) {
-            C0276.m847(AbstractC6133.m11548("Failed to access Methods needed to support `java.lang.Record`: (", e.getClass().getName(), ") ", e.getMessage()), e);
+            C0276.m847(AbstractC6136.m11548("Failed to access Methods needed to support `java.lang.Record`: (", e.getClass().getName(), ") ", e.getMessage()), e);
             return null;
         }
     }
@@ -282,27 +282,27 @@ public abstract class AbstractC2864 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public static void m5743(C8359 c8359, Annotation annotation) {
+    public static void m5743(C8362 c8362, Annotation annotation) {
         String[] strArr = new String[3];
         m5766(annotation.getClass(), new C2844(annotation, 0, strArr));
         if (strArr[0].length() != 0) {
-            c8359.f23047 = strArr[0];
+            c8362.f23049 = strArr[0];
         }
-        if ("STRING".equals(strArr[1]) && c8359.f23047 == null) {
-            c8359.f23047 = "string";
+        if ("STRING".equals(strArr[1]) && c8362.f23049 == null) {
+            c8362.f23049 = "string";
         } else if ("NUMBER".equals(strArr[1])) {
-            c8359.f23047 = "millis";
+            c8362.f23049 = "millis";
         }
         if (strArr[2].isEmpty() || "##default".equals(strArr[2])) {
             return;
         }
-        c8359.f23055 = Locale.forLanguageTag(strArr[2]);
+        c8362.f23057 = Locale.forLanguageTag(strArr[2]);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public static void m5744(C8359 c8359, Annotation annotation) {
-        c8359.f23043 = true;
-        m5766(annotation.getClass(), new C2779(annotation, c8359, 6));
+    public static void m5744(C8362 c8362, Annotation annotation) {
+        c8362.f23045 = true;
+        m5766(annotation.getClass(), new C2779(annotation, c8362, 6));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
@@ -374,7 +374,7 @@ public abstract class AbstractC2864 {
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public static void m5747(C8361 c8361, Annotation annotation, Method method) {
+    public static void m5747(C8364 c8364, Annotation annotation, Method method) {
         try {
             Object objInvoke = method.invoke(annotation, null);
             String name = method.getName();
@@ -383,7 +383,7 @@ public abstract class AbstractC2864 {
                     if (name.equals("deserializer")) {
                         Class cls = (Class) objInvoke;
                         if (InterfaceC2787.class.isAssignableFrom(cls)) {
-                            c8361.f23097 = cls;
+                            c8364.f23099 = cls;
                             return;
                         }
                         return;
@@ -391,7 +391,7 @@ public abstract class AbstractC2864 {
                     return;
                 case -1315832283:
                     if (name.equals("serializeEnumAsJavaBean") && ((Boolean) objInvoke).booleanValue()) {
-                        c8361.f23102 = true;
+                        c8364.f23104 = true;
                         return;
                     }
                     return;
@@ -399,11 +399,11 @@ public abstract class AbstractC2864 {
                     if (!name.equals("alphabetic") || ((Boolean) objInvoke).booleanValue()) {
                         return;
                     }
-                    c8361.f23083 = false;
+                    c8364.f23085 = false;
                     return;
                 case -1052827512:
                     if (name.equals("naming")) {
-                        c8361.f23103 = ((Enum) objInvoke).name();
+                        c8364.f23105 = ((Enum) objInvoke).name();
                         return;
                     }
                     return;
@@ -411,7 +411,7 @@ public abstract class AbstractC2864 {
                     if (name.equals("orders")) {
                         String[] strArr = (String[]) objInvoke;
                         if (strArr.length != 0) {
-                            c8361.f23101 = strArr;
+                            c8364.f23103 = strArr;
                             return;
                         }
                         return;
@@ -428,7 +428,7 @@ public abstract class AbstractC2864 {
                         if (str.isEmpty()) {
                             return;
                         }
-                        c8361.f23091 = str;
+                        c8364.f23093 = str;
                         return;
                     }
                     return;
@@ -438,16 +438,16 @@ public abstract class AbstractC2864 {
                         if (str2.isEmpty()) {
                             return;
                         }
-                        c8361.f23090 = str2;
+                        c8364.f23092 = str2;
                         return;
                     }
                     return;
                 case -597985902:
                     if (name.equals("serializer")) {
                         Class cls2 = (Class) objInvoke;
-                        if (InterfaceC8528.class.isAssignableFrom(cls2)) {
-                            c8361.f23102 = true;
-                            c8361.f23096 = cls2;
+                        if (InterfaceC8531.class.isAssignableFrom(cls2)) {
+                            c8364.f23104 = true;
+                            c8364.f23098 = cls2;
                             return;
                         }
                         return;
@@ -459,7 +459,7 @@ public abstract class AbstractC2864 {
                         if (str3.isEmpty()) {
                             return;
                         }
-                        c8361.f23081 = str3;
+                        c8364.f23083 = str3;
                         return;
                     }
                     return;
@@ -467,7 +467,7 @@ public abstract class AbstractC2864 {
                     if (name.equals("includes")) {
                         String[] strArr2 = (String[]) objInvoke;
                         if (strArr2.length != 0) {
-                            c8361.f23093 = strArr2;
+                            c8364.f23095 = strArr2;
                             return;
                         }
                         return;
@@ -477,14 +477,14 @@ public abstract class AbstractC2864 {
                     if (name.equals("ignores")) {
                         String[] strArr3 = (String[]) objInvoke;
                         if (strArr3.length != 0) {
-                            if (c8361.f23100 == null) {
-                                c8361.f23100 = strArr3;
+                            if (c8364.f23102 == null) {
+                                c8364.f23102 = strArr3;
                                 return;
                             }
                             LinkedHashSet linkedHashSet = new LinkedHashSet();
-                            linkedHashSet.addAll(Arrays.asList(c8361.f23100));
+                            linkedHashSet.addAll(Arrays.asList(c8364.f23102));
                             linkedHashSet.addAll(Arrays.asList(strArr3));
-                            c8361.f23100 = (String[]) linkedHashSet.toArray(new String[linkedHashSet.size()]);
+                            c8364.f23102 = (String[]) linkedHashSet.toArray(new String[linkedHashSet.size()]);
                             return;
                         }
                         return;
@@ -499,7 +499,7 @@ public abstract class AbstractC2864 {
                     if (name.equals("seeAlso")) {
                         Class[] clsArr = (Class[]) objInvoke;
                         if (clsArr.length != 0) {
-                            c8361.f23086 = clsArr;
+                            c8364.f23088 = clsArr;
                             return;
                         }
                         return;
@@ -513,57 +513,57 @@ public abstract class AbstractC2864 {
                 switch (strName.hashCode()) {
                     case -1937516631:
                         if (strName.equals("WriteNullNumberAsZero")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNullNumberAsZero.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNullNumberAsZero.mask;
                         }
                         break;
                     case -1779797023:
                         if (strName.equals("IgnoreErrorGetter")) {
-                            c8361.f23098 |= JSONWriter$Feature.IgnoreErrorGetter.mask;
+                            c8364.f23100 |= JSONWriter$Feature.IgnoreErrorGetter.mask;
                         }
                         break;
                     case -335314544:
                         if (strName.equals("WriteEnumUsingToString")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteEnumUsingToString.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteEnumUsingToString.mask;
                         }
                         break;
                     case -211922948:
                         if (strName.equals("BrowserCompatible")) {
-                            c8361.f23098 |= JSONWriter$Feature.BrowserCompatible.mask;
+                            c8364.f23100 |= JSONWriter$Feature.BrowserCompatible.mask;
                         }
                         break;
                     case -102443356:
                         if (strName.equals("WriteNullStringAsEmpty")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNullStringAsEmpty.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNullStringAsEmpty.mask;
                         }
                         break;
                     case -62964779:
                         if (strName.equals("NotWriteRootClassName")) {
-                            c8361.f23098 |= JSONWriter$Feature.NotWriteRootClassName.mask;
+                            c8364.f23100 |= JSONWriter$Feature.NotWriteRootClassName.mask;
                         }
                         break;
                     case 1009181687:
                         if (strName.equals("WriteNullListAsEmpty")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNullListAsEmpty.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNullListAsEmpty.mask;
                         }
                         break;
                     case 1519175029:
                         if (strName.equals("WriteNonStringValueAsString")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNonStringValueAsString.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNonStringValueAsString.mask;
                         }
                         break;
                     case 1808123471:
                         if (strName.equals("WriteNullBooleanAsFalse")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNullBooleanAsFalse.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNullBooleanAsFalse.mask;
                         }
                         break;
                     case 1879776036:
                         if (strName.equals("WriteClassName")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteClassName.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteClassName.mask;
                         }
                         break;
                     case 2049970061:
                         if (strName.equals("WriteMapNullValue")) {
-                            c8361.f23098 |= JSONWriter$Feature.WriteNulls.mask;
+                            c8364.f23100 |= JSONWriter$Feature.WriteNulls.mask;
                         }
                         break;
                 }
@@ -607,7 +607,7 @@ public abstract class AbstractC2864 {
             }
             return strArr;
         } catch (Exception e) {
-            C0276.m847(AbstractC6133.m11548("Failed to access Methods needed to support `java.lang.Record`: (", e.getClass().getName(), ") ", e.getMessage()), e);
+            C0276.m847(AbstractC6136.m11548("Failed to access Methods needed to support `java.lang.Record`: (", e.getClass().getName(), ") ", e.getMessage()), e);
             return null;
         }
     }
@@ -631,7 +631,7 @@ public abstract class AbstractC2864 {
         if (type instanceof WildcardType) {
             return m5750(((WildcardType) type).getUpperBounds()[0]);
         }
-        C5553.m10816("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
+        C5553.m10817("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
         return null;
     }
 
@@ -899,7 +899,7 @@ public abstract class AbstractC2864 {
         if (z) {
             return;
         }
-        C5880.m11226();
+        C5919.m11245();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -1158,7 +1158,7 @@ public abstract class AbstractC2864 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static java.lang.reflect.Member m5772(java.lang.Class r17, p290.InterfaceC8421 r18) {
+    public static java.lang.reflect.Member m5772(java.lang.Class r17, p290.InterfaceC8424 r18) {
         /*
             Method dump skipped, instruction units count: 320
             To view this dump add '--comments-level debug' option

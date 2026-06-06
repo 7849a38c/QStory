@@ -1,70 +1,82 @@
 package p038;
 
-import android.graphics.Bitmap;
-import android.graphics.drawable.BitmapDrawable;
-import android.graphics.drawable.Drawable;
-import android.view.View;
-import androidx.compose.ui.platform.RunnableC1898;
+import androidx.compose.runtime.internal.C1245;
+import bsh.C2632;
 import com.bumptech.glide.AbstractC3056;
-import com.davemorrissey.labs.subscaleview.R;
-import io.ktor.client.plugins.AbstractC3932;
-import java.io.File;
-import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5532;
-import p010.AbstractC6151;
-import p026.AbstractC6289;
-import p035.AbstractC6336;
-import p037.C6361;
-import p392.AbstractC9121;
+import com.google.gson.internal.C3223;
+import java.lang.reflect.Method;
+import p022.C6267;
+import p026.AbstractC6293;
+import p032.AbstractC6314;
+import p032.AbstractC6318;
+import p032.C6316;
+import p053.AbstractC6560;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲楪苏子兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世哲楪苏子兰.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C6394 extends AbstractC6289 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public static BitmapDrawable f17546;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C6395 f17549 = new C6395(this);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final String f17548 = AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540507663976910515L));
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public static final String f17547 = AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540507629617172147L));
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static Drawable m11923() {
-        BitmapDrawable bitmapDrawable = f17546;
-        if (bitmapDrawable != null) {
-            return bitmapDrawable;
+public class C6394 extends AbstractC6293 {
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) throws ClassNotFoundException {
+        Method methodM11827;
+        boolean zM12011 = AbstractC6560.m12011();
+        Class cls = Boolean.TYPE;
+        Class cls2 = Void.TYPE;
+        if (!zM12011) {
+            m11803(AbstractC6314.m11822(AbstractC3056.m6668(-3937566175278663079L), AbstractC3056.m6668(-3937566072199447975L), cls2, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937565891810821543L)), cls, cls}), new C6267(5));
+            return;
         }
-        String str = f17547;
-        if (new File(str).exists()) {
-            f17546 = AbstractC9121.m14663(AbstractC6336.f17458, str);
+        Class<?> clsLoadClass = classLoader.loadClass(AbstractC3056.m6668(-3937567098696631719L));
+        Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937566896833168807L));
+        Class clsM118382 = AbstractC6318.m11838(AbstractC3056.m6668(-3937566737919378855L));
+        Class clsM118383 = AbstractC6318.m11838(AbstractC3056.m6668(-3937566458746504615L));
+        C6316 c6316M11826 = C6316.m11826(clsLoadClass);
+        C1245 c1245 = c6316M11826.f17409;
+        c1245.f3616 = cls2;
+        c1245.f3618 = new Class[]{clsM11838, Object.class, clsM118382};
+        Method methodM118272 = null;
+        try {
+            methodM11827 = c6316M11826.m11827();
+        } catch (Exception unused) {
+            methodM11827 = null;
+        }
+        if (methodM11827 == null) {
+            C6316 c6316M118262 = C6316.m11826(clsLoadClass);
+            C1245 c12452 = c6316M118262.f17409;
+            c12452.f3616 = cls2;
+            c12452.f3618 = new Class[]{clsM11838, Object.class, clsM118382, clsM118383};
+            try {
+                methodM11827 = c6316M118262.m11827();
+            } catch (Exception unused2) {
+                methodM11827 = null;
+            }
+        }
+        if (methodM11827 == null) {
+            C6316 c6316M118263 = C6316.m11826(clsLoadClass);
+            C1245 c12453 = c6316M118263.f17409;
+            c12453.f3616 = cls2;
+            c12453.f3618 = new Class[]{clsM11838, Object.class, clsM118382, clsM118383, cls};
+            try {
+                methodM11827 = c6316M118263.m11827();
+            } catch (Exception unused3) {
+                methodM11827 = null;
+            }
+        }
+        if (methodM11827 == null) {
+            C6316 c6316M118264 = C6316.m11826(clsLoadClass);
+            C1245 c12454 = c6316M118264.f17409;
+            c12454.f3616 = cls2;
+            c12454.f3618 = new Class[]{clsM11838, clsM118383, clsM118382, cls};
+            try {
+                methodM118272 = c6316M118264.m11827();
+            } catch (Exception unused4) {
+            }
+            methodM11827 = methodM118272;
+        }
+        if (methodM11827 != null) {
+            m11803(methodM11827, new C3223(this, clsM118383));
         } else {
-            AbstractC9121.m14675(AbstractC6336.f17458.getDrawable(R.drawable.voice_icon), str, Bitmap.CompressFormat.PNG);
-            f17546 = AbstractC9121.m14663(AbstractC6336.f17458, str);
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540507255955017395L));
+            C2632.m5294(AbstractC3056.m6668(-3937566295537747367L));
         }
-        return f17546;
-    }
-
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        new Thread(new RunnableC1898(10)).start();
-        C6361.addOnChatShowListener(this.f17549);
-    }
-
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540507195825475251L) + f17548 + AbstractC3056.m6668(-3540507187235540659L);
-    }
-
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final View.OnClickListener mo11192() {
-        return new ViewOnClickListenerC5532(11);
     }
 }

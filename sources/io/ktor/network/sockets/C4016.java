@@ -4,10 +4,10 @@ import io.ktor.network.selector.InterfaceC4005;
 import java.net.SocketAddress;
 import java.nio.channels.SelectableChannel;
 import java.nio.channels.SocketChannel;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.network.sockets.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4016 extends AbstractC4023 implements InterfaceC4021 {
 
@@ -20,7 +20,7 @@ public final class C4016 extends AbstractC4023 implements InterfaceC4021 {
         interfaceC4005.getClass();
         this.f12271 = socketChannel;
         if (socketChannel.isBlocking()) {
-            C5880.m11230("Channel need to be configured as non-blocking.");
+            C5919.m11249("Channel need to be configured as non-blocking.");
             throw null;
         }
     }
@@ -33,7 +33,7 @@ public final class C4016 extends AbstractC4023 implements InterfaceC4021 {
         if (localAddress != null) {
             return AbstractC4009.m8429(localAddress);
         }
-        C5880.m11233("Channel is not yet bound");
+        C5919.m11250("Channel is not yet bound");
         return null;
     }
 
@@ -52,7 +52,7 @@ public final class C4016 extends AbstractC4023 implements InterfaceC4021 {
         if (remoteAddress != null) {
             return AbstractC4009.m8429(remoteAddress);
         }
-        C5880.m11233("Channel is not yet connected");
+        C5919.m11250("Channel is not yet connected");
         return null;
     }
 }

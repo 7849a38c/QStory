@@ -2,10 +2,10 @@ package com.google.flatbuffers;
 
 import com.bumptech.glide.AbstractC3065;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.flatbuffers.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3217 {
 
@@ -79,7 +79,7 @@ public abstract class AbstractC3217 {
                     i4 = i8;
                 } else if (b2 < -32) {
                     if (i8 >= i5) {
-                        C5880.m11230("Invalid UTF-8");
+                        C5919.m11249("Invalid UTF-8");
                         return null;
                     }
                     i4 += 2;
@@ -87,7 +87,7 @@ public abstract class AbstractC3217 {
                     i7++;
                 } else if (b2 < -16) {
                     if (i8 >= i5 - 1) {
-                        C5880.m11230("Invalid UTF-8");
+                        C5919.m11249("Invalid UTF-8");
                         return null;
                     }
                     int i10 = i4 + 2;
@@ -96,7 +96,7 @@ public abstract class AbstractC3217 {
                     i7++;
                 } else {
                     if (i8 >= i5 - 2) {
-                        C5880.m11230("Invalid UTF-8");
+                        C5919.m11249("Invalid UTF-8");
                         return null;
                     }
                     byte b4 = byteBuffer.get(i8);
@@ -146,7 +146,7 @@ public abstract class AbstractC3217 {
                 iArrayOffset = i15;
             } else if (b7 < -32) {
                 if (i15 >= i12) {
-                    C5880.m11230("Invalid UTF-8");
+                    C5919.m11249("Invalid UTF-8");
                     return null;
                 }
                 iArrayOffset += 2;
@@ -154,7 +154,7 @@ public abstract class AbstractC3217 {
                 i14++;
             } else if (b7 < -16) {
                 if (i15 >= i12 - 1) {
-                    C5880.m11230("Invalid UTF-8");
+                    C5919.m11249("Invalid UTF-8");
                     return null;
                 }
                 int i17 = iArrayOffset + 2;
@@ -163,7 +163,7 @@ public abstract class AbstractC3217 {
                 i14++;
             } else {
                 if (i15 >= i12 - 2) {
-                    C5880.m11230("Invalid UTF-8");
+                    C5919.m11249("Invalid UTF-8");
                     return null;
                 }
                 byte b9 = bArrArray[i15];

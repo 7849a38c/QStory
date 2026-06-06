@@ -13,7 +13,7 @@ import net.bytebuddy.pool.TypePool;
 import org.apache.commons.lang3.AbstractC5692;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5667 extends AbstractC5676 {
 
@@ -72,10 +72,10 @@ public final class C5667 extends AbstractC5676 {
 
     @Override // org.apache.commons.lang3.time.AbstractC5676
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void mo10990(Calendar calendar, String str) {
-        TimeZone timeZoneM10987 = AbstractC5656.m10987(str);
-        if (timeZoneM10987 != null) {
-            calendar.setTimeZone(timeZoneM10987);
+    public final void mo10991(Calendar calendar, String str) {
+        TimeZone timeZoneM10988 = AbstractC5656.m10988(str);
+        if (timeZoneM10988 != null) {
+            calendar.setTimeZone(timeZoneM10988);
             return;
         }
         TreeMap treeMap = this.f15584;

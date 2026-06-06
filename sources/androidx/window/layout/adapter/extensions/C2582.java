@@ -11,16 +11,16 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReentrantLock;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.AbstractC4395;
-import p077.C6967;
-import p147.C7559;
+import p077.C6970;
+import p147.C7563;
 
 /* JADX INFO: renamed from: androidx.window.layout.adapter.extensions.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2582 extends C2583 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6967 f7741;
+    public final C6970 f7741;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final WindowLayoutComponent f7742;
@@ -37,12 +37,12 @@ public class C2582 extends C2583 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final LinkedHashMap f7737 = new LinkedHashMap();
 
-    public C2582(WindowLayoutComponent windowLayoutComponent, C6967 c6967) {
+    public C2582(WindowLayoutComponent windowLayoutComponent, C6970 c6970) {
         this.f7742 = windowLayoutComponent;
-        this.f7741 = c6967;
+        this.f7741 = c6970;
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7511
+    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public void mo5061(Context context, Executor executor, InterfaceC2188 interfaceC2188) {
         LinkedHashMap linkedHashMap = this.f7739;
@@ -65,7 +65,7 @@ public class C2582 extends C2583 {
                     reentrantLock.unlock();
                     return;
                 } else {
-                    this.f7737.put(multicastConsumer2, this.f7741.m12261(this.f7742, AbstractC4395.f12971.mo8927(WindowLayoutInfo.class), (Activity) context, new ExtensionWindowBackendApi1$registerLayoutChangeCallback$1$2$disposableToken$1(multicastConsumer2)));
+                    this.f7737.put(multicastConsumer2, this.f7741.m12260(this.f7742, AbstractC4395.f12971.mo8927(WindowLayoutInfo.class), (Activity) context, new ExtensionWindowBackendApi1$registerLayoutChangeCallback$1$2$disposableToken$1(multicastConsumer2)));
                 }
             }
             reentrantLock.unlock();
@@ -75,7 +75,7 @@ public class C2582 extends C2583 {
         }
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7511
+    @Override // androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public void mo5062(InterfaceC2188 interfaceC2188) {
         LinkedHashMap linkedHashMap = this.f7739;
@@ -101,9 +101,9 @@ public class C2582 extends C2583 {
                 linkedHashMap2.remove(interfaceC2188);
                 if (linkedHashSet.isEmpty()) {
                     linkedHashMap.remove(context);
-                    C7559 c7559 = (C7559) this.f7737.remove(multicastConsumer);
-                    if (c7559 != null) {
-                        c7559.f20478.invoke(c7559.f20477, c7559.f20476);
+                    C7563 c7563 = (C7563) this.f7737.remove(multicastConsumer);
+                    if (c7563 != null) {
+                        c7563.f20480.invoke(c7563.f20479, c7563.f20478);
                     }
                 }
             } catch (Throwable th) {

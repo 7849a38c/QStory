@@ -2,10 +2,10 @@ package androidx.compose.runtime.snapshots;
 
 import androidx.appcompat.app.C0108;
 import androidx.compose.foundation.text.C0995;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1286 {
 
@@ -64,7 +64,7 @@ public abstract class AbstractC1286 {
     public abstract boolean mo2192();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public abstract InterfaceC6554 mo2193();
+    public abstract InterfaceC6557 mo2193();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public C1287 mo2194() {
@@ -98,7 +98,7 @@ public abstract class AbstractC1286 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public abstract AbstractC1286 mo2196(InterfaceC6554 interfaceC6554);
+    public abstract AbstractC1286 mo2196(InterfaceC6557 interfaceC6557);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
     public abstract void mo2198(InterfaceC1257 interfaceC1257);
@@ -142,7 +142,7 @@ public abstract class AbstractC1286 {
     public abstract void mo2202();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public abstract InterfaceC6554 mo2203();
+    public abstract InterfaceC6557 mo2203();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final AbstractC1286 m2277() {

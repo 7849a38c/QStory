@@ -25,10 +25,10 @@ import kotlinx.coroutines.C5450;
 import kotlinx.coroutines.C5459;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5451;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: io.ktor.network.sockets.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4023 extends C4008 implements InterfaceC4011, InterfaceC4012, InterfaceC4010, InterfaceC5400 {
 
@@ -114,14 +114,14 @@ public abstract class AbstractC4023 extends C4008 implements InterfaceC4011, Int
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final InterfaceC4237 m8438(String str, C4248 c4248, AtomicReference atomicReference, InterfaceC6539 interfaceC6539) throws ClosedChannelException {
+    public final InterfaceC4237 m8438(String str, C4248 c4248, AtomicReference atomicReference, InterfaceC6542 interfaceC6542) throws ClosedChannelException {
         AtomicBoolean atomicBoolean = this.f12280;
         if (atomicBoolean.get()) {
             ClosedChannelException closedChannelException = new ClosedChannelException();
             AbstractC4245.m8702(c4248, closedChannelException);
             throw closedChannelException;
         }
-        InterfaceC4237 interfaceC4237 = (InterfaceC4237) interfaceC6539.invoke();
+        InterfaceC4237 interfaceC4237 = (InterfaceC4237) interfaceC6542.invoke();
         while (!atomicReference.compareAndSet(null, interfaceC4237)) {
             if (atomicReference.get() != null) {
                 IllegalStateException illegalStateException = new IllegalStateException(str.concat(" channel has already been set"));

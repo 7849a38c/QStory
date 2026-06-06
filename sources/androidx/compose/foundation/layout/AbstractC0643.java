@@ -17,10 +17,10 @@ import androidx.compose.ui.layout.InterfaceC1658;
 import androidx.compose.ui.node.C1765;
 import androidx.compose.ui.node.InterfaceC1784;
 import androidx.compose.ui.unit.LayoutDirection;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0643 {
 
@@ -81,10 +81,10 @@ public abstract class AbstractC0643 {
             InterfaceC2129 interfaceC2129M3851 = AbstractC2120.m3851(c1324, interfaceC2129);
             C1253 c1253M2371 = c1324.m2371();
             InterfaceC1784.f5221.getClass();
-            InterfaceC6539 interfaceC6539 = C1765.f5184;
+            InterfaceC6542 interfaceC6542 = C1765.f5184;
             c1324.m2386();
             if (c1324.f3837) {
-                c1324.m2370(interfaceC6539);
+                c1324.m2370(interfaceC6542);
             } else {
                 c1324.m2380();
             }

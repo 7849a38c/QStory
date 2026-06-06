@@ -10,10 +10,10 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3532 extends AbstractC3528 implements InterfaceC3452 {
     protected int memoizedSize = -1;
@@ -279,7 +279,7 @@ public abstract class AbstractC3532 extends AbstractC3528 implements InterfaceC3
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪世苏哲兰$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractC3533 extends AbstractC3529 implements InterfaceC3453 {
         public static UninitializedMessageException newUninitializedMessageException(InterfaceC3452 interfaceC3452) {
             ArrayList arrayList = new ArrayList();
@@ -401,7 +401,7 @@ public abstract class AbstractC3532 extends AbstractC3528 implements InterfaceC3
 
         public AbstractC3533 mergeFrom(InterfaceC3452 interfaceC3452, Map<C3656, Object> map) {
             if (interfaceC3452.getDescriptorForType() != getDescriptorForType()) {
-                C5880.m11230("mergeFrom(Message) can only merge messages of the same type.");
+                C5919.m11249("mergeFrom(Message) can only merge messages of the same type.");
                 return null;
             }
             for (Map.Entry<C3656, Object> entry : map.entrySet()) {

@@ -1,140 +1,108 @@
 package p044;
 
-import android.app.Activity;
-import android.content.Context;
 import android.graphics.Bitmap;
-import android.graphics.Canvas;
-import android.graphics.Rect;
-import android.graphics.drawable.Drawable;
-import android.util.DisplayMetrics;
-import android.view.View;
-import android.view.ViewTreeObserver;
-import android.view.WindowManager;
-import com.alibaba.fastjson2.AbstractC2904;
-import com.google.protobuf.DescriptorProtos$Edition;
-import java.util.concurrent.atomic.AtomicBoolean;
+import android.graphics.Matrix;
+import java.util.Random;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲苏楪子兰.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世哲苏楪子兰.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C6457 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C6452 f17728;
+    public float f17704;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public WindowManager f17729;
+    public float f17705;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public ViewTreeObserverOnGlobalLayoutListenerC6451 f17730;
+    public float f17706;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f17731;
+    public final int f17707;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final boolean f17708;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6450 f17733;
+    public final boolean f17709;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public final Bitmap f17710;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public float f17711;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public Activity f17734;
+    public final C6458 f17712;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public WindowManager.LayoutParams f17735;
+    public float f17713;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final AtomicBoolean f17732 = new AtomicBoolean(false);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public final int f17714;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public final float f17715;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final int f17736 = 50;
+    public final Random f17716;
 
-    public C6457(InterfaceC6450 interfaceC6450, int i) {
-        this.f17733 = interfaceC6450;
-        this.f17731 = i;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final int f17717;
 
-    /* JADX WARN: Type inference failed for: r0v5, types: [飘花落叶言世哲苏楪子兰.飘花落叶言子楪世兰苏哲] */
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m11946(Activity activity) {
-        if (this.f17734 == null) {
-            this.f17734 = activity;
+    public C6457(C6458 c6458, int i, int i2) {
+        Random random = new Random();
+        this.f17716 = random;
+        this.f17717 = i;
+        this.f17714 = i2;
+        int iNextInt = random.nextInt(i);
+        int iNextInt2 = random.nextInt(i2) - i2;
+        this.f17704 = iNextInt;
+        this.f17713 = iNextInt2;
+        this.f17712 = c6458;
+        this.f17708 = c6458.f17721;
+        boolean z = c6458.f17720;
+        this.f17709 = c6458.f17718;
+        this.f17707 = c6458.f17719;
+        m11944();
+        if (z) {
+            float fNextInt = (random.nextInt(10) + 1) * 0.1f;
+            this.f17710 = m11943(c6458.f17722, (int) (c6458.f17722.getWidth() * fNextInt), (int) (fNextInt * c6458.f17722.getHeight()));
+        } else {
+            this.f17710 = c6458.f17722;
         }
-        if (this.f17729 == null) {
-            this.f17729 = activity.getWindowManager();
-        }
-        if (this.f17735 == null) {
-            WindowManager.LayoutParams layoutParams = new WindowManager.LayoutParams();
-            layoutParams.type = DescriptorProtos$Edition.EDITION_2023_VALUE;
-            layoutParams.flags = 24;
-            layoutParams.format = 1;
-            layoutParams.gravity = 49;
-            layoutParams.width = -1;
-            layoutParams.height = -1;
-            this.f17735 = layoutParams;
-        }
-        if (this.f17728 == null) {
-            C6452 c6452 = new C6452(activity);
-            this.f17728 = c6452;
-            c6452.setClickable(false);
-            Drawable drawable = activity.getDrawable(this.f17731);
-            C6455 c6455 = new C6455();
-            c6455.f17722 = 10.0f;
-            Bitmap bitmapCreateBitmap = Bitmap.createBitmap(drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight(), drawable.getOpacity() != -1 ? Bitmap.Config.ARGB_8888 : Bitmap.Config.RGB_565);
-            Canvas canvas = new Canvas(bitmapCreateBitmap);
-            drawable.setBounds(0, 0, drawable.getIntrinsicWidth(), drawable.getIntrinsicHeight());
-            drawable.draw(canvas);
-            c6455.f17721 = bitmapCreateBitmap;
-            int iM6267 = AbstractC2904.m6267(activity, 40.0f);
-            c6455.f17722 = 8.0f;
-            c6455.f17720 = true;
-            c6455.f17721 = C6454.m11944(c6455.f17721, iM6267, iM6267);
-            c6455.f17719 = true;
-            c6455.f17718 = 5;
-            c6455.f17717 = true;
-            C6454 c6454 = new C6454(c6455);
-            C6452 c64522 = this.f17728;
-            c64522.getViewTreeObserver().addOnPreDrawListener(new ViewTreeObserverOnPreDrawListenerC6453(c64522, this.f17736, c6454));
-        }
-        AtomicBoolean atomicBoolean = this.f17732;
-        if (atomicBoolean.get()) {
-            return;
-        }
-        this.f17729.addView(this.f17728, this.f17735);
-        atomicBoolean.set(true);
-        final View decorView = activity.getWindow().getDecorView();
-        this.f17730 = new ViewTreeObserver.OnGlobalLayoutListener() { // from class: 飘花落叶言世哲苏楪子兰.飘花落叶言子楪世兰苏哲
-            @Override // android.view.ViewTreeObserver.OnGlobalLayoutListener
-            public final void onGlobalLayout() {
-                WindowManager.LayoutParams layoutParams2;
-                Rect rect = new Rect();
-                View view = decorView;
-                view.getWindowVisibleDisplayFrame(rect);
-                DisplayMetrics displayMetrics = view.getResources().getDisplayMetrics();
-                C6457 c6457 = this.f17695;
-                InterfaceC6450 interfaceC6450 = c6457.f17733;
-                interfaceC6450.mo11942(view.getHeight() - rect.bottom);
-                view.getBottom();
-                float f = displayMetrics.density;
-                Context context = view.getContext();
-                int iMo11943 = interfaceC6450.mo11943();
-                if (iMo11943 != 0 && (layoutParams2 = c6457.f17735) != null) {
-                    layoutParams2.height = context.getResources().getDisplayMetrics().heightPixels - iMo11943;
-                    c6457.f17729.updateViewLayout(c6457.f17728, c6457.f17735);
-                    return;
-                }
-                WindowManager.LayoutParams layoutParams3 = c6457.f17735;
-                if (layoutParams3 != null) {
-                    layoutParams3.height = -1;
-                    c6457.f17729.updateViewLayout(c6457.f17728, layoutParams3);
-                }
-            }
-        };
-        decorView.getViewTreeObserver().addOnGlobalLayoutListener(this.f17730);
+        this.f17710.getWidth();
+        this.f17715 = this.f17710.getHeight();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m11947() {
-        if (this.f17732.getAndSet(false)) {
-            this.f17734.getWindow().getDecorView().getViewTreeObserver().removeOnGlobalLayoutListener(this.f17730);
-            this.f17729.removeViewImmediate(this.f17728);
+    public static Bitmap m11943(Bitmap bitmap, int i, int i2) {
+        int width = bitmap.getWidth();
+        int height = bitmap.getHeight();
+        Matrix matrix = new Matrix();
+        matrix.postScale(i / width, i2 / height);
+        return Bitmap.createBitmap(bitmap, 0, 0, width, height, matrix, true);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m11944() {
+        boolean z = this.f17708;
+        C6458 c6458 = this.f17712;
+        if (z) {
+            this.f17706 = ((float) ((((double) (this.f17716.nextInt(3) + 1)) * 0.1d) + 1.0d)) * c6458.f17723;
+        } else {
+            this.f17706 = c6458.f17723;
         }
+        this.f17705 = this.f17706;
+    }
+
+    public C6457(C6458 c6458) {
+        this.f17712 = c6458;
+        this.f17706 = c6458.f17723;
+        this.f17710 = c6458.f17722;
+        this.f17708 = c6458.f17721;
+        this.f17709 = c6458.f17718;
+        this.f17707 = c6458.f17719;
     }
 }

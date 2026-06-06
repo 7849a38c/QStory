@@ -5,67 +5,67 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.ScrollView;
 import androidx.core.view.C2246;
-import p150.AbstractC7578;
-import p155.C7602;
-import p155.C7605;
+import p150.AbstractC7582;
+import p155.C7606;
+import p155.C7609;
 
 /* JADX INFO: renamed from: androidx.core.widget.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2292 extends C2246 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final /* synthetic */ int f6663;
 
-    public C2292(AbstractC7578 abstractC7578) {
+    public C2292(AbstractC7582 abstractC7582) {
         this.f6663 = 5;
     }
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
+    public final void mo3581(View view, C7606 c7606) {
         int scrollRange;
         int i = this.f6663;
         View.AccessibilityDelegate accessibilityDelegate = this.f6546;
         switch (i) {
             case 0:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
                 NestedScrollView nestedScrollView = (NestedScrollView) view;
-                c7602.m12801(ScrollView.class.getName());
+                c7606.m12814(ScrollView.class.getName());
                 if (nestedScrollView.isEnabled() && (scrollRange = nestedScrollView.getScrollRange()) > 0) {
-                    c7602.m12795(true);
+                    c7606.m12808(true);
                     if (nestedScrollView.getScrollY() > 0) {
-                        c7602.m12792(C7605.f20645);
-                        c7602.m12792(C7605.f20637);
+                        c7606.m12805(C7609.f20647);
+                        c7606.m12805(C7609.f20639);
                     }
                     if (nestedScrollView.getScrollY() < scrollRange) {
-                        c7602.m12792(C7605.f20641);
-                        c7602.m12792(C7605.f20639);
+                        c7606.m12805(C7609.f20643);
+                        c7606.m12805(C7609.f20641);
                     }
                     break;
                 }
                 break;
             case 1:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
-                c7602.m12798(null);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
+                c7606.m12811(null);
                 break;
             case 2:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
-                c7602.m12795(false);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
+                c7606.m12808(false);
                 break;
             case 3:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
-                c7602.m12798(null);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
+                c7606.m12811(null);
                 break;
             case 4:
-                AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+                AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
                 accessibilityNodeInfo.setVisibleToUser(false);
                 break;
             default:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
-                c7602.m12801(AbstractC7578.class.getName());
-                c7602.m12795(false);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
+                c7606.m12814(AbstractC7582.class.getName());
+                c7606.m12808(false);
                 break;
         }
     }
@@ -86,7 +86,7 @@ public final class C2292 extends C2246 {
                 break;
             case 5:
                 super.mo4187(view, accessibilityEvent);
-                accessibilityEvent.setClassName(AbstractC7578.class.getName());
+                accessibilityEvent.setClassName(AbstractC7582.class.getName());
                 accessibilityEvent.setScrollable(false);
                 accessibilityEvent.getEventType();
                 break;

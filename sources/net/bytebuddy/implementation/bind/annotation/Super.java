@@ -26,20 +26,20 @@ import net.bytebuddy.implementation.bytecode.StackManipulation;
 import net.bytebuddy.implementation.bytecode.assign.Assigner;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface Super {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ConstructorResolver {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Default implements ConstructorResolver {
             @Override // net.bytebuddy.implementation.bind.annotation.Super.ConstructorResolver
             public MethodDescription.InDefinedShape resolve(TypeDescription typeDescription, List<TypeDescription> list) {
@@ -50,7 +50,7 @@ public @interface Super {
                 if (methodListFilter.size() == 1) {
                     return (MethodDescription.InDefinedShape) methodListFilter.getOnly();
                 }
-                C5553.m10829("Did not discover exactly one constructor on ", typeDescription, " with parameters ", list);
+                C5553.m10830("Did not discover exactly one constructor on ", typeDescription, " with parameters ", list);
                 return null;
             }
         }
@@ -58,7 +58,7 @@ public @interface Super {
         MethodDescription.InDefinedShape resolve(TypeDescription typeDescription, List<TypeDescription> list);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Instantiation {
         CONSTRUCTOR { // from class: net.bytebuddy.implementation.bind.annotation.Super.Instantiation.1
             @Override // net.bytebuddy.implementation.bind.annotation.Super.Instantiation
@@ -66,13 +66,13 @@ public @interface Super {
                 try {
                     return new TypeProxy.ForSuperMethodByConstructor(typeDescription, ((ConstructorResolver) ((Class) loadable.getValue(Instantiation.CONSTRUCTOR_RESOLVER).load(ConstructorResolver.class.getClassLoader()).resolve(Class.class)).getConstructor(null).newInstance(null)).resolve(typeDescription, Arrays.asList((Object[]) loadable.getValue(Instantiation.CONSTRUCTOR_PARAMETERS).resolve(TypeDescription[].class))), target, ((Boolean) loadable.getValue(Instantiation.IGNORE_FINALIZER).resolve(Boolean.class)).booleanValue(), ((Boolean) loadable.getValue(Instantiation.SERIALIZABLE_PROXY).resolve(Boolean.class)).booleanValue());
                 } catch (NoSuchMethodException e) {
-                    C5553.m10827("No default constructor specified by ", ((TypeDescription) loadable.getValue(Instantiation.CONSTRUCTOR_RESOLVER).resolve(TypeDescription.class)).getName(), e);
+                    C5553.m10828("No default constructor specified by ", ((TypeDescription) loadable.getValue(Instantiation.CONSTRUCTOR_RESOLVER).resolve(TypeDescription.class)).getName(), e);
                     return null;
                 } catch (InvocationTargetException e2) {
-                    C8890.m14523("Failed to resolve constructor specified by " + loadable, e2.getTargetException());
+                    C8796.m14449("Failed to resolve constructor specified by " + loadable, e2.getTargetException());
                     return null;
                 } catch (Exception e3) {
-                    C5553.m10817("Failed to resolve constructor specified by ", loadable, e3);
+                    C5553.m10818("Failed to resolve constructor specified by ", loadable, e3);
                     return null;
                 }
             }
@@ -112,7 +112,7 @@ public @interface Super {
 
     Instantiation strategy() default Instantiation.CONSTRUCTOR;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Super> {
         INSTANCE;
 
@@ -128,14 +128,14 @@ public @interface Super {
         @Override // net.bytebuddy.implementation.bind.annotation.TargetMethodAnnotationDrivenBinder.ParameterBinder
         public MethodDelegationBinder.ParameterBinding<?> bind(AnnotationDescription.Loadable<Super> loadable, MethodDescription methodDescription, ParameterDescription parameterDescription, Implementation.Target target, Assigner assigner, Assigner.Typing typing) {
             if (parameterDescription.getType().isPrimitive() || parameterDescription.getType().isArray()) {
-                C5553.m10821(parameterDescription, " uses the @Super annotation on an invalid type");
+                C5553.m10822(parameterDescription, " uses the @Super annotation on an invalid type");
                 return null;
             }
             TypeDescription typeDescriptionResolve = TypeLocator.ForType.of((TypeDescription) loadable.getValue(PROXY_TYPE).resolve(TypeDescription.class)).resolve(target.getInstrumentedType(), parameterDescription.getType());
             if (!typeDescriptionResolve.isFinal()) {
                 return (methodDescription.isStatic() || !target.getInstrumentedType().isAssignableTo(typeDescriptionResolve)) ? MethodDelegationBinder.ParameterBinding.Illegal.INSTANCE : new MethodDelegationBinder.ParameterBinding.Anonymous(((Instantiation) ((EnumerationDescription) loadable.getValue(STRATEGY).resolve(EnumerationDescription.class)).load(Instantiation.class)).proxyFor(typeDescriptionResolve, target, loadable));
             }
-            C5880.m11233(AbstractC2442.m4566("Cannot extend final type as @Super proxy: ", typeDescriptionResolve));
+            C5919.m11250(AbstractC2442.m4566("Cannot extend final type as @Super proxy: ", typeDescriptionResolve));
             return null;
         }
 
@@ -144,10 +144,10 @@ public @interface Super {
             return Super.class;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface TypeLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForParameterType implements TypeLocator {
                 INSTANCE;
 
@@ -158,7 +158,7 @@ public @interface Super {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForType implements TypeLocator {
                 private final TypeDescription typeDescription;
@@ -177,7 +177,7 @@ public @interface Super {
                     if (!typeDescription.isPrimitive() && !typeDescription.isArray()) {
                         return new ForType(typeDescription);
                     }
-                    C5880.m11233(AbstractC2442.m4566("Cannot assign proxy to ", typeDescription));
+                    C5919.m11250(AbstractC2442.m4566("Cannot assign proxy to ", typeDescription));
                     return null;
                 }
 
@@ -199,14 +199,14 @@ public @interface Super {
                     if (zIsAssignableTo) {
                         return typeDescription2;
                     }
-                    C5553.m10829("Impossible to assign ", typeDescription2, " to parameter of type ", generic);
+                    C5553.m10830("Impossible to assign ", typeDescription2, " to parameter of type ", generic);
                     return null;
                 }
             }
 
             TypeDescription resolve(TypeDescription typeDescription, TypeDescription.Generic generic);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForInstrumentedType implements TypeLocator {
                 INSTANCE;
 

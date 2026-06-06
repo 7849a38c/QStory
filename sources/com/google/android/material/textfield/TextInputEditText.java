@@ -15,10 +15,10 @@ import androidx.appcompat.widget.C0128;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.internal.AbstractC3159;
 import java.util.Locale;
-import p268.AbstractC8263;
-import p314.AbstractC8666;
+import p268.AbstractC8266;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class TextInputEditText extends C0128 {
 
@@ -29,10 +29,10 @@ public class TextInputEditText extends C0128 {
     public final Rect f10582;
 
     public TextInputEditText(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.editTextStyle, 0), attributeSet);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.editTextStyle, 0), attributeSet);
         this.f10582 = new Rect();
         AbstractC3159.m7199(context, attributeSet, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
-        int[] iArr = AbstractC8666.f24426;
+        int[] iArr = AbstractC8669.f24428;
         AbstractC3159.m7198(context, attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, R.attr.editTextStyle, R.style.Widget_Design_TextInputEditText);
         setTextInputLayoutFocusedRectEnabled(typedArrayObtainStyledAttributes.getBoolean(0, false));

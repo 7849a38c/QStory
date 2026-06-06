@@ -4,11 +4,11 @@ import androidx.activity.AbstractC0053;
 import androidx.compose.ui.AbstractC2128;
 import androidx.compose.ui.node.AbstractC1736;
 import kotlin.Metadata;
-import p180.AbstractC7749;
-import p205.C7888;
+import p180.AbstractC7753;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/foundation/layout/飘花落叶言子苏哲楪世兰;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/foundation/layout/飘花落叶言子苏哲楪兰世;", "foundation-layout"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class C0667 extends AbstractC1736 {
@@ -36,13 +36,13 @@ final class C0667 extends AbstractC1736 {
             z = false;
         }
         if (!z2 || !z) {
-            AbstractC7749.m13070("Padding must be non-negative");
+            AbstractC7753.m13083("Padding must be non-negative");
         }
     }
 
     public final boolean equals(Object obj) {
         C0667 c0667 = obj instanceof C0667 ? (C0667) obj : null;
-        return c0667 != null && C7888.m13277(this.f1853, c0667.f1853) && C7888.m13277(this.f1851, c0667.f1851) && C7888.m13277(this.f1852, c0667.f1852) && C7888.m13277(this.f1850, c0667.f1850);
+        return c0667 != null && C7892.m13290(this.f1853, c0667.f1853) && C7892.m13290(this.f1851, c0667.f1851) && C7892.m13290(this.f1852, c0667.f1852) && C7892.m13290(this.f1850, c0667.f1850);
     }
 
     public final int hashCode() {

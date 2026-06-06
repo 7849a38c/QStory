@@ -14,12 +14,12 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p007.AbstractC6133;
-import p278.C8359;
-import p297.AbstractC8596;
+import p007.AbstractC6136;
+import p278.C8362;
+import p297.AbstractC8599;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2734 extends C2771 {
 
@@ -67,7 +67,7 @@ public final class C2734 extends C2771 {
 
     public C2734(Class cls, List list, AbstractC2761... abstractC2761Arr) {
         int i;
-        String[] strArrM14196;
+        String[] strArrM14198;
         super(cls, null, cls.getName(), 0L, null, null, null, abstractC2761Arr);
         this.f8354 = list;
         Iterator it = list.iterator();
@@ -110,21 +110,21 @@ public final class C2734 extends C2771 {
         while (it2.hasNext()) {
             Constructor constructor6 = (Constructor) it2.next();
             if (constructor6.getParameterCount() > 0) {
-                strArrM14196 = AbstractC8596.m14196(constructor6);
+                strArrM14198 = AbstractC8599.m14198(constructor6);
                 Parameter[] parameters = constructor6.getParameters();
-                C8359 c8359 = new C8359();
-                for (int i2 = 0; i2 < parameters.length && i2 < strArrM14196.length; i2++) {
-                    c8359.m13846();
-                    AbstractC2932.m6329().m5578(c8359, cls, constructor6, i2, parameters[i2]);
-                    String str = c8359.f23048;
+                C8362 c8362 = new C8362();
+                for (int i2 = 0; i2 < parameters.length && i2 < strArrM14198.length; i2++) {
+                    c8362.m13848();
+                    AbstractC2932.m6329().m5578(c8362, cls, constructor6, i2, parameters[i2]);
+                    String str = c8362.f23050;
                     if (str != null) {
-                        strArrM14196[i2] = str;
+                        strArrM14198[i2] = str;
                     }
                 }
             } else {
-                strArrM14196 = null;
+                strArrM14198 = null;
             }
-            this.f8356.add(strArrM14196);
+            this.f8356.add(strArrM14198);
         }
         AbstractC2761 abstractC2761 = null;
         for (AbstractC2761 abstractC27612 : abstractC2761Arr) {
@@ -169,7 +169,7 @@ public final class C2734 extends C2771 {
                     String strMo6055 = abstractC2898.mo6055();
                     InterfaceC2787 interfaceC2787M6352 = c2942.m6352(null, strMo6055);
                     if (interfaceC2787M6352 == null) {
-                        StringBuilder sbM11550 = AbstractC6133.m11550("autoType not support : ", strMo6055, ", offset ");
+                        StringBuilder sbM11550 = AbstractC6136.m11550("autoType not support : ", strMo6055, ", offset ");
                         sbM11550.append(abstractC2898.f9192);
                         throw new JSONException(sbM11550.toString());
                     }

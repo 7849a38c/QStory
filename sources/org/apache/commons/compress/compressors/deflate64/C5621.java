@@ -2,10 +2,10 @@ package org.apache.commons.compress.compressors.deflate64;
 
 import androidx.compose.ui.text.input.C2019;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p376.AbstractC8974;
+import p376.AbstractC8977;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.compressors.deflate64.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5621 extends AbstractC4921 {
 
@@ -36,10 +36,10 @@ public final class C5621 extends AbstractC4921 {
     public C5621(C5618 c5618, HuffmanState huffmanState, int[] iArr, int[] iArr2) {
         super(8);
         this.f15502 = c5618;
-        this.f15504 = AbstractC8974.f25217;
+        this.f15504 = AbstractC8977.f25219;
         this.f15497 = huffmanState;
-        this.f15500 = C5618.m10921(iArr);
-        this.f15499 = C5618.m10921(iArr2);
+        this.f15500 = C5618.m10922(iArr);
+        this.f15499 = C5618.m10922(iArr2);
     }
 
     @Override // kotlin.reflect.jvm.internal.types.AbstractC4921

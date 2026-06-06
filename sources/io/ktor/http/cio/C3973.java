@@ -5,10 +5,10 @@ import io.ktor.http.cio.internals.AbstractC3949;
 import io.ktor.http.cio.internals.C3952;
 import io.ktor.http.cio.internals.C3953;
 import kotlin.NotImplementedError;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3973 {
 
@@ -44,11 +44,11 @@ public final class C3973 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final C3953 m8386(int i) {
         if (i < 0) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             return null;
         }
         if (i >= this.f12217) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             return null;
         }
         int i2 = i * 8;
@@ -89,11 +89,11 @@ public final class C3973 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final C3953 m8389(int i) {
         if (i < 0) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             return null;
         }
         if (i >= this.f12217) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             return null;
         }
         int i2 = i * 8;

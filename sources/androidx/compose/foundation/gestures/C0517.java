@@ -20,19 +20,19 @@ import androidx.compose.ui.semantics.InterfaceC1944;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.reflect.InterfaceC5087;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6550;
-import p106.AbstractC7304;
+import p052.InterfaceC6553;
 import p106.AbstractC7307;
-import p106.InterfaceC7303;
-import p205.InterfaceC7891;
+import p106.AbstractC7310;
+import p106.InterfaceC7306;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲苏楪兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0517 extends AbstractC0463 implements InterfaceC7303, InterfaceC1761 {
+public final class C0517 extends AbstractC0463 implements InterfaceC7306, InterfaceC1761 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
-    public InterfaceC6550 f1517;
+    public InterfaceC6553 f1517;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
     public C0550 f1518;
@@ -99,21 +99,21 @@ public final class C0517 extends AbstractC0463 implements InterfaceC7303, Interf
         m3354(c0771);
     }
 
-    @Override // p106.InterfaceC7303
+    @Override // p106.InterfaceC7306
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
     public final boolean mo1280(KeyEvent keyEvent) {
         long jFloatToRawIntBits;
-        if (!this.f1421 || ((!AbstractC7307.m12480(AbstractC7304.m12478(keyEvent), AbstractC7307.f19463) && !AbstractC7307.m12480(AbstractC7304.m12479(keyEvent.getKeyCode()), AbstractC7307.f19464)) || AbstractC7304.m12477(keyEvent) != 2 || keyEvent.isCtrlPressed())) {
+        if (!this.f1421 || ((!AbstractC7310.m12479(AbstractC7307.m12477(keyEvent), AbstractC7310.f19464) && !AbstractC7310.m12479(AbstractC7307.m12478(keyEvent.getKeyCode()), AbstractC7310.f19465)) || AbstractC7307.m12476(keyEvent) != 2 || keyEvent.isCtrlPressed())) {
             return false;
         }
         boolean z = this.f1522.f1488 == Orientation.Vertical;
         C0524 c0524 = this.f1519;
         if (z) {
             int iM1310 = (int) (c0524.m1310() & 4294967295L);
-            jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.0f)) << 32) | (4294967295L & ((long) Float.floatToRawIntBits(AbstractC7307.m12480(AbstractC7304.m12479(keyEvent.getKeyCode()), AbstractC7307.f19464) ? iM1310 : -iM1310)));
+            jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.0f)) << 32) | (4294967295L & ((long) Float.floatToRawIntBits(AbstractC7310.m12479(AbstractC7307.m12478(keyEvent.getKeyCode()), AbstractC7310.f19465) ? iM1310 : -iM1310)));
         } else {
             int iM13102 = (int) (c0524.m1310() >> 32);
-            jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.0f)) & 4294967295L) | (((long) Float.floatToRawIntBits(AbstractC7307.m12480(AbstractC7304.m12479(keyEvent.getKeyCode()), AbstractC7307.f19464) ? iM13102 : -iM13102)) << 32);
+            jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.0f)) & 4294967295L) | (((long) Float.floatToRawIntBits(AbstractC7310.m12479(AbstractC7307.m12478(keyEvent.getKeyCode()), AbstractC7310.f19465) ? iM13102 : -iM13102)) << 32);
         }
         AbstractC5398.m10473(m3857(), null, null, new ScrollableNode$onKeyEvent$1(this, jFloatToRawIntBits, null), 3);
         return true;
@@ -244,10 +244,10 @@ public final class C0517 extends AbstractC0463 implements InterfaceC7303, Interf
             InterfaceC5087[] interfaceC5087Arr = AbstractC1946.f5754;
             interfaceC1944.mo3580(AbstractC1959.f5789, new C1941(null, c0550));
         }
-        InterfaceC6550 interfaceC6550 = this.f1517;
-        if (interfaceC6550 != null) {
+        InterfaceC6553 interfaceC6553 = this.f1517;
+        if (interfaceC6553 != null) {
             InterfaceC5087[] interfaceC5087Arr2 = AbstractC1946.f5754;
-            interfaceC1944.mo3580(AbstractC1959.f5788, interfaceC6550);
+            interfaceC1944.mo3580(AbstractC1959.f5788, interfaceC6553);
         }
     }
 
@@ -255,10 +255,10 @@ public final class C0517 extends AbstractC0463 implements InterfaceC7303, Interf
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
     public final void mo1100() {
         if (this.f6278) {
-            InterfaceC7891 interfaceC7891 = AbstractC1785.m3336(this).f5098;
+            InterfaceC7895 interfaceC7895 = AbstractC1785.m3336(this).f5098;
             C0526 c0526 = this.f1526;
             c0526.getClass();
-            c0526.f1547 = new C0333(new C0113(interfaceC7891));
+            c0526.f1547 = new C0333(new C0113(interfaceC7895));
         }
         C0554 c0554 = this.f1523;
         if (c0554 != null) {
@@ -270,7 +270,7 @@ public final class C0517 extends AbstractC0463 implements InterfaceC7303, Interf
         }
     }
 
-    @Override // p106.InterfaceC7303
+    @Override // p106.InterfaceC7306
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final boolean mo1285(KeyEvent keyEvent) {
         return false;
@@ -281,10 +281,10 @@ public final class C0517 extends AbstractC0463 implements InterfaceC7303, Interf
     public final void mo1286() {
         mo1214();
         if (this.f6278) {
-            InterfaceC7891 interfaceC7891 = AbstractC1785.m3336(this).f5098;
+            InterfaceC7895 interfaceC7895 = AbstractC1785.m3336(this).f5098;
             C0526 c0526 = this.f1526;
             c0526.getClass();
-            c0526.f1547 = new C0333(new C0113(interfaceC7891));
+            c0526.f1547 = new C0333(new C0113(interfaceC7895));
         }
         C0554 c0554 = this.f1523;
         if (c0554 != null) {

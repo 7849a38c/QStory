@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal;
 
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子哲世楪兰苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4989 implements InterfaceC6539 {
+public final class C4989 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4992 f14396;
@@ -23,7 +23,7 @@ public final class C4989 implements InterfaceC6539 {
 
     /* JADX WARN: Removed duplicated region for block: B:36:0x00c2  */
     /* JADX WARN: Removed duplicated region for block: B:67:0x0169  */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

@@ -9,11 +9,11 @@ import androidx.compose.ui.layout.InterfaceC1698;
 import androidx.compose.ui.node.AbstractC1754;
 import androidx.compose.ui.node.InterfaceC1773;
 import kotlin.collections.AbstractC4338;
-import p205.AbstractC7892;
-import p205.C7893;
+import p205.AbstractC7896;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0620 extends AbstractC2128 implements InterfaceC1773 {
 
@@ -95,7 +95,7 @@ public final class C0620 extends AbstractC2128 implements InterfaceC1773 {
             if (r6 == r1) goto L59
             r2 = r6
         L59:
-            long r6 = p205.AbstractC7892.m13284(r4, r0, r2, r3)
+            long r6 = p205.AbstractC7896.m13297(r4, r0, r2, r3)
             return r6
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.foundation.layout.C0620.m1378(androidx.compose.ui.layout.飘花落叶言子世兰哲楪苏):long");
@@ -105,105 +105,105 @@ public final class C0620 extends AbstractC2128 implements InterfaceC1773 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final int mo1073(AbstractC1754 abstractC1754, InterfaceC1698 interfaceC1698, int i) {
         long jM1378 = m1378(abstractC1754);
-        if (C7893.m13291(jM1378)) {
-            return C7893.m13297(jM1378);
+        if (C7897.m13304(jM1378)) {
+            return C7897.m13310(jM1378);
         }
         if (!this.f1726) {
-            i = AbstractC7892.m13286(i, jM1378);
+            i = AbstractC7896.m13299(i, jM1378);
         }
-        return AbstractC7892.m13279(interfaceC1698.mo3047(i), jM1378);
+        return AbstractC7896.m13292(interfaceC1698.mo3047(i), jM1378);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
     public final int mo1074(AbstractC1754 abstractC1754, InterfaceC1698 interfaceC1698, int i) {
         long jM1378 = m1378(abstractC1754);
-        if (C7893.m13290(jM1378)) {
-            return C7893.m13296(jM1378);
+        if (C7897.m13303(jM1378)) {
+            return C7897.m13309(jM1378);
         }
         if (!this.f1726) {
-            i = AbstractC7892.m13279(i, jM1378);
+            i = AbstractC7896.m13292(i, jM1378);
         }
-        return AbstractC7892.m13286(interfaceC1698.mo3048(i), jM1378);
+        return AbstractC7896.m13299(interfaceC1698.mo3048(i), jM1378);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final int mo1075(AbstractC1754 abstractC1754, InterfaceC1698 interfaceC1698, int i) {
         long jM1378 = m1378(abstractC1754);
-        if (C7893.m13291(jM1378)) {
-            return C7893.m13297(jM1378);
+        if (C7897.m13304(jM1378)) {
+            return C7897.m13310(jM1378);
         }
         if (!this.f1726) {
-            i = AbstractC7892.m13286(i, jM1378);
+            i = AbstractC7896.m13299(i, jM1378);
         }
-        return AbstractC7892.m13279(interfaceC1698.mo3044(i), jM1378);
+        return AbstractC7896.m13292(interfaceC1698.mo3044(i), jM1378);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final int mo1076(AbstractC1754 abstractC1754, InterfaceC1698 interfaceC1698, int i) {
         long jM1378 = m1378(abstractC1754);
-        if (C7893.m13290(jM1378)) {
-            return C7893.m13296(jM1378);
+        if (C7897.m13303(jM1378)) {
+            return C7897.m13309(jM1378);
         }
         if (!this.f1726) {
-            i = AbstractC7892.m13279(i, jM1378);
+            i = AbstractC7896.m13292(i, jM1378);
         }
-        return AbstractC7892.m13286(interfaceC1698.mo3049(i), jM1378);
+        return AbstractC7896.m13299(interfaceC1698.mo3049(i), jM1378);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
-        int iM13300;
-        int iM13296;
-        int iM13299;
-        int iM13297;
-        long jM13284;
+        int iM13313;
+        int iM13309;
+        int iM13312;
+        int iM13310;
+        long jM13297;
         long jM1378 = m1378(interfaceC1653);
         if (this.f1726) {
-            jM13284 = AbstractC7892.m13280(j, jM1378);
+            jM13297 = AbstractC7896.m13293(j, jM1378);
         } else {
             if (Float.isNaN(this.f1725)) {
-                iM13300 = C7893.m13300(j);
-                int iM132962 = C7893.m13296(jM1378);
-                if (iM13300 > iM132962) {
-                    iM13300 = iM132962;
+                iM13313 = C7897.m13313(j);
+                int iM133092 = C7897.m13309(jM1378);
+                if (iM13313 > iM133092) {
+                    iM13313 = iM133092;
                 }
             } else {
-                iM13300 = C7893.m13300(jM1378);
+                iM13313 = C7897.m13313(jM1378);
             }
             if (Float.isNaN(this.f1728)) {
-                iM13296 = C7893.m13296(j);
-                int iM133002 = C7893.m13300(jM1378);
-                if (iM13296 < iM133002) {
-                    iM13296 = iM133002;
+                iM13309 = C7897.m13309(j);
+                int iM133132 = C7897.m13313(jM1378);
+                if (iM13309 < iM133132) {
+                    iM13309 = iM133132;
                 }
             } else {
-                iM13296 = C7893.m13296(jM1378);
+                iM13309 = C7897.m13309(jM1378);
             }
             if (Float.isNaN(this.f1729)) {
-                iM13299 = C7893.m13299(j);
-                int iM132972 = C7893.m13297(jM1378);
-                if (iM13299 > iM132972) {
-                    iM13299 = iM132972;
+                iM13312 = C7897.m13312(j);
+                int iM133102 = C7897.m13310(jM1378);
+                if (iM13312 > iM133102) {
+                    iM13312 = iM133102;
                 }
             } else {
-                iM13299 = C7893.m13299(jM1378);
+                iM13312 = C7897.m13312(jM1378);
             }
             if (Float.isNaN(this.f1727)) {
-                iM13297 = C7893.m13297(j);
-                int iM132992 = C7893.m13299(jM1378);
-                if (iM13297 < iM132992) {
-                    iM13297 = iM132992;
+                iM13310 = C7897.m13310(j);
+                int iM133122 = C7897.m13312(jM1378);
+                if (iM13310 < iM133122) {
+                    iM13310 = iM133122;
                 }
             } else {
-                iM13297 = C7893.m13297(jM1378);
+                iM13310 = C7897.m13310(jM1378);
             }
-            jM13284 = AbstractC7892.m13284(iM13300, iM13296, iM13299, iM13297);
+            jM13297 = AbstractC7896.m13297(iM13313, iM13309, iM13312, iM13310);
         }
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(jM13284);
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(jM13297);
         return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C0595(abstractC1724Mo3045, 2));
     }
 }

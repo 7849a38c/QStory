@@ -26,22 +26,22 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.TreeMap;
 import org.xmlpull.v1.XmlPullParserException;
-import p015.C6218;
-import p230.C8044;
-import p268.AbstractC8263;
-import p305.C8621;
-import p305.C8622;
-import p305.C8623;
-import p305.C8627;
-import p305.C8633;
-import p305.C8645;
-import p305.InterfaceC8630;
-import p305.InterfaceC8640;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p015.C6221;
+import p230.C8048;
+import p268.AbstractC8266;
+import p305.C8624;
+import p305.C8625;
+import p305.C8626;
+import p305.C8630;
+import p305.C8636;
+import p305.C8648;
+import p305.InterfaceC8633;
+import p305.InterfaceC8643;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.android.material.button.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3098 extends LinearLayout {
 
@@ -64,13 +64,13 @@ public abstract class AbstractC3098 extends LinearLayout {
     public int f10161;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public C8627 f10162;
+    public C8630 f10162;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public C8623 f10163;
+    public C8626 f10163;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public C8622 f10164;
+    public C8625 f10164;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final ArrayList f10165;
@@ -82,11 +82,11 @@ public abstract class AbstractC3098 extends LinearLayout {
     public int f10167;
 
     public AbstractC3098(Context context, AttributeSet attributeSet) {
-        C8623 c8623M14277;
+        C8626 c8626M14279;
         XmlResourceParser xml;
         int next;
         int next2;
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup), attributeSet, R.attr.materialButtonToggleGroupStyle);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup), attributeSet, R.attr.materialButtonToggleGroupStyle);
         this.f10167 = 0;
         this.f10165 = new ArrayList();
         MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) this;
@@ -99,17 +99,17 @@ public abstract class AbstractC3098 extends LinearLayout {
         new ArrayList();
         this.f10157 = new ArrayList();
         Context context2 = getContext();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8666.f24442, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup, new int[0]);
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24444, R.attr.materialButtonToggleGroupStyle, R.style.Widget_Material3_MaterialButtonGroup, new int[0]);
         if (typedArrayM7195.hasValue(2)) {
             int resourceId = typedArrayM7195.getResourceId(2, 0);
-            C8627 c8627 = null;
+            C8630 c8630 = null;
             if (resourceId != 0 && context2.getResources().getResourceTypeName(resourceId).equals("xml")) {
                 try {
                     xml = context2.getResources().getXml(resourceId);
                     try {
-                        C8627 c86272 = new C8627();
-                        c86272.f24223 = new int[10][];
-                        c86272.f24222 = new C8044[10];
+                        C8630 c86302 = new C8630();
+                        c86302.f24225 = new int[10][];
+                        c86302.f24224 = new C8048[10];
                         AttributeSet attributeSetAsAttributeSet = Xml.asAttributeSet(xml);
                         do {
                             next2 = xml.next();
@@ -121,39 +121,39 @@ public abstract class AbstractC3098 extends LinearLayout {
                             throw new XmlPullParserException("No start tag found");
                         }
                         if (xml.getName().equals("selector")) {
-                            c86272.m14286(context2, xml, attributeSetAsAttributeSet, context2.getTheme());
+                            c86302.m14288(context2, xml, attributeSetAsAttributeSet, context2.getTheme());
                         }
                         xml.close();
-                        c8627 = c86272;
+                        c8630 = c86302;
                     } finally {
                     }
                 } catch (Resources.NotFoundException | IOException | XmlPullParserException unused) {
                 }
             }
-            this.f10162 = c8627;
+            this.f10162 = c8630;
         }
         if (typedArrayM7195.hasValue(6)) {
-            C8622 c8622M14267 = C8622.m14267(context2, typedArrayM7195, 6);
-            this.f10164 = c8622M14267;
-            if (c8622M14267 == null) {
+            C8625 c8625M14269 = C8625.m14269(context2, typedArrayM7195, 6);
+            this.f10164 = c8625M14269;
+            if (c8625M14269 == null) {
                 int resourceId2 = typedArrayM7195.getResourceId(6, 0);
                 int resourceId3 = typedArrayM7195.getResourceId(7, 0);
-                C8633 c8633 = new C8633(0.0f);
+                C8636 c8636 = new C8636(0.0f);
                 ContextThemeWrapper contextThemeWrapper = new ContextThemeWrapper(context2, resourceId2);
                 if (resourceId3 != 0) {
                     contextThemeWrapper.getTheme().applyStyle(resourceId3, true);
                 }
-                this.f10164 = new C6218(C8645.m14300(contextThemeWrapper.obtainStyledAttributes(AbstractC8666.f24418), c8633).m14299()).m11663();
+                this.f10164 = new C6221(C8648.m14302(contextThemeWrapper.obtainStyledAttributes(AbstractC8669.f24420), c8636).m14301()).m11663();
             }
         }
         if (typedArrayM7195.hasValue(3)) {
-            C8633 c86332 = new C8633(0.0f);
+            C8636 c86362 = new C8636(0.0f);
             int resourceId4 = typedArrayM7195.getResourceId(3, 0);
             if (resourceId4 != 0 && context2.getResources().getResourceTypeName(resourceId4).equals("xml")) {
                 try {
                     xml = context2.getResources().getXml(resourceId4);
                     try {
-                        c8623M14277 = new C8623();
+                        c8626M14279 = new C8626();
                         AttributeSet attributeSetAsAttributeSet2 = Xml.asAttributeSet(xml);
                         do {
                             next = xml.next();
@@ -165,18 +165,18 @@ public abstract class AbstractC3098 extends LinearLayout {
                             throw new XmlPullParserException("No start tag found");
                         }
                         if (xml.getName().equals("selector")) {
-                            c8623M14277.m14278(context2, xml, attributeSetAsAttributeSet2, context2.getTheme());
+                            c8626M14279.m14280(context2, xml, attributeSetAsAttributeSet2, context2.getTheme());
                         }
                         xml.close();
                     } finally {
                     }
                 } catch (Resources.NotFoundException | IOException | XmlPullParserException unused2) {
-                    c8623M14277 = C8623.m14277(c86332);
+                    c8626M14279 = C8626.m14279(c86362);
                 }
             } else {
-                c8623M14277 = C8623.m14277(C8645.m14302(typedArrayM7195, 3, c86332));
+                c8626M14279 = C8626.m14279(C8648.m14304(typedArrayM7195, 3, c86362));
             }
-            this.f10163 = c8623M14277;
+            this.f10163 = c8626M14279;
         }
         this.f10161 = typedArrayM7195.getDimensionPixelSize(1, 0);
         setChildrenDrawingOrderEnabled(true);
@@ -264,7 +264,7 @@ public abstract class AbstractC3098 extends LinearLayout {
         return new C3091(-2, -2);
     }
 
-    public C8627 getButtonSizeChange() {
+    public C8630 getButtonSizeChange() {
         return this.f10162;
     }
 
@@ -278,11 +278,11 @@ public abstract class AbstractC3098 extends LinearLayout {
         return i2;
     }
 
-    public InterfaceC8630 getInnerCornerSize() {
-        return this.f10163.f24211;
+    public InterfaceC8633 getInnerCornerSize() {
+        return this.f10163.f24213;
     }
 
-    public C8623 getInnerCornerSizeStateList() {
+    public C8626 getInnerCornerSizeStateList() {
         return this.f10163;
     }
 
@@ -294,19 +294,19 @@ public abstract class AbstractC3098 extends LinearLayout {
         return this.f10167;
     }
 
-    public C8645 getShapeAppearance() {
-        C8622 c8622 = this.f10164;
-        if (c8622 == null) {
+    public C8648 getShapeAppearance() {
+        C8625 c8625 = this.f10164;
+        if (c8625 == null) {
             return null;
         }
-        return c8622.m14275();
+        return c8625.m14277();
     }
 
     public int getSpacing() {
         return this.f10161;
     }
 
-    public C8622 getStateListShapeAppearance() {
+    public C8625 getStateListShapeAppearance() {
         return this.f10164;
     }
 
@@ -327,11 +327,11 @@ public abstract class AbstractC3098 extends LinearLayout {
             paddingBottom = 0;
         } else {
             if (getOrientation() == 1) {
-                C5880.m11230("The wrap overflow mode is not compatible to the vertical orientation.");
+                C5919.m11249("The wrap overflow mode is not compatible to the vertical orientation.");
                 return;
             }
             if (View.MeasureSpec.getMode(i) == Integer.MIN_VALUE) {
-                C5880.m11230("The wrap overflow mode is not compatible with wrap_content layout width.");
+                C5919.m11249("The wrap overflow mode is not compatible with wrap_content layout width.");
                 return;
             }
             ArrayList arrayList = this.f10157;
@@ -415,9 +415,9 @@ public abstract class AbstractC3098 extends LinearLayout {
         m7085();
     }
 
-    public void setButtonSizeChange(C8627 c8627) {
-        if (this.f10162 != c8627) {
-            this.f10162 = c8627;
+    public void setButtonSizeChange(C8630 c8630) {
+        if (this.f10162 != c8630) {
+            this.f10162 = c8630;
             m7084();
             requestLayout();
             invalidate();
@@ -432,15 +432,15 @@ public abstract class AbstractC3098 extends LinearLayout {
         }
     }
 
-    public void setInnerCornerSize(InterfaceC8630 interfaceC8630) {
-        this.f10163 = C8623.m14277(interfaceC8630);
+    public void setInnerCornerSize(InterfaceC8633 interfaceC8633) {
+        this.f10163 = C8626.m14279(interfaceC8633);
         this.f10158 = true;
         m7088();
         invalidate();
     }
 
-    public void setInnerCornerSizeStateList(C8623 c8623) {
-        this.f10163 = c8623;
+    public void setInnerCornerSizeStateList(C8626 c8626) {
+        this.f10163 = c8626;
         this.f10158 = true;
         m7088();
         invalidate();
@@ -470,8 +470,8 @@ public abstract class AbstractC3098 extends LinearLayout {
         }
     }
 
-    public void setShapeAppearance(C8645 c8645) {
-        this.f10164 = new C6218(c8645).m11663();
+    public void setShapeAppearance(C8648 c8648) {
+        this.f10164 = new C6221(c8648).m11663();
         this.f10158 = true;
         m7088();
         invalidate();
@@ -483,8 +483,8 @@ public abstract class AbstractC3098 extends LinearLayout {
         requestLayout();
     }
 
-    public void setStateListShapeAppearance(C8622 c8622) {
-        this.f10164 = c8622;
+    public void setStateListShapeAppearance(C8625 c8625) {
+        this.f10164 = c8625;
         this.f10158 = true;
         m7088();
         invalidate();
@@ -495,7 +495,7 @@ public abstract class AbstractC3098 extends LinearLayout {
     public final C3091 generateLayoutParams(AttributeSet attributeSet) {
         Context context = getContext();
         C3091 c3091 = new C3091(context, attributeSet);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24446);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24448);
         typedArrayObtainStyledAttributes.getDrawable(0);
         typedArrayObtainStyledAttributes.getText(1);
         typedArrayObtainStyledAttributes.recycle();
@@ -516,13 +516,13 @@ public abstract class AbstractC3098 extends LinearLayout {
                 ((MaterialButton) getChildAt(i3)).setWidthChangeDirection(i3 == i ? MaterialButton.WidthChangeDirection.END : i3 == i2 ? MaterialButton.WidthChangeDirection.START : MaterialButton.WidthChangeDirection.BOTH);
                 if (m7089(i3) && this.f10162 != null) {
                     MaterialButton materialButton = (MaterialButton) getChildAt(i3);
-                    C8627 c8627 = this.f10162;
+                    C8630 c8630 = this.f10162;
                     int width = materialButton.getWidth();
                     int i4 = -width;
-                    for (int i5 = 0; i5 < c8627.f24225; i5++) {
-                        C8621 c8621 = (C8621) c8627.f24222[i5].f22219;
-                        StateListSizeChange$SizeChangeType stateListSizeChange$SizeChangeType = c8621.f24200;
-                        float f = c8621.f24199;
+                    for (int i5 = 0; i5 < c8630.f24227; i5++) {
+                        C8624 c8624 = (C8624) c8630.f24224[i5].f22221;
+                        StateListSizeChange$SizeChangeType stateListSizeChange$SizeChangeType = c8624.f24202;
+                        float f = c8624.f24201;
                         if (stateListSizeChange$SizeChangeType == StateListSizeChange$SizeChangeType.PIXELS) {
                             fMax = Math.max(i4, f);
                         } else if (stateListSizeChange$SizeChangeType == StateListSizeChange$SizeChangeType.PERCENT) {
@@ -705,12 +705,12 @@ public abstract class AbstractC3098 extends LinearLayout {
                 if (materialButton.getVisibility() != 8) {
                     boolean z = i2 == firstVisibleChildIndex;
                     boolean z2 = i2 == lastVisibleChildIndex;
-                    InterfaceC8640 interfaceC8640 = this.f10164;
+                    InterfaceC8643 interfaceC8643 = this.f10164;
                     ArrayList arrayList = this.f10165;
-                    if (interfaceC8640 == null || (!z && !z2)) {
-                        interfaceC8640 = (InterfaceC8640) arrayList.get(i2);
+                    if (interfaceC8643 == null || (!z && !z2)) {
+                        interfaceC8643 = (InterfaceC8643) arrayList.get(i2);
                     }
-                    C6218 c6218 = !(interfaceC8640 instanceof C8622) ? new C6218((C8645) arrayList.get(i2)) : ((C8622) interfaceC8640).m14276();
+                    C6221 c6221 = !(interfaceC8643 instanceof C8625) ? new C6221((C8648) arrayList.get(i2)) : ((C8625) interfaceC8643).m14278();
                     boolean z3 = getOrientation() == 0;
                     boolean z4 = getLayoutDirection() == 1;
                     if (z3) {
@@ -728,26 +728,26 @@ public abstract class AbstractC3098 extends LinearLayout {
                         }
                     }
                     int i3 = ~i;
-                    C8623 c8623 = this.f10163;
+                    C8626 c8626 = this.f10163;
                     if ((i3 | 1) == i3) {
-                        c6218.f17108 = c8623;
+                        c6221.f17109 = c8626;
                     }
                     if ((i3 | 2) == i3) {
-                        c6218.f17115 = c8623;
+                        c6221.f17116 = c8626;
                     }
                     if ((i3 | 4) == i3) {
-                        c6218.f17114 = c8623;
+                        c6221.f17115 = c8626;
                     }
                     if ((i3 | 8) == i3) {
-                        c6218.f17116 = c8623;
+                        c6221.f17117 = c8626;
                     }
-                    C8622 c8622M11663 = c6218.m11663();
-                    boolean zMo14269 = c8622M11663.mo14269();
-                    C8622 c8622M14275 = c8622M11663;
-                    if (!zMo14269) {
-                        c8622M14275 = c8622M11663.m14275();
+                    C8625 c8625M11663 = c6221.m11663();
+                    boolean zMo14271 = c8625M11663.mo14271();
+                    C8625 c8625M14277 = c8625M11663;
+                    if (!zMo14271) {
+                        c8625M14277 = c8625M11663.m14277();
                     }
-                    materialButton.setShapeAppearance(c8622M14275);
+                    materialButton.setShapeAppearance(c8625M14277);
                 }
                 i2++;
             }

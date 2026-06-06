@@ -5,10 +5,10 @@ import bsh.C2632;
 import com.android.dx.util.Hex;
 import com.android.dx.util.IntList;
 import com.android.dx.util.LabeledItem;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ByteBlock implements LabeledItem {
     private final ByteCatchList catches;
@@ -19,15 +19,15 @@ public final class ByteBlock implements LabeledItem {
 
     public ByteBlock(int i, int i2, int i3, IntList intList, ByteCatchList byteCatchList) {
         if (i < 0) {
-            C5880.m11230("label < 0");
+            C5919.m11249("label < 0");
             throw null;
         }
         if (i2 < 0) {
-            C5880.m11230("start < 0");
+            C5919.m11249("start < 0");
             throw null;
         }
         if (i3 <= i2) {
-            C5880.m11230("end <= start");
+            C5919.m11249("end <= start");
             throw null;
         }
         if (intList == null) {
@@ -37,7 +37,7 @@ public final class ByteBlock implements LabeledItem {
         int size = intList.size();
         for (int i4 = 0; i4 < size; i4++) {
             if (intList.get(i4) < 0) {
-                C8173.m13646(AbstractC0053.m148(i4, "successors[", "] == "), intList.get(i4));
+                C7546.m12747(AbstractC0053.m148(i4, "successors[", "] == "), intList.get(i4));
                 throw null;
             }
         }

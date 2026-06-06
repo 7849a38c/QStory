@@ -14,12 +14,12 @@ import java.util.stream.Stream;
 import org.apache.commons.compress.archivers.zip.C5590;
 import org.apache.commons.lang3.tuple.ImmutablePair;
 import org.apache.commons.lang3.tuple.Pair;
-import p374.C8972;
-import p374.InterfaceC8971;
+import p374.C8975;
+import p374.InterfaceC8974;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class DefaultExceptionContext implements InterfaceC8971, Serializable {
+public class DefaultExceptionContext implements InterfaceC8974, Serializable {
     private static final long serialVersionUID = 20110706;
     private final List<Pair<String, Object>> contextValues = new ArrayList();
 
@@ -45,33 +45,33 @@ public class DefaultExceptionContext implements InterfaceC8971, Serializable {
         return this.contextValues.stream();
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public DefaultExceptionContext addContextValue(String str, Object obj) {
         this.contextValues.add(new ImmutablePair(str, obj));
         return this;
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public List<Pair<String, Object>> getContextEntries() {
         return this.contextValues;
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public Set<String> getContextLabels() {
-        return (Set) stream().map(new C8972(0)).collect(Collectors.toSet());
+        return (Set) stream().map(new C8975(0)).collect(Collectors.toSet());
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public List<Object> getContextValues(String str) {
         return (List) stream().filter(new C5590(str, 2)).map(new C2699(29)).collect(Collectors.toList());
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public Object getFirstContextValue(String str) {
         return stream().filter(new C5590(str, 4)).findFirst().map(new C2699(29)).orElse(null);
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public String getFormattedExceptionMessage(String str) {
         StringBuilder sb = new StringBuilder(256);
         if (str != null) {
@@ -105,7 +105,7 @@ public class DefaultExceptionContext implements InterfaceC8971, Serializable {
         return sb.toString();
     }
 
-    @Override // p374.InterfaceC8971
+    @Override // p374.InterfaceC8974
     public DefaultExceptionContext setContextValue(String str, Object obj) {
         this.contextValues.removeIf(new C5590(str, 3));
         addContextValue(str, obj);

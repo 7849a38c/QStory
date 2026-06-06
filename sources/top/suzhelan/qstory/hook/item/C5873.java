@@ -1,117 +1,38 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.text.Editable;
-import android.text.TextWatcher;
-import android.view.View;
-import android.widget.ImageView;
-import android.widget.TextView;
 import com.bumptech.glide.AbstractC3056;
-import kotlin.text.AbstractC5143;
-import p193.C7823;
-import p352.C8869;
-import p356.C8895;
-import p356.C8904;
+import de.robv.android.xposed.XposedBridge;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6293;
+import top.suzhelan.qstory.hook.api.C5811;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5873 implements TextWatcher {
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世兰楪哲苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5873 extends AbstractC6293 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f16042;
+    public final String f16045 = AbstractC3056.m6668(-3937763919867938215L);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ View f16043;
+    public final String f16046 = AbstractC3056.m6668(-3937763726594409895L);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f16044;
-
-    public /* synthetic */ C5873(int i, View view, Object obj) {
-        this.f16044 = i;
-        this.f16042 = obj;
-        this.f16043 = view;
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC3056.m6668(-3937615941064721831L);
+        classLoader.getClass();
+        C5811 c5811 = new C5811(this, 5);
+        XposedBridge.hookAllMethods(classLoader.loadClass(AbstractC3056.m6668(-3937763249853040039L)), AbstractC3056.m6668(-3937763142478857639L), c5811);
+        XposedBridge.hookAllMethods(classLoader.loadClass(AbstractC3056.m6668(-3937763249853040039L)), AbstractC3056.m6668(-3937763065169446311L), c5811);
+        XposedBridge.hookAllMethods(classLoader.loadClass(AbstractC3056.m6668(-3937763026514740647L)), AbstractC3056.m6668(-3937763142478857639L), c5811);
+        XposedBridge.hookAllMethods(classLoader.loadClass(AbstractC3056.m6668(-3937763026514740647L)), AbstractC3056.m6668(-3937763065169446311L), c5811);
     }
 
-    @Override // android.text.TextWatcher
-    public final void afterTextChanged(Editable editable) {
-        switch (this.f16044) {
-            case 0:
-                if (((C5876) this.f16042).f17374.booleanValue() && String.valueOf(editable).equals(AbstractC3056.m6668(-3540633150036397747L))) {
-                    Object parent = ((TextView) this.f16043).getParent();
-                    View view = parent instanceof View ? (View) parent : null;
-                    if (view != null) {
-                        view.setVisibility(8);
-                    }
-                    break;
-                }
-                break;
-        }
-    }
-
-    @Override // android.text.TextWatcher
-    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        int i4 = this.f16044;
-    }
-
-    @Override // android.text.TextWatcher
-    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
-        int i4 = this.f16044;
-        int i5 = 8;
-        View view = this.f16043;
-        Object obj = this.f16042;
-        switch (i4) {
-            case 0:
-                break;
-            case 1:
-                C8895 c8895 = ((C8869) obj).f25008;
-                String strValueOf = String.valueOf(charSequence);
-                c8895.getClass();
-                AbstractC3056.m6668(-3540798141205073587L);
-                c8895.f25064 = AbstractC5143.m10150(strValueOf).toString();
-                c8895.m14525();
-                ImageView imageView = (ImageView) view;
-                if (charSequence != null && charSequence.length() != 0) {
-                    i5 = 0;
-                }
-                imageView.setVisibility(i5);
-                break;
-            default:
-                C8904 c8904 = (C8904) ((C7823) obj).f21369;
-                String strValueOf2 = String.valueOf(charSequence);
-                c8904.getClass();
-                AbstractC3056.m6668(-3540798141205073587L);
-                c8904.f25086 = AbstractC5143.m10150(strValueOf2).toString();
-                c8904.m14526();
-                ImageView imageView2 = (ImageView) view;
-                if (charSequence != null && charSequence.length() != 0) {
-                    i5 = 0;
-                }
-                imageView2.setVisibility(i5);
-                break;
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    private final void m11219(Editable editable) {
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    private final void m11220(Editable editable) {
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    private final void m11215(int i, int i2, int i3, CharSequence charSequence) {
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    private final void m11216(int i, int i2, int i3, CharSequence charSequence) {
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    private final void m11217(int i, int i2, int i3, CharSequence charSequence) {
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    private final void m11218(int i, int i2, int i3, CharSequence charSequence) {
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937763340047353255L);
     }
 }

@@ -7,10 +7,10 @@ import java.util.ArrayList;
 import java.util.Map;
 import java.util.TreeMap;
 import lin.xposed.hook.javaplugin.C5553;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言苏子哲兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3711 implements InterfaceC3449 {
 
@@ -41,7 +41,7 @@ public final class C3711 implements InterfaceC3449 {
             m7984((C3703) interfaceC3440);
             return this;
         }
-        C5880.m11230("mergeFrom(MessageLite) can only merge messages of the same type.");
+        C5919.m11249("mergeFrom(MessageLite) can only merge messages of the same type.");
         return null;
     }
 
@@ -132,7 +132,7 @@ public final class C3711 implements InterfaceC3449 {
     public final void m7981(int i, C3708 c3708) {
         TreeMap treeMap = this.f11524;
         if (i <= 0) {
-            C5553.m10811(i, " is not a valid field number.");
+            C5553.m10812(i, " is not a valid field number.");
             return;
         }
         if (treeMap.containsKey(Integer.valueOf(i))) {
@@ -140,7 +140,7 @@ public final class C3711 implements InterfaceC3449 {
             return;
         }
         if (i <= 0) {
-            C5553.m10811(i, " is not a valid field number.");
+            C5553.m10812(i, " is not a valid field number.");
             return;
         }
         Integer numValueOf = Integer.valueOf(i);
@@ -192,7 +192,7 @@ public final class C3711 implements InterfaceC3449 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final void m7985(int i, int i2) {
         if (i <= 0) {
-            C5553.m10811(i, " is not a valid field number.");
+            C5553.m10812(i, " is not a valid field number.");
             return;
         }
         C3707 c3707M7982 = m7982(i);

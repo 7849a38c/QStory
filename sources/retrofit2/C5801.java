@@ -4,10 +4,10 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.Arrays;
 import java.util.Objects;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5801 implements ParameterizedType {
 
@@ -23,13 +23,13 @@ public final class C5801 implements ParameterizedType {
     public C5801(Type type, Type type2, Type... typeArr) {
         if (type2 instanceof Class) {
             if ((type == null) != (((Class) type2).getEnclosingClass() == null)) {
-                C5880.m11226();
+                C5919.m11245();
                 throw null;
             }
         }
         for (Type type3 : typeArr) {
             Objects.requireNonNull(type3, "typeArgument == null");
-            AbstractC5784.m11119(type3);
+            AbstractC5784.m11120(type3);
         }
         this.f15902 = type;
         this.f15900 = type2;
@@ -37,7 +37,7 @@ public final class C5801 implements ParameterizedType {
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof ParameterizedType) && AbstractC5784.m11118(this, (ParameterizedType) obj);
+        return (obj instanceof ParameterizedType) && AbstractC5784.m11119(this, (ParameterizedType) obj);
     }
 
     @Override // java.lang.reflect.ParameterizedType
@@ -66,15 +66,15 @@ public final class C5801 implements ParameterizedType {
         int length = typeArr.length;
         Type type = this.f15900;
         if (length == 0) {
-            return AbstractC5784.m11122(type);
+            return AbstractC5784.m11123(type);
         }
         StringBuilder sb = new StringBuilder((typeArr.length + 1) * 30);
-        sb.append(AbstractC5784.m11122(type));
+        sb.append(AbstractC5784.m11123(type));
         sb.append("<");
-        sb.append(AbstractC5784.m11122(typeArr[0]));
+        sb.append(AbstractC5784.m11123(typeArr[0]));
         for (int i = 1; i < typeArr.length; i++) {
             sb.append(", ");
-            sb.append(AbstractC5784.m11122(typeArr[i]));
+            sb.append(AbstractC5784.m11123(typeArr[i]));
         }
         sb.append(">");
         return sb.toString();

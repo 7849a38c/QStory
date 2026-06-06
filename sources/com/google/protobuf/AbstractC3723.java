@@ -1,9 +1,9 @@
 package com.google.protobuf;
 
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言苏楪世哲兰子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3723 {
 
@@ -44,7 +44,7 @@ public abstract class AbstractC3723 {
                                 if (Character.codePointAt(str, i2) < 65536) {
                                     throw new Exception(i2, length2) { // from class: com.google.protobuf.Utf8$UnpairedSurrogateException
                                         {
-                                            super(AbstractC6133.m11559(i2, length2, "Unpaired surrogate at index ", " of "));
+                                            super(AbstractC6136.m11559(i2, length2, "Unpaired surrogate at index ", " of "));
                                         }
                                     };
                                 }

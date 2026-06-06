@@ -9,9 +9,9 @@ import android.util.Log;
 import androidx.core.os.AbstractC2179;
 import androidx.versionedparcelable.CustomVersionedParcelable;
 import java.lang.reflect.InvocationTargetException;
-import p251.C8173;
+import p144.C7546;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class IconCompat extends CustomVersionedParcelable {
 
@@ -112,7 +112,7 @@ public class IconCompat extends CustomVersionedParcelable {
                     }
                 } else {
                     if (i != 2) {
-                        C8173.m13643(this, "called getResId() on ");
+                        C7546.m12745(this, "called getResId() on ");
                         return null;
                     }
                     iIntValue = this.f6434;

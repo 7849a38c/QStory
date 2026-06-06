@@ -5,30 +5,30 @@ import com.esotericsoftware.kryo.serializers.C3073;
 import com.esotericsoftware.reflectasm.ConstructorAccess;
 import java.lang.reflect.Constructor;
 import java.lang.reflect.Modifier;
-import p395.InterfaceC9129;
-import p399.InterfaceC9150;
+import p395.InterfaceC9132;
+import p399.InterfaceC9153;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class DefaultInstantiatorStrategy implements InterfaceC9150 {
-    private InterfaceC9150 fallbackStrategy;
+public class DefaultInstantiatorStrategy implements InterfaceC9153 {
+    private InterfaceC9153 fallbackStrategy;
 
-    public DefaultInstantiatorStrategy(InterfaceC9150 interfaceC9150) {
-        this.fallbackStrategy = interfaceC9150;
+    public DefaultInstantiatorStrategy(InterfaceC9153 interfaceC9153) {
+        this.fallbackStrategy = interfaceC9153;
     }
 
-    public InterfaceC9150 getFallbackInstantiatorStrategy() {
+    public InterfaceC9153 getFallbackInstantiatorStrategy() {
         return this.fallbackStrategy;
     }
 
-    @Override // p399.InterfaceC9150
-    public InterfaceC9129 newInstantiatorOf(final Class cls) {
+    @Override // p399.InterfaceC9153
+    public InterfaceC9132 newInstantiatorOf(final Class cls) {
         final Constructor declaredConstructor;
         if (!Util.isAndroid && (cls.getEnclosingClass() == null || !cls.isMemberClass() || Modifier.isStatic(cls.getModifiers()))) {
             try {
                 final ConstructorAccess constructorAccess = ConstructorAccess.get(cls);
-                return new InterfaceC9129() { // from class: com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy.1
-                    @Override // p395.InterfaceC9129
+                return new InterfaceC9132() { // from class: com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy.1
+                    @Override // p395.InterfaceC9132
                     public Object newInstance() {
                         try {
                             return constructorAccess.newInstance();
@@ -48,8 +48,8 @@ public class DefaultInstantiatorStrategy implements InterfaceC9150 {
                 declaredConstructor = cls.getDeclaredConstructor(null);
                 declaredConstructor.setAccessible(true);
             }
-            return new InterfaceC9129() { // from class: com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy.2
-                @Override // p395.InterfaceC9129
+            return new InterfaceC9132() { // from class: com.esotericsoftware.kryo.util.DefaultInstantiatorStrategy.2
+                @Override // p395.InterfaceC9132
                 public Object newInstance() {
                     try {
                         return declaredConstructor.newInstance(null);
@@ -60,9 +60,9 @@ public class DefaultInstantiatorStrategy implements InterfaceC9150 {
                 }
             };
         } catch (Exception unused3) {
-            InterfaceC9150 interfaceC9150 = this.fallbackStrategy;
-            if (interfaceC9150 != null) {
-                return interfaceC9150.newInstantiatorOf(cls);
+            InterfaceC9153 interfaceC9153 = this.fallbackStrategy;
+            if (interfaceC9153 != null) {
+                return interfaceC9153.newInstantiatorOf(cls);
             }
             if (cls.isMemberClass() && !Modifier.isStatic(cls.getModifiers())) {
                 throw new KryoException("Class cannot be created (non-static member class): " + Util.className(cls));
@@ -75,8 +75,8 @@ public class DefaultInstantiatorStrategy implements InterfaceC9150 {
         }
     }
 
-    public void setFallbackInstantiatorStrategy(InterfaceC9150 interfaceC9150) {
-        this.fallbackStrategy = interfaceC9150;
+    public void setFallbackInstantiatorStrategy(InterfaceC9153 interfaceC9153) {
+        this.fallbackStrategy = interfaceC9153;
     }
 
     public DefaultInstantiatorStrategy() {

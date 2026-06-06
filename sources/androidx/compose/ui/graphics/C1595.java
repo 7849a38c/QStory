@@ -6,11 +6,11 @@ import android.graphics.Matrix;
 import android.graphics.Paint;
 import android.graphics.Rect;
 import android.graphics.Region;
-import p112.C7324;
-import top.suzhelan.qstory.hook.item.C5880;
+import p112.C7327;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1595 implements InterfaceC1601 {
 
@@ -31,8 +31,8 @@ public final class C1595 implements InterfaceC1601 {
 
     @Override // androidx.compose.ui.graphics.InterfaceC1601
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo2668(C7324 c7324, C1609 c1609) {
-        this.f4689.saveLayer(c7324.f19544, c7324.f19543, c7324.f19542, c7324.f19541, (Paint) c1609.f4715, 31);
+    public final void mo2668(C7327 c7327, C1609 c1609) {
+        this.f4689.saveLayer(c7327.f19545, c7327.f19544, c7327.f19543, c7327.f19542, (Paint) c1609.f4715, 31);
     }
 
     @Override // androidx.compose.ui.graphics.InterfaceC1601
@@ -60,7 +60,7 @@ public final class C1595 implements InterfaceC1601 {
         if (c1614 instanceof C1614) {
             canvas.clipPath(c1614.f4724, Region.Op.INTERSECT);
         } else {
-            C5880.m11227("Unable to obtain android.graphics.Path");
+            C5919.m11247("Unable to obtain android.graphics.Path");
         }
     }
 
@@ -101,7 +101,7 @@ public final class C1595 implements InterfaceC1601 {
         if (c1614 instanceof C1614) {
             canvas.drawPath(c1614.f4724, AbstractC1581.m2884(c1609));
         } else {
-            C5880.m11227("Unable to obtain android.graphics.Path");
+            C5919.m11247("Unable to obtain android.graphics.Path");
         }
     }
 

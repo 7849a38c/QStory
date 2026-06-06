@@ -7,10 +7,10 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import kotlin.Pair;
 import kotlin.collections.AbstractC4343;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C1271 extends AbstractC1286 {
 
@@ -18,10 +18,10 @@ public class C1271 extends AbstractC1286 {
     public static final int[] f3692 = new int[0];
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final InterfaceC6554 f3693;
+    public final InterfaceC6557 f3693;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final InterfaceC6554 f3694;
+    public final InterfaceC6557 f3694;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public boolean f3695;
@@ -44,17 +44,17 @@ public class C1271 extends AbstractC1286 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public C1287 f3701;
 
-    public C1271(long j, C1287 c1287, InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542) {
+    public C1271(long j, C1287 c1287, InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572) {
         super(j, c1287);
-        this.f3694 = interfaceC6554;
-        this.f3693 = interfaceC65542;
+        this.f3694 = interfaceC6557;
+        this.f3693 = interfaceC65572;
         this.f3701 = C1287.f3763;
         this.f3698 = f3692;
         this.f3699 = 1;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲 */
-    public C1271 mo2205(InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542) {
+    public C1271 mo2205(InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572) {
         C1270 c1270;
         if (this.f3760) {
             AbstractC1392.m2528("Cannot use a disposed snapshot");
@@ -70,7 +70,7 @@ public class C1271 extends AbstractC1286 {
             AbstractC1280.f3743 = AbstractC1280.f3743.m2282(j);
             C1287 c1287Mo2194 = mo2194();
             mo2212(c1287Mo2194.m2282(j));
-            c1270 = new C1270(j, AbstractC1280.m2250(c1287Mo2194, mo2200() + 1, j), AbstractC1280.m2267(interfaceC6554, mo2193(), true), AbstractC1280.m2268(interfaceC65542, mo2203()), this);
+            c1270 = new C1270(j, AbstractC1280.m2250(c1287Mo2194, mo2200() + 1, j), AbstractC1280.m2267(interfaceC6557, mo2193(), true), AbstractC1280.m2268(interfaceC65572, mo2203()), this);
         }
         if (this.f3695 || this.f3760) {
             return c1270;
@@ -243,7 +243,7 @@ public class C1271 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: merged with bridge method [inline-methods] */
-    public InterfaceC6554 mo2193() {
+    public InterfaceC6557 mo2193() {
         return this.f3694;
     }
 
@@ -301,7 +301,7 @@ public class C1271 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public AbstractC1286 mo2196(InterfaceC6554 interfaceC6554) {
+    public AbstractC1286 mo2196(InterfaceC6557 interfaceC6557) {
         C1269 c1269;
         if (this.f3760) {
             AbstractC1392.m2528("Cannot use a disposed snapshot");
@@ -316,7 +316,7 @@ public class C1271 extends AbstractC1286 {
             long j = AbstractC1280.f3742;
             AbstractC1280.f3742 = j + 1;
             AbstractC1280.f3743 = AbstractC1280.f3743.m2282(j);
-            c1269 = new C1269(j, AbstractC1280.m2250(mo2194(), jMo2200 + 1, j), AbstractC1280.m2267(interfaceC6554, mo2193(), true), this);
+            c1269 = new C1269(j, AbstractC1280.m2250(mo2194(), jMo2200 + 1, j), AbstractC1280.m2267(interfaceC6557, mo2193(), true), this);
         }
         if (this.f3695 || this.f3760) {
             return c1269;
@@ -495,7 +495,7 @@ public class C1271 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public InterfaceC6554 mo2203() {
+    public InterfaceC6557 mo2203() {
         return this.f3693;
     }
 }

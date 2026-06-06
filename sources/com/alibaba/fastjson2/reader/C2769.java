@@ -6,10 +6,10 @@ import java.lang.annotation.Annotation;
 import java.lang.reflect.Method;
 import java.util.concurrent.atomic.AtomicBoolean;
 import java.util.function.Consumer;
-import p278.C8361;
+import p278.C8364;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2769 implements Consumer {
 
@@ -20,15 +20,15 @@ public final /* synthetic */ class C2769 implements Consumer {
     public final /* synthetic */ Annotation f8438;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ C8361 f8439;
+    public final /* synthetic */ C8364 f8439;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f8440;
 
-    public /* synthetic */ C2769(Annotation annotation, C8361 c8361, Serializable serializable, int i) {
+    public /* synthetic */ C2769(Annotation annotation, C8364 c8364, Serializable serializable, int i) {
         this.f8440 = i;
         this.f8438 = annotation;
-        this.f8439 = c8361;
+        this.f8439 = c8364;
         this.f8437 = serializable;
     }
 
@@ -36,7 +36,7 @@ public final /* synthetic */ class C2769 implements Consumer {
     public final void accept(Object obj) {
         int i = this.f8440;
         Serializable serializable = this.f8437;
-        C8361 c8361 = this.f8439;
+        C8364 c8364 = this.f8439;
         Annotation annotation = this.f8438;
         switch (i) {
             case 0:
@@ -50,14 +50,14 @@ public final /* synthetic */ class C2769 implements Consumer {
                             if (iHashCode == 2092901112 && name.equals("withPrefix")) {
                                 String str = (String) method.invoke(annotation, null);
                                 if (!str.isEmpty()) {
-                                    c8361.f23087 = str;
+                                    c8364.f23089 = str;
                                 }
                             }
                         } else if (name.equals("buildMethod")) {
-                            c8361.f23088 = AbstractC2864.m5765(cls, (String) method.invoke(annotation, null));
+                            c8364.f23090 = AbstractC2864.m5765(cls, (String) method.invoke(annotation, null));
                         }
                     } else if (name.equals("buildMethodName")) {
-                        c8361.f23088 = AbstractC2864.m5765(cls, (String) method.invoke(annotation, null));
+                        c8364.f23090 = AbstractC2864.m5765(cls, (String) method.invoke(annotation, null));
                     }
                 } catch (Throwable unused) {
                     return;
@@ -72,7 +72,7 @@ public final /* synthetic */ class C2769 implements Consumer {
                     if ("value".equals(name2)) {
                         String[] strArr = (String[]) objInvoke;
                         if (strArr.length != 0) {
-                            c8361.f23101 = strArr;
+                            c8364.f23103 = strArr;
                         }
                     } else if ("alphabetic".equals(name2)) {
                         atomicBoolean.set(((Boolean) objInvoke).booleanValue());

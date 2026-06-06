@@ -4,7 +4,7 @@ import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XC_MethodHook;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5834 extends XC_MethodHook {
 
@@ -22,16 +22,16 @@ public final class C5834 extends XC_MethodHook {
     public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
         int i = this.f15974;
         C5833 c5833 = this.f15973;
-        AbstractC3056.m6668(-3540643140130328243L);
+        AbstractC3056.m6668(-3937697365054719399L);
         methodHookParam.getClass();
         switch (i) {
             case 0:
-                if (c5833.f17374.booleanValue()) {
+                if (c5833.f17376.booleanValue()) {
                     methodHookParam.setResult((Object) null);
                 }
                 break;
             default:
-                if (c5833.f17374.booleanValue()) {
+                if (c5833.f17376.booleanValue()) {
                     methodHookParam.setResult((Object) null);
                 }
                 break;

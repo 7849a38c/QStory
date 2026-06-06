@@ -16,17 +16,17 @@ import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5451;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7324;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7327;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ContentInViewNode$launchAnimation$2", f = "ContentInViewNode.kt", l = {Opcodes.REM_INT_LIT16}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ContentInViewNode$launchAnimation$2", f = "ContentInViewNode.kt", l = {Opcodes.REM_INT_LIT16}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements InterfaceC6550 {
+final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ C0487 $animationState;
     final /* synthetic */ InterfaceC0531 $bringIntoViewSpec;
     final /* synthetic */ long $viewportAdjustmentForReverseScroll;
@@ -35,10 +35,10 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
     final /* synthetic */ C0524 this$0;
 
     /* JADX INFO: renamed from: androidx.compose.foundation.gestures.ContentInViewNode$launchAnimation$2$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;)V"}, k = 3, mv = {2, 1, 0})
-    @InterfaceC6858(c = "androidx.compose.foundation.gestures.ContentInViewNode$launchAnimation$2$1", f = "ContentInViewNode.kt", l = {Opcodes.DIV_INT_LIT8}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6550 {
+    @InterfaceC6861(c = "androidx.compose.foundation.gestures.ContentInViewNode$launchAnimation$2$1", f = "ContentInViewNode.kt", l = {Opcodes.DIV_INT_LIT8}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6553 {
         final /* synthetic */ InterfaceC5451 $animationJob;
         final /* synthetic */ C0487 $animationState;
         final /* synthetic */ InterfaceC0531 $bringIntoViewSpec;
@@ -74,7 +74,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
         public static final C5175 invokeSuspend$lambda$1(C0524 c0524, C0487 c0487, InterfaceC0531 interfaceC0531) {
             C5175 c5175;
             C0524 c05242;
-            C7324 c7324;
+            C7327 c7327;
             boolean zM1307;
             C0541 c0541 = c0524.f1539;
             while (true) {
@@ -89,13 +89,13 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
                     C4210.m8627("MutableVector is empty.");
                     return null;
                 }
-                C7324 c73242 = (C7324) ((C0535) c1224.f3520[i - 1]).f1558.invoke();
-                if (c73242 == null) {
+                C7327 c73272 = (C7327) ((C0535) c1224.f3520[i - 1]).f1558.invoke();
+                if (c73272 == null) {
                     c05242 = c0524;
                     zM1307 = true;
                 } else {
                     c05242 = c0524;
-                    zM1307 = C0524.m1307(c05242, c73242, 0L, 0L, 3);
+                    zM1307 = C0524.m1307(c05242, c73272, 0L, 0L, 3);
                 }
                 if (!zM1307) {
                     break;
@@ -104,7 +104,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
                 ((C0535) c12242.m2043(c12242.f3519 - 1)).f1557.resumeWith(Result.m8755constructorimpl(c5175));
                 c0524 = c05242;
             }
-            if (c05242.f1538 && (c7324 = (C7324) c05242.f1540.invoke()) != null && C0524.m1307(c05242, c7324, 0L, 0L, 3)) {
+            if (c05242.f1538 && (c7327 = (C7327) c05242.f1540.invoke()) != null && C0524.m1307(c05242, c7327, 0L, 0L, 3)) {
                 c05242.f1538 = false;
             }
             c0487.f1462 = C0524.m1306(c05242, interfaceC0531, 0L);
@@ -118,7 +118,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
             return anonymousClass1;
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC0557, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -147,8 +147,8 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
                 final C0524 c0524 = this.this$0;
                 C0533 c0533 = new C0533(c0524, c0487, this.$animationJob, interfaceC0557, 0);
                 final InterfaceC0531 interfaceC0531 = this.$bringIntoViewSpec;
-                ?? r1 = new InterfaceC6539() { // from class: androidx.compose.foundation.gestures.飘花落叶言子楪兰世苏哲
-                    @Override // p052.InterfaceC6539
+                ?? r1 = new InterfaceC6542() { // from class: androidx.compose.foundation.gestures.飘花落叶言子楪兰世苏哲
+                    @Override // p052.InterfaceC6542
                     public final Object invoke() {
                         return ContentInViewNode$launchAnimation$2.AnonymousClass1.invokeSuspend$lambda$1(c0524, c0487, interfaceC0531);
                     }
@@ -159,7 +159,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
                 }
             } else {
                 if (i != 1) {
-                    C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                    C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 AbstractC5184.m10206(obj);
@@ -184,7 +184,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
         return contentInViewNode$launchAnimation$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ContentInViewNode$launchAnimation$2) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -210,7 +210,7 @@ final class ContentInViewNode$launchAnimation$2 extends SuspendLambda implements
                     }
                 } else {
                     if (i != 1) {
-                        C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                        C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                         return null;
                     }
                     AbstractC5184.m10206(obj);

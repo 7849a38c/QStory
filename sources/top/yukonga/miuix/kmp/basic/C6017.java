@@ -1,36 +1,24 @@
 package top.yukonga.miuix.kmp.basic;
 
-import androidx.compose.animation.core.C0299;
-import androidx.compose.animation.core.InterfaceC0334;
-import p052.InterfaceC6539;
+import androidx.compose.foundation.layout.InterfaceC0659;
+import androidx.compose.runtime.C1324;
+import androidx.compose.runtime.InterfaceC1373;
+import kotlin.C5175;
+import p052.InterfaceC6550;
 
-/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6017 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C6013 f16443;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC6539 f16444;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC0334 f16445;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C0299 f16446;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6025 f16447;
-
-    public C6017(C6025 c6025, C0299 c0299, InterfaceC0334 interfaceC0334, InterfaceC6539 interfaceC6539) {
-        c6025.getClass();
-        interfaceC6539.getClass();
-        this.f16447 = c6025;
-        this.f16446 = c0299;
-        this.f16445 = interfaceC0334;
-        this.f16444 = interfaceC6539;
-        this.f16443 = new C6013(this);
+public final /* synthetic */ class C6017 implements InterfaceC6550 {
+    @Override // p052.InterfaceC6550
+    public final Object invoke(Object obj, Object obj2, Object obj3) {
+        InterfaceC1373 interfaceC1373 = (InterfaceC1373) obj2;
+        int iIntValue = ((Integer) obj3).intValue();
+        ((InterfaceC0659) obj).getClass();
+        C1324 c1324 = (C1324) interfaceC1373;
+        if (!c1324.m2333(iIntValue & 1, (iIntValue & 17) != 16)) {
+            c1324.m2329();
+        }
+        return C5175.f14739;
     }
 }

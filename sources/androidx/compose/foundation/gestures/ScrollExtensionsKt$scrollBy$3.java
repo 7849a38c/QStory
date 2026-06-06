@@ -7,13 +7,13 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlin.jvm.internal.Ref$LongRef;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ScrollExtensionsKt", f = "ScrollExtensions.kt", l = {98}, m = "scrollBy-d-4ec7I", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ScrollExtensionsKt", f = "ScrollExtensions.kt", l = {98}, m = "scrollBy-d-4ec7I", v = 1)
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class ScrollExtensionsKt$scrollBy$3 extends ContinuationImpl {
     Object L$0;
@@ -32,12 +32,12 @@ final class ScrollExtensionsKt$scrollBy$3 extends ContinuationImpl {
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         if (i != 0) {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             Ref$LongRef ref$LongRef = (Ref$LongRef) this.L$0;
             AbstractC5184.m10206(obj);
-            return new C7325(ref$LongRef.element);
+            return new C7328(ref$LongRef.element);
         }
         AbstractC5184.m10206(obj);
         Ref$LongRef ref$LongRef2 = new Ref$LongRef();

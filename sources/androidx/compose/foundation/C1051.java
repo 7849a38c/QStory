@@ -5,10 +5,10 @@ import androidx.activity.AbstractC0053;
 import androidx.compose.foundation.layout.InterfaceC0664;
 import androidx.compose.ui.graphics.C1599;
 import kotlin.jvm.internal.AbstractC4394;
-import p205.InterfaceC7891;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1051 implements InterfaceC1085 {
 
@@ -19,14 +19,14 @@ public final class C1051 implements InterfaceC1085 {
     public final long f3098;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC7891 f3099;
+    public final InterfaceC7895 f3099;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final Context f3100;
 
-    public C1051(Context context, InterfaceC7891 interfaceC7891, long j, InterfaceC0664 interfaceC0664) {
+    public C1051(Context context, InterfaceC7895 interfaceC7895, long j, InterfaceC0664 interfaceC0664) {
         this.f3100 = context;
-        this.f3099 = interfaceC7891;
+        this.f3099 = interfaceC7895;
         this.f3098 = j;
         this.f3097 = interfaceC0664;
     }

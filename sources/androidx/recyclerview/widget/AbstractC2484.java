@@ -10,11 +10,11 @@ import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2484 {
     static final int FLAG_ADAPTER_FULLUPDATE = 1024;
@@ -56,7 +56,7 @@ public abstract class AbstractC2484 {
         if (view != null) {
             this.itemView = view;
         } else {
-            C5880.m11230("itemView may not be null");
+            C5919.m11249("itemView may not be null");
             throw null;
         }
     }
@@ -267,7 +267,7 @@ public abstract class AbstractC2484 {
 
     public void resetInternal() {
         if (RecyclerView.f7175 && isTmpDetached()) {
-            C5553.m10825(this, "Attempting to reset temp-detached ViewHolder: ", ". ViewHolders should be fully detached before resetting.");
+            C5553.m10826(this, "Attempting to reset temp-detached ViewHolder: ", ". ViewHolders should be fully detached before resetting.");
             return;
         }
         this.mFlags = 0;
@@ -334,7 +334,7 @@ public abstract class AbstractC2484 {
     }
 
     public String toString() {
-        StringBuilder sbM11553 = AbstractC6133.m11553(getClass().isAnonymousClass() ? "ViewHolder" : getClass().getSimpleName(), "{");
+        StringBuilder sbM11553 = AbstractC6136.m11553(getClass().isAnonymousClass() ? "ViewHolder" : getClass().getSimpleName(), "{");
         sbM11553.append(Integer.toHexString(hashCode()));
         sbM11553.append(" position=");
         sbM11553.append(this.mPosition);

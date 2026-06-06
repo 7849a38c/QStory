@@ -3,13 +3,13 @@ package org.slf4j.helpers;
 import java.io.Serializable;
 import org.slf4j.Marker;
 import org.slf4j.event.Level;
-import p397.InterfaceC9147;
-import p400.AbstractC9151;
-import p400.InterfaceC9153;
+import p397.InterfaceC9150;
+import p400.AbstractC9154;
+import p400.InterfaceC9156;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractLogger implements InterfaceC9153, Serializable {
+public abstract class AbstractLogger implements InterfaceC9156, Serializable {
     private static final long serialVersionUID = -2529255052481744503L;
     protected String name;
 
@@ -66,7 +66,7 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
             return
         L2f:
             java.lang.String r7 = "non-sensical empty or null argument array"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return
         L35:
             r0 = r7
@@ -89,33 +89,33 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         handleNormalizedLoggingCall(level, marker, str, new Object[]{obj}, null);
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atDebug() {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atDebug() {
         return super.atDebug();
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atError() {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atError() {
         return super.atError();
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atInfo() {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atInfo() {
         return super.atInfo();
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atLevel(Level level) {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atLevel(Level level) {
         return super.atLevel(level);
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atTrace() {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atTrace() {
         return super.atTrace();
     }
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 atWarn() {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 atWarn() {
         return super.atWarn();
     }
 
@@ -145,48 +145,48 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isDebugEnabled();
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isDebugEnabled(Marker marker);
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public /* bridge */ /* synthetic */ boolean isEnabledForLevel(Level level) {
         return super.isEnabledForLevel(level);
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isErrorEnabled();
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isErrorEnabled(Marker marker);
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isInfoEnabled();
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isInfoEnabled(Marker marker);
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isTraceEnabled();
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isTraceEnabled(Marker marker);
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isWarnEnabled();
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public abstract /* synthetic */ boolean isWarnEnabled(Marker marker);
 
-    @Override // p400.InterfaceC9153
-    public /* bridge */ /* synthetic */ InterfaceC9147 makeLoggingEventBuilder(Level level) {
+    @Override // p400.InterfaceC9156
+    public /* bridge */ /* synthetic */ InterfaceC9150 makeLoggingEventBuilder(Level level) {
         return super.makeLoggingEventBuilder(level);
     }
 
     public Object readResolve() {
-        return AbstractC9151.m14709(getName());
+        return AbstractC9154.m14712(getName());
     }
 
     public void trace(String str, Object obj, Object obj2) {
@@ -231,7 +231,7 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void debug(String str) {
         if (isDebugEnabled()) {
             handle_0ArgsCall(Level.DEBUG, null, str, null);
@@ -244,21 +244,21 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void info(String str) {
         if (isInfoEnabled()) {
             handle_0ArgsCall(Level.INFO, null, str, null);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void trace(String str) {
         if (isTraceEnabled()) {
             handle_0ArgsCall(Level.TRACE, null, str, null);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void warn(String str) {
         if (isWarnEnabled()) {
             handle_0ArgsCall(Level.WARN, null, str, null);
@@ -295,14 +295,14 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void debug(String str, Throwable th) {
         if (isDebugEnabled()) {
             handle_0ArgsCall(Level.DEBUG, null, str, th);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void error(String str, Throwable th) {
         if (isErrorEnabled()) {
             handle_0ArgsCall(Level.ERROR, null, str, th);
@@ -321,7 +321,7 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void warn(String str, Throwable th) {
         if (isWarnEnabled()) {
             handle_0ArgsCall(Level.WARN, null, str, th);
@@ -448,35 +448,35 @@ public abstract class AbstractLogger implements InterfaceC9153, Serializable {
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void debug(Marker marker, String str, Throwable th) {
         if (isDebugEnabled(marker)) {
             handle_0ArgsCall(Level.DEBUG, marker, str, th);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void error(Marker marker, String str, Throwable th) {
         if (isErrorEnabled(marker)) {
             handle_0ArgsCall(Level.ERROR, marker, str, th);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void info(Marker marker, String str, Throwable th) {
         if (isInfoEnabled(marker)) {
             handle_0ArgsCall(Level.INFO, marker, str, th);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void trace(Marker marker, String str, Throwable th) {
         if (isTraceEnabled(marker)) {
             handle_0ArgsCall(Level.TRACE, marker, str, th);
         }
     }
 
-    @Override // p400.InterfaceC9153
+    @Override // p400.InterfaceC9156
     public void warn(Marker marker, String str, Throwable th) {
         if (isWarnEnabled(marker)) {
             handle_0ArgsCall(Level.WARN, marker, str, th);

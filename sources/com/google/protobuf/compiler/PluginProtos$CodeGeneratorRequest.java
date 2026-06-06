@@ -29,13 +29,13 @@ import java.nio.ByteBuffer;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
-import p262.AbstractC8245;
-import p262.InterfaceC8246;
-import p262.InterfaceC8248;
+import p262.AbstractC8248;
+import p262.InterfaceC8249;
+import p262.InterfaceC8251;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage implements InterfaceC8248 {
+public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage implements InterfaceC8251 {
     public static final int COMPILER_VERSION_FIELD_NUMBER = 3;
     private static final PluginProtos$CodeGeneratorRequest DEFAULT_INSTANCE;
     public static final int FILE_TO_GENERATE_FIELD_NUMBER = 1;
@@ -81,7 +81,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
     }
 
     public static final C3662 getDescriptor() {
-        return AbstractC8245.f22837;
+        return AbstractC8248.f22839;
     }
 
     public static C3324 newBuilder(PluginProtos$CodeGeneratorRequest pluginProtos$CodeGeneratorRequest) {
@@ -118,39 +118,39 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         return false;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public PluginProtos$Version getCompilerVersion() {
         PluginProtos$Version pluginProtos$Version = this.compilerVersion_;
         return pluginProtos$Version == null ? PluginProtos$Version.getDefaultInstance() : pluginProtos$Version;
     }
 
-    @Override // p262.InterfaceC8248
-    public InterfaceC8246 getCompilerVersionOrBuilder() {
+    @Override // p262.InterfaceC8251
+    public InterfaceC8249 getCompilerVersionOrBuilder() {
         PluginProtos$Version pluginProtos$Version = this.compilerVersion_;
         return pluginProtos$Version == null ? PluginProtos$Version.getDefaultInstance() : pluginProtos$Version;
     }
 
     @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
     public C3662 getDescriptorForType() {
-        return AbstractC8245.f22837;
+        return AbstractC8248.f22839;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public String getFileToGenerate(int i) {
         return this.fileToGenerate_.get(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public ByteString getFileToGenerateBytes(int i) {
         return this.fileToGenerate_.m7510(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public int getFileToGenerateCount() {
         return this.fileToGenerate_.f11033.size();
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public String getParameter() {
         Object obj = this.parameter_;
         if (obj instanceof String) {
@@ -164,7 +164,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         return stringUtf8;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public ByteString getParameterBytes() {
         Object obj = this.parameter_;
         if (!(obj instanceof String)) {
@@ -180,27 +180,27 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         return PARSER;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public DescriptorProtos$FileDescriptorProto getProtoFile(int i) {
         return this.protoFile_.get(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public int getProtoFileCount() {
         return this.protoFile_.size();
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public List<DescriptorProtos$FileDescriptorProto> getProtoFileList() {
         return this.protoFile_;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public InterfaceC3492 getProtoFileOrBuilder(int i) {
         return this.protoFile_.get(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public List<? extends InterfaceC3492> getProtoFileOrBuilderList() {
         return this.protoFile_;
     }
@@ -236,37 +236,37 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         return serializedSize;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public DescriptorProtos$FileDescriptorProto getSourceFileDescriptors(int i) {
         return this.sourceFileDescriptors_.get(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public int getSourceFileDescriptorsCount() {
         return this.sourceFileDescriptors_.size();
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public List<DescriptorProtos$FileDescriptorProto> getSourceFileDescriptorsList() {
         return this.sourceFileDescriptors_;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public InterfaceC3492 getSourceFileDescriptorsOrBuilder(int i) {
         return this.sourceFileDescriptors_.get(i);
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public List<? extends InterfaceC3492> getSourceFileDescriptorsOrBuilderList() {
         return this.sourceFileDescriptors_;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public boolean hasCompilerVersion() {
         return (this.bitField0_ & 2) != 0;
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public boolean hasParameter() {
         return (this.bitField0_ & 1) != 0;
     }
@@ -300,7 +300,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
 
     @Override // com.google.protobuf.GeneratedMessage
     public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC8245.f22836;
+        C3618 c3618 = AbstractC8248.f22838;
         c3618.m7840(PluginProtos$CodeGeneratorRequest.class, C3324.class);
         return c3618;
     }
@@ -361,8 +361,8 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.compiler.PluginProtos$CodeGeneratorRequest$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-    public static final class C3324 extends GeneratedMessage.AbstractC3304 implements InterfaceC8248 {
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    public static final class C3324 extends GeneratedMessage.AbstractC3304 implements InterfaceC8251 {
         private int bitField0_;
         private C3341 compilerVersionBuilder_;
         private PluginProtos$Version compilerVersion_;
@@ -448,7 +448,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         }
 
         public static final C3662 getDescriptor() {
-            return AbstractC8245.f22837;
+            return AbstractC8248.f22839;
         }
 
         private C3341 internalGetCompilerVersionFieldBuilder() {
@@ -667,7 +667,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return this;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public PluginProtos$Version getCompilerVersion() {
             C3341 c3341 = this.compilerVersionBuilder_;
             if (c3341 != null) {
@@ -683,11 +683,11 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return (PluginProtos$Version.C3327) internalGetCompilerVersionFieldBuilder().m7394();
         }
 
-        @Override // p262.InterfaceC8248
-        public InterfaceC8246 getCompilerVersionOrBuilder() {
+        @Override // p262.InterfaceC8251
+        public InterfaceC8249 getCompilerVersionOrBuilder() {
             C3341 c3341 = this.compilerVersionBuilder_;
             if (c3341 != null) {
-                return (InterfaceC8246) c3341.m7392();
+                return (InterfaceC8249) c3341.m7392();
             }
             PluginProtos$Version pluginProtos$Version = this.compilerVersion_;
             return pluginProtos$Version == null ? PluginProtos$Version.getDefaultInstance() : pluginProtos$Version;
@@ -695,31 +695,31 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
 
         @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
         public C3662 getDescriptorForType() {
-            return AbstractC8245.f22837;
+            return AbstractC8248.f22839;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public String getFileToGenerate(int i) {
             return this.fileToGenerate_.get(i);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public ByteString getFileToGenerateBytes(int i) {
             return this.fileToGenerate_.m7510(i);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public int getFileToGenerateCount() {
             return this.fileToGenerate_.f11033.size();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public InterfaceC3376 getFileToGenerateList() {
             this.fileToGenerate_.m7800();
             return this.fileToGenerate_;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public String getParameter() {
             Object obj = this.parameter_;
             if (obj instanceof String) {
@@ -733,7 +733,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return stringUtf8;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public ByteString getParameterBytes() {
             Object obj = this.parameter_;
             if (!(obj instanceof String)) {
@@ -744,7 +744,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return byteStringCopyFromUtf8;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public DescriptorProtos$FileDescriptorProto getProtoFile(int i) {
             C3362 c3362 = this.protoFileBuilder_;
             return c3362 == null ? this.protoFile_.get(i) : (DescriptorProtos$FileDescriptorProto) c3362.m7479(i, false);
@@ -758,31 +758,31 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return internalGetProtoFileFieldBuilder().m7487();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public int getProtoFileCount() {
             C3362 c3362 = this.protoFileBuilder_;
             return c3362 == null ? this.protoFile_.size() : c3362.f11007.size();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public List<DescriptorProtos$FileDescriptorProto> getProtoFileList() {
             C3362 c3362 = this.protoFileBuilder_;
             return c3362 == null ? Collections.unmodifiableList(this.protoFile_) : c3362.m7478();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public InterfaceC3492 getProtoFileOrBuilder(int i) {
             C3362 c3362 = this.protoFileBuilder_;
             return c3362 == null ? this.protoFile_.get(i) : (InterfaceC3492) c3362.m7482(i);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public List<? extends InterfaceC3492> getProtoFileOrBuilderList() {
             C3362 c3362 = this.protoFileBuilder_;
             return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.protoFile_);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public DescriptorProtos$FileDescriptorProto getSourceFileDescriptors(int i) {
             C3362 c3362 = this.sourceFileDescriptorsBuilder_;
             return c3362 == null ? this.sourceFileDescriptors_.get(i) : (DescriptorProtos$FileDescriptorProto) c3362.m7479(i, false);
@@ -796,43 +796,43 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
             return internalGetSourceFileDescriptorsFieldBuilder().m7487();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public int getSourceFileDescriptorsCount() {
             C3362 c3362 = this.sourceFileDescriptorsBuilder_;
             return c3362 == null ? this.sourceFileDescriptors_.size() : c3362.f11007.size();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public List<DescriptorProtos$FileDescriptorProto> getSourceFileDescriptorsList() {
             C3362 c3362 = this.sourceFileDescriptorsBuilder_;
             return c3362 == null ? Collections.unmodifiableList(this.sourceFileDescriptors_) : c3362.m7478();
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public InterfaceC3492 getSourceFileDescriptorsOrBuilder(int i) {
             C3362 c3362 = this.sourceFileDescriptorsBuilder_;
             return c3362 == null ? this.sourceFileDescriptors_.get(i) : (InterfaceC3492) c3362.m7482(i);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public List<? extends InterfaceC3492> getSourceFileDescriptorsOrBuilderList() {
             C3362 c3362 = this.sourceFileDescriptorsBuilder_;
             return c3362 != null ? c3362.m7483() : Collections.unmodifiableList(this.sourceFileDescriptors_);
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public boolean hasCompilerVersion() {
             return (this.bitField0_ & 16) != 0;
         }
 
-        @Override // p262.InterfaceC8248
+        @Override // p262.InterfaceC8251
         public boolean hasParameter() {
             return (this.bitField0_ & 2) != 0;
         }
 
         @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
         public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC8245.f22836;
+            C3618 c3618 = AbstractC8248.f22838;
             c3618.m7840(PluginProtos$CodeGeneratorRequest.class, C3324.class);
             return c3618;
         }
@@ -1232,7 +1232,7 @@ public final class PluginProtos$CodeGeneratorRequest extends GeneratedMessage im
         }
     }
 
-    @Override // p262.InterfaceC8248
+    @Override // p262.InterfaceC8251
     public InterfaceC3376 getFileToGenerateList() {
         return this.fileToGenerate_;
     }

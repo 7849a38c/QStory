@@ -26,18 +26,18 @@ import kotlin.io.AbstractC4380;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5143;
 import net.bytebuddy.pool.TypePool;
-import p052.InterfaceC6554;
-import p236.AbstractC8106;
-import p236.AbstractC8117;
-import p236.C8094;
-import p236.C8120;
-import p265.C8256;
-import p400.InterfaceC9153;
+import p052.InterfaceC6557;
+import p236.AbstractC8110;
+import p236.AbstractC8121;
+import p236.C8098;
+import p236.C8124;
+import p265.C8259;
+import p400.InterfaceC9156;
 
 /* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C3806 implements InterfaceC6554 {
+public final /* synthetic */ class C3806 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f11991;
@@ -46,14 +46,14 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
         this.f11991 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f11991;
         C5175 c5175 = C5175.f14739;
         int iIntValue = 0;
         switch (i) {
             case 0:
-                ((C8256) obj).getClass();
+                ((C8259) obj).getClass();
                 return Double.valueOf(50.0d);
             case 1:
                 throw AbstractC0053.m158(obj);
@@ -86,9 +86,9 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
                 charSequence2.getClass();
                 return Integer.valueOf(charSequence2.length());
             case 13:
-                C8094 c8094 = (C8094) obj;
-                c8094.getClass();
-                return Integer.valueOf(c8094.f22374.length());
+                C8098 c8098 = (C8098) obj;
+                c8098.getClass();
+                return Integer.valueOf(c8098.f22376.length());
             case 14:
                 return c5175;
             case 15:
@@ -97,7 +97,7 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
             case 16:
                 URL url = (URL) obj;
                 url.getClass();
-                C8120 c8120 = C8120.f22424;
+                C8124 c8124 = C8124.f22426;
                 String path = url.getPath();
                 path.getClass();
                 InterfaceC5183 interfaceC5183 = AbstractC4122.f12510;
@@ -116,7 +116,7 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
                     }
                 }
                 int iM10151 = AbstractC5143.m10151(path, TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, iIntValue, 4);
-                return AbstractC8117.m13545(AbstractC8117.m13547(iM10151 >= 0 ? path.substring(iM10151) : ""));
+                return AbstractC8121.m13557(AbstractC8121.m13559(iM10151 >= 0 ? path.substring(iM10151) : ""));
             case 17:
                 ((URL) obj).getClass();
                 return EmptyList.INSTANCE;
@@ -126,8 +126,8 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
             case 19:
                 File file = (File) obj;
                 file.getClass();
-                C8120 c81202 = C8120.f22424;
-                return AbstractC8117.m13545(AbstractC8117.m13547(AbstractC4380.m8881(file)));
+                C8124 c81242 = C8124.f22426;
+                return AbstractC8121.m13557(AbstractC8121.m13559(AbstractC4380.m8881(file)));
             case 20:
                 ((File) obj).getClass();
                 return EmptyList.INSTANCE;
@@ -142,7 +142,7 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
             case 23:
                 String str2 = (String) obj;
                 str2.getClass();
-                return (AbstractC5143.m10172(str2, '{') && AbstractC5143.m10172(str2, '}')) ? new C4158(str2, RoutingPathSegmentKind.Parameter) : new C4158(AbstractC8106.m13537(0, 0, str2, 7), RoutingPathSegmentKind.Constant);
+                return (AbstractC5143.m10172(str2, '{') && AbstractC5143.m10172(str2, '}')) ? new C4158(str2, RoutingPathSegmentKind.Parameter) : new C4158(AbstractC8110.m13549(0, 0, str2, 7), RoutingPathSegmentKind.Constant);
             case 24:
                 List list = (List) obj;
                 list.getClass();
@@ -154,8 +154,8 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
             case 26:
                 C4137 c4137 = (C4137) obj;
                 c4137.getClass();
-                InterfaceC9153 interfaceC9153 = AbstractC4143.f12557;
-                if (interfaceC9153.isTraceEnabled()) {
+                InterfaceC9156 interfaceC9156 = AbstractC4143.f12557;
+                if (interfaceC9156.isTraceEnabled()) {
                     ArrayList arrayList = c4137.f12537;
                     StringBuilder sb = new StringBuilder();
                     sb.append(c4137.toString());
@@ -185,7 +185,7 @@ public final /* synthetic */ class C3806 implements InterfaceC6554 {
                         sb2.append(abstractC4138);
                         sb.append(sb2.toString());
                     }
-                    interfaceC9153.trace(sb.toString());
+                    interfaceC9156.trace(sb.toString());
                 }
                 return c5175;
             case 27:

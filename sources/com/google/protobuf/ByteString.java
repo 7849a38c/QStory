@@ -22,11 +22,11 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import org.slf4j.Marker;
-import p007.AbstractC6133;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class ByteString implements Iterable<Byte>, Serializable {
     static final int CONCATENATE_BY_COPY_SIZE = 128;
@@ -47,7 +47,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     private static ByteString balancedConcat(Iterator<ByteString> it, int i) {
         if (i < 1) {
             Locale locale = Locale.ROOT;
-            C5880.m11230(AbstractC0053.m161(i, "length (", ") must be >= 1"));
+            C5919.m11249(AbstractC0053.m161(i, "length (", ") must be >= 1"));
             return null;
         }
         if (i == 1) {
@@ -60,9 +60,9 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
     public static void checkIndex(int i, int i2) {
         if (((i2 - (i + 1)) | i) < 0) {
             if (i >= 0) {
-                throw new ArrayIndexOutOfBoundsException(AbstractC6133.m11559(i, i2, "Index > length: ", ", "));
+                throw new ArrayIndexOutOfBoundsException(AbstractC6136.m11559(i, i2, "Index > length: ", ", "));
             }
-            throw new ArrayIndexOutOfBoundsException(AbstractC6133.m11556(i, "Index < 0: "));
+            throw new ArrayIndexOutOfBoundsException(AbstractC6136.m11556(i, "Index < 0: "));
         }
     }
 
@@ -72,14 +72,14 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             return i4;
         }
         if (i < 0) {
-            C8173.m13642(AbstractC0053.m161(i, "Beginning index: ", " < 0"));
+            C7546.m12743(AbstractC0053.m161(i, "Beginning index: ", " < 0"));
             return 0;
         }
         if (i2 < i) {
-            C8173.m13642(AbstractC6133.m11559(i, i2, "Beginning index larger than ending index: ", ", "));
+            C7546.m12743(AbstractC6136.m11559(i, i2, "Beginning index larger than ending index: ", ", "));
             return 0;
         }
-        C8173.m13642(AbstractC6133.m11559(i2, i3, "End index: ", " >= "));
+        C7546.m12743(AbstractC6136.m11559(i2, i3, "End index: ", " >= "));
         return 0;
     }
 
@@ -111,7 +111,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         if (iHexDigit != -1) {
             return iHexDigit;
         }
-        StringBuilder sbM11550 = AbstractC6133.m11550("Invalid hexString ", str, " must only contain [0-9a-fA-F] but contained ");
+        StringBuilder sbM11550 = AbstractC6136.m11550("Invalid hexString ", str, " must only contain [0-9a-fA-F] but contained ");
         sbM11550.append(str.charAt(i));
         sbM11550.append(" at index ");
         sbM11550.append(i);
@@ -120,7 +120,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
     public static ByteString fromHex(String str) {
         if (str.length() % 2 != 0) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("Invalid hexString ", str, " of length ");
+            StringBuilder sbM11550 = AbstractC6136.m11550("Invalid hexString ", str, " of length ");
             sbM11550.append(str.length());
             sbM11550.append(" must be even.");
             throw new NumberFormatException(sbM11550.toString());
@@ -394,7 +394,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
 
     public abstract void writeToReverse(AbstractC3538 abstractC3538);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class LeafByteString extends ByteString {
         private static final long serialVersionUID = 1;
 
@@ -432,7 +432,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         return new C3468(i);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class BoundedByteString extends LeafByteString {
         private static final long serialVersionUID = 1;
         private final byte[] bytes;
@@ -489,7 +489,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             }
             int i3 = i + i2;
             if (i3 > byteString.size()) {
-                C8173.m13646(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
+                C7546.m12747(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
                 return false;
             }
             if (byteString instanceof LiteralByteString) {
@@ -567,7 +567,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class LiteralByteString extends LeafByteString {
         private static final long serialVersionUID = 1;
         private final byte[] bytes;
@@ -615,7 +615,7 @@ public abstract class ByteString implements Iterable<Byte>, Serializable {
             }
             int i3 = i + i2;
             if (i3 > byteString.size()) {
-                C8173.m13646(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
+                C7546.m12747(AbstractC0053.m151(i, i2, "Ran off end of other: ", ", ", ", "), byteString.size());
                 return false;
             }
             if (byteString instanceof LiteralByteString) {

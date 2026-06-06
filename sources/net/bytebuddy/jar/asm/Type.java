@@ -5,9 +5,9 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class Type {
     public static final int ARRAY = 9;
@@ -75,7 +75,7 @@ public final class Type {
             c = 'F';
         } else {
             if (cls != Long.TYPE) {
-                C5553.m10812();
+                C5553.m10813();
                 return;
             }
             c = 'J';
@@ -225,7 +225,7 @@ public final class Type {
         if (cls == Long.TYPE) {
             return LONG_TYPE;
         }
-        C5553.m10812();
+        C5553.m10813();
         return null;
     }
 
@@ -266,7 +266,7 @@ public final class Type {
             case 'D':
                 return DOUBLE_TYPE;
             default:
-                C5880.m11230(stringConcat$0(str));
+                C5919.m11249(stringConcat$0(str));
                 return null;
         }
     }
@@ -342,7 +342,7 @@ public final class Type {
                 return this.valueBuffer.substring(this.valueBegin, this.valueEnd).replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
             case 11:
             default:
-                C5553.m10812();
+                C5553.m10813();
                 return null;
         }
     }
@@ -373,7 +373,7 @@ public final class Type {
             switch (this.sort) {
                 case 0:
                 case 11:
-                    C5553.m10824();
+                    C5553.m10825();
                     return 0;
                 case 1:
                 case 3:
@@ -395,7 +395,7 @@ public final class Type {
                 case 12:
                     return i + 4;
                 default:
-                    C5553.m10812();
+                    C5553.m10813();
                     return 0;
             }
         }
@@ -404,7 +404,7 @@ public final class Type {
                 if (i == 172) {
                     return 177;
                 }
-                C5553.m10824();
+                C5553.m10825();
                 return 0;
             case 1:
             case 2:
@@ -424,13 +424,13 @@ public final class Type {
                 if (i == 21 || i == 54 || i == 172) {
                     return i + 4;
                 }
-                C5553.m10824();
+                C5553.m10825();
                 return 0;
             case 11:
-                C5553.m10824();
+                C5553.m10825();
                 return 0;
             default:
-                C5553.m10812();
+                C5553.m10813();
                 return 0;
         }
     }
@@ -454,7 +454,7 @@ public final class Type {
                 return 2;
             case 11:
             default:
-                C5553.m10812();
+                C5553.m10813();
                 return 0;
         }
     }

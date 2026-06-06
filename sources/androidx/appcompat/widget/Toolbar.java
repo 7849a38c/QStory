@@ -34,12 +34,12 @@ import com.bumptech.glide.AbstractC3054;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p188.AbstractC7768;
-import p190.C7795;
-import p190.MenuC7797;
-import p192.C7812;
+import p188.AbstractC7772;
+import p190.C7799;
+import p190.MenuC7801;
+import p192.C7816;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Toolbar extends ViewGroup {
 
@@ -181,7 +181,7 @@ public class Toolbar extends ViewGroup {
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
     public C0146 f524;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C0155();
 
@@ -216,7 +216,7 @@ public class Toolbar extends ViewGroup {
         this.f523 = new C0138(this);
         this.f518 = new RunnableC0062(this, 3);
         Context context2 = getContext();
-        int[] iArr = AbstractC7768.f21093;
+        int[] iArr = AbstractC7772.f21095;
         C0108 c0108M353 = C0108.m353(R.attr.toolbarStyle, 0, context2, attributeSet, iArr);
         AbstractC2270.m4233(this, context, iArr, attributeSet, (TypedArray) c0108M353.f320, R.attr.toolbarStyle);
         TypedArray typedArray = (TypedArray) c0108M353.f320;
@@ -317,7 +317,7 @@ public class Toolbar extends ViewGroup {
     }
 
     private MenuInflater getMenuInflater() {
-        return new C7812(getContext());
+        return new C7816(getContext());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
@@ -385,7 +385,7 @@ public class Toolbar extends ViewGroup {
         Context context = getContext();
         C0160 c0160 = new C0160(context, attributeSet);
         c0160.f647 = 0;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7768.f21089);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21091);
         c0160.f647 = typedArrayObtainStyledAttributes.getInt(0, 0);
         typedArrayObtainStyledAttributes.recycle();
         c0160.f646 = 0;
@@ -451,9 +451,9 @@ public class Toolbar extends ViewGroup {
     }
 
     public int getCurrentContentInsetEnd() {
-        MenuC7797 menuC7797;
+        MenuC7801 menuC7801;
         ActionMenuView actionMenuView = this.f511;
-        return (actionMenuView == null || (menuC7797 = actionMenuView.f461) == null || !menuC7797.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f488, 0));
+        return (actionMenuView == null || (menuC7801 = actionMenuView.f461) == null || !menuC7801.hasVisibleItems()) ? getContentInsetEnd() : Math.max(getContentInsetEnd(), Math.max(this.f488, 0));
     }
 
     public int getCurrentContentInsetLeft() {
@@ -756,9 +756,9 @@ public class Toolbar extends ViewGroup {
         SavedState savedState = (SavedState) parcelable;
         super.onRestoreInstanceState(savedState.f6698);
         ActionMenuView actionMenuView = this.f511;
-        MenuC7797 menuC7797 = actionMenuView != null ? actionMenuView.f461 : null;
+        MenuC7801 menuC7801 = actionMenuView != null ? actionMenuView.f461 : null;
         int i = savedState.f526;
-        if (i != 0 && this.f522 != null && menuC7797 != null && (menuItemFindItem = menuC7797.findItem(i)) != null) {
+        if (i != 0 && this.f522 != null && menuC7801 != null && (menuItemFindItem = menuC7801.findItem(i)) != null) {
             menuItemFindItem.expandActionView();
         }
         if (savedState.f525) {
@@ -810,11 +810,11 @@ public class Toolbar extends ViewGroup {
 
     @Override // android.view.View
     public final Parcelable onSaveInstanceState() {
-        C7795 c7795;
+        C7799 c7799;
         SavedState savedState = new SavedState(super.onSaveInstanceState());
         C0159 c0159 = this.f522;
-        if (c0159 != null && (c7795 = c0159.f643) != null) {
-            savedState.f526 = c7795.f21245;
+        if (c0159 != null && (c7799 = c0159.f643) != null) {
+            savedState.f526 = c7799.f21247;
         }
         savedState.f525 = m506();
         return savedState;
@@ -1107,12 +1107,12 @@ public class Toolbar extends ViewGroup {
         m492();
         ActionMenuView actionMenuView = this.f511;
         if (actionMenuView.f461 == null) {
-            MenuC7797 menuC7797 = (MenuC7797) actionMenuView.getMenu();
+            MenuC7801 menuC7801 = (MenuC7801) actionMenuView.getMenu();
             if (this.f522 == null) {
                 this.f522 = new C0159(this);
             }
             this.f511.setExpandedActionViewsExclusive(true);
-            menuC7797.m13114(this.f522, this.f496);
+            menuC7801.m13127(this.f522, this.f496);
             m501();
         }
     }

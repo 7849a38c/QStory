@@ -42,46 +42,46 @@ import lin.xposed.hook.util.qq.QQMsgService;
 import lin.xposed.hook.util.qq.QQNTSendMsgUtils;
 import lin.xposed.hook.util.qq.QQNTTroopTool;
 import lin.xposed.hook.util.qq.QQSessionUtils;
-import p004.AbstractC6095;
-import p007.AbstractC6133;
-import p010.AbstractC6151;
+import p004.AbstractC6098;
+import p007.AbstractC6136;
 import p010.AbstractC6154;
-import p010.C6155;
-import p013.C6174;
-import p015.C6195;
-import p015.C6197;
-import p015.C6201;
-import p015.C6213;
-import p015.C6217;
-import p015.C6221;
-import p024.AbstractC6287;
-import p032.AbstractC6313;
-import p032.AbstractC6314;
-import p032.C6312;
-import p035.AbstractC6336;
-import p036.AbstractC6350;
-import p037.C6365;
-import p138.AbstractC7526;
-import p138.C7527;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
-import p338.C8806;
-import p342.C8820;
-import p346.AbstractC8844;
-import p346.AbstractC8846;
-import p346.C8845;
-import p350.AbstractC8862;
-import p350.C8863;
-import p350.C8864;
-import p392.AbstractC9118;
+import p010.AbstractC6157;
+import p010.C6158;
+import p013.C6177;
+import p015.C6198;
+import p015.C6200;
+import p015.C6204;
+import p015.C6216;
+import p015.C6220;
+import p015.C6224;
+import p024.AbstractC6291;
+import p032.AbstractC6317;
+import p032.AbstractC6318;
+import p032.C6316;
+import p035.AbstractC6340;
+import p036.AbstractC6353;
+import p037.C6368;
+import p138.AbstractC7529;
+import p138.C7530;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
+import p338.C8810;
+import p342.C8824;
+import p346.AbstractC8848;
+import p346.AbstractC8850;
+import p346.C8849;
+import p350.AbstractC8866;
+import p350.C8867;
+import p350.C8868;
 import p392.AbstractC9121;
-import p392.C9114;
-import p392.C9116;
-import p392.C9122;
-import top.suzhelan.qstory.hook.item.C5880;
+import p392.AbstractC9124;
+import p392.C9117;
+import p392.C9119;
+import p392.C9125;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.plugin.entity.NewFriendInfo;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQNTPluginMethod {
     private final PluginOutput errorOutput;
@@ -119,13 +119,13 @@ public class QQNTPluginMethod {
     }
 
     public void deleteMsg(Object obj) {
-        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6287.f17373.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
+        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6291.f17375.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
         Object groupContact = message.IsGroup ? QQSessionUtils.QQNT.getGroupContact(message.GroupUin) : QQSessionUtils.QQNT.getFriendContact(message.UserUin);
         try {
             if (obj instanceof MessageData) {
                 obj = message.msg;
             }
-            Long l = (Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540511538037411507L), obj);
+            Long l = (Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937565221795923367L), obj);
             l.getClass();
             ArrayList arrayList = new ArrayList();
             arrayList.add(l);
@@ -161,9 +161,9 @@ public class QQNTPluginMethod {
 
     public void forwardMsg(String str, String str2, Object obj) {
         Object objCreateContact = PluginSendMsgTool.createContact(str, str2);
-        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6287.f17373.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
+        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6291.f17375.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
         Object objCreateContact2 = PluginSendMsgTool.createContact(message.GroupUin, message.UserUin);
-        Long l = (Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540511538037411507L), message.msg);
+        Long l = (Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937565221795923367L), message.msg);
         l.getClass();
         ArrayList arrayList = new ArrayList();
         arrayList.add(l);
@@ -173,7 +173,7 @@ public class QQNTPluginMethod {
     }
 
     public Activity getActivity() {
-        return AbstractC7734.m13018();
+        return AbstractC7738.m13031();
     }
 
     public long getBKN(String str) {
@@ -243,7 +243,7 @@ public class QQNTPluginMethod {
     }
 
     public String getFriendRKey() {
-        return C6365.f17501;
+        return C6368.f17502;
     }
 
     public String getGTK(String str) {
@@ -251,39 +251,39 @@ public class QQNTPluginMethod {
     }
 
     public GroupInfo getGroupInfo(String str) {
-        Object objM14667 = AbstractC9121.m14667(str);
+        Object objM14669 = AbstractC9124.m14669(str);
         GroupInfo groupInfo = new GroupInfo();
-        groupInfo.GroupUin = (String) XposedHelpers.getObjectField(objM14667, AbstractC3056.m6668(-3540417598512713395L));
-        groupInfo.GroupName = (String) XposedHelpers.getObjectField(objM14667, AbstractC3056.m6668(-3540418229872905907L));
-        groupInfo.GroupOwner = (String) XposedHelpers.getObjectField(objM14667, AbstractC3056.m6668(-3540418599240093363L));
-        groupInfo.IsOwnerOrAdmin = AbstractC8846.m14483(objM14667);
-        String str2 = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540418126793690803L), objM14667);
+        groupInfo.GroupUin = (String) XposedHelpers.getObjectField(objM14669, AbstractC3056.m6668(-3937678540213061031L));
+        groupInfo.GroupName = (String) XposedHelpers.getObjectField(objM14669, AbstractC3056.m6668(-3937678063471691175L));
+        groupInfo.GroupOwner = (String) XposedHelpers.getObjectField(objM14669, AbstractC3056.m6668(-3937677951802541479L));
+        groupInfo.IsOwnerOrAdmin = AbstractC8850.m14487(objM14669);
+        String str2 = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937678029111952807L), objM14669);
         ArrayList<String> arrayList = new ArrayList<>();
         if (str2 != null) {
-            for (String str3 : str2.split(AbstractC3056.m6668(-3540397734288969395L))) {
+            for (String str3 : str2.split(AbstractC3056.m6668(-3937661416178451879L))) {
                 if (!TextUtils.isEmpty(str3)) {
                     arrayList.add(str3);
                 }
             }
         } else {
-            arrayList.addAll(AbstractC8846.m14484(str));
+            arrayList.addAll(AbstractC8850.m14488(str));
         }
         arrayList.add(groupInfo.GroupOwner);
         groupInfo.AdminList = arrayList;
-        groupInfo.sourceInfo = objM14667;
+        groupInfo.sourceInfo = objM14669;
         return groupInfo;
     }
 
     public ArrayList<GroupInfo> getGroupList() {
-        return AbstractC9121.m14669();
+        return AbstractC9124.m14671();
     }
 
     public ArrayList<GroupMemberInfo> getGroupMemberList(String str) {
-        return C8845.m14476(str);
+        return C8849.m14480(str);
     }
 
     public String getGroupRKey() {
-        return C6365.f17502;
+        return C6368.f17503;
     }
 
     public int getInt(String str, String str2, int i) {
@@ -315,99 +315,99 @@ public class QQNTPluginMethod {
     }
 
     public GroupMemberInfo getMemberInfo(String str, String str2) {
-        C8845 c8845 = C8845.f24952;
-        AbstractC6133.m11546(-3540551717456465587L, -3540525234688118451L, str);
+        C8849 c8849 = C8849.f24955;
+        AbstractC6136.m11546(-3937824753784718759L, -3937586675157566887L, str);
         str2.getClass();
         try {
-            c8845.getClass();
-            Object objM14477 = C8845.m14477(str, str2);
-            if (objM14477 == null) {
+            c8849.getClass();
+            Object objM14481 = C8849.m14481(str, str2);
+            if (objM14481 == null) {
                 return null;
             }
             GroupMemberInfo groupMemberInfo = new GroupMemberInfo();
-            groupMemberInfo.sourceInfo = objM14477;
-            Object objectField = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540782696502677171L));
-            AbstractC3056.m6668(-3540632557330910899L);
+            groupMemberInfo.sourceInfo = objM14481;
+            Object objectField = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277287188399527L));
+            AbstractC3056.m6668(-3937759461691884967L);
             objectField.getClass();
             groupMemberInfo.Join_Time = ((Long) objectField).longValue();
-            Object objectField2 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540782636373135027L));
-            AbstractC3056.m6668(-3540632557330910899L);
+            Object objectField2 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277330138072487L));
+            AbstractC3056.m6668(-3937759461691884967L);
             objectField2.getClass();
             groupMemberInfo.Last_AvtivityTime = ((Long) objectField2).longValue();
-            Object objectField3 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540783130294374067L));
-            AbstractC3056.m6668(-3540664284254326451L);
+            Object objectField3 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277231353824679L));
+            AbstractC3056.m6668(-3937713569966327207L);
             objectField3.getClass();
             groupMemberInfo.UserUin = (String) objectField3;
             try {
-                Object objectField4 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540783070164831923L));
-                AbstractC3056.m6668(-3540621987416395443L);
+                Object objectField4 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277136864544167L));
+                AbstractC3056.m6668(-3937753135205057959L);
                 objectField4.getClass();
                 groupMemberInfo.UserLevel = ((Integer) objectField4).intValue();
             } catch (Throwable unused) {
-                Object objectField5 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540783014330257075L));
-                AbstractC3056.m6668(-3540621987416395443L);
+                Object objectField5 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277089619903911L));
+                AbstractC3056.m6668(-3937753135205057959L);
                 objectField5.getClass();
                 groupMemberInfo.UserLevel = ((Integer) objectField5).intValue();
             }
-            groupMemberInfo.NickName = C8845.m14474(objM14477);
-            Object objectField6 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540782988560453299L));
-            AbstractC3056.m6668(-3540664284254326451L);
+            groupMemberInfo.NickName = C8849.m14478(objM14481);
+            Object objectField6 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937277098209838503L));
+            AbstractC3056.m6668(-3937713569966327207L);
             objectField6.getClass();
             groupMemberInfo.UserName = (String) objectField6;
-            Object objectField7 = XposedHelpers.getObjectField(objM14477, AbstractC3056.m6668(-3540598004319014579L));
+            Object objectField7 = XposedHelpers.getObjectField(objM14481, AbstractC3056.m6668(-3937796316806251943L));
             if (objectField7 == null) {
-                objectField7 = AbstractC3056.m6668(-3540597948484439731L);
+                objectField7 = AbstractC3056.m6668(-3937796286741480871L);
             }
-            groupMemberInfo.IsOwner = AbstractC3056.m6668(-3540598000024047283L).equals(objectField7.toString());
-            groupMemberInfo.IsAdmin = AbstractC3056.m6668(-3540597957074374323L).equals(objectField7.toString());
+            groupMemberInfo.IsOwner = AbstractC3056.m6668(-3937796338281088423L).equals(objectField7.toString());
+            groupMemberInfo.IsAdmin = AbstractC3056.m6668(-3937796260971677095L).equals(objectField7.toString());
             return groupMemberInfo;
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3540782769517121203L);
-            String str3 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
+            String strM6668 = AbstractC3056.m6668(-3937277351612908967L);
+            String str3 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
             return null;
         }
     }
 
     public String getMemberName(String str, String str2) {
-        return C8845.m14473(str, str2);
+        return C8849.m14477(str, str2);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     public List<MessageData> getMessageList(String str, String str2, int i) {
-        C8864 c8864;
+        C8868 c8868;
         Object objCreateContact = PluginSendMsgTool.createContact(str, str2);
-        AbstractC3056.m6668(-3540591140961275571L);
+        AbstractC3056.m6668(-3937783440494298535L);
         objCreateContact.getClass();
         int i2 = 1;
         try {
             Ref$ObjectRef ref$ObjectRef = new Ref$ObjectRef();
             CountDownLatch countDownLatch = new CountDownLatch(1);
-            Object objM14508 = AbstractC8862.m14508();
-            if (objM14508 == null) {
-                c8864 = new C8864(-1, AbstractC3056.m6668(-3540567741979446963L), new ArrayList());
+            Object objM14512 = AbstractC8866.m14512();
+            if (objM14512 == null) {
+                c8868 = new C8868(-1, AbstractC3056.m6668(-3937826493246473639L), new ArrayList());
             } else {
-                Object objM14509 = AbstractC8862.m14509(i, objCreateContact);
-                Object objM14510 = AbstractC8862.m14510(new C8863(ref$ObjectRef, countDownLatch, i2));
-                C6312 c6312M11821 = C6312.m11821(objM14508.getClass());
-                c6312M11821.f17407.f3617 = AbstractC3056.m6668(-3540567651785133747L);
-                c6312M11821.f17407.f3618 = new Class[]{AbstractC6314.m11833(AbstractC3056.m6668(-3540568171476176563L)), AbstractC6314.m11833(AbstractC3056.m6668(-3540567965317746355L))};
-                c6312M11821.m11823(objM14508, objM14509, objM14510);
+                Object objM14513 = AbstractC8866.m14513(i, objCreateContact);
+                Object objM14514 = AbstractC8866.m14514(new C8867(ref$ObjectRef, countDownLatch, i2));
+                C6316 c6316M11826 = C6316.m11826(objM14512.getClass());
+                c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937826428821964199L);
+                c6316M11826.f17409.f3618 = new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937826441706866087L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937826235548435879L))};
+                c6316M11826.m11828(objM14512, objM14513, objM14514);
                 countDownLatch.await();
-                c8864 = (C8864) ref$ObjectRef.element;
-                if (c8864 == null) {
-                    c8864 = new C8864(-1, AbstractC3056.m6668(-3540566041172397747L), new ArrayList());
+                c8868 = (C8868) ref$ObjectRef.element;
+                if (c8868 == null) {
+                    c8868 = new C8868(-1, AbstractC3056.m6668(-3937280602903152039L), new ArrayList());
                 }
             }
         } catch (Exception e) {
-            String str3 = AbstractC3056.m6668(-3540566526503702195L) + e.getMessage();
-            String str4 = AbstractC6154.f16778;
-            AbstractC6154.m11574(str3, e.toString(), e, true);
-            c8864 = new C8864(-1, AbstractC3056.m6668(-3540566393359716019L) + e.getMessage(), new ArrayList());
+            String str3 = AbstractC3056.m6668(-3937280529888708007L) + e.getMessage();
+            String str4 = AbstractC6157.f16779;
+            AbstractC6157.m11574(str3, e.toString(), e, true);
+            c8868 = new C8868(-1, AbstractC3056.m6668(-3937280370974918055L) + e.getMessage(), new ArrayList());
         }
         ArrayList arrayList = new ArrayList();
-        PluginMessageCallbackAPI pluginMessageCallbackAPI = (PluginMessageCallbackAPI) AbstractC6287.f17373.get(PluginMessageCallbackAPI.class);
-        for (Object obj : c8864.f24977) {
+        PluginMessageCallbackAPI pluginMessageCallbackAPI = (PluginMessageCallbackAPI) AbstractC6291.f17375.get(PluginMessageCallbackAPI.class);
+        for (Object obj : c8868.f24980) {
             if (!pluginMessageCallbackAPI.isGrayMessage(obj)) {
                 arrayList.add(pluginMessageCallbackAPI.parseMessage(obj));
             }
@@ -416,44 +416,44 @@ public class QQNTPluginMethod {
     }
 
     public NewFriendInfo getNewFriendInfo(String str) {
-        C8806 c8806 = C8806.f24793;
+        C8810 c8810 = C8810.f24796;
         String uidFromUin = QQEnvTool.getUidFromUin(str);
-        c8806.getClass();
-        AbstractC3056.m6668(-3540442814265708211L);
+        c8810.getClass();
+        AbstractC3056.m6668(-3937636127411013031L);
         uidFromUin.getClass();
         try {
-            Object objM14451 = C8806.m14451();
-            if (objM14451 != null) {
-                C6312 c6312M11821 = C6312.m11821(objM14451.getClass());
-                String strM6668 = AbstractC3056.m6668(-3540668712365608627L);
-                C1245 c1245 = c6312M11821.f17407;
+            Object objM14455 = C8810.m14455();
+            if (objM14455 != null) {
+                C6316 c6316M11826 = C6316.m11826(objM14455.getClass());
+                String strM6668 = AbstractC3056.m6668(-3937726785580696999L);
+                C1245 c1245 = c6316M11826.f17409;
                 c1245.f3617 = strM6668;
                 c1245.f3618 = new Class[]{String.class, String.class};
-                Object objM11823 = c6312M11821.m11823(objM14451, uidFromUin, AbstractC3056.m6668(-3540665667233795763L));
-                if (objM11823 != null) {
+                Object objM11828 = c6316M11826.m11828(objM14455, uidFromUin, AbstractC3056.m6668(-3937727597329515943L));
+                if (objM11828 != null) {
                     NewFriendInfo newFriendInfo = new NewFriendInfo();
-                    Object objM11826 = AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540525234688118451L), objM11823);
-                    AbstractC3056.m6668(-3540665310751510195L);
-                    objM11826.getClass();
-                    Object objM118262 = AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540665233442098867L), objM11823);
-                    AbstractC3056.m6668(-3540665310751510195L);
-                    objM118262.getClass();
-                    Object objM118263 = AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540665211967262387L), objM11823);
-                    AbstractC3056.m6668(-3540665310751510195L);
-                    objM118263.getClass();
-                    String strM66682 = AbstractC3056.m6668(-3540665731658305203L);
+                    Object objM11831 = AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937586675157566887L), objM11828);
+                    AbstractC3056.m6668(-3937727850732586407L);
+                    objM11831.getClass();
+                    Object objM118312 = AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937727773423175079L), objM11828);
+                    AbstractC3056.m6668(-3937727850732586407L);
+                    objM118312.getClass();
+                    Object objM118313 = AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937727760538273191L), objM11828);
+                    AbstractC3056.m6668(-3937727850732586407L);
+                    objM118313.getClass();
+                    String strM66682 = AbstractC3056.m6668(-3937727653164090791L);
                     Class cls = Integer.TYPE;
-                    Object objM118264 = AbstractC6313.m11826(cls, strM66682, objM11823);
-                    AbstractC3056.m6668(-3540665310751510195L);
-                    objM118264.getClass();
-                    int iIntValue = ((Number) objM118264).intValue();
-                    Object objM118265 = AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540665714478436019L), objM11823);
-                    AbstractC3056.m6668(-3540665310751510195L);
-                    objM118265.getClass();
-                    int iIntValue2 = ((Number) objM118265).intValue();
-                    newFriendInfo.uin = (String) objM11826;
-                    newFriendInfo.nickname = (String) objM118262;
-                    newFriendInfo.remark = (String) objM118263;
+                    Object objM118314 = AbstractC6317.m11831(cls, strM66682, objM11828);
+                    AbstractC3056.m6668(-3937727850732586407L);
+                    objM118314.getClass();
+                    int iIntValue = ((Number) objM118314).intValue();
+                    Object objM118315 = AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937727704703698343L), objM11828);
+                    AbstractC3056.m6668(-3937727850732586407L);
+                    objM118315.getClass();
+                    int iIntValue2 = ((Number) objM118315).intValue();
+                    newFriendInfo.uin = (String) objM11831;
+                    newFriendInfo.nickname = (String) objM118312;
+                    newFriendInfo.remark = (String) objM118313;
                     newFriendInfo.age = iIntValue;
                     newFriendInfo.sex = iIntValue2;
                     return newFriendInfo;
@@ -461,16 +461,16 @@ public class QQNTPluginMethod {
             }
             return null;
         } catch (Exception e) {
-            String strM66683 = AbstractC3056.m6668(-3540497300220825267L);
-            String str2 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM66683, e.toString(), e, true);
+            String strM66683 = AbstractC3056.m6668(-3937616396331255207L);
+            String str2 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM66683, e.toString(), e, true);
             return null;
         }
     }
 
     public List<NewFriendInfo> getNewFriendList() {
-        C8806.f24793.getClass();
-        return C8806.m14450();
+        C8810.f24796.getClass();
+        return C8810.m14454();
     }
 
     public String getPT4Token(String str) {
@@ -505,26 +505,26 @@ public class QQNTPluginMethod {
     }
 
     public String getSuperkey() {
-        return AbstractC3056.m6668(-3540498958078201523L);
+        return AbstractC3056.m6668(-3937561979095614887L);
     }
 
     public void httpDownload(String str, String str2, Map<String, String> map) {
         String strResolvePath = resolvePath(str2);
-        int i = AbstractC6350.f17479;
+        int i = AbstractC6353.f17480;
         File file = new File(strResolvePath);
         if (!file.exists()) {
             file.getParentFile().mkdirs();
         }
-        C6197 c6197 = new C6197(new C6213());
+        C6200 c6200 = new C6200(new C6216());
         C1245 c1245 = new C1245(6);
         c1245.m2141(str);
-        c1245.f3617 = C6221.m11677(map).m11678();
+        c1245.f3617 = C6224.m11677(map).m11678();
         try {
-            C6201 c6201M11615 = new C6174(c6197, new C6195(c1245)).m11615();
+            C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
             try {
                 BufferedOutputStream bufferedOutputStream = new BufferedOutputStream(new FileOutputStream(file));
                 try {
-                    BufferedInputStream bufferedInputStream = new BufferedInputStream(c6201M11615.f17008.m11647());
+                    BufferedInputStream bufferedInputStream = new BufferedInputStream(c6204M11615.f17009.m11647());
                     try {
                         byte[] bArr = new byte[1024];
                         while (true) {
@@ -532,7 +532,7 @@ public class QQNTPluginMethod {
                             if (i2 == -1) {
                                 bufferedInputStream.close();
                                 bufferedOutputStream.close();
-                                c6201M11615.close();
+                                c6204M11615.close();
                                 return;
                             }
                             bufferedOutputStream.write(bArr, 0, i2);
@@ -546,35 +546,35 @@ public class QQNTPluginMethod {
             }
         } catch (Exception e) {
             StringBuilder sb = new StringBuilder();
-            AbstractC6133.m11544(-3540500104834469555L, sb, str);
-            C0276.m847(AbstractC6133.m11557(-3540500074769698483L, sb, strResolvePath), e);
+            AbstractC6136.m11544(-3937558805114783143L, sb, str);
+            C0276.m847(AbstractC6136.m11557(-3937558697740600743L, sb, strResolvePath), e);
         }
     }
 
     public String httpGet(String str, Map<String, String> map) {
-        int i = AbstractC6350.f17479;
+        int i = AbstractC6353.f17480;
         try {
-            C6197 c6197 = new C6197(new C6213());
+            C6200 c6200 = new C6200(new C6216());
             C1245 c1245 = new C1245(6);
             c1245.m2141(str);
-            c1245.f3617 = C6221.m11677(map).m11678();
+            c1245.f3617 = C6224.m11677(map).m11678();
             c1245.m2148("GET", null);
-            C6201 c6201M11615 = new C6174(c6197, new C6195(c1245)).m11615();
-            String strM11648 = c6201M11615.f17008.m11648();
-            c6201M11615.close();
+            C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
+            String strM11648 = c6204M11615.f17009.m11648();
+            c6204M11615.close();
             return strM11648;
         } catch (IOException e) {
-            String strM6668 = AbstractC3056.m6668(-3540499920150875827L);
-            String str2 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            String strM6668 = AbstractC3056.m6668(-3937561291900847527L);
+            String str2 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 
     public String httpPost(String str, Map<String, String> map) {
-        int i = AbstractC6350.f17479;
+        int i = AbstractC6353.f17480;
         try {
-            C6197 c6197 = new C6197(new C6213());
+            C6200 c6200 = new C6200(new C6216());
             ArrayList arrayList = new ArrayList();
             ArrayList arrayList2 = new ArrayList();
             for (Map.Entry<String, String> entry : map.entrySet()) {
@@ -582,29 +582,29 @@ public class QQNTPluginMethod {
                 String value = entry.getValue();
                 key.getClass();
                 value.getClass();
-                arrayList.add(AbstractC6095.m11454(key, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
-                arrayList2.add(AbstractC6095.m11454(value, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+                arrayList.add(AbstractC6098.m11454(key, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+                arrayList2.add(AbstractC6098.m11454(value, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
             }
             C1245 c1245 = new C1245(6);
             c1245.m2141(str);
-            c1245.m2156(AbstractC3056.m6668(-3540501255885704883L), AbstractC3056.m6668(-3540501685382434483L));
-            c1245.m2156(AbstractC3056.m6668(-3540501827116355251L), AbstractC3056.m6668(-3540501779871714995L));
-            c1245.m2156(AbstractC3056.m6668(-3540501762691845811L), AbstractC3056.m6668(-3540501715447205555L));
-            c1245.m2148("POST", new C6217(arrayList, arrayList2));
-            C6201 c6201M11615 = new C6174(c6197, new C6195(c1245)).m11615();
-            String strM11648 = c6201M11615.f17008.m11648();
-            c6201M11615.close();
+            c1245.m2156(AbstractC3056.m6668(-3937559956166018471L), AbstractC3056.m6668(-3937559286151120295L));
+            c1245.m2156(AbstractC3056.m6668(-3937559419295106471L), AbstractC3056.m6668(-3937559311920924071L));
+            c1245.m2156(AbstractC3056.m6668(-3937559294741054887L), AbstractC3056.m6668(-3937559238906480039L));
+            c1245.m2148("POST", new C6220(arrayList, arrayList2));
+            C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
+            String strM11648 = c6204M11615.f17009.m11648();
+            c6204M11615.close();
             return strM11648;
         } catch (IOException e) {
-            String strM6668 = AbstractC3056.m6668(-3540499920150875827L);
-            String str2 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            String strM6668 = AbstractC3056.m6668(-3937561291900847527L);
+            String str2 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 
     public String httpPostJson(String str, String str2) {
-        return AbstractC6350.m11906(str, str2, null);
+        return AbstractC6353.m11905(str, str2, null);
     }
 
     public boolean isFriend(String str) {
@@ -626,13 +626,13 @@ public class QQNTPluginMethod {
     public ClassLoader loadAar(String str) {
         ClassLoader classLoader;
         String strResolvePath = resolvePath(str);
-        ClassLoader classLoader2 = AbstractC6314.f17410;
-        ConcurrentHashMap concurrentHashMap = AbstractC7526.f20411;
-        String strM13036 = AbstractC7734.m13036(strResolvePath);
-        if (strM13036 == null) {
+        ClassLoader classLoader2 = AbstractC6318.f17412;
+        ConcurrentHashMap concurrentHashMap = AbstractC7529.f20412;
+        String strM13049 = AbstractC7738.m13049(strResolvePath);
+        if (strM13049 == null) {
             classLoader = null;
         } else {
-            classLoader = (ClassLoader) AbstractC7526.f20410.computeIfAbsent(AbstractC7526.m12727(classLoader2, "aar", strM13036), new C7527(strResolvePath, 2, classLoader2));
+            classLoader = (ClassLoader) AbstractC7529.f20411.computeIfAbsent(AbstractC7529.m12726(classLoader2, "aar", strM13049), new C7530(strResolvePath, 2, classLoader2));
         }
         this.pluginLoader.addClassLoader(classLoader);
         return classLoader;
@@ -641,13 +641,13 @@ public class QQNTPluginMethod {
     public ClassLoader loadDex(String str) {
         ClassLoader classLoader;
         String strResolvePath = resolvePath(str);
-        ClassLoader classLoader2 = AbstractC6314.f17410;
-        ConcurrentHashMap concurrentHashMap = AbstractC7526.f20411;
-        String strM13036 = AbstractC7734.m13036(strResolvePath);
-        if (strM13036 == null) {
+        ClassLoader classLoader2 = AbstractC6318.f17412;
+        ConcurrentHashMap concurrentHashMap = AbstractC7529.f20412;
+        String strM13049 = AbstractC7738.m13049(strResolvePath);
+        if (strM13049 == null) {
             classLoader = null;
         } else {
-            classLoader = (ClassLoader) AbstractC7526.f20410.computeIfAbsent(AbstractC7526.m12727(classLoader2, "dex", strM13036), new C7527(strResolvePath, 1, classLoader2));
+            classLoader = (ClassLoader) AbstractC7529.f20411.computeIfAbsent(AbstractC7529.m12726(classLoader2, "dex", strM13049), new C7530(strResolvePath, 1, classLoader2));
         }
         this.pluginLoader.addClassLoader(classLoader);
         return classLoader;
@@ -656,13 +656,13 @@ public class QQNTPluginMethod {
     public ClassLoader loadJar(String str) {
         ClassLoader classLoader;
         String strResolvePath = resolvePath(str);
-        ClassLoader classLoader2 = AbstractC6314.f17410;
-        ConcurrentHashMap concurrentHashMap = AbstractC7526.f20411;
-        String strM13036 = AbstractC7734.m13036(strResolvePath);
-        if (strM13036 == null) {
+        ClassLoader classLoader2 = AbstractC6318.f17412;
+        ConcurrentHashMap concurrentHashMap = AbstractC7529.f20412;
+        String strM13049 = AbstractC7738.m13049(strResolvePath);
+        if (strM13049 == null) {
             classLoader = null;
         } else {
-            classLoader = (ClassLoader) AbstractC7526.f20410.computeIfAbsent(AbstractC7526.m12727(classLoader2, "jar", strM13036), new C7527(strResolvePath, 0, classLoader2));
+            classLoader = (ClassLoader) AbstractC7529.f20411.computeIfAbsent(AbstractC7529.m12726(classLoader2, "jar", strM13049), new C7530(strResolvePath, 0, classLoader2));
         }
         this.pluginLoader.addClassLoader(classLoader);
         return classLoader;
@@ -721,9 +721,9 @@ public class QQNTPluginMethod {
     }
 
     public void replyEmoji(Object obj, int i, String str) {
-        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6287.f17373.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
+        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6291.f17375.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
         if (!message.IsGroup) {
-            C5880.m11230(AbstractC3056.m6668(-3540493705333198515L));
+            C5919.m11249(AbstractC3056.m6668(-3937617826555364775L));
             return;
         }
         String str2 = message.GroupUin;
@@ -731,20 +731,20 @@ public class QQNTPluginMethod {
             if (obj instanceof MessageData) {
                 obj = message.msg;
             }
-            AbstractC8186.m13665(str2, ((Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540494194959470259L), obj)).longValue(), str, i);
+            AbstractC8189.m13666(str2, ((Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937617766425822631L), obj)).longValue(), str, i);
         } catch (Exception e) {
             this.errorOutput.e(e);
         }
     }
 
     public void revokeMsg(Object obj) {
-        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6287.f17373.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
+        MessageData message = obj instanceof MessageData ? (MessageData) obj : ((PluginMessageCallbackAPI) AbstractC6291.f17375.get(PluginMessageCallbackAPI.class)).parseMessage(obj);
         Object groupContact = message.IsGroup ? QQSessionUtils.QQNT.getGroupContact(message.GroupUin) : QQSessionUtils.QQNT.getFriendContact(message.UserUin);
         try {
             if (obj instanceof MessageData) {
                 obj = message.msg;
             }
-            QQMsgService.recallMsg(groupContact, ((Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540511538037411507L), obj)).longValue());
+            QQMsgService.recallMsg(groupContact, ((Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937565221795923367L), obj)).longValue());
         } catch (Exception e) {
             this.errorOutput.e(e);
         }
@@ -752,16 +752,16 @@ public class QQNTPluginMethod {
 
     public String scanImageText(String str) {
         try {
-            return C8820.m14465(resolvePath(str));
+            return C8824.m14469(resolvePath(str));
         } catch (Exception e) {
             this.errorOutput.e(e);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 
     public List<OcrText> scanImageTextDetail(String str) {
         try {
-            return C8820.m14464(resolvePath(str));
+            return C8824.m14468(resolvePath(str));
         } catch (Exception e) {
             this.errorOutput.e(e);
             return new ArrayList();
@@ -793,28 +793,28 @@ public class QQNTPluginMethod {
             } else {
                 i = 2;
             }
-            Object objCallMethod = XposedHelpers.callMethod(QQEnvTool.getAppRuntime(), AbstractC3056.m6668(-3540493804117446323L), new Class[]{String.class}, new Object[]{(String) AbstractC6313.m11824(AbstractC6314.m11833(AbstractC3056.m6668(-3540493542124441267L)), String.class, AbstractC3056.m6668(-3540493885721824947L))});
-            int i2 = AbstractC6336.f17459;
+            Object objCallMethod = XposedHelpers.callMethod(QQEnvTool.getAppRuntime(), AbstractC3056.m6668(-3937617848030201255L), new Class[]{String.class}, new Object[]{(String) AbstractC6317.m11829(AbstractC6318.m11838(AbstractC3056.m6668(-3937618144382944679L)), String.class, AbstractC3056.m6668(-3937617938224514471L))});
+            int i2 = AbstractC6340.f17461;
             Class cls = Void.TYPE;
             Class cls2 = Integer.TYPE;
             if (i2 >= 13350) {
-                C9122 c9122M14677 = C9122.m14677(objCallMethod.getClass());
-                c9122M14677.m14682(String.class, String.class, cls2);
-                c9122M14677.f25501 = cls;
-                c9122M14677.m14681(objCallMethod, str2, str, Integer.valueOf(i));
+                C9125 c9125M14680 = C9125.m14680(objCallMethod.getClass());
+                c9125M14680.m14683(String.class, String.class, cls2);
+                c9125M14680.f25506 = cls;
+                c9125M14680.m14684(objCallMethod, str2, str, Integer.valueOf(i));
                 return;
             }
             if (i2 >= 12290) {
-                C9122 c9122M146772 = C9122.m14677(objCallMethod.getClass());
-                c9122M146772.m14682(cls2, String.class, String.class);
-                c9122M146772.f25501 = cls;
-                c9122M146772.m14681(objCallMethod, Integer.valueOf(i), str2, str);
+                C9125 c9125M146802 = C9125.m14680(objCallMethod.getClass());
+                c9125M146802.m14683(cls2, String.class, String.class);
+                c9125M146802.f25506 = cls;
+                c9125M146802.m14684(objCallMethod, Integer.valueOf(i), str2, str);
                 return;
             }
-            C9122 c9122M146773 = C9122.m14677(objCallMethod.getClass());
-            c9122M146773.m14682(String.class, String.class, cls2);
-            c9122M146773.f25501 = cls;
-            c9122M146773.m14681(objCallMethod, str2, str, Integer.valueOf(i));
+            C9125 c9125M146803 = C9125.m14680(objCallMethod.getClass());
+            c9125M146803.m14683(String.class, String.class, cls2);
+            c9125M146803.f25506 = cls;
+            c9125M146803.m14684(objCallMethod, str2, str, Integer.valueOf(i));
         } catch (Exception e) {
             this.errorOutput.e(e);
         }
@@ -827,9 +827,9 @@ public class QQNTPluginMethod {
     public void sendProto(String str, String str2) {
         try {
             JSONObject jSONObjectM6316 = InterfaceC2915.m6316(str2);
-            C6155 c6155 = new C6155();
-            c6155.m11581(jSONObjectM6316);
-            AbstractC0455.m1141(str, c6155.m11579());
+            C6158 c6158 = new C6158();
+            c6158.m11581(jSONObjectM6316);
+            AbstractC0455.m1141(str, c6158.m11579());
         } catch (Exception e) {
             this.errorOutput.e(e);
         }
@@ -841,7 +841,7 @@ public class QQNTPluginMethod {
             obj = ((MessageData) obj).msg;
         }
         try {
-            Object objCreateReplyElement = CreateElement.createReplyElement(((Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540511538037411507L), obj)).longValue());
+            Object objCreateReplyElement = CreateElement.createReplyElement(((Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937565221795923367L), obj)).longValue());
             ArrayList<Object> compoundMessages = PluginSendMsgTool.parseCompoundMessages(str, str2);
             compoundMessages.add(0, objCreateReplyElement);
             QQNTSendMsgUtils.sendMsg(groupContact, compoundMessages);
@@ -852,13 +852,13 @@ public class QQNTPluginMethod {
 
     public void sendSticker(String str, String str2, String str3, String str4) {
         if (TextUtils.isEmpty(str4)) {
-            str4 = AbstractC3056.m6668(-3540471311373717171L);
+            str4 = AbstractC3056.m6668(-3937589935037744551L);
         }
         Object objCreateContact = PluginSendMsgTool.createContact(str, str2);
         Object objCreateEmojiElement = CreateElement.createEmojiElement(resolvePath(str3));
-        Object objM14648 = C9114.m14648(AbstractC6314.m11833(AbstractC3056.m6668(-3540518178056851123L)), AbstractC3056.m6668(-3540532965629251251L), objCreateEmojiElement);
-        C9114.m14647(objM14648, AbstractC3056.m6668(-3540516661933395635L), str4);
-        C9114.m14647(objM14648, AbstractC3056.m6668(-3540516563149147827L), 0);
+        Object objM14649 = C9117.m14649(AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L)), AbstractC3056.m6668(-3937581143239689639L), objCreateEmojiElement);
+        C9117.m14650(objM14649, AbstractC3056.m6668(-3937579751670285735L), str4);
+        C9117.m14650(objM14649, AbstractC3056.m6668(-3937579592756495783L), 0);
         ArrayList arrayList = new ArrayList();
         arrayList.add(objCreateEmojiElement);
         QQNTSendMsgUtils.sendMsg(objCreateContact, arrayList);
@@ -873,75 +873,75 @@ public class QQNTPluginMethod {
     }
 
     public void setCard(String str, String str2, String str3) {
-        InterfaceC5183 interfaceC5183 = AbstractC8844.f24949;
-        AbstractC6133.m11546(-3540653297727983283L, -3540782254121045683L, str);
+        InterfaceC5183 interfaceC5183 = AbstractC8848.f24952;
+        AbstractC6136.m11546(-3937706981486495143L, -3937275805424682407L, str);
         str2.getClass();
-        AbstractC3056.m6668(-3540665233442098867L);
+        AbstractC3056.m6668(-3937727773423175079L);
         str3.getClass();
         Object appRuntime = QQEnvTool.getAppRuntime();
         appRuntime.getClass();
-        Object objM10031 = AbstractC5061.m10031(appRuntime, AbstractC3056.m6668(-3540493804117446323L), (String) AbstractC8844.f24949.getValue());
-        Class clsM14655 = AbstractC9118.m14655(AbstractC3056.m6668(-3540782206876405427L));
-        clsM14655.getClass();
-        Object objM14652 = C9116.m14652(clsM14655, new Object[0]);
-        objM14652.getClass();
-        AbstractC5061.m10018(objM14652, AbstractC3056.m6668(-3540478612818120371L), str3);
-        AbstractC5061.m10018(objM14652, AbstractC3056.m6668(-3540783130294374067L), str2);
-        AbstractC5061.m10018(objM14652, AbstractC3056.m6668(-3540417598512713395L), str);
-        ArrayList arrayListM13669 = AbstractC8186.m13669(objM14652);
-        ArrayList arrayListM136692 = AbstractC8186.m13669(1);
-        C9122 c9122M14679 = C9122.m14679(objM10031);
-        c9122M14679.m14682(String.class, ArrayList.class, ArrayList.class);
-        c9122M14679.m14681(objM10031, str, arrayListM13669, arrayListM136692);
+        Object objM10031 = AbstractC5061.m10031(appRuntime, AbstractC3056.m6668(-3937617848030201255L), (String) AbstractC8848.f24952.getValue());
+        Class clsM14657 = AbstractC9121.m14657(AbstractC3056.m6668(-3937275801129715111L));
+        clsM14657.getClass();
+        Object objM14655 = C9119.m14655(clsM14657, new Object[0]);
+        objM14655.getClass();
+        AbstractC5061.m10018(objM14655, AbstractC3056.m6668(-3937597717518484903L), str3);
+        AbstractC5061.m10018(objM14655, AbstractC3056.m6668(-3937277231353824679L), str2);
+        AbstractC5061.m10018(objM14655, AbstractC3056.m6668(-3937678540213061031L), str);
+        ArrayList arrayListM13670 = AbstractC8189.m13670(objM14655);
+        ArrayList arrayListM136702 = AbstractC8189.m13670(1);
+        C9125 c9125M14679 = C9125.m14679(objM10031);
+        c9125M14679.m14683(String.class, ArrayList.class, ArrayList.class);
+        c9125M14679.m14684(objM10031, str, arrayListM13670, arrayListM136702);
     }
 
     public void setTitle(String str, String str2, String str3) {
-        C8845 c8845 = C8845.f24952;
-        AbstractC6133.m11546(-3540653297727983283L, -3540525234688118451L, str);
+        C8849 c8849 = C8849.f24955;
+        AbstractC6136.m11546(-3937706981486495143L, -3937586675157566887L, str);
         str2.getClass();
-        AbstractC3056.m6668(-3540653826008960691L);
+        AbstractC3056.m6668(-3937706470385386919L);
         str3.getClass();
         try {
-            if (AbstractC6336.f17459 < 12290) {
+            if (AbstractC6340.f17461 < 12290) {
                 QQNTTroopTool.setGroupMemberTitle(str, str2, str3);
                 return;
             }
-            Object runtimeService = QQEnvTool.getRuntimeService(AbstractC9118.m14655(AbstractC3056.m6668(-3540783546906201779L)), AbstractC3056.m6668(-3540498958078201523L));
-            C9122 c9122M14679 = C9122.m14679(runtimeService);
-            c9122M14679.f25499 = AbstractC3056.m6668(-3540781665710526131L);
-            c9122M14679.f25501 = String.class;
-            c9122M14679.m14682(String.class, String.class);
-            Object objM14681 = c9122M14679.m14681(runtimeService, str, str2);
-            AbstractC3056.m6668(-3540664284254326451L);
-            objM14681.getClass();
-            C6155 c6155 = new C6155();
+            Object runtimeService = QQEnvTool.getRuntimeService(AbstractC9121.m14657(AbstractC3056.m6668(-3937276522684220839L)), AbstractC3056.m6668(-3937561979095614887L));
+            C9125 c9125M14679 = C9125.m14679(runtimeService);
+            c9125M14679.f25504 = AbstractC3056.m6668(-3937276256396248487L);
+            c9125M14679.f25506 = String.class;
+            c9125M14679.m14683(String.class, String.class);
+            Object objM14684 = c9125M14679.m14684(runtimeService, str, str2);
+            AbstractC3056.m6668(-3937713569966327207L);
+            objM14684.getClass();
+            C6158 c6158 = new C6158();
             JSONObject jSONObject = new JSONObject();
-            jSONObject.put(AbstractC3056.m6668(-3540463271194939059L), 2300);
-            jSONObject.put(AbstractC3056.m6668(-3540463245425135283L), 2);
+            jSONObject.put(AbstractC3056.m6668(-3937595638754313639L), 2300);
+            jSONObject.put(AbstractC3056.m6668(-3937595612984509863L), 2);
             JSONObject jSONObject2 = new JSONObject();
-            jSONObject2.put(AbstractC3056.m6668(-3540463271194939059L), Long.valueOf(Long.parseLong(str)));
+            jSONObject2.put(AbstractC3056.m6668(-3937595638754313639L), Long.valueOf(Long.parseLong(str)));
             JSONObject jSONObject3 = new JSONObject();
-            jSONObject3.put(AbstractC3056.m6668(-3540463271194939059L), Long.valueOf(Long.parseLong(str2)));
-            jSONObject3.put(AbstractC3056.m6668(-3540463236835200691L), str3);
-            jSONObject3.put(AbstractC3056.m6668(-3540781536861507251L), 4294967295L);
-            jSONObject3.put(AbstractC3056.m6668(-3540564207221362355L), (String) objM14681);
-            jSONObject2.put(AbstractC3056.m6668(-3540463254015069875L), jSONObject3);
-            jSONObject.put(AbstractC3056.m6668(-3540463228245266099L), jSONObject2);
-            c6155.m11581(jSONObject);
-            String strM6668 = AbstractC3056.m6668(-3540781545451441843L);
-            byte[] bArrM11579 = c6155.m11579();
-            AbstractC3056.m6668(-3540782026487778995L);
+            jSONObject3.put(AbstractC3056.m6668(-3937595638754313639L), Long.valueOf(Long.parseLong(str2)));
+            jSONObject3.put(AbstractC3056.m6668(-3937595535675098535L), str3);
+            jSONObject3.put(AbstractC3056.m6668(-3937276230626444711L), 4294967295L);
+            jSONObject3.put(AbstractC3056.m6668(-3937827966420256167L), (String) objM14684);
+            jSONObject2.put(AbstractC3056.m6668(-3937595621574444455L), jSONObject3);
+            jSONObject.put(AbstractC3056.m6668(-3937595527085163943L), jSONObject2);
+            c6158.m11581(jSONObject);
+            String strM6668 = AbstractC3056.m6668(-3937276204856640935L);
+            byte[] bArrM11579 = c6158.m11579();
+            AbstractC3056.m6668(-3937276136137164199L);
             bArrM11579.getClass();
             AbstractC0455.m1141(strM6668, bArrM11579);
         } catch (Exception e) {
-            String strM66682 = AbstractC3056.m6668(-3540782769517121203L);
-            String str4 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM66682, e.toString(), e, true);
+            String strM66682 = AbstractC3056.m6668(-3937277351612908967L);
+            String str4 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM66682, e.toString(), e, true);
         }
     }
 
     public void toast(Object obj) {
-        AbstractC6151.m11561(obj);
+        AbstractC6154.m11561(obj);
     }
 
     public void writeBytesToFile(String str, byte[] bArr) {
@@ -957,7 +957,7 @@ public class QQNTPluginMethod {
     }
 
     public String httpPostJson(String str, Map<String, String> map, String str2) {
-        return AbstractC6350.m11906(str, str2, map);
+        return AbstractC6353.m11905(str, str2, map);
     }
 
     public void sendLike(String str, int i) {
@@ -990,7 +990,7 @@ public class QQNTPluginMethod {
     }
 
     public String httpGet(String str) {
-        return AbstractC6350.m11903(str);
+        return AbstractC6353.m11902(str);
     }
 
     @Deprecated(since = "发送表情 参数三为表情id")
@@ -1002,13 +1002,13 @@ public class QQNTPluginMethod {
     }
 
     public void httpDownload(String str, String str2) {
-        AbstractC6350.m11905(str, resolvePath(str2));
+        AbstractC6353.m11904(str, resolvePath(str2));
     }
 
     public String httpPost(String str, Map<String, String> map, Map<String, String> map2) {
-        int i = AbstractC6350.f17479;
+        int i = AbstractC6353.f17480;
         try {
-            C6197 c6197 = new C6197(new C6213());
+            C6200 c6200 = new C6200(new C6216());
             ArrayList arrayList = new ArrayList();
             ArrayList arrayList2 = new ArrayList();
             for (Map.Entry<String, String> entry : map2.entrySet()) {
@@ -1016,22 +1016,22 @@ public class QQNTPluginMethod {
                 String value = entry.getValue();
                 key.getClass();
                 value.getClass();
-                arrayList.add(AbstractC6095.m11454(key, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
-                arrayList2.add(AbstractC6095.m11454(value, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+                arrayList.add(AbstractC6098.m11454(key, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+                arrayList2.add(AbstractC6098.m11454(value, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
             }
             C1245 c1245 = new C1245(6);
             c1245.m2141(str);
-            c1245.f3617 = C6221.m11677(map).m11678();
-            c1245.m2148("POST", new C6217(arrayList, arrayList2));
-            C6201 c6201M11615 = new C6174(c6197, new C6195(c1245)).m11615();
-            String strM11648 = c6201M11615.f17008.m11648();
-            c6201M11615.close();
+            c1245.f3617 = C6224.m11677(map).m11678();
+            c1245.m2148("POST", new C6220(arrayList, arrayList2));
+            C6204 c6204M11615 = new C6177(c6200, new C6198(c1245)).m11615();
+            String strM11648 = c6204M11615.f17009.m11648();
+            c6204M11615.close();
             return strM11648;
         } catch (IOException e) {
-            String strM6668 = AbstractC3056.m6668(-3540499920150875827L);
-            String str2 = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            String strM6668 = AbstractC3056.m6668(-3937561291900847527L);
+            String str2 = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 }

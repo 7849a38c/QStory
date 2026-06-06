@@ -24,20 +24,20 @@ import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4812;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4822;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4823;
 import kotlin.sequences.AbstractC5121;
-import p015.C6227;
-import p046.C6478;
+import p015.C6230;
 import p046.C6481;
-import p046.InterfaceC6477;
-import p052.InterfaceC6554;
-import p070.AbstractC6895;
-import p070.AbstractC6905;
-import p070.InterfaceC6904;
-import p103.AbstractC7271;
-import p175.AbstractC7734;
+import p046.C6484;
+import p046.InterfaceC6480;
+import p052.InterfaceC6557;
+import p070.AbstractC6898;
+import p070.AbstractC6908;
+import p070.InterfaceC6907;
+import p103.AbstractC7274;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4799 implements InterfaceC6554 {
+public final class C4799 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4790 f13984;
@@ -50,7 +50,7 @@ public final class C4799 implements InterfaceC6554 {
         this.f13984 = c4790;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         Collection<ProtoBuf$Function> collectionM10106;
         Collection<ProtoBuf$Property> collectionM101062;
@@ -84,7 +84,7 @@ public final class C4799 implements InterfaceC6554 {
                     }
                 }
                 abstractC4794.mo9544(arrayList, c4690);
-                return AbstractC7271.m12464(arrayList);
+                return AbstractC7274.m12463(arrayList);
             case 1:
                 C4690 c46902 = (C4690) obj;
                 c46902.getClass();
@@ -103,7 +103,7 @@ public final class C4799 implements InterfaceC6554 {
                     arrayList2.add(c48222.m9572(protoBuf$Property, false));
                 }
                 abstractC47942.mo9541(arrayList2, c46902);
-                return AbstractC7271.m12464(arrayList2);
+                return AbstractC7274.m12463(arrayList2);
             default:
                 C4690 c46903 = (C4690) obj;
                 c46903.getClass();
@@ -114,18 +114,18 @@ public final class C4799 implements InterfaceC6554 {
                 }
                 C4822 c48223 = c4823.f14061;
                 C4823 c48232 = c48223.f14052;
-                InterfaceC6904 interfaceC6904 = c48232.f14057;
-                C6227 c6227 = c48232.f14055;
+                InterfaceC6907 interfaceC6907 = c48232.f14057;
+                C6230 c6230 = c48232.f14055;
                 List<ProtoBuf$Annotation> annotationList = delimitedFrom.getAnnotationList();
                 annotationList.getClass();
                 ArrayList arrayList3 = new ArrayList(AbstractC4344.m8832(annotationList, 10));
                 for (ProtoBuf$Annotation protoBuf$Annotation : annotationList) {
                     C4812 c4812 = c48223.f14051;
                     protoBuf$Annotation.getClass();
-                    arrayList3.add(c4812.m9564(protoBuf$Annotation, interfaceC6904));
+                    arrayList3.add(c4812.m9564(protoBuf$Annotation, interfaceC6907));
                 }
-                InterfaceC6477 c6481 = arrayList3.isEmpty() ? C6478.f17771 : new C6481(0, arrayList3);
-                ProtoBuf$Visibility protoBuf$Visibility = (ProtoBuf$Visibility) AbstractC6895.f18385.mo12154(delimitedFrom.getFlags());
+                InterfaceC6480 c6484 = arrayList3.isEmpty() ? C6481.f17772 : new C6484(0, arrayList3);
+                ProtoBuf$Visibility protoBuf$Visibility = (ProtoBuf$Visibility) AbstractC6898.f18386.mo12153(delimitedFrom.getFlags());
                 switch (protoBuf$Visibility == null ? -1 : AbstractC4804.f14007[protoBuf$Visibility.ordinal()]) {
                     case 1:
                         c4489 = AbstractC4488.f13113;
@@ -156,11 +156,11 @@ public final class C4799 implements InterfaceC6554 {
                         c4489.getClass();
                         break;
                 }
-                C4787 c4787 = new C4787(c48232.f14058.f14088, c48232.f14056, c6481, AbstractC7734.m13034(interfaceC6904, delimitedFrom.getName()), c4489, delimitedFrom, c48232.f14057, c6227, c48232.f14054, c48232.f14060);
+                C4787 c4787 = new C4787(c48232.f14058.f14088, c48232.f14056, c6484, AbstractC7738.m13047(interfaceC6907, delimitedFrom.getName()), c4489, delimitedFrom, c48232.f14057, c6230, c48232.f14054, c48232.f14060);
                 List<ProtoBuf$TypeParameter> typeParameterList = delimitedFrom.getTypeParameterList();
                 typeParameterList.getClass();
                 C4809 c4809 = c48232.m9574(c4787, typeParameterList, c48232.f14057, c48232.f14055, c48232.f14054, c48232.f14053).f14059;
-                c4787.m9530(c4809.m9560(), c4809.m9558(AbstractC6905.m12169(delimitedFrom, c6227), false), c4809.m9558(AbstractC6905.m12159(delimitedFrom, c6227), false));
+                c4787.m9530(c4809.m9560(), c4809.m9558(AbstractC6908.m12168(delimitedFrom, c6230), false), c4809.m9558(AbstractC6908.m12158(delimitedFrom, c6230), false));
                 return c4787;
         }
     }

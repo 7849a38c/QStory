@@ -47,15 +47,15 @@ import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface Implementation extends InstrumentedType.Prepareable {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Composable extends Implementation {
         Composable andThen(Composable composable);
 
@@ -64,13 +64,13 @@ public interface Implementation extends InstrumentedType.Prepareable {
 
     ByteCodeAppender appender(Target target);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Context extends MethodAccessorFactory {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ExtractableView extends Context {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class AbstractBase implements ExtractableView {
                 protected final ClassFileVersion classFileVersion;
@@ -121,7 +121,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             boolean isEnabled();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             @Deprecated
             ExtractableView make(TypeDescription typeDescription, AuxiliaryType.NamingStrategy namingStrategy, TypeInitializer typeInitializer, ClassFileVersion classFileVersion, ClassFileVersion classFileVersion2);
@@ -129,7 +129,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             ExtractableView make(TypeDescription typeDescription, AuxiliaryType.NamingStrategy namingStrategy, TypeInitializer typeInitializer, ClassFileVersion classFileVersion, ClassFileVersion classFileVersion2, FrameGeneration frameGeneration);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum FrameGeneration {
             GENERATE(true) { // from class: net.bytebuddy.implementation.Implementation.Context.FrameGeneration.1
                 @Override // net.bytebuddy.implementation.Implementation.Context.FrameGeneration
@@ -210,7 +210,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
 
         TypeDescription register(AuxiliaryType auxiliaryType);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Default extends ExtractableView.AbstractBase {
             public static final String ACCESSOR_METHOD_SUFFIX = "accessor";
             public static final String FIELD_CACHE_PREFIX = "cachedValue";
@@ -226,7 +226,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             private final String suffix;
             private final TypeInitializer typeInitializer;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class AbstractPropertyAccessorMethod extends MethodDescription.InDefinedShape.AbstractBase {
                 public abstract int getBaseModifiers();
 
@@ -236,7 +236,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class FieldCacheEntry implements StackManipulation {
                 private final TypeDescription fieldType;
                 private final StackManipulation fieldValue;
@@ -393,7 +393,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 return fieldSetterDelegation.getMethod();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class AccessorMethod extends AbstractPropertyAccessorMethod {
                 private final TypeDescription instrumentedType;
                 private final MethodDescription methodDescription;
@@ -464,7 +464,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class CacheValueField extends FieldDescription.InDefinedShape.AbstractBase {
                 private final TypeDescription.Generic fieldType;
                 private final TypeDescription instrumentedType;
@@ -473,7 +473,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 public CacheValueField(TypeDescription typeDescription, TypeDescription.Generic generic, String str, int i) {
                     this.instrumentedType = typeDescription;
                     this.fieldType = generic;
-                    StringBuilder sbM11550 = AbstractC6133.m11550("cachedValue$", str, "$");
+                    StringBuilder sbM11550 = AbstractC6136.m11550("cachedValue$", str, "$");
                     sbM11550.append(RandomString.hashOf(i));
                     this.name = sbM11550.toString();
                 }
@@ -505,7 +505,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static abstract class DelegationRecord extends TypeWriter.MethodPool.Record.ForDefinedMethod implements ByteCodeAppender {
                 protected final MethodDescription.InDefinedShape methodDescription;
@@ -574,7 +574,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class FieldGetter extends AbstractPropertyAccessorMethod {
                 private final FieldDescription fieldDescription;
                 private final TypeDescription instrumentedType;
@@ -634,7 +634,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class FieldSetter extends AbstractPropertyAccessorMethod {
                 private final FieldDescription fieldDescription;
                 private final TypeDescription instrumentedType;
@@ -694,7 +694,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class FieldGetterDelegation extends DelegationRecord {
                 private final FieldDescription fieldDescription;
@@ -735,7 +735,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class FieldSetterDelegation extends DelegationRecord {
                 private final FieldDescription fieldDescription;
@@ -776,7 +776,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class AccessorMethodDelegation extends DelegationRecord {
                 private final StackManipulation accessorMethodInvocation;
@@ -817,7 +817,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -827,7 +827,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                     return make(typeDescription, namingStrategy, typeInitializer, classFileVersion, classFileVersion2, classFileVersion.isAtLeast(ClassFileVersion.JAVA_V6) ? FrameGeneration.GENERATE : FrameGeneration.DISABLED);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithFixedSuffix implements Factory {
                     private final String suffix;
@@ -866,7 +866,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Disabled extends ExtractableView.AbstractBase {
             public Disabled(TypeDescription typeDescription, ClassFileVersion classFileVersion, FrameGeneration frameGeneration) {
                 super(typeDescription, classFileVersion, frameGeneration);
@@ -912,7 +912,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
                 throw new IllegalStateException("Registration of field accessor was disabled: " + fieldDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -927,32 +927,32 @@ public interface Implementation extends InstrumentedType.Prepareable {
                     if (!typeInitializer.isDefined()) {
                         return new Disabled(typeDescription, classFileVersion, frameGeneration);
                     }
-                    C8173.m13643(typeInitializer, "Cannot define type initializer which was explicitly disabled: ");
+                    C7546.m12745(typeInitializer, "Cannot define type initializer which was explicitly disabled: ");
                     return null;
                 }
             }
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Simple implements Implementation {
         private static final int NO_ADDITIONAL_VARIABLES = 0;
         private final ByteCodeAppender byteCodeAppender;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Dispatcher {
             StackManipulation apply(Target target, MethodDescription methodDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDispatcher implements Implementation {
             private final int additionalVariableLength;
             private final Dispatcher dispatcher;
             private final InstrumentedType.Prepareable prepareable;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class Appender implements ByteCodeAppender {
                 private final Target implementationTarget;
@@ -1022,7 +1022,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             if (i >= 0) {
                 return new ForDispatcher(dispatcher, prepareable, i);
             }
-            C5880.m11230(AbstractC6133.m11556(i, "Additional variable length cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Additional variable length cannot be negative: "));
             return null;
         }
 
@@ -1064,7 +1064,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Compound implements Implementation {
         private final List<Implementation> implementations;
@@ -1120,7 +1120,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             return instrumentedType;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Composable implements Composable {
             private final Composable composable;
@@ -1209,10 +1209,10 @@ public interface Implementation extends InstrumentedType.Prepareable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface SpecialMethodInvocation extends StackManipulation {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class AbstractBase extends StackManipulation.AbstractBase implements SpecialMethodInvocation {
             private transient /* synthetic */ int hashCode;
 
@@ -1238,7 +1238,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Simple extends AbstractBase {
             private final MethodDescription methodDescription;
             private final StackManipulation stackManipulation;
@@ -1289,7 +1289,7 @@ public interface Implementation extends InstrumentedType.Prepareable {
 
         SpecialMethodInvocation withCheckedCompatibilityTo(MethodDescription.TypeToken typeToken);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Illegal implements SpecialMethodInvocation {
             INSTANCE;
 
@@ -1325,10 +1325,10 @@ public interface Implementation extends InstrumentedType.Prepareable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Target {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             Target make(TypeDescription typeDescription, MethodGraph.Linked linked, ClassFileVersion classFileVersion);
         }
@@ -1345,14 +1345,14 @@ public interface Implementation extends InstrumentedType.Prepareable {
 
         SpecialMethodInvocation invokeSuper(MethodDescription.SignatureToken signatureToken);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class AbstractBase implements Target {
             protected final DefaultMethodInvocation defaultMethodInvocation;
             protected final TypeDescription instrumentedType;
             protected final MethodGraph.Linked methodGraph;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum DefaultMethodInvocation {
                 ENABLED { // from class: net.bytebuddy.implementation.Implementation.Target.AbstractBase.DefaultMethodInvocation.1
                     @Override // net.bytebuddy.implementation.Implementation.Target.AbstractBase.DefaultMethodInvocation

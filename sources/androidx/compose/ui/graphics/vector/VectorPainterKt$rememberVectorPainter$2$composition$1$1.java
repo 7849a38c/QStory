@@ -5,20 +5,20 @@ import androidx.compose.runtime.InterfaceC1373;
 import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Lambda;
-import p052.InterfaceC6548;
-import p052.InterfaceC6550;
+import p052.InterfaceC6551;
+import p052.InterfaceC6553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0003\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0001\u0010\u0002"}, d2 = {"Lkotlin/飘花落叶言子楪兰苏哲世;", "invoke", "(Landroidx/compose/runtime/飘花落叶言子楪苏哲世兰;I)V", "<anonymous>"}, k = 3, mv = {2, 1, 0})
-final class VectorPainterKt$rememberVectorPainter$2$composition$1$1 extends Lambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6548 $content;
+final class VectorPainterKt$rememberVectorPainter$2$composition$1$1 extends Lambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6551 $content;
     final /* synthetic */ long $viewport;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public VectorPainterKt$rememberVectorPainter$2$composition$1$1(InterfaceC6548 interfaceC6548, long j) {
+    public VectorPainterKt$rememberVectorPainter$2$composition$1$1(InterfaceC6551 interfaceC6551, long j) {
         super(2);
-        this.$content = interfaceC6548;
+        this.$content = interfaceC6551;
         this.$viewport = j;
     }
 
@@ -31,7 +31,7 @@ final class VectorPainterKt$rememberVectorPainter$2$composition$1$1 extends Lamb
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
         return C5175.f14739;

@@ -4,12 +4,12 @@ import java.util.List;
 import java.util.Map;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
-import p291.AbstractC8499;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2956 implements BiConsumer, Consumer {
 
@@ -41,8 +41,8 @@ public final class C2956 implements BiConsumer, Consumer {
             ((List) obj).forEach(this);
             return;
         }
-        InterfaceC8528 interfaceC8528M5982 = this.f9367.f9272.m6321().m5982(obj.getClass());
-        boolean z = interfaceC8528M5982 instanceof C8529;
+        InterfaceC8531 interfaceC8531M5982 = this.f9367.f9272.m6321().m5982(obj.getClass());
+        boolean z = interfaceC8531M5982 instanceof C8532;
         long j = this.f9366.f9355;
         JSONArray jSONArray = this.f9365;
         if (!z) {
@@ -52,22 +52,22 @@ public final class C2956 implements BiConsumer, Consumer {
             }
             return;
         }
-        AbstractC8499 abstractC8499Mo14070 = interfaceC8528M5982.mo14070(j);
-        if (abstractC8499Mo14070 != null) {
-            Object objMo13974 = abstractC8499Mo14070.mo13974(obj);
-            if (objMo13974 != null) {
-                jSONArray.add(objMo13974);
+        AbstractC8502 abstractC8502Mo14072 = interfaceC8531M5982.mo14072(j);
+        if (abstractC8502Mo14072 != null) {
+            Object objMo13976 = abstractC8502Mo14072.mo13976(obj);
+            if (objMo13976 != null) {
+                jSONArray.add(objMo13976);
                 return;
             }
             return;
         }
         int i = 0;
         while (true) {
-            List list = ((C8529) interfaceC8528M5982).f23720;
+            List list = ((C8532) interfaceC8531M5982).f23722;
             if (i >= list.size()) {
                 return;
             }
-            accept(((AbstractC8499) list.get(i)).mo13974(obj));
+            accept(((AbstractC8502) list.get(i)).mo13976(obj));
             i++;
         }
     }

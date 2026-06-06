@@ -1,10 +1,10 @@
 package com.bumptech.glide.load.engine.bitmap_recycle;
 
 import android.graphics.Bitmap;
-import p222.AbstractC7984;
+import p222.AbstractC7988;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.bitmap_recycle.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2983 implements InterfaceC2979 {
 
@@ -24,7 +24,7 @@ public final class C2983 implements InterfaceC2979 {
     public final boolean equals(Object obj) {
         if (obj instanceof C2983) {
             C2983 c2983 = (C2983) obj;
-            if (this.f9435 == c2983.f9435 && AbstractC7984.m13432(this.f9434, c2983.f9434)) {
+            if (this.f9435 == c2983.f9435 && AbstractC7988.m13444(this.f9434, c2983.f9434)) {
                 return true;
             }
         }

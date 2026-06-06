@@ -14,16 +14,16 @@ import kotlin.C5175;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.CoroutineStart;
 import kotlinx.coroutines.InterfaceC5400;
-import p000.AbstractC6084;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p112.C7325;
-import p205.C7901;
+import p000.AbstractC6087;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p112.C7328;
+import p205.C7905;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0937 implements InterfaceC6539 {
+public final /* synthetic */ class C0937 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f2652;
@@ -40,7 +40,7 @@ public final /* synthetic */ class C0937 implements InterfaceC6539 {
         this.f2653 = obj2;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         long j;
         C0963 c0963M1855;
@@ -51,15 +51,15 @@ public final /* synthetic */ class C0937 implements InterfaceC6539 {
         Object obj2 = this.f2652;
         switch (i) {
             case 0:
-                AbstractC5398.m10473((InterfaceC5400) obj2, null, CoroutineStart.UNDISPATCHED, new TextFieldSelectionManager_androidKt$addBasicTextFieldTextContextMenuComponents$1$textFieldSuspendItem$1$1((InterfaceC6554) obj, null), 1);
+                AbstractC5398.m10473((InterfaceC5400) obj2, null, CoroutineStart.UNDISPATCHED, new TextFieldSelectionManager_androidKt$addBasicTextFieldTextContextMenuComponents$1$textFieldSuspendItem$1$1((InterfaceC6557) obj, null), 1);
                 return C5175.f14739;
             default:
                 C0882 c0882 = (C0882) obj2;
-                long j2 = ((C7901) ((InterfaceC1395) obj).getValue()).f21880;
-                C7325 c7325M1759 = c0882.m1759();
+                long j2 = ((C7905) ((InterfaceC1395) obj).getValue()).f21882;
+                C7328 c7328M1759 = c0882.m1759();
                 long jFloatToRawIntBits = 9205357640488583168L;
-                if (c7325M1759 != null) {
-                    long j3 = c7325M1759.f19545;
+                if (c7328M1759 != null) {
+                    long j3 = c7328M1759.f19546;
                     C2068 c2068M1750 = c0882.m1750();
                     if (c2068M1750 != null && c2068M1750.f6128.length() != 0) {
                         Handle handle = (Handle) ((AbstractC1347) c0882.f2499).getValue();
@@ -82,15 +82,15 @@ public final /* synthetic */ class C0937 implements InterfaceC6539 {
                             C0943 c09432 = c0882.f2486;
                             if (c09432 != null && (c0963M1855 = c09432.m1855()) != null && (c0943 = c0882.f2486) != null && (c2068 = c0943.f2669.f2955) != null) {
                                 c0882.f2488.mo1872(i5);
-                                int iM11420 = AbstractC6084.m11420(i5, 0, c2068.f6128.length());
+                                int iM11420 = AbstractC6087.m11420(i5, 0, c2068.f6128.length());
                                 float fIntBitsToFloat = Float.intBitsToFloat((int) (c0963M1855.m1866(j3) >> 32));
                                 C2033 c2033 = c0963M1855.f2744;
                                 C2062 c2062 = c2033.f5989;
                                 int iM3778 = c2062.m3778(iM11420);
                                 float fM3731 = c2033.m3731(iM3778);
                                 float fM3730 = c2033.m3730(iM3778);
-                                float fM11419 = AbstractC6084.m11419(fIntBitsToFloat, Math.min(fM3731, fM3730), Math.max(fM3731, fM3730));
-                                if (C7901.m13316(j2, 0L) || Math.abs(fIntBitsToFloat - fM11419) <= ((int) (j2 >> 32)) / 2) {
+                                float fM11419 = AbstractC6087.m11419(fIntBitsToFloat, Math.min(fM3731, fM3730), Math.max(fM3731, fM3730));
+                                if (C7905.m13329(j2, 0L) || Math.abs(fIntBitsToFloat - fM11419) <= ((int) (j2 >> 32)) / 2) {
                                     float fM3776 = c2062.m3776(iM3778);
                                     jFloatToRawIntBits = (((long) Float.floatToRawIntBits(fM11419)) << 32) | (((long) Float.floatToRawIntBits(((c2062.m3780(iM3778) - fM3776) / 2.0f) + fM3776)) & 4294967295L);
                                 }
@@ -98,7 +98,7 @@ public final /* synthetic */ class C0937 implements InterfaceC6539 {
                         }
                     }
                 }
-                return new C7325(jFloatToRawIntBits);
+                return new C7328(jFloatToRawIntBits);
         }
     }
 }

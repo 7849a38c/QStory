@@ -1,49 +1,89 @@
 package p320;
 
+import android.app.AlarmManager;
+import android.app.PendingIntent;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.view.View;
+import androidx.appcompat.app.C0081;
 import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3069;
-import de.robv.android.xposed.XposedBridge;
-import java.lang.reflect.Method;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p009.InterfaceC6149;
-import p010.C6150;
-import p026.AbstractC6289;
-import p251.C8173;
-import p394.C9124;
-import top.suzhelan.qstory.hook.item.C5880;
+import com.google.android.material.textfield.ViewOnClickListenerC3182;
+import java.util.Calendar;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import p035.AbstractC6340;
+import p162.AbstractC7652;
+import p331.C8799;
+import p336.AbstractC8805;
+import p391.C9114;
 
-/* JADX INFO: renamed from: 飘花落叶言苏世兰哲楪子.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏世兰哲楪子.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0007¢\u0006\u0004\b\u0003\u0010\u0004¨\u0006\u0005"}, d2 = {"L飘花落叶言苏世兰哲楪子/飘花落叶言子楪苏世哲兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", "L飘花落叶言世兰子楪苏哲/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C8712 extends AbstractC6289 implements InterfaceC6149 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static Method m14390() {
-        C9124 c9124 = new C9124();
-        c9124.m14686(AbstractC3056.m6668(-3540565444171943603L));
-        c9124.m14685(AbstractC3056.m6668(-3540565800654229171L), AbstractC3056.m6668(-3540564048307572403L));
-        return c9124.m14690();
+public class C8712 extends AbstractC8805 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public static final /* synthetic */ int f24573 = 0;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final ExecutorService f24574 = Executors.newSingleThreadExecutor();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C9114 f24575 = new C9114(AbstractC3056.m6668(-3937679931782464935L), 0);
+
+    static {
+        AbstractC3056.m6668(-3937679931782464935L);
+        AbstractC3056.m6668(-3937679751393838503L);
+        AbstractC3056.m6668(-3937679442156193191L);
+        AbstractC3056.m6668(-3937679497990768039L);
     }
 
-    @Override // p026.AbstractC6292
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public static void m14389(Context context) {
+        AlarmManager alarmManager = (AlarmManager) context.getSystemService(AbstractC3056.m6668(-3937679609659917735L));
+        Intent intent = new Intent(AbstractC3056.m6668(-3937679497990768039L));
+        intent.setPackage(context.getPackageName());
+        PendingIntent broadcast = PendingIntent.getBroadcast(context, 0, intent, 201326592);
+        alarmManager.cancel(broadcast);
+        Calendar calendar = Calendar.getInstance();
+        calendar.add(6, 1);
+        calendar.set(11, 0);
+        calendar.set(12, 0);
+        calendar.set(13, 0);
+        calendar.set(14, 0);
+        alarmManager.setExactAndAllowWhileIdle(0, calendar.getTimeInMillis(), broadcast);
+    }
+
+    @Override // p026.AbstractC6296
     public final void loadHook(ClassLoader classLoader) {
-        Method methodM14390 = m14390();
-        if (methodM14390 != null) {
-            XposedBridge.hookMethod(methodM14390, new C6150(new C8173(13)));
-        } else {
-            C5880.m11233(AbstractC3056.m6668(-3540643058525949619L));
-        }
+        Context context = AbstractC6340.f17460;
+        AbstractC7652.m12892(context, new C0081(this, 1), new IntentFilter(AbstractC3056.m6668(-3937679497990768039L)), null, null, 4);
+        m14389(context);
+        this.f24574.execute(new RunnableC8713(this, 0));
     }
 
-    @Override // p009.InterfaceC6149
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11179(C3069 c3069) {
-        m14390();
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937679867357955495L);
     }
 
-    @Override // p009.InterfaceC6149
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11178(C3069 c3069) {
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final View.OnClickListener mo11193() {
+        return new ViewOnClickListenerC3182(this, 20);
+    }
+
+    @Override // p336.AbstractC8805
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final boolean mo11255(C8799 c8799) {
+        return true;
+    }
+
+    @Override // p336.AbstractC8805
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public final boolean mo11257(C8799 c8799) {
+        return c8799.f24759.intValue() >= 1;
     }
 }

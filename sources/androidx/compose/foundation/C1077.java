@@ -16,13 +16,13 @@ import androidx.compose.ui.semantics.C1955;
 import androidx.compose.ui.semantics.InterfaceC1944;
 import kotlin.C5175;
 import kotlin.reflect.InterfaceC5087;
-import p052.InterfaceC6554;
-import p205.InterfaceC7891;
+import p052.InterfaceC6557;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1077 implements InterfaceC6554 {
+public final /* synthetic */ class C1077 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f3204;
@@ -31,7 +31,7 @@ public final /* synthetic */ class C1077 implements InterfaceC6554 {
         this.f3204 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f3204;
         C5175 c5175 = C5175.f14739;
@@ -51,12 +51,12 @@ public final /* synthetic */ class C1077 implements InterfaceC6554 {
                 c1253.getClass();
                 Context context = (Context) AbstractC1367.m2473(c1253, c1334);
                 C1253 c12532 = (C1253) interfaceC1368;
-                InterfaceC7891 interfaceC7891 = (InterfaceC7891) AbstractC1367.m2473(c12532, AbstractC1902.f5587);
+                InterfaceC7895 interfaceC7895 = (InterfaceC7895) AbstractC1367.m2473(c12532, AbstractC1902.f5587);
                 C1089 c1089 = (C1089) AbstractC1367.m2473(c12532, AbstractC1088.f3215);
                 if (c1089 == null) {
                     return null;
                 }
-                return new C1051(context, interfaceC7891, c1089.f3217, c1089.f3216);
+                return new C1051(context, interfaceC7895, c1089.f3217, c1089.f3216);
             case 4:
                 C1955 c1955 = C1955.f5773;
                 InterfaceC5087[] interfaceC5087Arr = AbstractC1946.f5754;

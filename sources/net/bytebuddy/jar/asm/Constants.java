@@ -7,10 +7,10 @@ import java.io.InputStream;
 import java.util.regex.Pattern;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 final class Constants {
     static final int ACC_CONSTRUCTOR = 262144;
@@ -127,7 +127,7 @@ final class Constants {
 
     public static void checkIsPreview(InputStream inputStream) {
         if (inputStream == null) {
-            C5880.m11233("Bytecode not available, can't check class version");
+            C5919.m11250("Bytecode not available, can't check class version");
             return;
         }
         try {
@@ -139,7 +139,7 @@ final class Constants {
                 if (unsignedShort == 65535) {
                     return;
                 }
-                C5880.m11233("ASM10_EXPERIMENTAL can only be used by classes compiled with --enable-preview");
+                C5919.m11250("ASM10_EXPERIMENTAL can only be used by classes compiled with --enable-preview");
             } catch (Throwable th) {
                 try {
                     dataInputStream.close();
@@ -148,7 +148,7 @@ final class Constants {
                 throw th;
             }
         } catch (IOException e) {
-            C8890.m14523("I/O error, can't check class version", e);
+            C8796.m14449("I/O error, can't check class version", e);
         }
     }
 

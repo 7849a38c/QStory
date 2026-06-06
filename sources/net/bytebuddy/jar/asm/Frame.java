@@ -4,9 +4,9 @@ import androidx.activity.AbstractC0053;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 class Frame {
     static final int APPEND_FRAME = 252;
@@ -148,7 +148,7 @@ class Frame {
                                     iAddType = DOUBLE;
                                     break;
                                 default:
-                                    C5880.m11230(stringConcat$0(str.substring(i2)));
+                                    C5919.m11249(stringConcat$0(str.substring(i2)));
                                     return 0;
                             }
                         } else {
@@ -163,7 +163,7 @@ class Frame {
                         case 'D':
                             return DOUBLE;
                         default:
-                            C5880.m11230(stringConcat$1(str.substring(i)));
+                            C5919.m11249(stringConcat$1(str.substring(i)));
                             return 0;
                     }
                 }
@@ -330,7 +330,7 @@ class Frame {
                 byteVector.putByte(8).putShort((int) symbolTable.getType(i3).data);
                 return;
             } else if (i4 != FORWARD_UNINITIALIZED_KIND) {
-                C5553.m10812();
+                C5553.m10813();
                 return;
             } else {
                 byteVector.putByte(8);
@@ -374,7 +374,7 @@ class Frame {
                         sb.append('S');
                         break;
                     default:
-                        C5553.m10812();
+                        C5553.m10813();
                         return;
                 }
             } else {

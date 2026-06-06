@@ -1,10 +1,10 @@
 package androidx.compose.ui.graphics.colorspace;
 
 import androidx.activity.AbstractC0053;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.colorspace.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1490 {
 
@@ -22,11 +22,11 @@ public abstract class AbstractC1490 {
         this.f4235 = j;
         this.f4234 = i;
         if (str.length() == 0) {
-            C5880.m11230("The name of a color space cannot be null and must contain at least 1 character");
+            C5919.m11249("The name of a color space cannot be null and must contain at least 1 character");
             throw null;
         }
         if (i < -1 || i > 63) {
-            C5880.m11230("The id must be between -1 and 63");
+            C5919.m11249("The id must be between -1 and 63");
             throw null;
         }
     }

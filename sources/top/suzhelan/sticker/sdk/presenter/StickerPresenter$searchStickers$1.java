@@ -8,37 +8,37 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.sticker.sdk.entity.StickerListResponse;
 import top.suzhelan.sticker.sdk.net.StickerResult;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1", f = "StickerPresenter.kt", l = {91, 95}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1", f = "StickerPresenter.kt", l = {91, 95}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-final class StickerPresenter$searchStickers$1 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6554 $onData;
+final class StickerPresenter$searchStickers$1 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6557 $onData;
     final /* synthetic */ String $query;
     Object L$0;
     int label;
-    final /* synthetic */ C5976 this$0;
+    final /* synthetic */ C5979 this$0;
 
     /* JADX INFO: renamed from: top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-    @InterfaceC6858(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$1", f = "StickerPresenter.kt", l = {}, m = "invokeSuspend", v = 2)
-    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6550 {
-        final /* synthetic */ InterfaceC6554 $onData;
+    @InterfaceC6861(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$1", f = "StickerPresenter.kt", l = {}, m = "invokeSuspend", v = 2)
+    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6553 {
+        final /* synthetic */ InterfaceC6557 $onData;
         final /* synthetic */ StickerResult<StickerListResponse> $res;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass1(InterfaceC6554 interfaceC6554, StickerResult<StickerListResponse> stickerResult, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
+        public AnonymousClass1(InterfaceC6557 interfaceC6557, StickerResult<StickerListResponse> stickerResult, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
             super(2, interfaceC4356);
-            this.$onData = interfaceC6554;
+            this.$onData = interfaceC6557;
             this.$res = stickerResult;
         }
 
@@ -47,7 +47,7 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
             return new AnonymousClass1(this.$onData, this.$res, interfaceC4356);
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -56,7 +56,7 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
         public final Object invokeSuspend(Object obj) {
             CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
             if (this.label != 0) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);
@@ -66,18 +66,18 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
     }
 
     /* JADX INFO: renamed from: top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$2, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-    @InterfaceC6858(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$2", f = "StickerPresenter.kt", l = {}, m = "invokeSuspend", v = 2)
-    public static final class AnonymousClass2 extends SuspendLambda implements InterfaceC6550 {
+    @InterfaceC6861(c = "top.suzhelan.sticker.sdk.presenter.StickerPresenter$searchStickers$1$2", f = "StickerPresenter.kt", l = {}, m = "invokeSuspend", v = 2)
+    public static final class AnonymousClass2 extends SuspendLambda implements InterfaceC6553 {
         final /* synthetic */ StickerResult<StickerListResponse> $res;
         int label;
-        final /* synthetic */ C5976 this$0;
+        final /* synthetic */ C5979 this$0;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass2(C5976 c5976, StickerResult<StickerListResponse> stickerResult, InterfaceC4356<? super AnonymousClass2> interfaceC4356) {
+        public AnonymousClass2(C5979 c5979, StickerResult<StickerListResponse> stickerResult, InterfaceC4356<? super AnonymousClass2> interfaceC4356) {
             super(2, interfaceC4356);
-            this.this$0 = c5976;
+            this.this$0 = c5979;
             this.$res = stickerResult;
         }
 
@@ -86,7 +86,7 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
             return new AnonymousClass2(this.this$0, this.$res, interfaceC4356);
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass2) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -96,11 +96,11 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
             String message;
             CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
             if (this.label != 0) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);
-            C3004 c3004 = this.this$0.f16295;
+            C3004 c3004 = this.this$0.f16296;
             StickerResult<StickerListResponse> stickerResult = this.$res;
             if (stickerResult == null || (message = stickerResult.getMessage()) == null) {
                 message = "搜索失败";
@@ -111,11 +111,11 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public StickerPresenter$searchStickers$1(String str, InterfaceC6554 interfaceC6554, C5976 c5976, InterfaceC4356<? super StickerPresenter$searchStickers$1> interfaceC4356) {
+    public StickerPresenter$searchStickers$1(String str, InterfaceC6557 interfaceC6557, C5979 c5979, InterfaceC4356<? super StickerPresenter$searchStickers$1> interfaceC4356) {
         super(2, interfaceC4356);
         this.$query = str;
-        this.$onData = interfaceC6554;
-        this.this$0 = c5976;
+        this.$onData = interfaceC6557;
+        this.this$0 = c5979;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -123,7 +123,7 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
         return new StickerPresenter$searchStickers$1(this.$query, this.$onData, this.this$0, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((StickerPresenter$searchStickers$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -159,7 +159,7 @@ final class StickerPresenter$searchStickers$1 extends SuspendLambda implements I
             goto L14
         Le:
             java.lang.String r11 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r11)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r11)
             return r4
         L14:
             java.lang.Object r11 = r11.L$0

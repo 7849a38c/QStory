@@ -13,13 +13,13 @@ import androidx.compose.ui.layout.InterfaceC1657;
 import androidx.compose.ui.node.InterfaceC1773;
 import kotlin.collections.AbstractC4338;
 import kotlinx.coroutines.AbstractC5398;
-import p118.AbstractC7354;
-import p205.AbstractC7892;
-import p205.AbstractC7902;
-import p205.C7893;
+import p118.AbstractC7357;
+import p205.AbstractC7896;
+import p205.AbstractC7906;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1173 extends AbstractC2128 implements InterfaceC1773 {
 
@@ -62,20 +62,20 @@ public final class C1173 extends AbstractC2128 implements InterfaceC1773 {
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
-        float fMo1334 = interfaceC1653.mo1334(this.f3378 ? AbstractC7354.f19683 : ((interfaceC1655.mo3047(C7893.m13296(j)) != 0 && interfaceC1655.mo3048(C7893.m13297(j)) != 0) || this.f3380) ? AbstractC1204.f3460 : AbstractC1204.f3459);
+        float fMo1334 = interfaceC1653.mo1334(this.f3378 ? AbstractC7357.f19684 : ((interfaceC1655.mo3047(C7897.m13309(j)) != 0 && interfaceC1655.mo3048(C7897.m13310(j)) != 0) || this.f3380) ? AbstractC1204.f3460 : AbstractC1204.f3459);
         C0331 c0331 = this.f3376;
         int iFloatValue = (int) (c0331 != null ? ((Number) c0331.m1032()).floatValue() : fMo1334);
         if (!((iFloatValue >= 0) & (iFloatValue >= 0))) {
-            AbstractC7902.m13319("width and height must be >= 0");
+            AbstractC7906.m13332("width and height must be >= 0");
         }
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7892.m13285(iFloatValue, iFloatValue, iFloatValue, iFloatValue));
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7896.m13298(iFloatValue, iFloatValue, iFloatValue, iFloatValue));
         float fMo13342 = interfaceC1653.mo1334((AbstractC1204.f3457 - interfaceC1653.mo1322(fMo1334)) / 2.0f);
         float fMo13343 = interfaceC1653.mo1334((AbstractC1204.f3458 - AbstractC1204.f3460) - AbstractC1204.f3456);
         boolean z = this.f3378;
         if (z && this.f3380) {
-            fMo13342 = fMo13343 - interfaceC1653.mo1334(AbstractC7354.f19679);
+            fMo13342 = fMo13343 - interfaceC1653.mo1334(AbstractC7357.f19680);
         } else if (z && !this.f3380) {
-            fMo13342 = interfaceC1653.mo1334(AbstractC7354.f19679);
+            fMo13342 = interfaceC1653.mo1334(AbstractC7357.f19680);
         } else if (this.f3380) {
             fMo13342 = fMo13343;
         }

@@ -7,11 +7,11 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.sync.C5379;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1087 {
 
@@ -22,10 +22,10 @@ public final class C1087 {
     public final C5379 f3213 = new C5379();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static Object m1991(C1087 c1087, InterfaceC6554 interfaceC6554, SuspendLambda suspendLambda) {
+    public static Object m1991(C1087 c1087, InterfaceC6557 interfaceC6557, SuspendLambda suspendLambda) {
         MutatePriority mutatePriority = MutatePriority.Default;
         c1087.getClass();
-        return AbstractC5398.m10503(new MutatorMutex$mutate$2(mutatePriority, c1087, interfaceC6554, null), suspendLambda);
+        return AbstractC5398.m10503(new MutatorMutex$mutate$2(mutatePriority, c1087, interfaceC6557, null), suspendLambda);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -50,7 +50,7 @@ public final class C1087 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Object m1993(C0478 c0478, MutatePriority mutatePriority, InterfaceC6550 interfaceC6550, InterfaceC4356 interfaceC4356) {
-        return AbstractC5398.m10503(new MutatorMutex$mutateWith$2(mutatePriority, this, interfaceC6550, c0478, null), interfaceC4356);
+    public final Object m1993(C0478 c0478, MutatePriority mutatePriority, InterfaceC6553 interfaceC6553, InterfaceC4356 interfaceC4356) {
+        return AbstractC5398.m10503(new MutatorMutex$mutateWith$2(mutatePriority, this, interfaceC6553, c0478, null), interfaceC4356);
     }
 }

@@ -8,16 +8,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6547;
-import p063.InterfaceC6858;
-import p241.InterfaceC8136;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6550;
+import p063.InterfaceC6861;
+import p241.InterfaceC8140;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "io.ktor.client.plugins.HttpCallValidatorKt$HttpCallValidator$2$4", f = "HttpCallValidator.kt", l = {125}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.client.plugins.HttpCallValidatorKt$HttpCallValidator$2$4", f = "HttpCallValidator.kt", l = {125}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0003\n\u0002\b\u0003\u0010\u0004\u001a\u0004\u0018\u00010\u00022\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0002H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏哲兰;", "request", "", "cause", "<anonymous>", "(L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏哲兰;Ljava/lang/Throwable;)Ljava/lang/Throwable;"}, k = 3, mv = {2, 0, 0})
-final class HttpCallValidatorKt$HttpCallValidator$2$4 extends SuspendLambda implements InterfaceC6547 {
+final class HttpCallValidatorKt$HttpCallValidator$2$4 extends SuspendLambda implements InterfaceC6550 {
     final /* synthetic */ List<Object> $callExceptionHandlers;
     /* synthetic */ Object L$0;
     /* synthetic */ Object L$1;
@@ -29,10 +29,10 @@ final class HttpCallValidatorKt$HttpCallValidator$2$4 extends SuspendLambda impl
         this.$callExceptionHandlers = list;
     }
 
-    @Override // p052.InterfaceC6547
-    public final Object invoke(InterfaceC8136 interfaceC8136, Throwable th, InterfaceC4356<? super Throwable> interfaceC4356) {
+    @Override // p052.InterfaceC6550
+    public final Object invoke(InterfaceC8140 interfaceC8140, Throwable th, InterfaceC4356<? super Throwable> interfaceC4356) {
         HttpCallValidatorKt$HttpCallValidator$2$4 httpCallValidatorKt$HttpCallValidator$2$4 = new HttpCallValidatorKt$HttpCallValidator$2$4(this.$callExceptionHandlers, interfaceC4356);
-        httpCallValidatorKt$HttpCallValidator$2$4.L$0 = interfaceC8136;
+        httpCallValidatorKt$HttpCallValidator$2$4.L$0 = interfaceC8140;
         httpCallValidatorKt$HttpCallValidator$2$4.L$1 = th;
         return httpCallValidatorKt$HttpCallValidator$2$4.invokeSuspend(C5175.f14739);
     }
@@ -43,7 +43,7 @@ final class HttpCallValidatorKt$HttpCallValidator$2$4 extends SuspendLambda impl
         int i = this.label;
         if (i != 0) {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             Throwable th = (Throwable) this.L$0;
@@ -51,12 +51,12 @@ final class HttpCallValidatorKt$HttpCallValidator$2$4 extends SuspendLambda impl
             return th;
         }
         AbstractC5184.m10206(obj);
-        InterfaceC8136 interfaceC8136 = (InterfaceC8136) this.L$0;
+        InterfaceC8140 interfaceC8140 = (InterfaceC8140) this.L$0;
         Throwable thM1139 = AbstractC0455.m1139((Throwable) this.L$1);
         List<Object> list = this.$callExceptionHandlers;
         this.L$0 = thM1139;
         this.label = 1;
-        AbstractC3940.m8336(list, thM1139, interfaceC8136, this);
+        AbstractC3940.m8336(list, thM1139, interfaceC8140, this);
         return C5175.f14739 == coroutineSingletons ? coroutineSingletons : thM1139;
     }
 }

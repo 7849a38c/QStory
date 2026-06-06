@@ -23,16 +23,16 @@ import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4724;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4823;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4795;
-import p015.C6227;
-import p070.InterfaceC6904;
-import p071.AbstractC6909;
-import p085.C7049;
-import p086.C7059;
-import p101.InterfaceC7250;
-import p253.AbstractC8186;
+import p015.C6230;
+import p070.InterfaceC6907;
+import p071.AbstractC6912;
+import p085.C7052;
+import p086.C7062;
+import p101.InterfaceC7253;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4991 extends AbstractC5002 {
 
@@ -84,7 +84,7 @@ public final class C4991 extends AbstractC5002 {
         InterfaceC5087 interfaceC5087 = C4992.f14404[1];
         Object objInvoke = c5073.invoke();
         objInvoke.getClass();
-        return ((InterfaceC7250) objInvoke).mo9177(c4690, NoLookupLocation.FROM_REFLECTION);
+        return ((InterfaceC7253) objInvoke).mo9177(c4690, NoLookupLocation.FROM_REFLECTION);
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5002
@@ -101,9 +101,9 @@ public final class C4991 extends AbstractC5002 {
         if (c4536 == null) {
             return null;
         }
-        C7059 c7059 = C7049.f18949;
-        c7059.getClass();
-        ArrayList arrayList = ((C7049) AbstractC8186.m13663(c4536.f13224, c7059)).f18950;
+        C7062 c7062 = C7052.f18950;
+        c7062.getClass();
+        ArrayList arrayList = ((C7052) AbstractC8189.m13664(c4536.f13224, c7062)).f18951;
         if (arrayList != null) {
             return (C4535) AbstractC4343.m8831(i, arrayList);
         }
@@ -117,21 +117,21 @@ public final class C4991 extends AbstractC5002 {
         InterfaceC5087 interfaceC5087 = C4992.f14404[1];
         Object objInvoke = c5073.invoke();
         objInvoke.getClass();
-        InterfaceC7250 interfaceC7250 = (InterfaceC7250) objInvoke;
-        C4795 c4795 = interfaceC7250 instanceof C4795 ? (C4795) interfaceC7250 : null;
+        InterfaceC7253 interfaceC7253 = (InterfaceC7253) objInvoke;
+        C4795 c4795 = interfaceC7253 instanceof C4795 ? (C4795) interfaceC7253 : null;
         if (c4795 != null) {
             C4823 c4823 = c4795.f13973;
             ProtoBuf$Package protoBuf$Package = c4795.f13974;
-            C4724 c4724 = AbstractC6909.f18440;
+            C4724 c4724 = AbstractC6912.f18441;
             c4724.getClass();
             protoBuf$Package.getClass();
             ProtoBuf$Property protoBuf$Property = (ProtoBuf$Property) (i < protoBuf$Package.getExtensionCount(c4724) ? protoBuf$Package.getExtension(c4724, i) : null);
             if (protoBuf$Property != null) {
                 C4973 c4973 = new C4973(this);
-                InterfaceC6904 interfaceC6904 = c4823.f14057;
+                InterfaceC6907 interfaceC6907 = c4823.f14057;
                 ProtoBuf$TypeTable typeTable = protoBuf$Package.getTypeTable();
                 typeTable.getClass();
-                return (InterfaceC4472) AbstractC5066.m10056(this.f14402, c4973, protoBuf$Property, interfaceC6904, new C6227(typeTable), c4823.f14053, C5049.f14571);
+                return (InterfaceC4472) AbstractC5066.m10056(this.f14402, c4973, protoBuf$Property, interfaceC6907, new C6230(typeTable), c4823.f14053, C5049.f14571);
             }
         }
         return null;
@@ -144,7 +144,7 @@ public final class C4991 extends AbstractC5002 {
         InterfaceC5087 interfaceC5087 = C4992.f14404[1];
         Object objInvoke = c5073.invoke();
         objInvoke.getClass();
-        return ((InterfaceC7250) objInvoke).mo9175(c4690, NoLookupLocation.FROM_REFLECTION);
+        return ((InterfaceC7253) objInvoke).mo9175(c4690, NoLookupLocation.FROM_REFLECTION);
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5002

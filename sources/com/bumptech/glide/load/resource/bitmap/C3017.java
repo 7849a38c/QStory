@@ -5,10 +5,10 @@ import android.graphics.drawable.AnimatedImageDrawable;
 import android.graphics.drawable.Drawable;
 import com.bumptech.glide.load.engine.InterfaceC2988;
 import java.io.File;
-import p222.AbstractC7984;
+import p222.AbstractC7988;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3017 implements InterfaceC2988 {
 
@@ -20,7 +20,7 @@ public final class C3017 implements InterfaceC2988 {
 
     public C3017(byte[] bArr) {
         this.f9622 = 3;
-        AbstractC7984.m13429(bArr, "Argument must not be null");
+        AbstractC7988.m13441(bArr, "Argument must not be null");
         this.f9621 = bArr;
     }
 
@@ -68,11 +68,11 @@ public final class C3017 implements InterfaceC2988 {
     public final int mo6413() {
         switch (this.f9622) {
             case 0:
-                return AbstractC7984.m13428((Bitmap) this.f9621);
+                return AbstractC7988.m13440((Bitmap) this.f9621);
             case 1:
                 return 1;
             case 2:
-                return AbstractC7984.m13435(Bitmap.Config.ARGB_8888) * ((AnimatedImageDrawable) this.f9621).getIntrinsicHeight() * ((AnimatedImageDrawable) this.f9621).getIntrinsicWidth() * 2;
+                return AbstractC7988.m13447(Bitmap.Config.ARGB_8888) * ((AnimatedImageDrawable) this.f9621).getIntrinsicHeight() * ((AnimatedImageDrawable) this.f9621).getIntrinsicWidth() * 2;
             default:
                 return ((byte[]) this.f9621).length;
         }
@@ -85,7 +85,7 @@ public final class C3017 implements InterfaceC2988 {
 
     public C3017(File file) {
         this.f9622 = 1;
-        AbstractC7984.m13429(file, "Argument must not be null");
+        AbstractC7988.m13441(file, "Argument must not be null");
         this.f9621 = file;
     }
 

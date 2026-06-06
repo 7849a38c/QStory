@@ -13,11 +13,11 @@ import androidx.compose.ui.layout.C1684;
 import androidx.compose.ui.layout.InterfaceC1657;
 import androidx.compose.ui.layout.InterfaceC1687;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p205.C7901;
-import p205.C7903;
+import p205.C7905;
+import p205.C7907;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1753 extends AbstractC1794 {
 
@@ -100,7 +100,7 @@ public final class C1753 extends AbstractC1794 {
         if (!((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(this.f5258)).getShowLayoutBounds() || (abstractC1794 = this.f5256) == null) {
             return;
         }
-        if (C7901.m13316(this.f4997, abstractC1794.f4997) && C7903.m13323(abstractC1794.f5244, 0L)) {
+        if (C7905.m13329(this.f4997, abstractC1794.f4997) && C7907.m13336(abstractC1794.f5244, 0L)) {
             return;
         }
         long j = this.f4997;
@@ -182,7 +182,7 @@ public final class C1753 extends AbstractC1794 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo3118(long r5, float r7, p052.InterfaceC6554 r8) {
+    public final void mo3118(long r5, float r7, p052.InterfaceC6557 r8) {
         /*
             r4 = this;
             boolean r0 = r4.f5257
@@ -218,7 +218,7 @@ public final class C1753 extends AbstractC1794 {
         L3c:
             r6 = r8
         L3d:
-            boolean r6 = p205.C7901.m13317(r6, r0)
+            boolean r6 = p205.C7905.m13330(r6, r0)
             if (r6 == 0) goto L5c
             long r0 = r5.f4997
             androidx.compose.ui.node.飘花落叶言子世哲楪苏兰 r6 = r5.mo3275()
@@ -227,7 +227,7 @@ public final class C1753 extends AbstractC1794 {
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪苏兰哲世 r8 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪苏兰哲世
             r8.<init>(r2)
         L54:
-            boolean r6 = p205.C7901.m13317(r8, r0)
+            boolean r6 = p205.C7905.m13330(r8, r0)
             if (r6 == 0) goto L5c
             r6 = 1
             goto L5d

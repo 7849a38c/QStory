@@ -6,11 +6,11 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlin.text.AbstractC5143;
 import kotlinx.coroutines.InterfaceC5400;
-import p241.InterfaceC8136;
-import top.suzhelan.qstory.hook.item.C5880;
+import p241.InterfaceC8140;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.client.call.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3867 implements InterfaceC5400 {
     private volatile /* synthetic */ int received;
@@ -22,7 +22,7 @@ public class C3867 implements InterfaceC5400 {
         } catch (Throwable unused) {
         }
         if (AbstractC5143.m10164("CustomResponse")) {
-            C5880.m11230("Name can't be blank");
+            C5919.m11249("Name can't be blank");
         } else {
             AtomicIntegerFieldUpdater.newUpdater(C3867.class, "received");
         }
@@ -47,7 +47,7 @@ public class C3867 implements InterfaceC5400 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC8136 m8264() {
+    public final InterfaceC8140 m8264() {
         AbstractC4394.m8918("request");
         throw null;
     }
@@ -87,7 +87,7 @@ public class C3867 implements InterfaceC5400 {
             r4 = 2
             if (r1 != r4) goto L62
             java.lang.Object r4 = r0.L$1
-            飘花落叶言世子楪苏哲兰.飘花落叶言子楪世苏哲兰 r4 = (p059.C6853) r4
+            飘花落叶言世子楪苏哲兰.飘花落叶言子楪世苏哲兰 r4 = (p059.C6856) r4
             java.lang.Object r0 = r0.L$0
             io.ktor.client.call.飘花落叶言子楪世苏哲兰 r0 = (io.ktor.client.call.C3867) r0
             kotlin.AbstractC5184.m10206(r5)     // Catch: java.lang.Throwable -> L5f
@@ -101,9 +101,9 @@ public class C3867 implements InterfaceC5400 {
             r5 = r2
         L40:
             if (r5 == 0) goto L61
-            kotlin.reflect.飘花落叶言子楪世哲兰苏 r4 = r4.f18302     // Catch: java.lang.Throwable -> L5f
+            kotlin.reflect.飘花落叶言子楪世哲兰苏 r4 = r4.f18303     // Catch: java.lang.Throwable -> L5f
             r4.getClass()     // Catch: java.lang.Throwable -> L5f
-            java.lang.Class r4 = p053.AbstractC6557.m12030(r4)     // Catch: java.lang.Throwable -> L5f
+            java.lang.Class r4 = p053.AbstractC6560.m12029(r4)     // Catch: java.lang.Throwable -> L5f
             boolean r4 = r4.isInstance(r5)     // Catch: java.lang.Throwable -> L5f
             if (r4 == 0) goto L52
             goto L61
@@ -120,11 +120,11 @@ public class C3867 implements InterfaceC5400 {
             return r5
         L62:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             return r2
         L68:
             java.lang.Object r4 = r0.L$1
-            飘花落叶言世子楪苏哲兰.飘花落叶言子楪世苏哲兰 r4 = (p059.C6853) r4
+            飘花落叶言世子楪苏哲兰.飘花落叶言子楪世苏哲兰 r4 = (p059.C6856) r4
             java.lang.Object r0 = r0.L$0
             io.ktor.client.call.飘花落叶言子楪世苏哲兰 r0 = (io.ktor.client.call.C3867) r0
             kotlin.AbstractC5184.m10206(r5)     // Catch: java.lang.Throwable -> L5f

@@ -4,11 +4,11 @@ import java.io.IOException;
 import java.util.ArrayList;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicLongArray;
-import p259.C8240;
-import p259.C8241;
+import p259.C8243;
+import p259.C8244;
 
 /* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3241 extends AbstractC3250 {
 
@@ -25,40 +25,40 @@ public final class C3241 extends AbstractC3250 {
 
     @Override // com.google.gson.AbstractC3250
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8240 c8240, Object obj) throws IOException {
+    public final void mo7335(C8243 c8243, Object obj) throws IOException {
         int i = this.f10908;
         AbstractC3250 abstractC3250 = this.f10907;
         switch (i) {
             case 0:
-                abstractC3250.mo7335(c8240, Long.valueOf(((AtomicLong) obj).get()));
+                abstractC3250.mo7335(c8243, Long.valueOf(((AtomicLong) obj).get()));
                 break;
             default:
                 AtomicLongArray atomicLongArray = (AtomicLongArray) obj;
-                c8240.m13754();
+                c8243.m13756();
                 int length = atomicLongArray.length();
                 for (int i2 = 0; i2 < length; i2++) {
-                    abstractC3250.mo7335(c8240, Long.valueOf(atomicLongArray.get(i2)));
+                    abstractC3250.mo7335(c8243, Long.valueOf(atomicLongArray.get(i2)));
                 }
-                c8240.m13762();
+                c8243.m13764();
                 break;
         }
     }
 
     @Override // com.google.gson.AbstractC3250
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8241 c8241) throws IOException {
+    public final Object mo7336(C8244 c8244) throws IOException {
         int i = this.f10908;
         AbstractC3250 abstractC3250 = this.f10907;
         switch (i) {
             case 0:
-                return new AtomicLong(((Number) abstractC3250.mo7336(c8241)).longValue());
+                return new AtomicLong(((Number) abstractC3250.mo7336(c8244)).longValue());
             default:
                 ArrayList arrayList = new ArrayList();
-                c8241.m13777();
-                while (c8241.m13782()) {
-                    arrayList.add(Long.valueOf(((Number) abstractC3250.mo7336(c8241)).longValue()));
+                c8244.m13779();
+                while (c8244.m13784()) {
+                    arrayList.add(Long.valueOf(((Number) abstractC3250.mo7336(c8244)).longValue()));
                 }
-                c8241.m13784();
+                c8244.m13786();
                 int size = arrayList.size();
                 AtomicLongArray atomicLongArray = new AtomicLongArray(size);
                 for (int i2 = 0; i2 < size; i2++) {

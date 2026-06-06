@@ -24,13 +24,13 @@ import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.AbstractC4
 import kotlin.reflect.jvm.internal.impl.km.jvm.C4515;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
 import lin.xposed.hook.javaplugin.C5553;
-import p047.AbstractC6490;
-import p047.C6489;
-import p052.InterfaceC6539;
+import p047.AbstractC6493;
+import p047.C6492;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子哲苏兰楪世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5008 implements InterfaceC6539 {
+public final class C5008 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final AbstractC5007 f14435;
@@ -43,10 +43,10 @@ public final class C5008 implements InterfaceC6539 {
         this.f14435 = abstractC5007;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         GenericDeclaration genericDeclarationM9980;
-        AbstractC6490 abstractC6490M9989;
+        AbstractC6493 abstractC6493M9989;
         GenericDeclaration genericDeclarationM9981;
         int i = this.f14436;
         boolean z = false;
@@ -62,7 +62,7 @@ public final class C5008 implements InterfaceC6539 {
                 boolean zM10027 = AbstractC5061.m10027(abstractC5007);
                 AbstractC5002 abstractC5002 = abstractC5007.f14433;
                 if (!zM10027 && !(abstractC5002 instanceof C4991)) {
-                    C5553.m10814(abstractC5007, "Only constructors and top-level functions are supported for now: ");
+                    C5553.m10815(abstractC5007, "Only constructors and top-level functions are supported for now: ");
                     return null;
                 }
                 C4515 c4515Mo9969 = abstractC5007.mo9969();
@@ -78,7 +78,7 @@ public final class C5008 implements InterfaceC6539 {
                             name.getClass();
                             arrayList.add(name);
                         }
-                        return new C6489(clsMo8889, arrayList, AnnotationConstructorCaller$CallMode.POSITIONAL_CALL, AnnotationConstructorCaller$Origin.KOTLIN);
+                        return new C6492(clsMo8889, arrayList, AnnotationConstructorCaller$CallMode.POSITIONAL_CALL, AnnotationConstructorCaller$Origin.KOTLIN);
                     }
                     abstractC5002.getClass();
                     str.getClass();
@@ -94,20 +94,20 @@ public final class C5008 implements InterfaceC6539 {
                     genericDeclarationM9980 = abstractC5002.m9980(c4515Mo9969.f13157, str);
                 }
                 if (genericDeclarationM9980 instanceof Constructor) {
-                    abstractC6490M9989 = abstractC5007.m9990((Constructor) genericDeclarationM9980, false);
+                    abstractC6493M9989 = abstractC5007.m9990((Constructor) genericDeclarationM9980, false);
                 } else {
                     if (!(genericDeclarationM9980 instanceof Method)) {
                         C4210.m8605(abstractC5007, "Could not compute caller for function: ");
                         return null;
                     }
-                    abstractC6490M9989 = abstractC5007.m9989((Method) genericDeclarationM9980, false);
+                    abstractC6493M9989 = abstractC5007.m9989((Method) genericDeclarationM9980, false);
                 }
-                return AbstractC4921.m9897(EmptyList.INSTANCE, abstractC5007, abstractC6490M9989, false);
+                return AbstractC4921.m9897(EmptyList.INSTANCE, abstractC5007, abstractC6493M9989, false);
             default:
                 boolean zM100272 = AbstractC5061.m10027(abstractC5007);
                 AbstractC5002 abstractC50022 = abstractC5007.f14433;
                 if (!zM100272 && !(abstractC50022 instanceof C4991)) {
-                    C5553.m10814(abstractC5007, "Only constructors and top-level functions are supported for now: ");
+                    C5553.m10815(abstractC5007, "Only constructors and top-level functions are supported for now: ");
                     return null;
                 }
                 C4515 c4515Mo99692 = abstractC5007.mo9969();
@@ -123,7 +123,7 @@ public final class C5008 implements InterfaceC6539 {
                             name2.getClass();
                             arrayList3.add(name2);
                         }
-                        return new C6489(clsMo88893, arrayList3, AnnotationConstructorCaller$CallMode.CALL_BY_NAME, AnnotationConstructorCaller$Origin.KOTLIN);
+                        return new C6492(clsMo88893, arrayList3, AnnotationConstructorCaller$CallMode.CALL_BY_NAME, AnnotationConstructorCaller$Origin.KOTLIN);
                     }
                     C0076 c0076M6238 = AbstractC2904.m6238(abstractC5007, abstractC5007.mo9969().f13156);
                     arrayList2.addAll((Set) c0076M6238.f228);
@@ -145,9 +145,9 @@ public final class C5008 implements InterfaceC6539 {
                     arrayList2.addAll((Set) c0076M62382.f228);
                     String str3 = c4515Mo99692.f13157;
                     String str4 = (String) c0076M62382.f227;
-                    Member memberMo11954 = abstractC5007.mo9944().mo11954();
-                    memberMo11954.getClass();
-                    boolean z2 = !Modifier.isStatic(memberMo11954.getModifiers());
+                    Member memberMo11953 = abstractC5007.mo9944().mo11953();
+                    memberMo11953.getClass();
+                    boolean z2 = !Modifier.isStatic(memberMo11953.getModifiers());
                     List listMo9964 = abstractC5007.mo9964();
                     if (listMo9964 == null || !listMo9964.isEmpty()) {
                         Iterator it3 = listMo9964.iterator();
@@ -161,9 +161,9 @@ public final class C5008 implements InterfaceC6539 {
                     }
                     genericDeclarationM9981 = abstractC50022.m9981(str3, str4, z2, z);
                 }
-                AbstractC6490 abstractC6490M9990 = genericDeclarationM9981 instanceof Constructor ? abstractC5007.m9990((Constructor) genericDeclarationM9981, true) : genericDeclarationM9981 instanceof Method ? abstractC5007.m9989((Method) genericDeclarationM9981, abstractC5007.mo9944().mo11953()) : null;
-                if (abstractC6490M9990 != null) {
-                    return AbstractC4921.m9897(arrayList2, abstractC5007, abstractC6490M9990, true);
+                AbstractC6493 abstractC6493M9990 = genericDeclarationM9981 instanceof Constructor ? abstractC5007.m9990((Constructor) genericDeclarationM9981, true) : genericDeclarationM9981 instanceof Method ? abstractC5007.m9989((Method) genericDeclarationM9981, abstractC5007.mo9944().mo11952()) : null;
+                if (abstractC6493M9990 != null) {
+                    return AbstractC4921.m9897(arrayList2, abstractC5007, abstractC6493M9990, true);
                 }
                 return null;
         }

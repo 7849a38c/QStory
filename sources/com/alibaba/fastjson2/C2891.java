@@ -25,11 +25,11 @@ import java.util.UUID;
 import net.bytebuddy.asm.Advice;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲世兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2891 extends AbstractC2896 {
 
@@ -129,7 +129,7 @@ public class C2891 extends AbstractC2896 {
         }
         boolean z = (this.f9176.f9151 & JSONWriter$Feature.WriteNonStringValueAsString.mask) != 0;
         int i = this.f9167;
-        int iM11541 = AbstractC6133.m11541(bArr.length, 5, i, 2);
+        int iM11541 = AbstractC6136.m11541(bArr.length, 5, i, 2);
         char[] cArr = this.f9139;
         if (iM11541 > cArr.length) {
             m5955(iM11541);
@@ -450,7 +450,7 @@ public class C2891 extends AbstractC2896 {
         }
         boolean z = (this.f9176.f9151 & JSONWriter$Feature.WriteNonStringValueAsString.mask) != 0;
         int i = this.f9167;
-        int iM11541 = AbstractC6133.m11541(iArr.length, 13, i, 2);
+        int iM11541 = AbstractC6136.m11541(iArr.length, 13, i, 2);
         char[] cArr = this.f9139;
         if (iM11541 > cArr.length) {
             m5955(iM11541);
@@ -736,7 +736,7 @@ public class C2891 extends AbstractC2896 {
         }
         boolean z = (this.f9176.f9151 & JSONWriter$Feature.WriteNonStringValueAsString.mask) != 0;
         int i = this.f9167;
-        int iM11541 = AbstractC6133.m11541(dArr.length, 27, i, 1);
+        int iM11541 = AbstractC6136.m11541(dArr.length, 27, i, 1);
         char[] cArr = this.f9139;
         if (iM11541 > cArr.length) {
             m5955(iM11541);
@@ -802,7 +802,7 @@ public class C2891 extends AbstractC2896 {
         }
         boolean z = (this.f9176.f9151 & JSONWriter$Feature.WriteNonStringValueAsString.mask) != 0;
         int i = this.f9167;
-        int iM11541 = AbstractC6133.m11541(fArr.length, z ? 16 : 18, i, 1);
+        int iM11541 = AbstractC6136.m11541(fArr.length, z ? 16 : 18, i, 1);
         char[] cArr = this.f9139;
         if (iM11541 > cArr.length) {
             m5955(iM11541);

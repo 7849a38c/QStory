@@ -14,12 +14,12 @@ import androidx.compose.ui.platform.C1911;
 import androidx.compose.ui.platform.RunnableC1892;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p112.C7326;
-import p205.C7903;
+import p052.InterfaceC6542;
+import p112.C7329;
+import p205.C7907;
 
 /* JADX INFO: renamed from: androidx.compose.ui.spatial.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1961 {
 
@@ -48,13 +48,13 @@ public final class C1961 {
     public boolean f5825;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final C7326 f5826;
+    public final C7329 f5826;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public long f5827;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final InterfaceC6539 f5828;
+    public final InterfaceC6542 f5828;
 
     public C1961(ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884) {
         this.f5823 = viewTreeObserverOnGlobalLayoutListenerC1884;
@@ -65,7 +65,7 @@ public final class C1961 {
         this.f5821 = new C1966();
         this.f5820 = new C0244();
         this.f5827 = -1L;
-        this.f5828 = new InterfaceC6539() { // from class: androidx.compose.ui.spatial.RectManager$dispatchLambda$1
+        this.f5828 = new InterfaceC6542() { // from class: androidx.compose.ui.spatial.RectManager$dispatchLambda$1
             {
                 super(0);
             }
@@ -82,27 +82,27 @@ public final class C1961 {
                 }
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3672invoke();
                 return C5175.f14739;
             }
         };
-        this.f5826 = new C7326();
+        this.f5826 = new C7329();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public static long m3673(C1748 c1748) {
         C1811 c1811 = c1748.f5093;
         AbstractC1794 abstractC1794 = c1811.f5284;
-        long jM13321 = 0;
+        long jM13334 = 0;
         for (AbstractC1794 abstractC17942 = c1811.f5285; abstractC17942 != null && abstractC17942 != abstractC1794; abstractC17942 = abstractC17942.f5255) {
             if (m3674(abstractC17942)) {
                 return 9223372034707292159L;
             }
-            jM13321 = C7903.m13321(jM13321, abstractC17942.f5244);
+            jM13334 = C7907.m13334(jM13334, abstractC17942.f5244);
         }
-        return jM13321;
+        return jM13334;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -121,7 +121,7 @@ public final class C1961 {
             c1748.f5117 = m3673(c1748);
             c1748.f5116 = false;
         }
-        if (C7903.m13323(c1748.f5117, 9223372034707292159L)) {
+        if (C7907.m13336(c1748.f5117, 9223372034707292159L)) {
             return;
         }
         C1224 c1224M3229 = c1748.m3229();
@@ -149,13 +149,13 @@ public final class C1961 {
                 j = c1748M3246.f5117;
             }
             AbstractC1794 abstractC1794 = c1811.f5284;
-            if (C7903.m13323(j, 9223372034707292159L) || m3674(abstractC1794)) {
+            if (C7907.m13336(j, 9223372034707292159L) || m3674(abstractC1794)) {
                 m3677(c1748);
             } else if (c1748.f5123) {
                 m3677(c1748);
                 m3675(c1748);
             } else {
-                long jM13321 = C7903.m13321(j, abstractC1794.f5244);
+                long jM13334 = C7907.m13334(j, abstractC1794.f5244);
                 C1738 c1738 = c1748.f5131.f5166;
                 int iMo3129 = c1738.mo3129();
                 int iMo3128 = c1738.mo3128();
@@ -170,8 +170,8 @@ public final class C1961 {
                     boolean zM833 = this.f5821.f5840.m833(i);
                     if (c1748M3246 != null) {
                         int i2 = c1748M3246.f5122;
-                        int i3 = (int) (jM13321 >> 32);
-                        int i4 = (int) (jM13321 & 4294967295L);
+                        int i3 = (int) (jM13334 >> 32);
+                        int i4 = (int) (jM13334 & 4294967295L);
                         int i5 = i & 33554431;
                         long[] jArr = (long[]) c0137.f595;
                         int i6 = c0137.f596 - 3;
@@ -189,14 +189,14 @@ public final class C1961 {
                             i6 -= 3;
                         }
                     } else {
-                        int i9 = (int) (jM13321 >> 32);
-                        int i10 = (int) (jM13321 & 4294967295L);
+                        int i9 = (int) (jM13334 >> 32);
+                        int i10 = (int) (jM13334 & 4294967295L);
                         c0137.m575(i, i9, i10, i9 + iMo3129, i10 + iMo3128, (544 & 32) != 0 ? -1 : 0, zM3418, zM34182, zM833, -1);
                     }
                 } else if (c1748M3246 != null) {
                     int i11 = c1748M3246.f5122;
-                    int i12 = (int) (jM13321 >> 32);
-                    int i13 = (int) (jM13321 & 4294967295L);
+                    int i12 = (int) (jM13334 >> 32);
+                    int i13 = (int) (jM13334 & 4294967295L);
                     int i14 = i & 33554431;
                     long[] jArr2 = (long[]) c0137.f595;
                     int i15 = c0137.f596;
@@ -247,8 +247,8 @@ public final class C1961 {
                         i13 = i13;
                     }
                 } else {
-                    int i28 = (int) (jM13321 >> 32);
-                    int i29 = (int) (jM13321 & 4294967295L);
+                    int i28 = (int) (jM13334 >> 32);
+                    int i29 = (int) (jM13334 & 4294967295L);
                     int i30 = iMo3129 + i28;
                     int i31 = i29 + iMo3128;
                     int i32 = i & 33554431;

@@ -4,10 +4,10 @@ import java.util.AbstractMap;
 import java.util.Iterator;
 import java.util.Map;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4695;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世兰楪哲子苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3346 implements Iterator {
 
@@ -82,7 +82,7 @@ public final class C3346 implements Iterator {
             case 0:
                 C3349 c3349 = (C3349) abstractMap;
                 if (!this.f10980) {
-                    C5880.m11233("remove() was called before next()");
+                    C5919.m11250("remove() was called before next()");
                 } else {
                     this.f10980 = false;
                     int i2 = C3349.f10986;
@@ -99,7 +99,7 @@ public final class C3346 implements Iterator {
             default:
                 C4695 c4695 = (C4695) abstractMap;
                 if (!this.f10980) {
-                    C5880.m11233("remove() was called before next()");
+                    C5919.m11250("remove() was called before next()");
                 } else {
                     this.f10980 = false;
                     int i4 = C4695.f13737;

@@ -11,9 +11,9 @@ import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.textfield.TextInputLayout;
 import java.util.ArrayList;
-import p251.AbstractC8170;
+import p251.AbstractC8174;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class RangeDateSelector implements DateSelector<C2187> {
     public static final Parcelable.Creator<RangeDateSelector> CREATOR = new C3133(3);
@@ -117,7 +117,7 @@ public class RangeDateSelector implements DateSelector<C2187> {
     public final int mo7109(Context context) {
         Resources resources = context.getResources();
         DisplayMetrics displayMetrics = resources.getDisplayMetrics();
-        return AbstractC8170.m13583(context, C3135.class.getCanonicalName(), Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) > resources.getDimensionPixelSize(R.dimen.mtrl_calendar_maximum_default_fullscreen_minor_axis) ? R.attr.materialCalendarTheme : R.attr.materialCalendarFullscreenTheme).data;
+        return AbstractC8174.m13595(context, C3135.class.getCanonicalName(), Math.min(displayMetrics.widthPixels, displayMetrics.heightPixels) > resources.getDimensionPixelSize(R.dimen.mtrl_calendar_maximum_default_fullscreen_minor_axis) ? R.attr.materialCalendarTheme : R.attr.materialCalendarFullscreenTheme).data;
     }
 
     @Override // com.google.android.material.datepicker.DateSelector

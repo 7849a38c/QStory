@@ -4,22 +4,22 @@ import java.util.Iterator;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5137;
-import p236.C8115;
-import p236.C8118;
+import p236.C8119;
+import p236.C8122;
 
 /* JADX INFO: renamed from: io.ktor.client.plugins.cache.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3893 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C8118 f12092;
+    public static final C8122 f12092;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C8118 f12093;
+    public static final C8122 f12093;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C8118 f12094;
+    public static final C8122 f12094;
 
     static {
         Object next;
@@ -37,18 +37,18 @@ public abstract class AbstractC3893 {
                 break;
             } else {
                 next = it.next();
-                if (AbstractC4394.m8917(((C8115) next).f22417, "q")) {
+                if (AbstractC4394.m8917(((C8119) next).f22419, "q")) {
                     break;
                 }
             }
         }
-        C8115 c8115 = (C8115) next;
-        if (c8115 != null && (str2 = c8115.f22416) != null && (dM101222 = AbstractC5137.m10122(str2)) != null) {
+        C8119 c8119 = (C8119) next;
+        if (c8119 != null && (str2 = c8119.f22418) != null && (dM101222 = AbstractC5137.m10122(str2)) != null) {
             double dDoubleValue = dM101222.doubleValue();
             if (0.0d > dDoubleValue || dDoubleValue > 1.0d) {
             }
         }
-        f12094 = new C8118("no-cache");
+        f12094 = new C8122("no-cache");
         EmptyList emptyList2 = EmptyList.INSTANCE;
         emptyList2.getClass();
         Iterator<E> it2 = emptyList2.iterator();
@@ -58,18 +58,18 @@ public abstract class AbstractC3893 {
                 break;
             } else {
                 next2 = it2.next();
-                if (AbstractC4394.m8917(((C8115) next2).f22417, "q")) {
+                if (AbstractC4394.m8917(((C8119) next2).f22419, "q")) {
                     break;
                 }
             }
         }
-        C8115 c81152 = (C8115) next2;
-        if (c81152 != null && (str = c81152.f22416) != null && (dM10122 = AbstractC5137.m10122(str)) != null) {
+        C8119 c81192 = (C8119) next2;
+        if (c81192 != null && (str = c81192.f22418) != null && (dM10122 = AbstractC5137.m10122(str)) != null) {
             double dDoubleValue2 = dM10122.doubleValue();
             if (0.0d > dDoubleValue2 || dDoubleValue2 <= 1.0d) {
             }
         }
-        f12093 = new C8118("only-if-cached");
-        f12092 = new C8118("must-revalidate");
+        f12093 = new C8122("only-if-cached");
+        f12092 = new C8122("must-revalidate");
     }
 }

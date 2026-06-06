@@ -12,14 +12,14 @@ import com.bumptech.glide.AbstractC3056;
 import com.google.protobuf.DescriptorProtos$Edition;
 import java.util.ArrayList;
 import kotlin.collections.AbstractC4343;
-import p217.AbstractC7964;
-import p329.C8784;
-import p356.C8906;
+import p217.AbstractC7968;
+import p329.C8787;
+import p356.C8909;
 import top.suzhelan.qstory.hook.item.mcp.config.C5867;
 import top.suzhelan.qstory.ui.views.DialogXRecycleView;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
 
@@ -54,7 +54,7 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
     public ArrayList f7402;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final C8784 f7404;
+    public final C8787 f7404;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public int f7405;
@@ -107,8 +107,8 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public final C2467 f7389 = new C2467(this);
 
-    public C2473(C8784 c8784) {
-        this.f7404 = c8784;
+    public C2473(C8787 c8787) {
+        this.f7404 = c8787;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
@@ -268,8 +268,8 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
         if (this.f7403 != 2) {
             return;
         }
-        C8784 c8784 = this.f7404;
-        c8784.getClass();
+        C8787 c8787 = this.f7404;
+        c8787.getClass();
         int i4 = (int) (this.f7414 + this.f7409);
         int i5 = (int) (this.f7411 + this.f7413);
         if (Math.abs(i5 - abstractC2484.itemView.getTop()) >= abstractC2484.itemView.getHeight() * 0.5f || Math.abs(i4 - abstractC2484.itemView.getLeft()) >= abstractC2484.itemView.getWidth() * 0.5f) {
@@ -366,19 +366,19 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
             int absoluteAdapterPosition = abstractC24842.getAbsoluteAdapterPosition();
             abstractC2484.getAbsoluteAdapterPosition();
             DialogXRecycleView dialogXRecycleView = this.f7406;
-            AbstractC3056.m6668(-3540599859744886451L);
+            AbstractC3056.m6668(-3937792124918171047L);
             dialogXRecycleView.getClass();
-            AbstractC3056.m6668(-3540599821090180787L);
-            AbstractC3056.m6668(-3540602505444740787L);
-            C8906 c8906 = c8784.f24736;
+            AbstractC3056.m6668(-3937792043313792423L);
+            AbstractC3056.m6668(-3937792090558432679L);
+            C8909 c8909 = c8787.f24738;
             int bindingAdapterPosition = abstractC2484.getBindingAdapterPosition();
             int bindingAdapterPosition2 = abstractC24842.getBindingAdapterPosition();
-            ArrayList arrayList3 = c8906.f25093;
+            ArrayList arrayList3 = c8909.f25095;
             if (bindingAdapterPosition != -1 && bindingAdapterPosition2 != -1 && bindingAdapterPosition >= 0 && bindingAdapterPosition < arrayList3.size() && bindingAdapterPosition2 >= 0 && bindingAdapterPosition2 < arrayList3.size()) {
                 arrayList3.add(bindingAdapterPosition2, (C5867) arrayList3.remove(bindingAdapterPosition));
-                AbstractC7964.m13418(c8906, AbstractC4343.m8804(arrayList3));
-                c8906.m4793(bindingAdapterPosition, bindingAdapterPosition2);
-                C0004 c0004 = c8906.f25092;
+                AbstractC7968.m13430(c8909, AbstractC4343.m8804(arrayList3));
+                c8909.m4793(bindingAdapterPosition, bindingAdapterPosition2);
+                C0004 c0004 = c8909.f25094;
                 if (c0004 != null) {
                     c0004.invoke();
                 }
@@ -524,10 +524,10 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
         }
         int i2 = this.f7413 > 0.0f ? 2 : 1;
         VelocityTracker velocityTracker = this.f7397;
-        C8784 c8784 = this.f7404;
+        C8787 c8787 = this.f7404;
         if (velocityTracker != null && this.f7412 > -1) {
             float f = this.f7410;
-            c8784.getClass();
+            c8787.getClass();
             velocityTracker.computeCurrentVelocity(DescriptorProtos$Edition.EDITION_2023_VALUE, f);
             float xVelocity = this.f7397.getXVelocity(this.f7412);
             float yVelocity = this.f7397.getYVelocity(this.f7412);
@@ -538,7 +538,7 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
             }
         }
         float height = this.f7406.getHeight();
-        c8784.getClass();
+        c8787.getClass();
         float f2 = height * 0.5f;
         if ((i & i2) == 0 || Math.abs(this.f7413) <= f2) {
             return 0;
@@ -569,10 +569,10 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
         }
         int i2 = this.f7409 > 0.0f ? 8 : 4;
         VelocityTracker velocityTracker = this.f7397;
-        C8784 c8784 = this.f7404;
+        C8787 c8787 = this.f7404;
         if (velocityTracker != null && this.f7412 > -1) {
             float f = this.f7410;
-            c8784.getClass();
+            c8787.getClass();
             velocityTracker.computeCurrentVelocity(DescriptorProtos$Edition.EDITION_2023_VALUE, f);
             float xVelocity = this.f7397.getXVelocity(this.f7412);
             float yVelocity = this.f7397.getYVelocity(this.f7412);
@@ -583,7 +583,7 @@ public final class C2473 extends AbstractC2537 implements InterfaceC2517 {
             }
         }
         float width = this.f7406.getWidth();
-        c8784.getClass();
+        c8787.getClass();
         float f2 = width * 0.5f;
         if ((i & i2) == 0 || Math.abs(this.f7409) <= f2) {
             return 0;

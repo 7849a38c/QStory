@@ -5,7 +5,7 @@ import kotlin.reflect.InterfaceC5098;
 import kotlin.reflect.InterfaceC5102;
 import kotlin.reflect.InterfaceC5103;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class MutablePropertyReference2 extends MutablePropertyReference implements InterfaceC5102 {
     public MutablePropertyReference2(Class cls, String str, String str2, int i) {
@@ -34,7 +34,7 @@ public abstract class MutablePropertyReference2 extends MutablePropertyReference
         return ((InterfaceC5102) getReflected()).getSetter();
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public Object invoke(Object obj, Object obj2) {
         return get(obj, obj2);
     }

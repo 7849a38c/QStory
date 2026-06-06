@@ -1,11 +1,11 @@
 package androidx.compose.ui.input.nestedscroll;
 
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6539;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.nestedscroll.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1619 {
 
@@ -13,12 +13,12 @@ public final class C1619 {
     public InterfaceC5400 f4734;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public InterfaceC6539 f4735 = new InterfaceC6539() { // from class: androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher$calculateNestedScrollScope$1
+    public InterfaceC6542 f4735 = new InterfaceC6542() { // from class: androidx.compose.ui.input.nestedscroll.NestedScrollDispatcher$calculateNestedScrollScope$1
         {
             super(0);
         }
 
-        @Override // p052.InterfaceC6539
+        @Override // p052.InterfaceC6542
         public final InterfaceC5400 invoke() {
             return this.this$0.f4734;
         }
@@ -36,7 +36,7 @@ public final class C1619 {
         if (interfaceC5400 != null) {
             return interfaceC5400;
         }
-        C5880.m11233("in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first.");
+        C5919.m11250("in order to access nested coroutine scope you need to attach dispatcher to the `Modifier.nestedScroll` first.");
         return null;
     }
 
@@ -85,7 +85,7 @@ public final class C1619 {
             goto L44
         L28:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L2e:
             kotlin.AbstractC5184.m10206(r8)
@@ -99,8 +99,8 @@ public final class C1619 {
             if (r8 != r1) goto L44
             return r1
         L44:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r8 = (p205.C7897) r8
-            long r5 = r8.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r8 = (p205.C7901) r8
+            long r5 = r8.f21874
             goto L4b
         L49:
             r5 = 0
@@ -174,7 +174,7 @@ public final class C1619 {
             goto L6e
         L2d:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             return r3
         L33:
             kotlin.AbstractC5184.m10206(r0)
@@ -197,8 +197,8 @@ public final class C1619 {
             if (r0 != r1) goto L55
             goto L6d
         L55:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7897) r0
-            long r6 = r0.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7901) r0
+            long r6 = r0.f21874
             goto L72
         L5a:
             androidx.compose.ui.input.nestedscroll.飘花落叶言子楪世兰苏哲 r8 = r8.f4737
@@ -213,8 +213,8 @@ public final class C1619 {
         L6d:
             return r1
         L6e:
-            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7897) r0
-            long r6 = r0.f21872
+            飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r0 = (p205.C7901) r0
+            long r6 = r0.f21874
         L72:
             飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世 r8 = new 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲苏兰世
             r8.<init>(r6)

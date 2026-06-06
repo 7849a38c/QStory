@@ -9,11 +9,11 @@ import androidx.compose.runtime.snapshots.AbstractC1286;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5416;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6554;
-import p205.InterfaceC7891;
+import p052.InterfaceC6557;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0686 {
 
@@ -30,12 +30,12 @@ public final class C0686 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m1476(float f, InterfaceC7891 interfaceC7891, InterfaceC5400 interfaceC5400) {
-        if (f <= interfaceC7891.mo1334(1.0f)) {
+    public final void m1476(float f, InterfaceC7895 interfaceC7895, InterfaceC5400 interfaceC5400) {
+        if (f <= interfaceC7895.mo1334(1.0f)) {
             return;
         }
         AbstractC1286 abstractC1286M2221 = AbstractC1274.m2221();
-        InterfaceC6554 interfaceC6554Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
+        InterfaceC6557 interfaceC6557Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
         AbstractC1286 abstractC1286M2233 = AbstractC1274.m2233(abstractC1286M2221);
         try {
             float fFloatValue = ((Number) ((AbstractC1347) this.f1916.f1199).getValue()).floatValue();
@@ -50,9 +50,9 @@ public final class C0686 {
                 this.f1916 = new C0350(AbstractC0330.f1123, Float.valueOf(-f), null, 60);
             }
             this.f1917 = AbstractC5398.m10473(interfaceC5400, null, null, new LazyLayoutScrollDeltaBetweenPasses$updateScrollDeltaForApproach$2$1(this, null), 3);
-            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
         } catch (Throwable th) {
-            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
             throw th;
         }
     }

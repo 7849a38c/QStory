@@ -5,12 +5,12 @@ import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4485;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
-import p049.AbstractC6523;
-import p079.AbstractC6985;
-import p098.C7236;
+import p049.AbstractC6526;
+import p079.AbstractC6988;
+import p098.C7239;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4745 extends AbstractC4762 {
 
@@ -48,17 +48,17 @@ public final class C4745 extends AbstractC4762 {
         interfaceC4485.getClass();
         switch (i) {
             case 0:
-                AbstractC6985 abstractC6985M9087 = AbstractC4490.m9087(interfaceC4485, AbstractC6523.f17864);
-                return (abstractC6985M9087 == null || (abstractC4877Mo9035 = abstractC6985M9087.mo9035()) == null) ? C7236.m12444(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UByte") : abstractC4877Mo9035;
+                AbstractC6988 abstractC6988M9087 = AbstractC4490.m9087(interfaceC4485, AbstractC6526.f17865);
+                return (abstractC6988M9087 == null || (abstractC4877Mo9035 = abstractC6988M9087.mo9035()) == null) ? C7239.m12443(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UByte") : abstractC4877Mo9035;
             case 1:
-                AbstractC6985 abstractC6985M90872 = AbstractC4490.m9087(interfaceC4485, AbstractC6523.f17859);
-                return (abstractC6985M90872 == null || (abstractC4877Mo90352 = abstractC6985M90872.mo9035()) == null) ? C7236.m12444(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UInt") : abstractC4877Mo90352;
+                AbstractC6988 abstractC6988M90872 = AbstractC4490.m9087(interfaceC4485, AbstractC6526.f17860);
+                return (abstractC6988M90872 == null || (abstractC4877Mo90352 = abstractC6988M90872.mo9035()) == null) ? C7239.m12443(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UInt") : abstractC4877Mo90352;
             case 2:
-                AbstractC6985 abstractC6985M90873 = AbstractC4490.m9087(interfaceC4485, AbstractC6523.f17860);
-                return (abstractC6985M90873 == null || (abstractC4877Mo90353 = abstractC6985M90873.mo9035()) == null) ? C7236.m12444(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "ULong") : abstractC4877Mo90353;
+                AbstractC6988 abstractC6988M90873 = AbstractC4490.m9087(interfaceC4485, AbstractC6526.f17861);
+                return (abstractC6988M90873 == null || (abstractC4877Mo90353 = abstractC6988M90873.mo9035()) == null) ? C7239.m12443(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "ULong") : abstractC4877Mo90353;
             default:
-                AbstractC6985 abstractC6985M90874 = AbstractC4490.m9087(interfaceC4485, AbstractC6523.f17863);
-                return (abstractC6985M90874 == null || (abstractC4877Mo90354 = abstractC6985M90874.mo9035()) == null) ? C7236.m12444(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UShort") : abstractC4877Mo90354;
+                AbstractC6988 abstractC6988M90874 = AbstractC4490.m9087(interfaceC4485, AbstractC6526.f17864);
+                return (abstractC6988M90874 == null || (abstractC4877Mo90354 = abstractC6988M90874.mo9035()) == null) ? C7239.m12443(ErrorTypeKind.NOT_FOUND_UNSIGNED_TYPE, "UShort") : abstractC4877Mo90354;
         }
     }
 

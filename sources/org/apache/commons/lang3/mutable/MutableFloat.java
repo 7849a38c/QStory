@@ -1,10 +1,10 @@
 package org.apache.commons.lang3.mutable;
 
-import p369.InterfaceC8958;
+import p369.InterfaceC8961;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class MutableFloat extends Number implements Comparable<MutableFloat>, InterfaceC8958 {
+public class MutableFloat extends Number implements Comparable<MutableFloat>, InterfaceC8961 {
     private static final long serialVersionUID = 5787169186L;
     private float value;
 
@@ -74,7 +74,7 @@ public class MutableFloat extends Number implements Comparable<MutableFloat>, In
         return f;
     }
 
-    @Override // p369.InterfaceC8958
+    @Override // p369.InterfaceC8961
     @Deprecated
     public Float getValue() {
         return Float.valueOf(this.value);

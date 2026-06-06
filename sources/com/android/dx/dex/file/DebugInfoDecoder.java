@@ -17,11 +17,11 @@ import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.OutputStream;
 import java.util.ArrayList;
 import java.util.List;
-import p007.AbstractC6133;
-import p283.C8378;
-import p284.InterfaceC8382;
+import p007.AbstractC6136;
+import p283.C8381;
+import p284.InterfaceC8385;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class DebugInfoDecoder {
     private final int codesize;
@@ -37,7 +37,7 @@ public class DebugInfoDecoder {
     private int line = 1;
     private int address = 0;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class LocalEntry {
         public int address;
         public boolean isStart;
@@ -60,7 +60,7 @@ public class DebugInfoDecoder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class PositionEntry {
         public int address;
         public int line;
@@ -95,9 +95,9 @@ public class DebugInfoDecoder {
     }
 
     private void decode0() {
-        C8378 c8378 = new C8378(this.encoded);
-        this.line = AbstractC3065.m6852(c8378);
-        int iM6852 = AbstractC3065.m6852(c8378);
+        C8381 c8381 = new C8381(this.encoded);
+        this.line = AbstractC3065.m6852(c8381);
+        int iM6852 = AbstractC3065.m6852(c8381);
         StdTypeList parameterTypes = this.desc.getParameterTypes();
         int paramBase = getParamBase();
         if (iM6852 != parameterTypes.size()) {
@@ -113,37 +113,37 @@ public class DebugInfoDecoder {
         int category = paramBase;
         for (int i = 0; i < iM6852; i++) {
             Type type = parameterTypes.getType(i);
-            int stringIndex = readStringIndex(c8378);
+            int stringIndex = readStringIndex(c8381);
             LocalEntry localEntry2 = stringIndex == -1 ? new LocalEntry(0, true, category, -1, 0, 0) : new LocalEntry(0, true, category, stringIndex, 0, 0);
             this.locals.add(localEntry2);
             this.lastEntryForReg[category] = localEntry2;
             category += type.getCategory();
         }
         while (true) {
-            int i2 = c8378.readByte() & DefaultClassResolver.NAME;
+            int i2 = c8381.readByte() & DefaultClassResolver.NAME;
             switch (i2) {
                 case 0:
                     return;
                 case 1:
-                    this.address = AbstractC3065.m6852(c8378) + this.address;
+                    this.address = AbstractC3065.m6852(c8381) + this.address;
                     break;
                 case 2:
-                    this.line = AbstractC3065.m6856(c8378) + this.line;
+                    this.line = AbstractC3065.m6856(c8381) + this.line;
                     break;
                 case 3:
-                    int iM68522 = AbstractC3065.m6852(c8378);
-                    LocalEntry localEntry3 = new LocalEntry(this.address, true, iM68522, readStringIndex(c8378), readStringIndex(c8378), 0);
+                    int iM68522 = AbstractC3065.m6852(c8381);
+                    LocalEntry localEntry3 = new LocalEntry(this.address, true, iM68522, readStringIndex(c8381), readStringIndex(c8381), 0);
                     this.locals.add(localEntry3);
                     this.lastEntryForReg[iM68522] = localEntry3;
                     break;
                 case 4:
-                    int iM68523 = AbstractC3065.m6852(c8378);
-                    LocalEntry localEntry4 = new LocalEntry(this.address, true, iM68523, readStringIndex(c8378), readStringIndex(c8378), readStringIndex(c8378));
+                    int iM68523 = AbstractC3065.m6852(c8381);
+                    LocalEntry localEntry4 = new LocalEntry(this.address, true, iM68523, readStringIndex(c8381), readStringIndex(c8381), readStringIndex(c8381));
                     this.locals.add(localEntry4);
                     this.lastEntryForReg[iM68523] = localEntry4;
                     break;
                 case 5:
-                    int iM68524 = AbstractC3065.m6852(c8378);
+                    int iM68524 = AbstractC3065.m6852(c8381);
                     try {
                         LocalEntry localEntry5 = this.lastEntryForReg[iM68524];
                         if (!localEntry5.isStart) {
@@ -153,12 +153,12 @@ public class DebugInfoDecoder {
                         this.locals.add(localEntry6);
                         this.lastEntryForReg[iM68524] = localEntry6;
                     } catch (NullPointerException unused) {
-                        C2632.m5294(AbstractC6133.m11556(iM68524, "Encountered END_LOCAL on new v"));
+                        C2632.m5294(AbstractC6136.m11556(iM68524, "Encountered END_LOCAL on new v"));
                         return;
                     }
                     break;
                 case 6:
-                    int iM68525 = AbstractC3065.m6852(c8378);
+                    int iM68525 = AbstractC3065.m6852(c8381);
                     try {
                         LocalEntry localEntry7 = this.lastEntryForReg[iM68525];
                         if (localEntry7.isStart) {
@@ -168,7 +168,7 @@ public class DebugInfoDecoder {
                         this.locals.add(localEntry8);
                         this.lastEntryForReg[iM68525] = localEntry8;
                     } catch (NullPointerException unused2) {
-                        C2632.m5294(AbstractC6133.m11556(iM68525, "Encountered RESTART_LOCAL on new v"));
+                        C2632.m5294(AbstractC6136.m11556(iM68525, "Encountered RESTART_LOCAL on new v"));
                         return;
                     }
                     break;
@@ -178,7 +178,7 @@ public class DebugInfoDecoder {
                     break;
                 default:
                     if (i2 < 10) {
-                        C2632.m5294(AbstractC6133.m11556(i2, "Invalid extended opcode encountered "));
+                        C2632.m5294(AbstractC6136.m11556(i2, "Invalid extended opcode encountered "));
                         return;
                     }
                     int i3 = ((i2 - 10) / 15) + this.address;
@@ -196,8 +196,8 @@ public class DebugInfoDecoder {
         return (this.regSize - this.desc.getParameterTypes().getWordCount()) - (!this.isStatic ? 1 : 0);
     }
 
-    private int readStringIndex(InterfaceC8382 interfaceC8382) {
-        return AbstractC3065.m6852(interfaceC8382) - 1;
+    private int readStringIndex(InterfaceC8385 interfaceC8385) {
+        return AbstractC3065.m6852(interfaceC8385) - 1;
     }
 
     public static void validateEncode(byte[] bArr, DexFile dexFile, CstMethodRef cstMethodRef, DalvCode dalvCode, boolean z) {

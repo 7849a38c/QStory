@@ -1,79 +1,68 @@
 package p020;
 
-import p005.C6096;
-import p005.C6098;
-import p005.C6113;
-import p005.C6119;
-import p005.InterfaceC6109;
-import top.suzhelan.qstory.hook.item.C5880;
+import p005.C6099;
+import p005.C6101;
+import p005.C6116;
+import p005.C6122;
+import p005.InterfaceC6112;
+import p017.AbstractC6233;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰苏子哲楪.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰苏子哲楪.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6247 implements InterfaceC6109 {
+public final class C6247 implements InterfaceC6112 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public boolean f17211;
+    public boolean f17204;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ C6249 f17212;
+    public final /* synthetic */ C6252 f17205;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C6119 f17213;
+    public final C6122 f17206;
 
-    public C6247(C6249 c6249) {
-        this.f17212 = c6249;
-        this.f17213 = new C6119(((C6113) c6249.f17221.f318).f16697.mo10877());
+    public C6247(C6252 c6252) {
+        this.f17205 = c6252;
+        this.f17206 = new C6122(((C6116) c6252.f17222.f318).f16698.mo10878());
     }
 
-    @Override // p005.InterfaceC6109, java.io.Closeable, java.lang.AutoCloseable
-    public final synchronized void close() {
-        if (this.f17211) {
+    @Override // p005.InterfaceC6112, java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+        if (this.f17204) {
             return;
         }
-        this.f17211 = true;
-        ((C6113) this.f17212.f17221.f318).mo11477("0\r\n\r\n");
-        C6119 c6119 = this.f17213;
-        C6096 c6096 = c6119.f16703;
-        c6119.f16703 = C6096.f16652;
-        c6096.mo11461();
-        c6096.mo11460();
-        this.f17212.f17220 = 3;
+        this.f17204 = true;
+        C6122 c6122 = this.f17206;
+        C6099 c6099 = c6122.f16704;
+        c6122.f16704 = C6099.f16653;
+        c6099.mo11461();
+        c6099.mo11460();
+        this.f17205.f17221 = 3;
     }
 
-    @Override // p005.InterfaceC6109, java.io.Flushable
-    public final synchronized void flush() {
-        if (this.f17211) {
+    @Override // p005.InterfaceC6112, java.io.Flushable
+    public final void flush() {
+        if (this.f17204) {
             return;
         }
-        ((C6113) this.f17212.f17221.f318).flush();
+        ((C6116) this.f17205.f17222.f318).flush();
     }
 
-    @Override // p005.InterfaceC6109
+    @Override // p005.InterfaceC6112
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public final void mo10876(C6098 c6098, long j) {
-        if (this.f17211) {
-            C5880.m11233("closed");
-            return;
+    public final void mo10877(C6101 c6101, long j) {
+        if (this.f17204) {
+            C5919.m11250("closed");
+        } else {
+            AbstractC6233.m11691(c6101.f16657, 0L, j);
+            ((C6116) this.f17205.f17222.f318).mo10877(c6101, j);
         }
-        if (j == 0) {
-            return;
-        }
-        C6113 c6113 = (C6113) this.f17212.f17221.f318;
-        if (c6113.f16696) {
-            C5880.m11233("closed");
-            return;
-        }
-        c6113.f16695.m11466(j);
-        c6113.m11515();
-        c6113.mo11477("\r\n");
-        c6113.mo10876(c6098, j);
-        c6113.mo11477("\r\n");
     }
 
-    @Override // p005.InterfaceC6109
+    @Override // p005.InterfaceC6112
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final C6096 mo10877() {
-        return this.f17213;
+    public final C6099 mo10878() {
+        return this.f17206;
     }
 }

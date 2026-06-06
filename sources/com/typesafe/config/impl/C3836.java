@@ -1,14 +1,14 @@
 package com.typesafe.config.impl;
 
-import p250.InterfaceC8156;
+import p250.InterfaceC8160;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3836 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC8156 f12046;
+    public final InterfaceC8160 f12046;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final String f12047;
@@ -16,9 +16,9 @@ public class C3836 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final TokenType f12048;
 
-    public C3836(TokenType tokenType, InterfaceC8156 interfaceC8156, String str, String str2) {
+    public C3836(TokenType tokenType, InterfaceC8160 interfaceC8160, String str, String str2) {
         this.f12048 = tokenType;
-        this.f12046 = interfaceC8156;
+        this.f12046 = interfaceC8160;
         this.f12047 = str2;
     }
 

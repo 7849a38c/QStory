@@ -17,15 +17,15 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6952;
-import p075.C6953;
-import p075.C6958;
+import p071.C6916;
+import p075.C6955;
+import p075.C6956;
+import p075.C6961;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Package extends GeneratedMessageLite.ExtendableMessage<ProtoBuf$Package> {
-    public static InterfaceC4698 PARSER = new C6913(13);
+    public static InterfaceC4698 PARSER = new C6916(13);
     private static final ProtoBuf$Package defaultInstance;
     private int bitField0_;
     private List<ProtoBuf$Function> function_;
@@ -74,21 +74,21 @@ public final class ProtoBuf$Package extends GeneratedMessageLite.ExtendableMessa
                             this.property_.add((ProtoBuf$Property) c4708.m9390(ProtoBuf$Property.PARSER, c4725));
                         } else if (iM9397 != 42) {
                             if (iM9397 == 242) {
-                                C6952 builder = (this.bitField0_ & 1) == 1 ? this.typeTable_.toBuilder() : null;
+                                C6955 builder = (this.bitField0_ & 1) == 1 ? this.typeTable_.toBuilder() : null;
                                 ProtoBuf$TypeTable protoBuf$TypeTable = (ProtoBuf$TypeTable) c4708.m9390(ProtoBuf$TypeTable.PARSER, c4725);
                                 this.typeTable_ = protoBuf$TypeTable;
                                 if (builder != null) {
-                                    builder.m12227(protoBuf$TypeTable);
-                                    this.typeTable_ = builder.m12228();
+                                    builder.m12226(protoBuf$TypeTable);
+                                    this.typeTable_ = builder.m12227();
                                 }
                                 this.bitField0_ |= 1;
                             } else if (iM9397 == 258) {
-                                C6953 builder2 = (this.bitField0_ & 2) == 2 ? this.versionRequirementTable_.toBuilder() : null;
+                                C6956 builder2 = (this.bitField0_ & 2) == 2 ? this.versionRequirementTable_.toBuilder() : null;
                                 ProtoBuf$VersionRequirementTable protoBuf$VersionRequirementTable = (ProtoBuf$VersionRequirementTable) c4708.m9390(ProtoBuf$VersionRequirementTable.PARSER, c4725);
                                 this.versionRequirementTable_ = protoBuf$VersionRequirementTable;
                                 if (builder2 != null) {
-                                    builder2.m12229(protoBuf$VersionRequirementTable);
-                                    this.versionRequirementTable_ = builder2.m12230();
+                                    builder2.m12228(protoBuf$VersionRequirementTable);
+                                    this.versionRequirementTable_ = builder2.m12229();
                                 }
                                 this.bitField0_ |= 2;
                             } else if (!parseUnknownField(c4708, c4707M9375, c4725, iM9397)) {
@@ -164,15 +164,15 @@ public final class ProtoBuf$Package extends GeneratedMessageLite.ExtendableMessa
         this.versionRequirementTable_ = ProtoBuf$VersionRequirementTable.getDefaultInstance();
     }
 
-    public static C6958 newBuilder() {
-        C6958 c6958 = new C6958();
+    public static C6961 newBuilder() {
+        C6961 c6961 = new C6961();
         List list = Collections.EMPTY_LIST;
-        c6958.f18647 = list;
-        c6958.f18651 = list;
-        c6958.f18652 = list;
-        c6958.f18649 = ProtoBuf$TypeTable.getDefaultInstance();
-        c6958.f18650 = ProtoBuf$VersionRequirementTable.getDefaultInstance();
-        return c6958;
+        c6961.f18648 = list;
+        c6961.f18652 = list;
+        c6961.f18653 = list;
+        c6961.f18650 = ProtoBuf$TypeTable.getDefaultInstance();
+        c6961.f18651 = ProtoBuf$VersionRequirementTable.getDefaultInstance();
+        return c6961;
     }
 
     public static ProtoBuf$Package parseFrom(InputStream inputStream, C4725 c4725) throws InvalidProtocolBufferException {
@@ -343,19 +343,19 @@ public final class ProtoBuf$Package extends GeneratedMessageLite.ExtendableMessa
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6958 newBuilderForType() {
+    public C6961 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6958 toBuilder() {
+    public C6961 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6958 newBuilder(ProtoBuf$Package protoBuf$Package) {
-        C6958 c6958NewBuilder = newBuilder();
-        c6958NewBuilder.m12254(protoBuf$Package);
-        return c6958NewBuilder;
+    public static C6961 newBuilder(ProtoBuf$Package protoBuf$Package) {
+        C6961 c6961NewBuilder = newBuilder();
+        c6961NewBuilder.m12253(protoBuf$Package);
+        return c6961NewBuilder;
     }
 
     private ProtoBuf$Package(AbstractC4720 abstractC4720) {

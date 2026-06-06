@@ -2,10 +2,10 @@ package com.google.protobuf;
 
 import java.util.Iterator;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世苏兰楪哲子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3435 implements InterfaceC3344 {
 
@@ -98,7 +98,7 @@ public final class C3435 implements InterfaceC3344 {
             Map.Entry entry = (Map.Entry) itM7924.next();
             InterfaceC3680 interfaceC3680 = (InterfaceC3680) entry.getKey();
             if (interfaceC3680.mo7817() != WireFormat$JavaType.MESSAGE || interfaceC3680.mo7819() || interfaceC3680.isPacked()) {
-                C5880.m11233("Found invalid MessageSet item.");
+                C5919.m11250("Found invalid MessageSet item.");
                 return;
             } else if (entry instanceof C3387) {
                 c3426.m7564(interfaceC3680.getNumber(), ((C3382) ((C3387) entry).f11041.getValue()).m7500());

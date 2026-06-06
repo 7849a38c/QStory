@@ -1,25 +1,37 @@
 package p271;
 
 import com.google.gson.AbstractC3250;
-import com.google.gson.C3252;
-import com.google.gson.InterfaceC3248;
-import java.util.Date;
-import p260.C8242;
+import com.google.gson.JsonSyntaxException;
+import com.google.gson.stream.JsonToken;
+import java.io.IOException;
+import p007.AbstractC6136;
+import p259.C8243;
+import p259.C8244;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8300 implements InterfaceC3248 {
-    public final String toString() {
-        return "DefaultDateTypeAdapter#DEFAULT_STYLE_FACTORY";
+public class C8300 extends AbstractC3250 {
+    @Override // com.google.gson.AbstractC3250
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo7335(C8243 c8243, Object obj) throws IOException {
+        Character ch = (Character) obj;
+        c8243.m13754(ch == null ? null : String.valueOf(ch));
     }
 
-    @Override // com.google.gson.InterfaceC3248
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC3250 mo7334(C3252 c3252, C8242 c8242) {
-        if (c8242.f22814 == Date.class) {
-            return new C8317(AbstractC8318.f22953, 2, 2);
+    @Override // com.google.gson.AbstractC3250
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Object mo7336(C8244 c8244) throws IOException {
+        if (c8244.m13770() == JsonToken.NULL) {
+            c8244.m13775();
+            return null;
         }
-        return null;
+        String strM13771 = c8244.m13771();
+        if (strM13771.length() == 1) {
+            return Character.valueOf(strM13771.charAt(0));
+        }
+        StringBuilder sbM11550 = AbstractC6136.m11550("Expecting character, got: ", strM13771, "; at ");
+        sbM11550.append(c8244.m13789(true));
+        throw new JsonSyntaxException(sbM11550.toString());
     }
 }

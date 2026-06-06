@@ -9,10 +9,10 @@ import android.view.inputmethod.ExtractedText;
 import android.view.inputmethod.ExtractedTextRequest;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.InputContentInfo;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2017 implements InterfaceInputConnectionC2018 {
 
@@ -20,10 +20,10 @@ public class C2017 implements InterfaceInputConnectionC2018 {
     public InputConnection f5953;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6554 f5954;
+    public final InterfaceC6557 f5954;
 
-    public C2017(InputConnection inputConnection, InterfaceC6554 interfaceC6554) {
-        this.f5954 = interfaceC6554;
+    public C2017(InputConnection inputConnection, InterfaceC6557 interfaceC6557) {
+        this.f5954 = interfaceC6557;
         this.f5953 = inputConnection;
     }
 

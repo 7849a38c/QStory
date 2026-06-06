@@ -18,13 +18,13 @@ import androidx.compose.foundation.text.selection.C0920;
 import androidx.core.view.AbstractC2270;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p124.C7409;
-import p141.AbstractC7532;
-import p155.C7602;
-import top.suzhelan.qstory.hook.item.C5880;
+import p124.C7412;
+import p141.AbstractC7535;
+import p155.C7606;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2519 {
 
@@ -92,7 +92,7 @@ public abstract class AbstractC2519 {
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
     public static C2520 m4972(Context context, AttributeSet attributeSet, int i, int i2) {
         C2520 c2520 = new C2520();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7532.f20421, i, i2);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7535.f20422, i, i2);
         c2520.f7597 = typedArrayObtainStyledAttributes.getInt(0, 1);
         c2520.f7596 = typedArrayObtainStyledAttributes.getInt(10, 1);
         c2520.f7595 = typedArrayObtainStyledAttributes.getBoolean(9, false);
@@ -417,11 +417,11 @@ public abstract class AbstractC2519 {
         C2454 c2454 = (C2454) c2495.f7470;
         int i = c2495.f7471;
         if (i == 1) {
-            C5880.m11233("Cannot call removeView(At) within removeView(At)");
+            C5919.m11250("Cannot call removeView(At) within removeView(At)");
             return;
         }
         if (i == 2) {
-            C5880.m11233("Cannot call removeView(At) within removeViewIfHidden");
+            C5919.m11250("Cannot call removeView(At) within removeViewIfHidden");
             return;
         }
         try {
@@ -646,7 +646,7 @@ public abstract class AbstractC2519 {
         c2459.f7314 = this;
         int i = c2459.f7316;
         if (i == -1) {
-            C5880.m11230("Invalid target position");
+            C5919.m11249("Invalid target position");
             return;
         }
         recyclerView.f7240.f7612 = i;
@@ -975,27 +975,27 @@ public abstract class AbstractC2519 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰 */
-    public void mo4615(C2531 c2531, C2525 c2525, View view, C7602 c7602) {
-        c7602.m12799(C7409.m12616(false, mo4665() ? m4973(view) : 0, 1, mo4666() ? m4973(view) : 0, 1));
+    public void mo4615(C2531 c2531, C2525 c2525, View view, C7606 c7606) {
+        c7606.m12812(C7412.m12615(false, mo4665() ? m4973(view) : 0, 1, mo4666() ? m4973(view) : 0, 1));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰 */
-    public void mo4618(C2531 c2531, C2525 c2525, C7602 c7602) {
+    public void mo4618(C2531 c2531, C2525 c2525, C7606 c7606) {
         if (this.f7591.canScrollVertically(-1) || this.f7591.canScrollHorizontally(-1)) {
-            c7602.m12793(8192);
-            c7602.m12795(true);
-            c7602.m12796(67108864, true);
+            c7606.m12806(8192);
+            c7606.m12808(true);
+            c7606.m12809(67108864, true);
         }
         if (this.f7591.canScrollVertically(1) || this.f7591.canScrollHorizontally(1)) {
-            c7602.m12793(4096);
-            c7602.m12795(true);
-            c7602.m12796(67108864, true);
+            c7606.m12806(4096);
+            c7606.m12808(true);
+            c7606.m12809(67108864, true);
         }
-        c7602.m12798(C7409.m12617(mo4590(c2531, c2525), mo4594(c2531, c2525), 0));
+        c7606.m12811(C7412.m12616(mo4590(c2531, c2525), mo4594(c2531, c2525), 0));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-    public final void m5008(View view, C7602 c7602) {
+    public final void m5008(View view, C7606 c7606) {
         AbstractC2484 abstractC2484M4679 = RecyclerView.m4679(view);
         if (abstractC2484M4679 == null || abstractC2484M4679.isRemoved()) {
             return;
@@ -1005,7 +1005,7 @@ public abstract class AbstractC2519 {
             return;
         }
         RecyclerView recyclerView = this.f7591;
-        mo4615(recyclerView.f7230, recyclerView.f7240, view, c7602);
+        mo4615(recyclerView.f7230, recyclerView.f7240, view, c7606);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */

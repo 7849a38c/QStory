@@ -22,11 +22,11 @@ import java.util.WeakHashMap;
 import kotlin.collections.C4345;
 import kotlin.sequences.AbstractC5121;
 import kotlin.sequences.InterfaceC5126;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2267 implements InterfaceC2283 {
 
@@ -192,7 +192,7 @@ public abstract class AbstractC2267 implements InterfaceC2283 {
                 if (position != 2) {
                     i2 = 3;
                     if (position != 3) {
-                        C5880.m11230(AbstractC6133.m11556(position, "Invalid position: "));
+                        C5919.m11249(AbstractC6136.m11556(position, "Invalid position: "));
                         return null;
                     }
                 }
@@ -256,7 +256,7 @@ public abstract class AbstractC2267 implements InterfaceC2283 {
         if (i == 512) {
             return 9;
         }
-        C5880.m11230(AbstractC6133.m11556(i, "type needs to be >= FIRST and <= LAST, type="));
+        C5919.m11249(AbstractC6136.m11556(i, "type needs to be >= FIRST and <= LAST, type="));
         return 0;
     }
 

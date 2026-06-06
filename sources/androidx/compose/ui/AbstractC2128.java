@@ -12,11 +12,11 @@ import kotlinx.coroutines.C5452;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5451;
 import kotlinx.coroutines.internal.C5350;
-import p052.InterfaceC6539;
-import p210.AbstractC7931;
+import p052.InterfaceC6542;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2128 implements InterfaceC1787 {
 
@@ -24,7 +24,7 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     public boolean f6278;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public InterfaceC6539 f6279;
+    public InterfaceC6542 f6279;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public boolean f6280;
@@ -70,10 +70,10 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     /* JADX INFO: renamed from: 飘花落叶言子哲世兰苏楪 */
     public void mo3352() {
         if (this.f6278) {
-            AbstractC7931.m13382("node attached multiple times");
+            AbstractC7935.m13395("node attached multiple times");
         }
         if (this.f6285 == null) {
-            AbstractC7931.m13382("attach invoked on a node without a coordinator");
+            AbstractC7935.m13395("attach invoked on a node without a coordinator");
         }
         this.f6278 = true;
         this.f6281 = true;
@@ -98,18 +98,18 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     /* JADX INFO: renamed from: 飘花落叶言子哲兰楪世苏 */
     public void mo3355() {
         if (!this.f6278) {
-            AbstractC7931.m13382("node detached multiple times");
+            AbstractC7935.m13395("node detached multiple times");
         }
         if (this.f6285 == null) {
-            AbstractC7931.m13382("detach invoked on a node without a coordinator");
+            AbstractC7935.m13395("detach invoked on a node without a coordinator");
         }
         if (!this.f6280) {
-            AbstractC7931.m13382("Must run runDetachLifecycle() once after runAttachLifecycle() and before markAsDetached()");
+            AbstractC7935.m13395("Must run runDetachLifecycle() once after runAttachLifecycle() and before markAsDetached()");
         }
         this.f6280 = false;
-        InterfaceC6539 interfaceC6539 = this.f6279;
-        if (interfaceC6539 != null) {
-            interfaceC6539.invoke();
+        InterfaceC6542 interfaceC6542 = this.f6279;
+        if (interfaceC6542 != null) {
+            interfaceC6542.invoke();
         }
         mo1125();
     }
@@ -122,10 +122,10 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪 */
     public void mo3359() {
         if (!this.f6278) {
-            AbstractC7931.m13382("Must run markAsAttached() prior to runAttachLifecycle");
+            AbstractC7935.m13395("Must run markAsAttached() prior to runAttachLifecycle");
         }
         if (!this.f6281) {
-            AbstractC7931.m13382("Must run runAttachLifecycle() only once after markAsAttached()");
+            AbstractC7935.m13395("Must run runAttachLifecycle() only once after markAsAttached()");
         }
         this.f6281 = false;
         mo1100();
@@ -135,7 +135,7 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世 */
     public void mo3360() {
         if (!this.f6278) {
-            AbstractC7931.m13382("reset() called on an unattached node");
+            AbstractC7935.m13395("reset() called on an unattached node");
         }
         mo1118();
     }
@@ -143,13 +143,13 @@ public abstract class AbstractC2128 implements InterfaceC1787 {
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪世兰 */
     public void mo3361() {
         if (!this.f6278) {
-            AbstractC7931.m13382("Cannot detach a node that is not attached");
+            AbstractC7935.m13395("Cannot detach a node that is not attached");
         }
         if (this.f6281) {
-            AbstractC7931.m13382("Must run runAttachLifecycle() before markAsDetached()");
+            AbstractC7935.m13395("Must run runAttachLifecycle() before markAsDetached()");
         }
         if (this.f6280) {
-            AbstractC7931.m13382("Must run runDetachLifecycle() before markAsDetached()");
+            AbstractC7935.m13395("Must run runDetachLifecycle() before markAsDetached()");
         }
         this.f6278 = false;
         C5350 c5350 = this.f6289;

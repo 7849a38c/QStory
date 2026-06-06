@@ -12,7 +12,7 @@ import kotlin.text.AbstractC5138;
 import lin.xposed.hook.javaplugin.C5553;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4979 extends AbstractC5059 {
 
@@ -73,7 +73,7 @@ public final class C4979 extends AbstractC5059 {
     public final boolean mo9957() {
         AbstractC5006 abstractC5006 = this.f14372;
         if (!(abstractC5006 instanceof AbstractC4981) && !(abstractC5006.mo9946() instanceof C4991) && !AbstractC5061.m10027(abstractC5006)) {
-            C5553.m10814(abstractC5006, "Only constructors and top-level callables are supported for now: ");
+            C5553.m10815(abstractC5006, "Only constructors and top-level callables are supported for now: ");
             return false;
         }
         InterfaceC5087[] interfaceC5087Arr = AbstractC4544.f13259;

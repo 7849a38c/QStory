@@ -20,19 +20,19 @@ import java.util.List;
 import kotlin.collections.AbstractC4343;
 import kotlin.jvm.internal.Ref$FloatRef;
 import kotlin.jvm.internal.Ref$IntRef;
-import p112.C7324;
-import p193.AbstractC7825;
-import p193.C7816;
-import p195.AbstractC7829;
-import p205.AbstractC7892;
-import p205.C7893;
-import p209.C7926;
-import p212.AbstractC7944;
-import p212.C7946;
-import p253.AbstractC8186;
+import p112.C7327;
+import p193.AbstractC7829;
+import p193.C7820;
+import p195.AbstractC7833;
+import p205.AbstractC7896;
+import p205.C7897;
+import p209.C7930;
+import p212.AbstractC7948;
+import p212.C7950;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2062 {
 
@@ -64,12 +64,12 @@ public final class C2062 {
         int i3;
         boolean z;
         int i4;
-        int iM13297;
+        int iM13310;
         int i5;
         this.f6104 = c1245;
         this.f6103 = i;
-        if (C7893.m13300(j) != 0 || C7893.m13299(j) != 0) {
-            AbstractC7829.m13157("Setting Constraints.minWidth and Constraints.minHeight is not supported, these should be the default zero values instead.");
+        if (C7897.m13313(j) != 0 || C7897.m13312(j) != 0) {
+            AbstractC7833.m13170("Setting Constraints.minWidth and Constraints.minHeight is not supported, these should be the default zero values instead.");
         }
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = (ArrayList) c1245.f3618;
@@ -79,28 +79,28 @@ public final class C2062 {
         int i7 = 0;
         while (i6 < size) {
             C2066 c2066 = (C2066) arrayList2.get(i6);
-            C7816 c7816 = c2066.f6125;
-            int iM13296 = C7893.m13296(j);
-            if (C7893.m13293(j)) {
+            C7820 c7820 = c2066.f6125;
+            int iM13309 = C7897.m13309(j);
+            if (C7897.m13306(j)) {
                 i4 = i6;
-                iM13297 = C7893.m13297(j) - ((int) Math.ceil(f));
-                if (iM13297 < 0) {
-                    iM13297 = 0;
+                iM13310 = C7897.m13310(j) - ((int) Math.ceil(f));
+                if (iM13310 < 0) {
+                    iM13310 = 0;
                 }
             } else {
                 i4 = i6;
-                iM13297 = C7893.m13297(j);
+                iM13310 = C7897.m13310(j);
             }
             i3 = 0;
-            C2054 c2054 = new C2054(c7816, this.f6103 - i7, i2, AbstractC7892.m13283(0, iM13296, 0, iM13297, 5));
+            C2054 c2054 = new C2054(c7820, this.f6103 - i7, i2, AbstractC7896.m13296(0, iM13309, 0, iM13310, 5));
             float fM3770 = c2054.m3770() + f;
-            C7946 c7946 = c2054.f6085;
-            int i8 = i7 + c7946.f22014;
+            C7950 c7950 = c2054.f6085;
+            int i8 = i7 + c7950.f22016;
             arrayList.add(new C2065(c2054, c2066.f6124, c2066.f6123, i7, i8, f, fM3770));
-            if (!c7946.f22004) {
+            if (!c7950.f22006) {
                 if (i8 == this.f6103) {
                     i5 = i4;
-                    if (i5 != AbstractC8186.m13672((ArrayList) this.f6104.f3618)) {
+                    if (i5 != AbstractC8189.m13673((ArrayList) this.f6104.f3618)) {
                     }
                 } else {
                     i5 = i4;
@@ -120,7 +120,7 @@ public final class C2062 {
         this.f6099 = i7;
         this.f6102 = z;
         this.f6105 = arrayList;
-        this.f6101 = C7893.m13296(j);
+        this.f6101 = C7897.m13309(j);
         ArrayList arrayList3 = new ArrayList(arrayList.size());
         int size2 = arrayList.size();
         for (int i9 = i3; i9 < size2; i9++) {
@@ -129,8 +129,8 @@ public final class C2062 {
             ArrayList arrayList4 = new ArrayList(list.size());
             int size3 = list.size();
             for (int i10 = i3; i10 < size3; i10++) {
-                C7324 c7324 = (C7324) list.get(i10);
-                arrayList4.add(c7324 != null ? c2065.m3791(c7324) : null);
+                C7327 c7327 = (C7327) list.get(i10);
+                arrayList4.add(c7327 != null ? c2065.m3791(c7327) : null);
             }
             AbstractC4343.m8794(arrayList4, arrayList3);
         }
@@ -146,24 +146,24 @@ public final class C2062 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static void m3774(C2062 c2062, InterfaceC1601 interfaceC1601, long j, C1570 c1570, C7926 c7926, AbstractC1505 abstractC1505) {
+    public static void m3774(C2062 c2062, InterfaceC1601 interfaceC1601, long j, C1570 c1570, C7930 c7930, AbstractC1505 abstractC1505) {
         interfaceC1601.mo2667();
         ArrayList arrayList = c2062.f6105;
         int size = arrayList.size();
         for (int i = 0; i < size; i++) {
             C2065 c2065 = (C2065) arrayList.get(i);
-            c2065.f6121.m3766(interfaceC1601, j, c1570, c7926, abstractC1505);
+            c2065.f6121.m3766(interfaceC1601, j, c1570, c7930, abstractC1505);
             interfaceC1601.mo2675(0.0f, c2065.f6121.m3770());
         }
         interfaceC1601.mo2679();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static void m3775(C2062 c2062, InterfaceC1601 interfaceC1601, AbstractC1598 abstractC1598, float f, C1570 c1570, C7926 c7926, AbstractC1505 abstractC1505) {
+    public static void m3775(C2062 c2062, InterfaceC1601 interfaceC1601, AbstractC1598 abstractC1598, float f, C1570 c1570, C7930 c7930, AbstractC1505 abstractC1505) {
         interfaceC1601.mo2667();
         ArrayList arrayList = c2062.f6105;
         if (arrayList.size() <= 1 || (abstractC1598 instanceof C1571)) {
-            AbstractC7825.m13153(c2062, interfaceC1601, abstractC1598, f, c1570, c7926, abstractC1505);
+            AbstractC7829.m13166(c2062, interfaceC1601, abstractC1598, f, c1570, c7930, abstractC1505);
         } else {
             if (!(abstractC1598 instanceof AbstractC1574)) {
                 C4210.m8621();
@@ -183,7 +183,7 @@ public final class C2062 {
             int size2 = arrayList.size();
             for (int i2 = 0; i2 < size2; i2++) {
                 C2054 c2054 = ((C2065) arrayList.get(i2)).f6121;
-                c2054.m3772(interfaceC1601, new C1597(shaderMo2858), f, c1570, c7926, abstractC1505);
+                c2054.m3772(interfaceC1601, new C1597(shaderMo2858), f, c1570, c7930, abstractC1505);
                 interfaceC1601.mo2675(0.0f, c2054.m3770());
                 matrix.setTranslate(0.0f, -c2054.m3770());
                 shaderMo2858.setLocalMatrix(matrix);
@@ -198,7 +198,7 @@ public final class C2062 {
         ArrayList arrayList = this.f6105;
         C2065 c2065 = (C2065) arrayList.get(AbstractC2048.m3757(i, arrayList));
         C2054 c2054 = c2065.f6121;
-        return c2054.f6085.m13405(i - c2065.f6118) + c2065.f6116;
+        return c2054.f6085.m13418(i - c2065.f6118) + c2065.f6116;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -212,41 +212,41 @@ public final class C2062 {
         }
         C2054 c2054 = c2065.f6121;
         float f2 = f - c2065.f6116;
-        C7946 c7946 = c2054.f6085;
-        return c7946.f22002.getLineForVertical(((int) f2) - c7946.f22013) + i2;
+        C7950 c7950 = c2054.f6085;
+        return c7950.f22004.getLineForVertical(((int) f2) - c7950.f22015) + i2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final int m3778(int i) {
         int length = ((C2068) this.f6104.f3619).f6128.length();
         ArrayList arrayList = this.f6105;
-        C2065 c2065 = (C2065) arrayList.get(i >= length ? AbstractC8186.m13672(arrayList) : i < 0 ? 0 : AbstractC2048.m3758(i, arrayList));
-        return c2065.f6121.f6085.f22002.getLineForOffset(c2065.m3788(i)) + c2065.f6118;
+        C2065 c2065 = (C2065) arrayList.get(i >= length ? AbstractC8189.m13673(arrayList) : i < 0 ? 0 : AbstractC2048.m3758(i, arrayList));
+        return c2065.f6121.f6085.f22004.getLineForOffset(c2065.m3788(i)) + c2065.f6118;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final int m3779(int i, boolean z) {
-        int iM13398;
+        int iM13411;
         m3782(i);
         ArrayList arrayList = this.f6105;
         C2065 c2065 = (C2065) arrayList.get(AbstractC2048.m3757(i, arrayList));
         C2054 c2054 = c2065.f6121;
         int i2 = i - c2065.f6118;
-        C7946 c7946 = c2054.f6085;
+        C7950 c7950 = c2054.f6085;
         if (z) {
-            Layout layout = c7946.f22002;
-            ThreadLocal threadLocal = AbstractC7944.f22000;
-            if (layout.getEllipsisCount(i2) <= 0 || c7946.f22006 != TextUtils.TruncateAt.END) {
-                C1245 c1245M13401 = c7946.m13401();
-                Layout layout2 = (Layout) c1245M13401.f3619;
-                iM13398 = c1245M13401.m2150(layout2.getLineEnd(i2), layout2.getLineStart(i2));
+            Layout layout = c7950.f22004;
+            ThreadLocal threadLocal = AbstractC7948.f22002;
+            if (layout.getEllipsisCount(i2) <= 0 || c7950.f22008 != TextUtils.TruncateAt.END) {
+                C1245 c1245M13414 = c7950.m13414();
+                Layout layout2 = (Layout) c1245M13414.f3619;
+                iM13411 = c1245M13414.m2150(layout2.getLineEnd(i2), layout2.getLineStart(i2));
             } else {
-                iM13398 = layout.getEllipsisStart(i2) + layout.getLineStart(i2);
+                iM13411 = layout.getEllipsisStart(i2) + layout.getLineStart(i2);
             }
         } else {
-            iM13398 = c7946.m13398(i2);
+            iM13411 = c7950.m13411(i2);
         }
-        return iM13398 + c2065.f6120;
+        return iM13411 + c2065.f6120;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -255,7 +255,7 @@ public final class C2062 {
         ArrayList arrayList = this.f6105;
         C2065 c2065 = (C2065) arrayList.get(AbstractC2048.m3757(i, arrayList));
         C2054 c2054 = c2065.f6121;
-        return c2054.f6085.m13399(i - c2065.f6118) + c2065.f6116;
+        return c2054.f6085.m13412(i - c2065.f6118) + c2065.f6116;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -277,21 +277,21 @@ public final class C2062 {
         if (z) {
             return;
         }
-        AbstractC7829.m13157("lineIndex(" + i + ") is out of bounds [0, " + i2 + ')');
+        AbstractC7833.m13170("lineIndex(" + i + ") is out of bounds [0, " + i2 + ')');
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final long m3783(C7324 c7324, int i, C2044 c2044) {
+    public final long m3783(C7327 c7327, int i, C2044 c2044) {
         long jM3790;
         long j;
-        float f = c7324.f19543;
+        float f = c7327.f19544;
         ArrayList arrayList = this.f6105;
         int iM3756 = AbstractC2048.m3756(arrayList, f);
         float f2 = ((C2065) arrayList.get(iM3756)).f6122;
-        float f3 = c7324.f19541;
-        if (f2 >= f3 || iM3756 == AbstractC8186.m13672(arrayList)) {
+        float f3 = c7327.f19542;
+        if (f2 >= f3 || iM3756 == AbstractC8189.m13673(arrayList)) {
             C2065 c2065 = (C2065) arrayList.get(iM3756);
-            return c2065.m3790(c2065.f6121.m3769(c2065.m3789(c7324), i, c2044), true);
+            return c2065.m3790(c2065.f6121.m3769(c2065.m3789(c7327), i, c2044), true);
         }
         int iM37562 = AbstractC2048.m3756(arrayList, f3);
         long jM37902 = C2035.f6002;
@@ -301,7 +301,7 @@ public final class C2062 {
                 break;
             }
             C2065 c20652 = (C2065) arrayList.get(iM3756);
-            jM37902 = c20652.m3790(c20652.f6121.m3769(c20652.m3789(c7324), i, c2044), true);
+            jM37902 = c20652.m3790(c20652.f6121.m3769(c20652.m3789(c7327), i, c2044), true);
             iM3756++;
         }
         if (C2035.m3743(jM37902, jM3790)) {
@@ -313,7 +313,7 @@ public final class C2062 {
                 break;
             }
             C2065 c20653 = (C2065) arrayList.get(iM37562);
-            jM3790 = c20653.m3790(c20653.f6121.m3769(c20653.m3789(c7324), i, c2044), true);
+            jM3790 = c20653.m3790(c20653.f6121.m3769(c20653.m3789(c7327), i, c2044), true);
             iM37562--;
         }
         return C2035.m3743(jM3790, j) ? jM37902 : AbstractC2048.m3760((int) (jM37902 >> 32), (int) (4294967295L & jM3790));
@@ -334,9 +334,9 @@ public final class C2062 {
         float fIntBitsToFloat2 = Float.intBitsToFloat((int) (j >> 32));
         float fIntBitsToFloat3 = Float.intBitsToFloat(i) - c2065.f6116;
         long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(fIntBitsToFloat2)) << 32) | (((long) Float.floatToRawIntBits(fIntBitsToFloat3)) & 4294967295L);
-        C7946 c7946 = c2054.f6085;
-        int lineForVertical = c7946.f22002.getLineForVertical(((int) Float.intBitsToFloat((int) (4294967295L & jFloatToRawIntBits))) - c7946.f22013);
-        return c7946.f22002.getOffsetForHorizontal(lineForVertical, (c7946.m13402(lineForVertical) * (-1.0f)) + Float.intBitsToFloat((int) (jFloatToRawIntBits >> 32))) + i3;
+        C7950 c7950 = c2054.f6085;
+        int lineForVertical = c7950.f22004.getLineForVertical(((int) Float.intBitsToFloat((int) (4294967295L & jFloatToRawIntBits))) - c7950.f22015);
+        return c7950.f22004.getOffsetForHorizontal(lineForVertical, (c7950.m13415(lineForVertical) * (-1.0f)) + Float.intBitsToFloat((int) (jFloatToRawIntBits >> 32))) + i3;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
@@ -346,7 +346,7 @@ public final class C2062 {
             StringBuilder sbM148 = AbstractC0053.m148(i, "offset(", ") is out of bounds [0, ");
             sbM148.append(c2068.f6128.length());
             sbM148.append(')');
-            AbstractC7829.m13157(sbM148.toString());
+            AbstractC7833.m13170(sbM148.toString());
         }
     }
 
@@ -357,7 +357,7 @@ public final class C2062 {
             StringBuilder sbM148 = AbstractC0053.m148(i, "offset(", ") is out of bounds [0, ");
             sbM148.append(c2068.f6128.length());
             sbM148.append(']');
-            AbstractC7829.m13157(sbM148.toString());
+            AbstractC7833.m13170(sbM148.toString());
         }
     }
 }

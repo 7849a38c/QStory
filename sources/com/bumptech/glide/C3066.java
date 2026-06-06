@@ -12,28 +12,28 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p075.C6954;
 import p075.C6957;
-import p193.C7823;
-import p222.AbstractC7984;
-import p223.C7987;
-import p223.C7988;
-import p223.C7989;
-import p223.C7990;
-import p228.C8020;
-import p228.C8021;
-import p228.C8022;
+import p075.C6960;
+import p193.C7827;
+import p222.AbstractC7988;
+import p223.C7991;
+import p223.C7992;
+import p223.C7993;
+import p223.C7994;
+import p228.C8024;
 import p228.C8025;
-import p228.InterfaceC8028;
-import p228.InterfaceC8029;
-import p233.C8071;
-import p233.InterfaceC8072;
-import p286.InterfaceC8392;
-import p286.InterfaceC8396;
-import p286.InterfaceC8397;
+import p228.C8026;
+import p228.C8029;
+import p228.InterfaceC8032;
+import p228.InterfaceC8033;
+import p233.C8075;
+import p233.InterfaceC8076;
+import p286.InterfaceC8395;
+import p286.InterfaceC8399;
+import p286.InterfaceC8400;
 
 /* JADX INFO: renamed from: com.bumptech.glide.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3066 {
 
@@ -53,25 +53,25 @@ public final class C3066 {
     public final C1562 f9802;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C8020 f9803;
+    public final C8024 f9803;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final C1562 f9805;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final C7823 f9807;
+    public final C7827 f9807;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final C4870 f9804 = new C4870(27);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C7989 f9806 = new C7989();
+    public final C7993 f9806 = new C7993();
 
     public C3066() {
         int i = 11;
-        C7823 c7823 = new C7823(new C2184(20), new C6954(i), new C6957(i));
-        this.f9807 = c7823;
-        this.f9803 = new C8020(c7823);
+        C7827 c7827 = new C7827(new C2184(20), new C6957(i), new C6960(i));
+        this.f9807 = c7827;
+        this.f9803 = new C8024(c7827);
         this.f9802 = new C1562(7, false);
         this.f9801 = new C4870(28);
         this.f9800 = new C1562(9, false);
@@ -109,15 +109,15 @@ public final class C3066 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final List m6888(Object obj) {
         List listUnmodifiableList;
-        C8020 c8020 = this.f9803;
-        c8020.getClass();
+        C8024 c8024 = this.f9803;
+        c8024.getClass();
         Class<?> cls = obj.getClass();
-        synchronized (c8020) {
-            C8021 c8021 = (C8021) c8020.f22160.f9821.get(cls);
-            listUnmodifiableList = c8021 == null ? null : c8021.f22162;
+        synchronized (c8024) {
+            C8025 c8025 = (C8025) c8024.f22162.f9821.get(cls);
+            listUnmodifiableList = c8025 == null ? null : c8025.f22164;
             if (listUnmodifiableList == null) {
-                listUnmodifiableList = Collections.unmodifiableList(c8020.f22161.m13472(cls));
-                if (((C8021) c8020.f22160.f9821.put(cls, new C8021(listUnmodifiableList))) != null) {
+                listUnmodifiableList = Collections.unmodifiableList(c8024.f22163.m13484(cls));
+                if (((C8025) c8024.f22162.f9821.put(cls, new C8025(listUnmodifiableList))) != null) {
                     throw new IllegalStateException("Already cached loaders for model: " + cls);
                 }
             }
@@ -129,17 +129,17 @@ public final class C3066 {
         List arrayList = Collections.EMPTY_LIST;
         boolean z = true;
         for (int i = 0; i < size; i++) {
-            InterfaceC8028 interfaceC8028 = (InterfaceC8028) listUnmodifiableList.get(i);
-            if (interfaceC8028.mo13461(obj)) {
+            InterfaceC8032 interfaceC8032 = (InterfaceC8032) listUnmodifiableList.get(i);
+            if (interfaceC8032.mo13473(obj)) {
                 if (z) {
                     arrayList = new ArrayList(size - i);
                     z = false;
                 }
-                arrayList.add(interfaceC8028);
+                arrayList.add(interfaceC8032);
             }
         }
         if (arrayList.isEmpty()) {
-            throw new Registry$NoModelLoaderAvailableException(obj, (List<InterfaceC8028>) listUnmodifiableList);
+            throw new Registry$NoModelLoaderAvailableException(obj, (List<InterfaceC8032>) listUnmodifiableList);
         }
         return arrayList;
     }
@@ -159,44 +159,44 @@ public final class C3066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m6890(String str, Class cls, Class cls2, InterfaceC8396 interfaceC8396) {
+    public final void m6890(String str, Class cls, Class cls2, InterfaceC8399 interfaceC8399) {
         C4870 c4870 = this.f9801;
         synchronized (c4870) {
-            c4870.m9766(str).add(new C7988(cls, cls2, interfaceC8396));
+            c4870.m9766(str).add(new C7992(cls, cls2, interfaceC8399));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m6891(Class cls, InterfaceC8397 interfaceC8397) {
+    public final void m6891(Class cls, InterfaceC8400 interfaceC8400) {
         C1562 c1562 = this.f9800;
         synchronized (c1562) {
-            c1562.f4599.add(new C7987(cls, interfaceC8397));
+            c1562.f4599.add(new C7991(cls, interfaceC8400));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m6892(Class cls, InterfaceC8392 interfaceC8392) {
+    public final void m6892(Class cls, InterfaceC8395 interfaceC8395) {
         C1562 c1562 = this.f9802;
         synchronized (c1562) {
-            c1562.f4599.add(new C7990(cls, interfaceC8392));
+            c1562.f4599.add(new C7994(cls, interfaceC8395));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m6893(Class cls, Class cls2, InterfaceC8029 interfaceC8029) {
-        C8020 c8020 = this.f9803;
-        synchronized (c8020) {
-            C8022 c8022 = c8020.f22161;
-            synchronized (c8022) {
+    public final void m6893(Class cls, Class cls2, InterfaceC8033 interfaceC8033) {
+        C8024 c8024 = this.f9803;
+        synchronized (c8024) {
+            C8026 c8026 = c8024.f22163;
+            synchronized (c8026) {
                 try {
-                    C8025 c8025 = new C8025(cls, cls2, interfaceC8029);
-                    ArrayList arrayList = c8022.f22168;
-                    arrayList.add(arrayList.size(), c8025);
+                    C8029 c8029 = new C8029(cls, cls2, interfaceC8033);
+                    ArrayList arrayList = c8026.f22170;
+                    arrayList.add(arrayList.size(), c8029);
                 } catch (Throwable th) {
                     throw th;
                 }
             }
-            c8020.f22160.f9821.clear();
+            c8024.f22162.f9821.clear();
         }
     }
 
@@ -214,7 +214,7 @@ public final class C3066 {
         C2967 c2967 = this.f9799;
         synchronized (c2967) {
             try {
-                AbstractC7984.m13430(obj);
+                AbstractC7988.m13442(obj);
                 InterfaceC2960 interfaceC2960 = (InterfaceC2960) ((HashMap) c2967.f9383).get(obj.getClass());
                 if (interfaceC2960 == null) {
                     Iterator it = ((HashMap) c2967.f9383).values().iterator();
@@ -241,10 +241,10 @@ public final class C3066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m6896(Class cls, Class cls2, InterfaceC8072 interfaceC8072) {
+    public final void m6896(Class cls, Class cls2, InterfaceC8076 interfaceC8076) {
         C1562 c1562 = this.f9798;
         synchronized (c1562) {
-            c1562.f4599.add(new C8071(cls, cls2, interfaceC8072));
+            c1562.f4599.add(new C8075(cls, cls2, interfaceC8076));
         }
     }
 }

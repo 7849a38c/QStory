@@ -6,10 +6,10 @@ import android.view.View;
 import androidx.appcompat.app.C0109;
 import java.util.PriorityQueue;
 import java.util.concurrent.TimeUnit;
-import p316.C8672;
+import p316.C8675;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC0735, View.OnAttachStateChangeListener, Runnable, Choreographer.FrameCallback {
 
@@ -140,7 +140,7 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
                 } else {
                     this.f1992 = false;
                 }
-                C8672.m14341(0L, "compose:lazy:prefetch:available_time_nanos");
+                C8675.m14343(0L, "compose:lazy:prefetch:available_time_nanos");
                 return;
             }
         }
@@ -151,7 +151,7 @@ public final class ViewOnAttachStateChangeListenerC0706 implements InterfaceC073
     public final boolean m1494() {
         C0109 c0109 = this.f1987;
         long jM404 = c0109.m404();
-        C8672.m14341(jM404, "compose:lazy:prefetch:available_time_nanos");
+        C8675.m14343(jM404, "compose:lazy:prefetch:available_time_nanos");
         boolean z = true;
         if (jM404 > 0) {
             PriorityQueue priorityQueue = this.f1991;

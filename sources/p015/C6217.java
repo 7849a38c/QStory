@@ -1,82 +1,76 @@
 package p015;
 
-import java.io.EOFException;
-import java.util.ArrayList;
-import java.util.List;
+import androidx.compose.foundation.draganddrop.AbstractC0455;
+import java.nio.charset.Charset;
+import kotlin.jvm.internal.AbstractC4394;
+import kotlin.text.AbstractC5138;
 import kotlin.text.Regex;
-import p005.C6098;
-import p005.InterfaceC6117;
-import p017.AbstractC6235;
-import p253.AbstractC8186;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6217 extends AbstractC6203 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C6214 f17105;
+public final class C6217 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final List f17106;
+    public final String[] f17099;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final List f17107;
+    public final String f17100;
 
-    static {
-        Regex regex = C6214.f17097;
-        f17105 = AbstractC8186.m13678("application/x-www-form-urlencoded");
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f17101;
 
-    public C6217(ArrayList arrayList, ArrayList arrayList2) {
-        arrayList.getClass();
-        arrayList2.getClass();
-        this.f17107 = AbstractC6235.m11711(arrayList);
-        this.f17106 = AbstractC6235.m11711(arrayList2);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final Regex f17098 = new Regex("([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)/([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final long m11659(InterfaceC6117 interfaceC6117, boolean z) throws EOFException {
-        C6098 c6098Mo11482;
-        if (z) {
-            c6098Mo11482 = new C6098();
-        } else {
-            interfaceC6117.getClass();
-            c6098Mo11482 = interfaceC6117.mo11482();
+    public static final Regex f17097 = new Regex(";\\s*(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)=(?:([a-zA-Z0-9-!#$%&'*+.^_`{|}~]+)|\"([^\"]*)\"))?");
+
+    public C6217(String str, String str2, String str3, String[] strArr) {
+        str.getClass();
+        strArr.getClass();
+        this.f17101 = str;
+        this.f17100 = str2;
+        this.f17099 = strArr;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static Charset m11658(C6217 c6217) {
+        String str;
+        String[] strArr = c6217.f17099;
+        int i = 0;
+        int iM1155 = AbstractC0455.m1155(0, strArr.length - 1, 2);
+        if (iM1155 < 0) {
+            str = null;
+            break;
         }
-        List list = this.f17107;
-        int size = list.size();
-        for (int i = 0; i < size; i++) {
-            if (i > 0) {
-                c6098Mo11482.m11474(38);
+        while (!AbstractC5138.m10130(strArr[i], "charset")) {
+            if (i == iM1155) {
+                str = null;
+                break;
             }
-            c6098Mo11482.m11498((String) list.get(i));
-            c6098Mo11482.m11474(61);
-            c6098Mo11482.m11498((String) this.f17106.get(i));
+            i += 2;
         }
-        if (!z) {
-            return 0L;
+        str = strArr[i + 1];
+        if (str == null) {
+            return null;
         }
-        long j = c6098Mo11482.f16656;
-        c6098Mo11482.m11481();
-        return j;
+        try {
+            return Charset.forName(str);
+        } catch (IllegalArgumentException unused) {
+            return null;
+        }
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11094(InterfaceC6117 interfaceC6117) throws EOFException {
-        m11659(interfaceC6117, false);
+    public final boolean equals(Object obj) {
+        return (obj instanceof C6217) && AbstractC4394.m8917(((C6217) obj).f17101, this.f17101);
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final C6214 mo11095() {
-        return f17105;
+    public final int hashCode() {
+        return this.f17101.hashCode();
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final long mo11096() {
-        return m11659(null, true);
+    public final String toString() {
+        return this.f17101;
     }
 }

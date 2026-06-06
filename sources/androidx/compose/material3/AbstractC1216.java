@@ -5,10 +5,10 @@ import androidx.compose.animation.core.AbstractC0330;
 import androidx.compose.animation.core.C0341;
 import androidx.compose.animation.core.C0362;
 import androidx.compose.ui.graphics.C1599;
-import p118.AbstractC7350;
+import p118.AbstractC7353;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1216 {
 
@@ -24,7 +24,7 @@ public abstract class AbstractC1216 {
     static {
         int i = C1599.f4698;
         int i2 = AbstractC1217.f3499;
-        C0341 c0341 = AbstractC7350.f19586;
+        C0341 c0341 = AbstractC7353.f19587;
         C0341 c03412 = new C0341(0.0f, 1.0f, 0.0f, 1.0f);
         C0362 c0362 = new C0362(600, 100, c0341);
         f3498 = c0362;

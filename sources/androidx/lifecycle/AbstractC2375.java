@@ -3,14 +3,14 @@ package androidx.lifecycle;
 import android.os.Looper;
 import androidx.activity.AbstractC0053;
 import java.util.Map;
-import p183.C7757;
-import p183.C7759;
-import p183.C7760;
-import p191.C7800;
-import top.suzhelan.qstory.hook.item.C5880;
+import p183.C7761;
+import p183.C7763;
+import p183.C7764;
+import p191.C7804;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2375 {
 
@@ -39,7 +39,7 @@ public abstract class AbstractC2375 {
     public final Object f7003 = new Object();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7757 f7002 = new C7757();
+    public final C7761 f7002 = new C7761();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public int f7001 = 0;
@@ -53,11 +53,11 @@ public abstract class AbstractC2375 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static void m4482(String str) {
-        C7800.m13128().f21276.getClass();
+        C7804.m13141().f21278.getClass();
         if (Looper.getMainLooper().getThread() == Thread.currentThread()) {
             return;
         }
-        C5880.m11233(AbstractC0053.m156("Cannot invoke ", str, " on a background thread"));
+        C5919.m11250(AbstractC0053.m156("Cannot invoke ", str, " on a background thread"));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -65,21 +65,21 @@ public abstract class AbstractC2375 {
         Object obj;
         m4482("observeForever");
         C2376 c2376 = new C2376(this, interfaceC2370);
-        C7757 c7757 = this.f7002;
-        C7760 c7760Mo13075 = c7757.mo13075(interfaceC2370);
-        if (c7760Mo13075 != null) {
-            obj = c7760Mo13075.f21060;
+        C7761 c7761 = this.f7002;
+        C7764 c7764Mo13088 = c7761.mo13088(interfaceC2370);
+        if (c7764Mo13088 != null) {
+            obj = c7764Mo13088.f21062;
         } else {
-            C7760 c7760 = new C7760(interfaceC2370, c2376);
-            c7757.f21052++;
-            C7760 c77602 = c7757.f21053;
-            if (c77602 == null) {
-                c7757.f21055 = c7760;
-                c7757.f21053 = c7760;
+            C7764 c7764 = new C7764(interfaceC2370, c2376);
+            c7761.f21054++;
+            C7764 c77642 = c7761.f21055;
+            if (c77642 == null) {
+                c7761.f21057 = c7764;
+                c7761.f21055 = c7764;
             } else {
-                c77602.f21061 = c7760;
-                c7760.f21059 = c77602;
-                c7757.f21053 = c7760;
+                c77642.f21063 = c7764;
+                c7764.f21061 = c77642;
+                c7761.f21055 = c7764;
             }
             obj = null;
         }
@@ -109,12 +109,12 @@ public abstract class AbstractC2375 {
                 }
                 c2376 = null;
             } else {
-                C7757 c7757 = this.f7002;
-                c7757.getClass();
-                C7759 c7759 = new C7759(c7757);
-                c7757.f21054.put(c7759, Boolean.FALSE);
-                while (c7759.hasNext()) {
-                    C2376 c23762 = (C2376) ((Map.Entry) c7759.next()).getValue();
+                C7761 c7761 = this.f7002;
+                c7761.getClass();
+                C7763 c7763 = new C7763(c7761);
+                c7761.f21056.put(c7763, Boolean.FALSE);
+                while (c7763.hasNext()) {
+                    C2376 c23762 = (C2376) ((Map.Entry) c7763.next()).getValue();
                     if (c23762.f7009) {
                         int i3 = c23762.f7008;
                         int i4 = this.f7005;

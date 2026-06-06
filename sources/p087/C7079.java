@@ -1,34 +1,34 @@
 package p087;
 
-import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p091.C7188;
-import p091.InterfaceC7187;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p091.C7191;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7079 implements InterfaceC7180 {
+public final class C7079 implements InterfaceC7183 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7079 f19001 = new C7079();
+    public static final C7079 f18997 = new C7079();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7121 f19000 = new C7121("kotlin.Int", C7188.f19196);
+    public static final C7124 f18996 = new C7124("kotlin.Float", C7191.f19196);
 
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        return Integer.valueOf(interfaceC7183.mo6868());
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        return Float.valueOf(interfaceC7186.mo6884());
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return f19000;
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return f18996;
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        interfaceC7182.mo6790(((Number) obj).intValue());
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        interfaceC7185.mo6804(((Number) obj).floatValue());
     }
 }

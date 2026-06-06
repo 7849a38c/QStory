@@ -4,18 +4,18 @@ import kotlin.InterfaceC5167;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.jvm.internal.InterfaceC4383;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: io.ktor.http.content.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C3975 implements InterfaceC5317, InterfaceC4383 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC6550 f12221;
+    public final /* synthetic */ InterfaceC6553 f12221;
 
-    public C3975(InterfaceC6550 interfaceC6550) {
-        this.f12221 = interfaceC6550;
+    public C3975(InterfaceC6553 interfaceC6553) {
+        this.f12221 = interfaceC6553;
     }
 
     @Override // kotlinx.coroutines.flow.InterfaceC5317

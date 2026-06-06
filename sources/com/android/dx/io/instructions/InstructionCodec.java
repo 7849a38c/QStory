@@ -7,10 +7,10 @@ import com.android.dx.io.OpcodeInfo;
 import com.android.dx.io.Opcodes;
 import com.android.dx.util.Hex;
 import java.util.Arrays;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public enum InstructionCodec {
     FORMAT_00X { // from class: com.android.dx.io.instructions.InstructionCodec.1
@@ -379,7 +379,7 @@ public enum InstructionCodec {
         public DecodedInstruction decode(int i, CodeInput codeInput) {
             int iByte0 = InstructionCodec.byte0(i);
             if (iByte0 != 250) {
-                C5880.m11227(String.valueOf(iByte0));
+                C5919.m11247(String.valueOf(iByte0));
                 return null;
             }
             int iNibble2 = InstructionCodec.nibble2(i);
@@ -395,7 +395,7 @@ public enum InstructionCodec {
             if (iNibble3 >= 1 && iNibble3 <= 5) {
                 return new InvokePolymorphicDecodedInstruction(this, iByte0, i2, indexType, i4, Arrays.copyOfRange(new int[]{iNibble0, iNibble1, iNibble22, iNibble32, iNibble2}, 0, iNibble3));
             }
-            C8173.m13639(Hex.uNibble(iNibble3), "bogus registerCount: ");
+            C7546.m12741(Hex.uNibble(iNibble3), "bogus registerCount: ");
             return null;
         }
 
@@ -410,7 +410,7 @@ public enum InstructionCodec {
         public DecodedInstruction decode(int i, CodeInput codeInput) {
             int iByte0 = InstructionCodec.byte0(i);
             if (iByte0 != 251) {
-                C5880.m11227(String.valueOf(iByte0));
+                C5919.m11247(String.valueOf(iByte0));
                 return null;
             }
             int iByte1 = InstructionCodec.byte1(i);
@@ -558,7 +558,7 @@ public enum InstructionCodec {
         if (((-65536) & i) == 0) {
             return (short) i;
         }
-        C5880.m11230("bogus unsigned code unit");
+        C5919.m11249("bogus unsigned code unit");
         return (short) 0;
     }
 
@@ -583,21 +583,21 @@ public enum InstructionCodec {
     /* JADX INFO: Access modifiers changed from: private */
     public static short codeUnit(int i, int i2, int i3, int i4) {
         if ((i & (-16)) != 0) {
-            C5880.m11230("bogus nibble0");
+            C5919.m11249("bogus nibble0");
             return (short) 0;
         }
         if ((i2 & (-16)) != 0) {
-            C5880.m11230("bogus nibble1");
+            C5919.m11249("bogus nibble1");
             return (short) 0;
         }
         if ((i3 & (-16)) != 0) {
-            C5880.m11230("bogus nibble2");
+            C5919.m11249("bogus nibble2");
             return (short) 0;
         }
         if ((i4 & (-16)) == 0) {
             return (short) (i | (i2 << 4) | (i3 << 8) | (i4 << 12));
         }
-        C5880.m11230("bogus nibble3");
+        C5919.m11249("bogus nibble3");
         return (short) 0;
     }
 
@@ -631,7 +631,7 @@ public enum InstructionCodec {
         if (iNibble3 == 5) {
             return new FiveRegisterDecodedInstruction(instructionCodec, iByte0, i2, indexType, 0, 0L, iNibble0, iNibble1, iNibble22, iNibble32, iNibble2);
         }
-        C8173.m13639(Hex.uNibble(iNibble3), "bogus registerCount: ");
+        C7546.m12741(Hex.uNibble(iNibble3), "bogus registerCount: ");
         return null;
     }
 
@@ -655,13 +655,13 @@ public enum InstructionCodec {
     /* JADX INFO: Access modifiers changed from: private */
     public static int makeByte(int i, int i2) {
         if ((i & (-16)) != 0) {
-            C5880.m11230("bogus lowNibble");
+            C5919.m11249("bogus lowNibble");
             return 0;
         }
         if ((i2 & (-16)) == 0) {
             return i | (i2 << 4);
         }
-        C5880.m11230("bogus highNibble");
+        C5919.m11249("bogus highNibble");
         return 0;
     }
 
@@ -722,13 +722,13 @@ public enum InstructionCodec {
     /* JADX INFO: Access modifiers changed from: private */
     public static short codeUnit(int i, int i2) {
         if ((i & (-256)) != 0) {
-            C5880.m11230("bogus lowByte");
+            C5919.m11249("bogus lowByte");
             return (short) 0;
         }
         if ((i2 & (-256)) == 0) {
             return (short) (i | (i2 << 8));
         }
-        C5880.m11230("bogus highByte");
+        C5919.m11249("bogus highByte");
         return (short) 0;
     }
 }

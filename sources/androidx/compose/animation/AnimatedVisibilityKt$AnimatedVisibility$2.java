@@ -13,17 +13,17 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Lambda;
 import net.bytebuddy.jar.asm.Opcodes;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements InterfaceC6550 {
+final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements InterfaceC6553 {
     final /* synthetic */ int $$changed;
     final /* synthetic */ int $$default;
-    final /* synthetic */ InterfaceC6547 $content;
+    final /* synthetic */ InterfaceC6550 $content;
     final /* synthetic */ AbstractC0396 $enter;
     final /* synthetic */ AbstractC0394 $exit;
     final /* synthetic */ String $label;
@@ -31,14 +31,14 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
     final /* synthetic */ boolean $visible;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public AnimatedVisibilityKt$AnimatedVisibility$2(boolean z, InterfaceC2129 interfaceC2129, AbstractC0396 abstractC0396, AbstractC0394 abstractC0394, String str, InterfaceC6547 interfaceC6547, int i, int i2) {
+    public AnimatedVisibilityKt$AnimatedVisibility$2(boolean z, InterfaceC2129 interfaceC2129, AbstractC0396 abstractC0396, AbstractC0394 abstractC0394, String str, InterfaceC6550 interfaceC6550, int i, int i2) {
         super(2);
         this.$visible = z;
         this.$modifier = interfaceC2129;
         this.$enter = abstractC0396;
         this.$exit = abstractC0394;
         this.$label = str;
-        this.$content = interfaceC6547;
+        this.$content = interfaceC6550;
         this.$$changed = i;
         this.$$default = i2;
     }
@@ -50,7 +50,7 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
         AbstractC0396 abstractC0396M1098 = this.$enter;
         AbstractC0394 abstractC0394M1097 = this.$exit;
         String str = this.$label;
-        InterfaceC6547 interfaceC6547 = this.$content;
+        InterfaceC6550 interfaceC6550 = this.$content;
         int iM2460 = AbstractC1367.m2460(this.$$changed | 1);
         int i3 = this.$$default;
         C1324 c1324 = (C1324) interfaceC1373;
@@ -85,7 +85,7 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
             i2 |= c1324.m2350(str) ? 16384 : 8192;
         }
         if ((196608 & iM2460) == 0) {
-            i2 |= c1324.m2368(interfaceC6547) ? 131072 : 65536;
+            i2 |= c1324.m2368(interfaceC6550) ? 131072 : 65536;
         }
         if (c1324.m2333(i2 & 1, (74899 & i2) != 74898)) {
             if (i4 != 0) {
@@ -105,8 +105,8 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
             C0364 c0364M1015 = AbstractC0330.m1015(Boolean.valueOf(z), str, c1324, (i2 & 14) | ((i2 >> 9) & 112), 0);
             Object objM2335 = c1324.m2335();
             if (objM2335 == C1369.f3973) {
-                objM2335 = new InterfaceC6554() { // from class: androidx.compose.animation.AnimatedVisibilityKt$AnimatedVisibility$1$1
-                    @Override // p052.InterfaceC6554
+                objM2335 = new InterfaceC6557() { // from class: androidx.compose.animation.AnimatedVisibilityKt$AnimatedVisibility$1$1
+                    @Override // p052.InterfaceC6557
                     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                         return invoke(((Boolean) obj).booleanValue());
                     }
@@ -118,8 +118,8 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
                 c1324.m2376(objM2335);
             }
             int i8 = i2 << 3;
-            AbstractC0401.m1110(c0364M1015, (InterfaceC6554) objM2335, interfaceC21292, abstractC0396M1098, abstractC0394, interfaceC6547, c1324, (i8 & 57344) | (i8 & 896) | 48 | (i8 & 7168) | (i2 & Opcodes.ASM7));
-            interfaceC6547 = interfaceC6547;
+            AbstractC0401.m1110(c0364M1015, (InterfaceC6557) objM2335, interfaceC21292, abstractC0396M1098, abstractC0394, interfaceC6550, c1324, (i8 & 57344) | (i8 & 896) | 48 | (i8 & 7168) | (i2 & Opcodes.ASM7));
+            interfaceC6550 = interfaceC6550;
             interfaceC2129 = interfaceC21292;
             abstractC0394M1097 = abstractC0394;
         } else {
@@ -127,11 +127,11 @@ final class AnimatedVisibilityKt$AnimatedVisibility$2 extends Lambda implements 
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new AnimatedVisibilityKt$AnimatedVisibility$2(z, interfaceC2129, abstractC0396M1098, abstractC0394M1097, str, interfaceC6547, iM2460, i3);
+            c1389M2365.f4033 = new AnimatedVisibilityKt$AnimatedVisibility$2(z, interfaceC2129, abstractC0396M1098, abstractC0394M1097, str, interfaceC6550, iM2460, i3);
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
         return C5175.f14739;

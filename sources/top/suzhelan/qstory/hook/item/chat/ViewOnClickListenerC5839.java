@@ -11,16 +11,16 @@ import com.bumptech.glide.AbstractC3056;
 import com.google.android.flexbox.FlexboxLayout;
 import java.util.ArrayList;
 import kotlin.text.AbstractC5143;
-import p007.C6129;
-import p010.AbstractC6151;
-import p027.DialogC6296;
-import p028.C6297;
-import p257.C8208;
-import p391.C9111;
+import p007.C6132;
+import p010.AbstractC6154;
+import p027.DialogC6300;
+import p028.C6301;
+import p257.C8211;
+import p391.C9114;
 import top.suzhelan.qstory.ui.views.CustomChipGroup;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class ViewOnClickListenerC5839 implements View.OnClickListener {
 
@@ -56,36 +56,36 @@ public final /* synthetic */ class ViewOnClickListenerC5839 implements View.OnCl
         Object obj3 = this.f15991;
         switch (i) {
             case 0:
-                DialogC6296 dialogC6296 = (DialogC6296) obj2;
+                DialogC6300 dialogC6300 = (DialogC6300) obj2;
                 CheckBox checkBox = (CheckBox) view2;
                 C5837 c5837 = (C5837) obj;
                 String string = ((EditText) obj3).getText().toString();
                 if (string.length() != 0) {
                     int i2 = Integer.parseInt(string);
                     boolean zIsChecked = checkBox.isChecked();
-                    C6297 c6297 = c5837.f15985;
-                    c6297.getClass();
-                    c6297.m11803(Integer.valueOf(i2), AbstractC3056.m6668(-3540593988524592819L));
-                    C6297 c62972 = c5837.f15985;
-                    c62972.getClass();
-                    c62972.m11803(Boolean.valueOf(zIsChecked), AbstractC3056.m6668(-3540591106601537203L));
-                    C6297 c62973 = c5837.f15985;
-                    c62973.getClass();
-                    c62973.mo11802();
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540485295787232947L));
-                    dialogC6296.dismiss();
+                    C6301 c6301 = c5837.f15985;
+                    c6301.getClass();
+                    c6301.m11808(Integer.valueOf(i2), AbstractC3056.m6668(-3937783015292536231L));
+                    C6301 c63012 = c5837.f15985;
+                    c63012.getClass();
+                    c63012.m11808(Boolean.valueOf(zIsChecked), AbstractC3056.m6668(-3937783337415083431L));
+                    C6301 c63013 = c5837.f15985;
+                    c63013.getClass();
+                    c63013.mo11807();
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937608798534108583L));
+                    dialogC6300.dismiss();
                 } else {
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540594486740799155L));
-                    dialogC6296.dismiss();
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937782413997114791L));
+                    dialogC6300.dismiss();
                 }
                 break;
             case 1:
-                C6129.f16714.getClass();
-                C9111 c9111 = C6129.f16713;
-                String strM6668 = AbstractC3056.m6668(-3540423396718562995L);
-                c9111.getClass();
-                c9111.f25480.remove(strM6668);
-                C6129.m11524((FlexboxLayout) obj2, (LinearLayout) view2, (TextView) obj, (EditText) obj3);
+                C6132.f16715.getClass();
+                C9114 c9114 = C6132.f16714;
+                String strM6668 = AbstractC3056.m6668(-3937688255429084583L);
+                c9114.getClass();
+                c9114.f25485.remove(strM6668);
+                C6132.m11524((FlexboxLayout) obj2, (LinearLayout) view2, (TextView) obj, (EditText) obj3);
                 break;
             case 2:
                 EditText editText = (EditText) obj3;
@@ -94,13 +94,13 @@ public final /* synthetic */ class ViewOnClickListenerC5839 implements View.OnCl
                 View view3 = (View) obj;
                 String string2 = AbstractC5143.m10150(editText.getText().toString()).toString();
                 if (string2.length() == 0) {
-                    C8208.m13719(AbstractC3056.m6668(-3540563683235352243L)).m13723();
+                    C8211.m13720(AbstractC3056.m6668(-3937830775328867751L)).m13724();
                 } else if (!arrayList.contains(string2)) {
                     arrayList.add(string2);
                     editText.getText().clear();
                     AbstractC2904.m6252(customChipGroup, arrayList, view3);
                 } else {
-                    C8208.m13719(AbstractC3056.m6668(-3540563670350450355L)).m13723();
+                    C8211.m13720(AbstractC3056.m6668(-3937830667954685351L)).m13724();
                 }
                 break;
             default:

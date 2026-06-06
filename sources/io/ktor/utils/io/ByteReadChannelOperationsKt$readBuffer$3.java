@@ -3,11 +3,11 @@ package io.ktor.utils.io;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.utils.io.ByteReadChannelOperationsKt", f = "ByteReadChannelOperations.kt", l = {99}, m = "readBuffer")
+@InterfaceC6861(c = "io.ktor.utils.io.ByteReadChannelOperationsKt", f = "ByteReadChannelOperations.kt", l = {99}, m = "readBuffer")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class ByteReadChannelOperationsKt$readBuffer$3 extends ContinuationImpl {
     int I$0;
@@ -51,7 +51,7 @@ final class ByteReadChannelOperationsKt$readBuffer$3 extends ContinuationImpl {
             goto L52
         L20:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             return r2
         L26:
             kotlin.AbstractC5184.m10206(r9)
@@ -81,7 +81,7 @@ final class ByteReadChannelOperationsKt$readBuffer$3 extends ContinuationImpl {
         L54:
             long r4 = (long) r0
             kotlinx.io.飘花落叶言子楪苏兰世哲 r6 = r2.mo8653()
-            long r6 = p058.AbstractC6851.m12052(r6)
+            long r6 = p058.AbstractC6854.m12051(r6)
             long r4 = java.lang.Math.min(r4, r6)
             kotlinx.io.飘花落叶言子楪苏兰世哲 r6 = r2.mo8653()
             r6.mo10596(r9, r4)

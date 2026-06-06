@@ -23,25 +23,25 @@ import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicLongArray;
-import p232.C8060;
-import p259.C8240;
-import p259.C8241;
-import p260.C8242;
-import p270.AbstractC8267;
-import p271.AbstractC8323;
-import p271.C8275;
-import p271.C8291;
-import p271.C8301;
-import p271.C8303;
-import p271.C8305;
-import p271.C8314;
-import p271.C8316;
+import p232.C8064;
+import p259.C8243;
+import p259.C8244;
+import p260.C8245;
+import p270.AbstractC8270;
+import p271.AbstractC8326;
+import p271.C8278;
+import p271.C8294;
+import p271.C8304;
+import p271.C8306;
+import p271.C8308;
 import p271.C8317;
+import p271.C8319;
 import p271.C8320;
-import p271.C8328;
+import p271.C8323;
+import p271.C8331;
 
 /* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3252 {
 
@@ -52,10 +52,10 @@ public final class C3252 {
     public final List f10936;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C8320 f10937;
+    public final C8323 f10937;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8060 f10938;
+    public final C8064 f10938;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final ConcurrentHashMap f10939;
@@ -93,8 +93,8 @@ public final class C3252 {
     public C3252(C3221 c3221, InterfaceC3245 interfaceC3245, Map map, boolean z, C3244 c3244, Strictness strictness, boolean z2, LongSerializationPolicy longSerializationPolicy, List list, List list2, List list3, InterfaceC3246 interfaceC3246, InterfaceC3246 interfaceC32462, List list4) {
         this.f10940 = new ThreadLocal();
         this.f10939 = new ConcurrentHashMap();
-        C8060 c8060 = new C8060(map, z2, list4);
-        this.f10938 = c8060;
+        C8064 c8064 = new C8064(map, z2, list4);
+        this.f10938 = c8064;
         this.f10935 = z;
         this.f10942 = c3244;
         this.f10941 = strictness;
@@ -102,58 +102,58 @@ public final class C3252 {
         this.f10945 = list2;
         this.f10943 = list4;
         ArrayList arrayList = new ArrayList();
-        arrayList.add(AbstractC8323.f22963);
-        C8316 c8316 = C8305.f22921;
+        arrayList.add(AbstractC8326.f22965);
+        C8319 c8319 = C8308.f22923;
         int i = 1;
-        arrayList.add(interfaceC3246 == ToNumberPolicy.DOUBLE ? C8305.f22921 : new C8316(interfaceC3246, i));
+        arrayList.add(interfaceC3246 == ToNumberPolicy.DOUBLE ? C8308.f22923 : new C8319(interfaceC3246, i));
         arrayList.add(c3221);
         arrayList.addAll(list3);
-        arrayList.add(AbstractC8323.f22983);
-        arrayList.add(AbstractC8323.f22985);
-        arrayList.add(AbstractC8323.f22968);
-        arrayList.add(AbstractC8323.f22967);
-        arrayList.add(AbstractC8323.f22966);
-        AbstractC3250 c3242 = longSerializationPolicy == LongSerializationPolicy.DEFAULT ? AbstractC8323.f22986 : new C3242();
-        arrayList.add(new C8328(Long.TYPE, Long.class, c3242));
+        arrayList.add(AbstractC8326.f22985);
+        arrayList.add(AbstractC8326.f22987);
+        arrayList.add(AbstractC8326.f22970);
+        arrayList.add(AbstractC8326.f22969);
+        arrayList.add(AbstractC8326.f22968);
+        AbstractC3250 c3242 = longSerializationPolicy == LongSerializationPolicy.DEFAULT ? AbstractC8326.f22988 : new C3242();
+        arrayList.add(new C8331(Long.TYPE, Long.class, c3242));
         int i2 = 0;
-        arrayList.add(new C8328(Double.TYPE, Double.class, new C3243(i2)));
-        arrayList.add(new C8328(Float.TYPE, Float.class, new C3243(i)));
-        C8316 c83162 = C8314.f22942;
-        arrayList.add(interfaceC32462 == ToNumberPolicy.LAZILY_PARSED_NUMBER ? C8314.f22942 : new C8316(new C8314(interfaceC32462), i2));
-        arrayList.add(AbstractC8323.f22984);
-        arrayList.add(AbstractC8323.f22988);
-        arrayList.add(new C8275(AtomicLong.class, new C3241(c3242, i2).m7346(), i2));
-        arrayList.add(new C8275(AtomicLongArray.class, new C3241(c3242, i).m7346(), i2));
-        arrayList.add(AbstractC8323.f22989);
-        arrayList.add(AbstractC8323.f22987);
-        arrayList.add(AbstractC8323.f22980);
-        arrayList.add(AbstractC8323.f22981);
-        arrayList.add(new C8275(BigDecimal.class, AbstractC8323.f22979, i2));
-        arrayList.add(new C8275(BigInteger.class, AbstractC8323.f22978, i2));
-        arrayList.add(new C8275(LazilyParsedNumber.class, AbstractC8323.f22982, i2));
-        arrayList.add(AbstractC8323.f22973);
-        arrayList.add(AbstractC8323.f22972);
-        arrayList.add(AbstractC8323.f22977);
-        arrayList.add(AbstractC8323.f22974);
-        arrayList.add(AbstractC8323.f22965);
-        arrayList.add(AbstractC8323.f22976);
-        arrayList.add(AbstractC8323.f22970);
-        arrayList.add(C8317.f22950);
-        arrayList.add(AbstractC8323.f22975);
-        if (AbstractC8267.f22893) {
-            arrayList.add(AbstractC8267.f22889);
-            arrayList.add(AbstractC8267.f22890);
-            arrayList.add(AbstractC8267.f22888);
+        arrayList.add(new C8331(Double.TYPE, Double.class, new C3243(i2)));
+        arrayList.add(new C8331(Float.TYPE, Float.class, new C3243(i)));
+        C8319 c83192 = C8317.f22944;
+        arrayList.add(interfaceC32462 == ToNumberPolicy.LAZILY_PARSED_NUMBER ? C8317.f22944 : new C8319(new C8317(interfaceC32462), i2));
+        arrayList.add(AbstractC8326.f22986);
+        arrayList.add(AbstractC8326.f22990);
+        arrayList.add(new C8278(AtomicLong.class, new C3241(c3242, i2).m7346(), i2));
+        arrayList.add(new C8278(AtomicLongArray.class, new C3241(c3242, i).m7346(), i2));
+        arrayList.add(AbstractC8326.f22991);
+        arrayList.add(AbstractC8326.f22989);
+        arrayList.add(AbstractC8326.f22982);
+        arrayList.add(AbstractC8326.f22983);
+        arrayList.add(new C8278(BigDecimal.class, AbstractC8326.f22981, i2));
+        arrayList.add(new C8278(BigInteger.class, AbstractC8326.f22980, i2));
+        arrayList.add(new C8278(LazilyParsedNumber.class, AbstractC8326.f22984, i2));
+        arrayList.add(AbstractC8326.f22975);
+        arrayList.add(AbstractC8326.f22974);
+        arrayList.add(AbstractC8326.f22979);
+        arrayList.add(AbstractC8326.f22976);
+        arrayList.add(AbstractC8326.f22967);
+        arrayList.add(AbstractC8326.f22978);
+        arrayList.add(AbstractC8326.f22972);
+        arrayList.add(C8320.f22952);
+        arrayList.add(AbstractC8326.f22977);
+        if (AbstractC8270.f22895) {
+            arrayList.add(AbstractC8270.f22891);
+            arrayList.add(AbstractC8270.f22892);
+            arrayList.add(AbstractC8270.f22890);
         }
-        arrayList.add(C8303.f22918);
-        arrayList.add(AbstractC8323.f22971);
-        arrayList.add(new C8301(c8060, i2));
-        arrayList.add(new C8301(c8060, i));
-        C8320 c8320 = new C8320(c8060);
-        this.f10937 = c8320;
-        arrayList.add(c8320);
-        arrayList.add(AbstractC8323.f22962);
-        arrayList.add(new C8291(c8060, interfaceC3245, c3221, c8320, list4));
+        arrayList.add(C8306.f22920);
+        arrayList.add(AbstractC8326.f22973);
+        arrayList.add(new C8304(c8064, i2));
+        arrayList.add(new C8304(c8064, i));
+        C8323 c8323 = new C8323(c8064);
+        this.f10937 = c8323;
+        arrayList.add(c8323);
+        arrayList.add(AbstractC8326.f22964);
+        arrayList.add(new C8294(c8064, interfaceC3245, c3221, c8323, list4));
         this.f10936 = Collections.unmodifiableList(arrayList);
     }
 
@@ -169,23 +169,23 @@ public final class C3252 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m7350(Object obj, Class cls, C8240 c8240) {
-        AbstractC3250 abstractC3250M7353 = m7353(new C8242(cls));
-        Strictness strictness = c8240.f22789;
+    public final void m7350(Object obj, Class cls, C8243 c8243) {
+        AbstractC3250 abstractC3250M7353 = m7353(new C8245(cls));
+        Strictness strictness = c8243.f22791;
         Strictness strictness2 = this.f10941;
         if (strictness2 != null) {
-            c8240.f22789 = strictness2;
+            c8243.f22791 = strictness2;
         } else if (strictness == Strictness.LEGACY_STRICT) {
-            c8240.m13759(Strictness.LENIENT);
+            c8243.m13761(Strictness.LENIENT);
         }
-        boolean z = c8240.f22790;
-        boolean z2 = c8240.f22785;
-        c8240.f22790 = this.f10935;
-        c8240.f22785 = false;
+        boolean z = c8243.f22792;
+        boolean z2 = c8243.f22787;
+        c8243.f22792 = this.f10935;
+        c8243.f22787 = false;
         try {
             try {
                 try {
-                    abstractC3250M7353.mo7335(c8240, obj);
+                    abstractC3250M7353.mo7335(c8243, obj);
                 } catch (IOException e) {
                     throw new JsonIOException(e);
                 }
@@ -193,9 +193,9 @@ public final class C3252 {
                 throw new AssertionError("AssertionError (GSON 2.13.1): " + e2.getMessage(), e2);
             }
         } finally {
-            c8240.m13759(strictness);
-            c8240.f22790 = z;
-            c8240.f22785 = z2;
+            c8243.m13761(strictness);
+            c8243.f22792 = z;
+            c8243.f22787 = z2;
         }
     }
 
@@ -212,24 +212,24 @@ public final class C3252 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C8240 m7352(Writer writer) {
-        C8240 c8240 = new C8240(writer);
-        c8240.m13756(this.f10942);
-        c8240.f22790 = this.f10935;
+    public final C8243 m7352(Writer writer) {
+        C8243 c8243 = new C8243(writer);
+        c8243.m13758(this.f10942);
+        c8243.f22792 = this.f10935;
         Strictness strictness = this.f10941;
         if (strictness == null) {
             strictness = Strictness.LEGACY_STRICT;
         }
-        c8240.m13759(strictness);
-        c8240.f22785 = false;
-        return c8240;
+        c8243.m13761(strictness);
+        c8243.f22787 = false;
+        return c8243;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final AbstractC3250 m7353(C8242 c8242) {
+    public final AbstractC3250 m7353(C8245 c8245) {
         boolean z;
         ConcurrentHashMap concurrentHashMap = this.f10939;
-        AbstractC3250 abstractC3250 = (AbstractC3250) concurrentHashMap.get(c8242);
+        AbstractC3250 abstractC3250 = (AbstractC3250) concurrentHashMap.get(c8245);
         if (abstractC3250 != null) {
             return abstractC3250;
         }
@@ -240,7 +240,7 @@ public final class C3252 {
             threadLocal.set(map);
             z = true;
         } else {
-            AbstractC3250 abstractC32502 = (AbstractC3250) map.get(c8242);
+            AbstractC3250 abstractC32502 = (AbstractC3250) map.get(c8245);
             if (abstractC32502 != null) {
                 return abstractC32502;
             }
@@ -248,27 +248,27 @@ public final class C3252 {
         }
         try {
             C3240 c3240 = new C3240();
-            map.put(c8242, c3240);
+            map.put(c8245, c3240);
             Iterator it = this.f10936.iterator();
             AbstractC3250 abstractC3250Mo7334 = null;
             while (true) {
                 if (!it.hasNext()) {
                     break;
                 }
-                abstractC3250Mo7334 = ((InterfaceC3248) it.next()).mo7334(this, c8242);
+                abstractC3250Mo7334 = ((InterfaceC3248) it.next()).mo7334(this, c8245);
                 if (abstractC3250Mo7334 != null) {
                     if (c3240.f10906 != null) {
                         throw new AssertionError("Delegate is already set");
                     }
                     c3240.f10906 = abstractC3250Mo7334;
-                    map.put(c8242, abstractC3250Mo7334);
+                    map.put(c8245, abstractC3250Mo7334);
                 }
             }
             if (z) {
                 threadLocal.remove();
             }
             if (abstractC3250Mo7334 == null) {
-                C4210.m8614(c8242, "GSON (2.13.1) cannot handle ");
+                C4210.m8614(c8245, "GSON (2.13.1) cannot handle ");
                 return null;
             }
             if (z) {
@@ -287,30 +287,30 @@ public final class C3252 {
     public final Object m7354(String str, Type type) {
         boolean z;
         Object objMo7336;
-        C8242 c8242 = new C8242(type);
-        C8241 c8241 = new C8241(new StringReader(str));
+        C8245 c8245 = new C8245(type);
+        C8244 c8244 = new C8244(new StringReader(str));
         Strictness strictness = this.f10941;
-        c8241.m13796(strictness == null ? Strictness.LEGACY_STRICT : strictness);
-        Strictness strictness2 = c8241.f22809;
+        c8244.m13798(strictness == null ? Strictness.LEGACY_STRICT : strictness);
+        Strictness strictness2 = c8244.f22811;
         if (strictness != null) {
-            c8241.f22809 = strictness;
+            c8244.f22811 = strictness;
         } else if (strictness2 == Strictness.LEGACY_STRICT) {
-            c8241.m13796(Strictness.LENIENT);
+            c8244.m13798(Strictness.LENIENT);
         }
         try {
             try {
                 try {
                     try {
-                        c8241.m13768();
+                        c8244.m13770();
                         z = false;
                     } catch (EOFException e) {
                         e = e;
                         z = true;
                     }
                     try {
-                        AbstractC3250 abstractC3250M7353 = m7353(c8242);
-                        Class cls = c8242.f22814;
-                        objMo7336 = abstractC3250M7353.mo7336(c8241);
+                        AbstractC3250 abstractC3250M7353 = m7353(c8245);
+                        Class cls = c8245.f22816;
+                        objMo7336 = abstractC3250M7353.mo7336(c8244);
                         Class clsM7330 = AbstractC3220.m7330(cls);
                         if (objMo7336 != null && !clsM7330.isInstance(objMo7336)) {
                             throw new ClassCastException("Type adapter '" + abstractC3250M7353 + "' returned wrong type; requested " + cls + " but got instance of " + objMo7336.getClass() + "\nVerify that the adapter was registered for the correct type.");
@@ -320,12 +320,12 @@ public final class C3252 {
                         if (!z) {
                             throw new JsonSyntaxException(e);
                         }
-                        c8241.m13796(strictness2);
+                        c8244.m13798(strictness2);
                         objMo7336 = null;
                     }
                     if (objMo7336 != null) {
                         try {
-                            if (c8241.m13768() != JsonToken.END_DOCUMENT) {
+                            if (c8244.m13770() != JsonToken.END_DOCUMENT) {
                                 throw new JsonSyntaxException("JSON document was not fully consumed.");
                             }
                         } catch (MalformedJsonException e3) {
@@ -336,7 +336,7 @@ public final class C3252 {
                     }
                     return objMo7336;
                 } finally {
-                    c8241.m13796(strictness2);
+                    c8244.m13798(strictness2);
                 }
             } catch (AssertionError e5) {
                 throw new AssertionError("AssertionError (GSON 2.13.1): " + e5.getMessage(), e5);

@@ -7,10 +7,10 @@ import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import kotlin.reflect.jvm.internal.impl.name.C4686;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
-import p065.C6864;
+import p065.C6867;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4614 {
 
@@ -74,7 +74,7 @@ public abstract class AbstractC4614 {
     static {
         C4686 c4686 = new C4686("kotlin.Metadata");
         f13481 = c4686;
-        C6864.m12063(c4686).m12065();
+        C6867.m12062(c4686).m12064();
         f13480 = C4690.m9340("value");
         f13479 = new C4686(Target.class.getName());
         new C4686(ElementType.class.getName());
@@ -97,7 +97,7 @@ public abstract class AbstractC4614 {
         new C4686("kotlin.jvm.internal");
         C4686 c46862 = new C4686("kotlin.jvm.internal.SerializedIr");
         f13485 = c46862;
-        C6864.m12063(c46862).m12065();
+        C6867.m12062(c46862).m12064();
         f13486 = new C4686("kotlin.jvm.internal.EnhancedNullability");
         f13482 = new C4686("kotlin.jvm.internal.EnhancedMutability");
     }

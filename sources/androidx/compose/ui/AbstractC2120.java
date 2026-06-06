@@ -7,12 +7,12 @@ import java.util.concurrent.atomic.AtomicReference;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlin.jvm.internal.AbstractC4387;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2120 {
 
@@ -23,8 +23,8 @@ public abstract class AbstractC2120 {
     public static final C2117 f6272 = new C2117(1.0f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final Object m3850(AtomicReference atomicReference, InterfaceC6554 interfaceC6554, InterfaceC6550 interfaceC6550, ContinuationImpl continuationImpl) {
-        return AbstractC5398.m10503(new SessionMutex$withSessionCancellingPrevious$2(interfaceC6554, atomicReference, interfaceC6550, null), continuationImpl);
+    public static final Object m3850(AtomicReference atomicReference, InterfaceC6557 interfaceC6557, InterfaceC6553 interfaceC6553, ContinuationImpl continuationImpl) {
+        return AbstractC5398.m10503(new SessionMutex$withSessionCancellingPrevious$2(interfaceC6557, atomicReference, interfaceC6553, null), continuationImpl);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -38,8 +38,8 @@ public abstract class AbstractC2120 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static final InterfaceC2129 m3852(InterfaceC1373 interfaceC1373, InterfaceC2129 interfaceC2129) {
-        if (interfaceC2129.mo3855(new InterfaceC6554() { // from class: androidx.compose.ui.ComposedModifierKt$materializeImpl$1
-            @Override // p052.InterfaceC6554
+        if (interfaceC2129.mo3855(new InterfaceC6557() { // from class: androidx.compose.ui.ComposedModifierKt$materializeImpl$1
+            @Override // p052.InterfaceC6557
             public final Boolean invoke(InterfaceC2124 interfaceC2124) {
                 return Boolean.valueOf(!(interfaceC2124 instanceof C2134));
             }
@@ -48,19 +48,19 @@ public abstract class AbstractC2120 {
         }
         final C1324 c1324 = (C1324) interfaceC1373;
         c1324.m2332(1219399079, 0, null, null);
-        InterfaceC2129 interfaceC21292 = (InterfaceC2129) interfaceC2129.mo3854(C2125.f6275, new InterfaceC6550() { // from class: androidx.compose.ui.ComposedModifierKt$materializeImpl$result$1
+        InterfaceC2129 interfaceC21292 = (InterfaceC2129) interfaceC2129.mo3854(C2125.f6275, new InterfaceC6553() { // from class: androidx.compose.ui.ComposedModifierKt$materializeImpl$result$1
             {
                 super(2);
             }
 
-            @Override // p052.InterfaceC6550
+            @Override // p052.InterfaceC6553
             public final InterfaceC2129 invoke(InterfaceC2129 interfaceC21293, InterfaceC2124 interfaceC2124) {
                 boolean z = interfaceC2124 instanceof C2134;
                 InterfaceC2129 interfaceC2129M3852 = interfaceC2124;
                 if (z) {
-                    InterfaceC6547 interfaceC6547 = ((C2134) interfaceC2124).f6298;
-                    AbstractC4387.m8898(3, interfaceC6547);
-                    interfaceC2129M3852 = AbstractC2120.m3852(c1324, (InterfaceC2129) interfaceC6547.invoke(C2125.f6275, c1324, 0));
+                    InterfaceC6550 interfaceC6550 = ((C2134) interfaceC2124).f6298;
+                    AbstractC4387.m8898(3, interfaceC6550);
+                    interfaceC2129M3852 = AbstractC2120.m3852(c1324, (InterfaceC2129) interfaceC6550.invoke(C2125.f6275, c1324, 0));
                 }
                 return interfaceC21293.mo3856(interfaceC2129M3852);
             }
@@ -70,8 +70,8 @@ public abstract class AbstractC2120 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static InterfaceC2129 m3853(InterfaceC2129 interfaceC2129, InterfaceC6547 interfaceC6547) {
+    public static InterfaceC2129 m3853(InterfaceC2129 interfaceC2129, InterfaceC6550 interfaceC6550) {
         int i = AbstractC1909.f5627;
-        return interfaceC2129.mo3856(new C2134(interfaceC6547));
+        return interfaceC2129.mo3856(new C2134(interfaceC6550));
     }
 }

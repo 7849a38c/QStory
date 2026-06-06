@@ -12,27 +12,27 @@ import kotlin.LazyThreadSafetyMode;
 import kotlin.Metadata;
 import kotlin.Result;
 import kotlin.jvm.internal.FunctionReferenceImpl;
-import p052.InterfaceC6539;
-import p367.C8949;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import p367.C8952;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.luckypray.dexkit.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5742 implements Closeable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final InterfaceC5183 f15728 = AbstractC5186.m10211(LazyThreadSafetyMode.NONE, new InterfaceC6539() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2
+    public final InterfaceC5183 f15728 = AbstractC5186.m10211(LazyThreadSafetyMode.NONE, new InterfaceC6542() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2
 
         /* JADX INFO: renamed from: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2$2, reason: invalid class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Metadata(k = 3, mv = {1, 5, 1}, xi = 48)
-        public /* synthetic */ class AnonymousClass2 extends FunctionReferenceImpl implements InterfaceC6539 {
+        public /* synthetic */ class AnonymousClass2 extends FunctionReferenceImpl implements InterfaceC6542 {
             public AnonymousClass2(Object obj) {
                 super(0, obj, C5742.class, "createBridge", "createBridge()Lorg/luckypray/dexkit/DexKitBridge;", 0);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final DexKitBridge invoke() {
                 C5742 c5742 = (C5742) this.receiver;
                 String str = c5742.f15730;
@@ -45,17 +45,17 @@ public final class C5742 implements Closeable {
                 }
                 ClassLoader classLoader = c5742.f15729;
                 if (classLoader == null) {
-                    C5880.m11233("init fail");
+                    C5919.m11250("init fail");
                     return null;
                 }
                 try {
                     if (Class.forName("dalvik.system.BaseDexClassLoader").isInstance(classLoader)) {
                         return new DexKitBridge(classLoader);
                     }
-                    C5880.m11233("classLoader must be a BaseDexClassLoader (e.g. PathClassLoader/DexClassLoader)");
+                    C5919.m11250("classLoader must be a BaseDexClassLoader (e.g. PathClassLoader/DexClassLoader)");
                     return null;
                 } catch (ClassNotFoundException unused) {
-                    C5880.m11233("This method requires Android runtime");
+                    C5919.m11250("This method requires Android runtime");
                     return null;
                 }
             }
@@ -65,49 +65,20 @@ public final class C5742 implements Closeable {
             super(0);
         }
 
-        @Override // p052.InterfaceC6539
-        public final C8949 invoke() {
+        @Override // p052.InterfaceC6542
+        public final C8952 invoke() {
             C5742 c5742 = this.this$0;
             String str = c5742.f15732;
             ScheduledThreadPoolExecutor scheduledThreadPoolExecutor = AbstractC5744.f15735;
-            AnonymousClass1 anonymousClass1 = new InterfaceC6539() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.1
-                @Override // p052.InterfaceC6539
+            AnonymousClass1 anonymousClass1 = new InterfaceC6542() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.1
+                @Override // p052.InterfaceC6542
                 public final Long invoke() {
                     return Long.valueOf(AbstractC5744.f15733);
                 }
             };
             AnonymousClass2 anonymousClass2 = new AnonymousClass2(this.this$0);
             final C5742 c57422 = this.this$0;
-            InterfaceC6539 interfaceC6539 = new InterfaceC6539() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.3
-                {
-                    super(0);
-                }
-
-                /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
-                public final void m11057invoke() {
-                    Iterator it = AbstractC5744.f15734.iterator();
-                    while (it.hasNext()) {
-                        if (it.next() != null) {
-                            C2941.m6336();
-                            return;
-                        }
-                        ScheduledThreadPoolExecutor scheduledThreadPoolExecutor2 = AbstractC5744.f15735;
-                        try {
-                            throw null;
-                        } catch (Throwable th) {
-                            Result.m8755constructorimpl(new Result.Failure(th));
-                        }
-                    }
-                }
-
-                @Override // p052.InterfaceC6539
-                public /* bridge */ /* synthetic */ Object invoke() {
-                    m11057invoke();
-                    return C5175.f14739;
-                }
-            };
-            final C5742 c57423 = this.this$0;
-            InterfaceC6539 interfaceC65392 = new InterfaceC6539() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.4
+            InterfaceC6542 interfaceC6542 = new InterfaceC6542() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.3
                 {
                     super(0);
                 }
@@ -129,14 +100,14 @@ public final class C5742 implements Closeable {
                     }
                 }
 
-                @Override // p052.InterfaceC6539
+                @Override // p052.InterfaceC6542
                 public /* bridge */ /* synthetic */ Object invoke() {
                     m11058invoke();
                     return C5175.f14739;
                 }
             };
-            final C5742 c57424 = this.this$0;
-            return new C8949(str, c5742, scheduledThreadPoolExecutor, anonymousClass1, anonymousClass2, interfaceC6539, interfaceC65392, new InterfaceC6539() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.5
+            final C5742 c57423 = this.this$0;
+            InterfaceC6542 interfaceC65422 = new InterfaceC6542() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.4
                 {
                     super(0);
                 }
@@ -158,9 +129,38 @@ public final class C5742 implements Closeable {
                     }
                 }
 
-                @Override // p052.InterfaceC6539
+                @Override // p052.InterfaceC6542
                 public /* bridge */ /* synthetic */ Object invoke() {
                     m11059invoke();
+                    return C5175.f14739;
+                }
+            };
+            final C5742 c57424 = this.this$0;
+            return new C8952(str, c5742, scheduledThreadPoolExecutor, anonymousClass1, anonymousClass2, interfaceC6542, interfaceC65422, new InterfaceC6542() { // from class: org.luckypray.dexkit.DexKitCacheBridge$RecyclableBridge$runtime$2.5
+                {
+                    super(0);
+                }
+
+                /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
+                public final void m11060invoke() {
+                    Iterator it = AbstractC5744.f15734.iterator();
+                    while (it.hasNext()) {
+                        if (it.next() != null) {
+                            C2941.m6336();
+                            return;
+                        }
+                        ScheduledThreadPoolExecutor scheduledThreadPoolExecutor2 = AbstractC5744.f15735;
+                        try {
+                            throw null;
+                        } catch (Throwable th) {
+                            Result.m8755constructorimpl(new Result.Failure(th));
+                        }
+                    }
+                }
+
+                @Override // p052.InterfaceC6542
+                public /* bridge */ /* synthetic */ Object invoke() {
+                    m11060invoke();
                     return C5175.f14739;
                 }
             });
@@ -188,38 +188,38 @@ public final class C5742 implements Closeable {
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        boolean zM14541;
-        C8949 c8949M11077 = m11077();
-        synchronized (c8949M11077.f25171) {
+        boolean zM14543;
+        C8952 c8952M11078 = m11078();
+        synchronized (c8952M11078.f25173) {
             try {
-                if (c8949M11077.f25167.get()) {
+                if (c8952M11078.f25169.get()) {
                     throw new IllegalStateException("RecyclableBridge is destroyed");
                 }
-                c8949M11077.f25169++;
-                ScheduledFuture scheduledFuture = c8949M11077.f25166;
-                zM14541 = false;
+                c8952M11078.f25171++;
+                ScheduledFuture scheduledFuture = c8952M11078.f25168;
+                zM14543 = false;
                 if (scheduledFuture != null) {
                     scheduledFuture.cancel(false);
                 }
-                c8949M11077.f25166 = null;
-                if (c8949M11077.f25172 == 0) {
-                    c8949M11077.f25170 = false;
-                    zM14541 = c8949M11077.m14541();
-                    c8949M11077.m14542();
+                c8952M11078.f25168 = null;
+                if (c8952M11078.f25174 == 0) {
+                    c8952M11078.f25172 = false;
+                    zM14543 = c8952M11078.m14543();
+                    c8952M11078.m14544();
                 } else {
-                    c8949M11077.f25170 = true;
+                    c8952M11078.f25172 = true;
                 }
             } catch (Throwable th) {
                 throw th;
             }
         }
-        if (zM14541) {
-            c8949M11077.f25168.invoke();
+        if (zM14543) {
+            c8952M11078.f25170.invoke();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8949 m11077() {
-        return (C8949) this.f15728.getValue();
+    public final C8952 m11078() {
+        return (C8952) this.f15728.getValue();
     }
 }

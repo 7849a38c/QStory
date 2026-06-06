@@ -18,12 +18,12 @@ import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Function;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4823;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p052.InterfaceC6539;
-import p175.AbstractC7734;
+import p052.InterfaceC6542;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4781 implements InterfaceC6539 {
+public final class C4781 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f13921;
@@ -36,7 +36,7 @@ public final class C4781 implements InterfaceC6539 {
         this.f13921 = obj;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f13922;
         Object obj = this.f13921;
@@ -61,17 +61,17 @@ public final class C4781 implements InterfaceC6539 {
                 functionList.getClass();
                 Iterator<T> it2 = functionList.iterator();
                 while (it2.hasNext()) {
-                    hashSet.add(AbstractC7734.m13034(c4823.f14057, ((ProtoBuf$Function) it2.next()).getName()));
+                    hashSet.add(AbstractC7738.m13047(c4823.f14057, ((ProtoBuf$Function) it2.next()).getName()));
                 }
                 List<ProtoBuf$Property> propertyList = protoBuf$Class.getPropertyList();
                 propertyList.getClass();
                 Iterator<T> it3 = propertyList.iterator();
                 while (it3.hasNext()) {
-                    hashSet.add(AbstractC7734.m13034(c4823.f14057, ((ProtoBuf$Property) it3.next()).getName()));
+                    hashSet.add(AbstractC7738.m13047(c4823.f14057, ((ProtoBuf$Property) it3.next()).getName()));
                 }
                 return AbstractC0455.m1156(hashSet, hashSet);
             case 2:
-                return AbstractC4343.m8800((Iterable) ((InterfaceC6539) obj).invoke());
+                return AbstractC4343.m8800((Iterable) ((InterfaceC6542) obj).invoke());
             case 3:
                 AbstractC4794 abstractC4794 = (AbstractC4794) obj;
                 Set setMo9534 = abstractC4794.mo9534();

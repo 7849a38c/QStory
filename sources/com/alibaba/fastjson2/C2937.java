@@ -4,12 +4,12 @@ import com.alibaba.fastjson2.util.AbstractC2859;
 import java.util.Collection;
 import java.util.HashSet;
 import java.util.Map;
-import p291.AbstractC8499;
-import p291.C8544;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.C8547;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2937 extends AbstractC2951 {
 
@@ -54,13 +54,13 @@ public final class C2937 extends AbstractC2951 {
             c2925.f9267 = obj;
             return;
         }
-        C8544 c8544 = c2925.f9272.m6321().f9152;
+        C8547 c8547 = c2925.f9272.m6321().f9152;
         Class<?> cls = obj.getClass();
-        InterfaceC8528 interfaceC8528M14085 = c8544.m14085(cls, cls, false);
+        InterfaceC8531 interfaceC8531M14087 = c8547.m14087(cls, cls, false);
         JSONArray jSONArray2 = new JSONArray(strArr.length);
         while (i < strArr.length) {
-            AbstractC8499 abstractC8499Mo14070 = interfaceC8528M14085.mo14070(this.f9312[i]);
-            jSONArray2.add(abstractC8499Mo14070 != null ? abstractC8499Mo14070.mo13974(obj) : null);
+            AbstractC8502 abstractC8502Mo14072 = interfaceC8531M14087.mo14072(this.f9312[i]);
+            jSONArray2.add(abstractC8502Mo14072 != null ? abstractC8502Mo14072.mo13976(obj) : null);
             i++;
         }
         c2925.f9267 = jSONArray2;
@@ -153,7 +153,7 @@ public final class C2937 extends AbstractC2951 {
         L82:
             java.lang.String r7 = "UnsupportedOperation "
             java.lang.Class<com.alibaba.fastjson2.飘花落叶言子苏世哲楪兰> r8 = com.alibaba.fastjson2.C2937.class
-            java.lang.String r7 = p383.AbstractC9029.m14588(r8, r7)
+            java.lang.String r7 = p383.AbstractC9032.m14590(r8, r7)
             androidx.collection.C0276.m849(r7)
             return
         */

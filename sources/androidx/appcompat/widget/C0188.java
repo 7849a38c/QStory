@@ -10,11 +10,11 @@ import com.google.android.material.checkbox.C3110;
 import com.google.android.material.focus.FocusRingDrawable;
 import com.google.android.material.textfield.C3198;
 import java.util.ArrayList;
-import p128.AbstractC7479;
-import p129.C7482;
+import p128.AbstractC7482;
+import p129.C7485;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0188 extends AnimatorListenerAdapter {
 
@@ -73,17 +73,17 @@ public final class C0188 extends AnimatorListenerAdapter {
                 c3198.f10785.start();
                 break;
             case 3:
-                ((AbstractC7479) obj).m12686();
+                ((AbstractC7482) obj).m12685();
                 animator.removeListener(this);
                 break;
             case 4:
-                C7482 c7482 = (C7482) obj;
-                ArrayList arrayList = new ArrayList(c7482.f20281);
+                C7485 c7485 = (C7485) obj;
+                ArrayList arrayList = new ArrayList(c7485.f20282);
                 int size = arrayList.size();
                 for (int i2 = 0; i2 < size; i2++) {
                     ColorStateList colorStateList = ((C3110) arrayList.get(i2)).f10205.f10188;
                     if (colorStateList != null) {
-                        c7482.setTintList(colorStateList);
+                        c7485.setTintList(colorStateList);
                     }
                 }
                 break;
@@ -102,14 +102,14 @@ public final class C0188 extends AnimatorListenerAdapter {
                 ((InterfaceC2283) obj).mo324();
                 break;
             case 4:
-                C7482 c7482 = (C7482) obj;
-                ArrayList arrayList = new ArrayList(c7482.f20281);
+                C7485 c7485 = (C7485) obj;
+                ArrayList arrayList = new ArrayList(c7485.f20282);
                 int size = arrayList.size();
                 for (int i2 = 0; i2 < size; i2++) {
                     C3106 c3106 = ((C3110) arrayList.get(i2)).f10205;
                     ColorStateList colorStateList = c3106.f10188;
                     if (colorStateList != null) {
-                        c7482.setTint(colorStateList.getColorForState(c3106.f10196, colorStateList.getDefaultColor()));
+                        c7485.setTint(colorStateList.getColorForState(c3106.f10196, colorStateList.getDefaultColor()));
                     }
                 }
                 break;

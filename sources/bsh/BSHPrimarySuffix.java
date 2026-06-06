@@ -4,7 +4,7 @@ import androidx.activity.AbstractC0053;
 import com.kongzue.dialogx.util.C3762;
 import java.lang.reflect.Array;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHPrimarySuffix extends SimpleNode {
     public static final int CLASS = 6;
@@ -88,14 +88,14 @@ class BSHPrimarySuffix extends SimpleNode {
             callStack2 = callStack;
         }
         if (this.field.equals("length") && obj.getClass().isArray()) {
-            Interpreter.mainSecurityGuard.m13856();
+            Interpreter.mainSecurityGuard.m13858();
             if (z) {
                 throw new EvalError("Can't assign array length", this, callStack);
             }
             return new Primitive(Array.getLength(obj));
         }
         if (jjtGetNumChildren() == 0) {
-            Interpreter.mainSecurityGuard.m13856();
+            Interpreter.mainSecurityGuard.m13858();
             String str = this.field;
             if (z) {
                 try {
@@ -121,7 +121,7 @@ class BSHPrimarySuffix extends SimpleNode {
             throw r7.toEvalError(r52, callStack2);
         }
         Object[] arguments = ((BSHArguments) jjtGetChild(0)).getArguments(callStack, interpreter);
-        Interpreter.mainSecurityGuard.m13854(obj, this.field, arguments);
+        Interpreter.mainSecurityGuard.m13856(obj, this.field, arguments);
         r5 = this;
         callStack2 = callStack;
         try {

@@ -1,10 +1,10 @@
 package com.android.dx.util;
 
 import java.util.Arrays;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class IntList extends MutabilityControl {
     public static final IntList EMPTY;
@@ -25,7 +25,7 @@ public final class IntList extends MutabilityControl {
             this.size = 0;
             this.sorted = true;
         } catch (NegativeArraySizeException unused) {
-            C5880.m11230("size < 0");
+            C5919.m11249("size < 0");
             throw null;
         }
     }
@@ -120,13 +120,13 @@ public final class IntList extends MutabilityControl {
 
     public int get(int i) {
         if (i >= this.size) {
-            C8173.m13642("n >= size()");
+            C7546.m12743("n >= size()");
             return 0;
         }
         try {
             return this.values[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C8173.m13642("n < 0");
+            C7546.m12743("n < 0");
             return 0;
         }
     }
@@ -149,7 +149,7 @@ public final class IntList extends MutabilityControl {
 
     public void insert(int i, int i2) {
         if (i > this.size) {
-            C8173.m13642("n > size()");
+            C7546.m12743("n > size()");
             return;
         }
         growIfNeeded();
@@ -180,7 +180,7 @@ public final class IntList extends MutabilityControl {
 
     public void removeIndex(int i) {
         if (i >= this.size) {
-            C8173.m13642("n >= size()");
+            C7546.m12743("n >= size()");
             return;
         }
         int[] iArr = this.values;
@@ -191,7 +191,7 @@ public final class IntList extends MutabilityControl {
     public void set(int i, int i2) {
         throwIfImmutable();
         if (i >= this.size) {
-            C8173.m13642("n >= size()");
+            C7546.m12743("n >= size()");
             return;
         }
         try {
@@ -201,15 +201,15 @@ public final class IntList extends MutabilityControl {
             if (i >= 0) {
                 return;
             }
-            C5880.m11230("n < 0");
+            C5919.m11249("n < 0");
         }
     }
 
     public void shrink(int i) {
         if (i < 0) {
-            C5880.m11230("newSize < 0");
+            C5919.m11249("newSize < 0");
         } else if (i > this.size) {
-            C5880.m11230("newSize > size");
+            C5919.m11249("newSize > size");
         } else {
             throwIfImmutable();
             this.size = i;

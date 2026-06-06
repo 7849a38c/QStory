@@ -2,10 +2,10 @@ package org.apache.commons.compress.archivers.zip;
 
 import java.util.zip.ZipException;
 import net.bytebuddy.asm.Advice;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5607 implements InterfaceC5588 {
 
@@ -51,7 +51,7 @@ public final class C5607 implements InterfaceC5588 {
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
     public final void parseFromCentralDirectoryData(byte[] bArr, int i, int i2) throws ZipException {
         if (i2 < 2) {
-            throw new ZipException(AbstractC6133.m11556(i2, "Too short content for ResourceAlignmentExtraField (0xa11e): "));
+            throw new ZipException(AbstractC6136.m11556(i2, "Too short content for ResourceAlignmentExtraField (0xa11e): "));
         }
         int value = ZipShort.getValue(bArr, i);
         this.f15456 = (short) (value & Advice.MethodSizeHandler.UNDEFINED_SIZE);

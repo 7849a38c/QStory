@@ -15,10 +15,10 @@ import java.util.Collections;
 import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Set;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2531 {
 
@@ -155,7 +155,7 @@ public final class C2531 {
         if (((C2529) c2528M5022.f7624.get(itemViewType)).f7627 <= arrayList2.size()) {
             AbstractC0455.m1148(abstractC2484.itemView);
         } else if (RecyclerView.f7175 && arrayList2.contains(abstractC2484)) {
-            C5880.m11230("this scrap item already exists");
+            C5919.m11249("this scrap item already exists");
         } else {
             abstractC2484.resetInternal();
             arrayList2.add(abstractC2484);
@@ -233,7 +233,7 @@ public final class C2531 {
             }
         }
         if (abstractC2484M4679.isInvalid() && !abstractC2484M4679.isRemoved() && !recyclerView.f7193.f7296) {
-            C5880.m11230("Called scrap view with an invalid view. Invalid views cannot be reused from scrap, they should rebound from recycler pool.".concat(recyclerView.m4700()));
+            C5919.m11249("Called scrap view with an invalid view. Invalid views cannot be reused from scrap, they should rebound from recycler pool.".concat(recyclerView.m4700()));
         } else {
             abstractC2484M4679.setScrapContainer(this, false);
             this.f7634.add(abstractC2484M4679);

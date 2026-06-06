@@ -3,10 +3,10 @@ package androidx.compose.ui.input.pointer;
 import java.util.ArrayList;
 import java.util.List;
 import kotlin.collections.EmptyList;
-import p112.C7325;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1643 {
 
@@ -80,7 +80,7 @@ public final class C1643 {
     }
 
     public final String toString() {
-        return "PointerInputChange(id=" + ((Object) AbstractC1646.m3024(this.f4808)) + ", uptimeMillis=" + this.f4807 + ", position=" + ((Object) C7325.m12505(this.f4806)) + ", pressed=" + this.f4805 + ", pressure=" + this.f4804 + ", previousUptimeMillis=" + this.f4803 + ", previousPosition=" + ((Object) C7325.m12505(this.f4815)) + ", previousPressed=" + this.f4814 + ", isConsumed=" + m3012() + ", type=" + ((Object) AbstractC1638.m3007(this.f4818)) + ", historical=" + m3013() + ", scrollDelta=" + ((Object) C7325.m12505(this.f4819)) + ", scaleFactor=" + this.f4816 + ", panOffset=" + ((Object) C7325.m12505(this.f4817)) + ')';
+        return "PointerInputChange(id=" + ((Object) AbstractC1646.m3024(this.f4808)) + ", uptimeMillis=" + this.f4807 + ", position=" + ((Object) C7328.m12504(this.f4806)) + ", pressed=" + this.f4805 + ", pressure=" + this.f4804 + ", previousUptimeMillis=" + this.f4803 + ", previousPosition=" + ((Object) C7328.m12504(this.f4815)) + ", previousPressed=" + this.f4814 + ", isConsumed=" + m3012() + ", type=" + ((Object) AbstractC1638.m3007(this.f4818)) + ", historical=" + m3013() + ", scrollDelta=" + ((Object) C7328.m12504(this.f4819)) + ", scaleFactor=" + this.f4816 + ", panOffset=" + ((Object) C7328.m12504(this.f4817)) + ')';
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */

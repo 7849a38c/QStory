@@ -1,30 +1,66 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.app.Activity;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedHelpers;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6289;
+import de.robv.android.xposed.XC_MethodHook;
+import java.lang.reflect.Field;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世苏哲兰楪;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5891 extends AbstractC6289 {
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3540495745442664115L);
-        classLoader.getClass();
-        try {
-            XposedHelpers.findAndHookMethod(Activity.class, AbstractC3056.m6668(-3540623688223444659L), new Object[]{new C5892()});
-        } catch (Exception unused) {
-        }
+public final class C5891 extends XC_MethodHook {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C5890 f16062;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16063;
+
+    public /* synthetic */ C5891(C5890 c5890, int i) {
+        this.f16063 = i;
+        this.f16062 = c5890;
     }
 
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540623241546845875L);
+    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        int i = this.f16063;
+        C5890 c5890 = this.f16062;
+        switch (i) {
+            case 0:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                if (c5890.f17376.booleanValue()) {
+                    Object[] objArr = methodHookParam.args;
+                    AbstractC3056.m6668(-3937732158584784295L);
+                    objArr.getClass();
+                    if (objArr.length != 0) {
+                        try {
+                            Object obj = methodHookParam.args[0];
+                            Field declaredField = obj.getClass().getDeclaredField(AbstractC3056.m6668(-3937752731478132135L));
+                            Field declaredField2 = obj.getClass().getDeclaredField(AbstractC3056.m6668(-3937648213448983975L));
+                            declaredField.setAccessible(true);
+                            declaredField2.setAccessible(true);
+                            declaredField.set(obj, 0);
+                            declaredField2.set(obj, 0);
+                        } catch (Exception unused) {
+                            return;
+                        }
+                        break;
+                    }
+                }
+                break;
+            case 1:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                if (c5890.f17376.booleanValue()) {
+                    methodHookParam.setResult((Object) null);
+                }
+                break;
+            default:
+                AbstractC3056.m6668(-3937697365054719399L);
+                methodHookParam.getClass();
+                if (c5890.f17376.booleanValue()) {
+                    methodHookParam.setResult((Object) null);
+                }
+                break;
+        }
     }
 }

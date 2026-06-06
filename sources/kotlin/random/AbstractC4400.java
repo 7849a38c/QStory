@@ -3,25 +3,25 @@ package kotlin.random;
 import androidx.activity.AbstractC0053;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
 import net.bytebuddy.pool.TypePool;
-import p051.C6533;
-import p060.AbstractC6854;
-import top.suzhelan.qstory.hook.item.C5880;
+import p051.C6536;
+import p060.AbstractC6857;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.random.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4400 {
     public static final Random$Default Default = new Random$Default(null);
     private static final AbstractC4400 defaultRandom;
 
     static {
-        Integer num = AbstractC6854.f18303;
-        defaultRandom = num == null || num.intValue() >= 34 ? new C6533() : new C4403();
+        Integer num = AbstractC6857.f18304;
+        defaultRandom = num == null || num.intValue() >= 34 ? new C6536() : new C4403();
     }
 
     public static /* synthetic */ byte[] nextBytes$default(AbstractC4400 abstractC4400, byte[] bArr, int i, int i2, int i3, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: nextBytes");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: nextBytes");
             return null;
         }
         if ((i3 & 2) != 0) {
@@ -42,7 +42,7 @@ public abstract class AbstractC4400 {
     public byte[] nextBytes(byte[] bArr, int i, int i2) {
         bArr.getClass();
         if (i < 0 || i > bArr.length || i2 < 0 || i2 > bArr.length) {
-            C5880.m11232(AbstractC0053.m154(AbstractC0053.m151(i, i2, "fromIndex (", ") or toIndex (", ") are out of range: 0.."), bArr.length, TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH));
+            C5919.m11253(AbstractC0053.m154(AbstractC0053.m151(i, i2, "fromIndex (", ") or toIndex (", ") are out of range: 0.."), bArr.length, TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH));
             return null;
         }
         if (i > i2) {
@@ -68,7 +68,7 @@ public abstract class AbstractC4400 {
     public double nextDouble(double d, double d2) {
         double dNextDouble;
         if (d2 <= d) {
-            C5880.m11232(AbstractC4921.m9902(Double.valueOf(d), Double.valueOf(d2)));
+            C5919.m11253(AbstractC4921.m9902(Double.valueOf(d), Double.valueOf(d2)));
             return 0.0d;
         }
         double d3 = d2 - d;
@@ -92,7 +92,7 @@ public abstract class AbstractC4400 {
         int i3;
         int iNextBits;
         if (i2 <= i) {
-            C5880.m11232(AbstractC4921.m9902(Integer.valueOf(i), Integer.valueOf(i2)));
+            C5919.m11253(AbstractC4921.m9902(Integer.valueOf(i), Integer.valueOf(i2)));
             return 0;
         }
         int i4 = i2 - i;
@@ -122,7 +122,7 @@ public abstract class AbstractC4400 {
         long jNextBits;
         int iNextInt;
         if (j2 <= j) {
-            C5880.m11232(AbstractC4921.m9902(Long.valueOf(j), Long.valueOf(j2)));
+            C5919.m11253(AbstractC4921.m9902(Long.valueOf(j), Long.valueOf(j2)));
             return 0L;
         }
         long j4 = j2 - j;

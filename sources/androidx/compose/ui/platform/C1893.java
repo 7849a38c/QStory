@@ -4,7 +4,7 @@ import androidx.compose.ui.node.C1748;
 import androidx.core.view.C2246;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1893 extends C2246 {
 
@@ -30,10 +30,10 @@ public final class C1893 extends C2246 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo3581(android.view.View r8, p155.C7602 r9) {
+    public final void mo3581(android.view.View r8, p155.C7606 r9) {
         /*
             r7 = this;
-            android.view.accessibility.AccessibilityNodeInfo r0 = r9.f20633
+            android.view.accessibility.AccessibilityNodeInfo r0 = r9.f20635
             android.view.View$AccessibilityDelegate r1 = r7.f6546
             r1.onInitializeAccessibilityNodeInfo(r8, r0)
             androidx.compose.ui.platform.飘花落叶言子楪兰世苏哲 r8 = r7.f5558
@@ -74,7 +74,7 @@ public final class C1893 extends C2246 {
             java.lang.Integer r4 = java.lang.Integer.valueOf(r3)
         L4e:
             int r4 = r4.intValue()
-            r9.f20632 = r4
+            r9.f20634 = r4
             androidx.compose.ui.platform.飘花落叶言子楪兰世苏哲 r7 = r7.f5559
             r0.setParent(r7, r4)
             int r9 = r2.f5122

@@ -1,9 +1,9 @@
 package androidx.compose.ui.platform;
 
-import p053.AbstractC6557;
+import p053.AbstractC6560;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子哲兰苏世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC1863 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
@@ -16,7 +16,7 @@ public interface InterfaceC1863 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     default long mo3269() {
-        return AbstractC6557.m12024(48.0f, 48.0f);
+        return AbstractC6560.m12023(48.0f, 48.0f);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */

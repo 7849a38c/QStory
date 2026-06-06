@@ -16,21 +16,21 @@ import kotlinx.coroutines.AbstractC5431;
 import kotlinx.coroutines.C5429;
 import kotlinx.coroutines.C5443;
 import kotlinx.coroutines.DispatchException;
-import p063.InterfaceC6859;
-import p291.AbstractC8498;
+import p063.InterfaceC6862;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5348 extends AbstractC5395 implements InterfaceC6859, InterfaceC4356 {
+public final class C5348 extends AbstractC5395 implements InterfaceC6862, InterfaceC4356 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public static final /* synthetic */ AtomicReferenceFieldUpdater f14914 = AtomicReferenceFieldUpdater.newUpdater(C5348.class, Object.class, "_reusableCancellableContinuation$volatile");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public static final /* synthetic */ long f14915 = AbstractC8498.f23598.objectFieldOffset(C5348.class.getDeclaredField("_reusableCancellableContinuation$volatile"));
+    public static final /* synthetic */ long f14915 = AbstractC8501.f23600.objectFieldOffset(C5348.class.getDeclaredField("_reusableCancellableContinuation$volatile"));
     private volatile /* synthetic */ Object _reusableCancellableContinuation$volatile;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
@@ -53,8 +53,8 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
         this.f14919 = AbstractC5352.m10365(continuationImpl.getContext());
     }
 
-    @Override // p063.InterfaceC6859
-    public final InterfaceC6859 getCallerFrame() {
+    @Override // p063.InterfaceC6862
+    public final InterfaceC6862 getCallerFrame() {
         return this.f14916;
     }
 
@@ -112,13 +112,13 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
         Unsafe unsafe;
         while (true) {
             f14914.getClass();
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             long j = f14915;
             Object objectVolatile = unsafe2.getObjectVolatile(this, j);
             C4484 c4484 = AbstractC5352.f14929;
             if (AbstractC4394.m8917(objectVolatile, c4484)) {
                 while (true) {
-                    Unsafe unsafe3 = AbstractC8498.f23598;
+                    Unsafe unsafe3 = AbstractC8501.f23600;
                     C5348 c53482 = this;
                     th2 = th;
                     c5348 = c53482;
@@ -138,7 +138,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
                     return true;
                 }
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(c5348, f14915, objectVolatile, (Object) null)) {
                         return false;
                     }
@@ -152,7 +152,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final boolean m10343() {
         f14914.getClass();
-        return AbstractC8498.f23598.getObjectVolatile(this, f14915) != null;
+        return AbstractC8501.f23600.getObjectVolatile(this, f14915) != null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
@@ -162,7 +162,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
         C5443 c54432;
         while (true) {
             f14914.getClass();
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             long j = f14915;
             Object objectVolatile = unsafe2.getObjectVolatile(this, j);
             C4484 c4484 = AbstractC5352.f14929;
@@ -173,16 +173,16 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
                     return null;
                 }
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(c53482, f14915, objectVolatile, (Object) null)) {
                         return (Throwable) objectVolatile;
                     }
                 } while (unsafe.getObjectVolatile(c53482, j) == objectVolatile);
-                C5880.m11230("Failed requirement.");
+                C5919.m11249("Failed requirement.");
                 return null;
             }
             while (true) {
-                Unsafe unsafe3 = AbstractC8498.f23598;
+                Unsafe unsafe3 = AbstractC8501.f23600;
                 c5348 = this;
                 c54432 = c5443;
                 if (unsafe3.compareAndSwapObject(c5348, f14915, c4484, c54432)) {
@@ -205,7 +205,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
         C4484 c4484 = AbstractC5352.f14929;
         while (true) {
             f14914.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14915;
             Object objectVolatile = unsafe.getObjectVolatile(this, j);
             if (objectVolatile == null) {
@@ -214,7 +214,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
             }
             if (objectVolatile instanceof C5443) {
                 while (true) {
-                    Unsafe unsafe2 = AbstractC8498.f23598;
+                    Unsafe unsafe2 = AbstractC8501.f23600;
                     C5348 c53482 = this;
                     boolean zCompareAndSwapObject = unsafe2.compareAndSwapObject(c53482, f14915, objectVolatile, c4484);
                     c5348 = c53482;
@@ -240,7 +240,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final C5443 m10346() {
         f14914.getClass();
-        Object objectVolatile = AbstractC8498.f23598.getObjectVolatile(this, f14915);
+        Object objectVolatile = AbstractC8501.f23600.getObjectVolatile(this, f14915);
         if (objectVolatile instanceof C5443) {
             return (C5443) objectVolatile;
         }
@@ -259,7 +259,7 @@ public final class C5348 extends AbstractC5395 implements InterfaceC6859, Interf
     public final void m10348() {
         do {
             f14914.getClass();
-        } while (AbstractC8498.f23598.getObjectVolatile(this, f14915) == AbstractC5352.f14929);
+        } while (AbstractC8501.f23600.getObjectVolatile(this, f14915) == AbstractC5352.f14929);
     }
 
     @Override // kotlinx.coroutines.AbstractC5395

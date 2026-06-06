@@ -1,120 +1,136 @@
 package top.suzhelan.qstory.hook.item;
 
+import android.content.pm.ApplicationInfo;
+import android.content.pm.PackageInfo;
+import android.content.pm.PackageManager;
+import androidx.compose.runtime.internal.C1245;
+import bsh.C2632;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import java.util.HashMap;
-import java.util.HashSet;
+import com.bumptech.glide.C3069;
+import de.robv.android.xposed.XposedBridge;
+import java.lang.reflect.Method;
 import kotlin.Metadata;
+import kotlin.text.AbstractC5138;
+import kotlin.text.AbstractC5143;
+import kotlin.text.Regex;
 import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6289;
-import p026.InterfaceC6290;
-import p032.AbstractC6313;
-import p035.AbstractC6336;
-import p038.C6408;
-import p316.C8672;
-import top.suzhelan.qstory.hook.api.C5817;
+import p009.InterfaceC6152;
+import p026.AbstractC6293;
+import p026.C6295;
+import p032.AbstractC6318;
+import p032.C6316;
+import p035.AbstractC6340;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世哲兰楪苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5877 extends AbstractC6289 {
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0007¢\u0006\u0004\b\u0003\u0010\u0004¨\u0006\u0005"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世哲兰楪苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", "L飘花落叶言世兰子楪苏哲/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5877 extends AbstractC6293 implements InterfaceC6152 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final HashSet f16047 = new HashSet();
+    public final String f16049 = AbstractC3056.m6668(-3937749381403641255L);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final int f16048 = 682529568;
+    public Method f16050;
 
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) throws ClassNotFoundException {
-        AbstractC3056.m6668(-3540420089593745075L);
-        classLoader.getClass();
-        Class<?> clsLoadClass = classLoader.loadClass(AbstractC3056.m6668(-3540447250966924979L));
-        final int i = 1;
-        if (AbstractC6336.f17459 >= 5626) {
-            final int i2 = 0;
-            m11797(classLoader.loadClass(AbstractC3056.m6668(-3540511898814664371L)).getDeclaredMethod(AbstractC3056.m6668(-3540515309018697395L), null), new InterfaceC6290(this) { // from class: top.suzhelan.qstory.hook.item.飘花落叶言子世哲苏兰楪
-
-                /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ C5877 f16053;
-
-                {
-                    this.f16053 = this;
-                }
-
-                @Override // p026.InterfaceC6290
-                /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-                public final void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
-                    int i3 = i2;
-                    Class cls = Long.TYPE;
-                    C5877 c5877 = this.f16053;
-                    switch (i3) {
-                        case 0:
-                            Object result = methodHookParam.getResult();
-                            Integer num = (Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540628137809563315L), result);
-                            if (num != null && num.intValue() == 8194) {
-                                AbstractC6313.m11832(result, AbstractC3056.m6668(-3540628137809563315L), 2);
-                                c5877.f16047.add((Long) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540511538037411507L), result));
-                            }
-                            break;
-                        default:
-                            Object result2 = methodHookParam.getResult();
-                            AbstractC3056.m6668(-3540621987416395443L);
-                            result2.getClass();
-                            if (((Integer) result2).intValue() == 8194) {
-                                methodHookParam.setResult(2);
-                                c5877.f16047.add((Long) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540511538037411507L), methodHookParam.thisObject));
-                            }
-                            break;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static boolean m11223(String str, String str2) {
+        if (!new Regex(AbstractC3056.m6668(-3937748088618485159L)).matches(str)) {
+            int iM10166 = AbstractC5143.m10166(0, 6, str, AbstractC3056.m6668(-3937562159484241319L));
+            if (iM10166 != -1) {
+                String strSubstring = str.substring(iM10166);
+                AbstractC3056.m6668(-3937748054258746791L);
+                if (strSubstring.equalsIgnoreCase(AbstractC3056.m6668(-3937747981244302759L))) {
+                    String strSubstring2 = str.substring(0, iM10166);
+                    AbstractC3056.m6668(-3937748054258746791L);
+                    AbstractC3056.m6668(-3937618775743137191L);
+                    ApplicationInfo applicationInfo = null;
+                    try {
+                        PackageInfo packageArchiveInfo = AbstractC6340.f17460.getPackageManager().getPackageArchiveInfo(str2, 1);
+                        if (packageArchiveInfo != null) {
+                            applicationInfo = packageArchiveInfo.applicationInfo;
+                        }
+                    } catch (Exception unused) {
+                    }
+                    if (applicationInfo != null && (strSubstring2.equals(applicationInfo.packageName) || strSubstring2.equals(applicationInfo.name) || strSubstring2.equals(applicationInfo.loadLabel(AbstractC6340.f17460.getPackageManager()).toString()))) {
                     }
                 }
-            });
-        } else {
-            m11797(clsLoadClass.getDeclaredMethod(AbstractC3056.m6668(-3540627815687016115L), null), new InterfaceC6290(this) { // from class: top.suzhelan.qstory.hook.item.飘花落叶言子世哲苏兰楪
-
-                /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ C5877 f16053;
-
-                {
-                    this.f16053 = this;
-                }
-
-                @Override // p026.InterfaceC6290
-                /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-                public final void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
-                    int i3 = i;
-                    Class cls = Long.TYPE;
-                    C5877 c5877 = this.f16053;
-                    switch (i3) {
-                        case 0:
-                            Object result = methodHookParam.getResult();
-                            Integer num = (Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540628137809563315L), result);
-                            if (num != null && num.intValue() == 8194) {
-                                AbstractC6313.m11832(result, AbstractC3056.m6668(-3540628137809563315L), 2);
-                                c5877.f16047.add((Long) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540511538037411507L), result));
-                            }
-                            break;
-                        default:
-                            Object result2 = methodHookParam.getResult();
-                            AbstractC3056.m6668(-3540621987416395443L);
-                            result2.getClass();
-                            if (((Integer) result2).intValue() == 8194) {
-                                methodHookParam.setResult(2);
-                                c5877.f16047.add((Long) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540511538037411507L), methodHookParam.thisObject));
-                            }
-                            break;
-                    }
-                }
-            });
+            }
+            return false;
         }
-        HashMap map = C5817.f15949;
-        C8672.m14349(this, new C6408(this, i));
+        return true;
     }
 
-    @Override // p026.AbstractC6289
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public static String m11224(String str) {
+        try {
+            PackageManager packageManager = AbstractC6340.f17460.getPackageManager();
+            PackageInfo packageArchiveInfo = packageManager.getPackageArchiveInfo(str, 1);
+            packageArchiveInfo.getClass();
+            ApplicationInfo applicationInfo = packageArchiveInfo.applicationInfo;
+            applicationInfo.getClass();
+            applicationInfo.sourceDir = str;
+            applicationInfo.publicSourceDir = str;
+            String strM10128 = AbstractC5138.m10128(AbstractC3056.m6668(-3937747968359400871L), AbstractC3056.m6668(-3937747908229858727L), applicationInfo.loadLabel(packageManager).toString());
+            String strM6668 = AbstractC3056.m6668(-3937747921114760615L);
+            String str2 = applicationInfo.packageName;
+            AbstractC3056.m6668(-3937747899639924135L);
+            str2.getClass();
+            String strM101282 = AbstractC5138.m10128(strM10128, strM6668, str2);
+            String strM66682 = AbstractC3056.m6668(-3937747848100316583L);
+            String strM66683 = packageArchiveInfo.versionName;
+            if (strM66683 == null) {
+                strM66683 = AbstractC3056.m6668(-3937561979095614887L);
+            }
+            return AbstractC5138.m10128(AbstractC5138.m10128(strM101282, strM66682, strM66683), AbstractC3056.m6668(-3937747826625480103L), String.valueOf(packageArchiveInfo.versionCode));
+        } catch (Exception unused) {
+            return AbstractC3056.m6668(-3937747736431166887L);
+        }
+    }
+
+    @Override // p026.AbstractC6296
+    public final boolean isLoadedByDefault() {
+        return true;
+    }
+
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC3056.m6668(-3937693744397288871L);
+        classLoader.getClass();
+        Method method = this.f16050;
+        if (method == null) {
+            C2632.m5294(AbstractC3056.m6668(-3937749033511290279L));
+            return;
+        }
+        XposedBridge.hookMethod(method, new C6295(this, 25, new C5919(this, 2)));
+        Class clsM11838 = AbstractC6318.m11838(AbstractC6340.f17461 >= 13350 ? AbstractC3056.m6668(-3937748913252205991L) : AbstractC3056.m6668(-3937748801583056295L));
+        C6316 c6316M11825 = C6316.m11825(AbstractC3056.m6668(-3937748488050443687L));
+        C1245 c1245 = c6316M11825.f17409;
+        c1245.f3616 = Void.TYPE;
+        c1245.f3618 = new Class[]{Long.TYPE, clsM11838};
+        Method methodM11827 = c6316M11825.m11827();
+        XposedBridge.hookMethod(methodM11827, new C6295(this, 25, new C5919(this, 3)));
+        XposedBridge.hookMethod(this.f16050, new C6295(this, 20, new C5919(4)));
+        XposedBridge.hookMethod(methodM11827, new C6295(this, 20, new C5919(5)));
+    }
+
+    @Override // p026.AbstractC6293
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540629576623607475L);
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937749364223772071L);
+    }
+
+    @Override // p009.InterfaceC6152
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final void mo11179(C3069 c3069) {
+        AbstractC3056.m6668(-3937729770582967719L);
+        this.f16050 = c3069.m6902(this.f16049);
+    }
+
+    @Override // p009.InterfaceC6152
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo11180(C3069 c3069) {
+        AbstractC3056.m6668(-3937729770582967719L);
+        c3069.m6900(C3069.m6899(AbstractC3056.m6668(-3937748230352405927L))[0], this.f16049);
     }
 }

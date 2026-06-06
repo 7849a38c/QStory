@@ -7,11 +7,11 @@ import androidx.compose.ui.layout.InterfaceC1655;
 import androidx.compose.ui.layout.InterfaceC1657;
 import androidx.compose.ui.node.InterfaceC1773;
 import kotlin.collections.AbstractC4338;
-import p205.AbstractC7892;
-import p205.C7893;
+import p205.AbstractC7896;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0606 extends AbstractC2128 implements InterfaceC1773 {
 
@@ -24,43 +24,43 @@ public final class C0606 extends AbstractC2128 implements InterfaceC1773 {
     @Override // androidx.compose.ui.node.InterfaceC1773
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
-        int iM13300;
-        int iM13296;
-        int iM13297;
+        int iM13313;
+        int iM13309;
+        int iM13310;
         int i;
-        if (!C7893.m13292(j) || this.f1697 == Direction.Vertical) {
-            iM13300 = C7893.m13300(j);
-            iM13296 = C7893.m13296(j);
+        if (!C7897.m13305(j) || this.f1697 == Direction.Vertical) {
+            iM13313 = C7897.m13313(j);
+            iM13309 = C7897.m13309(j);
         } else {
-            int iRound = Math.round(C7893.m13296(j) * this.f1698);
-            int iM133002 = C7893.m13300(j);
-            iM13300 = C7893.m13296(j);
-            if (iRound < iM133002) {
-                iRound = iM133002;
+            int iRound = Math.round(C7897.m13309(j) * this.f1698);
+            int iM133132 = C7897.m13313(j);
+            iM13313 = C7897.m13309(j);
+            if (iRound < iM133132) {
+                iRound = iM133132;
             }
-            if (iRound <= iM13300) {
-                iM13300 = iRound;
+            if (iRound <= iM13313) {
+                iM13313 = iRound;
             }
-            iM13296 = iM13300;
+            iM13309 = iM13313;
         }
-        if (!C7893.m13293(j) || this.f1697 == Direction.Horizontal) {
-            int iM13299 = C7893.m13299(j);
-            int iM132972 = C7893.m13297(j);
-            iM13297 = iM13299;
-            i = iM132972;
+        if (!C7897.m13306(j) || this.f1697 == Direction.Horizontal) {
+            int iM13312 = C7897.m13312(j);
+            int iM133102 = C7897.m13310(j);
+            iM13310 = iM13312;
+            i = iM133102;
         } else {
-            int iRound2 = Math.round(C7893.m13297(j) * this.f1698);
-            int iM132992 = C7893.m13299(j);
-            iM13297 = C7893.m13297(j);
-            if (iRound2 < iM132992) {
-                iRound2 = iM132992;
+            int iRound2 = Math.round(C7897.m13310(j) * this.f1698);
+            int iM133122 = C7897.m13312(j);
+            iM13310 = C7897.m13310(j);
+            if (iRound2 < iM133122) {
+                iRound2 = iM133122;
             }
-            if (iRound2 <= iM13297) {
-                iM13297 = iRound2;
+            if (iRound2 <= iM13310) {
+                iM13310 = iRound2;
             }
-            i = iM13297;
+            i = iM13310;
         }
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7892.m13284(iM13300, iM13296, iM13297, i));
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7896.m13297(iM13313, iM13309, iM13310, i));
         return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C0595(abstractC1724Mo3045, 0));
     }
 }

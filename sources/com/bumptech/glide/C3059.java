@@ -1,16 +1,16 @@
 package com.bumptech.glide;
 
-import p222.AbstractC7984;
-import p224.C7992;
-import top.suzhelan.qstory.hook.item.C5880;
+import p222.AbstractC7988;
+import p224.C7996;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3059 implements Cloneable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public C7992 f9766;
+    public C7996 f9766;
 
     public final boolean equals(Object obj) {
         return (obj instanceof C3059) && m6725(obj);
@@ -22,9 +22,9 @@ public final class C3059 implements Cloneable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final int m6724() {
-        C7992 c7992 = this.f9766;
-        if (c7992 != null) {
-            return c7992.hashCode();
+        C7996 c7996 = this.f9766;
+        if (c7996 != null) {
+            return c7996.hashCode();
         }
         return 0;
     }
@@ -32,7 +32,7 @@ public final class C3059 implements Cloneable {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean m6725(Object obj) {
         if (obj instanceof C3059) {
-            return AbstractC7984.m13432(this.f9766, ((C3059) obj).f9766);
+            return AbstractC7988.m13444(this.f9766, ((C3059) obj).f9766);
         }
         return false;
     }
@@ -42,7 +42,7 @@ public final class C3059 implements Cloneable {
         try {
             return (C3059) super.clone();
         } catch (CloneNotSupportedException e) {
-            C5880.m11235(e);
+            C5919.m11252(e);
             return null;
         }
     }

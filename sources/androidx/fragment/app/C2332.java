@@ -4,11 +4,11 @@ import android.util.Log;
 import java.io.PrintWriter;
 import java.lang.reflect.Modifier;
 import java.util.ArrayList;
-import p156.AbstractC7617;
-import top.suzhelan.qstory.hook.item.C5880;
+import p156.AbstractC7621;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2332 implements InterfaceC2311 {
 
@@ -220,7 +220,7 @@ public final class C2332 implements InterfaceC2311 {
     public final void m4417(int i, AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338, String str, int i2) {
         String str2 = abstractComponentCallbacksC2338.f6920;
         if (str2 != null) {
-            AbstractC7617.m12812(abstractComponentCallbacksC2338, str2);
+            AbstractC7621.m12825(abstractComponentCallbacksC2338, str2);
         }
         Class<?> cls = abstractComponentCallbacksC2338.getClass();
         int modifiers = cls.getModifiers();
@@ -267,7 +267,7 @@ public final class C2332 implements InterfaceC2311 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final int m4418(boolean z) {
         if (this.f6851) {
-            C5880.m11233("commit already called");
+            C5919.m11250("commit already called");
             return 0;
         }
         if (AbstractC2313.m4352(2)) {
@@ -342,7 +342,7 @@ public final class C2332 implements InterfaceC2311 {
         if (i != 0) {
             m4417(i, abstractComponentCallbacksC2338, str, 2);
         } else {
-            C5880.m11230("Must use non-zero containerViewId");
+            C5919.m11249("Must use non-zero containerViewId");
         }
     }
 

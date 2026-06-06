@@ -6,11 +6,11 @@ import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptor
 import kotlin.reflect.jvm.internal.impl.storage.C4842;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4826 implements InterfaceC6539 {
+public final class C4826 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final C4792 f14073;
@@ -31,7 +31,7 @@ public final class C4826 implements InterfaceC6539 {
         this.f14073 = c4792;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14076;
         C4792 c4792 = this.f14073;

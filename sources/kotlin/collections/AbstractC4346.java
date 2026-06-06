@@ -11,15 +11,15 @@ import java.util.List;
 import java.util.Set;
 import kotlin.sequences.C5116;
 import kotlin.sequences.InterfaceC5126;
-import p052.InterfaceC6554;
-import p251.AbstractC8170;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p251.AbstractC8174;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC4346 extends AbstractC8170 {
+public abstract class AbstractC4346 extends AbstractC8174 {
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public static /* synthetic */ void m8833(byte[] bArr, int i, byte[] bArr2, int i2, int i3) {
         if ((i3 & 4) != 0) {
@@ -34,7 +34,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
     public static byte[] m8834(int i, byte[] bArr, int i2) {
         bArr.getClass();
-        AbstractC8170.m13592(i2, bArr.length);
+        AbstractC8174.m13604(i2, bArr.length);
         byte[] bArrCopyOfRange = Arrays.copyOfRange(bArr, i, i2);
         bArrCopyOfRange.getClass();
         return bArrCopyOfRange;
@@ -182,7 +182,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
             return EmptyList.INSTANCE;
         }
         if (length == 1) {
-            return AbstractC8186.m13659(objArr[0]);
+            return AbstractC8189.m13660(objArr[0]);
         }
         List listAsList = Arrays.asList(Arrays.copyOf(objArr, objArr.length));
         listAsList.getClass();
@@ -197,7 +197,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
             return EmptyList.INSTANCE;
         }
         if (length == 1) {
-            return AbstractC8186.m13659(Integer.valueOf(iArr[0]));
+            return AbstractC8189.m13660(Integer.valueOf(iArr[0]));
         }
         ArrayList arrayList = new ArrayList(iArr.length);
         for (int i : iArr) {
@@ -231,7 +231,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
         if (length == 1) {
             return objArr[0];
         }
-        C5880.m11230("Array has more than one element.");
+        C5919.m11249("Array has more than one element.");
         return null;
     }
 
@@ -254,15 +254,15 @@ public abstract class AbstractC4346 extends AbstractC8170 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-    public static String m8856(Object[] objArr, String str, String str2, InterfaceC6554 interfaceC6554, int i) {
+    public static String m8856(Object[] objArr, String str, String str2, InterfaceC6557 interfaceC6557, int i) {
         String str3 = (i & 1) != 0 ? ", " : "";
         String str4 = (i & 2) != 0 ? "" : str;
         String str5 = (i & 4) != 0 ? "" : str2;
         if ((i & 32) != 0) {
-            interfaceC6554 = null;
+            interfaceC6557 = null;
         }
         StringBuilder sb = new StringBuilder();
-        m8859(objArr, sb, str3, str4, str5, "...", interfaceC6554);
+        m8859(objArr, sb, str3, str4, str5, "...", interfaceC6557);
         return sb.toString();
     }
 
@@ -276,7 +276,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
         if (length == 1) {
             return cArr[0];
         }
-        C5880.m11230("Array has more than one element.");
+        C5919.m11249("Array has more than one element.");
         return (char) 0;
     }
 
@@ -292,7 +292,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-    public static final void m8859(Object[] objArr, StringBuilder sb, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, CharSequence charSequence4, InterfaceC6554 interfaceC6554) {
+    public static final void m8859(Object[] objArr, StringBuilder sb, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, CharSequence charSequence4, InterfaceC6557 interfaceC6557) {
         objArr.getClass();
         sb.append(charSequence2);
         int i = 0;
@@ -301,19 +301,19 @@ public abstract class AbstractC4346 extends AbstractC8170 {
             if (i > 1) {
                 sb.append(charSequence);
             }
-            AbstractC3055.m6631(sb, obj, interfaceC6554);
+            AbstractC3055.m6631(sb, obj, interfaceC6557);
         }
         sb.append(charSequence3);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-    public static String m8860(byte[] bArr, InterfaceC6554 interfaceC6554, int i) {
+    public static String m8860(byte[] bArr, InterfaceC6557 interfaceC6557, int i) {
         String str = (i & 1) != 0 ? ", " : "";
         String str2 = (i & 2) != 0 ? "" : "[";
         String str3 = (i & 4) == 0 ? "]" : "";
         int i2 = (i & 8) != 0 ? -1 : 32;
         if ((i & 32) != 0) {
-            interfaceC6554 = null;
+            interfaceC6557 = null;
         }
         StringBuilder sb = new StringBuilder();
         sb.append((CharSequence) str2);
@@ -326,8 +326,8 @@ public abstract class AbstractC4346 extends AbstractC8170 {
             if (i2 >= 0 && i3 > i2) {
                 break;
             }
-            if (interfaceC6554 != null) {
-                sb.append((CharSequence) interfaceC6554.invoke(Byte.valueOf(b)));
+            if (interfaceC6557 != null) {
+                sb.append((CharSequence) interfaceC6557.invoke(Byte.valueOf(b)));
             } else {
                 sb.append((CharSequence) String.valueOf((int) b));
             }
@@ -348,7 +348,7 @@ public abstract class AbstractC4346 extends AbstractC8170 {
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
     public static Object[] m8862(Object[] objArr, int i, int i2) {
         objArr.getClass();
-        AbstractC8170.m13592(i2, objArr.length);
+        AbstractC8174.m13604(i2, objArr.length);
         Object[] objArrCopyOfRange = Arrays.copyOfRange(objArr, i, i2);
         objArrCopyOfRange.getClass();
         return objArrCopyOfRange;

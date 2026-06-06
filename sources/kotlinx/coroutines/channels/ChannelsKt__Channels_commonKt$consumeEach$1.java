@@ -6,13 +6,13 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "kotlinx.coroutines.channels.ChannelsKt__Channels_commonKt", f = "Channels.common.kt", l = {157}, m = "consumeEach", v = 1)
+@InterfaceC6861(c = "kotlinx.coroutines.channels.ChannelsKt__Channels_commonKt", f = "Channels.common.kt", l = {157}, m = "consumeEach", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 176)
 final class ChannelsKt__Channels_commonKt$consumeEach$1<E> extends ContinuationImpl {
     int I$0;
@@ -57,7 +57,7 @@ final class ChannelsKt__Channels_commonKt$consumeEach$1<E> extends ContinuationI
             }
         } else {
             if (i2 != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             int i3 = this.I$2;
@@ -65,14 +65,14 @@ final class ChannelsKt__Channels_commonKt$consumeEach$1<E> extends ContinuationI
             int i5 = this.I$0;
             ?? r6 = (InterfaceC5211) this.L$4;
             InterfaceC5198 interfaceC51982 = (InterfaceC5198) this.L$2;
-            InterfaceC6554 interfaceC6554 = (InterfaceC6554) this.L$1;
+            InterfaceC6557 interfaceC6557 = (InterfaceC6557) this.L$1;
             try {
                 AbstractC5184.m10206(objM10260);
                 while (((Boolean) objM10260).booleanValue()) {
                     r6 = (C5190) r6;
-                    interfaceC6554.invoke(r6.m10258());
+                    interfaceC6557.invoke(r6.m10258());
                     this.L$0 = null;
-                    this.L$1 = interfaceC6554;
+                    this.L$1 = interfaceC6557;
                     this.L$2 = interfaceC51982;
                     this.L$3 = null;
                     this.L$4 = r6;

@@ -2,11 +2,11 @@ package io.ktor.http.cio.internals;
 
 import androidx.activity.AbstractC0053;
 import io.ktor.util.C4210;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.internals.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3953 implements CharSequence {
 
@@ -32,7 +32,7 @@ public final class C3953 implements CharSequence {
     public final char charAt(int i) {
         int i2 = this.f12171 + i;
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "index is negative: "));
+            C5919.m11253(AbstractC6136.m11556(i, "index is negative: "));
             return (char) 0;
         }
         if (i2 < this.f12169) {
@@ -80,7 +80,7 @@ public final class C3953 implements CharSequence {
     @Override // java.lang.CharSequence
     public final CharSequence subSequence(int i, int i2) {
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "start is negative: "));
+            C5919.m11253(AbstractC6136.m11556(i, "start is negative: "));
             return null;
         }
         if (i > i2) {

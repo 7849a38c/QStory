@@ -36,29 +36,29 @@ import com.google.android.material.internal.InterfaceC3165;
 import java.lang.ref.WeakReference;
 import java.util.Locale;
 import lin.xposed.hook.javaplugin.view.C5537;
-import p053.AbstractC6557;
-import p124.C7409;
-import p152.AbstractC7585;
-import p152.C7589;
-import p162.AbstractC7648;
-import p251.AbstractC8170;
-import p253.AbstractC8186;
-import p257.C8216;
-import p268.AbstractC8263;
-import p301.AbstractC8612;
-import p301.C8610;
-import p301.C8611;
-import p305.C8645;
-import p305.InterfaceC8624;
-import p307.AbstractC8655;
-import p310.C8659;
-import p314.AbstractC8666;
-import p317.C8676;
-import top.suzhelan.qstory.hook.item.C5880;
+import p053.AbstractC6560;
+import p124.C7412;
+import p152.AbstractC7589;
+import p152.C7593;
+import p162.AbstractC7652;
+import p251.AbstractC8174;
+import p253.AbstractC8189;
+import p257.C8219;
+import p268.AbstractC8266;
+import p301.AbstractC8615;
+import p301.C8613;
+import p301.C8614;
+import p305.C8648;
+import p305.InterfaceC8627;
+import p307.AbstractC8658;
+import p310.C8662;
+import p314.AbstractC8669;
+import p317.C8679;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
+public class Chip extends C0196 implements InterfaceC8627, InterfaceC3165 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public final C3155 f10210;
@@ -91,7 +91,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     public boolean f10219;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final C8611 f10220;
+    public final C8614 f10220;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
     public CharSequence f10221;
@@ -103,7 +103,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     public int f10223;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public C8610 f10224;
+    public C8613 f10224;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public View.OnClickListener f10225;
@@ -130,7 +130,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         int resourceId;
         int resourceId2;
         int resourceId3;
-        super(AbstractC8263.m13810(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle);
+        super(AbstractC8266.m13812(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle);
         this.f10218 = new Rect();
         this.f10211 = new RectF();
         this.f10210 = new C3155(this, 1);
@@ -140,163 +140,163 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
                 Log.w("Chip", "Do not set the background; Chip manages its own background drawable.");
             }
             if (attributeSet.getAttributeValue("http://schemas.android.com/apk/res/android", "drawableLeft") != null) {
-                C5880.m11227("Please set left drawable using R.attr#chipIcon.");
+                C5919.m11247("Please set left drawable using R.attr#chipIcon.");
                 throw null;
             }
             if (attributeSet.getAttributeValue("http://schemas.android.com/apk/res/android", "drawableStart") != null) {
-                C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+                C5919.m11247("Please set start drawable using R.attr#chipIcon.");
                 throw null;
             }
             if (attributeSet.getAttributeValue("http://schemas.android.com/apk/res/android", "drawableEnd") != null) {
-                C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+                C5919.m11247("Please set end drawable using R.attr#closeIcon.");
                 throw null;
             }
             if (attributeSet.getAttributeValue("http://schemas.android.com/apk/res/android", "drawableRight") != null) {
-                C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+                C5919.m11247("Please set end drawable using R.attr#closeIcon.");
                 throw null;
             }
             if (!attributeSet.getAttributeBooleanValue("http://schemas.android.com/apk/res/android", "singleLine", true) || attributeSet.getAttributeIntValue("http://schemas.android.com/apk/res/android", "lines", 1) != 1 || attributeSet.getAttributeIntValue("http://schemas.android.com/apk/res/android", "minLines", 1) != 1 || attributeSet.getAttributeIntValue("http://schemas.android.com/apk/res/android", "maxLines", 1) != 1) {
-                C5880.m11227("Chip does not support multi-line text");
+                C5919.m11247("Chip does not support multi-line text");
                 throw null;
             }
             if (attributeSet.getAttributeIntValue("http://schemas.android.com/apk/res/android", "gravity", 8388627) != 8388627) {
                 Log.w("Chip", "Chip text must be vertically center and start aligned");
             }
         }
-        C8610 c8610 = new C8610(context2, attributeSet);
-        Context context3 = c8610.f24104;
-        int[] iArr = AbstractC8666.f24433;
+        C8613 c8613 = new C8613(context2, attributeSet);
+        Context context3 = c8613.f24106;
+        int[] iArr = AbstractC8669.f24435;
         TypedArray typedArrayM7195 = AbstractC3159.m7195(context3, attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
-        c8610.f24088 = typedArrayM7195.hasValue(39);
-        Context context4 = c8610.f24104;
-        ColorStateList colorStateListM13677 = AbstractC8186.m13677(context4, typedArrayM7195, 25);
-        if (c8610.f24087 != colorStateListM13677) {
-            c8610.f24087 = colorStateListM13677;
-            c8610.onStateChange(c8610.getState());
+        c8613.f24090 = typedArrayM7195.hasValue(39);
+        Context context4 = c8613.f24106;
+        ColorStateList colorStateListM13678 = AbstractC8189.m13678(context4, typedArrayM7195, 25);
+        if (c8613.f24089 != colorStateListM13678) {
+            c8613.f24089 = colorStateListM13678;
+            c8613.onStateChange(c8613.getState());
         }
-        ColorStateList colorStateListM136772 = AbstractC8186.m13677(context4, typedArrayM7195, 12);
-        if (c8610.f24142 != colorStateListM136772) {
-            c8610.f24142 = colorStateListM136772;
-            c8610.onStateChange(c8610.getState());
+        ColorStateList colorStateListM136782 = AbstractC8189.m13678(context4, typedArrayM7195, 12);
+        if (c8613.f24144 != colorStateListM136782) {
+            c8613.f24144 = colorStateListM136782;
+            c8613.onStateChange(c8613.getState());
         }
         float dimension = typedArrayM7195.getDimension(20, 0.0f);
-        if (c8610.f24141 != dimension) {
-            c8610.f24141 = dimension;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (c8613.f24143 != dimension) {
+            c8613.f24143 = dimension;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
         if (typedArrayM7195.hasValue(13)) {
-            c8610.m14232(typedArrayM7195.getDimension(13, 0.0f));
+            c8613.m14234(typedArrayM7195.getDimension(13, 0.0f));
         }
-        c8610.m14223(AbstractC8186.m13677(context4, typedArrayM7195, 23));
-        c8610.m14226(typedArrayM7195.getDimension(24, 0.0f));
-        c8610.m14246(AbstractC8186.m13677(context4, typedArrayM7195, 38));
+        c8613.m14225(AbstractC8189.m13678(context4, typedArrayM7195, 23));
+        c8613.m14228(typedArrayM7195.getDimension(24, 0.0f));
+        c8613.m14248(AbstractC8189.m13678(context4, typedArrayM7195, 38));
         int i = 5;
         String text = typedArrayM7195.getText(5);
         text = text == null ? "" : text;
-        if (!TextUtils.equals(c8610.f24128, text)) {
-            c8610.f24128 = text;
-            c8610.f24118.f10499 = true;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (!TextUtils.equals(c8613.f24130, text)) {
+            c8613.f24130 = text;
+            c8613.f24120.f10499 = true;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
-        C8659 c8659 = (!typedArrayM7195.hasValue(0) || (resourceId3 = typedArrayM7195.getResourceId(0, 0)) == 0) ? null : new C8659(context4, resourceId3);
-        c8659.f24397 = typedArrayM7195.getDimension(1, c8659.f24397);
+        C8662 c8662 = (!typedArrayM7195.hasValue(0) || (resourceId3 = typedArrayM7195.getResourceId(0, 0)) == 0) ? null : new C8662(context4, resourceId3);
+        c8662.f24399 = typedArrayM7195.getDimension(1, c8662.f24399);
         int i2 = typedArrayM7195.hasValue(34) ? 34 : 7;
         if (typedArrayM7195.hasValue(i2)) {
-            c8659.f24387 = typedArrayM7195.getString(i2);
+            c8662.f24389 = typedArrayM7195.getString(i2);
         }
-        c8610.m14245(c8659);
+        c8613.m14247(c8662);
         int i3 = typedArrayM7195.getInt(3, 0);
         if (i3 == 1) {
-            c8610.f24089 = TextUtils.TruncateAt.START;
+            c8613.f24091 = TextUtils.TruncateAt.START;
         } else if (i3 == 2) {
-            c8610.f24089 = TextUtils.TruncateAt.MIDDLE;
+            c8613.f24091 = TextUtils.TruncateAt.MIDDLE;
         } else if (i3 == 3) {
-            c8610.f24089 = TextUtils.TruncateAt.END;
+            c8613.f24091 = TextUtils.TruncateAt.END;
         }
-        c8610.m14224(typedArrayM7195.getBoolean(19, false));
+        c8613.m14226(typedArrayM7195.getBoolean(19, false));
         if (attributeSet != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "chipIconEnabled") != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "chipIconVisible") == null) {
-            c8610.m14224(typedArrayM7195.getBoolean(16, false));
+            c8613.m14226(typedArrayM7195.getBoolean(16, false));
         }
-        c8610.m14231(AbstractC8186.m13682(context4, typedArrayM7195, 15));
+        c8613.m14233(AbstractC8189.m13683(context4, typedArrayM7195, 15));
         if (typedArrayM7195.hasValue(18)) {
-            c8610.m14228(AbstractC8186.m13677(context4, typedArrayM7195, 18));
+            c8613.m14230(AbstractC8189.m13678(context4, typedArrayM7195, 18));
         }
-        c8610.m14227(typedArrayM7195.getDimension(17, -1.0f));
-        c8610.m14252(typedArrayM7195.getBoolean(32, false));
+        c8613.m14229(typedArrayM7195.getDimension(17, -1.0f));
+        c8613.m14254(typedArrayM7195.getBoolean(32, false));
         if (attributeSet != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "closeIconEnabled") != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "closeIconVisible") == null) {
-            c8610.m14252(typedArrayM7195.getBoolean(27, false));
+            c8613.m14254(typedArrayM7195.getBoolean(27, false));
         }
-        c8610.m14225(AbstractC8186.m13682(context4, typedArrayM7195, 26));
-        c8610.m14251(AbstractC8186.m13677(context4, typedArrayM7195, 31));
-        c8610.m14222(typedArrayM7195.getDimension(29, 0.0f));
-        c8610.m14239(typedArrayM7195.getBoolean(6, false));
-        c8610.m14229(typedArrayM7195.getBoolean(11, false));
+        c8613.m14227(AbstractC8189.m13683(context4, typedArrayM7195, 26));
+        c8613.m14253(AbstractC8189.m13678(context4, typedArrayM7195, 31));
+        c8613.m14224(typedArrayM7195.getDimension(29, 0.0f));
+        c8613.m14241(typedArrayM7195.getBoolean(6, false));
+        c8613.m14231(typedArrayM7195.getBoolean(11, false));
         if (attributeSet != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "checkedIconEnabled") != null && attributeSet.getAttributeValue("http://schemas.android.com/apk/res-auto", "checkedIconVisible") == null) {
-            c8610.m14229(typedArrayM7195.getBoolean(9, false));
+            c8613.m14231(typedArrayM7195.getBoolean(9, false));
         }
-        c8610.m14238(AbstractC8186.m13682(context4, typedArrayM7195, 8));
+        c8613.m14240(AbstractC8189.m13683(context4, typedArrayM7195, 8));
         if (typedArrayM7195.hasValue(10)) {
-            c8610.m14230(AbstractC8186.m13677(context4, typedArrayM7195, 10));
+            c8613.m14232(AbstractC8189.m13678(context4, typedArrayM7195, 10));
         }
-        c8610.f24132 = (!typedArrayM7195.hasValue(41) || (resourceId2 = typedArrayM7195.getResourceId(41, 0)) == 0) ? null : C8676.m14373(context4, resourceId2);
-        c8610.f24131 = (!typedArrayM7195.hasValue(35) || (resourceId = typedArrayM7195.getResourceId(35, 0)) == 0) ? null : C8676.m14373(context4, resourceId);
+        c8613.f24134 = (!typedArrayM7195.hasValue(41) || (resourceId2 = typedArrayM7195.getResourceId(41, 0)) == 0) ? null : C8679.m14375(context4, resourceId2);
+        c8613.f24133 = (!typedArrayM7195.hasValue(35) || (resourceId = typedArrayM7195.getResourceId(35, 0)) == 0) ? null : C8679.m14375(context4, resourceId);
         float dimension2 = typedArrayM7195.getDimension(22, 0.0f);
-        if (c8610.f24112 != dimension2) {
-            c8610.f24112 = dimension2;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (c8613.f24114 != dimension2) {
+            c8613.f24114 = dimension2;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
-        c8610.m14250(typedArrayM7195.getDimension(37, 0.0f));
-        c8610.m14249(typedArrayM7195.getDimension(36, 0.0f));
+        c8613.m14252(typedArrayM7195.getDimension(37, 0.0f));
+        c8613.m14251(typedArrayM7195.getDimension(36, 0.0f));
         float dimension3 = typedArrayM7195.getDimension(43, 0.0f);
-        if (c8610.f24116 != dimension3) {
-            c8610.f24116 = dimension3;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (c8613.f24118 != dimension3) {
+            c8613.f24118 = dimension3;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
         float dimension4 = typedArrayM7195.getDimension(42, 0.0f);
-        if (c8610.f24113 != dimension4) {
-            c8610.f24113 = dimension4;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (c8613.f24115 != dimension4) {
+            c8613.f24115 = dimension4;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
-        c8610.m14248(typedArrayM7195.getDimension(30, 0.0f));
-        c8610.m14221(typedArrayM7195.getDimension(28, 0.0f));
+        c8613.m14250(typedArrayM7195.getDimension(30, 0.0f));
+        c8613.m14223(typedArrayM7195.getDimension(28, 0.0f));
         float dimension5 = typedArrayM7195.getDimension(14, 0.0f);
-        if (c8610.f24101 != dimension5) {
-            c8610.f24101 = dimension5;
-            c8610.invalidateSelf();
-            c8610.m14241();
+        if (c8613.f24103 != dimension5) {
+            c8613.f24103 = dimension5;
+            c8613.invalidateSelf();
+            c8613.m14243();
         }
-        c8610.f24091 = typedArrayM7195.getDimensionPixelSize(4, Integer.MAX_VALUE);
+        c8613.f24093 = typedArrayM7195.getDimensionPixelSize(4, Integer.MAX_VALUE);
         typedArrayM7195.recycle();
         AbstractC3159.m7199(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action);
         AbstractC3159.m7198(context2, attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
         TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action);
         this.f10212 = typedArrayObtainStyledAttributes.getBoolean(33, false);
         Resources.Theme theme = context2.getTheme();
-        TypedValue typedValueM13585 = AbstractC8170.m13585(theme, com.davemorrissey.labs.subscaleview.R.attr.minTouchTargetSize);
-        this.f10222 = (int) Math.ceil(typedArrayObtainStyledAttributes.getDimension(21, (int) (Float.isNaN((typedValueM13585 == null || typedValueM13585.type != 5) ? Float.NaN : typedValueM13585.getDimension(theme.getResources().getDisplayMetrics())) ? context2.getResources().getDimension(com.davemorrissey.labs.subscaleview.R.dimen.mtrl_min_touch_target_size) : r6)));
+        TypedValue typedValueM13597 = AbstractC8174.m13597(theme, com.davemorrissey.labs.subscaleview.R.attr.minTouchTargetSize);
+        this.f10222 = (int) Math.ceil(typedArrayObtainStyledAttributes.getDimension(21, (int) (Float.isNaN((typedValueM13597 == null || typedValueM13597.type != 5) ? Float.NaN : typedValueM13597.getDimension(theme.getResources().getDisplayMetrics())) ? context2.getResources().getDimension(com.davemorrissey.labs.subscaleview.R.dimen.mtrl_min_touch_target_size) : r6)));
         typedArrayObtainStyledAttributes.recycle();
-        setChipDrawable(c8610);
-        c8610.m14320(getElevation());
+        setChipDrawable(c8613);
+        c8613.m14322(getElevation());
         AbstractC3159.m7199(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action);
         AbstractC3159.m7198(context2, attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action, new int[0]);
         TypedArray typedArrayObtainStyledAttributes2 = context2.obtainStyledAttributes(attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.chipStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Chip_Action);
         boolean zHasValue = typedArrayObtainStyledAttributes2.hasValue(39);
         typedArrayObtainStyledAttributes2.recycle();
-        this.f10220 = new C8611(this, this);
+        this.f10220 = new C8614(this, this);
         m7100();
         if (!zHasValue) {
-            setOutlineProvider(new C8216(this, i));
+            setOutlineProvider(new C8219(this, i));
         }
         setChecked(this.f10216);
-        setText(c8610.f24128);
-        setEllipsize(c8610.f24089);
+        setText(c8613.f24130);
+        setEllipsize(c8613.f24091);
         m7103();
-        if (!this.f10224.f24092) {
+        if (!this.f10224.f24094) {
             setLines(1);
             setHorizontallyScrolling(true);
         }
@@ -313,12 +313,12 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         RectF rectF = this.f10211;
         rectF.setEmpty();
         if (m7101() && this.f10225 != null) {
-            C8610 c8610 = this.f10224;
-            Rect bounds = c8610.getBounds();
+            C8613 c8613 = this.f10224;
+            Rect bounds = c8613.getBounds();
             rectF.setEmpty();
-            if (c8610.m14242()) {
-                float f = c8610.f24101 + c8610.f24102 + c8610.f24138 + c8610.f24114 + c8610.f24113;
-                if (c8610.getLayoutDirection() == 0) {
+            if (c8613.m14244()) {
+                float f = c8613.f24103 + c8613.f24104 + c8613.f24140 + c8613.f24116 + c8613.f24115;
+                if (c8613.getLayoutDirection() == 0) {
                     float f2 = bounds.right;
                     rectF.right = f2;
                     rectF.left = f2 - f;
@@ -346,10 +346,10 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         return rect;
     }
 
-    private C8659 getTextAppearance() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24118.f10497;
+    private C8662 getTextAppearance() {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24120.f10497;
         }
         return null;
     }
@@ -383,7 +383,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             return r7
         L9:
             飘花落叶言楪苏世哲子兰.飘花落叶言子楪世苏哲兰 r0 = r7.f10220
-            android.view.accessibility.AccessibilityManager r1 = r0.f20970
+            android.view.accessibility.AccessibilityManager r1 = r0.f20972
             boolean r2 = r1.isEnabled()
             r3 = 0
             r4 = 1
@@ -403,20 +403,20 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             if (r1 == r2) goto L30
             goto L6b
         L30:
-            int r1 = r0.f20964
+            int r1 = r0.f20966
             r2 = -2147483648(0xffffffff80000000, float:-0.0)
             if (r1 == r2) goto L6b
             if (r1 != r2) goto L39
             goto L71
         L39:
-            r0.f20964 = r2
-            r0.m12995(r2, r6)
-            r0.m12995(r1, r5)
+            r0.f20966 = r2
+            r0.m13008(r2, r6)
+            r0.m13008(r1, r5)
             return r4
         L42:
             float r7 = r8.getX()
             float r8 = r8.getY()
-            com.google.android.material.chip.Chip r1 = r0.f24147
+            com.google.android.material.chip.Chip r1 = r0.f24149
             boolean r2 = r1.m7101()
             if (r2 == 0) goto L5d
             android.graphics.RectF r1 = r1.getCloseIconTouchBounds()
@@ -424,13 +424,13 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             if (r7 == 0) goto L5d
             r3 = r4
         L5d:
-            int r7 = r0.f20964
+            int r7 = r0.f20966
             if (r7 != r3) goto L62
             goto L71
         L62:
-            r0.f20964 = r3
-            r0.m12995(r3, r6)
-            r0.m12995(r7, r5)
+            r0.f20966 = r3
+            r0.m13008(r3, r6)
+            r0.m13008(r7, r5)
             return r4
         L6b:
             boolean r7 = super.dispatchHoverEvent(r8)
@@ -502,7 +502,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             r7 = r2
         L4a:
             if (r2 >= r1) goto L56
-            boolean r8 = r0.m12993(r5, r6)
+            boolean r8 = r0.m13006(r5, r6)
             if (r8 == 0) goto L56
             int r2 = r2 + 1
             r7 = r4
@@ -515,9 +515,9 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             if (r1 == 0) goto L9d
             int r1 = r10.getRepeatCount()
             if (r1 != 0) goto L9d
-            int r1 = r0.f20965
+            int r1 = r0.f20967
             if (r1 == r3) goto L85
-            com.google.android.material.chip.Chip r5 = r0.f24147
+            com.google.android.material.chip.Chip r5 = r0.f24149
             if (r1 != 0) goto L70
             r5.performClick()
             goto L85
@@ -531,7 +531,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             boolean r1 = r5.f10219
             if (r1 == 0) goto L85
             飘花落叶言楪苏世哲子兰.飘花落叶言子楪世苏哲兰 r1 = r5.f10220
-            r1.m12995(r4, r4)
+            r1.m13008(r4, r4)
         L85:
             r2 = r4
             goto L9d
@@ -539,15 +539,15 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             boolean r1 = r10.hasNoModifiers()
             if (r1 == 0) goto L93
             r1 = 2
-            boolean r2 = r0.m12993(r1, r6)
+            boolean r2 = r0.m13006(r1, r6)
             goto L9d
         L93:
             boolean r1 = r10.hasModifiers(r4)
             if (r1 == 0) goto L9d
-            boolean r2 = r0.m12993(r4, r6)
+            boolean r2 = r0.m13006(r4, r6)
         L9d:
             if (r2 == 0) goto La4
-            int r0 = r0.f20965
+            int r0 = r0.f20967
             if (r0 == r3) goto La4
             return r4
         La4:
@@ -562,12 +562,12 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // androidx.appcompat.widget.C0196, android.widget.CompoundButton, android.widget.TextView, android.view.View
     public final void drawableStateChanged() {
         super.drawableStateChanged();
-        C8610 c8610 = this.f10224;
-        boolean zM14247 = false;
+        C8613 c8613 = this.f10224;
+        boolean zM14249 = false;
         int i = 0;
-        zM14247 = false;
-        if (c8610 != null && C8610.m14218(c8610.f24140)) {
-            C8610 c86102 = this.f10224;
+        zM14249 = false;
+        if (c8613 != null && C8613.m14220(c8613.f24142)) {
+            C8613 c86132 = this.f10224;
             ?? IsEnabled = isEnabled();
             int i2 = IsEnabled;
             if (this.f10213) {
@@ -605,9 +605,9 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             if (isChecked()) {
                 iArr[i] = 16842913;
             }
-            zM14247 = c86102.m14247(iArr);
+            zM14249 = c86132.m14249(iArr);
         }
-        if (zM14247) {
+        if (zM14249) {
             invalidate();
         }
     }
@@ -617,12 +617,12 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (!TextUtils.isEmpty(this.f10221)) {
             return this.f10221;
         }
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || !c8610.f24133) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || !c8613.f24135) {
             return isClickable() ? "android.widget.Button" : "android.view.View";
         }
         ViewParent parent = getParent();
-        return ((parent instanceof AbstractC8612) && ((AbstractC8612) parent).f24150.f10493) ? "android.widget.RadioButton" : "android.widget.Button";
+        return ((parent instanceof AbstractC8615) && ((AbstractC8615) parent).f24152.f10493) ? "android.widget.RadioButton" : "android.widget.Button";
     }
 
     public Drawable getBackgroundDrawable() {
@@ -631,33 +631,33 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public Drawable getCheckedIcon() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24130;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24132;
         }
         return null;
     }
 
     public ColorStateList getCheckedIconTint() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24129;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24131;
         }
         return null;
     }
 
     public ColorStateList getChipBackgroundColor() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24142;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24144;
         }
         return null;
     }
 
     public float getChipCornerRadius() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return Math.max(0.0f, c8610.m14233());
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return Math.max(0.0f, c8613.m14235());
         }
         return 0.0f;
     }
@@ -667,66 +667,66 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public float getChipEndPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24101;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24103;
         }
         return 0.0f;
     }
 
     public Drawable getChipIcon() {
         Drawable drawable;
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || (drawable = c8610.f24126) == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || (drawable = c8613.f24128) == null) {
             return null;
         }
         return drawable;
     }
 
     public float getChipIconSize() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24124;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24126;
         }
         return 0.0f;
     }
 
     public ColorStateList getChipIconTint() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24125;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24127;
         }
         return null;
     }
 
     public float getChipMinHeight() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24141;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24143;
         }
         return 0.0f;
     }
 
     public float getChipStartPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24112;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24114;
         }
         return 0.0f;
     }
 
     public ColorStateList getChipStrokeColor() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24146;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24148;
         }
         return null;
     }
 
     public float getChipStrokeWidth() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24143;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24145;
         }
         return 0.0f;
     }
@@ -738,58 +738,58 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
 
     public Drawable getCloseIcon() {
         Drawable drawable;
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || (drawable = c8610.f24140) == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || (drawable = c8613.f24142) == null) {
             return null;
         }
         return drawable;
     }
 
     public CharSequence getCloseIconContentDescription() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24137;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24139;
         }
         return null;
     }
 
     public float getCloseIconEndPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24102;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24104;
         }
         return 0.0f;
     }
 
     public float getCloseIconSize() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24138;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24140;
         }
         return 0.0f;
     }
 
     public float getCloseIconStartPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24114;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24116;
         }
         return 0.0f;
     }
 
     public ColorStateList getCloseIconTint() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24135;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24137;
         }
         return null;
     }
 
     @Override // android.widget.TextView
     public TextUtils.TruncateAt getEllipsize() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24089;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24091;
         }
         return null;
     }
@@ -797,8 +797,8 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // android.widget.TextView, android.view.View
     public final void getFocusedRect(Rect rect) {
         if (this.f10219) {
-            C8611 c8611 = this.f10220;
-            if (c8611.f20965 == 1 || c8611.f20966 == 1) {
+            C8614 c8614 = this.f10220;
+            if (c8614.f20967 == 1 || c8614.f20968 == 1) {
                 rect.set(getCloseIconTouchBoundsInt());
                 return;
             }
@@ -808,73 +808,73 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
 
     @Override // android.widget.TextView
     public String getFontVariationSettings() {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null) {
             return super.getFontVariationSettings();
         }
-        C8659 c8659 = c8610.f24118.f10497;
-        if (c8659 != null) {
-            return c8659.f24387;
+        C8662 c8662 = c8613.f24120.f10497;
+        if (c8662 != null) {
+            return c8662.f24389;
         }
         return null;
     }
 
-    public C8676 getHideMotionSpec() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24131;
+    public C8679 getHideMotionSpec() {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24133;
         }
         return null;
     }
 
     public float getIconEndPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24115;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24117;
         }
         return 0.0f;
     }
 
     public float getIconStartPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24111;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24113;
         }
         return 0.0f;
     }
 
     public ColorStateList getRippleColor() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24144;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24146;
         }
         return null;
     }
 
-    public C8645 getShapeAppearanceModel() {
-        return this.f10224.m14328();
+    public C8648 getShapeAppearanceModel() {
+        return this.f10224.m14330();
     }
 
-    public C8676 getShowMotionSpec() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24132;
+    public C8679 getShowMotionSpec() {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24134;
         }
         return null;
     }
 
     public float getTextEndPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24113;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24115;
         }
         return 0.0f;
     }
 
     public float getTextStartPadding() {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            return c8610.f24116;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            return c8613.f24118;
         }
         return 0.0f;
     }
@@ -882,7 +882,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // android.widget.TextView, android.view.View
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
-        AbstractC6557.m12001(this, this.f10224);
+        AbstractC6560.m12000(this, this.f10224);
     }
 
     @Override // android.widget.CompoundButton, android.widget.TextView, android.view.View
@@ -891,8 +891,8 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (isChecked()) {
             View.mergeDrawableStates(iArrOnCreateDrawableState, f10208);
         }
-        C8610 c8610 = this.f10224;
-        if (c8610 != null && c8610.f24133) {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null && c8613.f24135) {
             View.mergeDrawableStates(iArrOnCreateDrawableState, f10207);
         }
         return iArrOnCreateDrawableState;
@@ -902,13 +902,13 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     public final void onFocusChanged(boolean z, int i, Rect rect) {
         super.onFocusChanged(z, i, rect);
         if (this.f10219) {
-            C8611 c8611 = this.f10220;
-            int i2 = c8611.f20965;
+            C8614 c8614 = this.f10220;
+            int i2 = c8614.f20967;
             if (i2 != Integer.MIN_VALUE) {
-                c8611.m13000(i2);
+                c8614.m13013(i2);
             }
             if (z) {
-                c8611.m12993(i, rect);
+                c8614.m13006(i, rect);
             }
         }
     }
@@ -929,16 +929,16 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         int i;
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
         accessibilityNodeInfo.setClassName(getAccessibilityClassName());
-        C8610 c8610 = this.f10224;
-        accessibilityNodeInfo.setCheckable(c8610 != null && c8610.f24133);
+        C8613 c8613 = this.f10224;
+        accessibilityNodeInfo.setCheckable(c8613 != null && c8613.f24135);
         accessibilityNodeInfo.setClickable(isClickable());
-        if (getParent() instanceof AbstractC8612) {
-            AbstractC8612 abstractC8612 = (AbstractC8612) getParent();
-            if (abstractC8612.f10519) {
+        if (getParent() instanceof AbstractC8615) {
+            AbstractC8615 abstractC8615 = (AbstractC8615) getParent();
+            if (abstractC8615.f10519) {
                 i = 0;
-                for (int i2 = 0; i2 < abstractC8612.getChildCount(); i2++) {
-                    View childAt = abstractC8612.getChildAt(i2);
-                    if ((childAt instanceof Chip) && abstractC8612.getChildAt(i2).getVisibility() == 0) {
+                for (int i2 = 0; i2 < abstractC8615.getChildCount(); i2++) {
+                    View childAt = abstractC8615.getChildAt(i2);
+                    if ((childAt instanceof Chip) && abstractC8615.getChildAt(i2).getVisibility() == 0) {
                         if (((Chip) childAt) == this) {
                             break;
                         } else {
@@ -951,7 +951,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
                 i = -1;
             }
             Object tag = getTag(com.davemorrissey.labs.subscaleview.R.id.row_index_key);
-            accessibilityNodeInfo.setCollectionItemInfo((AccessibilityNodeInfo.CollectionItemInfo) C7409.m12616(isChecked(), tag instanceof Integer ? ((Integer) tag).intValue() : -1, 1, i, 1).f20103);
+            accessibilityNodeInfo.setCollectionItemInfo((AccessibilityNodeInfo.CollectionItemInfo) C7412.m12615(isChecked(), tag instanceof Integer ? ((Integer) tag).intValue() : -1, 1, i, 1).f20104);
         }
     }
 
@@ -1014,7 +1014,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             boolean r0 = r5.f10219
             if (r0 == 0) goto L43
             飘花落叶言楪苏世哲子兰.飘花落叶言子楪世苏哲兰 r0 = r5.f10220
-            r0.m12995(r2, r2)
+            r0.m13008(r2, r2)
         L43:
             r0 = r2
             goto L46
@@ -1085,33 +1085,33 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setCheckable(boolean z) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14239(z);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14241(z);
         }
     }
 
     public void setCheckableResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14239(c8610.f24104.getResources().getBoolean(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14241(c8613.f24106.getResources().getBoolean(i));
         }
     }
 
     @Override // android.widget.CompoundButton, android.widget.Checkable
     public void setChecked(boolean z) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null) {
             this.f10216 = z;
-        } else if (c8610.f24133) {
+        } else if (c8613.f24135) {
             super.setChecked(z);
         }
     }
 
     public void setCheckedIcon(Drawable drawable) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14238(drawable);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14240(drawable);
         }
     }
 
@@ -1126,107 +1126,107 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setCheckedIconResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14238(AbstractC3054.m6607(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14240(AbstractC3054.m6607(c8613.f24106, i));
         }
     }
 
     public void setCheckedIconTint(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14230(colorStateList);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14232(colorStateList);
         }
     }
 
     public void setCheckedIconTintResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14230(AbstractC7648.m12877(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14232(AbstractC7652.m12890(c8613.f24106, i));
         }
     }
 
     public void setCheckedIconVisible(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14229(c8610.f24104.getResources().getBoolean(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14231(c8613.f24106.getResources().getBoolean(i));
         }
     }
 
     public void setChipBackgroundColor(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24142 == colorStateList) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24144 == colorStateList) {
             return;
         }
-        c8610.f24142 = colorStateList;
-        c8610.onStateChange(c8610.getState());
+        c8613.f24144 = colorStateList;
+        c8613.onStateChange(c8613.getState());
     }
 
     public void setChipBackgroundColorResource(int i) {
-        ColorStateList colorStateListM12877;
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24142 == (colorStateListM12877 = AbstractC7648.m12877(c8610.f24104, i))) {
+        ColorStateList colorStateListM12890;
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24144 == (colorStateListM12890 = AbstractC7652.m12890(c8613.f24106, i))) {
             return;
         }
-        c8610.f24142 = colorStateListM12877;
-        c8610.onStateChange(c8610.getState());
+        c8613.f24144 = colorStateListM12890;
+        c8613.onStateChange(c8613.getState());
     }
 
     @Deprecated
     public void setChipCornerRadius(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14232(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14234(f);
         }
     }
 
     @Deprecated
     public void setChipCornerRadiusResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14232(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14234(c8613.f24106.getResources().getDimension(i));
         }
     }
 
-    public void setChipDrawable(C8610 c8610) {
-        C8610 c86102 = this.f10224;
-        if (c86102 != c8610) {
-            if (c86102 != null) {
-                c86102.f24090 = new WeakReference(null);
+    public void setChipDrawable(C8613 c8613) {
+        C8613 c86132 = this.f10224;
+        if (c86132 != c8613) {
+            if (c86132 != null) {
+                c86132.f24092 = new WeakReference(null);
             }
-            this.f10224 = c8610;
-            c8610.f24092 = false;
-            c8610.f24090 = new WeakReference(this);
+            this.f10224 = c8613;
+            c8613.f24094 = false;
+            c8613.f24092 = new WeakReference(this);
             m7102(this.f10222);
         }
     }
 
     public void setChipEndPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24101 == f) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24103 == f) {
             return;
         }
-        c8610.f24101 = f;
-        c8610.invalidateSelf();
-        c8610.m14241();
+        c8613.f24103 = f;
+        c8613.invalidateSelf();
+        c8613.m14243();
     }
 
     public void setChipEndPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            float dimension = c8610.f24104.getResources().getDimension(i);
-            if (c8610.f24101 != dimension) {
-                c8610.f24101 = dimension;
-                c8610.invalidateSelf();
-                c8610.m14241();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            float dimension = c8613.f24106.getResources().getDimension(i);
+            if (c8613.f24103 != dimension) {
+                c8613.f24103 = dimension;
+                c8613.invalidateSelf();
+                c8613.m14243();
             }
         }
     }
 
     public void setChipIcon(Drawable drawable) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14231(drawable);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14233(drawable);
         }
     }
 
@@ -1241,116 +1241,116 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setChipIconResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14231(AbstractC3054.m6607(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14233(AbstractC3054.m6607(c8613.f24106, i));
         }
     }
 
     public void setChipIconSize(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14227(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14229(f);
         }
     }
 
     public void setChipIconSizeResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14227(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14229(c8613.f24106.getResources().getDimension(i));
         }
     }
 
     public void setChipIconTint(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14228(colorStateList);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14230(colorStateList);
         }
     }
 
     public void setChipIconTintResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14228(AbstractC7648.m12877(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14230(AbstractC7652.m12890(c8613.f24106, i));
         }
     }
 
     public void setChipIconVisible(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14224(c8610.f24104.getResources().getBoolean(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14226(c8613.f24106.getResources().getBoolean(i));
         }
     }
 
     public void setChipMinHeight(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24141 == f) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24143 == f) {
             return;
         }
-        c8610.f24141 = f;
-        c8610.invalidateSelf();
-        c8610.m14241();
+        c8613.f24143 = f;
+        c8613.invalidateSelf();
+        c8613.m14243();
     }
 
     public void setChipMinHeightResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            float dimension = c8610.f24104.getResources().getDimension(i);
-            if (c8610.f24141 != dimension) {
-                c8610.f24141 = dimension;
-                c8610.invalidateSelf();
-                c8610.m14241();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            float dimension = c8613.f24106.getResources().getDimension(i);
+            if (c8613.f24143 != dimension) {
+                c8613.f24143 = dimension;
+                c8613.invalidateSelf();
+                c8613.m14243();
             }
         }
     }
 
     public void setChipStartPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24112 == f) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24114 == f) {
             return;
         }
-        c8610.f24112 = f;
-        c8610.invalidateSelf();
-        c8610.m14241();
+        c8613.f24114 = f;
+        c8613.invalidateSelf();
+        c8613.m14243();
     }
 
     public void setChipStartPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            float dimension = c8610.f24104.getResources().getDimension(i);
-            if (c8610.f24112 != dimension) {
-                c8610.f24112 = dimension;
-                c8610.invalidateSelf();
-                c8610.m14241();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            float dimension = c8613.f24106.getResources().getDimension(i);
+            if (c8613.f24114 != dimension) {
+                c8613.f24114 = dimension;
+                c8613.invalidateSelf();
+                c8613.m14243();
             }
         }
     }
 
     public void setChipStrokeColor(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14223(colorStateList);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14225(colorStateList);
         }
     }
 
     public void setChipStrokeColorResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14223(AbstractC7648.m12877(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14225(AbstractC7652.m12890(c8613.f24106, i));
         }
     }
 
     public void setChipStrokeWidth(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14226(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14228(f);
         }
     }
 
     public void setChipStrokeWidthResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14226(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14228(c8613.f24106.getResources().getDimension(i));
         }
     }
 
@@ -1365,24 +1365,24 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setCloseIcon(Drawable drawable) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14225(drawable);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14227(drawable);
         }
         m7100();
     }
 
     public void setCloseIconContentDescription(CharSequence charSequence) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24137 == charSequence) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24139 == charSequence) {
             return;
         }
-        String str = C7589.f20588;
-        C7589 c7589 = TextUtils.getLayoutDirectionFromLocale(Locale.getDefault()) == 1 ? C7589.f20585 : C7589.f20586;
-        c7589.getClass();
-        C0064 c0064 = AbstractC7585.f20579;
-        c8610.f24137 = c7589.m12781(charSequence);
-        c8610.invalidateSelf();
+        String str = C7593.f20590;
+        C7593 c7593 = TextUtils.getLayoutDirectionFromLocale(Locale.getDefault()) == 1 ? C7593.f20587 : C7593.f20588;
+        c7593.getClass();
+        C0064 c0064 = AbstractC7589.f20581;
+        c8613.f24139 = c7593.m12794(charSequence);
+        c8613.invalidateSelf();
     }
 
     @Deprecated
@@ -1396,66 +1396,66 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setCloseIconEndPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14221(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14223(f);
         }
     }
 
     public void setCloseIconEndPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14221(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14223(c8613.f24106.getResources().getDimension(i));
         }
     }
 
     public void setCloseIconResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14225(AbstractC3054.m6607(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14227(AbstractC3054.m6607(c8613.f24106, i));
         }
         m7100();
     }
 
     public void setCloseIconSize(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14222(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14224(f);
         }
     }
 
     public void setCloseIconSizeResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14222(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14224(c8613.f24106.getResources().getDimension(i));
         }
     }
 
     public void setCloseIconStartPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14248(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14250(f);
         }
     }
 
     public void setCloseIconStartPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14248(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14250(c8613.f24106.getResources().getDimension(i));
         }
     }
 
     public void setCloseIconTint(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14251(colorStateList);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14253(colorStateList);
         }
     }
 
     public void setCloseIconTintResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14251(AbstractC7648.m12877(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14253(AbstractC7652.m12890(c8613.f24106, i));
         }
     }
 
@@ -1466,53 +1466,53 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // androidx.appcompat.widget.C0196, android.widget.TextView
     public final void setCompoundDrawables(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
         if (drawable != null) {
-            C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set start drawable using R.attr#chipIcon.");
         } else if (drawable3 == null) {
             super.setCompoundDrawables(drawable, drawable2, drawable3, drawable4);
         } else {
-            C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set end drawable using R.attr#closeIcon.");
         }
     }
 
     @Override // androidx.appcompat.widget.C0196, android.widget.TextView
     public final void setCompoundDrawablesRelative(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
         if (drawable != null) {
-            C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set start drawable using R.attr#chipIcon.");
         } else if (drawable3 == null) {
             super.setCompoundDrawablesRelative(drawable, drawable2, drawable3, drawable4);
         } else {
-            C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set end drawable using R.attr#closeIcon.");
         }
     }
 
     @Override // android.widget.TextView
     public final void setCompoundDrawablesRelativeWithIntrinsicBounds(int i, int i2, int i3, int i4) {
         if (i != 0) {
-            C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set start drawable using R.attr#chipIcon.");
         } else if (i3 == 0) {
             super.setCompoundDrawablesRelativeWithIntrinsicBounds(i, i2, i3, i4);
         } else {
-            C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set end drawable using R.attr#closeIcon.");
         }
     }
 
     @Override // android.widget.TextView
     public final void setCompoundDrawablesWithIntrinsicBounds(int i, int i2, int i3, int i4) {
         if (i != 0) {
-            C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set start drawable using R.attr#chipIcon.");
         } else if (i3 == 0) {
             super.setCompoundDrawablesWithIntrinsicBounds(i, i2, i3, i4);
         } else {
-            C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set end drawable using R.attr#closeIcon.");
         }
     }
 
     @Override // android.view.View
     public void setElevation(float f) {
         super.setElevation(f);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14320(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14322(f);
         }
     }
 
@@ -1522,13 +1522,13 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
             return;
         }
         if (truncateAt == TextUtils.TruncateAt.MARQUEE) {
-            C5880.m11227("Text within a chip are not allowed to scroll.");
+            C5919.m11247("Text within a chip are not allowed to scroll.");
             return;
         }
         super.setEllipsize(truncateAt);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24089 = truncateAt;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24091 = truncateAt;
         }
     }
 
@@ -1540,13 +1540,13 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // android.widget.TextView
     public final boolean setFontVariationSettings(String str) {
         super.setFontVariationSettings(str);
-        C8610 c8610 = this.f10224;
-        if (c8610 == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null) {
             return false;
         }
-        C8659 c8659 = c8610.f24118.f10497;
-        if (c8659 != null) {
-            c8659.f24387 = str;
+        C8662 c8662 = c8613.f24120.f10497;
+        if (c8662 != null) {
+            c8662.f24389 = str;
         }
         m7103();
         return true;
@@ -1561,45 +1561,45 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         }
     }
 
-    public void setHideMotionSpec(C8676 c8676) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24131 = c8676;
+    public void setHideMotionSpec(C8679 c8679) {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24133 = c8679;
         }
     }
 
     public void setHideMotionSpecResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24131 = C8676.m14373(c8610.f24104, i);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24133 = C8679.m14375(c8613.f24106, i);
         }
     }
 
     public void setIconEndPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14249(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14251(f);
         }
     }
 
     public void setIconEndPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14249(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14251(c8613.f24106.getResources().getDimension(i));
         }
     }
 
     public void setIconStartPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14250(f);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14252(f);
         }
     }
 
     public void setIconStartPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14250(c8610.f24104.getResources().getDimension(i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14252(c8613.f24106.getResources().getDimension(i));
         }
     }
 
@@ -1621,7 +1621,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (i <= 1) {
             super.setLines(i);
         } else {
-            C5880.m11227("Chip does not support multi-line text");
+            C5919.m11247("Chip does not support multi-line text");
         }
     }
 
@@ -1630,16 +1630,16 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (i <= 1) {
             super.setMaxLines(i);
         } else {
-            C5880.m11227("Chip does not support multi-line text");
+            C5919.m11247("Chip does not support multi-line text");
         }
     }
 
     @Override // android.widget.TextView
     public void setMaxWidth(int i) {
         super.setMaxWidth(i);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24091 = i;
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24093 = i;
         }
     }
 
@@ -1648,7 +1648,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (i <= 1) {
             super.setMinLines(i);
         } else {
-            C5880.m11227("Chip does not support multi-line text");
+            C5919.m11247("Chip does not support multi-line text");
         }
     }
 
@@ -1663,39 +1663,39 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setRippleColor(ColorStateList colorStateList) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14246(colorStateList);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14248(colorStateList);
         }
         this.f10224.getClass();
         m7099();
     }
 
     public void setRippleColorResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14246(AbstractC7648.m12877(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14248(AbstractC7652.m12890(c8613.f24106, i));
             this.f10224.getClass();
             m7099();
         }
     }
 
-    @Override // p305.InterfaceC8624
-    public void setShapeAppearanceModel(C8645 c8645) {
-        this.f10224.setShapeAppearanceModel(c8645);
+    @Override // p305.InterfaceC8627
+    public void setShapeAppearanceModel(C8648 c8648) {
+        this.f10224.setShapeAppearanceModel(c8648);
     }
 
-    public void setShowMotionSpec(C8676 c8676) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24132 = c8676;
+    public void setShowMotionSpec(C8679 c8679) {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24134 = c8679;
         }
     }
 
     public void setShowMotionSpecResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.f24132 = C8676.m14373(c8610.f24104, i);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.f24134 = C8679.m14375(c8613.f24106, i);
         }
     }
 
@@ -1704,36 +1704,36 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
         if (z) {
             super.setSingleLine(z);
         } else {
-            C5880.m11227("Chip does not support multi-line text");
+            C5919.m11247("Chip does not support multi-line text");
         }
     }
 
     @Override // android.widget.TextView
     public final void setText(CharSequence charSequence, TextView.BufferType bufferType) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null) {
             return;
         }
         if (charSequence == null) {
             charSequence = "";
         }
-        super.setText(c8610.f24092 ? null : charSequence, bufferType);
-        C8610 c86102 = this.f10224;
-        if (c86102 == null || TextUtils.equals(c86102.f24128, charSequence)) {
+        super.setText(c8613.f24094 ? null : charSequence, bufferType);
+        C8613 c86132 = this.f10224;
+        if (c86132 == null || TextUtils.equals(c86132.f24130, charSequence)) {
             return;
         }
-        c86102.f24128 = charSequence;
-        c86102.f24118.f10499 = true;
-        c86102.invalidateSelf();
-        c86102.m14241();
+        c86132.f24130 = charSequence;
+        c86132.f24120.f10499 = true;
+        c86132.invalidateSelf();
+        c86132.m14243();
     }
 
     @Override // android.widget.TextView
     public final void setTextAppearance(Context context, int i) {
         super.setTextAppearance(context, i);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14245(new C8659(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14247(new C8662(c8613.f24106, i));
         }
         m7103();
     }
@@ -1743,23 +1743,23 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     }
 
     public void setTextEndPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24113 == f) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24115 == f) {
             return;
         }
-        c8610.f24113 = f;
-        c8610.invalidateSelf();
-        c8610.m14241();
+        c8613.f24115 = f;
+        c8613.invalidateSelf();
+        c8613.m14243();
     }
 
     public void setTextEndPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            float dimension = c8610.f24104.getResources().getDimension(i);
-            if (c8610.f24113 != dimension) {
-                c8610.f24113 = dimension;
-                c8610.invalidateSelf();
-                c8610.m14241();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            float dimension = c8613.f24106.getResources().getDimension(i);
+            if (c8613.f24115 != dimension) {
+                c8613.f24115 = dimension;
+                c8613.invalidateSelf();
+                c8613.m14243();
             }
         }
     }
@@ -1767,64 +1767,64 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // android.widget.TextView
     public final void setTextSize(int i, float f) {
         super.setTextSize(i, f);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
             float fApplyDimension = TypedValue.applyDimension(i, f, getResources().getDisplayMetrics());
-            C3154 c3154 = c8610.f24118;
-            C8659 c8659 = c3154.f10497;
-            if (c8659 != null) {
-                c8659.f24397 = fApplyDimension;
+            C3154 c3154 = c8613.f24120;
+            C8662 c8662 = c3154.f10497;
+            if (c8662 != null) {
+                c8662.f24399 = fApplyDimension;
                 c3154.f10502.setTextSize(fApplyDimension);
-                c8610.m14241();
-                c8610.invalidateSelf();
+                c8613.m14243();
+                c8613.invalidateSelf();
             }
         }
         m7103();
     }
 
     public void setTextStartPadding(float f) {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null || c8610.f24116 == f) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null || c8613.f24118 == f) {
             return;
         }
-        c8610.f24116 = f;
-        c8610.invalidateSelf();
-        c8610.m14241();
+        c8613.f24118 = f;
+        c8613.invalidateSelf();
+        c8613.m14243();
     }
 
     public void setTextStartPaddingResource(int i) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            float dimension = c8610.f24104.getResources().getDimension(i);
-            if (c8610.f24116 != dimension) {
-                c8610.f24116 = dimension;
-                c8610.invalidateSelf();
-                c8610.m14241();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            float dimension = c8613.f24106.getResources().getDimension(i);
+            if (c8613.f24118 != dimension) {
+                c8613.f24118 = dimension;
+                c8613.invalidateSelf();
+                c8613.m14243();
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final void m7098() {
-        C8610 c8610;
-        if (TextUtils.isEmpty(getText()) || (c8610 = this.f10224) == null) {
+        C8613 c8613;
+        if (TextUtils.isEmpty(getText()) || (c8613 = this.f10224) == null) {
             return;
         }
-        int iM14234 = (int) (c8610.m14234() + c8610.f24101 + c8610.f24113);
-        C8610 c86102 = this.f10224;
-        int iM14235 = (int) (c86102.m14235() + c86102.f24112 + c86102.f24116);
+        int iM14236 = (int) (c8613.m14236() + c8613.f24103 + c8613.f24115);
+        C8613 c86132 = this.f10224;
+        int iM14237 = (int) (c86132.m14237() + c86132.f24114 + c86132.f24118);
         if (this.f10227 != null) {
             Rect rect = new Rect();
             this.f10227.getPadding(rect);
-            iM14235 += rect.left;
-            iM14234 += rect.right;
+            iM14237 += rect.left;
+            iM14236 += rect.right;
         }
-        setPaddingRelative(iM14235, getPaddingTop(), iM14234, getPaddingBottom());
+        setPaddingRelative(iM14237, getPaddingTop(), iM14236, getPaddingBottom());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final void m7099() {
-        RippleDrawable rippleDrawable = new RippleDrawable(AbstractC8655.m14330(this.f10224.f24144), getBackgroundDrawable(), null);
+        RippleDrawable rippleDrawable = new RippleDrawable(AbstractC8658.m14332(this.f10224.f24146), getBackgroundDrawable(), null);
         FocusRingDrawable.m7162(getContext(), rippleDrawable, this.f10224);
         this.f10228 = rippleDrawable;
         this.f10224.getClass();
@@ -1834,8 +1834,8 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final void m7100() {
-        C8610 c8610;
-        if (!m7101() || (c8610 = this.f10224) == null || !c8610.f24139 || this.f10225 == null) {
+        C8613 c8613;
+        if (!m7101() || (c8613 = this.f10224) == null || !c8613.f24141 || this.f10225 == null) {
             AbstractC2270.m4234(this, null);
             this.f10219 = false;
         } else {
@@ -1846,11 +1846,11 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final boolean m7101() {
-        C8610 c8610 = this.f10224;
-        if (c8610 == null) {
+        C8613 c8613 = this.f10224;
+        if (c8613 == null) {
             return false;
         }
-        Drawable drawable = c8610.f24140;
+        Drawable drawable = c8613.f24142;
         if (drawable == null) {
             drawable = null;
         }
@@ -1876,7 +1876,7 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
                 return;
             }
         }
-        int iMax = Math.max(0, i - ((int) this.f10224.f24141));
+        int iMax = Math.max(0, i - ((int) this.f10224.f24143));
         int iMax2 = Math.max(0, i - this.f10224.getIntrinsicWidth());
         if (iMax2 <= 0 && iMax <= 0) {
             InsetDrawable insetDrawable2 = this.f10227;
@@ -1917,64 +1917,64 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final void m7103() {
         TextPaint paint = getPaint();
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            paint.drawableState = c8610.getState();
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            paint.drawableState = c8613.getState();
         }
-        C8659 textAppearance = getTextAppearance();
+        C8662 textAppearance = getTextAppearance();
         if (textAppearance != null) {
-            textAppearance.m14334(getContext(), paint, this.f10210);
+            textAppearance.m14336(getContext(), paint, this.f10210);
         }
     }
 
     public void setCloseIconVisible(boolean z) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14252(z);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14254(z);
         }
         m7100();
     }
 
     public void setCheckedIconVisible(boolean z) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14229(z);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14231(z);
         }
     }
 
     public void setChipIconVisible(boolean z) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14224(z);
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14226(z);
         }
     }
 
     @Override // android.widget.TextView
     public final void setCompoundDrawablesRelativeWithIntrinsicBounds(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
         if (drawable != null) {
-            C5880.m11227("Please set start drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set start drawable using R.attr#chipIcon.");
         } else if (drawable3 == null) {
             super.setCompoundDrawablesRelativeWithIntrinsicBounds(drawable, drawable2, drawable3, drawable4);
         } else {
-            C5880.m11227("Please set end drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set end drawable using R.attr#closeIcon.");
         }
     }
 
     @Override // android.widget.TextView
     public final void setCompoundDrawablesWithIntrinsicBounds(Drawable drawable, Drawable drawable2, Drawable drawable3, Drawable drawable4) {
         if (drawable != null) {
-            C5880.m11227("Please set left drawable using R.attr#chipIcon.");
+            C5919.m11247("Please set left drawable using R.attr#chipIcon.");
         } else if (drawable3 == null) {
             super.setCompoundDrawablesWithIntrinsicBounds(drawable, drawable2, drawable3, drawable4);
         } else {
-            C5880.m11227("Please set right drawable using R.attr#closeIcon.");
+            C5919.m11247("Please set right drawable using R.attr#closeIcon.");
         }
     }
 
-    public void setTextAppearance(C8659 c8659) {
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14245(c8659);
+    public void setTextAppearance(C8662 c8662) {
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14247(c8662);
         }
         m7103();
     }
@@ -1982,9 +1982,9 @@ public class Chip extends C0196 implements InterfaceC8624, InterfaceC3165 {
     @Override // android.widget.TextView
     public void setTextAppearance(int i) {
         super.setTextAppearance(i);
-        C8610 c8610 = this.f10224;
-        if (c8610 != null) {
-            c8610.m14245(new C8659(c8610.f24104, i));
+        C8613 c8613 = this.f10224;
+        if (c8613 != null) {
+            c8613.m14247(new C8662(c8613.f24106, i));
         }
         m7103();
     }

@@ -1,80 +1,89 @@
 package p075;
 
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData;
-import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4709;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.List;
+import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry;
+import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4720;
 import kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
-import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
 import kotlin.reflect.jvm.internal.impl.protobuf.UninitializedMessageException;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲苏子兰.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲苏子兰.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6946 extends AbstractC4728 implements InterfaceC4699 {
+public final class C6946 extends AbstractC4720 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public int f18544;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public AbstractC4709 f18554;
+    public int f18545;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public int f18555;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public int f18556;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public List f18546;
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4716
     public final InterfaceC4700 build() {
-        ProtoBuf$CompilerPluginData protoBuf$CompilerPluginDataM12218 = m12218();
-        if (protoBuf$CompilerPluginDataM12218.isInitialized()) {
-            return protoBuf$CompilerPluginDataM12218;
+        ProtoBuf$EnumEntry protoBuf$EnumEntryM12211 = m12211();
+        if (protoBuf$EnumEntryM12211.isInitialized()) {
+            return protoBuf$EnumEntryM12211;
         }
-        throw new UninitializedMessageException(protoBuf$CompilerPluginDataM12218);
+        throw new UninitializedMessageException(protoBuf$EnumEntryM12211);
     }
 
     public final Object clone() {
         C6946 c6946 = new C6946();
-        c6946.f18554 = AbstractC4709.f13770;
-        c6946.m12217(m12218());
+        c6946.f18546 = Collections.EMPTY_LIST;
+        c6946.m12210(m12211());
         return c6946;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m12217(ProtoBuf$CompilerPluginData protoBuf$CompilerPluginData) {
-        if (protoBuf$CompilerPluginData == ProtoBuf$CompilerPluginData.getDefaultInstance()) {
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final void m12210(ProtoBuf$EnumEntry protoBuf$EnumEntry) {
+        if (protoBuf$EnumEntry == ProtoBuf$EnumEntry.getDefaultInstance()) {
             return;
         }
-        if (protoBuf$CompilerPluginData.hasPluginId()) {
-            int pluginId = protoBuf$CompilerPluginData.getPluginId();
-            this.f18555 |= 1;
-            this.f18556 = pluginId;
+        if (protoBuf$EnumEntry.hasName()) {
+            int name = protoBuf$EnumEntry.getName();
+            this.f18545 |= 1;
+            this.f18544 = name;
         }
-        if (protoBuf$CompilerPluginData.hasData()) {
-            AbstractC4709 data = protoBuf$CompilerPluginData.getData();
-            data.getClass();
-            this.f18555 |= 2;
-            this.f18554 = data;
+        if (!protoBuf$EnumEntry.annotation_.isEmpty()) {
+            if (this.f18546.isEmpty()) {
+                this.f18546 = protoBuf$EnumEntry.annotation_;
+                this.f18545 &= -3;
+            } else {
+                if ((this.f18545 & 2) != 2) {
+                    this.f18546 = new ArrayList(this.f18546);
+                    this.f18545 |= 2;
+                }
+                this.f18546.addAll(protoBuf$EnumEntry.annotation_);
+            }
         }
-        this.f13804 = this.f13804.m9411(protoBuf$CompilerPluginData.unknownFields);
+        m9421(protoBuf$EnumEntry);
+        this.f13804 = this.f13804.m9411(protoBuf$EnumEntry.unknownFields);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ProtoBuf$CompilerPluginData m12218() {
-        ProtoBuf$CompilerPluginData protoBuf$CompilerPluginData = new ProtoBuf$CompilerPluginData(this);
-        int i = this.f18555;
-        int i2 = (i & 1) != 1 ? 0 : 1;
-        protoBuf$CompilerPluginData.pluginId_ = this.f18556;
-        if ((i & 2) == 2) {
-            i2 |= 2;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final ProtoBuf$EnumEntry m12211() {
+        ProtoBuf$EnumEntry protoBuf$EnumEntry = new ProtoBuf$EnumEntry(this);
+        int i = (this.f18545 & 1) != 1 ? 0 : 1;
+        protoBuf$EnumEntry.name_ = this.f18544;
+        if ((this.f18545 & 2) == 2) {
+            this.f18546 = Collections.unmodifiableList(this.f18546);
+            this.f18545 &= -3;
         }
-        protoBuf$CompilerPluginData.data_ = this.f18554;
-        protoBuf$CompilerPluginData.bitField0_ = i2;
-        return protoBuf$CompilerPluginData;
+        protoBuf$EnumEntry.annotation_ = this.f18546;
+        protoBuf$EnumEntry.bitField0_ = i;
+        return protoBuf$EnumEntry;
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.AbstractC4728
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final /* bridge */ /* synthetic */ AbstractC4728 mo9280(GeneratedMessageLite generatedMessageLite) {
-        m12217((ProtoBuf$CompilerPluginData) generatedMessageLite);
+        m12210((ProtoBuf$EnumEntry) generatedMessageLite);
         return this;
     }
 
@@ -89,10 +98,10 @@ public final class C6946 extends AbstractC4728 implements InterfaceC4699 {
         /*
             r2 = this;
             r0 = 0
-            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪哲苏兰 r1 = kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData.PARSER     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪哲苏兰 r1 = kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry.PARSER     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
             java.lang.Object r3 = r1.mo9282(r3, r4)     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
-            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData r3 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData) r3     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
-            r2.m12217(r3)
+            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry r3 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry) r3     // Catch: java.lang.Throwable -> Ld kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException -> Lf
+            r2.m12210(r3)
             return r2
         Ld:
             r3 = move-exception
@@ -100,14 +109,14 @@ public final class C6946 extends AbstractC4728 implements InterfaceC4699 {
         Lf:
             r3 = move-exception
             kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子世楪苏哲兰 r4 = r3.getUnfinishedMessage()     // Catch: java.lang.Throwable -> Ld
-            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData r4 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$CompilerPluginData) r4     // Catch: java.lang.Throwable -> Ld
+            kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry r4 = (kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$EnumEntry) r4     // Catch: java.lang.Throwable -> Ld
             throw r3     // Catch: java.lang.Throwable -> L17
         L17:
             r3 = move-exception
             r0 = r4
         L19:
             if (r0 == 0) goto L1e
-            r2.m12217(r0)
+            r2.m12210(r0)
         L1e:
             throw r3
         */

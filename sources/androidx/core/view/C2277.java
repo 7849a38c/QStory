@@ -9,10 +9,10 @@ import android.view.animation.PathInterpolator;
 import androidx.appcompat.app.C0076;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.List;
-import p157.InterpolatorC7619;
+import p157.InterpolatorC7623;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2277 extends AbstractC2275 {
 
@@ -20,7 +20,7 @@ public final class C2277 extends AbstractC2275 {
     public static final PathInterpolator f6611 = new PathInterpolator(0.0f, 1.1f, 0.0f, 1.0f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final InterpolatorC7619 f6610 = new InterpolatorC7619(0);
+    public static final InterpolatorC7623 f6610 = new InterpolatorC7623(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public static final DecelerateInterpolator f6613 = new DecelerateInterpolator(1.5f);

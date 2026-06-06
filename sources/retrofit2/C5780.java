@@ -5,13 +5,13 @@ import java.util.Collections;
 import java.util.List;
 import java.util.concurrent.Executor;
 import kotlin.C5175;
-import p005.C6098;
-import p015.AbstractC6198;
-import p015.AbstractC6203;
-import p015.C6199;
+import p005.C6101;
+import p015.AbstractC6201;
+import p015.AbstractC6206;
+import p015.C6202;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5780 implements InterfaceC5788 {
 
@@ -48,52 +48,52 @@ public class C5780 implements InterfaceC5788 {
             case 0:
                 return obj.toString();
             case 1:
-                AbstractC6198 abstractC6198 = (AbstractC6198) obj;
+                AbstractC6201 abstractC6201 = (AbstractC6201) obj;
                 try {
-                    C6098 c6098 = new C6098();
-                    abstractC6198.mo11109().mo11475(c6098);
-                    C6199 c6199 = new C6199(abstractC6198.mo11107(), abstractC6198.mo11108(), c6098);
-                    abstractC6198.close();
-                    return c6199;
+                    C6101 c6101 = new C6101();
+                    abstractC6201.mo11110().mo11475(c6101);
+                    C6202 c6202 = new C6202(abstractC6201.mo11108(), abstractC6201.mo11109(), c6101);
+                    abstractC6201.close();
+                    return c6202;
                 } catch (Throwable th) {
-                    abstractC6198.close();
+                    abstractC6201.close();
                     throw th;
                 }
             case 2:
-                return (AbstractC6203) obj;
+                return (AbstractC6206) obj;
             case 3:
-                return (AbstractC6198) obj;
+                return (AbstractC6201) obj;
             case 4:
-                ((AbstractC6198) obj).close();
+                ((AbstractC6201) obj).close();
                 return C5175.f14739;
             default:
-                ((AbstractC6198) obj).close();
+                ((AbstractC6201) obj).close();
                 return null;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public boolean mo11097(Method method) {
+    public boolean mo11098(Method method) {
         return false;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public Object mo11098(Method method, Class cls, Object obj, Object[] objArr) {
+    public Object mo11099(Method method, Class cls, Object obj, Object[] objArr) {
         throw new AssertionError();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public String mo11099(Method method, int i) {
+    public String mo11100(Method method, int i) {
         return "parameter #" + (i + 1);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public List mo11111() {
+    public List mo11112() {
         return Collections.EMPTY_LIST;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public List mo11112(Executor executor) {
+    public List mo11113(Executor executor) {
         return Collections.singletonList(new C5793(executor));
     }
 }

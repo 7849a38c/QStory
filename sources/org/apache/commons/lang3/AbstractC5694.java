@@ -3,7 +3,7 @@ package org.apache.commons.lang3;
 import java.util.regex.Pattern;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5694 {
 
@@ -15,7 +15,7 @@ public abstract class AbstractC5694 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static int m11000(String str) {
+    public static int m11001(String str) {
         if (str == null) {
             return 0;
         }
@@ -23,7 +23,7 @@ public abstract class AbstractC5694 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static boolean m11001(CharSequence charSequence) {
+    public static boolean m11002(CharSequence charSequence) {
         return charSequence == null || charSequence.length() == 0;
     }
 }

@@ -9,16 +9,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.ui.scrollcapture.ComposeScrollCaptureCallback$scrollTracker$1", f = "ComposeScrollCaptureCallback.android.kt", l = {89}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.ui.scrollcapture.ComposeScrollCaptureCallback$scrollTracker$1", f = "ComposeScrollCaptureCallback.android.kt", l = {89}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\b\n\u0000\n\u0002\u0010\u0007\n\u0000\u0010\u0000\u001a\u00020\u00012\u0006\u0010\u0002\u001a\u00020\u0001H\n"}, d2 = {"<anonymous>", "", "delta"}, k = 3, mv = {2, 1, 0}, xi = 48)
-final class ComposeScrollCaptureCallback$scrollTracker$1 extends SuspendLambda implements InterfaceC6550 {
+final class ComposeScrollCaptureCallback$scrollTracker$1 extends SuspendLambda implements InterfaceC6553 {
     /* synthetic */ float F$0;
     boolean Z$0;
     int label;
@@ -49,31 +49,31 @@ final class ComposeScrollCaptureCallback$scrollTracker$1 extends SuspendLambda i
         if (i == 0) {
             AbstractC5184.m10206(obj);
             float f = this.F$0;
-            InterfaceC6550 interfaceC6550 = (InterfaceC6550) AbstractC1957.m3663(this.this$0.f5688.f5768, AbstractC1959.f5788);
-            if (interfaceC6550 == null) {
+            InterfaceC6553 interfaceC6553 = (InterfaceC6553) AbstractC1957.m3663(this.this$0.f5688.f5768, AbstractC1959.f5788);
+            if (interfaceC6553 == null) {
                 throw AbstractC0053.m139("Required value was null.");
             }
-            C7325 c7325 = new C7325((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(f)) & 4294967295L));
+            C7328 c7328 = new C7328((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(f)) & 4294967295L));
             this.Z$0 = false;
             this.label = 1;
-            obj = interfaceC6550.invoke(c7325, this);
+            obj = interfaceC6553.invoke(c7328, this);
             if (obj == coroutineSingletons) {
                 return coroutineSingletons;
             }
             z = false;
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             z = this.Z$0;
             AbstractC5184.m10206(obj);
         }
-        long j = ((C7325) obj).f19545;
+        long j = ((C7328) obj).f19546;
         return new Float(z ? -Float.intBitsToFloat((int) (j & 4294967295L)) : Float.intBitsToFloat((int) (j & 4294967295L)));
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         return invoke(((Number) obj).floatValue(), (InterfaceC4356<? super Float>) obj2);
     }

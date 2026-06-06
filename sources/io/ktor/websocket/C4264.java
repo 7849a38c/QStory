@@ -21,10 +21,10 @@ import kotlinx.coroutines.channels.AbstractC5204;
 import kotlinx.coroutines.channels.C5189;
 import kotlinx.coroutines.channels.InterfaceC5198;
 import kotlinx.coroutines.channels.InterfaceC5199;
-import p057.C6849;
+import p057.C6852;
 
 /* JADX INFO: renamed from: io.ktor.websocket.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4264 implements InterfaceC4257 {
 
@@ -53,18 +53,18 @@ public final class C4264 implements InterfaceC4257 {
     }
 
     public C4264(InterfaceC4251 interfaceC4251, InterfaceC4246 interfaceC4246, long j, boolean z, InterfaceC4359 interfaceC4359) {
-        C6849 c6849 = AbstractC4185.f12650;
+        C6852 c6852 = AbstractC4185.f12650;
         interfaceC4251.getClass();
         interfaceC4246.getClass();
         interfaceC4359.getClass();
-        c6849.getClass();
+        c6852.getClass();
         C5450 c5450 = new C5450((InterfaceC5451) interfaceC4359.get(C5452.f15105));
         this.f12799 = AbstractC5204.m10278(0, 6, null);
         InterfaceC4359 interfaceC4359Plus = interfaceC4359.plus(c5450).plus(new C5401("raw-ws"));
         this.f12797 = interfaceC4359Plus;
         this.f12798 = new C4265(Long.valueOf(j), 0, this);
-        this.f12796 = new C4254(interfaceC4246, interfaceC4359Plus, z, c6849);
-        this.f12795 = new C4267(interfaceC4251, interfaceC4359Plus, j, c6849);
+        this.f12796 = new C4254(interfaceC4246, interfaceC4359Plus, z, c6852);
+        this.f12795 = new C4267(interfaceC4251, interfaceC4359Plus, j, c6852);
         AbstractC5398.m10473(this, null, null, new RawWebSocketJvm$1(this, null), 3);
         c5450.m10551();
     }

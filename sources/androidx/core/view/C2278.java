@@ -5,10 +5,10 @@ import android.os.Build;
 import android.view.View;
 import android.view.animation.PathInterpolator;
 import java.util.Collections;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2278 implements ValueAnimator.AnimatorUpdateListener {
 
@@ -52,10 +52,10 @@ public final class C2278 implements ValueAnimator.AnimatorUpdateListener {
             if (i3 == 0) {
                 c2220.mo4013(i2, c2238.mo4042(i2));
             } else {
-                C7660 c7660Mo4042 = c2238.mo4042(i2);
-                C7660 c7660Mo40422 = this.f6616.f6520.mo4042(i2);
+                C7664 c7664Mo4042 = c2238.mo4042(i2);
+                C7664 c7664Mo40422 = this.f6616.f6520.mo4042(i2);
                 float f = 1.0f - fMo4245;
-                c2220.mo4013(i2, C2225.m4052(c7660Mo4042, (int) (((double) ((c7660Mo4042.f20813 - c7660Mo40422.f20813) * f)) + 0.5d), (int) (((double) ((c7660Mo4042.f20812 - c7660Mo40422.f20812) * f)) + 0.5d), (int) (((double) ((c7660Mo4042.f20811 - c7660Mo40422.f20811) * f)) + 0.5d), (int) (((double) ((c7660Mo4042.f20810 - c7660Mo40422.f20810) * f)) + 0.5d)));
+                c2220.mo4013(i2, C2225.m4052(c7664Mo4042, (int) (((double) ((c7664Mo4042.f20815 - c7664Mo40422.f20815) * f)) + 0.5d), (int) (((double) ((c7664Mo4042.f20814 - c7664Mo40422.f20814) * f)) + 0.5d), (int) (((double) ((c7664Mo4042.f20813 - c7664Mo40422.f20813) * f)) + 0.5d), (int) (((double) ((c7664Mo4042.f20812 - c7664Mo40422.f20812) * f)) + 0.5d)));
             }
         }
         C2277.m4250(this.f6614, c2220.mo4046(), Collections.singletonList(c2274));

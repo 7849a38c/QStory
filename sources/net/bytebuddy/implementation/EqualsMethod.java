@@ -34,9 +34,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class EqualsMethod implements Implementation {
@@ -48,7 +48,7 @@ public class EqualsMethod implements Implementation {
     private final SuperClassCheck superClassCheck;
     private final TypeCompatibilityCheck typeCompatibilityCheck;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Appender implements ByteCodeAppender {
         private final StackManipulation baseline;
@@ -68,7 +68,7 @@ public class EqualsMethod implements Implementation {
         @Override // net.bytebuddy.implementation.bytecode.ByteCodeAppender
         public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription) {
             if (methodDescription.isStatic()) {
-                C5880.m11233(AbstractC2442.m4562("Hash code method must not be static: ", methodDescription));
+                C5919.m11250(AbstractC2442.m4562("Hash code method must not be static: ", methodDescription));
                 return null;
             }
             if (methodDescription.getParameters().size() != 1 || ((ParameterDescription) methodDescription.getParameters().getOnly()).getType().isPrimitive()) {
@@ -76,7 +76,7 @@ public class EqualsMethod implements Implementation {
                 return null;
             }
             if (!methodDescription.getReturnType().represents(Boolean.TYPE)) {
-                C5880.m11233(AbstractC2442.m4562("Hash code method does not return primitive boolean: ", methodDescription));
+                C5919.m11250(AbstractC2442.m4562("Hash code method does not return primitive boolean: ", methodDescription));
                 return null;
             }
             ArrayList arrayList = new ArrayList((this.fieldDescriptions.size() * 8) + 3);
@@ -119,10 +119,10 @@ public class EqualsMethod implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface NullValueGuard {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NoOp implements NullValueGuard {
             INSTANCE;
 
@@ -142,7 +142,7 @@ public class EqualsMethod implements Implementation {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class UsingJump implements NullValueGuard {
             private final MethodDescription instrumentedMethod;
@@ -150,7 +150,7 @@ public class EqualsMethod implements Implementation {
             private final Label secondValueNull = new Label();
             private final Label endOfBlock = new Label();
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class AfterInstruction extends StackManipulation.AbstractBase {
                 public AfterInstruction() {
@@ -183,7 +183,7 @@ public class EqualsMethod implements Implementation {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class BeforeInstruction extends StackManipulation.AbstractBase {
                 public BeforeInstruction() {
@@ -256,7 +256,7 @@ public class EqualsMethod implements Implementation {
         int getRequiredVariablePadding();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum SuperClassCheck {
         DISABLED { // from class: net.bytebuddy.implementation.EqualsMethod.SuperClassCheck.1
             @Override // net.bytebuddy.implementation.EqualsMethod.SuperClassCheck
@@ -271,7 +271,7 @@ public class EqualsMethod implements Implementation {
                 if (superClass != null) {
                     return new StackManipulation.Compound(MethodVariableAccess.loadThis(), MethodVariableAccess.REFERENCE.loadFrom(1), MethodInvocation.invoke(EqualsMethod.EQUALS).special(superClass.asErasure()), ConditionalReturn.onZeroInteger());
                 }
-                C5880.m11233(AbstractC2442.m4554(typeDescription, " does not declare a super class"));
+                C5919.m11250(AbstractC2442.m4554(typeDescription, " does not declare a super class"));
                 return null;
             }
         };
@@ -279,7 +279,7 @@ public class EqualsMethod implements Implementation {
         public abstract StackManipulation resolve(TypeDescription typeDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum TypeCompatibilityCheck {
         EXACT { // from class: net.bytebuddy.implementation.EqualsMethod.TypeCompatibilityCheck.1
             @Override // net.bytebuddy.implementation.EqualsMethod.TypeCompatibilityCheck
@@ -304,7 +304,7 @@ public class EqualsMethod implements Implementation {
         public abstract StackManipulation resolve(TypeDescription typeDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum TypePropertyComparator implements Comparator<FieldDescription.InDefinedShape> {
         FOR_PRIMITIVE_TYPES { // from class: net.bytebuddy.implementation.EqualsMethod.TypePropertyComparator.1
             @Override // net.bytebuddy.implementation.EqualsMethod.TypePropertyComparator, java.util.Comparator
@@ -362,7 +362,7 @@ public class EqualsMethod implements Implementation {
         public abstract boolean resolve(TypeDefinition typeDefinition);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum ValueComparator implements StackManipulation {
         LONG { // from class: net.bytebuddy.implementation.EqualsMethod.ValueComparator.1
             @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -579,7 +579,7 @@ public class EqualsMethod implements Implementation {
         return new EqualsMethod(this.superClassCheck, TypeCompatibilityCheck.SUBCLASS, this.ignored, this.nonNullable, this.identity, this.comparator);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ConditionalReturn extends StackManipulation.AbstractBase {
         private final int jumpCondition;
@@ -649,7 +649,7 @@ public class EqualsMethod implements Implementation {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum NaturalOrderComparator implements Comparator<FieldDescription.InDefinedShape> {
         INSTANCE;
 
@@ -673,7 +673,7 @@ public class EqualsMethod implements Implementation {
         return instrumentedType;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class CompoundComparator implements Comparator<FieldDescription.InDefinedShape> {
         private final List<Comparator<? super FieldDescription.InDefinedShape>> comparators;

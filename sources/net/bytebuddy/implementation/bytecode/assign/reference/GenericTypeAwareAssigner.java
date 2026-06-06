@@ -13,9 +13,9 @@ import net.bytebuddy.implementation.bytecode.assign.Assigner;
 import net.bytebuddy.implementation.bytecode.assign.TypeCasting;
 import net.bytebuddy.utility.QueueFactory;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum GenericTypeAwareAssigner implements Assigner {
     INSTANCE;
@@ -25,13 +25,13 @@ public enum GenericTypeAwareAssigner implements Assigner {
         return (generic.isPrimitive() || generic2.isPrimitive()) ? generic.equals(generic2) ? StackManipulation.Trivial.INSTANCE : StackManipulation.Illegal.INSTANCE : ((Boolean) generic.accept(new IsAssignableToVisitor(generic2))).booleanValue() ? StackManipulation.Trivial.INSTANCE : typing.isDynamic() ? generic.asErasure().isAssignableTo(generic2.asErasure()) ? StackManipulation.Trivial.INSTANCE : TypeCasting.to(generic2) : StackManipulation.Illegal.INSTANCE;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class IsAssignableToVisitor implements TypeDescription.Generic.Visitor<Boolean> {
         private final boolean polymorphic;
         private final TypeDescription.Generic typeDescription;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class OfManifestType implements TypeDescription.Generic.Visitor<Boolean> {
             protected final boolean polymorphic;
@@ -63,7 +63,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
                 if (!generic.getTypeVariableSource().isInferrable()) {
                     return Boolean.FALSE;
                 }
-                C5880.m11227("Assignability checks for type variables declared by methods arel not currently supported");
+                C5919.m11247("Assignability checks for type variables declared by methods arel not currently supported");
                 return null;
             }
 
@@ -86,7 +86,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class OfNonGenericType extends OfSimpleType {
             public OfNonGenericType(TypeDescription.Generic generic, boolean z) {
                 super(generic, z);
@@ -101,7 +101,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfSimpleType extends OfManifestType {
             public OfSimpleType(TypeDescription.Generic generic, boolean z) {
                 super(generic, z);
@@ -198,7 +198,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
         @Override // net.bytebuddy.description.type.TypeDescription.Generic.Visitor
         public Boolean onTypeVariable(TypeDescription.Generic generic) {
             if (generic.getTypeVariableSource().isInferrable()) {
-                C5880.m11227("Assignability checks for type variables declared by methods are not currently supported");
+                C5919.m11247("Assignability checks for type variables declared by methods are not currently supported");
                 return null;
             }
             if (generic.equals(this.typeDescription)) {
@@ -226,7 +226,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
             return (Boolean) this.typeDescription.accept(new OfWildcard(generic));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class OfGenericArray extends OfManifestType {
             public OfGenericArray(TypeDescription.Generic generic, boolean z) {
                 super(generic, z);
@@ -259,7 +259,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class OfParameterizedType extends OfSimpleType {
             public OfParameterizedType(TypeDescription.Generic generic, boolean z) {
                 super(generic, z);
@@ -272,7 +272,7 @@ public enum GenericTypeAwareAssigner implements Assigner {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class OfWildcard implements TypeDescription.Generic.Visitor<Boolean> {
             private final TypeDescription.Generic wildcard;

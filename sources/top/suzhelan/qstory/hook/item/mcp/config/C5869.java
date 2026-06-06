@@ -5,16 +5,16 @@ import com.bumptech.glide.AbstractC3056;
 import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.C5175;
-import p052.InterfaceC6554;
-import p325.AbstractC8754;
-import p325.C8755;
-import p325.C8763;
-import p325.InterfaceC8758;
+import p052.InterfaceC6557;
+import p325.AbstractC8757;
+import p325.C8758;
+import p325.C8766;
+import p325.InterfaceC8761;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.mcp.config.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C5869 implements InterfaceC6554 {
+public final /* synthetic */ class C5869 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f16039;
@@ -23,7 +23,7 @@ public final /* synthetic */ class C5869 implements InterfaceC6554 {
         this.f16039 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f16039;
         C5175 c5175 = C5175.f14739;
@@ -33,25 +33,25 @@ public final /* synthetic */ class C5869 implements InterfaceC6554 {
             case 1:
                 break;
             case 2:
-                C8763 c8763 = (C8763) obj;
-                AbstractC3056.m6668(-3540533734428397235L);
-                c8763.getClass();
+                C8766 c8766 = (C8766) obj;
+                AbstractC3056.m6668(-3937805782914172327L);
+                c8766.getClass();
                 C5866.f16023.getClass();
-                ArrayList arrayListM11213 = C5868.m11213();
+                ArrayList arrayListM11214 = C5868.m11214();
                 ArrayList arrayList = new ArrayList();
-                for (Object obj2 : arrayListM11213) {
-                    if (C5868.m11212(((InterfaceC8758) obj2).getId())) {
+                for (Object obj2 : arrayListM11214) {
+                    if (C5868.m11213(((InterfaceC8761) obj2).getId())) {
                         arrayList.add(obj2);
                     }
                 }
                 Iterator it = arrayList.iterator();
                 while (it.hasNext()) {
-                    c8763.m14434(AbstractC8754.m14431(new C5870((InterfaceC8758) it.next(), 3)));
+                    c8766.m14436(AbstractC8757.m14433(new C5870((InterfaceC8761) it.next(), 3)));
                 }
                 break;
             default:
-                C8755 c8755 = (C8755) obj;
-                c8755.m14432(Boolean.TRUE, AbstractC2442.m4573(-3540602977891143347L, c8755, -3540533025758793395L));
+                C8758 c8758 = (C8758) obj;
+                c8758.m14434(Boolean.TRUE, AbstractC2442.m4573(-3937791360413992359L, c8758, -3937806062087046567L));
                 break;
         }
         return c5175;

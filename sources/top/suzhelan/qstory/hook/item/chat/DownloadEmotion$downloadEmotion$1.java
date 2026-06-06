@@ -19,18 +19,18 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p036.AbstractC6350;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p251.AbstractC8170;
-import p257.AbstractC8207;
-import top.suzhelan.qstory.hook.item.C5880;
+import p036.AbstractC6353;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p251.AbstractC8174;
+import p257.AbstractC8210;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "top.suzhelan.qstory.hook.item.chat.DownloadEmotion$downloadEmotion$1", f = "DownloadEmotion.kt", l = {}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.suzhelan.qstory.hook.item.chat.DownloadEmotion$downloadEmotion$1", f = "DownloadEmotion.kt", l = {}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements InterfaceC6550 {
+final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ Activity $activity;
     final /* synthetic */ ArrayList<String> $picMD5List;
     final /* synthetic */ ArrayList<String> $picUrlList;
@@ -52,7 +52,7 @@ final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements I
         return downloadEmotion$downloadEmotion$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((DownloadEmotion$downloadEmotion$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -63,7 +63,7 @@ final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements I
         C5175 c5175 = C5175.f14739;
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         if (this.label != 0) {
-            C5880.m11233(AbstractC3056.m6668(-3540420471845834419L));
+            C5919.m11250(AbstractC3056.m6668(-3937693499584152999L));
             return null;
         }
         AbstractC5184.m10206(obj);
@@ -72,22 +72,22 @@ final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements I
         Activity activity = this.$activity;
         try {
             File externalStoragePublicDirectory = Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_PICTURES);
-            AbstractC3056.m6668(-3540589349959913139L);
+            AbstractC3056.m6668(-3937787104101402023L);
             externalStoragePublicDirectory.getClass();
             ArrayList arrayList3 = new ArrayList();
             Iterator<String> it = arrayList.iterator();
-            AbstractC3056.m6668(-3540419780356099763L);
+            AbstractC3056.m6668(-3937693916195980711L);
             it.getClass();
             while (it.hasNext()) {
                 String next = it.next();
-                AbstractC3056.m6668(-3540420287162240691L);
+                AbstractC3056.m6668(-3937693873246307751L);
                 next.getClass();
                 String str = next;
-                File file = new File(externalStoragePublicDirectory + AbstractC3056.m6668(-3540589749391871667L), arrayList2.get(arrayList.indexOf(str)) + AbstractC8170.m13602(str));
+                File file = new File(externalStoragePublicDirectory + AbstractC3056.m6668(-3937786996727219623L), arrayList2.get(arrayList.indexOf(str)) + AbstractC8174.m13614(str));
                 if (file.exists()) {
                     file.delete();
                 }
-                AbstractC6350.m11904(str, file.getAbsolutePath());
+                AbstractC6353.m11903(str, file.getAbsolutePath());
                 arrayList3.add(file);
             }
             ArrayList arrayList4 = new ArrayList(AbstractC4344.m8832(arrayList3, 10));
@@ -101,10 +101,10 @@ final class DownloadEmotion$downloadEmotion$1 extends SuspendLambda implements I
             objM162 = AbstractC0053.m162(th);
         }
         if (Result.m8758exceptionOrNullimpl(objM162) != null) {
-            AbstractC8207.m13717(AbstractC3056.m6668(-3540589732212002483L), WaitDialog$TYPE.ERROR);
+            AbstractC8210.m13718(AbstractC3056.m6668(-3937786910827873703L), WaitDialog$TYPE.ERROR);
         }
         if (Result.m8762isSuccessimpl(objM162)) {
-            AbstractC8207.m13718(AbstractC3056.m6668(-3540589689262329523L), WaitDialog$TYPE.SUCCESS, 500L);
+            AbstractC8210.m13719(AbstractC3056.m6668(-3937786902237939111L), WaitDialog$TYPE.SUCCESS, 500L);
         }
         return c5175;
     }

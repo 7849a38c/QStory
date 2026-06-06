@@ -7,14 +7,14 @@ import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4344;
 import kotlin.text.AbstractC5138;
 import kotlin.text.AbstractC5143;
-import p236.C8098;
-import p236.C8113;
-import p236.InterfaceC8090;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p236.C8102;
+import p236.C8117;
+import p236.InterfaceC8094;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4165 extends AbstractC3932 {
 
@@ -29,7 +29,7 @@ public final class C4165 extends AbstractC3932 {
         this.f12617 = str2;
         for (int i = 0; i < str2.length(); i++) {
             if (str2.charAt(i) == '/') {
-                C5880.m11230("Multisegment prefix is not supported");
+                C5919.m11249("Multisegment prefix is not supported");
                 throw null;
             }
         }
@@ -57,7 +57,7 @@ public final class C4165 extends AbstractC3932 {
     @Override // io.ktor.client.plugins.AbstractC3932
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final AbstractC4159 mo8329(C4141 c4141, int i) {
-        InterfaceC8090 c8098;
+        InterfaceC8094 c8102;
         String str;
         List list = c4141.f12549;
         String str2 = this.f12617;
@@ -67,15 +67,15 @@ public final class C4165 extends AbstractC3932 {
         }
         String str3 = this.f12618;
         if (str3.length() == 0) {
-            InterfaceC8090.f22338.getClass();
-            c8098 = C8113.f22414;
+            InterfaceC8094.f22340.getClass();
+            c8102 = C8117.f22416;
         } else {
             List listM8792 = AbstractC4343.m8792(i, list);
             ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM8792, 10));
             for (Object obj : listM8792) {
                 int i3 = i2 + 1;
                 if (i2 < 0) {
-                    AbstractC8186.m13661();
+                    AbstractC8189.m13662();
                     throw null;
                 }
                 String strM10169 = (String) obj;
@@ -85,8 +85,8 @@ public final class C4165 extends AbstractC3932 {
                 arrayList.add(strM10169);
                 i2 = i3;
             }
-            c8098 = new C8098(str3, arrayList);
+            c8102 = new C8102(str3, arrayList);
         }
-        return new C4160(i < list.size() ? 0.1d : 0.2d, c8098, list.size() - i);
+        return new C4160(i < list.size() ? 0.1d : 0.2d, c8102, list.size() - i);
     }
 }

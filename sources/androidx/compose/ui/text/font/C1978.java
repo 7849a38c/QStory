@@ -1,7 +1,7 @@
 package androidx.compose.ui.text.font;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.font.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1978 implements InterfaceC1984 {
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -47,7 +47,7 @@ public final class C1978 implements InterfaceC1984 {
             throw r1
         L35:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             return r1
         L3b:
             kotlin.AbstractC5184.m10206(r4)
@@ -55,7 +55,7 @@ public final class C1978 implements InterfaceC1984 {
         L3f:
             kotlin.AbstractC5184.m10206(r4)
             java.lang.String r4 = "Unknown font type: null"
-            top.suzhelan.qstory.hook.item.C5880.m11230(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11249(r4)
             return r1
         */
         throw new UnsupportedOperationException("Method not decompiled: androidx.compose.ui.text.font.C1978.m3689(kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");

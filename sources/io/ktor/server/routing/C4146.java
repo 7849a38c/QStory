@@ -4,10 +4,10 @@ import androidx.appcompat.app.C0076;
 import io.ktor.server.application.InterfaceC4056;
 import io.ktor.server.response.InterfaceC4133;
 import io.ktor.server.response.InterfaceC4135;
-import p236.C8092;
+import p236.C8096;
 
 /* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4146 implements InterfaceC4135 {
 
@@ -42,9 +42,9 @@ public final class C4146 implements InterfaceC4135 {
 
     @Override // io.ktor.server.response.InterfaceC4135
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo396(C8092 c8092) {
-        c8092.getClass();
-        this.f12565.mo396(c8092);
+    public final void mo396(C8096 c8096) {
+        c8096.getClass();
+        this.f12565.mo396(c8096);
     }
 
     @Override // io.ktor.server.response.InterfaceC4135
@@ -55,7 +55,7 @@ public final class C4146 implements InterfaceC4135 {
 
     @Override // io.ktor.server.response.InterfaceC4135
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final C8092 mo398() {
+    public final C8096 mo398() {
         return this.f12565.mo398();
     }
 }

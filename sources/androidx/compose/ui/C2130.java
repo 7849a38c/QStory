@@ -2,11 +2,11 @@ package androidx.compose.ui;
 
 import androidx.activity.AbstractC0053;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2130 implements InterfaceC2129 {
 
@@ -34,8 +34,8 @@ public final class C2130 implements InterfaceC2129 {
     }
 
     public final String toString() {
-        return AbstractC0053.m155(new StringBuilder("["), (String) mo3854("", new InterfaceC6550() { // from class: androidx.compose.ui.CombinedModifier$toString$1
-            @Override // p052.InterfaceC6550
+        return AbstractC0053.m155(new StringBuilder("["), (String) mo3854("", new InterfaceC6553() { // from class: androidx.compose.ui.CombinedModifier$toString$1
+            @Override // p052.InterfaceC6553
             public final String invoke(String str, InterfaceC2124 interfaceC2124) {
                 if (str.length() == 0) {
                     return interfaceC2124.toString();
@@ -47,13 +47,13 @@ public final class C2130 implements InterfaceC2129 {
 
     @Override // androidx.compose.ui.InterfaceC2129
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final Object mo3854(Object obj, InterfaceC6550 interfaceC6550) {
-        return this.f6292.mo3854(this.f6293.mo3854(obj, interfaceC6550), interfaceC6550);
+    public final Object mo3854(Object obj, InterfaceC6553 interfaceC6553) {
+        return this.f6292.mo3854(this.f6293.mo3854(obj, interfaceC6553), interfaceC6553);
     }
 
     @Override // androidx.compose.ui.InterfaceC2129
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo3855(InterfaceC6554 interfaceC6554) {
-        return this.f6293.mo3855(interfaceC6554) && this.f6292.mo3855(interfaceC6554);
+    public final boolean mo3855(InterfaceC6557 interfaceC6557) {
+        return this.f6293.mo3855(interfaceC6557) && this.f6292.mo3855(interfaceC6557);
     }
 }

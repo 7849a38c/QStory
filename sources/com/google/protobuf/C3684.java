@@ -8,10 +8,10 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪苏兰子哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3684 {
 
@@ -48,7 +48,7 @@ public final class C3684 {
         sb.append(", field java type: ");
         sb.append(javaType);
         sb.append(", value type: ");
-        C5880.m11230(AbstractC0053.m146(sb, name, "\n"));
+        C5919.m11249(AbstractC0053.m146(sb, name, "\n"));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
@@ -69,7 +69,7 @@ public final class C3684 {
             return m7941(obj, z);
         }
         if (!(obj instanceof List)) {
-            C5880.m11233(AbstractC2442.m4571(obj, new StringBuilder("Repeated field should contains a List but actually contains type: ")));
+            C5919.m11250(AbstractC2442.m4571(obj, new StringBuilder("Repeated field should contains a List but actually contains type: ")));
             return null;
         }
         List arrayList = (List) obj;
@@ -158,7 +158,7 @@ public final class C3684 {
         List arrayList;
         m7946();
         if (!c3656.mo7819()) {
-            C5880.m11230("addRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("addRepeatedField() can only be called on repeated fields.");
             return;
         }
         this.f11479 = this.f11479 || (obj instanceof InterfaceC3449);
@@ -190,7 +190,7 @@ public final class C3684 {
         boolean z = value instanceof C3382;
         if (interfaceC3680.mo7819()) {
             if (z) {
-                C5880.m11233("Lazy fields can not be repeated");
+                C5919.m11250("Lazy fields can not be repeated");
                 return;
             }
             List arrayList = (List) m7954(interfaceC3680);
@@ -207,7 +207,7 @@ public final class C3684 {
         }
         if (interfaceC3680.mo7817() != WireFormat$JavaType.MESSAGE) {
             if (z) {
-                C5880.m11233("Lazy fields must be message-valued");
+                C5919.m11250("Lazy fields must be message-valued");
                 return;
             } else {
                 this.f11482.put(interfaceC3680, C3679.m7914(value));
@@ -242,7 +242,7 @@ public final class C3684 {
             m7940(c3656, obj);
         } else {
             if (!(obj instanceof List)) {
-                C5880.m11230("Wrong object type used with protocol message reflection.");
+                C5919.m11249("Wrong object type used with protocol message reflection.");
                 return;
             }
             ArrayList arrayList = new ArrayList((List) obj);
@@ -265,7 +265,7 @@ public final class C3684 {
     public final void m7952(C3656 c3656, int i, Object obj) {
         m7946();
         if (!c3656.mo7819()) {
-            C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
             return;
         }
         this.f11479 = this.f11479 || (obj instanceof InterfaceC3449);
@@ -280,7 +280,7 @@ public final class C3684 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final Object m7953(InterfaceC3680 interfaceC3680, int i) {
         if (!interfaceC3680.mo7819()) {
-            C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
             return null;
         }
         Object objM7954 = m7954(interfaceC3680);
@@ -341,7 +341,7 @@ public final class C3684 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final int m7957(C3656 c3656) {
         if (!c3656.mo7819()) {
-            C5880.m11230("getRepeatedFieldCount() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedFieldCount() can only be called on repeated fields.");
             return 0;
         }
         Object objM7954 = m7954(c3656);
@@ -356,7 +356,7 @@ public final class C3684 {
         if (!c3656.mo7819()) {
             return this.f11482.get(c3656) != null;
         }
-        C5880.m11230("hasField() can only be called on non-repeated fields.");
+        C5919.m11249("hasField() can only be called on non-repeated fields.");
         return false;
     }
 }

@@ -4691,28 +4691,28 @@ public final class R {
         public static int material_grey_900 = 0x24060376;
         public static int notification_action_color_filter = 0x24060414;
         public static int notification_icon_bg_color = 0x24060415;
-        public static int primary_dark_material_dark = 0x24060424;
-        public static int primary_dark_material_light = 0x24060425;
-        public static int primary_material_dark = 0x24060426;
-        public static int primary_material_light = 0x24060427;
-        public static int primary_text_default_material_dark = 0x24060428;
-        public static int primary_text_default_material_light = 0x24060429;
-        public static int primary_text_disabled_material_dark = 0x2406042a;
-        public static int primary_text_disabled_material_light = 0x2406042b;
-        public static int ripple_material_dark = 0x24060431;
-        public static int ripple_material_light = 0x24060432;
-        public static int secondary_text_default_material_dark = 0x24060439;
-        public static int secondary_text_default_material_light = 0x2406043a;
-        public static int secondary_text_disabled_material_dark = 0x2406043b;
-        public static int secondary_text_disabled_material_light = 0x2406043c;
-        public static int switch_thumb_disabled_material_dark = 0x24060454;
-        public static int switch_thumb_disabled_material_light = 0x24060455;
-        public static int switch_thumb_material_dark = 0x24060456;
-        public static int switch_thumb_material_light = 0x24060457;
-        public static int switch_thumb_normal_material_dark = 0x24060458;
-        public static int switch_thumb_normal_material_light = 0x24060459;
-        public static int tooltip_background_dark = 0x24060460;
-        public static int tooltip_background_light = 0x24060461;
+        public static int primary_dark_material_dark = 0x24060427;
+        public static int primary_dark_material_light = 0x24060428;
+        public static int primary_material_dark = 0x24060429;
+        public static int primary_material_light = 0x2406042a;
+        public static int primary_text_default_material_dark = 0x2406042b;
+        public static int primary_text_default_material_light = 0x2406042c;
+        public static int primary_text_disabled_material_dark = 0x2406042d;
+        public static int primary_text_disabled_material_light = 0x2406042e;
+        public static int ripple_material_dark = 0x24060434;
+        public static int ripple_material_light = 0x24060435;
+        public static int secondary_text_default_material_dark = 0x2406043c;
+        public static int secondary_text_default_material_light = 0x2406043d;
+        public static int secondary_text_disabled_material_dark = 0x2406043e;
+        public static int secondary_text_disabled_material_light = 0x2406043f;
+        public static int switch_thumb_disabled_material_dark = 0x24060457;
+        public static int switch_thumb_disabled_material_light = 0x24060458;
+        public static int switch_thumb_material_dark = 0x24060459;
+        public static int switch_thumb_material_light = 0x2406045a;
+        public static int switch_thumb_normal_material_dark = 0x2406045b;
+        public static int switch_thumb_normal_material_light = 0x2406045c;
+        public static int tooltip_background_dark = 0x24060463;
+        public static int tooltip_background_light = 0x24060464;
 
         /* JADX INFO: Added by JADX */
         public static final int QQ__res_0x24060001 = 0x24060001;
@@ -6962,169 +6962,172 @@ public final class R {
         public static final int plugin_dialog_text_color = 0x24060422;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_stroke_color = 0x24060423;
+        public static final int plugin_item_card_bg = 0x24060423;
 
         /* JADX INFO: Added by JADX */
-        public static final int rose_dark = 0x24060433;
+        public static final int plugin_item_card_stroke = 0x24060424;
 
         /* JADX INFO: Added by JADX */
-        public static final int rose_light = 0x24060434;
+        public static final int plugin_item_glow_shadow = 0x24060425;
 
         /* JADX INFO: Added by JADX */
-        public static final int sapphire_dark = 0x24060435;
+        public static final int plugin_stroke_color = 0x24060426;
 
         /* JADX INFO: Added by JADX */
-        public static final int sapphire_light = 0x24060436;
+        public static final int rose_dark = 0x24060436;
 
         /* JADX INFO: Added by JADX */
-        public static final int sea_blue = 0x24060437;
+        public static final int rose_light = 0x24060437;
 
         /* JADX INFO: Added by JADX */
-        public static final int sea_blue_dark = 0x24060438;
+        public static final int sapphire_dark = 0x24060438;
 
         /* JADX INFO: Added by JADX */
-        public static final int shadow_gray = 0x2406043d;
+        public static final int sapphire_light = 0x24060439;
 
         /* JADX INFO: Added by JADX */
-        public static final int shadow_gray_dark = 0x2406043e;
+        public static final int sea_blue = 0x2406043a;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_bg = 0x2406043f;
+        public static final int sea_blue_dark = 0x2406043b;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_glow = 0x24060440;
+        public static final int shadow_gray = 0x24060440;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_gradient_end = 0x24060441;
+        public static final int shadow_gray_dark = 0x24060441;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_gradient_start = 0x24060442;
+        public static final int simple_loading_dialog_bg = 0x24060442;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_progress = 0x24060443;
+        public static final int simple_loading_dialog_glow = 0x24060443;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_stroke = 0x24060444;
+        public static final int simple_loading_dialog_gradient_end = 0x24060444;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_text = 0x24060445;
+        public static final int simple_loading_dialog_gradient_start = 0x24060445;
 
         /* JADX INFO: Added by JADX */
-        public static final int smoothie_purple = 0x24060446;
+        public static final int simple_loading_dialog_progress = 0x24060446;
 
         /* JADX INFO: Added by JADX */
-        public static final int smoothie_purple_dark = 0x24060447;
+        public static final int simple_loading_dialog_stroke = 0x24060447;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_background = 0x2406044a;
+        public static final int simple_loading_dialog_text = 0x24060448;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_border = 0x2406044b;
+        public static final int smoothie_purple = 0x24060449;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_selected_background = 0x2406044c;
+        public static final int smoothie_purple_dark = 0x2406044a;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_selected_border = 0x2406044d;
+        public static final int sticker_dir_background = 0x2406044d;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_selected_text = 0x2406044e;
+        public static final int sticker_dir_border = 0x2406044e;
 
         /* JADX INFO: Added by JADX */
-        public static final int sticker_dir_text = 0x2406044f;
+        public static final int sticker_dir_selected_background = 0x2406044f;
 
         /* JADX INFO: Added by JADX */
-        public static final int sunset_orange = 0x24060450;
+        public static final int sticker_dir_selected_border = 0x24060450;
 
         /* JADX INFO: Added by JADX */
-        public static final int sunset_orange_dark = 0x24060451;
+        public static final int sticker_dir_selected_text = 0x24060451;
 
         /* JADX INFO: Added by JADX */
-        public static final int sunset_purple = 0x24060452;
+        public static final int sticker_dir_text = 0x24060452;
 
         /* JADX INFO: Added by JADX */
-        public static final int sunset_purple_dark = 0x24060453;
+        public static final int sunset_orange = 0x24060453;
 
         /* JADX INFO: Added by JADX */
-        public static final int teal_200 = 0x2406045a;
+        public static final int sunset_orange_dark = 0x24060454;
 
         /* JADX INFO: Added by JADX */
-        public static final int teal_700 = 0x2406045b;
+        public static final int sunset_purple = 0x24060455;
 
         /* JADX INFO: Added by JADX */
-        public static final int text_color = 0x2406045c;
+        public static final int sunset_purple_dark = 0x24060456;
 
         /* JADX INFO: Added by JADX */
-        public static final int title_bar_end = 0x2406045d;
+        public static final int teal_200 = 0x2406045d;
 
         /* JADX INFO: Added by JADX */
-        public static final int title_bar_start = 0x2406045e;
+        public static final int teal_700 = 0x2406045e;
 
         /* JADX INFO: Added by JADX */
-        public static final int title_text_color = 0x2406045f;
+        public static final int text_color = 0x2406045f;
 
         /* JADX INFO: Added by JADX */
-        public static final int translucent = 0x24060462;
+        public static final int title_bar_end = 0x24060460;
 
         /* JADX INFO: Added by JADX */
-        public static final int transparent = 0x24060463;
+        public static final int title_bar_start = 0x24060461;
 
         /* JADX INFO: Added by JADX */
-        public static final int tropical_blue = 0x24060464;
+        public static final int title_text_color = 0x24060462;
 
         /* JADX INFO: Added by JADX */
-        public static final int tropical_blue_dark = 0x24060465;
+        public static final int translucent = 0x24060465;
 
         /* JADX INFO: Added by JADX */
-        public static final int vector_tint_color = 0x24060466;
+        public static final int transparent = 0x24060466;
 
         /* JADX INFO: Added by JADX */
-        public static final int vector_tint_theme_color = 0x24060467;
+        public static final int tropical_blue = 0x24060467;
 
         /* JADX INFO: Added by JADX */
-        public static final int vip_color = 0x24060468;
+        public static final int tropical_blue_dark = 0x24060468;
 
         /* JADX INFO: Added by JADX */
-        public static final int warning = 0x24060469;
+        public static final int vector_tint_color = 0x24060469;
 
         /* JADX INFO: Added by JADX */
-        public static final int white = 0x2406046a;
+        public static final int vector_tint_theme_color = 0x2406046a;
 
         /* JADX INFO: Added by JADX */
-        public static final int white10 = 0x2406046b;
+        public static final int vip_color = 0x2406046b;
 
         /* JADX INFO: Added by JADX */
-        public static final int white60 = 0x24060472;
+        public static final int warning = 0x2406046c;
 
         /* JADX INFO: Added by JADX */
-        public static final int white70 = 0x24060473;
+        public static final int white = 0x2406046d;
 
         /* JADX INFO: Added by JADX */
-        public static final int white80 = 0x24060475;
+        public static final int white10 = 0x2406046e;
 
         /* JADX INFO: Added by JADX */
-        public static final int white90 = 0x24060476;
+        public static final int white60 = 0x24060475;
 
         /* JADX INFO: Added by JADX */
-        public static final int ___res_0x24060479 = 0x24060479;
+        public static final int white70 = 0x24060476;
 
         /* JADX INFO: Added by JADX */
-        public static final int ____res_0x2406047a = 0x2406047a;
+        public static final int white80 = 0x24060478;
 
         /* JADX INFO: Added by JADX */
-        public static final int ___res_0x2406047b = 0x2406047b;
+        public static final int white90 = 0x24060479;
 
         /* JADX INFO: Added by JADX */
-        public static final int ___res_0x24060480 = 0x24060480;
+        public static final int ___res_0x2406047c = 0x2406047c;
 
         /* JADX INFO: Added by JADX */
-        public static final int ___res_0x24060482 = 0x24060482;
+        public static final int ____res_0x2406047d = 0x2406047d;
 
         /* JADX INFO: Added by JADX */
-        public static final int ____res_0x24060484 = 0x24060484;
+        public static final int ___res_0x2406047e = 0x2406047e;
 
         /* JADX INFO: Added by JADX */
-        public static final int ___res_0x24060486 = 0x24060486;
+        public static final int ___res_0x24060483 = 0x24060483;
+
+        /* JADX INFO: Added by JADX */
+        public static final int ___res_0x24060485 = 0x24060485;
 
         /* JADX INFO: Added by JADX */
         public static final int ____res_0x24060487 = 0x24060487;
@@ -7134,6 +7137,12 @@ public final class R {
 
         /* JADX INFO: Added by JADX */
         public static final int ____res_0x2406048a = 0x2406048a;
+
+        /* JADX INFO: Added by JADX */
+        public static final int ___res_0x2406048c = 0x2406048c;
+
+        /* JADX INFO: Added by JADX */
+        public static final int ____res_0x2406048d = 0x2406048d;
 
         private color() {
         }
@@ -10523,77 +10532,77 @@ public final class R {
         public static int expand_activities_button = 0x24090157;
         public static int expanded_menu = 0x24090158;
         public static int forever = 0x24090169;
-        public static int group_divider = 0x24090178;
-        public static int home = 0x24090186;
-        public static int icon = 0x2409018e;
-        public static int icon_group = 0x2409018f;
-        public static int image = 0x24090193;
-        public static int info = 0x2409019d;
-        public static int italic = 0x240901a3;
-        public static int line1 = 0x240901ce;
-        public static int line3 = 0x240901cf;
-        public static int listMode = 0x240901d2;
-        public static int list_item = 0x240901d3;
-        public static int message = 0x24090209;
-        public static int multiply = 0x24090231;
-        public static int none = 0x24090247;
-        public static int normal = 0x24090248;
-        public static int notification_background = 0x2409024a;
-        public static int notification_main_column = 0x2409024b;
-        public static int notification_main_column_container = 0x2409024c;
-        public static int off = 0x2409024e;
-        public static int on = 0x2409024f;
-        public static int parentPanel = 0x2409026f;
-        public static int progress_circular = 0x240902a3;
-        public static int progress_horizontal = 0x240902a4;
-        public static int radio = 0x240902a6;
-        public static int right_icon = 0x240902b6;
-        public static int right_side = 0x240902b7;
-        public static int screen = 0x240902d5;
-        public static int scrollIndicatorDown = 0x240902d8;
-        public static int scrollIndicatorUp = 0x240902d9;
-        public static int scrollView = 0x240902da;
-        public static int search_badge = 0x240902dd;
-        public static int search_bar = 0x240902de;
-        public static int search_button = 0x240902df;
-        public static int search_close_btn = 0x240902e0;
-        public static int search_edit_frame = 0x240902e1;
-        public static int search_go_btn = 0x240902e2;
-        public static int search_mag_icon = 0x240902e3;
-        public static int search_plate = 0x240902e4;
-        public static int search_src_text = 0x240902e5;
-        public static int search_voice_btn = 0x240902e6;
-        public static int select_dialog_listview = 0x240902e7;
-        public static int shortcut = 0x240902f2;
-        public static int spacer = 0x24090314;
-        public static int split_action_bar = 0x24090317;
-        public static int src_atop = 0x2409031f;
-        public static int src_in = 0x24090320;
-        public static int src_over = 0x24090321;
-        public static int submenuarrow = 0x2409032d;
-        public static int submit_area = 0x2409032e;
-        public static int tabMode = 0x24090335;
-        public static int tag_accessibility_actions = 0x24090336;
-        public static int tag_accessibility_clickable_spans = 0x24090337;
-        public static int tag_accessibility_heading = 0x24090338;
-        public static int tag_accessibility_pane_title = 0x24090339;
-        public static int tag_screen_reader_focusable = 0x2409033e;
-        public static int tag_transition_group = 0x24090343;
-        public static int tag_unhandled_key_event_manager = 0x24090344;
-        public static int tag_unhandled_key_listeners = 0x24090345;
-        public static int text = 0x24090347;
-        public static int text2 = 0x24090348;
-        public static int textSpacerNoButtons = 0x2409034a;
-        public static int textSpacerNoTitle = 0x2409034b;
-        public static int time = 0x24090357;
-        public static int title = 0x24090359;
-        public static int titleDividerNoCustom = 0x2409035a;
-        public static int title_template = 0x2409035c;
-        public static int topPanel = 0x2409035f;
-        public static int unchecked = 0x240903b8;
-        public static int uniform = 0x240903b9;
-        public static int up = 0x240903bb;
-        public static int wrap_content = 0x240903d8;
+        public static int group_divider = 0x24090179;
+        public static int home = 0x24090187;
+        public static int icon = 0x2409018f;
+        public static int icon_group = 0x24090190;
+        public static int image = 0x24090194;
+        public static int info = 0x2409019e;
+        public static int italic = 0x240901a4;
+        public static int line1 = 0x240901cf;
+        public static int line3 = 0x240901d0;
+        public static int listMode = 0x240901d3;
+        public static int list_item = 0x240901d4;
+        public static int message = 0x2409020a;
+        public static int multiply = 0x24090232;
+        public static int none = 0x24090248;
+        public static int normal = 0x24090249;
+        public static int notification_background = 0x2409024b;
+        public static int notification_main_column = 0x2409024c;
+        public static int notification_main_column_container = 0x2409024d;
+        public static int off = 0x2409024f;
+        public static int on = 0x24090250;
+        public static int parentPanel = 0x24090270;
+        public static int progress_circular = 0x240902a4;
+        public static int progress_horizontal = 0x240902a5;
+        public static int radio = 0x240902a7;
+        public static int right_icon = 0x240902b7;
+        public static int right_side = 0x240902b8;
+        public static int screen = 0x240902d6;
+        public static int scrollIndicatorDown = 0x240902d9;
+        public static int scrollIndicatorUp = 0x240902da;
+        public static int scrollView = 0x240902db;
+        public static int search_badge = 0x240902de;
+        public static int search_bar = 0x240902df;
+        public static int search_button = 0x240902e0;
+        public static int search_close_btn = 0x240902e1;
+        public static int search_edit_frame = 0x240902e2;
+        public static int search_go_btn = 0x240902e3;
+        public static int search_mag_icon = 0x240902e4;
+        public static int search_plate = 0x240902e5;
+        public static int search_src_text = 0x240902e6;
+        public static int search_voice_btn = 0x240902e7;
+        public static int select_dialog_listview = 0x240902e8;
+        public static int shortcut = 0x240902f3;
+        public static int spacer = 0x24090315;
+        public static int split_action_bar = 0x24090318;
+        public static int src_atop = 0x24090320;
+        public static int src_in = 0x24090321;
+        public static int src_over = 0x24090322;
+        public static int submenuarrow = 0x2409032e;
+        public static int submit_area = 0x2409032f;
+        public static int tabMode = 0x24090336;
+        public static int tag_accessibility_actions = 0x24090337;
+        public static int tag_accessibility_clickable_spans = 0x24090338;
+        public static int tag_accessibility_heading = 0x24090339;
+        public static int tag_accessibility_pane_title = 0x2409033a;
+        public static int tag_screen_reader_focusable = 0x2409033f;
+        public static int tag_transition_group = 0x24090344;
+        public static int tag_unhandled_key_event_manager = 0x24090345;
+        public static int tag_unhandled_key_listeners = 0x24090346;
+        public static int text = 0x24090348;
+        public static int text2 = 0x24090349;
+        public static int textSpacerNoButtons = 0x2409034b;
+        public static int textSpacerNoTitle = 0x2409034c;
+        public static int time = 0x24090358;
+        public static int title = 0x2409035a;
+        public static int titleDividerNoCustom = 0x2409035b;
+        public static int title_template = 0x2409035d;
+        public static int topPanel = 0x24090360;
+        public static int unchecked = 0x240903ba;
+        public static int uniform = 0x240903bb;
+        public static int up = 0x240903bd;
+        public static int wrap_content = 0x240903da;
 
         /* JADX INFO: Added by JADX */
         public static final int ALT = 0x24090000;
@@ -11493,1663 +11502,1669 @@ public final class R {
         public static final int glide_custom_view_target_tag = 0x24090171;
 
         /* JADX INFO: Added by JADX */
-        public static final int goToUpdate = 0x24090172;
+        public static final int glow_tip_container = 0x24090172;
 
         /* JADX INFO: Added by JADX */
-        public static final int gone = 0x24090173;
+        public static final int goToUpdate = 0x24090173;
 
         /* JADX INFO: Added by JADX */
-        public static final int grab_fail_toast = 0x24090174;
+        public static final int gone = 0x24090174;
 
         /* JADX INFO: Added by JADX */
-        public static final int grab_hb_toast = 0x24090175;
+        public static final int grab_fail_toast = 0x24090175;
 
         /* JADX INFO: Added by JADX */
-        public static final int graph = 0x24090176;
+        public static final int grab_hb_toast = 0x24090176;
 
         /* JADX INFO: Added by JADX */
-        public static final int graph_wrap = 0x24090177;
+        public static final int graph = 0x24090177;
 
         /* JADX INFO: Added by JADX */
-        public static final int group_name_text = 0x24090179;
+        public static final int graph_wrap = 0x24090178;
 
         /* JADX INFO: Added by JADX */
-        public static final int grouping = 0x2409017a;
+        public static final int group_name_text = 0x2409017a;
 
         /* JADX INFO: Added by JADX */
-        public static final int groups = 0x2409017b;
+        public static final int grouping = 0x2409017b;
 
         /* JADX INFO: Added by JADX */
-        public static final int guideline = 0x2409017c;
+        public static final int groups = 0x2409017c;
 
         /* JADX INFO: Added by JADX */
-        public static final int hb_average = 0x2409017d;
+        public static final int guideline = 0x2409017d;
 
         /* JADX INFO: Added by JADX */
-        public static final int hb_reply = 0x2409017e;
+        public static final int hb_average = 0x2409017e;
 
         /* JADX INFO: Added by JADX */
-        public static final int hb_reply_delay = 0x2409017f;
+        public static final int hb_reply = 0x2409017f;
 
         /* JADX INFO: Added by JADX */
-        public static final int header_title = 0x24090180;
+        public static final int hb_reply_delay = 0x24090180;
 
         /* JADX INFO: Added by JADX */
-        public static final int hidden = 0x24090181;
+        public static final int header_title = 0x24090181;
 
         /* JADX INFO: Added by JADX */
-        public static final int hide_graphics_layer_in_inspector_tag = 0x24090182;
+        public static final int hidden = 0x24090182;
 
         /* JADX INFO: Added by JADX */
-        public static final int hide_ime_id = 0x24090183;
+        public static final int hide_graphics_layer_in_inspector_tag = 0x24090183;
 
         /* JADX INFO: Added by JADX */
-        public static final int hide_in_inspector_tag = 0x24090184;
+        public static final int hide_ime_id = 0x24090184;
 
         /* JADX INFO: Added by JADX */
-        public static final int hideable = 0x24090185;
+        public static final int hide_in_inspector_tag = 0x24090185;
 
         /* JADX INFO: Added by JADX */
-        public static final int homeAsUp = 0x24090187;
+        public static final int hideable = 0x24090186;
 
         /* JADX INFO: Added by JADX */
-        public static final int honorRequest = 0x24090188;
+        public static final int homeAsUp = 0x24090188;
 
         /* JADX INFO: Added by JADX */
-        public static final int horizontal = 0x24090189;
+        public static final int honorRequest = 0x24090189;
 
         /* JADX INFO: Added by JADX */
-        public static final int horizontal_only = 0x2409018a;
+        public static final int horizontal = 0x2409018a;
 
         /* JADX INFO: Added by JADX */
-        public static final int hsv_sticker_preview = 0x2409018b;
+        public static final int horizontal_only = 0x2409018b;
 
         /* JADX INFO: Added by JADX */
-        public static final int ic_top_left = 0x2409018c;
+        public static final int hsv_sticker_preview = 0x2409018c;
 
         /* JADX INFO: Added by JADX */
-        public static final int ic_top_search = 0x2409018d;
+        public static final int ic_top_left = 0x2409018d;
 
         /* JADX INFO: Added by JADX */
-        public static final int ifRoom = 0x24090190;
+        public static final int ic_top_search = 0x2409018e;
 
         /* JADX INFO: Added by JADX */
-        public static final int ignore = 0x24090191;
+        public static final int ifRoom = 0x24090191;
 
         /* JADX INFO: Added by JADX */
-        public static final int ignoreRequest = 0x24090192;
+        public static final int ignore = 0x24090192;
 
         /* JADX INFO: Added by JADX */
-        public static final int img_dialogx_menu_icon = 0x24090194;
+        public static final int ignoreRequest = 0x24090193;
 
         /* JADX INFO: Added by JADX */
-        public static final int img_dialogx_menu_selection = 0x24090195;
+        public static final int img_dialogx_menu_icon = 0x24090195;
 
         /* JADX INFO: Added by JADX */
-        public static final int img_dialogx_pop_icon = 0x24090196;
+        public static final int img_dialogx_menu_selection = 0x24090196;
 
         /* JADX INFO: Added by JADX */
-        public static final int img_tab = 0x24090197;
+        public static final int img_dialogx_pop_icon = 0x24090197;
 
         /* JADX INFO: Added by JADX */
-        public static final int img_zoom_activity = 0x24090198;
+        public static final int img_tab = 0x24090198;
 
         /* JADX INFO: Added by JADX */
-        public static final int immediateStop = 0x24090199;
+        public static final int img_zoom_activity = 0x24090199;
 
         /* JADX INFO: Added by JADX */
-        public static final int included = 0x2409019a;
+        public static final int immediateStop = 0x2409019a;
 
         /* JADX INFO: Added by JADX */
-        public static final int indeterminate = 0x2409019b;
+        public static final int included = 0x2409019b;
 
         /* JADX INFO: Added by JADX */
-        public static final int indirect = 0x2409019c;
+        public static final int indeterminate = 0x2409019c;
 
         /* JADX INFO: Added by JADX */
-        public static final int inspection_slot_table_set = 0x2409019e;
+        public static final int indirect = 0x2409019d;
 
         /* JADX INFO: Added by JADX */
-        public static final int installButton = 0x2409019f;
+        public static final int inspection_slot_table_set = 0x2409019f;
 
         /* JADX INFO: Added by JADX */
-        public static final int invisible = 0x240901a0;
+        public static final int installButton = 0x240901a0;
 
         /* JADX INFO: Added by JADX */
-        public static final int inward = 0x240901a1;
+        public static final int invisible = 0x240901a1;
 
         /* JADX INFO: Added by JADX */
-        public static final int is_pooling_container_tag = 0x240901a2;
+        public static final int inward = 0x240901a2;
 
         /* JADX INFO: Added by JADX */
-        public static final int itemList_container = 0x240901a4;
+        public static final int is_pooling_container_tag = 0x240901a3;
 
         /* JADX INFO: Added by JADX */
-        public static final int item_left_text = 0x240901a5;
+        public static final int itemList_container = 0x240901a5;
 
         /* JADX INFO: Added by JADX */
-        public static final int item_left_tips_text = 0x240901a6;
+        public static final int item_left_text = 0x240901a6;
 
         /* JADX INFO: Added by JADX */
-        public static final int item_list_view = 0x240901a7;
+        public static final int item_left_tips_text = 0x240901a7;
 
         /* JADX INFO: Added by JADX */
-        public static final int item_repeat = 0x240901a8;
+        public static final int item_list_view = 0x240901a8;
 
         /* JADX INFO: Added by JADX */
-        public static final int item_touch_helper_previous_elevation = 0x240901a9;
+        public static final int item_repeat = 0x240901a9;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_action_icon = 0x240901aa;
+        public static final int item_touch_helper_previous_elevation = 0x240901aa;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_clear = 0x240901ab;
+        public static final int iv_action_icon = 0x240901ab;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_cover = 0x240901ac;
+        public static final int iv_clear = 0x240901ac;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_cover_arrow = 0x240901ad;
+        public static final int iv_cover = 0x240901ad;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_cover_check = 0x240901ae;
+        public static final int iv_cover_arrow = 0x240901ae;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_cover_preview = 0x240901af;
+        public static final int iv_cover_check = 0x240901af;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_cover_thumb = 0x240901b0;
+        public static final int iv_cover_preview = 0x240901b0;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_detail_cover = 0x240901b1;
+        public static final int iv_cover_thumb = 0x240901b1;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_friend_avatar = 0x240901b2;
+        public static final int iv_detail_cover = 0x240901b2;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_group_arrow = 0x240901b3;
+        public static final int iv_friend_avatar = 0x240901b3;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_group_checkbox = 0x240901b4;
+        public static final int iv_group_arrow = 0x240901b4;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_image = 0x240901b5;
+        public static final int iv_group_checkbox = 0x240901b5;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_mcp_drag = 0x240901b6;
+        public static final int iv_image = 0x240901b6;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_message_type_icon = 0x240901b7;
+        public static final int iv_mcp_drag = 0x240901b7;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_single_preview = 0x240901b8;
+        public static final int iv_message_type_icon = 0x240901b8;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_sticker_img = 0x240901b9;
+        public static final int iv_single_preview = 0x240901b9;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_troop_avatar = 0x240901ba;
+        public static final int iv_sticker_img = 0x240901ba;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_unread_indicator = 0x240901bb;
+        public static final int iv_troop_avatar = 0x240901bb;
 
         /* JADX INFO: Added by JADX */
-        public static final int iv_upload_cover = 0x240901bc;
+        public static final int iv_unread_indicator = 0x240901bc;
 
         /* JADX INFO: Added by JADX */
-        public static final int jumpCut = 0x240901bd;
+        public static final int iv_upload_cover = 0x240901bd;
 
         /* JADX INFO: Added by JADX */
-        public static final int jumpToEnd = 0x240901be;
+        public static final int jumpCut = 0x240901be;
 
         /* JADX INFO: Added by JADX */
-        public static final int jumpToStart = 0x240901bf;
+        public static final int jumpToEnd = 0x240901bf;
 
         /* JADX INFO: Added by JADX */
-        public static final int label_upload_author = 0x240901c0;
+        public static final int jumpToStart = 0x240901c0;
 
         /* JADX INFO: Added by JADX */
-        public static final int label_upload_desc = 0x240901c1;
+        public static final int label_upload_author = 0x240901c1;
 
         /* JADX INFO: Added by JADX */
-        public static final int label_upload_tags = 0x240901c2;
+        public static final int label_upload_desc = 0x240901c2;
 
         /* JADX INFO: Added by JADX */
-        public static final int labeled = 0x240901c3;
+        public static final int label_upload_tags = 0x240901c3;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout = 0x240901c4;
+        public static final int labeled = 0x240901c4;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_history = 0x240901c5;
+        public static final int layout = 0x240901c5;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_upload_nickname = 0x240901c6;
+        public static final int layout_history = 0x240901c6;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_upload_uin = 0x240901c7;
+        public static final int layout_upload_nickname = 0x240901c7;
 
         /* JADX INFO: Added by JADX */
-        public static final int left = 0x240901c8;
+        public static final int layout_upload_uin = 0x240901c8;
 
         /* JADX INFO: Added by JADX */
-        public static final int leftToRight = 0x240901c9;
+        public static final int left = 0x240901c9;
 
         /* JADX INFO: Added by JADX */
-        public static final int legacy = 0x240901ca;
+        public static final int leftToRight = 0x240901ca;
 
         /* JADX INFO: Added by JADX */
-        public static final int limit_inflatedId = 0x240901cb;
+        public static final int legacy = 0x240901cb;
 
         /* JADX INFO: Added by JADX */
-        public static final int limit_layout_view_stub = 0x240901cc;
+        public static final int limit_inflatedId = 0x240901cc;
 
         /* JADX INFO: Added by JADX */
-        public static final int limit_text = 0x240901cd;
+        public static final int limit_layout_view_stub = 0x240901cd;
 
         /* JADX INFO: Added by JADX */
-        public static final int linear = 0x240901d0;
+        public static final int limit_text = 0x240901ce;
 
         /* JADX INFO: Added by JADX */
-        public static final int listMenu = 0x240901d1;
+        public static final int linear = 0x240901d1;
 
         /* JADX INFO: Added by JADX */
-        public static final int listview = 0x240901d4;
+        public static final int listMenu = 0x240901d2;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_cover_preview = 0x240901d5;
+        public static final int listview = 0x240901d5;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_dir_list = 0x240901d6;
+        public static final int ll_cover_preview = 0x240901d6;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_dir_sort = 0x240901d7;
+        public static final int ll_dir_list = 0x240901d7;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_file_sort = 0x240901d8;
+        public static final int ll_dir_sort = 0x240901d8;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_keep_open = 0x240901d9;
+        public static final int ll_file_sort = 0x240901d9;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_sticker_container = 0x240901da;
+        public static final int ll_keep_open = 0x240901da;
 
         /* JADX INFO: Added by JADX */
-        public static final int ll_thumbnails = 0x240901db;
+        public static final int ll_sticker_container = 0x240901db;
 
         /* JADX INFO: Added by JADX */
-        public static final int loadProgress = 0x240901dc;
+        public static final int ll_thumbnails = 0x240901dc;
 
         /* JADX INFO: Added by JADX */
-        public static final int load_more_load_complete_view = 0x240901dd;
+        public static final int loadProgress = 0x240901dd;
 
         /* JADX INFO: Added by JADX */
-        public static final int load_more_load_end_view = 0x240901de;
+        public static final int load_more_load_complete_view = 0x240901de;
 
         /* JADX INFO: Added by JADX */
-        public static final int load_more_load_fail_view = 0x240901df;
+        public static final int load_more_load_end_view = 0x240901df;
 
         /* JADX INFO: Added by JADX */
-        public static final int load_more_loading_view = 0x240901e0;
+        public static final int load_more_load_fail_view = 0x240901e0;
 
         /* JADX INFO: Added by JADX */
-        public static final int loading_progress = 0x240901e1;
+        public static final int load_more_loading_view = 0x240901e1;
 
         /* JADX INFO: Added by JADX */
-        public static final int loading_text = 0x240901e2;
+        public static final int loading_progress = 0x240901e2;
 
         /* JADX INFO: Added by JADX */
-        public static final int loadview = 0x240901e3;
+        public static final int loading_text = 0x240901e3;
 
         /* JADX INFO: Added by JADX */
-        public static final int locale = 0x240901e4;
+        public static final int loadview = 0x240901e4;
 
         /* JADX INFO: Added by JADX */
-        public static final int ltr = 0x240901e5;
+        public static final int locale = 0x240901e5;
 
         /* JADX INFO: Added by JADX */
-        public static final int m3_side_sheet = 0x240901e6;
+        public static final int ltr = 0x240901e6;
 
         /* JADX INFO: Added by JADX */
-        public static final int main_item_text = 0x240901e7;
+        public static final int m3_side_sheet = 0x240901e7;
 
         /* JADX INFO: Added by JADX */
-        public static final int marquee = 0x240901e8;
+        public static final int main_item_text = 0x240901e8;
 
         /* JADX INFO: Added by JADX */
-        public static final int masked = 0x240901e9;
+        public static final int marquee = 0x240901e9;
 
         /* JADX INFO: Added by JADX */
-        public static final int match_constraint = 0x240901ea;
+        public static final int masked = 0x240901ea;
 
         /* JADX INFO: Added by JADX */
-        public static final int match_parent = 0x240901eb;
+        public static final int match_constraint = 0x240901eb;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_display = 0x240901ec;
+        public static final int match_parent = 0x240901ec;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_display_and_toggle = 0x240901ed;
+        public static final int material_clock_display = 0x240901ed;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_face = 0x240901ee;
+        public static final int material_clock_display_and_toggle = 0x240901ee;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_hand = 0x240901ef;
+        public static final int material_clock_face = 0x240901ef;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_level = 0x240901f0;
+        public static final int material_clock_hand = 0x240901f0;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_period_am_button = 0x240901f1;
+        public static final int material_clock_level = 0x240901f1;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_period_pm_button = 0x240901f2;
+        public static final int material_clock_period_am_button = 0x240901f2;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_period_toggle = 0x240901f3;
+        public static final int material_clock_period_pm_button = 0x240901f3;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_hour_text_input = 0x240901f4;
+        public static final int material_clock_period_toggle = 0x240901f4;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_hour_tv = 0x240901f5;
+        public static final int material_hour_text_input = 0x240901f5;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_label = 0x240901f6;
+        public static final int material_hour_tv = 0x240901f6;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_minute_text_input = 0x240901f7;
+        public static final int material_label = 0x240901f7;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_minute_tv = 0x240901f8;
+        public static final int material_minute_text_input = 0x240901f8;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_textinput_timepicker = 0x240901f9;
+        public static final int material_minute_tv = 0x240901f9;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_cancel_button = 0x240901fa;
+        public static final int material_textinput_timepicker = 0x240901fa;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_container = 0x240901fb;
+        public static final int material_timepicker_cancel_button = 0x240901fb;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_mode_button = 0x240901fc;
+        public static final int material_timepicker_container = 0x240901fc;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_ok_button = 0x240901fd;
+        public static final int material_timepicker_mode_button = 0x240901fd;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_view = 0x240901fe;
+        public static final int material_timepicker_ok_button = 0x240901fe;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_value_index = 0x240901ff;
+        public static final int material_timepicker_view = 0x240901ff;
 
         /* JADX INFO: Added by JADX */
-        public static final int matrix = 0x24090200;
+        public static final int material_value_index = 0x24090200;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu = 0x24090201;
+        public static final int matrix = 0x24090201;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_date = 0x24090202;
+        public static final int menu = 0x24090202;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_download_asc = 0x24090203;
+        public static final int menu_sort_by_date = 0x24090203;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_download_desc = 0x24090204;
+        public static final int menu_sort_by_download_asc = 0x24090204;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_latest = 0x24090205;
+        public static final int menu_sort_by_download_desc = 0x24090205;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_popular = 0x24090206;
+        public static final int menu_sort_by_latest = 0x24090206;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_random = 0x24090207;
+        public static final int menu_sort_by_popular = 0x24090207;
 
         /* JADX INFO: Added by JADX */
-        public static final int menu_sort_by_time = 0x24090208;
+        public static final int menu_sort_by_random = 0x24090208;
 
         /* JADX INFO: Added by JADX */
-        public static final int messageTextPrefix_edit = 0x2409020a;
+        public static final int menu_sort_by_time = 0x24090209;
 
         /* JADX INFO: Added by JADX */
-        public static final int messageTextSuffix_edit = 0x2409020b;
+        public static final int messageTextPrefix_edit = 0x2409020b;
 
         /* JADX INFO: Added by JADX */
-        public static final int message_card = 0x2409020c;
+        public static final int messageTextSuffix_edit = 0x2409020c;
 
         /* JADX INFO: Added by JADX */
-        public static final int middle = 0x2409020d;
+        public static final int message_card = 0x2409020d;
 
         /* JADX INFO: Added by JADX */
-        public static final int mini = 0x2409020e;
+        public static final int middle = 0x2409020e;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_grid = 0x2409020f;
+        public static final int mini = 0x2409020f;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_navigation_bar = 0x24090210;
+        public static final int month_grid = 0x24090210;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_navigation_fragment_toggle = 0x24090211;
+        public static final int month_navigation_bar = 0x24090211;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_navigation_next = 0x24090212;
+        public static final int month_navigation_fragment_toggle = 0x24090212;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_navigation_previous = 0x24090213;
+        public static final int month_navigation_next = 0x24090213;
 
         /* JADX INFO: Added by JADX */
-        public static final int month_title = 0x24090214;
+        public static final int month_navigation_previous = 0x24090214;
 
         /* JADX INFO: Added by JADX */
-        public static final int motion_base = 0x24090215;
+        public static final int month_title = 0x24090215;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_day_selector_frame = 0x24090216;
+        public static final int motion_base = 0x24090216;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_days_of_week = 0x24090217;
+        public static final int mtrl_calendar_day_selector_frame = 0x24090217;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_frame = 0x24090218;
+        public static final int mtrl_calendar_days_of_week = 0x24090218;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_main_pane = 0x24090219;
+        public static final int mtrl_calendar_frame = 0x24090219;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_months = 0x2409021a;
+        public static final int mtrl_calendar_main_pane = 0x2409021a;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_selection_frame = 0x2409021b;
+        public static final int mtrl_calendar_months = 0x2409021b;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_text_input_frame = 0x2409021c;
+        public static final int mtrl_calendar_selection_frame = 0x2409021c;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_year_selector_frame = 0x2409021d;
+        public static final int mtrl_calendar_text_input_frame = 0x2409021d;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_card_checked_layer_id = 0x2409021e;
+        public static final int mtrl_calendar_year_selector_frame = 0x2409021e;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_child_content_container = 0x2409021f;
+        public static final int mtrl_card_checked_layer_id = 0x2409021f;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_internal_children_alpha_tag = 0x24090220;
+        public static final int mtrl_child_content_container = 0x24090220;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_motion_snapshot_view = 0x24090221;
+        public static final int mtrl_internal_children_alpha_tag = 0x24090221;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_edit_text_date = 0x24090222;
+        public static final int mtrl_motion_snapshot_view = 0x24090222;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_edit_text_range_end = 0x24090223;
+        public static final int mtrl_picker_edit_text_date = 0x24090223;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_edit_text_range_start = 0x24090224;
+        public static final int mtrl_picker_edit_text_range_end = 0x24090224;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_fullscreen = 0x24090225;
+        public static final int mtrl_picker_edit_text_range_start = 0x24090225;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header = 0x24090226;
+        public static final int mtrl_picker_fullscreen = 0x24090226;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_selection_text = 0x24090227;
+        public static final int mtrl_picker_header = 0x24090227;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_title_and_selection = 0x24090228;
+        public static final int mtrl_picker_header_selection_text = 0x24090228;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_toggle = 0x24090229;
+        public static final int mtrl_picker_header_title_and_selection = 0x24090229;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_text_input_date = 0x2409022a;
+        public static final int mtrl_picker_header_toggle = 0x2409022a;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_text_input_range_end = 0x2409022b;
+        public static final int mtrl_picker_text_input_date = 0x2409022b;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_text_input_range_start = 0x2409022c;
+        public static final int mtrl_picker_text_input_range_end = 0x2409022c;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_title_text = 0x2409022d;
+        public static final int mtrl_picker_text_input_range_start = 0x2409022d;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_snackbar_close = 0x2409022e;
+        public static final int mtrl_picker_title_text = 0x2409022e;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_view_tag_bottom_padding = 0x2409022f;
+        public static final int mtrl_snackbar_close = 0x2409022f;
 
         /* JADX INFO: Added by JADX */
-        public static final int multi_checkbox_listview = 0x24090230;
+        public static final int mtrl_view_tag_bottom_padding = 0x24090230;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_active_indicator_view = 0x24090232;
+        public static final int multi_checkbox_listview = 0x24090231;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_content_container = 0x24090233;
+        public static final int navigation_bar_item_active_indicator_view = 0x24090233;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_icon_container = 0x24090234;
+        public static final int navigation_bar_item_content_container = 0x24090234;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_icon_view = 0x24090235;
+        public static final int navigation_bar_item_icon_container = 0x24090235;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_inner_content_container = 0x24090236;
+        public static final int navigation_bar_item_icon_view = 0x24090236;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_labels_group = 0x24090237;
+        public static final int navigation_bar_item_inner_content_container = 0x24090237;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_large_label_view = 0x24090238;
+        public static final int navigation_bar_item_labels_group = 0x24090238;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_bar_item_small_label_view = 0x24090239;
+        public static final int navigation_bar_item_large_label_view = 0x24090239;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_header_container = 0x2409023a;
+        public static final int navigation_bar_item_small_label_view = 0x2409023a;
 
         /* JADX INFO: Added by JADX */
-        public static final int navigation_menu_subheader_label = 0x2409023b;
+        public static final int navigation_header_container = 0x2409023b;
 
         /* JADX INFO: Added by JADX */
-        public static final int never = 0x2409023c;
+        public static final int navigation_menu_subheader_label = 0x2409023c;
 
         /* JADX INFO: Added by JADX */
-        public static final int neverCompleteToEnd = 0x2409023d;
+        public static final int never = 0x2409023d;
 
         /* JADX INFO: Added by JADX */
-        public static final int neverCompleteToStart = 0x2409023e;
+        public static final int neverCompleteToEnd = 0x2409023e;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_simple_loading = 0x2409023f;
+        public static final int neverCompleteToStart = 0x2409023f;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_simple_loading_info_text = 0x24090240;
+        public static final int new_simple_loading = 0x24090240;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_simple_loading_runtime = 0x24090241;
+        public static final int new_simple_loading_info_text = 0x24090241;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_simple_loading_title_text = 0x24090242;
+        public static final int new_simple_loading_runtime = 0x24090242;
 
         /* JADX INFO: Added by JADX */
-        public static final int nickname_text = 0x24090243;
+        public static final int new_simple_loading_title_text = 0x24090243;
 
         /* JADX INFO: Added by JADX */
-        public static final int noScroll = 0x24090244;
+        public static final int nickname_text = 0x24090244;
 
         /* JADX INFO: Added by JADX */
-        public static final int noState = 0x24090245;
+        public static final int noScroll = 0x24090245;
 
         /* JADX INFO: Added by JADX */
-        public static final int no_content_img = 0x24090246;
+        public static final int noState = 0x24090246;
 
         /* JADX INFO: Added by JADX */
-        public static final int north = 0x24090249;
+        public static final int no_content_img = 0x24090247;
 
         /* JADX INFO: Added by JADX */
-        public static final int nowrap = 0x2409024d;
+        public static final int north = 0x2409024a;
 
         /* JADX INFO: Added by JADX */
-        public static final int onInterceptTouchReturnSwipe = 0x24090250;
+        public static final int nowrap = 0x2409024e;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_bar_placeholder_text_view = 0x24090251;
+        public static final int onInterceptTouchReturnSwipe = 0x24090251;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_bar_text_view = 0x24090252;
+        public static final int open_search_bar_placeholder_text_view = 0x24090252;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_bar_text_view_container = 0x24090253;
+        public static final int open_search_bar_text_view = 0x24090253;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_background = 0x24090254;
+        public static final int open_search_bar_text_view_container = 0x24090254;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_clear_button = 0x24090255;
+        public static final int open_search_view_background = 0x24090255;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_content_container = 0x24090256;
+        public static final int open_search_view_clear_button = 0x24090256;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_divider = 0x24090257;
+        public static final int open_search_view_content_container = 0x24090257;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_dummy_text_view = 0x24090258;
+        public static final int open_search_view_divider = 0x24090258;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_dummy_toolbar = 0x24090259;
+        public static final int open_search_view_dummy_text_view = 0x24090259;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_edit_text = 0x2409025a;
+        public static final int open_search_view_dummy_toolbar = 0x2409025a;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_header_container = 0x2409025b;
+        public static final int open_search_view_edit_text = 0x2409025b;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_root = 0x2409025c;
+        public static final int open_search_view_header_container = 0x2409025c;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_scrim = 0x2409025d;
+        public static final int open_search_view_root = 0x2409025d;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_search_prefix = 0x2409025e;
+        public static final int open_search_view_scrim = 0x2409025e;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_status_bar_spacer = 0x2409025f;
+        public static final int open_search_view_search_prefix = 0x2409025f;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_text_container = 0x24090260;
+        public static final int open_search_view_status_bar_spacer = 0x24090260;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_toolbar = 0x24090261;
+        public static final int open_search_view_text_container = 0x24090261;
 
         /* JADX INFO: Added by JADX */
-        public static final int open_search_view_toolbar_container = 0x24090262;
+        public static final int open_search_view_toolbar = 0x24090262;
 
         /* JADX INFO: Added by JADX */
-        public static final int orderIsBeingGenerated = 0x24090263;
+        public static final int open_search_view_toolbar_container = 0x24090263;
 
         /* JADX INFO: Added by JADX */
-        public static final int order_id_edit = 0x24090264;
+        public static final int orderIsBeingGenerated = 0x24090264;
 
         /* JADX INFO: Added by JADX */
-        public static final int order_time_edit = 0x24090265;
+        public static final int order_id_edit = 0x24090265;
 
         /* JADX INFO: Added by JADX */
-        public static final int ordinary_hb_checkbox = 0x24090266;
+        public static final int order_time_edit = 0x24090266;
 
         /* JADX INFO: Added by JADX */
-        public static final int outline = 0x24090267;
+        public static final int ordinary_hb_checkbox = 0x24090267;
 
         /* JADX INFO: Added by JADX */
-        public static final int outward = 0x24090268;
+        public static final int outline = 0x24090268;
 
         /* JADX INFO: Added by JADX */
-        public static final int overflow_button = 0x24090269;
+        public static final int outward = 0x24090269;
 
         /* JADX INFO: Added by JADX */
-        public static final int overshoot = 0x2409026a;
+        public static final int overflow_button = 0x2409026a;
 
         /* JADX INFO: Added by JADX */
-        public static final int packed = 0x2409026b;
+        public static final int overshoot = 0x2409026b;
 
         /* JADX INFO: Added by JADX */
-        public static final int pager = 0x2409026c;
+        public static final int packed = 0x2409026c;
 
         /* JADX INFO: Added by JADX */
-        public static final int parallax = 0x2409026d;
+        public static final int pager = 0x2409026d;
 
         /* JADX INFO: Added by JADX */
-        public static final int parent = 0x2409026e;
+        public static final int parallax = 0x2409026e;
 
         /* JADX INFO: Added by JADX */
-        public static final int parentRelative = 0x24090270;
+        public static final int parent = 0x2409026f;
 
         /* JADX INFO: Added by JADX */
-        public static final int parent_matrix = 0x24090271;
+        public static final int parentRelative = 0x24090271;
 
         /* JADX INFO: Added by JADX */
-        public static final int password_toggle = 0x24090272;
+        public static final int parent_matrix = 0x24090272;
 
         /* JADX INFO: Added by JADX */
-        public static final int path = 0x24090273;
+        public static final int password_toggle = 0x24090273;
 
         /* JADX INFO: Added by JADX */
-        public static final int pathRelative = 0x24090274;
+        public static final int path = 0x24090274;
 
         /* JADX INFO: Added by JADX */
-        public static final int pay_tips = 0x24090275;
+        public static final int pathRelative = 0x24090275;
 
         /* JADX INFO: Added by JADX */
-        public static final int pay_webview = 0x24090276;
+        public static final int pay_tips = 0x24090276;
 
         /* JADX INFO: Added by JADX */
-        public static final int pb_detail_cover_loading = 0x24090277;
+        public static final int pay_webview = 0x24090277;
 
         /* JADX INFO: Added by JADX */
-        public static final int pb_loading = 0x24090278;
+        public static final int pb_detail_cover_loading = 0x24090278;
 
         /* JADX INFO: Added by JADX */
-        public static final int peekHeight = 0x24090279;
+        public static final int pb_loading = 0x24090279;
 
         /* JADX INFO: Added by JADX */
-        public static final int percent = 0x2409027a;
+        public static final int peekHeight = 0x2409027a;
 
         /* JADX INFO: Added by JADX */
-        public static final int photoViewContainer = 0x2409027b;
+        public static final int percent = 0x2409027b;
 
         /* JADX INFO: Added by JADX */
-        public static final int pic_group_uin = 0x2409027c;
+        public static final int photoViewContainer = 0x2409027c;
 
         /* JADX INFO: Added by JADX */
-        public static final int pic_send_uin = 0x2409027d;
+        public static final int pic_group_uin = 0x2409027d;
 
         /* JADX INFO: Added by JADX */
-        public static final int pictop = 0x2409027e;
+        public static final int pic_send_uin = 0x2409027e;
 
         /* JADX INFO: Added by JADX */
-        public static final int pin = 0x2409027f;
+        public static final int pictop = 0x2409027f;
 
         /* JADX INFO: Added by JADX */
-        public static final int placeholderView = 0x24090280;
+        public static final int pin = 0x24090280;
 
         /* JADX INFO: Added by JADX */
-        public static final int pluginAuthor = 0x24090281;
+        public static final int placeholderView = 0x24090281;
 
         /* JADX INFO: Added by JADX */
-        public static final int pluginDescription = 0x24090282;
+        public static final int pluginAuthor = 0x24090282;
 
         /* JADX INFO: Added by JADX */
-        public static final int pluginIcon = 0x24090283;
+        public static final int pluginDescription = 0x24090283;
 
         /* JADX INFO: Added by JADX */
-        public static final int pluginName = 0x24090284;
+        public static final int pluginIcon = 0x24090284;
 
         /* JADX INFO: Added by JADX */
-        public static final int pluginTags = 0x24090285;
+        public static final int pluginName = 0x24090285;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_author = 0x24090286;
+        public static final int pluginTags = 0x24090286;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_auto_load = 0x24090287;
+        public static final int plugin_author = 0x24090287;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_create_time = 0x24090288;
+        public static final int plugin_auto_load = 0x24090288;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_desc = 0x24090289;
+        public static final int plugin_create_time = 0x24090289;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_description = 0x2409028a;
+        public static final int plugin_desc = 0x2409028a;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_download_count = 0x2409028b;
+        public static final int plugin_description = 0x2409028b;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_download_image = 0x2409028c;
+        public static final int plugin_download_count = 0x2409028c;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_id = 0x2409028d;
+        public static final int plugin_download_image = 0x2409028d;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_info_layout = 0x2409028e;
+        public static final int plugin_id = 0x2409028e;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_item_list_view = 0x2409028f;
+        public static final int plugin_info_layout = 0x2409028f;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_item_view = 0x24090290;
+        public static final int plugin_item_list_view = 0x24090290;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_btn = 0x24090291;
+        public static final int plugin_item_view = 0x24090291;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_container = 0x24090292;
+        public static final int plugin_menu_btn = 0x24090292;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_name = 0x24090293;
+        public static final int plugin_menu_container = 0x24090293;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_name = 0x24090294;
+        public static final int plugin_menu_name = 0x24090294;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_path = 0x24090295;
+        public static final int plugin_name = 0x24090295;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_progress_bar = 0x24090296;
+        public static final int plugin_path = 0x24090296;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_switch = 0x24090297;
+        public static final int plugin_progress_bar = 0x24090297;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_tags = 0x24090298;
+        public static final int plugin_switch = 0x24090298;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_upload_time = 0x24090299;
+        public static final int plugin_tags = 0x24090299;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_version = 0x2409029a;
+        public static final int plugin_upload_time = 0x2409029a;
 
         /* JADX INFO: Added by JADX */
-        public static final int pooling_container_listener_holder_tag = 0x2409029b;
+        public static final int plugin_version = 0x2409029b;
 
         /* JADX INFO: Added by JADX */
-        public static final int position = 0x2409029c;
+        public static final int pooling_container_listener_holder_tag = 0x2409029c;
 
         /* JADX INFO: Added by JADX */
-        public static final int positionPopupContainer = 0x2409029d;
+        public static final int position = 0x2409029d;
 
         /* JADX INFO: Added by JADX */
-        public static final int postLayout = 0x2409029e;
+        public static final int positionPopupContainer = 0x2409029e;
 
         /* JADX INFO: Added by JADX */
-        public static final int pressed = 0x2409029f;
+        public static final int postLayout = 0x2409029f;
 
         /* JADX INFO: Added by JADX */
-        public static final int previewSV = 0x240902a0;
+        public static final int pressed = 0x240902a0;
 
         /* JADX INFO: Added by JADX */
-        public static final int previewsContainer = 0x240902a1;
+        public static final int previewSV = 0x240902a1;
 
         /* JADX INFO: Added by JADX */
-        public static final int processText = 0x240902a2;
+        public static final int previewsContainer = 0x240902a2;
 
         /* JADX INFO: Added by JADX */
-        public static final int protection_layout = 0x240902a5;
+        public static final int processText = 0x240902a3;
 
         /* JADX INFO: Added by JADX */
-        public static final int ratio = 0x240902a7;
+        public static final int protection_layout = 0x240902a6;
 
         /* JADX INFO: Added by JADX */
-        public static final int rectangles = 0x240902a8;
+        public static final int ratio = 0x240902a8;
 
         /* JADX INFO: Added by JADX */
-        public static final int recyclerView = 0x240902a9;
+        public static final int rectangles = 0x240902a9;
 
         /* JADX INFO: Added by JADX */
-        public static final int redpack_blacklistText = 0x240902aa;
+        public static final int recyclerView = 0x240902aa;
 
         /* JADX INFO: Added by JADX */
-        public static final int redpack_blacklistTroop = 0x240902ab;
+        public static final int redpack_blacklistText = 0x240902ab;
 
         /* JADX INFO: Added by JADX */
-        public static final int refreshUserInformation = 0x240902ac;
+        public static final int redpack_blacklistTroop = 0x240902ac;
 
         /* JADX INFO: Added by JADX */
-        public static final int repetition_doubleClick = 0x240902ad;
+        public static final int refreshUserInformation = 0x240902ad;
 
         /* JADX INFO: Added by JADX */
-        public static final int repetition_save = 0x240902ae;
+        public static final int repetition_doubleClick = 0x240902ae;
 
         /* JADX INFO: Added by JADX */
-        public static final int repetition_size = 0x240902af;
+        public static final int repetition_save = 0x240902af;
 
         /* JADX INFO: Added by JADX */
-        public static final int report_drawn = 0x240902b0;
+        public static final int repetition_size = 0x240902b0;
 
         /* JADX INFO: Added by JADX */
-        public static final int retreat = 0x240902b1;
+        public static final int report_drawn = 0x240902b1;
 
         /* JADX INFO: Added by JADX */
-        public static final int reverse = 0x240902b2;
+        public static final int retreat = 0x240902b2;
 
         /* JADX INFO: Added by JADX */
-        public static final int reverseSawtooth = 0x240902b3;
+        public static final int reverse = 0x240902b3;
 
         /* JADX INFO: Added by JADX */
-        public static final int right = 0x240902b4;
+        public static final int reverseSawtooth = 0x240902b4;
 
         /* JADX INFO: Added by JADX */
-        public static final int rightToLeft = 0x240902b5;
+        public static final int right = 0x240902b5;
 
         /* JADX INFO: Added by JADX */
-        public static final int ripple = 0x240902b8;
+        public static final int rightToLeft = 0x240902b6;
 
         /* JADX INFO: Added by JADX */
-        public static final int rounded = 0x240902b9;
+        public static final int ripple = 0x240902b9;
 
         /* JADX INFO: Added by JADX */
-        public static final int row = 0x240902ba;
+        public static final int rounded = 0x240902ba;
 
         /* JADX INFO: Added by JADX */
-        public static final int row_index_key = 0x240902bb;
+        public static final int row = 0x240902bb;
 
         /* JADX INFO: Added by JADX */
-        public static final int row_reverse = 0x240902bc;
+        public static final int row_index_key = 0x240902bc;
 
         /* JADX INFO: Added by JADX */
-        public static final int rtl = 0x240902bd;
+        public static final int row_reverse = 0x240902bd;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_comment_list = 0x240902be;
+        public static final int rtl = 0x240902be;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_cover_list = 0x240902bf;
+        public static final int rv_comment_list = 0x240902bf;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_dir_list = 0x240902c0;
+        public static final int rv_cover_list = 0x240902c0;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_friend_list = 0x240902c1;
+        public static final int rv_dir_list = 0x240902c1;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_mcp_config = 0x240902c2;
+        public static final int rv_friend_list = 0x240902c2;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_message_list = 0x240902c3;
+        public static final int rv_mcp_config = 0x240902c3;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_plugin_list = 0x240902c4;
+        public static final int rv_message_list = 0x240902c4;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_results = 0x240902c5;
+        public static final int rv_plugin_list = 0x240902c5;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_sticker_dir = 0x240902c6;
+        public static final int rv_results = 0x240902c6;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_sticker_image = 0x240902c7;
+        public static final int rv_sticker_dir = 0x240902c7;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_sticker_list = 0x240902c8;
+        public static final int rv_sticker_image = 0x240902c8;
 
         /* JADX INFO: Added by JADX */
-        public static final int rv_troop_list = 0x240902c9;
+        public static final int rv_sticker_list = 0x240902c9;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_at_text_summary_btn = 0x240902ca;
+        public static final int rv_troop_list = 0x240902ca;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_non_transition_alpha = 0x240902cb;
+        public static final int save_at_text_summary_btn = 0x240902cb;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_overlay_view = 0x240902cc;
+        public static final int save_non_transition_alpha = 0x240902cc;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_red_pack_param_btn = 0x240902cd;
+        public static final int save_overlay_view = 0x240902cd;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_send_text_btn = 0x240902ce;
+        public static final int save_red_pack_param_btn = 0x240902ce;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_summary_btn = 0x240902cf;
+        public static final int save_send_text_btn = 0x240902cf;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_voice_close = 0x240902d0;
+        public static final int save_summary_btn = 0x240902d0;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_voice_root_layout = 0x240902d1;
+        public static final int save_voice_close = 0x240902d1;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_voice_title = 0x240902d2;
+        public static final int save_voice_root_layout = 0x240902d2;
 
         /* JADX INFO: Added by JADX */
-        public static final int sawtooth = 0x240902d3;
+        public static final int save_voice_title = 0x240902d3;
 
         /* JADX INFO: Added by JADX */
-        public static final int scale = 0x240902d4;
+        public static final int sawtooth = 0x240902d4;
 
         /* JADX INFO: Added by JADX */
-        public static final int scriptDevelopmentDocumentation_btn = 0x240902d6;
+        public static final int scale = 0x240902d5;
 
         /* JADX INFO: Added by JADX */
-        public static final int scroll = 0x240902d7;
+        public static final int scriptDevelopmentDocumentation_btn = 0x240902d7;
 
         /* JADX INFO: Added by JADX */
-        public static final int scroll_view = 0x240902db;
+        public static final int scroll = 0x240902d8;
 
         /* JADX INFO: Added by JADX */
-        public static final int scrollable = 0x240902dc;
+        public static final int scroll_view = 0x240902dc;
 
         /* JADX INFO: Added by JADX */
-        public static final int selected = 0x240902e8;
+        public static final int scrollable = 0x240902dd;
 
         /* JADX INFO: Added by JADX */
-        public static final int selection_type = 0x240902e9;
+        public static final int selected = 0x240902e9;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_at_all_message = 0x240902ea;
+        public static final int selection_type = 0x240902ea;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_pic_card_btn = 0x240902eb;
+        public static final int send_at_all_message = 0x240902eb;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_pic_card_yx = 0x240902ec;
+        public static final int send_pic_card_btn = 0x240902ec;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_voice_layout = 0x240902ed;
+        public static final int send_pic_card_yx = 0x240902ed;
 
         /* JADX INFO: Added by JADX */
-        public static final int setting_title_bar = 0x240902ee;
+        public static final int send_voice_layout = 0x240902ee;
 
         /* JADX INFO: Added by JADX */
-        public static final int setting_title_bar_user_avatar = 0x240902ef;
+        public static final int setting_title_bar = 0x240902ef;
 
         /* JADX INFO: Added by JADX */
-        public static final int sharedValueSet = 0x240902f0;
+        public static final int setting_title_bar_user_avatar = 0x240902f0;
 
         /* JADX INFO: Added by JADX */
-        public static final int sharedValueUnset = 0x240902f1;
+        public static final int sharedValueSet = 0x240902f1;
 
         /* JADX INFO: Added by JADX */
-        public static final int showCustom = 0x240902f3;
+        public static final int sharedValueUnset = 0x240902f2;
 
         /* JADX INFO: Added by JADX */
-        public static final int showHome = 0x240902f4;
+        public static final int showCustom = 0x240902f4;
 
         /* JADX INFO: Added by JADX */
-        public static final int showTitle = 0x240902f5;
+        public static final int showHome = 0x240902f5;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading = 0x240902f6;
+        public static final int showTitle = 0x240902f6;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_title_text = 0x240902f7;
+        public static final int simple_loading = 0x240902f7;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_multi_check_box_dialog_title = 0x240902f8;
+        public static final int simple_loading_title_text = 0x240902f8;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_radio_dialog_title = 0x240902f9;
+        public static final int simple_multi_check_box_dialog_title = 0x240902f9;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_text_dialog_button_list = 0x240902fa;
+        public static final int simple_radio_dialog_title = 0x240902fa;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_text_dialog_content = 0x240902fb;
+        public static final int simple_text_dialog_button_list = 0x240902fb;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_text_dialog_title = 0x240902fc;
+        public static final int simple_text_dialog_content = 0x240902fc;
 
         /* JADX INFO: Added by JADX */
-        public static final int sin = 0x240902fd;
+        public static final int simple_text_dialog_title = 0x240902fd;
 
         /* JADX INFO: Added by JADX */
-        public static final int skipCollapsed = 0x240902fe;
+        public static final int sin = 0x240902fe;
 
         /* JADX INFO: Added by JADX */
-        public static final int skipped = 0x240902ff;
+        public static final int skipCollapsed = 0x240902ff;
 
         /* JADX INFO: Added by JADX */
-        public static final int slide = 0x24090300;
+        public static final int skipped = 0x24090300;
 
         /* JADX INFO: Added by JADX */
-        public static final int smart_button = 0x24090301;
+        public static final int slide = 0x24090301;
 
         /* JADX INFO: Added by JADX */
-        public static final int smart_full_screen = 0x24090302;
+        public static final int smart_button = 0x24090302;
 
         /* JADX INFO: Added by JADX */
-        public static final int smart_tick = 0x24090303;
+        public static final int smart_full_screen = 0x24090303;
 
         /* JADX INFO: Added by JADX */
-        public static final int smart_tick_center_hide = 0x24090304;
+        public static final int smart_tick = 0x24090304;
 
         /* JADX INFO: Added by JADX */
-        public static final int smart_tick_hide = 0x24090305;
+        public static final int smart_tick_center_hide = 0x24090305;
 
         /* JADX INFO: Added by JADX */
-        public static final int snackbar_action = 0x24090306;
+        public static final int smart_tick_hide = 0x24090306;
 
         /* JADX INFO: Added by JADX */
-        public static final int snackbar_text = 0x24090307;
+        public static final int snackbar_action = 0x24090307;
 
         /* JADX INFO: Added by JADX */
-        public static final int snap = 0x24090308;
+        public static final int snackbar_text = 0x24090308;
 
         /* JADX INFO: Added by JADX */
-        public static final int snapMargins = 0x24090309;
+        public static final int snap = 0x24090309;
 
         /* JADX INFO: Added by JADX */
-        public static final int sort_download_asc = 0x2409030a;
+        public static final int snapMargins = 0x2409030a;
 
         /* JADX INFO: Added by JADX */
-        public static final int sort_download_desc = 0x2409030b;
+        public static final int sort_download_asc = 0x2409030b;
 
         /* JADX INFO: Added by JADX */
-        public static final int sort_random = 0x2409030c;
+        public static final int sort_download_desc = 0x2409030c;
 
         /* JADX INFO: Added by JADX */
-        public static final int sort_time = 0x2409030d;
+        public static final int sort_random = 0x2409030d;
 
         /* JADX INFO: Added by JADX */
-        public static final int south = 0x2409030e;
+        public static final int sort_time = 0x2409030e;
 
         /* JADX INFO: Added by JADX */
-        public static final int space_around = 0x2409030f;
+        public static final int south = 0x2409030f;
 
         /* JADX INFO: Added by JADX */
-        public static final int space_between = 0x24090310;
+        public static final int space_around = 0x24090310;
 
         /* JADX INFO: Added by JADX */
-        public static final int space_dialogx_right_padding = 0x24090311;
+        public static final int space_between = 0x24090311;
 
         /* JADX INFO: Added by JADX */
-        public static final int space_evenly = 0x24090312;
+        public static final int space_dialogx_right_padding = 0x24090312;
 
         /* JADX INFO: Added by JADX */
-        public static final int space_other_button = 0x24090313;
+        public static final int space_evenly = 0x24090313;
 
         /* JADX INFO: Added by JADX */
-        public static final int special_effects_controller_view_tag = 0x24090315;
+        public static final int space_other_button = 0x24090314;
 
         /* JADX INFO: Added by JADX */
-        public static final int spline = 0x24090316;
+        public static final int special_effects_controller_view_tag = 0x24090316;
 
         /* JADX INFO: Added by JADX */
-        public static final int sponsor_qrcode = 0x24090318;
+        public static final int spline = 0x24090317;
 
         /* JADX INFO: Added by JADX */
-        public static final int sponsor_title = 0x24090319;
+        public static final int sponsor_qrcode = 0x24090319;
 
         /* JADX INFO: Added by JADX */
-        public static final int sponsorship_illustrate = 0x2409031a;
+        public static final int sponsor_title = 0x2409031a;
 
         /* JADX INFO: Added by JADX */
-        public static final int spread = 0x2409031b;
+        public static final int sponsorship_illustrate = 0x2409031b;
 
         /* JADX INFO: Added by JADX */
-        public static final int spread_inside = 0x2409031c;
+        public static final int spread = 0x2409031c;
 
         /* JADX INFO: Added by JADX */
-        public static final int spring = 0x2409031d;
+        public static final int spread_inside = 0x2409031d;
 
         /* JADX INFO: Added by JADX */
-        public static final int square = 0x2409031e;
+        public static final int spring = 0x2409031e;
 
         /* JADX INFO: Added by JADX */
-        public static final int standard = 0x24090322;
+        public static final int square = 0x2409031f;
 
         /* JADX INFO: Added by JADX */
-        public static final int start = 0x24090323;
+        public static final int standard = 0x24090323;
 
         /* JADX INFO: Added by JADX */
-        public static final int startHorizontal = 0x24090324;
+        public static final int start = 0x24090324;
 
         /* JADX INFO: Added by JADX */
-        public static final int startToEnd = 0x24090325;
+        public static final int startHorizontal = 0x24090325;
 
         /* JADX INFO: Added by JADX */
-        public static final int startVertical = 0x24090326;
+        public static final int startToEnd = 0x24090326;
 
         /* JADX INFO: Added by JADX */
-        public static final int start_center = 0x24090327;
+        public static final int startVertical = 0x24090327;
 
         /* JADX INFO: Added by JADX */
-        public static final int start_upgrade_btn = 0x24090328;
+        public static final int start_center = 0x24090328;
 
         /* JADX INFO: Added by JADX */
-        public static final int staticLayout = 0x24090329;
+        public static final int start_upgrade_btn = 0x24090329;
 
         /* JADX INFO: Added by JADX */
-        public static final int staticPostLayout = 0x2409032a;
+        public static final int staticLayout = 0x2409032a;
 
         /* JADX INFO: Added by JADX */
-        public static final int stop = 0x2409032b;
+        public static final int staticPostLayout = 0x2409032b;
 
         /* JADX INFO: Added by JADX */
-        public static final int stretch = 0x2409032c;
+        public static final int stop = 0x2409032c;
 
         /* JADX INFO: Added by JADX */
-        public static final int summary_edit = 0x2409032f;
+        public static final int stretch = 0x2409032d;
 
         /* JADX INFO: Added by JADX */
-        public static final int supportScrollUp = 0x24090330;
+        public static final int summary_edit = 0x24090330;
 
         /* JADX INFO: Added by JADX */
-        public static final int switchPaymentMethods = 0x24090331;
+        public static final int supportScrollUp = 0x24090331;
 
         /* JADX INFO: Added by JADX */
-        public static final int switch_keep_open = 0x24090332;
+        public static final int switchPaymentMethods = 0x24090332;
 
         /* JADX INFO: Added by JADX */
-        public static final int switch_mcp_enabled = 0x24090333;
+        public static final int switch_keep_open = 0x24090333;
 
         /* JADX INFO: Added by JADX */
-        public static final int systemDefault = 0x24090334;
+        public static final int switch_mcp_enabled = 0x24090334;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_compat_insets_dispatch = 0x2409033a;
+        public static final int systemDefault = 0x24090335;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_on_apply_window_listener = 0x2409033b;
+        public static final int tag_compat_insets_dispatch = 0x2409033b;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_on_receive_content_listener = 0x2409033c;
+        public static final int tag_on_apply_window_listener = 0x2409033c;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_on_receive_content_mime_types = 0x2409033d;
+        public static final int tag_on_receive_content_listener = 0x2409033d;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_state_description = 0x2409033f;
+        public static final int tag_on_receive_content_mime_types = 0x2409033e;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_sticker_dir_color_animator = 0x24090340;
+        public static final int tag_state_description = 0x24090340;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_sticker_dir_state = 0x24090341;
+        public static final int tag_sticker_dir_color_animator = 0x24090341;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_system_bar_state_monitor = 0x24090342;
+        public static final int tag_sticker_dir_state = 0x24090342;
 
         /* JADX INFO: Added by JADX */
-        public static final int tag_window_insets_animation_callback = 0x24090346;
+        public static final int tag_system_bar_state_monitor = 0x24090343;
 
         /* JADX INFO: Added by JADX */
-        public static final int textEnd = 0x24090349;
+        public static final int tag_window_insets_animation_callback = 0x24090347;
 
         /* JADX INFO: Added by JADX */
-        public static final int textStart = 0x2409034c;
+        public static final int textEnd = 0x2409034a;
 
         /* JADX INFO: Added by JADX */
-        public static final int textTop = 0x2409034d;
+        public static final int textStart = 0x2409034d;
 
         /* JADX INFO: Added by JADX */
-        public static final int text_input_end_icon = 0x2409034e;
+        public static final int textTop = 0x2409034e;
 
         /* JADX INFO: Added by JADX */
-        public static final int text_input_error_icon = 0x2409034f;
+        public static final int text_input_end_icon = 0x2409034f;
 
         /* JADX INFO: Added by JADX */
-        public static final int text_input_start_icon = 0x24090350;
+        public static final int text_input_error_icon = 0x24090350;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_counter = 0x24090351;
+        public static final int text_input_start_icon = 0x24090351;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_error = 0x24090352;
+        public static final int textinput_counter = 0x24090352;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_helper_text = 0x24090353;
+        public static final int textinput_error = 0x24090353;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_placeholder = 0x24090354;
+        public static final int textinput_helper_text = 0x24090354;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_prefix_text = 0x24090355;
+        public static final int textinput_placeholder = 0x24090355;
 
         /* JADX INFO: Added by JADX */
-        public static final int textinput_suffix_text = 0x24090356;
+        public static final int textinput_prefix_text = 0x24090356;
 
         /* JADX INFO: Added by JADX */
-        public static final int time_format = 0x24090358;
+        public static final int textinput_suffix_text = 0x24090357;
 
         /* JADX INFO: Added by JADX */
-        public static final int title_center_text = 0x2409035b;
+        public static final int time_format = 0x24090359;
 
         /* JADX INFO: Added by JADX */
-        public static final int toggle = 0x2409035d;
+        public static final int title_center_text = 0x2409035c;
 
         /* JADX INFO: Added by JADX */
-        public static final int top = 0x2409035e;
+        public static final int toggle = 0x2409035e;
 
         /* JADX INFO: Added by JADX */
-        public static final int topToBottom = 0x24090360;
+        public static final int top = 0x2409035f;
 
         /* JADX INFO: Added by JADX */
-        public static final int top_center = 0x24090361;
+        public static final int topToBottom = 0x24090361;
 
         /* JADX INFO: Added by JADX */
-        public static final int touch_outside = 0x24090362;
+        public static final int top_center = 0x24090362;
 
         /* JADX INFO: Added by JADX */
-        public static final int transitionToEnd = 0x24090363;
+        public static final int touch_outside = 0x24090363;
 
         /* JADX INFO: Added by JADX */
-        public static final int transitionToStart = 0x24090364;
+        public static final int transitionToEnd = 0x24090364;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_clip = 0x24090365;
+        public static final int transitionToStart = 0x24090365;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_current_scene = 0x24090366;
+        public static final int transition_clip = 0x24090366;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_image_transform = 0x24090367;
+        public static final int transition_current_scene = 0x24090367;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_layout_save = 0x24090368;
+        public static final int transition_image_transform = 0x24090368;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_pause_alpha = 0x24090369;
+        public static final int transition_layout_save = 0x24090369;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_position = 0x2409036a;
+        public static final int transition_pause_alpha = 0x2409036a;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_scene_layoutid_cache = 0x2409036b;
+        public static final int transition_position = 0x2409036b;
 
         /* JADX INFO: Added by JADX */
-        public static final int transition_transform = 0x2409036c;
+        public static final int transition_scene_layoutid_cache = 0x2409036c;
 
         /* JADX INFO: Added by JADX */
-        public static final int triangle = 0x2409036d;
+        public static final int transition_transform = 0x2409036d;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_author = 0x2409036e;
+        public static final int triangle = 0x2409036e;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_cancel = 0x2409036f;
+        public static final int tv_author = 0x2409036f;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_clear_history = 0x24090370;
+        public static final int tv_cancel = 0x24090370;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_comment_title = 0x24090371;
+        public static final int tv_clear_history = 0x24090371;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_confirm = 0x24090372;
+        public static final int tv_comment_title = 0x24090372;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_content = 0x24090373;
+        public static final int tv_confirm = 0x24090373;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_count = 0x24090374;
+        public static final int tv_content = 0x24090374;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_date = 0x24090375;
+        public static final int tv_count = 0x24090375;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_delete = 0x24090376;
+        public static final int tv_date = 0x24090376;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_author = 0x24090377;
+        public static final int tv_delete = 0x24090377;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_date = 0x24090378;
+        public static final int tv_detail_author = 0x24090378;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_description = 0x24090379;
+        public static final int tv_detail_date = 0x24090379;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_downloads = 0x2409037a;
+        public static final int tv_detail_description = 0x2409037a;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_size = 0x2409037b;
+        public static final int tv_detail_downloads = 0x2409037b;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_sticker_count = 0x2409037c;
+        public static final int tv_detail_size = 0x2409037c;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_detail_title = 0x2409037d;
+        public static final int tv_detail_sticker_count = 0x2409037d;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_dir_hint = 0x2409037e;
+        public static final int tv_detail_title = 0x2409037e;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_dir_info = 0x2409037f;
+        public static final int tv_dir_hint = 0x2409037f;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_dir_name = 0x24090380;
+        public static final int tv_dir_info = 0x24090380;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_download_count = 0x24090381;
+        public static final int tv_dir_name = 0x24090381;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_empty_hint = 0x24090382;
+        public static final int tv_download_count = 0x24090382;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_friend_info = 0x24090383;
+        public static final int tv_empty_hint = 0x24090383;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_friend_name = 0x24090384;
+        public static final int tv_friend_info = 0x24090384;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_grabHbParamTitle = 0x24090385;
+        public static final int tv_friend_name = 0x24090385;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_group_count = 0x24090386;
+        public static final int tv_glow_tip_text = 0x24090386;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_group_name = 0x24090387;
+        public static final int tv_grabHbParamTitle = 0x24090387;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_client_config = 0x24090388;
+        public static final int tv_group_count = 0x24090388;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_copy_hint = 0x24090389;
+        public static final int tv_group_name = 0x24090389;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_description = 0x2409038a;
+        public static final int tv_mcp_client_config = 0x2409038a;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_dialog_subtitle = 0x2409038b;
+        public static final int tv_mcp_copy_hint = 0x2409038b;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_dialog_title = 0x2409038c;
+        public static final int tv_mcp_description = 0x2409038c;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_enabled_summary = 0x2409038d;
+        public static final int tv_mcp_dialog_subtitle = 0x2409038d;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_order = 0x2409038e;
+        public static final int tv_mcp_dialog_title = 0x2409038e;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_status = 0x2409038f;
+        public static final int tv_mcp_enabled_summary = 0x2409038f;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_mcp_title = 0x24090390;
+        public static final int tv_mcp_order = 0x24090390;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_message_badge = 0x24090391;
+        public static final int tv_mcp_status = 0x24090391;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_message_content = 0x24090392;
+        public static final int tv_mcp_title = 0x24090392;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_message_time = 0x24090393;
+        public static final int tv_message_badge = 0x24090393;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_message_title = 0x24090394;
+        public static final int tv_message_content = 0x24090394;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_message_type = 0x24090395;
+        public static final int tv_message_time = 0x24090395;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_no_results = 0x24090396;
+        public static final int tv_message_title = 0x24090396;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_page_title = 0x24090397;
+        public static final int tv_message_type = 0x24090397;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_pager_indicator = 0x24090398;
+        public static final int tv_no_results = 0x24090398;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_result_description = 0x24090399;
+        public static final int tv_page_title = 0x24090399;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_result_name = 0x2409039a;
+        public static final int tv_pager_indicator = 0x2409039a;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_result_type = 0x2409039b;
+        public static final int tv_result_description = 0x2409039b;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_results_title = 0x2409039c;
+        public static final int tv_result_name = 0x2409039c;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_save = 0x2409039d;
+        public static final int tv_result_type = 0x2409039d;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_select = 0x2409039e;
+        public static final int tv_results_title = 0x2409039e;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_selected_count = 0x2409039f;
+        public static final int tv_save = 0x2409039f;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_sort = 0x240903a0;
+        public static final int tv_select = 0x240903a0;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_sponsor_end_date = 0x240903a1;
+        public static final int tv_selected_count = 0x240903a1;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_text = 0x240903a2;
+        public static final int tv_sort = 0x240903a2;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_title = 0x240903a3;
+        public static final int tv_sponsor_end_date = 0x240903a3;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_troop_info = 0x240903a4;
+        public static final int tv_text = 0x240903a4;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_troop_name = 0x240903a5;
+        public static final int tv_title = 0x240903a5;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_troop_uin = 0x240903a6;
+        public static final int tv_troop_info = 0x240903a6;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_author = 0x240903a7;
+        public static final int tv_troop_name = 0x240903a7;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_desc = 0x240903a8;
+        public static final int tv_troop_uin = 0x240903a8;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_info = 0x240903a9;
+        public static final int tv_upload_author = 0x240903a9;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_tags = 0x240903aa;
+        public static final int tv_upload_desc = 0x240903aa;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_title = 0x240903ab;
+        public static final int tv_upload_info = 0x240903ab;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_upload_version = 0x240903ac;
+        public static final int tv_upload_tags = 0x240903ac;
 
         /* JADX INFO: Added by JADX */
-        public static final int tv_version = 0x240903ad;
+        public static final int tv_upload_title = 0x240903ad;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialog_tip = 0x240903ae;
+        public static final int tv_upload_version = 0x240903ae;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialog_title = 0x240903af;
+        public static final int tv_version = 0x240903af;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialogx_button = 0x240903b0;
+        public static final int txt_dialog_tip = 0x240903b0;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialogx_menu_text = 0x240903b1;
+        public static final int txt_dialog_title = 0x240903b1;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialogx_pop_message = 0x240903b2;
+        public static final int txt_dialogx_button = 0x240903b2;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialogx_pop_text = 0x240903b3;
+        public static final int txt_dialogx_menu_text = 0x240903b3;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_dialogx_pop_title = 0x240903b4;
+        public static final int txt_dialogx_pop_message = 0x240903b4;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_info = 0x240903b5;
+        public static final int txt_dialogx_pop_text = 0x240903b5;
 
         /* JADX INFO: Added by JADX */
-        public static final int txt_input = 0x240903b6;
+        public static final int txt_dialogx_pop_title = 0x240903b6;
 
         /* JADX INFO: Added by JADX */
-        public static final int type = 0x240903b7;
+        public static final int txt_info = 0x240903b7;
 
         /* JADX INFO: Added by JADX */
-        public static final int unlabeled = 0x240903ba;
+        public static final int txt_input = 0x240903b8;
 
         /* JADX INFO: Added by JADX */
-        public static final int update_log = 0x240903bc;
+        public static final int type = 0x240903b9;
 
         /* JADX INFO: Added by JADX */
-        public static final int update_title = 0x240903bd;
+        public static final int unlabeled = 0x240903bc;
 
         /* JADX INFO: Added by JADX */
-        public static final int useLogo = 0x240903be;
+        public static final int update_log = 0x240903be;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_avatar = 0x240903bf;
+        public static final int update_title = 0x240903bf;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_identityName = 0x240903c0;
+        public static final int useLogo = 0x240903c0;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_label = 0x240903c1;
+        public static final int user_avatar = 0x240903c1;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_name = 0x240903c2;
+        public static final int user_identityName = 0x240903c2;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_uin = 0x240903c3;
+        public static final int user_label = 0x240903c3;
 
         /* JADX INFO: Added by JADX */
-        public static final int vertical = 0x240903c4;
+        public static final int user_name = 0x240903c4;
 
         /* JADX INFO: Added by JADX */
-        public static final int vertical_only = 0x240903c5;
+        public static final int user_uin = 0x240903c5;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_offset_helper = 0x240903c6;
+        public static final int vertical = 0x240903c6;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_separated = 0x240903c7;
+        public static final int vertical_only = 0x240903c7;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_transition = 0x240903c8;
+        public static final int view_offset_helper = 0x240903c8;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_disjoint_parent = 0x240903c9;
+        public static final int view_separated = 0x240903c9;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_lifecycle_owner = 0x240903ca;
+        public static final int view_transition = 0x240903ca;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_navigation_event_dispatcher_owner = 0x240903cb;
+        public static final int view_tree_disjoint_parent = 0x240903cb;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_on_back_pressed_dispatcher_owner = 0x240903cc;
+        public static final int view_tree_lifecycle_owner = 0x240903cc;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_saved_state_registry_owner = 0x240903cd;
+        public static final int view_tree_navigation_event_dispatcher_owner = 0x240903cd;
 
         /* JADX INFO: Added by JADX */
-        public static final int view_tree_view_model_store_owner = 0x240903ce;
+        public static final int view_tree_on_back_pressed_dispatcher_owner = 0x240903ce;
 
         /* JADX INFO: Added by JADX */
-        public static final int visible = 0x240903cf;
+        public static final int view_tree_saved_state_registry_owner = 0x240903cf;
 
         /* JADX INFO: Added by JADX */
-        public static final int visible_removing_fragment_view_tag = 0x240903d0;
+        public static final int view_tree_view_model_store_owner = 0x240903d0;
 
         /* JADX INFO: Added by JADX */
-        public static final int voice_name = 0x240903d1;
+        public static final int visible = 0x240903d1;
 
         /* JADX INFO: Added by JADX */
-        public static final int vv_divider = 0x240903d2;
+        public static final int visible_removing_fragment_view_tag = 0x240903d2;
 
         /* JADX INFO: Added by JADX */
-        public static final int west = 0x240903d3;
+        public static final int voice_name = 0x240903d3;
 
         /* JADX INFO: Added by JADX */
-        public static final int withText = 0x240903d4;
+        public static final int vv_divider = 0x240903d4;
 
         /* JADX INFO: Added by JADX */
-        public static final int with_icon = 0x240903d5;
+        public static final int west = 0x240903d5;
 
         /* JADX INFO: Added by JADX */
-        public static final int withinBounds = 0x240903d6;
+        public static final int withText = 0x240903d6;
 
         /* JADX INFO: Added by JADX */
-        public static final int wrap = 0x240903d7;
+        public static final int with_icon = 0x240903d7;
 
         /* JADX INFO: Added by JADX */
-        public static final int wrap_content_constrained = 0x240903d9;
+        public static final int withinBounds = 0x240903d8;
 
         /* JADX INFO: Added by JADX */
-        public static final int wrap_reverse = 0x240903da;
+        public static final int wrap = 0x240903d9;
 
         /* JADX INFO: Added by JADX */
-        public static final int wrapped_composition_tag = 0x240903db;
+        public static final int wrap_content_constrained = 0x240903db;
 
         /* JADX INFO: Added by JADX */
-        public static final int x_left = 0x240903dc;
+        public static final int wrap_reverse = 0x240903dc;
 
         /* JADX INFO: Added by JADX */
-        public static final int x_right = 0x240903dd;
+        public static final int wrapped_composition_tag = 0x240903dd;
 
         /* JADX INFO: Added by JADX */
-        public static final int xpopup_divider = 0x240903de;
+        public static final int x_left = 0x240903de;
 
         /* JADX INFO: Added by JADX */
-        public static final int xpopup_divider1 = 0x240903df;
+        public static final int x_right = 0x240903df;
 
         /* JADX INFO: Added by JADX */
-        public static final int xpopup_divider2 = 0x240903e0;
+        public static final int xpopup_divider = 0x240903e0;
 
         /* JADX INFO: Added by JADX */
-        public static final int yes_save_voice = 0x240903e1;
+        public static final int xpopup_divider1 = 0x240903e1;
+
+        /* JADX INFO: Added by JADX */
+        public static final int xpopup_divider2 = 0x240903e2;
+
+        /* JADX INFO: Added by JADX */
+        public static final int yes_save_voice = 0x240903e3;
 
         private id() {
         }
@@ -13413,16 +13428,16 @@ public final class R {
         public static int abc_select_dialog_material = 0x240c002b;
         public static int abc_tooltip = 0x240c002c;
         public static int custom_dialog = 0x240c0037;
-        public static int notification_action = 0x240c00db;
-        public static int notification_action_tombstone = 0x240c00dc;
-        public static int notification_template_custom_big = 0x240c00dd;
-        public static int notification_template_icon_group = 0x240c00de;
-        public static int notification_template_part_chronometer = 0x240c00df;
-        public static int notification_template_part_time = 0x240c00e0;
-        public static int select_dialog_item_material = 0x240c00ed;
-        public static int select_dialog_multichoice_material = 0x240c00ee;
-        public static int select_dialog_singlechoice_material = 0x240c00ef;
-        public static int support_simple_spinner_dropdown_item = 0x240c00fc;
+        public static int notification_action = 0x240c00dc;
+        public static int notification_action_tombstone = 0x240c00dd;
+        public static int notification_template_custom_big = 0x240c00de;
+        public static int notification_template_icon_group = 0x240c00df;
+        public static int notification_template_part_chronometer = 0x240c00e0;
+        public static int notification_template_part_time = 0x240c00e1;
+        public static int select_dialog_item_material = 0x240c00ee;
+        public static int select_dialog_multichoice_material = 0x240c00ef;
+        public static int select_dialog_singlechoice_material = 0x240c00f0;
+        public static int support_simple_spinner_dropdown_item = 0x240c00fd;
 
         /* JADX INFO: Added by JADX */
         public static final int _xpopup_bottom_popup_view = 0x240c0005;
@@ -13734,265 +13749,268 @@ public final class R {
         public static final int layout_dialogx_wait = 0x240c0098;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_listview = 0x240c0099;
+        public static final int layout_glow_tip = 0x240c0099;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_rv = 0x240c009a;
+        public static final int layout_listview = 0x240c009a;
 
         /* JADX INFO: Added by JADX */
-        public static final int layout_sticker_panel_dialog = 0x240c009b;
+        public static final int layout_rv = 0x240c009b;
 
         /* JADX INFO: Added by JADX */
-        public static final int limit_layout = 0x240c009c;
+        public static final int layout_sticker_panel_dialog = 0x240c009c;
 
         /* JADX INFO: Added by JADX */
-        public static final int m3_alert_dialog = 0x240c009d;
+        public static final int limit_layout = 0x240c009d;
 
         /* JADX INFO: Added by JADX */
-        public static final int m3_alert_dialog_actions = 0x240c009e;
+        public static final int m3_alert_dialog = 0x240c009e;
 
         /* JADX INFO: Added by JADX */
-        public static final int m3_alert_dialog_title = 0x240c009f;
+        public static final int m3_alert_dialog_actions = 0x240c009f;
 
         /* JADX INFO: Added by JADX */
-        public static final int m3_auto_complete_simple_item = 0x240c00a0;
+        public static final int m3_alert_dialog_title = 0x240c00a0;
 
         /* JADX INFO: Added by JADX */
-        public static final int main_base_item_layout = 0x240c00a8;
+        public static final int m3_auto_complete_simple_item = 0x240c00a1;
 
         /* JADX INFO: Added by JADX */
-        public static final int main_item = 0x240c00a9;
+        public static final int main_base_item_layout = 0x240c00a9;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_chip_input_combo = 0x240c00aa;
+        public static final int main_item = 0x240c00aa;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_display = 0x240c00ab;
+        public static final int material_chip_input_combo = 0x240c00ab;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_display_divider = 0x240c00ac;
+        public static final int material_clock_display = 0x240c00ac;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_period_toggle = 0x240c00ad;
+        public static final int material_clock_display_divider = 0x240c00ad;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clock_period_toggle_land = 0x240c00ae;
+        public static final int material_clock_period_toggle = 0x240c00ae;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clockface_textview = 0x240c00af;
+        public static final int material_clock_period_toggle_land = 0x240c00af;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_clockface_view = 0x240c00b0;
+        public static final int material_clockface_textview = 0x240c00b0;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_radial_view_group = 0x240c00b1;
+        public static final int material_clockface_view = 0x240c00b1;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_textinput_timepicker = 0x240c00b2;
+        public static final int material_radial_view_group = 0x240c00b2;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_time_chip = 0x240c00b3;
+        public static final int material_textinput_timepicker = 0x240c00b3;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_time_input = 0x240c00b4;
+        public static final int material_time_chip = 0x240c00b4;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker = 0x240c00b5;
+        public static final int material_time_input = 0x240c00b5;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_dialog = 0x240c00b6;
+        public static final int material_timepicker = 0x240c00b6;
 
         /* JADX INFO: Added by JADX */
-        public static final int material_timepicker_textinput_display = 0x240c00b7;
+        public static final int material_timepicker_dialog = 0x240c00b7;
 
         /* JADX INFO: Added by JADX */
-        public static final int mobile_data_directory = 0x240c00b8;
+        public static final int material_timepicker_textinput_display = 0x240c00b8;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_dialog = 0x240c00b9;
+        public static final int mobile_data_directory = 0x240c00b9;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_dialog_actions = 0x240c00ba;
+        public static final int mtrl_alert_dialog = 0x240c00ba;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_dialog_title = 0x240c00bb;
+        public static final int mtrl_alert_dialog_actions = 0x240c00bb;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_select_dialog_item = 0x240c00bc;
+        public static final int mtrl_alert_dialog_title = 0x240c00bc;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_select_dialog_multichoice = 0x240c00bd;
+        public static final int mtrl_alert_select_dialog_item = 0x240c00bd;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_alert_select_dialog_singlechoice = 0x240c00be;
+        public static final int mtrl_alert_select_dialog_multichoice = 0x240c00be;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_auto_complete_simple_item = 0x240c00bf;
+        public static final int mtrl_alert_select_dialog_singlechoice = 0x240c00bf;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_day = 0x240c00c0;
+        public static final int mtrl_auto_complete_simple_item = 0x240c00c0;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_day_of_week = 0x240c00c1;
+        public static final int mtrl_calendar_day = 0x240c00c1;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_days_of_week = 0x240c00c2;
+        public static final int mtrl_calendar_day_of_week = 0x240c00c2;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_horizontal = 0x240c00c3;
+        public static final int mtrl_calendar_days_of_week = 0x240c00c3;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_month = 0x240c00c4;
+        public static final int mtrl_calendar_horizontal = 0x240c00c4;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_month_labeled = 0x240c00c5;
+        public static final int mtrl_calendar_month = 0x240c00c5;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_month_navigation = 0x240c00c6;
+        public static final int mtrl_calendar_month_labeled = 0x240c00c6;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_months = 0x240c00c7;
+        public static final int mtrl_calendar_month_navigation = 0x240c00c7;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_vertical = 0x240c00c8;
+        public static final int mtrl_calendar_months = 0x240c00c8;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_calendar_year = 0x240c00c9;
+        public static final int mtrl_calendar_vertical = 0x240c00c9;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_layout_snackbar = 0x240c00ca;
+        public static final int mtrl_calendar_year = 0x240c00ca;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_layout_snackbar_include = 0x240c00cb;
+        public static final int mtrl_layout_snackbar = 0x240c00cb;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_navigation_rail_item = 0x240c00cc;
+        public static final int mtrl_layout_snackbar_include = 0x240c00cc;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_actions = 0x240c00cd;
+        public static final int mtrl_navigation_rail_item = 0x240c00cd;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_dialog = 0x240c00ce;
+        public static final int mtrl_picker_actions = 0x240c00ce;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_fullscreen = 0x240c00cf;
+        public static final int mtrl_picker_dialog = 0x240c00cf;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_dialog = 0x240c00d0;
+        public static final int mtrl_picker_fullscreen = 0x240c00d0;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_fullscreen = 0x240c00d1;
+        public static final int mtrl_picker_header_dialog = 0x240c00d1;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_selection_text = 0x240c00d2;
+        public static final int mtrl_picker_header_fullscreen = 0x240c00d2;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_title_text = 0x240c00d3;
+        public static final int mtrl_picker_header_selection_text = 0x240c00d3;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_header_toggle = 0x240c00d4;
+        public static final int mtrl_picker_header_title_text = 0x240c00d4;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_text_input_date = 0x240c00d5;
+        public static final int mtrl_picker_header_toggle = 0x240c00d5;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_picker_text_input_date_range = 0x240c00d6;
+        public static final int mtrl_picker_text_input_date = 0x240c00d6;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_search_bar = 0x240c00d7;
+        public static final int mtrl_picker_text_input_date_range = 0x240c00d7;
 
         /* JADX INFO: Added by JADX */
-        public static final int mtrl_search_view = 0x240c00d8;
+        public static final int mtrl_search_bar = 0x240c00d8;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_pay_dialog = 0x240c00d9;
+        public static final int mtrl_search_view = 0x240c00d9;
 
         /* JADX INFO: Added by JADX */
-        public static final int new_simple_loading_dialog_layout = 0x240c00da;
+        public static final int new_pay_dialog = 0x240c00da;
 
         /* JADX INFO: Added by JADX */
-        public static final int pic_top_layout = 0x240c00e1;
+        public static final int new_simple_loading_dialog_layout = 0x240c00db;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_item_info = 0x240c00e2;
+        public static final int pic_top_layout = 0x240c00e2;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_item_list_dialog = 0x240c00e3;
+        public static final int plugin_item_info = 0x240c00e3;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_item_view = 0x240c00e4;
+        public static final int plugin_item_list_dialog = 0x240c00e4;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_btn_layout = 0x240c00e5;
+        public static final int plugin_item_view = 0x240c00e5;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_dialog = 0x240c00e6;
+        public static final int plugin_menu_btn_layout = 0x240c00e6;
 
         /* JADX INFO: Added by JADX */
-        public static final int plugin_menu_item_group = 0x240c00e7;
+        public static final int plugin_menu_dialog = 0x240c00e7;
 
         /* JADX INFO: Added by JADX */
-        public static final int popup_sort_menu = 0x240c00e8;
+        public static final int plugin_menu_item_group = 0x240c00e8;
 
         /* JADX INFO: Added by JADX */
-        public static final int radio_view = 0x240c00e9;
+        public static final int popup_sort_menu = 0x240c00e9;
 
         /* JADX INFO: Added by JADX */
-        public static final int repetition_params = 0x240c00ea;
+        public static final int radio_view = 0x240c00ea;
 
         /* JADX INFO: Added by JADX */
-        public static final int root_layout = 0x240c00eb;
+        public static final int repetition_params = 0x240c00eb;
 
         /* JADX INFO: Added by JADX */
-        public static final int save_voice_layout = 0x240c00ec;
+        public static final int root_layout = 0x240c00ec;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_pic_card_dialog = 0x240c00f0;
+        public static final int save_voice_layout = 0x240c00ed;
 
         /* JADX INFO: Added by JADX */
-        public static final int send_voice_layout = 0x240c00f1;
+        public static final int send_pic_card_dialog = 0x240c00f1;
 
         /* JADX INFO: Added by JADX */
-        public static final int set_at_text_summary = 0x240c00f2;
+        public static final int send_voice_layout = 0x240c00f2;
 
         /* JADX INFO: Added by JADX */
-        public static final int set_pic_summary = 0x240c00f3;
+        public static final int set_at_text_summary = 0x240c00f3;
 
         /* JADX INFO: Added by JADX */
-        public static final int set_redpacket_params = 0x240c00f4;
+        public static final int set_pic_summary = 0x240c00f4;
 
         /* JADX INFO: Added by JADX */
-        public static final int setting_title_bar = 0x240c00f5;
+        public static final int set_redpacket_params = 0x240c00f5;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_dialog_multi_checkbox = 0x240c00f6;
+        public static final int setting_title_bar = 0x240c00f6;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_dialog_radio_view = 0x240c00f7;
+        public static final int simple_dialog_multi_checkbox = 0x240c00f7;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_loading_dialog_layout = 0x240c00f8;
+        public static final int simple_dialog_radio_view = 0x240c00f8;
 
         /* JADX INFO: Added by JADX */
-        public static final int simple_text_diaog_layout = 0x240c00f9;
+        public static final int simple_loading_dialog_layout = 0x240c00f9;
 
         /* JADX INFO: Added by JADX */
-        public static final int spring_festival_titile_bar = 0x240c00fb;
+        public static final int simple_text_diaog_layout = 0x240c00fa;
 
         /* JADX INFO: Added by JADX */
-        public static final int text_send_change = 0x240c00fd;
+        public static final int spring_festival_titile_bar = 0x240c00fc;
 
         /* JADX INFO: Added by JADX */
-        public static final int update_dialog_layout = 0x240c00fe;
+        public static final int text_send_change = 0x240c00fe;
 
         /* JADX INFO: Added by JADX */
-        public static final int update_layout = 0x240c00ff;
+        public static final int update_dialog_layout = 0x240c00ff;
 
         /* JADX INFO: Added by JADX */
-        public static final int upgrade_dialog = 0x240c0100;
+        public static final int update_layout = 0x240c0100;
 
         /* JADX INFO: Added by JADX */
-        public static final int user_info_templates = 0x240c0101;
+        public static final int upgrade_dialog = 0x240c0101;
+
+        /* JADX INFO: Added by JADX */
+        public static final int user_info_templates = 0x240c0102;
 
         private layout() {
         }

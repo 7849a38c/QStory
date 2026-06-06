@@ -23,17 +23,17 @@ import android.widget.EditText;
 import androidx.appcompat.app.C0108;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p053.AbstractC6557;
-import p166.C7675;
-import p166.C7678;
+import p053.AbstractC6560;
+import p166.C7679;
 import p166.C7682;
-import p166.RunnableC7680;
-import p167.C7708;
-import p188.AbstractC7768;
+import p166.C7686;
+import p166.RunnableC7684;
+import p167.C7712;
+import p188.AbstractC7772;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0133 {
 
@@ -95,30 +95,30 @@ public class C0133 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public void m556(boolean z) {
-        C7682 c7682 = (C7682) ((C4870) ((C5851) this.f584).f16007).f14161;
-        if (c7682.f20871 != z) {
-            if (c7682.f20870 != null) {
-                C7708 c7708M12967 = C7708.m12967();
-                RunnableC7680 runnableC7680 = c7682.f20870;
-                c7708M12967.getClass();
-                AbstractC6557.m12037(runnableC7680, "initCallback cannot be null");
-                ReentrantReadWriteLock reentrantReadWriteLock = c7708M12967.f20927;
+        C7686 c7686 = (C7686) ((C4870) ((C5851) this.f584).f16007).f14161;
+        if (c7686.f20873 != z) {
+            if (c7686.f20872 != null) {
+                C7712 c7712M12980 = C7712.m12980();
+                RunnableC7684 runnableC7684 = c7686.f20872;
+                c7712M12980.getClass();
+                AbstractC6560.m12036(runnableC7684, "initCallback cannot be null");
+                ReentrantReadWriteLock reentrantReadWriteLock = c7712M12980.f20929;
                 reentrantReadWriteLock.writeLock().lock();
                 try {
-                    c7708M12967.f20926.remove(runnableC7680);
+                    c7712M12980.f20928.remove(runnableC7684);
                 } finally {
                     reentrantReadWriteLock.writeLock().unlock();
                 }
             }
-            c7682.f20871 = z;
+            c7686.f20873 = z;
             if (z) {
-                C7682.m12946(c7682.f20872, C7708.m12967().m12970());
+                C7686.m12959(c7686.f20874, C7712.m12980().m12983());
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public C7678 m557(InputConnection inputConnection, EditorInfo editorInfo) {
+    public C7682 m557(InputConnection inputConnection, EditorInfo editorInfo) {
         InputConnection inputConnection2;
         C5851 c5851 = (C5851) this.f584;
         if (inputConnection == null) {
@@ -127,12 +127,12 @@ public class C0133 {
         } else {
             C4870 c4870 = (C4870) c5851.f16007;
             c4870.getClass();
-            if (!(inputConnection instanceof C7678)) {
-                inputConnection = new C7678(editorInfo, inputConnection, (EditText) c4870.f14160);
+            if (!(inputConnection instanceof C7682)) {
+                inputConnection = new C7682(editorInfo, inputConnection, (EditText) c4870.f14160);
             }
             inputConnection2 = inputConnection;
         }
-        return (C7678) inputConnection2;
+        return (C7682) inputConnection2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
@@ -166,7 +166,7 @@ public class C0133 {
                 c0108M353.m362();
                 return;
             default:
-                TypedArray typedArrayObtainStyledAttributes = ((EditText) this.f585).getContext().obtainStyledAttributes(attributeSet, AbstractC7768.f21107, i, 0);
+                TypedArray typedArrayObtainStyledAttributes = ((EditText) this.f585).getContext().obtainStyledAttributes(attributeSet, AbstractC7772.f21109, i, 0);
                 try {
                     if (typedArrayObtainStyledAttributes.hasValue(14)) {
                         z = typedArrayObtainStyledAttributes.getBoolean(14, true);
@@ -188,13 +188,13 @@ public class C0133 {
             return keyListener;
         }
         ((C4870) ((C5851) this.f584).f16007).getClass();
-        if (keyListener instanceof C7675) {
+        if (keyListener instanceof C7679) {
             return keyListener;
         }
         if (keyListener == null) {
             return null;
         }
-        return keyListener instanceof NumberKeyListener ? keyListener : new C7675(keyListener);
+        return keyListener instanceof NumberKeyListener ? keyListener : new C7679(keyListener);
     }
 
     public C0133(AbsSeekBar absSeekBar) {

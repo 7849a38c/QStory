@@ -4,11 +4,11 @@ import java.util.AbstractMap;
 import java.util.HashMap;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import p052.InterfaceC6539;
-import p251.C8173;
+import p052.InterfaceC6542;
+import p144.C7546;
 
 /* JADX INFO: renamed from: io.ktor.util.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4203 {
 
@@ -60,12 +60,12 @@ public final class C4203 {
         if (obj != null) {
             return obj;
         }
-        C8173.m13643(c4208, "No instance for key ");
+        C7546.m12745(c4208, "No instance for key ");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object m8600(C4208 c4208, InterfaceC6539 interfaceC6539) {
+    public final Object m8600(C4208 c4208, InterfaceC6542 interfaceC6542) {
         int i = this.f12688;
         AbstractMap abstractMap = this.f12687;
         switch (i) {
@@ -74,7 +74,7 @@ public final class C4203 {
                 ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) abstractMap;
                 Object obj = concurrentHashMap.get(c4208);
                 if (obj == null) {
-                    Object objInvoke = interfaceC6539.invoke();
+                    Object objInvoke = interfaceC6542.invoke();
                     Object objPutIfAbsent = concurrentHashMap.putIfAbsent(c4208, objInvoke);
                     obj = objPutIfAbsent == null ? objInvoke : objPutIfAbsent;
                     obj.getClass();
@@ -85,7 +85,7 @@ public final class C4203 {
                 HashMap map = (HashMap) abstractMap;
                 Object obj2 = map.get(c4208);
                 if (obj2 == null) {
-                    Object objInvoke2 = interfaceC6539.invoke();
+                    Object objInvoke2 = interfaceC6542.invoke();
                     Object objPut = map.put(c4208, objInvoke2);
                     obj2 = objPut == null ? objInvoke2 : objPut;
                     obj2.getClass();

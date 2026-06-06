@@ -1,10 +1,10 @@
 package kotlinx.io;
 
 import kotlin.collections.AbstractC4346;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.io.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5478 {
 
@@ -39,19 +39,19 @@ public final class C5478 {
     public final void m10629(C5478 c5478, int i) {
         c5478.getClass();
         if (!c5478.f15146) {
-            C5880.m11233("only owner can write");
+            C5919.m11250("only owner can write");
             return;
         }
         if (c5478.f15148 + i > 8192) {
             C5479 c5479 = c5478.f15147;
             if (c5479 != null && c5479.f15153 > 0) {
-                C5880.m11226();
+                C5919.m11245();
                 return;
             }
             int i2 = c5478.f15148;
             int i3 = c5478.f15149;
             if ((i2 + i) - i3 > 8192) {
-                C5880.m11226();
+                C5919.m11245();
                 return;
             }
             byte[] bArr = c5478.f15150;

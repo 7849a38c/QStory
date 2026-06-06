@@ -3,10 +3,10 @@ package androidx.lifecycle;
 import java.lang.reflect.Method;
 import java.util.HashMap;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2392 {
 
@@ -70,7 +70,7 @@ public final class C2392 {
                     i = 0;
                 } else {
                     if (!InterfaceC2388.class.isAssignableFrom(parameterTypes[0])) {
-                        C5880.m11230("invalid parameter type. Must be one and instanceof LifecycleOwner");
+                        C5919.m11249("invalid parameter type. Must be one and instanceof LifecycleOwner");
                         return null;
                     }
                     i = 1;
@@ -78,17 +78,17 @@ public final class C2392 {
                 Lifecycle$Event lifecycle$EventValue = interfaceC2369.value();
                 if (parameterTypes.length > 1) {
                     if (!Lifecycle$Event.class.isAssignableFrom(parameterTypes[1])) {
-                        C5880.m11230("invalid parameter type. second arg must be an event");
+                        C5919.m11249("invalid parameter type. second arg must be an event");
                         return null;
                     }
                     if (lifecycle$EventValue != Lifecycle$Event.ON_ANY) {
-                        C5880.m11230("Second arg is supported only for ON_ANY value");
+                        C5919.m11249("Second arg is supported only for ON_ANY value");
                         return null;
                     }
                     i = 2;
                 }
                 if (parameterTypes.length > 2) {
-                    C5880.m11230("cannot have more than 2 params");
+                    C5919.m11249("cannot have more than 2 params");
                     return null;
                 }
                 m4497(map, new C2393(method, i), lifecycle$EventValue, cls);

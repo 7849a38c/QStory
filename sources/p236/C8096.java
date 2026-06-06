@@ -1,208 +1,179 @@
 package p236;
 
-import io.ktor.http.URLParserException;
-import java.io.IOException;
-import java.nio.charset.Charset;
-import java.nio.charset.CharsetEncoder;
-import java.util.ArrayList;
-import java.util.Iterator;
+import com.android.dx.io.Opcodes;
+import java.util.LinkedHashMap;
 import java.util.List;
-import java.util.Set;
+import kotlin.collections.AbstractC4338;
 import kotlin.collections.AbstractC4344;
-import kotlin.collections.EmptyList;
-import kotlin.collections.EmptySet;
-import kotlin.text.AbstractC5131;
-import kotlin.text.AbstractC5143;
-import kotlinx.io.C5476;
-import p007.AbstractC6133;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
-import top.yukonga.miuix.kmp.utils.C6048;
+import p253.AbstractC8189;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C8096 {
+/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C8096 implements Comparable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final C8088 f22376;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public static final C8096 f22342;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public String f22377;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public static final C8096 f22343;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public String f22378;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public static final C8096 f22344;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C8086 f22379;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public static final C8096 f22345;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f22380;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public static final C8096 f22346;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public boolean f22381;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public static final C8096 f22347;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public String f22382;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
+    public static final List f22348;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public List f22383;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+    public static final C8096 f22349;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public String f22384;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+    public static final C8096 f22350;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public C8100 f22385;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+    public static final C8096 f22351;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public C8087 f22386;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public static final C8096 f22352;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public static final C8096 f22353;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public static final C8096 f22354;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public static final C8096 f22355;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public static final C8096 f22356;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public static final C8096 f22357;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public static final C8096 f22358;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C8096 f22359;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final String f22360;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final int f22361;
 
     static {
-        C8096 c8096 = new C8096();
-        if (!AbstractC5143.m10164("http://localhost")) {
-            try {
-                AbstractC8095.m13527(c8096, "http://localhost");
-            } catch (Throwable th) {
-                throw new URLParserException("http://localhost", th);
-            }
+        C8096 c8096 = new C8096(100, "Continue");
+        f22359 = c8096;
+        C8096 c80962 = new C8096(101, "Switching Protocols");
+        f22354 = c80962;
+        C8096 c80963 = new C8096(102, "Processing");
+        C8096 c80964 = new C8096(200, "OK");
+        f22353 = c80964;
+        C8096 c80965 = new C8096(201, "Created");
+        C8096 c80966 = new C8096(Opcodes.REM_FLOAT_2ADDR, "Accepted");
+        C8096 c80967 = new C8096(Opcodes.ADD_DOUBLE_2ADDR, "Non-Authoritative Information");
+        C8096 c80968 = new C8096(Opcodes.SUB_DOUBLE_2ADDR, "No Content");
+        f22357 = c80968;
+        C8096 c80969 = new C8096(Opcodes.MUL_DOUBLE_2ADDR, "Reset Content");
+        C8096 c809610 = new C8096(Opcodes.DIV_DOUBLE_2ADDR, "Partial Content");
+        C8096 c809611 = new C8096(Opcodes.REM_DOUBLE_2ADDR, "Multi-Status");
+        C8096 c809612 = new C8096(300, "Multiple Choices");
+        C8096 c809613 = new C8096(301, "Moved Permanently");
+        C8096 c809614 = new C8096(302, "Found");
+        C8096 c809615 = new C8096(303, "See Other");
+        C8096 c809616 = new C8096(304, "Not Modified");
+        f22358 = c809616;
+        C8096 c809617 = new C8096(305, "Use Proxy");
+        C8096 c809618 = new C8096(306, "Switch Proxy");
+        C8096 c809619 = new C8096(307, "Temporary Redirect");
+        C8096 c809620 = new C8096(308, "Permanent Redirect");
+        C8096 c809621 = new C8096(400, "Bad Request");
+        f22355 = c809621;
+        C8096 c809622 = new C8096(401, "Unauthorized");
+        C8096 c809623 = new C8096(402, "Payment Required");
+        C8096 c809624 = new C8096(403, "Forbidden");
+        f22356 = c809624;
+        C8096 c809625 = new C8096(404, "Not Found");
+        f22347 = c809625;
+        C8096 c809626 = new C8096(405, "Method Not Allowed");
+        f22346 = c809626;
+        C8096 c809627 = new C8096(406, "Not Acceptable");
+        f22345 = c809627;
+        C8096 c809628 = new C8096(407, "Proxy Authentication Required");
+        C8096 c809629 = new C8096(408, "Request Timeout");
+        C8096 c809630 = new C8096(409, "Conflict");
+        C8096 c809631 = new C8096(410, "Gone");
+        f22344 = c809631;
+        C8096 c809632 = new C8096(411, "Length Required");
+        C8096 c809633 = new C8096(412, "Precondition Failed");
+        f22343 = c809633;
+        C8096 c809634 = new C8096(413, "Payload Too Large");
+        f22342 = c809634;
+        C8096 c809635 = new C8096(414, "Request-URI Too Long");
+        C8096 c809636 = new C8096(415, "Unsupported Media Type");
+        f22352 = c809636;
+        C8096 c809637 = new C8096(416, "Requested Range Not Satisfiable");
+        C8096 c809638 = new C8096(417, "Expectation Failed");
+        f22351 = c809638;
+        C8096 c809639 = new C8096(422, "Unprocessable Entity");
+        C8096 c809640 = new C8096(423, "Locked");
+        C8096 c809641 = new C8096(424, "Failed Dependency");
+        C8096 c809642 = new C8096(425, "Too Early");
+        C8096 c809643 = new C8096(426, "Upgrade Required");
+        C8096 c809644 = new C8096(429, "Too Many Requests");
+        C8096 c809645 = new C8096(431, "Request Header Fields Too Large");
+        C8096 c809646 = new C8096(500, "Internal Server Error");
+        f22350 = c809646;
+        C8096 c809647 = new C8096(501, "Not Implemented");
+        C8096 c809648 = new C8096(502, "Bad Gateway");
+        C8096 c809649 = new C8096(503, "Service Unavailable");
+        C8096 c809650 = new C8096(504, "Gateway Timeout");
+        f22349 = c809650;
+        List listM13659 = AbstractC8189.m13659(c8096, c80962, c80963, c80964, c80965, c80966, c80967, c80968, c80969, c809610, c809611, c809612, c809613, c809614, c809615, c809616, c809617, c809618, c809619, c809620, c809621, c809622, c809623, c809624, c809625, c809626, c809627, c809628, c809629, c809630, c809631, c809632, c809633, c809634, c809635, c809636, c809637, c809638, c809639, c809640, c809641, c809642, c809643, c809644, c809645, c809646, c809647, c809648, c809649, c809650, new C8096(505, "HTTP Version Not Supported"), new C8096(506, "Variant Also Negotiates"), new C8096(507, "Insufficient Storage"));
+        f22348 = listM13659;
+        int iM8779 = AbstractC4338.m8779(AbstractC4344.m8832(listM13659, 10));
+        if (iM8779 < 16) {
+            iM8779 = 16;
         }
-        f22376 = c8096.m13532();
-    }
-
-    public C8096() {
-        EmptyList<String> emptyList = EmptyList.INSTANCE;
-        InterfaceC8090.f22338.getClass();
-        emptyList.getClass();
-        this.f22382 = "";
-        this.f22381 = false;
-        this.f22380 = 0;
-        this.f22379 = null;
-        this.f22378 = null;
-        this.f22377 = null;
-        Set set = AbstractC8106.f22408;
-        Charset charset = AbstractC5131.f14688;
-        charset.getClass();
-        StringBuilder sb = new StringBuilder();
-        CharsetEncoder charsetEncoderNewEncoder = charset.newEncoder();
-        charsetEncoderNewEncoder.getClass();
-        C5476 c5476 = new C5476();
-        AbstractC8186.m13688(charsetEncoderNewEncoder, c5476, "", 0, 0);
-        AbstractC8106.m13534(c5476, new C6048(sb, 6));
-        this.f22384 = sb.toString();
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(emptyList, 10));
-        for (String str : emptyList) {
-            str.getClass();
-            StringBuilder sb2 = new StringBuilder();
-            Charset charset2 = AbstractC5131.f14688;
-            int i = 0;
-            while (i < str.length()) {
-                char cCharAt = str.charAt(i);
-                if (AbstractC8106.f22407.contains(Character.valueOf(cCharAt)) || AbstractC8106.f22405.contains(Character.valueOf(cCharAt))) {
-                    sb2.append(cCharAt);
-                    i++;
-                } else {
-                    int i2 = (55296 > cCharAt || cCharAt >= 57344) ? 1 : 2;
-                    CharsetEncoder charsetEncoderNewEncoder2 = charset2.newEncoder();
-                    charsetEncoderNewEncoder2.getClass();
-                    int i3 = i2 + i;
-                    C5476 c54762 = new C5476();
-                    AbstractC8186.m13688(charsetEncoderNewEncoder2, c54762, str, i, i3);
-                    while (!c54762.mo10601()) {
-                        while (!c54762.mo10601()) {
-                            sb2.append(AbstractC8106.m13540(c54762.readByte()));
-                        }
-                    }
-                    i = i3;
-                }
-            }
-            arrayList.add(sb2.toString());
-        }
-        this.f22383 = arrayList;
-        C8100 c8100 = new C8100(2);
-        for (String str2 : EmptySet.INSTANCE) {
-            str2.getClass();
-            EmptyList<String> emptyList2 = EmptyList.INSTANCE;
-            String strM13535 = AbstractC8106.m13535(str2, false);
-            ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(emptyList2, 10));
-            for (String str3 : emptyList2) {
-                str3.getClass();
-                arrayList2.add(AbstractC8106.m13535(str3, true));
-            }
-            c8100.mo2399(strM13535, arrayList2);
-        }
-        this.f22385 = c8100;
-        this.f22386 = new C8087(c8100);
-    }
-
-    public final String toString() throws IOException {
-        StringBuilder sb = new StringBuilder(256);
-        AbstractC7734.m13030(this, sb);
-        return sb.toString();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m13529(int i) {
-        if (i < 0 || i >= 65536) {
-            C5880.m11232(AbstractC6133.m11556(i, "Port must be between 0 and 65535, or 0 if not set. Provided: "));
-        } else {
-            this.f22380 = i;
+        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8779);
+        for (Object obj : listM13659) {
+            linkedHashMap.put(Integer.valueOf(((C8096) obj).f22361), obj);
         }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m13530(List list) {
-        list.getClass();
-        this.f22383 = list;
+    public C8096(int i, String str) {
+        str.getClass();
+        this.f22361 = i;
+        this.f22360 = str;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8086 m13531() {
-        C8086 c8086 = this.f22379;
-        if (c8086 != null) {
-            return c8086;
-        }
-        C8086 c80862 = C8086.f22320;
-        return C8086.f22320;
+    @Override // java.lang.Comparable
+    public final int compareTo(Object obj) {
+        C8096 c8096 = (C8096) obj;
+        c8096.getClass();
+        return this.f22361 - c8096.f22361;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8088 m13532() throws IOException {
-        m13533();
-        C8086 c8086 = this.f22379;
-        String str = this.f22382;
-        int i = this.f22380;
-        List list = this.f22383;
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(list, 10));
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            arrayList.add(AbstractC8106.m13537(0, 0, (String) it.next(), 7));
-        }
-        InterfaceC8090 interfaceC8090M13687 = AbstractC8186.m13687(this.f22386.f22323);
-        String strM13536 = AbstractC8106.m13536(0, 0, this.f22384, 15);
-        String str2 = this.f22378;
-        String strM13537 = str2 != null ? AbstractC8106.m13537(0, 0, str2, 7) : null;
-        String str3 = this.f22377;
-        String str4 = strM13537;
-        String strM135372 = str3 != null ? AbstractC8106.m13537(0, 0, str3, 7) : null;
-        boolean z = this.f22381;
-        m13533();
-        StringBuilder sb = new StringBuilder(256);
-        AbstractC7734.m13030(this, sb);
-        return new C8088(c8086, str, i, arrayList, interfaceC8090M13687, strM13536, str4, strM135372, z, sb.toString());
+    public final boolean equals(Object obj) {
+        return (obj instanceof C8096) && ((C8096) obj).f22361 == this.f22361;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13533() {
-        if (this.f22382.length() <= 0 && !m13531().f22322.equals("file")) {
-            C8088 c8088 = f22376;
-            this.f22382 = c8088.f22329;
-            if (this.f22379 == null) {
-                this.f22379 = c8088.f22332;
-            }
-            if (this.f22380 == 0) {
-                m13529(c8088.f22328);
-            }
-        }
+    public final int hashCode() {
+        return Integer.hashCode(this.f22361);
+    }
+
+    public final String toString() {
+        return this.f22361 + ' ' + this.f22360;
     }
 }

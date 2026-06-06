@@ -1,44 +1,68 @@
 package p199;
 
-import android.content.Context;
-import android.content.res.TypedArray;
-import android.util.AttributeSet;
+import p203.C7878;
+import p203.C7882;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7855 {
+public final class C7855 extends AbstractC7853 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public float f21516;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public C7882 f21499;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public float f21517;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public int f21500;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f21518;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public int f21501;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int f21519;
+    public boolean getAllowsGoneWidget() {
+        return this.f21499.f21791;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13173(Context context, AttributeSet attributeSet) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7857.f21527);
-        int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
-        for (int i = 0; i < indexCount; i++) {
-            int index = typedArrayObtainStyledAttributes.getIndex(i);
-            if (index == 1) {
-                this.f21517 = typedArrayObtainStyledAttributes.getFloat(index, this.f21517);
-            } else if (index == 0) {
-                int i2 = typedArrayObtainStyledAttributes.getInt(index, this.f21519);
-                this.f21519 = i2;
-                this.f21519 = C7858.f21532[i2];
-            } else if (index == 4) {
-                this.f21518 = typedArrayObtainStyledAttributes.getInt(index, this.f21518);
-            } else if (index == 3) {
-                this.f21516 = typedArrayObtainStyledAttributes.getFloat(index, this.f21516);
+    public int getMargin() {
+        return this.f21499.f21790;
+    }
+
+    public int getType() {
+        return this.f21500;
+    }
+
+    public void setAllowsGoneWidget(boolean z) {
+        this.f21499.f21791 = z;
+    }
+
+    public void setDpMargin(int i) {
+        this.f21499.f21790 = (int) ((i * getResources().getDisplayMetrics().density) + 0.5f);
+    }
+
+    public void setMargin(int i) {
+        this.f21499.f21790 = i;
+    }
+
+    public void setType(int i) {
+        this.f21500 = i;
+    }
+
+    @Override // p199.AbstractC7853
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final void mo3911(C7878 c7878, boolean z) {
+        int i = this.f21500;
+        this.f21501 = i;
+        if (z) {
+            if (i == 5) {
+                this.f21501 = 1;
+            } else if (i == 6) {
+                this.f21501 = 0;
             }
+        } else if (i == 5) {
+            this.f21501 = 0;
+        } else if (i == 6) {
+            this.f21501 = 1;
         }
-        typedArrayObtainStyledAttributes.recycle();
+        if (c7878 instanceof C7882) {
+            ((C7882) c7878).f21792 = this.f21501;
+        }
     }
 }

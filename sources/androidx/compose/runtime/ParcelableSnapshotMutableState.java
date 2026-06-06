@@ -4,9 +4,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0003\u0018\u0000*\u0004\b\u0000\u0010\u00012\b\u0012\u0004\u0012\u00028\u00000\u00022\u00020\u0003¨\u0006\u0004"}, d2 = {"Landroidx/compose/runtime/ParcelableSnapshotMutableState;", "T", "Landroidx/compose/runtime/飘花落叶言子哲苏兰世楪;", "Landroid/os/Parcelable;", "runtime"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class ParcelableSnapshotMutableState<T> extends AbstractC1347 implements Parcelable {
@@ -29,7 +29,7 @@ final class ParcelableSnapshotMutableState<T> extends AbstractC1347 implements P
             i2 = 1;
         } else {
             if (!AbstractC4394.m8917(c13532, C1353.f3918)) {
-                C5880.m11233("Only known types of MutableState's SnapshotMutationPolicy are supported");
+                C5919.m11250("Only known types of MutableState's SnapshotMutationPolicy are supported");
                 return;
             }
             i2 = 2;

@@ -10,11 +10,11 @@ import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.semantics.C1947;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
-import p205.C7888;
-import p205.InterfaceC7891;
+import p205.C7892;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0001\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/foundation/飘花落叶言子苏世楪哲兰;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/foundation/飘花落叶言子苏世哲兰楪;", "foundation"}, k = 1, mv = {2, 1, 0}, xi = 48)
 public final class C1079 extends AbstractC1736 {
@@ -49,16 +49,16 @@ public final class C1079 extends AbstractC1736 {
         c1076.getClass();
         InterfaceC1083 interfaceC1083 = c1076.f3202;
         View view = c1076.f3201;
-        InterfaceC7891 interfaceC7891 = c1076.f3200;
+        InterfaceC7895 interfaceC7895 = c1076.f3200;
         c1076.f3197 = this.f3209;
         c1076.f3203 = this.f3207;
         InterfaceC1083 interfaceC10832 = this.f3208;
         c1076.f3202 = interfaceC10832;
         View viewM3327 = AbstractC1785.m3327(c1076);
-        InterfaceC7891 interfaceC78912 = AbstractC1785.m3336(c1076).f5098;
+        InterfaceC7895 interfaceC78952 = AbstractC1785.m3336(c1076).f5098;
         if (c1076.f3199 != null) {
             C1947 c1947 = AbstractC1075.f3192;
-            if (((!Float.isNaN(Float.NaN) || !Float.isNaN(Float.NaN)) && !interfaceC10832.mo1941()) || !C7888.m13277(Float.NaN, Float.NaN) || !C7888.m13277(Float.NaN, Float.NaN) || !interfaceC10832.equals(interfaceC1083) || !viewM3327.equals(view) || !AbstractC4394.m8917(interfaceC78912, interfaceC7891)) {
+            if (((!Float.isNaN(Float.NaN) || !Float.isNaN(Float.NaN)) && !interfaceC10832.mo1941()) || !C7892.m13290(Float.NaN, Float.NaN) || !C7892.m13290(Float.NaN, Float.NaN) || !interfaceC10832.equals(interfaceC1083) || !viewM3327.equals(view) || !AbstractC4394.m8917(interfaceC78952, interfaceC7895)) {
                 c1076.m1987();
             }
         }

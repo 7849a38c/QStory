@@ -19,12 +19,12 @@ import java.util.concurrent.TimeUnit;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.javaplugin.online.OnlinePluginTool;
 import lin.xposed.hook.javaplugin.online.bean.PluginVO;
-import p010.AbstractC6151;
-import p031.DialogC6308;
-import p036.C6348;
-import p036.C6349;
+import p010.AbstractC6154;
+import p031.DialogC6312;
+import p036.C6351;
+import p036.C6352;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DownloadPluginItemView extends PluginItemView {
     private final TextView downloadCountTextView;
@@ -49,57 +49,57 @@ public class DownloadPluginItemView extends PluginItemView {
     /* JADX INFO: Access modifiers changed from: private */
     public static /* synthetic */ void lambda$setDownloadClick$0(long j) throws Exception {
         OnlinePluginTool onlinePluginTool = new OnlinePluginTool();
-        File file = new File(AbstractC3932.m8321(AbstractC3056.m6668(-3540436453419142835L)), AbstractC3056.m6668(-3540436423354371763L) + j + AbstractC3056.m6668(-3540436388994633395L));
+        File file = new File(AbstractC3932.m8321(AbstractC3056.m6668(-3937640289234322855L)), AbstractC3056.m6668(-3937640181860140455L) + j + AbstractC3056.m6668(-3937640216219878823L));
         onlinePluginTool.downloadScript(j, file);
-        AbstractC3054.m6577(file.getAbsolutePath(), AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L)));
+        AbstractC3054.m6577(file.getAbsolutePath(), AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L)));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void lambda$setDownloadClick$1(DialogC6308 dialogC6308) {
-        dialogC6308.f17402.setText(AbstractC3056.m6668(-3540438205765799603L));
-        String strM6668 = AbstractC3056.m6668(-3540438167111093939L);
-        TextView textView = dialogC6308.f17400;
+    public static void lambda$setDownloadClick$1(DialogC6312 dialogC6312) {
+        dialogC6312.f17404.setText(AbstractC3056.m6668(-3937640323594061223L));
+        String strM6668 = AbstractC3056.m6668(-3937640345068897703L);
+        TextView textView = dialogC6312.f17402;
         if (textView.getVisibility() == 8) {
             textView.setVisibility(0);
         }
         textView.setText(strM6668);
-        dialogC6308.f17396 = true;
-        dialogC6308.f17397.setVisibility(8);
-        AbstractC6151.m11561(AbstractC3056.m6668(-3540436462009077427L));
+        dialogC6312.f17398 = true;
+        dialogC6312.f17399.setVisibility(8);
+        AbstractC6154.m11561(AbstractC3056.m6668(-3937640297824257447L));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public void lambda$setDownloadClick$2(long j, View view) {
-        DialogC6308 dialogC6308 = new DialogC6308(getContext());
-        dialogC6308.f17402.setText(AbstractC3056.m6668(-3540438330319851187L));
-        String str = AbstractC3056.m6668(-3540438265895341747L) + j;
-        TextView textView = dialogC6308.f17400;
+        DialogC6312 dialogC6312 = new DialogC6312(getContext());
+        dialogC6312.f17404.setText(AbstractC3056.m6668(-3937640508277654951L));
+        String str = AbstractC3056.m6668(-3937640383723603367L) + j;
+        TextView textView = dialogC6312.f17402;
         int i = 0;
         if (textView.getVisibility() == 8) {
             textView.setVisibility(0);
         }
         textView.setText(str);
-        dialogC6308.show();
-        C6348 c6348 = new C6348();
-        c6348.f17478 = new RunnableC3741(c6348, 9, new C5541(j));
-        c6348.f17477 = new RunnableC5540(dialogC6308, i);
-        HashMap map = C6348.f17476;
+        dialogC6312.show();
+        C6351 c6351 = new C6351();
+        c6351.f17479 = new RunnableC3741(c6351, 9, new C5541(j));
+        c6351.f17478 = new RunnableC5540(dialogC6312, i);
+        HashMap map = C6351.f17477;
         ExecutorService executorService = (ExecutorService) map.get(DownloadPluginItemView.class);
         if (executorService == null) {
-            C6349 c6349 = new C6349(1, Integer.MAX_VALUE, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue());
-            map.put(DownloadPluginItemView.class, c6349);
-            executorService = c6349;
+            C6352 c6352 = new C6352(1, Integer.MAX_VALUE, 60L, TimeUnit.SECONDS, new LinkedBlockingQueue());
+            map.put(DownloadPluginItemView.class, c6352);
+            executorService = c6352;
         }
-        executorService.execute(c6348.f17478);
+        executorService.execute(c6351.f17479);
     }
 
     private void setDownloadCountText(int i) {
-        this.downloadCountTextView.setText(AbstractC3056.m6668(-3540438338909785779L) + i);
+        this.downloadCountTextView.setText(AbstractC3056.m6668(-3937640448148112807L) + i);
     }
 
     private void setUploadTimeText(Date date) {
-        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(AbstractC3056.m6668(-3540437918002990771L));
-        this.uploadTimeTextView.setText(AbstractC3056.m6668(-3540438381859458739L) + simpleDateFormat.format(date));
+        SimpleDateFormat simpleDateFormat = new SimpleDateFormat(AbstractC3056.m6668(-3937640645716608423L));
+        this.uploadTimeTextView.setText(AbstractC3056.m6668(-3937640559817262503L) + simpleDateFormat.format(date));
     }
 
     private void showOnlinePluginView() {
@@ -113,10 +113,10 @@ public class DownloadPluginItemView extends PluginItemView {
         this.pluginInfo = pluginInfo;
         setDownloadClick(pluginVO.getCloudId());
         setPluginNameText(pluginInfo.getPluginName());
-        setAuthorText(AbstractC3056.m6668(-3540437986722467507L) + pluginInfo.getPluginAuthor());
-        setDescText(AbstractC3056.m6668(-3540437969542598323L) + pluginInfo.getPluginDesc());
-        setPluginVersionText(AbstractC3056.m6668(-3540437952362729139L) + pluginInfo.getPluginVersion());
-        setPluginIdText(AbstractC3056.m6668(-3540437935182859955L) + pluginInfo.getPluginID());
+        setAuthorText(AbstractC3056.m6668(-3937640714436085159L) + pluginInfo.getPluginAuthor());
+        setDescText(AbstractC3056.m6668(-3937640697256215975L) + pluginInfo.getPluginDesc());
+        setPluginVersionText(AbstractC3056.m6668(-3937640611356870055L) + pluginInfo.getPluginVersion());
+        setPluginIdText(AbstractC3056.m6668(-3937640594177000871L) + pluginInfo.getPluginID());
         setDownloadCountText(pluginVO.getDownloadCount());
         setUploadTimeText(pluginVO.getCreateTime());
         setOnClickListener(this);

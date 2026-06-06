@@ -3,10 +3,10 @@ package androidx.compose.foundation.layout;
 import androidx.activity.AbstractC0053;
 import androidx.compose.ui.layout.InterfaceC1653;
 import androidx.compose.ui.unit.LayoutDirection;
-import p205.C7888;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0649 implements InterfaceC0645, InterfaceC0650 {
 
@@ -31,7 +31,7 @@ public final class C0649 implements InterfaceC0645, InterfaceC0650 {
         }
         if (obj instanceof C0649) {
             C0649 c0649 = (C0649) obj;
-            return C7888.m13277(this.f1821, c0649.f1821) && this.f1820 == c0649.f1820;
+            return C7892.m13290(this.f1821, c0649.f1821) && this.f1820 == c0649.f1820;
         }
         return false;
     }
@@ -41,7 +41,7 @@ public final class C0649 implements InterfaceC0645, InterfaceC0650 {
     }
 
     public final String toString() {
-        return "Arrangement#spacedAligned(" + ((Object) C7888.m13276(this.f1821)) + ", " + this.f1820 + ')';
+        return "Arrangement#spacedAligned(" + ((Object) C7892.m13289(this.f1821)) + ", " + this.f1820 + ')';
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0645

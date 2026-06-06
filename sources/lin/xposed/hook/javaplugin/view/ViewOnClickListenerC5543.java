@@ -5,11 +5,11 @@ import android.content.Context;
 import android.view.View;
 import android.widget.EditText;
 import java.io.File;
-import p027.DialogC6296;
-import p328.C8775;
+import p027.DialogC6300;
+import p328.C8778;
 
 /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.view.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class ViewOnClickListenerC5543 implements View.OnClickListener {
 
@@ -25,14 +25,14 @@ public final /* synthetic */ class ViewOnClickListenerC5543 implements View.OnCl
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f15301;
 
-    public /* synthetic */ ViewOnClickListenerC5543(EditText editText, File file, DialogC6296 dialogC6296) {
+    public /* synthetic */ ViewOnClickListenerC5543(EditText editText, File file, DialogC6300 dialogC6300) {
         this.f15301 = 3;
         this.f15299 = editText;
         this.f15298 = file;
-        this.f15300 = dialogC6296;
+        this.f15300 = dialogC6300;
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:28:0x011c  */
+    /* JADX WARN: Removed duplicated region for block: B:28:0x011d  */
     @Override // android.view.View.OnClickListener
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -60,10 +60,10 @@ public final /* synthetic */ class ViewOnClickListenerC5543 implements View.OnCl
         this.f15298 = obj3;
     }
 
-    public /* synthetic */ ViewOnClickListenerC5543(C8775 c8775, EditText editText, EditText editText2, DialogC6296 dialogC6296) {
+    public /* synthetic */ ViewOnClickListenerC5543(C8778 c8778, EditText editText, EditText editText2, DialogC6300 dialogC6300) {
         this.f15301 = 7;
         this.f15299 = editText;
         this.f15300 = editText2;
-        this.f15298 = dialogC6296;
+        this.f15298 = dialogC6300;
     }
 }

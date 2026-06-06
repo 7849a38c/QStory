@@ -18,10 +18,10 @@ import java.util.TreeMap;
 import java.util.concurrent.CopyOnWriteArraySet;
 import java.util.logging.Logger;
 import lin.xposed.hook.javaplugin.C5553;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class GeneratedMessage extends AbstractC3532 implements Serializable {
     static final String PRE22_GENCODE_ERROR_PROPERTY = "com.google.protobuf.error_on_unsafe_pre22_gencode";
@@ -42,7 +42,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
         if (!abstractC3581.mo7806()) {
             return (AbstractC3578) abstractC3581;
         }
-        C5880.m11230("Expected non-lite extension.");
+        C5919.m11249("Expected non-lite extension.");
         return null;
     }
 
@@ -176,7 +176,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
         try {
             return method.invoke(obj, objArr);
         } catch (IllegalAccessException e) {
-            C8890.m14523("Couldn't use Java reflection to implement protocol message reflection.", e);
+            C8796.m14449("Couldn't use Java reflection to implement protocol message reflection.", e);
             return null;
         } catch (InvocationTargetException e2) {
             Throwable cause = e2.getCause();
@@ -186,7 +186,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             if (cause instanceof Error) {
                 throw ((Error) cause);
             }
-            C8890.m14523("Unexpected exception thrown by generated accessor method.", cause);
+            C8796.m14449("Unexpected exception thrown by generated accessor method.", cause);
             return null;
         }
     }
@@ -288,7 +288,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
         String name = cls.getName();
         String strM156 = AbstractC0053.m156("Vulnerable protobuf generated type in use: ", name, "\nAs of 2022/09/29 (release 21.7) makeExtensionsImmutable should not be called from protobuf gencode. If you are seeing this message, your gencode is vulnerable to a denial of service attack. You should regenerate your code using protobuf 25.6 or later. Use the latest version that meets your needs. However, if you understand the risks and wish to continue with vulnerable gencode, you can set the system property `-Dcom.google.protobuf.use_unsafe_pre22_gencode` on the command line to silence this warning. You also can set `-Dcom.google.protobuf.error_on_unsafe_pre22_gencode` to throw an error instead. See security vulnerability: https://github.com/protocolbuffers/protobuf/security/advisories/GHSA-h4h5-3hr4-j3g2");
         if (System.getProperty(PRE22_GENCODE_ERROR_PROPERTY) != null) {
-            C5880.m11227(strM156);
+            C5919.m11247(strM156);
         } else if (loggedPre22TypeNames.add(name)) {
             logger.warning(strM156);
         }
@@ -467,7 +467,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.GeneratedMessage$飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractC3303 extends AbstractC3304 implements InterfaceC3626 {
         private C3684 extensions;
 
@@ -491,7 +491,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             if (c3656.f11341 == getDescriptorForType()) {
                 return;
             }
-            C5880.m11230("FieldDescriptor does not match message type.");
+            C5919.m11249("FieldDescriptor does not match message type.");
         }
 
         private void verifyExtensionContainingType(AbstractC3578 abstractC3578) {
@@ -501,7 +501,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             StringBuilder sb = new StringBuilder("Extension is for type \"");
             sb.append(abstractC3578.mo7804().f11341.f11368);
             sb.append("\" which does not match message type \"");
-            C5880.m11230(AbstractC0053.m146(sb, getDescriptorForType().f11368, "\"."));
+            C5919.m11249(AbstractC0053.m146(sb, getDescriptorForType().f11368, "\"."));
         }
 
         public final <T> AbstractC3303 addExtension(AbstractC3581 abstractC3581, T t) {
@@ -632,7 +632,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             }
             verifyContainingType(c3656);
             if (c3656.m7876() != Descriptors$FieldDescriptor$JavaType.MESSAGE) {
-                C5880.m11227("getFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getFieldBuilder() called on a non-Message type.");
                 return null;
             }
             ensureExtensionsIsMutable();
@@ -647,7 +647,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
                 return (InterfaceC3453) objM7954;
             }
             if (!(objM7954 instanceof InterfaceC3452)) {
-                C5880.m11227("getRepeatedFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getRepeatedFieldBuilder() called on a non-Message type.");
                 return null;
             }
             InterfaceC3453 builder = ((InterfaceC3452) objM7954).toBuilder();
@@ -680,7 +680,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             verifyContainingType(c3656);
             ensureExtensionsIsMutable();
             if (c3656.m7876() != Descriptors$FieldDescriptor$JavaType.MESSAGE) {
-                C5880.m11227("getRepeatedFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getRepeatedFieldBuilder() called on a non-Message type.");
                 return null;
             }
             Object objM7953 = this.extensions.m7953(c3656, i);
@@ -688,7 +688,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
                 return (InterfaceC3453) objM7953;
             }
             if (!(objM7953 instanceof InterfaceC3452)) {
-                C5880.m11227("getRepeatedFieldBuilder() called on a non-Message type.");
+                C5919.m11247("getRepeatedFieldBuilder() called on a non-Message type.");
                 return null;
             }
             InterfaceC3453 builder = ((InterfaceC3452) objM7953).toBuilder();
@@ -894,7 +894,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.GeneratedMessage$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractC3304 extends AbstractC3532.AbstractC3533 {
         private InterfaceC3531 builderParent;
         private boolean isClean;
@@ -1145,7 +1145,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
                 unknownFieldSetBuilder.m7982(i).m7974(byteString);
             } else {
                 unknownFieldSetBuilder.getClass();
-                C5553.m10811(i, " is not a valid field number.");
+                C5553.m10812(i, " is not a valid field number.");
             }
         }
 
@@ -1209,7 +1209,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class ExtendableMessage<MessageT extends ExtendableMessage<MessageT>> extends GeneratedMessage implements InterfaceC3626 {
         private static final long serialVersionUID = 1;
         private final C3679 extensions;
@@ -1222,7 +1222,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             if (c3656.f11341 == getDescriptorForType()) {
                 return;
             }
-            C5880.m11230("FieldDescriptor does not match message type.");
+            C5919.m11249("FieldDescriptor does not match message type.");
         }
 
         private void verifyExtensionContainingType(C3656 c3656) {
@@ -1232,7 +1232,7 @@ public abstract class GeneratedMessage extends AbstractC3532 implements Serializ
             StringBuilder sb = new StringBuilder("Extension is for type \"");
             sb.append(c3656.f11341.f11368);
             sb.append("\" which does not match message type \"");
-            C5880.m11230(AbstractC0053.m146(sb, getDescriptorForType().f11368, "\"."));
+            C5919.m11249(AbstractC0053.m146(sb, getDescriptorForType().f11368, "\"."));
         }
 
         public boolean extensionsAreInitialized() {

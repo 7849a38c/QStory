@@ -97,23 +97,23 @@ import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
 import net.bytebuddy.utility.visitor.ContextClassVisitor;
 import net.bytebuddy.utility.visitor.ExceptionTableSensitiveMethodVisitor;
 import net.bytebuddy.utility.visitor.MetadataAwareClassVisitor;
-import p007.AbstractC6133;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypeWriter<T> {
     public static final String DUMP_PROPERTY = "net.bytebuddy.dump";
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodPool {
         Record target(MethodDescription methodDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Record {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Sort {
                 SKIPPED(false, false),
                 DEFINED(true, false),
@@ -154,10 +154,10 @@ public interface TypeWriter<T> {
 
             Record prepend(ByteCodeAppender byteCodeAppender);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class ForDefinedMethod implements Record {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithAnnotationDefaultValue extends ForDefinedMethod {
                     private final AnnotationValue<?, ?> annotationValue;
@@ -196,7 +196,7 @@ public interface TypeWriter<T> {
                         } else {
                             StringBuilder sb = new StringBuilder("Cannot set ");
                             sb.append(this.annotationValue);
-                            C5553.m10823(sb, " as default for ", this.methodDescription);
+                            C5553.m10824(sb, " as default for ", this.methodDescription);
                         }
                     }
 
@@ -254,7 +254,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class OfVisibilityBridge extends ForDefinedMethod implements ByteCodeAppender {
                     private final MethodAttributeAppender attributeAppender;
@@ -345,7 +345,7 @@ public interface TypeWriter<T> {
                         return new WithBody(this.visibilityBridge, new ByteCodeAppender.Compound(this, byteCodeAppender), this.attributeAppender, this.bridgeTarget.getVisibility());
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class VisibilityBridge extends MethodDescription.InDefinedShape.AbstractBase {
                         private final MethodDescription bridgeTarget;
                         private final TypeDescription instrumentedType;
@@ -408,7 +408,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithBody extends ForDefinedMethod {
                     private final ByteCodeAppender byteCodeAppender;
@@ -487,7 +487,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class WithoutBody extends ForDefinedMethod {
                     private final MethodAttributeAppender methodAttributeAppender;
@@ -558,7 +558,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class AccessBridgeWrapper implements Record {
                 private final MethodAttributeAppender attributeAppender;
@@ -660,7 +660,7 @@ public interface TypeWriter<T> {
                     return new AccessBridgeWrapper(this.delegate.prepend(byteCodeAppender), this.instrumentedType, this.bridgeTarget, this.bridgeTypes, this.attributeAppender);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class AccessorBridge extends MethodDescription.InDefinedShape.AbstractBase {
                     private final MethodDescription bridgeTarget;
                     private final MethodDescription.TypeToken bridgeType;
@@ -720,7 +720,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class BridgeTarget extends MethodDescription.InDefinedShape.AbstractBase {
                     private final MethodDescription bridgeTarget;
                     private final TypeDescription instrumentedType;
@@ -779,7 +779,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForNonImplementedMethod implements Record {
                 private final MethodDescription methodDescription;
@@ -850,7 +850,7 @@ public interface TypeWriter<T> {
 
     ContextClassVisitor wrap(ClassVisitor classVisitor, int i, int i2);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class Default<S> implements TypeWriter<S> {
         private static final boolean ACCESS_CONTROLLER;
@@ -882,12 +882,12 @@ public interface TypeWriter<T> {
         protected final TypePool typePool;
         protected final TypeValidation typeValidation;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForCreation<U> extends Default<U> {
             private final MethodPool methodPool;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class CreationClassVisitor extends MetadataAwareClassVisitor {
                 private final Set<String> declaredTypes;
                 private final Implementation.Context.ExtractableView implementationContext;
@@ -979,7 +979,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class ImplementationContextClassVisitor extends ContextClassVisitor {
                 private final Implementation.Context.ExtractableView implementationContext;
 
@@ -999,7 +999,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class PatchingModuleVisitor extends ModuleVisitor {
                 private final Map<String, ModuleDescription.Exports> exports;
 
@@ -1254,7 +1254,7 @@ public interface TypeWriter<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class SignatureKey {
             private final String descriptor;
             private final String internalName;
@@ -1282,7 +1282,7 @@ public interface TypeWriter<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class UnresolvedType {
             private final List<? extends DynamicType> auxiliaryTypes;
@@ -1415,7 +1415,7 @@ public interface TypeWriter<T> {
             return ACCESS_CONTROLLER ? (T) AccessController.doPrivileged(privilegedExceptionAction) : privilegedExceptionAction.run();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class ForInlining<U> extends Default<U> {
 
@@ -1433,7 +1433,7 @@ public interface TypeWriter<T> {
             protected final ClassFileLocator classFileLocator;
             protected final TypeDescription originalType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ContextRegistry {
 
                 @UnknownNull
@@ -1448,7 +1448,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class RegistryContextClassVisitor extends ContextClassVisitor {
                 private final ContextRegistry contextRegistry;
 
@@ -1520,7 +1520,7 @@ public interface TypeWriter<T> {
 
             public abstract ClassVisitor writeTo(ClassVisitor classVisitor, TypeInitializer typeInitializer, ContextRegistry contextRegistry, int i, int i2);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithFullProcessing<V> extends ForInlining<V> {
                 private static final Object[] EMPTY = new Object[0];
@@ -1528,7 +1528,7 @@ public interface TypeWriter<T> {
                 private final MethodRebaseResolver methodRebaseResolver;
                 private final MethodRegistry.Prepared methodRegistry;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class OpenedClassRemapper extends ClassRemapper {
                     public OpenedClassRemapper(ClassVisitor classVisitor, Remapper remapper) {
                         super(OpenedClassReader.ASM_API, classVisitor, remapper);
@@ -1568,10 +1568,10 @@ public interface TypeWriter<T> {
                     return this.originalType.getName().equals(this.instrumentedType.getName()) ? redefinitionClassVisitor : new OpenedClassRemapper(redefinitionClassVisitor, new SimpleRemapper(OpenedClassReader.ASM_API, this.originalType.getInternalName(), this.instrumentedType.getInternalName()));
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public interface InitializationHandler {
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static class Creating extends TypeInitializer.Drain.Default implements InitializationHandler {
                         public Creating(TypeDescription typeDescription, MethodPool methodPool, AnnotationValueFilter.Factory factory) {
                             super(typeDescription, methodPool, factory);
@@ -1585,7 +1585,7 @@ public interface TypeWriter<T> {
 
                     void complete(ClassVisitor classVisitor, Implementation.Context.ExtractableView extractableView);
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static abstract class Appending extends ExceptionTableSensitiveMethodVisitor implements InitializationHandler, TypeInitializer.Drain {
                         protected final AnnotationValueFilter.Factory annotationValueFilterFactory;
                         protected final FrameWriter frameWriter;
@@ -1667,10 +1667,10 @@ public interface TypeWriter<T> {
                             this.localVariableLength = i2;
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                         public static abstract class WithoutDrain extends Appending {
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public static class WithActiveRecord extends WithoutDrain {
                                 private final Label label;
 
@@ -1710,7 +1710,7 @@ public interface TypeWriter<T> {
                             public void visitEnd() {
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public static class WithoutActiveRecord extends WithoutDrain {
                                 public WithoutActiveRecord(MethodVisitor methodVisitor, TypeDescription typeDescription, MethodPool.Record record, AnnotationValueFilter.Factory factory) {
                                     super(methodVisitor, typeDescription, record, factory, false, false);
@@ -1722,11 +1722,11 @@ public interface TypeWriter<T> {
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                         public interface FrameWriter {
                             public static final Object[] EMPTY = new Object[0];
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public static class Active implements FrameWriter {
                                 private int currentLocalVariableLength;
 
@@ -1763,7 +1763,7 @@ public interface TypeWriter<T> {
                                         if (i == 3 || i == 4) {
                                             return;
                                         }
-                                        C5880.m11233(AbstractC6133.m11556(i, "Unexpected frame type: "));
+                                        C5919.m11250(AbstractC6136.m11556(i, "Unexpected frame type: "));
                                     }
                                 }
                             }
@@ -1772,7 +1772,7 @@ public interface TypeWriter<T> {
 
                             void onFrame(int i, int i2);
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public enum NoOp implements FrameWriter {
                                 INSTANCE;
 
@@ -1785,7 +1785,7 @@ public interface TypeWriter<T> {
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public enum Expanding implements FrameWriter {
                                 INSTANCE;
 
@@ -1802,12 +1802,12 @@ public interface TypeWriter<T> {
                             }
                         }
 
-                        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                         public static abstract class WithDrain extends Appending {
                             protected final Label appended;
                             protected final Label original;
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public static class WithActiveRecord extends WithDrain {
                                 private final Label label;
 
@@ -1862,7 +1862,7 @@ public interface TypeWriter<T> {
                                 this.frameWriter.emitFrame(this.mv);
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             public static class WithoutActiveRecord extends WithDrain {
                                 public WithoutActiveRecord(MethodVisitor methodVisitor, TypeDescription typeDescription, MethodPool.Record record, AnnotationValueFilter.Factory factory, boolean z, boolean z2) {
                                     super(methodVisitor, typeDescription, record, factory, z, z2);
@@ -1876,7 +1876,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public class RedefinitionClassVisitor extends MetadataAwareClassVisitor {
                     private final ContextRegistry contextRegistry;
                     private final LinkedHashMap<SignatureKey, FieldDescription> declarableFields;
@@ -1903,7 +1903,7 @@ public interface TypeWriter<T> {
                     private final TypeInitializer typeInitializer;
                     private final int writerFlags;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class AttributeObtainingFieldVisitor extends FieldVisitor {
                         private final FieldPool.Record record;
 
@@ -1931,7 +1931,7 @@ public interface TypeWriter<T> {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class AttributeObtainingMethodVisitor extends MethodVisitor {
                         private final MethodVisitor actualMethodVisitor;
                         private final MethodPool.Record record;
@@ -1986,7 +1986,7 @@ public interface TypeWriter<T> {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class AttributeObtainingRecordComponentVisitor extends RecordComponentVisitor {
                         private final RecordComponentPool.Record record;
 
@@ -2012,7 +2012,7 @@ public interface TypeWriter<T> {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class CodePreservingMethodVisitor extends MethodVisitor {
                         private final MethodVisitor actualMethodVisitor;
                         private final MethodPool.Record record;
@@ -2105,7 +2105,7 @@ public interface TypeWriter<T> {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class DeduplicatingClassVisitor extends ClassVisitor {
                         public DeduplicatingClassVisitor(ClassVisitor classVisitor) {
                             super(OpenedClassReader.ASM_API, classVisitor);
@@ -2117,7 +2117,7 @@ public interface TypeWriter<T> {
                             if (!RedefinitionClassVisitor.this.fieldKeys.contains(new SignatureKey(str, str2))) {
                                 return super.visitField(i, str, str2, str3, obj);
                             }
-                            C5880.m11233(AbstractC0053.m156("Field already defined: ", str, str2));
+                            C5919.m11250(AbstractC0053.m156("Field already defined: ", str, str2));
                             return null;
                         }
 
@@ -2130,7 +2130,7 @@ public interface TypeWriter<T> {
                             if ((i & 64) != 0) {
                                 return null;
                             }
-                            C5880.m11233(AbstractC0053.m156("Method already defined: ", str, str2));
+                            C5919.m11250(AbstractC0053.m156("Method already defined: ", str, str2));
                             return null;
                         }
                     }
@@ -2461,10 +2461,10 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithDecorationOnly<V> extends ForInlining<V> {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class LazyFieldList extends FieldList.AbstractBase<FieldDescription.InDefinedShape> {
                     private final TypeDescription instrumentedType;
 
@@ -2492,11 +2492,11 @@ public interface TypeWriter<T> {
                     if (!typeInitializer.isDefined()) {
                         return new DecorationClassVisitor(classVisitor, contextRegistry, i, i2);
                     }
-                    C5880.m11227("Cannot apply a type initializer for a decoration");
+                    C5919.m11247("Cannot apply a type initializer for a decoration");
                     return null;
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public class DecorationClassVisitor extends MetadataAwareClassVisitor implements TypeInitializer.Drain {
                     private final ContextRegistry contextRegistry;
 
@@ -2559,7 +2559,7 @@ public interface TypeWriter<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class ValidatingClassVisitor extends ClassVisitor {
 
             @AlwaysNull
@@ -2574,7 +2574,7 @@ public interface TypeWriter<T> {
             @UnknownNull
             private Constraint constraint;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class ValidatingFieldVisitor extends FieldVisitor {
                 public ValidatingFieldVisitor(FieldVisitor fieldVisitor) {
                     super(OpenedClassReader.ASM_API, fieldVisitor);
@@ -2587,7 +2587,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public class ValidatingMethodVisitor extends MethodVisitor {
                 private final String name;
 
@@ -2678,7 +2678,7 @@ public interface TypeWriter<T> {
                     arrayList.add(Constraint.ForPackageType.INSTANCE);
                 } else if ((i2 & 8192) != 0) {
                     if (!classFileVersionOfMinorMajor.isAtLeast(ClassFileVersion.JAVA_V5)) {
-                        C8173.m13643(classFileVersionOfMinorMajor, "Cannot define an annotation type for class file version ");
+                        C7546.m12745(classFileVersionOfMinorMajor, "Cannot define an annotation type for class file version ");
                         return;
                     }
                     arrayList.add(classFileVersionOfMinorMajor.isAtLeast(ClassFileVersion.JAVA_V8) ? Constraint.ForAnnotation.JAVA_8 : Constraint.ForAnnotation.CLASSIC);
@@ -2823,10 +2823,10 @@ public interface TypeWriter<T> {
                 return super.visitTypeAnnotation(i, typePath, str, z);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Constraint {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Compound implements Constraint {
                     private final List<Constraint> constraints = new ArrayList();
@@ -3015,7 +3015,7 @@ public interface TypeWriter<T> {
 
                 void assertTypeInConstantPool();
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForAnnotation implements Constraint {
                     CLASSIC(true),
                     JAVA_8(false);
@@ -3031,7 +3031,7 @@ public interface TypeWriter<T> {
                         if (z2 && z && z3) {
                             return;
                         }
-                        C5880.m11233(AbstractC0053.m156("Cannot only define public, static, final field '", str, "' for interface type"));
+                        C5919.m11250(AbstractC0053.m156("Cannot only define public, static, final field '", str, "' for interface type"));
                     }
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
@@ -3040,16 +3040,16 @@ public interface TypeWriter<T> {
                             return;
                         }
                         if (z6) {
-                            C5880.m11233("Cannot define constructor for interface type");
+                            C5919.m11250("Cannot define constructor for interface type");
                             return;
                         }
                         if (this.classic && !z5) {
-                            C5880.m11233(AbstractC0053.m156("Cannot define non-virtual method '", str, "' for a pre-Java 8 annotation type"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define non-virtual method '", str, "' for a pre-Java 8 annotation type"));
                         } else {
                             if (z4 || !z7) {
                                 return;
                             }
-                            C5880.m11233(AbstractC0053.m156("Cannot define method '", str, "' with the given signature as an annotation type method"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define method '", str, "' with the given signature as an annotation type method"));
                         }
                     }
 
@@ -3058,7 +3058,7 @@ public interface TypeWriter<T> {
                         if ((i & 512) != 0) {
                             return;
                         }
-                        C5880.m11233("Cannot define annotation type without interface modifier");
+                        C5919.m11250("Cannot define annotation type without interface modifier");
                     }
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
@@ -3114,7 +3114,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForClass implements Constraint {
                     MANIFEST(true),
                     ABSTRACT(false);
@@ -3133,7 +3133,7 @@ public interface TypeWriter<T> {
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
                     public void assertMethod(String str, boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8) {
                         if (z && this.manifestType) {
-                            C5880.m11233(AbstractC0053.m156("Cannot define abstract method '", str, "' for non-abstract class"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define abstract method '", str, "' for non-abstract class"));
                         }
                     }
 
@@ -3194,7 +3194,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForInterface implements Constraint {
                     CLASSIC(true),
                     JAVA_8(false);
@@ -3215,7 +3215,7 @@ public interface TypeWriter<T> {
                         if (z2 && z && z3) {
                             return;
                         }
-                        C5880.m11233(AbstractC0053.m156("Cannot only define public, static, final field '", str, "' for interface type"));
+                        C5919.m11250(AbstractC0053.m156("Cannot only define public, static, final field '", str, "' for interface type"));
                     }
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
@@ -3224,21 +3224,21 @@ public interface TypeWriter<T> {
                             return;
                         }
                         if (z6) {
-                            C5880.m11233("Cannot define constructor for interface type");
+                            C5919.m11250("Cannot define constructor for interface type");
                             return;
                         }
                         boolean z9 = this.classic;
                         if (z9 && !z2) {
-                            C5880.m11233(AbstractC0053.m156("Cannot define non-public method '", str, "' for interface type"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define non-public method '", str, "' for interface type"));
                             return;
                         }
                         if (z9 && !z5) {
-                            C5880.m11233(AbstractC0053.m156("Cannot define non-virtual method '", str, "' for a pre-Java 8 interface type"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define non-virtual method '", str, "' for a pre-Java 8 interface type"));
                         } else {
                             if (!z9 || z) {
                                 return;
                             }
-                            C5880.m11233(AbstractC0053.m156("Cannot define default method '", str, "' for pre-Java 8 interface type"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define default method '", str, "' for pre-Java 8 interface type"));
                         }
                     }
 
@@ -3247,7 +3247,7 @@ public interface TypeWriter<T> {
                         if (Type.getInternalName(Object.class).equals(str)) {
                             return;
                         }
-                        C5880.m11233("An interface must inherit from java.lang.Object");
+                        C5919.m11250("An interface must inherit from java.lang.Object");
                     }
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
@@ -3299,7 +3299,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForModuleType implements Constraint {
                     INSTANCE;
 
@@ -3331,12 +3331,12 @@ public interface TypeWriter<T> {
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
                     public void assertType(int i, String str, boolean z, boolean z2) {
                         if (i != 32768) {
-                            C5880.m11233("Module must only define module modifier");
+                            C5919.m11250("Module must only define module modifier");
                         } else {
                             if (str == null) {
                                 return;
                             }
-                            C5880.m11233("A module cannot define a super class");
+                            C5919.m11250("A module cannot define a super class");
                         }
                     }
 
@@ -3382,7 +3382,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForPackageType implements Constraint {
                     INSTANCE;
 
@@ -3399,11 +3399,11 @@ public interface TypeWriter<T> {
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
                     public void assertType(int i, @MaybeNull String str, boolean z, boolean z2) {
                         if (i != 5632) {
-                            C5880.m11233("A package description type must define 5632 as modifier");
+                            C5919.m11250("A package description type must define 5632 as modifier");
                         } else if (!Type.getInternalName(Object.class).equals(str)) {
-                            C5880.m11233("A package class must inherit from java.lang.Object");
+                            C5919.m11250("A package class must inherit from java.lang.Object");
                         } else if (z) {
-                            C5880.m11233("Cannot implement interface for package type");
+                            C5919.m11250("Cannot implement interface for package type");
                         }
                     }
 
@@ -3460,19 +3460,19 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForRecord implements Constraint {
                     INSTANCE;
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
                     public void assertType(int i, @MaybeNull String str, boolean z, boolean z2) {
                         if ((i & 1024) != 0) {
-                            C5880.m11233("Cannot define a record class as abstract");
+                            C5919.m11250("Cannot define a record class as abstract");
                         } else {
                             if ("java/lang/Record".equals(str)) {
                                 return;
                             }
-                            C5880.m11233("A record must inherit from java.lang.Record");
+                            C5919.m11250("A record must inherit from java.lang.Record");
                         }
                     }
 
@@ -3537,7 +3537,7 @@ public interface TypeWriter<T> {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForClassFileVersion implements Constraint {
                     private final ClassFileVersion classFileVersion;
@@ -3572,7 +3572,7 @@ public interface TypeWriter<T> {
                         if (!z4 || this.classFileVersion.isAtLeast(ClassFileVersion.JAVA_V4)) {
                             return;
                         }
-                        C2941.m6349(this.classFileVersion, AbstractC6133.m11550("Cannot define generic field '", str, "' for class file version "));
+                        C2941.m6349(this.classFileVersion, AbstractC6136.m11550("Cannot define generic field '", str, "' for class file version "));
                     }
 
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
@@ -3592,12 +3592,12 @@ public interface TypeWriter<T> {
                     @Override // net.bytebuddy.dynamic.scaffold.TypeWriter.Default.ValidatingClassVisitor.Constraint
                     public void assertMethod(String str, boolean z, boolean z2, boolean z3, boolean z4, boolean z5, boolean z6, boolean z7, boolean z8) {
                         if (z8 && !this.classFileVersion.isAtLeast(ClassFileVersion.JAVA_V4)) {
-                            C2941.m6349(this.classFileVersion, AbstractC6133.m11550("Cannot define generic method '", str, "' for class file version "));
+                            C2941.m6349(this.classFileVersion, AbstractC6136.m11550("Cannot define generic method '", str, "' for class file version "));
                         } else {
                             if (z5 || !z) {
                                 return;
                             }
-                            C5880.m11233(AbstractC0053.m156("Cannot define static or non-virtual method '", str, "' to be abstract"));
+                            C5919.m11250(AbstractC0053.m156("Cannot define static or non-virtual method '", str, "' to be abstract"));
                         }
                     }
 
@@ -3680,7 +3680,7 @@ public interface TypeWriter<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ClassDumpAction implements PrivilegedExceptionAction<Void> {
 
@@ -3712,7 +3712,7 @@ public interface TypeWriter<T> {
             }
 
             public int hashCode() {
-                int iM4574 = (AbstractC2442.m4574(this.instrumentedType, AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.target), 31) + (this.original ? 1 : 0)) * 31;
+                int iM4574 = (AbstractC2442.m4574(this.instrumentedType, AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.target), 31) + (this.original ? 1 : 0)) * 31;
                 long j = this.suffix;
                 return Arrays.hashCode(this.binaryRepresentation) + ((iM4574 + ((int) (j ^ (j >>> 32)))) * 31);
             }
@@ -3734,10 +3734,10 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Dispatcher {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Enabled implements Dispatcher {
                     private final String folder;
@@ -3769,7 +3769,7 @@ public interface TypeWriter<T> {
                     }
 
                     public int hashCode() {
-                        int iM11539 = AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.folder);
+                        int iM11539 = AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.folder);
                         long j = this.timestamp;
                         return iM11539 + ((int) (j ^ (j >>> 32)));
                     }
@@ -3777,7 +3777,7 @@ public interface TypeWriter<T> {
 
                 void dump(TypeDescription typeDescription, boolean z, byte[] bArr);
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum Disabled implements Dispatcher {
                     INSTANCE;
 
@@ -3789,10 +3789,10 @@ public interface TypeWriter<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface RecordComponentPool {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Disabled implements RecordComponentPool {
             INSTANCE;
 
@@ -3804,7 +3804,7 @@ public interface TypeWriter<T> {
 
         Record target(RecordComponentDescription recordComponentDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Record {
             void apply(ClassVisitor classVisitor, AnnotationValueFilter.Factory factory);
 
@@ -3816,7 +3816,7 @@ public interface TypeWriter<T> {
 
             boolean isImplicit();
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForExplicitRecordComponent implements Record {
                 private final RecordComponentAttributeAppender attributeAppender;
@@ -3876,7 +3876,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForImplicitRecordComponent implements Record {
                 private final RecordComponentDescription recordComponentDescription;
@@ -3930,10 +3930,10 @@ public interface TypeWriter<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface FieldPool {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Disabled implements FieldPool {
             INSTANCE;
 
@@ -3945,7 +3945,7 @@ public interface TypeWriter<T> {
 
         Record target(FieldDescription fieldDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Record {
             void apply(ClassVisitor classVisitor, AnnotationValueFilter.Factory factory);
 
@@ -3960,7 +3960,7 @@ public interface TypeWriter<T> {
             @MaybeNull
             Object resolveDefault(@MaybeNull Object obj);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForImplicitField implements Record {
                 private final FieldDescription fieldDescription;
@@ -4017,7 +4017,7 @@ public interface TypeWriter<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForExplicitField implements Record {
                 private final FieldAttributeAppender attributeAppender;

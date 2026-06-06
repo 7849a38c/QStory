@@ -2,10 +2,10 @@ package androidx.compose.ui.node;
 
 import androidx.compose.runtime.collection.C1224;
 import androidx.compose.ui.AbstractC2128;
-import p210.AbstractC7931;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1812 implements InterfaceC1810 {
     @Override // androidx.compose.ui.node.InterfaceC1810
@@ -123,7 +123,7 @@ public final class C1812 implements InterfaceC1810 {
         AbstractC2128 abstractC2128M3383 = abstractC1794.m3383(AbstractC1793.m3368(16));
         if (abstractC2128M3383 != null && abstractC2128M3383.f6278) {
             if (!abstractC2128M3383.f6291.f6278) {
-                AbstractC7931.m13382("visitLocalDescendants called on an unattached node");
+                AbstractC7935.m13395("visitLocalDescendants called on an unattached node");
             }
             AbstractC2128 abstractC2128 = abstractC2128M3383.f6291;
             if ((abstractC2128.f6284 & 16) != 0) {

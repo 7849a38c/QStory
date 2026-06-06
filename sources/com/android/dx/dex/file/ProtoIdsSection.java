@@ -10,9 +10,9 @@ import com.android.dx.util.Hex;
 import java.util.Collection;
 import java.util.Iterator;
 import java.util.TreeMap;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ProtoIdsSection extends UniformItemSection {
     private final TreeMap<Prototype, ProtoIdItem> protoIds;
@@ -29,7 +29,7 @@ public final class ProtoIdsSection extends UniformItemSection {
             return null;
         }
         if (!(constant instanceof CstProtoRef)) {
-            C5880.m11230("cst not instance of CstProtoRef");
+            C5919.m11249("cst not instance of CstProtoRef");
             return null;
         }
         throwIfNotPrepared();
@@ -37,7 +37,7 @@ public final class ProtoIdsSection extends UniformItemSection {
         if (protoIdItem != null) {
             return protoIdItem;
         }
-        C5880.m11230("not found");
+        C5919.m11249("not found");
         return null;
     }
 
@@ -51,7 +51,7 @@ public final class ProtoIdsSection extends UniformItemSection {
         if (protoIdItem != null) {
             return protoIdItem.getIndex();
         }
-        C5880.m11230("not found");
+        C5919.m11249("not found");
         return 0;
     }
 
@@ -89,7 +89,7 @@ public final class ProtoIdsSection extends UniformItemSection {
         int size = this.protoIds.size();
         int fileOffset = size == 0 ? 0 : getFileOffset();
         if (size > 65536) {
-            C5880.m11227("too many proto ids");
+            C5919.m11247("too many proto ids");
             return;
         }
         if (annotatedOutput.annotates()) {

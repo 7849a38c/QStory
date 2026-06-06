@@ -10,7 +10,7 @@ import java.util.Map;
 import lin.xposed.hook.javaplugin.C5553;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2955 extends AbstractC2951 implements InterfaceC2939 {
 
@@ -139,7 +139,7 @@ public final class C2955 extends AbstractC2951 implements InterfaceC2939 {
                             i++;
                         }
                     } else if (!(obj5 instanceof C2920)) {
-                        C5553.m10824();
+                        C5553.m10825();
                         break;
                     } else {
                         for (Object obj8 : ((C2920) obj5).f9258) {
@@ -174,7 +174,7 @@ public final class C2955 extends AbstractC2951 implements InterfaceC2939 {
                             i++;
                         }
                     } else if (!(obj9 instanceof C2920)) {
-                        C5553.m10824();
+                        C5553.m10825();
                         break;
                     } else {
                         for (Object obj12 : ((C2920) obj9).f9258) {
@@ -210,7 +210,7 @@ public final class C2955 extends AbstractC2951 implements InterfaceC2939 {
                             i++;
                         }
                     } else if (!(obj13 instanceof C2920)) {
-                        C5553.m10824();
+                        C5553.m10825();
                         break;
                     } else {
                         for (Object obj16 : ((C2920) obj13).f9258) {

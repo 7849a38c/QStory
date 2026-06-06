@@ -31,26 +31,26 @@ import java.lang.ref.WeakReference;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.WeakHashMap;
-import p000.AbstractC6084;
-import p007.AbstractC6133;
-import p155.C7605;
-import p155.InterfaceC7610;
-import p169.C7712;
-import p175.AbstractC7734;
-import p201.AbstractC7871;
-import p201.C7868;
-import p253.AbstractC8186;
-import p304.C8620;
-import p305.C8633;
-import p305.C8644;
-import p305.C8645;
+import p000.AbstractC6087;
+import p007.AbstractC6136;
+import p155.C7609;
+import p155.InterfaceC7614;
+import p169.C7716;
+import p175.AbstractC7738;
+import p201.AbstractC7875;
+import p201.C7872;
+import p253.AbstractC8189;
+import p304.C8623;
+import p305.C8636;
+import p305.C8647;
 import p305.C8648;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p305.C8651;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class SideSheetBehavior<V extends View> extends AbstractC7871 {
+public class SideSheetBehavior<V extends View> extends AbstractC7875 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final float f10544;
@@ -59,16 +59,16 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
     public final C1908 f10545;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C8645 f10546;
+    public final C8648 f10546;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final ColorStateList f10547;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8648 f10548;
+    public final C8651 f10548;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public AbstractC6084 f10549;
+    public AbstractC6087 f10549;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public int f10550;
@@ -113,7 +113,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
     public int f10563;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public C7712 f10564;
+    public C7716 f10564;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public boolean f10565;
@@ -126,12 +126,12 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10557 = -1;
         this.f10552 = new LinkedHashSet();
         this.f10553 = new C3793(this, 3);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24429);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24431);
         if (typedArrayObtainStyledAttributes.hasValue(3)) {
-            this.f10547 = AbstractC8186.m13677(context, typedArrayObtainStyledAttributes, 3);
+            this.f10547 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 3);
         }
         if (typedArrayObtainStyledAttributes.hasValue(6)) {
-            this.f10546 = C8645.m14301(context, attributeSet, 0, R.style.Widget_Material3_SideSheet).m14299();
+            this.f10546 = C8648.m14303(context, attributeSet, 0, R.style.Widget_Material3_SideSheet).m14301();
         }
         if (typedArrayObtainStyledAttributes.hasValue(5)) {
             int resourceId = typedArrayObtainStyledAttributes.getResourceId(5, -1);
@@ -149,14 +149,14 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
                 }
             }
         }
-        C8645 c8645 = this.f10546;
-        if (c8645 != null) {
-            C8648 c8648 = new C8648(c8645);
-            this.f10548 = c8648;
-            c8648.m14318(context);
+        C8648 c8648 = this.f10546;
+        if (c8648 != null) {
+            C8651 c8651 = new C8651(c8648);
+            this.f10548 = c8651;
+            c8651.m14320(context);
             ColorStateList colorStateList = this.f10547;
             if (colorStateList != null) {
-                this.f10548.m14321(colorStateList);
+                this.f10548.m14323(colorStateList);
             } else {
                 TypedValue typedValue = new TypedValue();
                 context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
@@ -169,10 +169,10 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         ViewConfiguration.get(context).getScaledMaximumFlingVelocity();
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final boolean mo7020(CoordinatorLayout coordinatorLayout, View view, MotionEvent motionEvent) {
-        C7712 c7712;
+        C7716 c7716;
         VelocityTracker velocityTracker;
         if ((!view.isShown() && AbstractC2270.m4223(view) == null) || !this.f10561) {
             this.f10565 = true;
@@ -193,19 +193,19 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
             this.f10565 = false;
             return false;
         }
-        return (this.f10565 || (c7712 = this.f10564) == null || !c7712.m12984(motionEvent)) ? false : true;
+        return (this.f10565 || (c7716 = this.f10564) == null || !c7716.m12997(motionEvent)) ? false : true;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
     public final void mo7039() {
         this.f10559 = null;
         this.f10564 = null;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7040(C7868 c7868) {
+    public final void mo7040(C7872 c7872) {
         this.f10559 = null;
         this.f10564 = null;
     }
@@ -217,13 +217,13 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
             iMo11437 = this.f10549.mo11437();
         } else {
             if (i != 5) {
-                C5880.m11230(AbstractC6133.m11556(i, "Invalid state to get outer edge offset: "));
+                C5919.m11249(AbstractC6136.m11556(i, "Invalid state to get outer edge offset: "));
                 return;
             }
             iMo11437 = this.f10549.mo11436();
         }
-        C7712 c7712 = this.f10564;
-        if (c7712 == null || (!z ? c7712.m12985(view, iMo11437, view.getTop()) : c7712.m12981(iMo11437, view.getTop()))) {
+        C7716 c7716 = this.f10564;
+        if (c7716 == null || (!z ? c7716.m12998(view, iMo11437, view.getTop()) : c7716.m12994(iMo11437, view.getTop()))) {
             m7204(i);
         } else {
             m7204(2);
@@ -252,15 +252,15 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         AbstractC2270.m4239(view, 0);
         final int i = 5;
         if (this.f10560 != 5) {
-            AbstractC2270.m4229(view, C7605.f20643, new InterfaceC7610() { // from class: 飘花落叶言楪苏兰世哲子.飘花落叶言子楪世苏兰哲
-                @Override // p155.InterfaceC7610
+            AbstractC2270.m4229(view, C7609.f20645, new InterfaceC7614() { // from class: 飘花落叶言楪苏兰世哲子.飘花落叶言子楪世苏兰哲
+                @Override // p155.InterfaceC7614
                 /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
                 public final boolean mo340(View view2) {
                     int i2 = i;
                     if (i2 == 1 || i2 == 2) {
                         throw new IllegalArgumentException(AbstractC0053.m146(new StringBuilder("STATE_"), i2 == 1 ? "DRAGGING" : "SETTLING", " should not be set externally."));
                     }
-                    SideSheetBehavior sideSheetBehavior = this.f24196;
+                    SideSheetBehavior sideSheetBehavior = this.f24198;
                     WeakReference weakReference2 = sideSheetBehavior.f10559;
                     if (weakReference2 == null || weakReference2.get() == null) {
                         sideSheetBehavior.m7204(i2);
@@ -280,15 +280,15 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         }
         final int i2 = 3;
         if (this.f10560 != 3) {
-            AbstractC2270.m4229(view, C7605.f20646, new InterfaceC7610() { // from class: 飘花落叶言楪苏兰世哲子.飘花落叶言子楪世苏兰哲
-                @Override // p155.InterfaceC7610
+            AbstractC2270.m4229(view, C7609.f20648, new InterfaceC7614() { // from class: 飘花落叶言楪苏兰世哲子.飘花落叶言子楪世苏兰哲
+                @Override // p155.InterfaceC7614
                 /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
                 public final boolean mo340(View view2) {
                     int i22 = i2;
                     if (i22 == 1 || i22 == 2) {
                         throw new IllegalArgumentException(AbstractC0053.m146(new StringBuilder("STATE_"), i22 == 1 ? "DRAGGING" : "SETTLING", " should not be set externally."));
                     }
-                    SideSheetBehavior sideSheetBehavior = this.f24196;
+                    SideSheetBehavior sideSheetBehavior = this.f24198;
                     WeakReference weakReference2 = sideSheetBehavior.f10559;
                     if (weakReference2 == null || weakReference2.get() == null) {
                         sideSheetBehavior.m7204(i22);
@@ -308,14 +308,14 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         }
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
     public final Parcelable mo7001(View view) {
         AbsSavedState absSavedState = View.BaseSavedState.EMPTY_STATE;
         return new SavedState(this);
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
     public final void mo7002(View view, Parcelable parcelable) {
         int i = ((SavedState) parcelable).f10566;
@@ -325,7 +325,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10560 = i;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
     public final boolean mo7021(View view, MotionEvent motionEvent) {
         VelocityTracker velocityTracker;
@@ -337,7 +337,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
             return true;
         }
         if (m7202()) {
-            this.f10564.m12990(motionEvent);
+            this.f10564.m13003(motionEvent);
         }
         if (actionMasked == 0 && (velocityTracker = this.f10551) != null) {
             velocityTracker.recycle();
@@ -349,9 +349,9 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10551.addMovement(motionEvent);
         if (m7202() && actionMasked == 2 && !this.f10565 && m7202()) {
             float fAbs = Math.abs(this.f10550 - motionEvent.getX());
-            C7712 c7712 = this.f10564;
-            if (fAbs > c7712.f20938) {
-                c7712.m12979(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
+            C7716 c7716 = this.f10564;
+            if (fAbs > c7716.f20940) {
+                c7716.m12992(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
             }
         }
         return !this.f10565;
@@ -379,7 +379,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         m7203();
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final boolean mo7005(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
@@ -387,7 +387,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         return true;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
     public final boolean mo7006(CoordinatorLayout coordinatorLayout, View view, int i) {
         View view2;
@@ -400,26 +400,26 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
             view.setFitsSystemWindows(true);
         }
         WeakReference weakReference = this.f10559;
-        C8648 c8648 = this.f10548;
+        C8651 c8651 = this.f10548;
         int i4 = 0;
         if (weakReference == null) {
             this.f10559 = new WeakReference(view);
             new PathInterpolator(0.1f, 0.1f, 0.0f, 1.0f);
             Context context = view.getContext();
-            AbstractC7734.m13011(context, R.attr.motionDurationMedium2, 300);
-            AbstractC7734.m13011(context, R.attr.motionDurationShort3, 150);
-            AbstractC7734.m13011(context, R.attr.motionDurationShort2, 100);
+            AbstractC7738.m13024(context, R.attr.motionDurationMedium2, 300);
+            AbstractC7738.m13024(context, R.attr.motionDurationShort3, 150);
+            AbstractC7738.m13024(context, R.attr.motionDurationShort2, 100);
             Resources resources = view.getResources();
             resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_x_distance_shrink);
             resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_x_distance_grow);
             resources.getDimension(R.dimen.m3_back_progress_side_container_max_scale_y_distance);
-            if (c8648 != null) {
-                view.setBackground(c8648);
+            if (c8651 != null) {
+                view.setBackground(c8651);
                 float elevation = this.f10544;
                 if (elevation == -1.0f) {
                     elevation = view.getElevation();
                 }
-                c8648.m14320(elevation);
+                c8651.m14322(elevation);
             } else {
                 ColorStateList colorStateList = this.f10547;
                 if (colorStateList != null) {
@@ -439,53 +439,53 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
                 AbstractC2270.m4231(view, view.getResources().getString(R.string.side_sheet_accessibility_pane_title));
             }
         }
-        int i6 = Gravity.getAbsoluteGravity(((C7868) view.getLayoutParams()).f21656, i) == 3 ? 1 : 0;
-        AbstractC6084 abstractC6084 = this.f10549;
-        if (abstractC6084 == null || abstractC6084.mo11439() != i6) {
-            C7868 c7868 = null;
-            C8645 c8645 = this.f10546;
+        int i6 = Gravity.getAbsoluteGravity(((C7872) view.getLayoutParams()).f21658, i) == 3 ? 1 : 0;
+        AbstractC6087 abstractC6087 = this.f10549;
+        if (abstractC6087 == null || abstractC6087.mo11439() != i6) {
+            C7872 c7872 = null;
+            C8648 c8648 = this.f10546;
             if (i6 == 0) {
-                this.f10549 = new C8620(this, i3);
-                if (c8645 != null) {
+                this.f10549 = new C8623(this, i3);
+                if (c8648 != null) {
                     WeakReference weakReference2 = this.f10559;
-                    if (weakReference2 != null && (view3 = (View) weakReference2.get()) != null && (view3.getLayoutParams() instanceof C7868)) {
-                        c7868 = (C7868) view3.getLayoutParams();
+                    if (weakReference2 != null && (view3 = (View) weakReference2.get()) != null && (view3.getLayoutParams() instanceof C7872)) {
+                        c7872 = (C7872) view3.getLayoutParams();
                     }
-                    if (c7868 == null || ((ViewGroup.MarginLayoutParams) c7868).rightMargin <= 0) {
-                        C8644 c8644M14303 = c8645.m14303();
-                        c8644M14303.f24261 = new C8633(0.0f);
-                        c8644M14303.f24268 = new C8633(0.0f);
-                        C8645 c8645M14299 = c8644M14303.m14299();
-                        if (c8648 != null) {
-                            c8648.setShapeAppearanceModel(c8645M14299);
+                    if (c7872 == null || ((ViewGroup.MarginLayoutParams) c7872).rightMargin <= 0) {
+                        C8647 c8647M14305 = c8648.m14305();
+                        c8647M14305.f24263 = new C8636(0.0f);
+                        c8647M14305.f24270 = new C8636(0.0f);
+                        C8648 c8648M14301 = c8647M14305.m14301();
+                        if (c8651 != null) {
+                            c8651.setShapeAppearanceModel(c8648M14301);
                         }
                     }
                 }
             } else {
                 if (i6 != 1) {
-                    C5880.m11230(AbstractC0053.m161(i6, "Invalid sheet edge position value: ", ". Must be 0 or 1."));
+                    C5919.m11249(AbstractC0053.m161(i6, "Invalid sheet edge position value: ", ". Must be 0 or 1."));
                     return false;
                 }
-                this.f10549 = new C8620(this, i4);
-                if (c8645 != null) {
+                this.f10549 = new C8623(this, i4);
+                if (c8648 != null) {
                     WeakReference weakReference3 = this.f10559;
-                    if (weakReference3 != null && (view2 = (View) weakReference3.get()) != null && (view2.getLayoutParams() instanceof C7868)) {
-                        c7868 = (C7868) view2.getLayoutParams();
+                    if (weakReference3 != null && (view2 = (View) weakReference3.get()) != null && (view2.getLayoutParams() instanceof C7872)) {
+                        c7872 = (C7872) view2.getLayoutParams();
                     }
-                    if (c7868 == null || ((ViewGroup.MarginLayoutParams) c7868).leftMargin <= 0) {
-                        C8644 c8644M143032 = c8645.m14303();
-                        c8644M143032.f24262 = new C8633(0.0f);
-                        c8644M143032.f24267 = new C8633(0.0f);
-                        C8645 c8645M142992 = c8644M143032.m14299();
-                        if (c8648 != null) {
-                            c8648.setShapeAppearanceModel(c8645M142992);
+                    if (c7872 == null || ((ViewGroup.MarginLayoutParams) c7872).leftMargin <= 0) {
+                        C8647 c8647M143052 = c8648.m14305();
+                        c8647M143052.f24264 = new C8636(0.0f);
+                        c8647M143052.f24269 = new C8636(0.0f);
+                        C8648 c8648M143012 = c8647M143052.m14301();
+                        if (c8651 != null) {
+                            c8651.setShapeAppearanceModel(c8648M143012);
                         }
                     }
                 }
             }
         }
         if (this.f10564 == null) {
-            this.f10564 = new C7712(coordinatorLayout.getContext(), coordinatorLayout, this.f10553);
+            this.f10564 = new C7716(coordinatorLayout.getContext(), coordinatorLayout, this.f10553);
         }
         int iMo114332 = this.f10549.mo11433(view);
         coordinatorLayout.m3929(view, i);
@@ -501,7 +501,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
             iMo11433 = 0;
         } else {
             if (i7 != 5) {
-                C5880.m11225(this.f10560, "Unexpected value: ");
+                C5919.m11244(this.f10560, "Unexpected value: ");
                 return false;
             }
             iMo11433 = this.f10549.mo11436();
@@ -521,7 +521,7 @@ public class SideSheetBehavior<V extends View> extends AbstractC7871 {
         return true;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends androidx.customview.view.AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C3169();
 

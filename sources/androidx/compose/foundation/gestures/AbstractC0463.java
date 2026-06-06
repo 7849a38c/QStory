@@ -21,16 +21,16 @@ import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.channels.AbstractC5204;
 import kotlinx.coroutines.channels.C5189;
 import kotlinx.coroutines.channels.InterfaceC5206;
-import p110.C7317;
-import p110.InterfaceC7316;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p110.C7320;
+import p110.InterfaceC7319;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1796, InterfaceC7316, InterfaceC1783, InterfaceC1026 {
+public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1796, InterfaceC7319, InterfaceC1783, InterfaceC1026 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public long f1407;
@@ -156,7 +156,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             goto L7b
         L35:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             r6 = 0
             return r6
         L3c:
@@ -241,7 +241,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             goto L4c
         L2b:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L31:
             kotlin.AbstractC5184.m10206(r7)
@@ -313,7 +313,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             goto L52
         L2f:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L35:
             kotlin.AbstractC5184.m10206(r8)
@@ -346,7 +346,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
     }
 
     /* JADX WARN: Removed duplicated region for block: B:41:0x00a6  */
-    @Override // p110.InterfaceC7316
+    @Override // p110.InterfaceC7319
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -374,12 +374,12 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             long jM3021 = AbstractC1646.m3021(c1643, false);
             C0501 c0501 = this.f1408;
             if (c0501 == null) {
-                C5880.m11230("Touch slop detector not initialized.");
+                C5919.m11249("Touch slop detector not initialized.");
                 return false;
             }
-            if (!C7325.m12502(c0501.m1251(fMo3268, jM3021, false), 9205357640488583168L)) {
-                long jM12499 = C7325.m12499(c0501.f1484, jM3021);
-                double dAtan2 = ((double) (((float) Math.atan2(Math.abs(Float.intBitsToFloat((int) (jM12499 & 4294967295L))), Math.abs(Float.intBitsToFloat((int) (jM12499 >> 32))))) * 180.0f)) / 3.141592653589793d;
+            if (!C7328.m12501(c0501.m1251(fMo3268, jM3021, false), 9205357640488583168L)) {
+                long jM12498 = C7328.m12498(c0501.f1484, jM3021);
+                double dAtan2 = ((double) (((float) Math.atan2(Math.abs(Float.intBitsToFloat((int) (jM12498 & 4294967295L))), Math.abs(Float.intBitsToFloat((int) (jM12498 >> 32))))) * 180.0f)) / 3.141592653589793d;
                 Orientation orientation = c0501.f1485;
                 int i = orientation == null ? -1 : AbstractC0500.f1483[orientation.ordinal()];
                 if (i == 1 ? dAtan2 < 30.0d : !(i != 2 || dAtan2 <= 30.0d)) {
@@ -392,8 +392,8 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
 
     @Override // androidx.compose.foundation.InterfaceC1026
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public final boolean mo1213(C7317 c7317) {
-        return AbstractC0521.m1297(c7317) && this.f1421;
+    public final boolean mo1213(C7320 c7320) {
+        return AbstractC0521.m1297(c7320) && this.f1421;
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1796
@@ -412,8 +412,8 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
     /* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏, reason: contains not printable characters */
     public final void m1215(long j, C1643 c1643) {
         long jMo3074 = AbstractC1785.m3339(this.f6291).mo3074(0L);
-        if (!C7325.m12502(this.f1407, 9205357640488583168L) && !C7325.m12502(jMo3074, this.f1407)) {
-            this.f1424 = C7325.m12499(this.f1424, C7325.m12500(jMo3074, this.f1407));
+        if (!C7328.m12501(this.f1407, 9205357640488583168L) && !C7328.m12501(jMo3074, this.f1407)) {
+            this.f1424 = C7328.m12498(this.f1424, C7328.m12499(jMo3074, this.f1407));
         }
         this.f1407 = jMo3074;
         AbstractC3065.m6830(m1218(), c1643, this.f1424);
@@ -426,7 +426,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             this.f1411 = new C5851(11);
         }
         AbstractC3065.m6830(m1218(), c1643, 0L);
-        long jM12500 = C7325.m12500(c16432.f4806, j);
+        long jM12499 = C7328.m12499(c16432.f4806, j);
         this.f1424 = 0L;
         C0520 c0520 = this.f1422;
         int i = c1643.f4818;
@@ -441,7 +441,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
             m1223();
         }
         this.f1407 = AbstractC1785.m3339(this).mo3074(0L);
-        m1219().mo8445(new C0479(jM12500));
+        m1219().mo8445(new C0479(jM12499));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
@@ -459,7 +459,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
         if (c5851 != null) {
             return c5851;
         }
-        C5880.m11230("Velocity Tracker not initialized.");
+        C5919.m11249("Velocity Tracker not initialized.");
         return null;
     }
 
@@ -469,7 +469,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
         if (c5189 != null) {
             return c5189;
         }
-        C5880.m11230("Events channel not initialized.");
+        C5919.m11249("Events channel not initialized.");
         return null;
     }
 
@@ -537,7 +537,7 @@ public abstract class AbstractC0463 extends AbstractC1788 implements InterfaceC1
         this.f1419 = null;
     }
 
-    @Override // p110.InterfaceC7316
+    @Override // p110.InterfaceC7319
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
     public final void mo1224() {
         C0546 c0546 = this.f1425;

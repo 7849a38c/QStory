@@ -99,15 +99,15 @@ import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.atomic.AtomicLongArray;
 import java.util.concurrent.atomic.AtomicReference;
 import java.util.regex.Pattern;
-import p278.C8361;
-import p279.InterfaceC8364;
-import p293.AbstractC8572;
-import p294.AbstractC8574;
-import p374.C8972;
-import top.suzhelan.qstory.hook.item.C5880;
+import p278.C8364;
+import p279.InterfaceC8367;
+import p293.AbstractC8575;
+import p294.AbstractC8577;
+import p374.C8975;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2778 {
 
@@ -197,7 +197,7 @@ public final class C2778 {
             return C2703.f8207;
         }
         if (type == Duration.class) {
-            return new C2735(Duration.class, new C8972(1));
+            return new C2735(Duration.class, new C8975(1));
         }
         if (type == Period.class) {
             return new C2735(Period.class, new C2603(17));
@@ -404,7 +404,7 @@ public final class C2778 {
             try {
                 return new C2794(String.class, 0L, null, ((Class) type).getConstructor(String.class), null, null);
             } catch (NoSuchMethodException e) {
-                C5880.m11235(e);
+                C5919.m11252(e);
                 return null;
             }
         }
@@ -628,22 +628,22 @@ public final class C2778 {
             case "com.google.common.collect.RegularImmutableSet":
                 return C2697.m5455(null, type);
             case "javax.money.NumberValue":
-                if (AbstractC8574.f23923 == null) {
-                    AbstractC8574.f23923 = AbstractC2866.m5884("org.javamoney.moneta.spi.DefaultNumberValue");
+                if (AbstractC8577.f23925 == null) {
+                    AbstractC8577.f23925 = AbstractC2866.m5884("org.javamoney.moneta.spi.DefaultNumberValue");
                 }
-                if (AbstractC8574.f23927 == null) {
+                if (AbstractC8577.f23929 == null) {
                     try {
-                        AbstractC8574.f23927 = AbstractC8574.f23923.getMethod("of", Number.class);
+                        AbstractC8577.f23929 = AbstractC8577.f23925.getMethod("of", Number.class);
                     } catch (NoSuchMethodException e2) {
                         C0276.m842("method not found : org.javamoney.moneta.spi.DefaultNumberValue.of", e2);
                         return null;
                     }
                     break;
                 }
-                if (AbstractC8574.f23922 == null) {
-                    AbstractC8574.f23922 = AbstractC2866.m5884("javax.money.NumberValue");
+                if (AbstractC8577.f23924 == null) {
+                    AbstractC8577.f23924 = AbstractC2866.m5884("javax.money.NumberValue");
                 }
-                return new C2794(BigDecimal.class, 0L, null, null, AbstractC8574.f23927, null);
+                return new C2794(BigDecimal.class, 0L, null, null, AbstractC8577.f23929, null);
             case "org.joda.time.LocalDate":
                 int i = AbstractC2836.f8828;
                 return new C2839((Class) type, 0);
@@ -669,12 +669,12 @@ public final class C2778 {
             case "gnu.trove.set.hash.TByteHashSet":
             case "com.carrotsearch.hppc.LongArrayList":
             case "gnu.trove.list.array.TDoubleArrayList":
-                return AbstractC8572.m14127((Class) type);
+                return AbstractC8575.m14129((Class) type);
             case "java.util.JumboEnumSet":
             case "java.util.RegularEnumSet":
                 return C2697.m5455(AbstractC2866.m5899(type), type);
             case "javax.money.CurrencyUnit":
-                return AbstractC8574.m14129();
+                return AbstractC8577.m14131();
             case "java.net.InetAddress":
                 return new C2794(String.class, 0L, null, null, null, new C2603(16));
             case "java.nio.HeapByteBuffer":
@@ -697,21 +697,21 @@ public final class C2778 {
                 return c2792;
             case "javax.money.MonetaryAmount":
             case "javax.money.Money":
-                if (AbstractC8574.f23922 == null) {
-                    AbstractC8574.f23922 = AbstractC2866.m5884("javax.money.NumberValue");
+                if (AbstractC8577.f23924 == null) {
+                    AbstractC8577.f23924 = AbstractC2866.m5884("javax.money.NumberValue");
                 }
-                if (AbstractC8574.f23921 == null) {
-                    AbstractC8574.f23921 = AbstractC2866.m5884("javax.money.CurrencyUnit");
+                if (AbstractC8577.f23923 == null) {
+                    AbstractC8577.f23923 = AbstractC2866.m5884("javax.money.CurrencyUnit");
                 }
                 try {
-                    Method method = AbstractC8574.class.getMethod("飘花落叶言子楪世苏兰哲", Object.class, Object.class);
+                    Method method = AbstractC8577.class.getMethod("飘花落叶言子楪世苏兰哲", Object.class, Object.class);
                     C2775.f8474.getClass();
                     method.setAccessible(true);
                     C2743 c2743 = new C2743(method, "currency", "number");
-                    Class cls14 = AbstractC8574.f23921;
-                    C2691 c2691M5555 = C2775.m5555(AbstractC8574.class, AbstractC8574.class, "currency", 0, 0L, null, null, null, cls14, cls14, "currency", null, null);
-                    Class cls15 = AbstractC8574.f23923;
-                    return new C2797(null, null, null, 0L, c2743, new AbstractC2761[]{c2691M5555, C2775.m5555(AbstractC8574.class, AbstractC8574.class, "number", 0, 0L, null, null, null, cls15, cls15, "number", null, null)}, null, null, null);
+                    Class cls14 = AbstractC8577.f23923;
+                    C2691 c2691M5555 = C2775.m5555(AbstractC8577.class, AbstractC8577.class, "currency", 0, 0L, null, null, null, cls14, cls14, "currency", null, null);
+                    Class cls15 = AbstractC8577.f23925;
+                    return new C2797(null, null, null, 0L, c2743, new AbstractC2761[]{c2691M5555, C2775.m5555(AbstractC8577.class, AbstractC8577.class, "number", 0, 0L, null, null, null, cls15, cls15, "number", null, null)}, null, null, null);
                 } catch (NoSuchMethodException e3) {
                     C0276.m842("createMonetaryAmountReader error", e3);
                     return null;
@@ -734,7 +734,7 @@ public final class C2778 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m5571(C2778 c2778, C8361 c8361, Class cls, Method method) {
+    public static void m5571(C2778 c2778, C8364 c8364, Class cls, Method method) {
         if (method.getDeclaringClass() == Enum.class) {
             return;
         }
@@ -745,32 +745,32 @@ public final class C2778 {
         Annotation[] annotationArrM5775 = AbstractC2864.m5775(method);
         int length = annotationArrM5775.length;
         Method declaredMethod = null;
-        InterfaceC8364 interfaceC8364 = null;
+        InterfaceC8367 interfaceC8367 = null;
         int i = 0;
         boolean z = false;
         while (i < length) {
             Annotation annotation = annotationArrM5775[i];
             Class<? extends Annotation> clsAnnotationType = annotation.annotationType();
-            InterfaceC8364 interfaceC83642 = (InterfaceC8364) AbstractC2864.m5774(annotation, InterfaceC8364.class);
-            if (interfaceC83642 != annotation) {
+            InterfaceC8367 interfaceC83672 = (InterfaceC8367) AbstractC2864.m5774(annotation, InterfaceC8367.class);
+            if (interfaceC83672 != annotation) {
                 String name2 = clsAnnotationType.getName();
                 if (name2.equals("com.fasterxml.jackson.annotation.JsonCreator")) {
                     if (AbstractC2932.f9286) {
-                        AbstractC2864.m5766(clsAnnotationType, new C2770(annotation, c8361, 1));
+                        AbstractC2864.m5766(clsAnnotationType, new C2770(annotation, c8364, 1));
                         z = true;
                     }
                 } else if (name2.equals("com.alibaba.fastjson.annotation.JSONCreator")) {
-                    AbstractC2864.m5766(clsAnnotationType, new C2770(annotation, c8361, 0));
+                    AbstractC2864.m5766(clsAnnotationType, new C2770(annotation, c8364, 0));
                     z = true;
                 }
             }
             i++;
-            interfaceC8364 = interfaceC83642;
+            interfaceC8367 = interfaceC83672;
         }
-        if (interfaceC8364 != null) {
-            String[] strArrParameterNames = interfaceC8364.parameterNames();
+        if (interfaceC8367 != null) {
+            String[] strArrParameterNames = interfaceC8367.parameterNames();
             if (strArrParameterNames.length != 0) {
-                c8361.f23107 = strArrParameterNames;
+                c8364.f23109 = strArrParameterNames;
             }
             z = true;
         }
@@ -780,7 +780,7 @@ public final class C2778 {
             } catch (NoSuchMethodException unused) {
             }
             if (declaredMethod != null) {
-                c8361.f23106 = declaredMethod;
+                c8364.f23108 = declaredMethod;
             }
         }
     }
@@ -792,7 +792,7 @@ public final class C2778 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static void m5572(com.alibaba.fastjson2.reader.C2778 r8, p278.C8361 r9, java.lang.Class r10, java.lang.reflect.Constructor r11) {
+    public static void m5572(com.alibaba.fastjson2.reader.C2778 r8, p278.C8364 r9, java.lang.Class r10, java.lang.reflect.Constructor r11) {
         /*
             boolean r8 = r10.isEnum()
             if (r8 == 0) goto L8
@@ -806,15 +806,15 @@ public final class C2778 {
             if (r1 >= r0) goto L5f
             r3 = r8[r1]
             java.lang.Class r4 = r3.annotationType()
-            java.lang.Class<飘花落叶言楪子世兰苏哲.飘花落叶言子楪世哲苏兰> r5 = p279.InterfaceC8364.class
+            java.lang.Class<飘花落叶言楪子世兰苏哲.飘花落叶言子楪世哲苏兰> r5 = p279.InterfaceC8367.class
             java.lang.annotation.Annotation r5 = com.alibaba.fastjson2.util.AbstractC2864.m5774(r3, r5)
-            飘花落叶言楪子世兰苏哲.飘花落叶言子楪世哲苏兰 r5 = (p279.InterfaceC8364) r5
+            飘花落叶言楪子世兰苏哲.飘花落叶言子楪世哲苏兰 r5 = (p279.InterfaceC8367) r5
             r6 = 1
             if (r5 == 0) goto L30
             java.lang.String[] r2 = r5.parameterNames()
             int r7 = r2.length
             if (r7 == 0) goto L2b
-            r9.f23107 = r2
+            r9.f23109 = r2
         L2b:
             if (r5 != r3) goto L2f
         L2d:
@@ -858,7 +858,7 @@ public final class C2778 {
             r8 = 0
         L6c:
             if (r8 == 0) goto L70
-            r9.f23108 = r8
+            r9.f23110 = r8
         L70:
             return
         */

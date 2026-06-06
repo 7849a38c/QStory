@@ -8,9 +8,9 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.widget.FrameLayout;
 import com.lxj.xpopup.util.AbstractC3787;
-import p264.InterfaceC8254;
+import p264.InterfaceC8257;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class PartShadowContainer extends FrameLayout {
 
@@ -47,6 +47,6 @@ public class PartShadowContainer extends FrameLayout {
         return true;
     }
 
-    public void setOnClickOutsideListener(InterfaceC8254 interfaceC8254) {
+    public void setOnClickOutsideListener(InterfaceC8257 interfaceC8257) {
     }
 }

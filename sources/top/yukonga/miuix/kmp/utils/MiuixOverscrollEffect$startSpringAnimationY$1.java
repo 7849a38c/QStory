@@ -6,38 +6,38 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$LongRef;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "top.yukonga.miuix.kmp.utils.MiuixOverscrollEffect$startSpringAnimationY$1", f = "OverscrollFactory.kt", l = {185}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.yukonga.miuix.kmp.utils.MiuixOverscrollEffect$startSpringAnimationY$1", f = "OverscrollFactory.kt", l = {185}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda implements InterfaceC6550 {
+final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ float $initialVelocity;
     int I$0;
     private /* synthetic */ Object L$0;
     Object L$1;
     int label;
-    final /* synthetic */ C6069 this$0;
+    final /* synthetic */ C6072 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public MiuixOverscrollEffect$startSpringAnimationY$1(C6069 c6069, float f, InterfaceC4356<? super MiuixOverscrollEffect$startSpringAnimationY$1> interfaceC4356) {
+    public MiuixOverscrollEffect$startSpringAnimationY$1(C6072 c6072, float f, InterfaceC4356<? super MiuixOverscrollEffect$startSpringAnimationY$1> interfaceC4356) {
         super(2, interfaceC4356);
-        this.this$0 = c6069;
+        this.this$0 = c6072;
         this.$initialVelocity = f;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final boolean invokeSuspend$lambda$0(Ref$LongRef ref$LongRef, C6069 c6069, long j) {
+    public static final boolean invokeSuspend$lambda$0(Ref$LongRef ref$LongRef, C6072 c6072, long j) {
         if (ref$LongRef.element == -1) {
             ref$LongRef.element = j;
             return false;
         }
         ref$LongRef.element = j;
-        boolean zM11350 = c6069.f16615.m11350((j - r0) / 1.0E9f);
-        c6069.m11372((float) c6069.f16615.f16523);
-        c6069.f16603 = AbstractC6044.m11354(c6069.f16606, c6069.f16602) * Math.signum(c6069.f16606);
+        boolean zM11350 = c6072.f16616.m11350((j - r0) / 1.0E9f);
+        c6072.m11372((float) c6072.f16616.f16524);
+        c6072.f16604 = AbstractC6047.m11354(c6072.f16607, c6072.f16603) * Math.signum(c6072.f16607);
         return zM11350;
     }
 
@@ -48,7 +48,7 @@ final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda 
         return miuixOverscrollEffect$startSpringAnimationY$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((MiuixOverscrollEffect$startSpringAnimationY$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -86,14 +86,14 @@ final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda 
             goto L6c
         L1a:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
             r9 = 0
             return r9
         L21:
             kotlin.AbstractC5184.m10206(r10)
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r10 = r9.this$0
-            top.yukonga.miuix.kmp.utils.飘花落叶言子世楪兰哲苏 r2 = r10.f16615
-            float r10 = r10.f16606
+            top.yukonga.miuix.kmp.utils.飘花落叶言子世楪兰哲苏 r2 = r10.f16616
+            float r10 = r10.f16607
             float r6 = r9.$initialVelocity
             r2.m11351(r10, r6)
             kotlin.jvm.internal.Ref$LongRef r10 = new kotlin.jvm.internal.Ref$LongRef
@@ -130,7 +130,7 @@ final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda 
             goto L39
         L6c:
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r0 = r9.this$0
-            float r0 = r0.f16606
+            float r0 = r0.f16607
             float r0 = java.lang.Math.abs(r0)
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r1 = r9.this$0
             r1.getClass()
@@ -138,12 +138,12 @@ final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda 
             if (r0 > 0) goto L84
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r9 = r9.this$0
             r9.m11372(r3)
-            r9.f16603 = r3
+            r9.f16604 = r3
         L84:
             throw r10
         L85:
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r10 = r9.this$0
-            float r10 = r10.f16606
+            float r10 = r10.f16607
             float r10 = java.lang.Math.abs(r10)
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r0 = r9.this$0
             r0.getClass()
@@ -151,7 +151,7 @@ final class MiuixOverscrollEffect$startSpringAnimationY$1 extends SuspendLambda 
             if (r10 > 0) goto L9d
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪苏世哲兰 r9 = r9.this$0
             r9.m11372(r3)
-            r9.f16603 = r3
+            r9.f16604 = r3
         L9d:
             kotlin.飘花落叶言子楪兰苏哲世 r9 = kotlin.C5175.f14739
             return r9

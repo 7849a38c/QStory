@@ -5,10 +5,10 @@ import com.bumptech.glide.AbstractC3055;
 import kotlin.coroutines.InterfaceC4353;
 import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.InterfaceC4360;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1376 implements InterfaceC1304 {
 
@@ -23,8 +23,8 @@ public final class C1376 implements InterfaceC1304 {
     }
 
     @Override // kotlin.coroutines.InterfaceC4359
-    public final Object fold(Object obj, InterfaceC6550 interfaceC6550) {
-        return AbstractC3055.m6648(this, obj, interfaceC6550);
+    public final Object fold(Object obj, InterfaceC6553 interfaceC6553) {
+        return AbstractC3055.m6648(this, obj, interfaceC6553);
     }
 
     @Override // kotlin.coroutines.InterfaceC4359
@@ -49,7 +49,7 @@ public final class C1376 implements InterfaceC1304 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo2295(p052.InterfaceC6554 r8, kotlin.coroutines.InterfaceC4356 r9) {
+    public final java.lang.Object mo2295(p052.InterfaceC6557 r8, kotlin.coroutines.InterfaceC4356 r9) {
         /*
             r7 = this;
             boolean r0 = r9 instanceof androidx.compose.runtime.PausableMonotonicFrameClock$withFrameNanos$1
@@ -80,11 +80,11 @@ public final class C1376 implements InterfaceC1304 {
             return r9
         L2b:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r3
         L31:
             java.lang.Object r8 = r0.L$0
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r8 = (p052.InterfaceC6554) r8
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r8 = (p052.InterfaceC6557) r8
             kotlin.AbstractC5184.m10206(r9)
             goto L79
         L39:

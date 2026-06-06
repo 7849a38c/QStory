@@ -5,7 +5,7 @@ import java.util.Arrays;
 import java.util.zip.ZipException;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5603 extends AbstractC5615 {
 
@@ -16,7 +16,7 @@ public final class C5603 extends AbstractC5615 {
     public int f15449;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m10915(int i, int i2, String str, int i3) throws ZipException {
+    public static void m10916(int i, int i2, String str, int i3) throws ZipException {
         if (i2 + i <= i3) {
             return;
         }
@@ -26,13 +26,13 @@ public final class C5603 extends AbstractC5615 {
     @Override // org.apache.commons.compress.archivers.zip.AbstractC5615, org.apache.commons.compress.archivers.zip.InterfaceC5588
     public final void parseFromCentralDirectoryData(byte[] bArr, int i, int i2) throws ZipException {
         super.parseFromCentralDirectoryData(bArr, i, i2);
-        m10919(12, i2);
+        m10920(12, i2);
         ZipShort.getValue(bArr, i);
         PKWareExtraHeader$EncryptionAlgorithm.getAlgorithmByCode(ZipShort.getValue(bArr, i + 2));
         ZipShort.getValue(bArr, i + 4);
         ZipShort.getValue(bArr, i + 6);
         if (ZipLong.getValue(bArr, i + 8) > 0) {
-            m10919(16, i2);
+            m10920(16, i2);
             PKWareExtraHeader$HashAlgorithm.getAlgorithmByCode(ZipShort.getValue(bArr, i + 12));
             this.f15449 = ZipShort.getValue(bArr, i + 14);
         }
@@ -41,43 +41,43 @@ public final class C5603 extends AbstractC5615 {
     @Override // org.apache.commons.compress.archivers.zip.AbstractC5615, org.apache.commons.compress.archivers.zip.InterfaceC5588
     public final void parseFromLocalFileData(byte[] bArr, int i, int i2) throws ZipException {
         super.parseFromLocalFileData(bArr, i, i2);
-        m10919(4, i2);
+        m10920(4, i2);
         int value = ZipShort.getValue(bArr, i);
-        m10915(value, 4, "ivSize", i2);
+        m10916(value, 4, "ivSize", i2);
         int i3 = i + 4;
-        m10919(i3, value);
+        m10920(i3, value);
         Arrays.copyOfRange(bArr, i3, value);
         int i4 = value + 16;
-        m10919(i4, i2);
+        m10920(i4, i2);
         int i5 = i + value;
         ZipShort.getValue(bArr, i5 + 6);
         PKWareExtraHeader$EncryptionAlgorithm.getAlgorithmByCode(ZipShort.getValue(bArr, i5 + 8));
         ZipShort.getValue(bArr, i5 + 10);
         ZipShort.getValue(bArr, i5 + 12);
         int value2 = ZipShort.getValue(bArr, i5 + 14);
-        m10915(value2, i4, "erdSize", i2);
+        m10916(value2, i4, "erdSize", i2);
         int i6 = i5 + 16;
-        m10919(i6, value2);
+        m10920(i6, value2);
         Arrays.copyOfRange(bArr, i6, value2);
         int i7 = value + 20 + value2;
-        m10919(i7, i2);
+        m10920(i7, i2);
         if (ZipLong.getValue(bArr, i6 + value2) == 0) {
-            m10919(i7 + 2, i2);
+            m10920(i7 + 2, i2);
             int value3 = ZipShort.getValue(bArr, i5 + 20 + value2);
-            m10915(value3, value + 22 + value2, "vSize", i2);
+            m10916(value3, value + 22 + value2, "vSize", i2);
             if (value3 < 4) {
                 throw new ZipException(AbstractC0053.m161(value3, "Invalid X0017_StrongEncryptionHeader: vSize ", " is too small to hold CRC"));
             }
             int i8 = i5 + 22 + value2;
             int i9 = value3 - 4;
-            m10919(i8, i9);
+            m10920(i8, i9);
             Arrays.copyOfRange(bArr, i8, i9);
             int i10 = (i8 + value3) - 4;
-            m10919(i10, 4);
+            m10920(i10, 4);
             Arrays.copyOfRange(bArr, i10, 4);
             return;
         }
-        m10919(i7 + 6, i2);
+        m10920(i7 + 6, i2);
         PKWareExtraHeader$HashAlgorithm.getAlgorithmByCode(ZipShort.getValue(bArr, i5 + 20 + value2));
         int i11 = i5 + 22 + value2;
         this.f15449 = ZipShort.getValue(bArr, i11);
@@ -88,16 +88,16 @@ public final class C5603 extends AbstractC5615 {
             sbM148.append(this.f15449);
             throw new ZipException(sbM148.toString());
         }
-        m10915(value4, value + 24 + value2, "resize", i2);
+        m10916(value4, value + 24 + value2, "resize", i2);
         Arrays.copyOfRange(bArr, i12, this.f15449);
         int i13 = this.f15449;
         Arrays.copyOfRange(bArr, i12 + i13, value4 - i13);
-        m10919(value + 26 + value2 + value4 + 2, i2);
+        m10920(value + 26 + value2 + value4 + 2, i2);
         int value5 = ZipShort.getValue(bArr, i5 + 26 + value2 + value4);
         if (value5 < 4) {
             throw new ZipException(AbstractC0053.m161(value5, "Invalid X0017_StrongEncryptionHeader: vSize ", " is too small to hold CRC"));
         }
-        m10915(value5, value + 22 + value2 + value4, "vSize", i2);
+        m10916(value5, value + 22 + value2 + value4, "vSize", i2);
         int i14 = i11 + value4;
         Arrays.copyOfRange(bArr, i14, value5 - 4);
         Arrays.copyOfRange(bArr, (i14 + value5) - 4, 4);

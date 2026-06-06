@@ -1,51 +1,54 @@
 package p292;
 
-import p316.C8672;
+import androidx.activity.AbstractC0053;
+import com.esotericsoftware.kryo.util.DefaultClassResolver;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8558 implements Comparable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final int f23871;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final int f23872;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final int f23873;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C8563 f23874;
+    public final byte[] f23864;
 
-    public C8558(C8563 c8563, int i, int i2, int i3) {
-        this.f23874 = c8563;
-        this.f23872 = i;
-        this.f23873 = i2;
-        this.f23871 = i3;
-    }
-
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        C8558 c8558 = (C8558) obj;
-        int i = c8558.f23872;
-        int i2 = this.f23872;
-        if (i2 != i) {
-            return C8672.m14365(i2, i);
-        }
-        int i3 = c8558.f23871;
-        int i4 = this.f23871;
-        return i4 != i3 ? C8672.m14365(i4, i3) : C8672.m14365(this.f23873, c8558.f23873);
+    public C8558(byte[] bArr) {
+        this.f23864 = bArr;
     }
 
     public final String toString() {
-        int i = this.f23871;
-        int i2 = this.f23873;
-        C8563 c8563 = this.f23874;
-        if (c8563 != null) {
-            return ((String) c8563.f23892.get(i2)) + "." + ((String) c8563.f23894.get(i));
+        StringBuilder sb = new StringBuilder();
+        byte[] bArr = this.f23864;
+        sb.append(Integer.toHexString(bArr[0] & DefaultClassResolver.NAME));
+        sb.append("...(");
+        return AbstractC0053.m147(sb, ")", bArr.length);
+    }
+
+    @Override // java.lang.Comparable
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters and merged with bridge method [inline-methods] */
+    public final int compareTo(C8558 c8558) {
+        int length;
+        int length2;
+        byte[] bArr = this.f23864;
+        int length3 = bArr.length;
+        byte[] bArr2 = c8558.f23864;
+        byte[] bArr3 = c8558.f23864;
+        int iMin = Math.min(length3, bArr2.length);
+        int i = 0;
+        while (true) {
+            if (i >= iMin) {
+                length = bArr.length;
+                length2 = bArr3.length;
+                break;
+            }
+            byte b = bArr[i];
+            byte b2 = bArr3[i];
+            if (b != b2) {
+                length = b & DefaultClassResolver.NAME;
+                length2 = b2 & DefaultClassResolver.NAME;
+                break;
+            }
+            i++;
         }
-        return this.f23872 + " " + i2 + " " + i;
+        return length - length2;
     }
 }

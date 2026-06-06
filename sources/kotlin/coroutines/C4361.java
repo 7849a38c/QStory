@@ -2,21 +2,21 @@ package kotlin.coroutines;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
-import p063.InterfaceC6859;
-import p291.AbstractC8498;
+import p063.InterfaceC6862;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.coroutines.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4361 implements InterfaceC4356, InterfaceC6859 {
+public final class C4361 implements InterfaceC4356, InterfaceC6862 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final AtomicReferenceFieldUpdater f12933 = AtomicReferenceFieldUpdater.newUpdater(C4361.class, Object.class, "result");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final /* synthetic */ long f12934 = AbstractC8498.f23598.objectFieldOffset(C4361.class.getDeclaredField("result"));
+    public static final /* synthetic */ long f12934 = AbstractC8501.f23600.objectFieldOffset(C4361.class.getDeclaredField("result"));
     private volatile Object result;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
@@ -27,11 +27,11 @@ public final class C4361 implements InterfaceC4356, InterfaceC6859 {
         this.result = coroutineSingletons;
     }
 
-    @Override // p063.InterfaceC6859
-    public final InterfaceC6859 getCallerFrame() {
+    @Override // p063.InterfaceC6862
+    public final InterfaceC6862 getCallerFrame() {
         InterfaceC4356 interfaceC4356 = this.f12935;
-        if (interfaceC4356 instanceof InterfaceC6859) {
-            return (InterfaceC6859) interfaceC4356;
+        if (interfaceC4356 instanceof InterfaceC6862) {
+            return (InterfaceC6862) interfaceC4356;
         }
         return null;
     }
@@ -54,7 +54,7 @@ public final class C4361 implements InterfaceC4356, InterfaceC6859 {
                 AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12933;
                 while (true) {
                     atomicReferenceFieldUpdater.getClass();
-                    Unsafe unsafe2 = AbstractC8498.f23598;
+                    Unsafe unsafe2 = AbstractC8501.f23600;
                     long j2 = f12934;
                     c4361 = this;
                     obj2 = obj;
@@ -72,14 +72,14 @@ public final class C4361 implements InterfaceC4356, InterfaceC6859 {
                 obj2 = obj;
                 CoroutineSingletons coroutineSingletons2 = CoroutineSingletons.COROUTINE_SUSPENDED;
                 if (obj3 != coroutineSingletons2) {
-                    C5880.m11233("Already resumed");
+                    C5919.m11250("Already resumed");
                     return;
                 }
                 AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2 = f12933;
                 CoroutineSingletons coroutineSingletons3 = CoroutineSingletons.RESUMED;
                 do {
                     atomicReferenceFieldUpdater2.getClass();
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     j = f12934;
                     if (unsafe.compareAndSwapObject(c4361, j, coroutineSingletons2, coroutineSingletons3)) {
                         c4361.f12935.resumeWith(obj2);

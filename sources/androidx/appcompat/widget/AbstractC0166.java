@@ -13,10 +13,10 @@ import android.widget.LinearLayout;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
 import bsh.C2632;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0166 extends ViewGroup {
 
@@ -71,7 +71,7 @@ public abstract class AbstractC0166 extends ViewGroup {
         this.f670 = -1;
         this.f671 = 0;
         this.f664 = 8388659;
-        int[] iArr = AbstractC7768.f21097;
+        int[] iArr = AbstractC7772.f21099;
         C0108 c0108M353 = C0108.m353(0, 0, context, attributeSet, iArr);
         AbstractC2270.m4233(this, context, iArr, attributeSet, (TypedArray) c0108M353.f320, 0);
         TypedArray typedArray = (TypedArray) c0108M353.f320;

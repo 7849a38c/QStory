@@ -5,11 +5,11 @@ import com.esotericsoftware.kryo.util.Util;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.util.Arrays;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.flatbuffers.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C3218 {
 
@@ -143,7 +143,7 @@ public final class C3218 {
             } else {
                 i3 = Util.maxArraySize;
                 if (iCapacity2 == 2147483639) {
-                    C5880.m11224("FlatBuffers: cannot grow buffer beyond 2 gigabytes.");
+                    C5919.m11243("FlatBuffers: cannot grow buffer beyond 2 gigabytes.");
                     return;
                 } else if (((-1073741824) & iCapacity2) == 0) {
                     i3 = iCapacity2 << 1;
@@ -168,7 +168,7 @@ public final class C3218 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
     public final void m7312(int i) {
         if (this.f10851) {
-            C5880.m11224("FlatBuffers: object serialization must not be nested.");
+            C5919.m11243("FlatBuffers: object serialization must not be nested.");
             return;
         }
         int[] iArr = this.f10853;
@@ -184,7 +184,7 @@ public final class C3218 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final void m7313(int i, int i2, int i3) {
         if (this.f10851) {
-            C5880.m11224("FlatBuffers: object serialization must not be nested.");
+            C5919.m11243("FlatBuffers: object serialization must not be nested.");
             return;
         }
         this.f10860 = i2;
@@ -197,7 +197,7 @@ public final class C3218 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final int m7314(int[] iArr) {
         if (this.f10851) {
-            C5880.m11224("FlatBuffers: object serialization must not be nested.");
+            C5919.m11243("FlatBuffers: object serialization must not be nested.");
             return 0;
         }
         m7313(4, iArr.length, 4);
@@ -249,7 +249,7 @@ public final class C3218 {
                             if (Character.codePointAt(charSequence, i5) < 65536) {
                                 throw new IllegalArgumentException(i5, length2) { // from class: com.google.flatbuffers.Utf8Safe$UnpairedSurrogateException
                                     {
-                                        super(AbstractC6133.m11559(i5, length2, "Unpaired surrogate at index ", " of "));
+                                        super(AbstractC6136.m11559(i5, length2, "Unpaired surrogate at index ", " of "));
                                     }
                                 };
                             }
@@ -308,7 +308,7 @@ public final class C3218 {
                                 if (55296 <= cCharAt4 && cCharAt4 <= 57343 && ((i2 = i4 + 1) == charSequence.length() || !Character.isSurrogatePair(cCharAt4, charSequence.charAt(i2)))) {
                                     throw new IllegalArgumentException(i4, length3) { // from class: com.google.flatbuffers.Utf8Safe$UnpairedSurrogateException
                                         {
-                                            super(AbstractC6133.m11559(i4, length3, "Unpaired surrogate at index ", " of "));
+                                            super(AbstractC6136.m11559(i4, length3, "Unpaired surrogate at index ", " of "));
                                         }
                                     };
                                 }
@@ -333,7 +333,7 @@ public final class C3218 {
                             final int i13 = i4 - 1;
                             throw new IllegalArgumentException(i13, length3) { // from class: com.google.flatbuffers.Utf8Safe$UnpairedSurrogateException
                                 {
-                                    super(AbstractC6133.m11559(i13, length3, "Unpaired surrogate at index ", " of "));
+                                    super(AbstractC6136.m11559(i13, length3, "Unpaired surrogate at index ", " of "));
                                 }
                             };
                         }
@@ -415,7 +415,7 @@ public final class C3218 {
                                 }
                                 throw new IllegalArgumentException(i4, length4) { // from class: com.google.flatbuffers.Utf8Safe$UnpairedSurrogateException
                                     {
-                                        super(AbstractC6133.m11559(i4, length4, "Unpaired surrogate at index ", " of "));
+                                        super(AbstractC6136.m11559(i4, length4, "Unpaired surrogate at index ", " of "));
                                     }
                                 };
                             }
@@ -461,7 +461,7 @@ public final class C3218 {
     public final int m7318() {
         int i;
         if (this.f10853 == null || !this.f10851) {
-            C5880.m11224("FlatBuffers: endTable called without startTable");
+            C5919.m11243("FlatBuffers: endTable called without startTable");
             return 0;
         }
         m7311(4, 0);
@@ -524,7 +524,7 @@ public final class C3218 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final int m7319() {
         if (!this.f10851) {
-            C5880.m11224("FlatBuffers: endVector called without startVector");
+            C5919.m11243("FlatBuffers: endVector called without startVector");
             return 0;
         }
         this.f10851 = false;

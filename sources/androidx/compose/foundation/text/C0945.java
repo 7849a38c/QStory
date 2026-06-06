@@ -5,10 +5,10 @@ import androidx.compose.ui.focus.InterfaceC1485;
 import androidx.compose.ui.platform.C1901;
 import androidx.compose.ui.platform.InterfaceC1871;
 import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0945 {
 
@@ -31,7 +31,7 @@ public final class C0945 {
         if (i == 7 || i == 2 || i == 6 || i == 5 || i == 3 || i == 4) {
             m1861();
         } else if (i != 1 && i != 0) {
-            C5880.m11233("invalid ImeAction");
+            C5919.m11250("invalid ImeAction");
             return false;
         }
         if (i == 6) {

@@ -7,7 +7,7 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlinx.coroutines.InterfaceC5400;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1834 implements InterfaceC1875, InterfaceC5400 {
 
@@ -74,7 +74,7 @@ public final class C1834 implements InterfaceC1875, InterfaceC5400 {
             if (r2 == 0) goto L2e
             if (r2 == r4) goto L2a
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L2a:
             kotlin.AbstractC5184.m10206(r7)

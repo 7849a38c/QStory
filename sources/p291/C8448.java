@@ -1,84 +1,35 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.InterfaceC2911;
-import com.alibaba.fastjson2.JSONWriter$Feature;
-import com.alibaba.fastjson2.util.AbstractC2859;
-import java.lang.reflect.Type;
+import com.alibaba.fastjson2.JSONException;
+import java.lang.reflect.InvocationTargetException;
+import p144.C7546;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8448 extends AbstractC8456 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C8448 f23377 = new C8448();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final byte[] f23376 = InterfaceC2911.m6297("[Long");
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final long f23375 = AbstractC2859.m5729("[Long");
-
-    @Override // p291.InterfaceC8528
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final void mo5633(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (obj == null) {
-            abstractC2896.mo5922();
-            return;
-        }
-        if (abstractC2896.m6014(obj, type)) {
-            abstractC2896.mo5998(f23375, f23376);
-        }
-        boolean z = (JSONWriter$Feature.WriteNonStringValueAsString.mask & j) != 0;
-        Long[] lArr = (Long[]) obj;
-        abstractC2896.mo5995(lArr.length);
-        for (Long l : lArr) {
-            if (l == null) {
-                abstractC2896.mo5922();
-            } else {
-                long jLongValue = l.longValue();
-                if (z) {
-                    abstractC2896.mo5977(jLongValue);
-                } else {
-                    abstractC2896.mo5918(jLongValue);
-                }
+public final class C8448 extends AbstractC8441 {
+    @Override // p291.AbstractC8502
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Object mo13976(Object obj) {
+        String str = this.f23627;
+        try {
+            return this.f23612.invoke(obj, null);
+        } catch (IllegalAccessException e) {
+            e = e;
+            C7546.m12746("invoke getter method error, ", str, e);
+            return null;
+        } catch (IllegalArgumentException e2) {
+            e = e2;
+            C7546.m12746("invoke getter method error, ", str, e);
+            return null;
+        } catch (InvocationTargetException e3) {
+            e = e3;
+            Throwable cause = e.getCause();
+            String str2 = "invoke getter method error, " + str;
+            if (cause != null) {
+                e = cause;
             }
+            throw new JSONException(str2, e);
         }
-    }
-
-    @Override // p291.InterfaceC8528
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
-        if (obj == null) {
-            if (!abstractC2896.m6029(JSONWriter$Feature.NullAsDefaultValue.mask | JSONWriter$Feature.WriteNullListAsEmpty.mask)) {
-                abstractC2896.mo5922();
-                return;
-            } else {
-                abstractC2896.mo5954();
-                abstractC2896.mo5950();
-                return;
-            }
-        }
-        boolean z = (JSONWriter$Feature.WriteNonStringValueAsString.mask & j) != 0;
-        Long[] lArr = (Long[]) obj;
-        abstractC2896.mo5954();
-        for (int i = 0; i < lArr.length; i++) {
-            if (i != 0) {
-                abstractC2896.mo5937();
-            }
-            Long l = lArr[i];
-            if (l == null) {
-                abstractC2896.mo5922();
-            } else {
-                long jLongValue = l.longValue();
-                if (z) {
-                    abstractC2896.mo5977(jLongValue);
-                } else {
-                    abstractC2896.mo5918(jLongValue);
-                }
-            }
-        }
-        abstractC2896.mo5950();
     }
 }

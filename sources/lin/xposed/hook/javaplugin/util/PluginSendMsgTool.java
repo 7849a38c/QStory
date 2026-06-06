@@ -11,11 +11,11 @@ import lin.xposed.hook.util.qq.CreateElement;
 import lin.xposed.hook.util.qq.QQEnvTool;
 import lin.xposed.hook.util.qq.QQFriendTool;
 import lin.xposed.hook.util.qq.QQSessionUtils;
-import p007.AbstractC6133;
-import p010.AbstractC6154;
-import p032.AbstractC6313;
+import p007.AbstractC6136;
+import p010.AbstractC6157;
+import p032.AbstractC6317;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginSendMsgTool {
     public static Object createContact(String str, String str2) {
@@ -38,7 +38,7 @@ public class PluginSendMsgTool {
     public static int getChatType() {
         try {
             Object currentContact = QQSessionUtils.getCurrentContact();
-            return ((Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540513157240082099L), currentContact)).intValue();
+            return ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), currentContact)).intValue();
         } catch (Exception unused) {
             return 0;
         }
@@ -47,24 +47,24 @@ public class PluginSendMsgTool {
     public static String getCurrentFriendUin() {
         try {
             Object currentContact = QQSessionUtils.getCurrentContact();
-            return ((Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540513157240082099L), currentContact)).intValue() == 1 ? QQEnvTool.getUinFromUid((String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540469155300134579L), currentContact)) : AbstractC3056.m6668(-3540498958078201523L);
+            return ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), currentContact)).intValue() == 1 ? QQEnvTool.getUinFromUid((String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937592177010673063L), currentContact)) : AbstractC3056.m6668(-3937561979095614887L);
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3540437647420051123L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            String strM6668 = AbstractC3056.m6668(-3937640864759940519L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 
     public static String getCurrentGroupUin() {
         try {
             Object currentContact = QQSessionUtils.getCurrentContact();
-            return ((Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540513157240082099L), currentContact)).intValue() == 1 ? AbstractC3056.m6668(-3540498958078201523L) : (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540469155300134579L), currentContact);
+            return ((Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), currentContact)).intValue() == 1 ? AbstractC3056.m6668(-3937561979095614887L) : (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937592177010673063L), currentContact);
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3540437647420051123L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
-            return AbstractC3056.m6668(-3540498958078201523L);
+            String strM6668 = AbstractC3056.m6668(-3937640864759940519L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
+            return AbstractC3056.m6668(-3937561979095614887L);
         }
     }
 
@@ -75,15 +75,15 @@ public class PluginSendMsgTool {
             if (findResult.type == 0) {
                 arrayList.add(CreateElement.createTextElement(findResult.content));
             } else if (findResult.type == 1) {
-                if (findResult.key.equals(AbstractC3056.m6668(-3540438149931224755L))) {
+                if (findResult.key.equals(AbstractC3056.m6668(-3937640808925365671L))) {
                     arrayList.add(CreateElement.createPicElement(findResult.content));
-                } else if (findResult.key.equals(AbstractC3056.m6668(-3540438137046322867L))) {
+                } else if (findResult.key.equals(AbstractC3056.m6668(-3937640804630398375L))) {
                     String uidFromUin = findResult.content;
-                    if (!uidFromUin.equals(AbstractC3056.m6668(-3540499731172314803L))) {
+                    if (!uidFromUin.equals(AbstractC3056.m6668(-3937561652678100391L))) {
                         uidFromUin = QQEnvTool.getUidFromUin(uidFromUin);
                     }
                     if (uidFromUin.isEmpty()) {
-                        arrayList.add(CreateElement.createTextElement(AbstractC3056.m6668(-3540438098391617203L)));
+                        arrayList.add(CreateElement.createTextElement(AbstractC3056.m6668(-3937640826105234855L)));
                     } else {
                         arrayList.add(CreateElement.createAtTextElement(str, uidFromUin));
                     }
@@ -94,7 +94,7 @@ public class PluginSendMsgTool {
     }
 
     public static List<FindResult> split(String str) {
-        Matcher matcher = Pattern.compile(AbstractC3056.m6668(-3540438089801682611L)).matcher(str);
+        Matcher matcher = Pattern.compile(AbstractC3056.m6668(-3937640748795823527L)).matcher(str);
         ArrayList arrayList = new ArrayList();
         int i = 0;
         int i2 = 0;
@@ -109,7 +109,7 @@ public class PluginSendMsgTool {
                 findResult.content = strSubstring;
                 arrayList.add(findResult);
             }
-            int iIndexOf = strSubstring2.indexOf(AbstractC3056.m6668(-3540479042314849971L));
+            int iIndexOf = strSubstring2.indexOf(AbstractC3056.m6668(-3937597597259400615L));
             if (iIndexOf != -1) {
                 FindResult findResult2 = new FindResult(i);
                 findResult2.type = 1;
@@ -120,8 +120,8 @@ public class PluginSendMsgTool {
                 FindResult findResult3 = new FindResult(i);
                 findResult3.type = 0;
                 StringBuilder sb = new StringBuilder();
-                AbstractC6133.m11544(-3540437978132532915L, sb, strSubstring2);
-                sb.append(AbstractC3056.m6668(-3540495307355999923L));
+                AbstractC6136.m11544(-3937640705846150567L, sb, strSubstring2);
+                sb.append(AbstractC3056.m6668(-3937618801512940967L));
                 findResult3.content = sb.toString();
                 arrayList.add(findResult3);
             }
@@ -136,7 +136,7 @@ public class PluginSendMsgTool {
         return arrayList;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class FindResult {
         private String content;
         private String key;
@@ -148,11 +148,11 @@ public class PluginSendMsgTool {
 
         public String toString() {
             StringBuilder sb = new StringBuilder();
-            sb.append(AbstractC3056.m6668(-3540437806333841075L));
-            AbstractC6133.m11533(sb, this.type, -3540437733319397043L);
+            sb.append(AbstractC3056.m6668(-3937641015083795879L));
+            AbstractC6136.m11533(sb, this.type, -3937640950659286439L);
             sb.append(this.content);
             sb.append('\'');
-            sb.append(AbstractC3056.m6668(-3540437681779789491L));
+            sb.append(AbstractC3056.m6668(-3937640967839155623L));
             return AbstractC0053.m146(sb, this.key, "'}");
         }
 

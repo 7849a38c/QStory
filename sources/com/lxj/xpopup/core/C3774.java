@@ -1,10 +1,10 @@
 package com.lxj.xpopup.core;
 
 import com.lxj.xpopup.widget.InterfaceC3788;
-import p275.C8350;
+import p275.C8353;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3774 implements InterfaceC3788 {
 
@@ -24,7 +24,7 @@ public final class C3774 implements InterfaceC3788 {
         }
         c3783.getClass();
         abstractC3780.popupInfo.getClass();
-        C8350 c8350 = abstractC3780.shadowBgAnimator;
-        abstractC3780.setBackgroundColor(((Integer) c8350.f23032.evaluate(f, 0, Integer.valueOf(c8350.f23031))).intValue());
+        C8353 c8353 = abstractC3780.shadowBgAnimator;
+        abstractC3780.setBackgroundColor(((Integer) c8353.f23034.evaluate(f, 0, Integer.valueOf(c8353.f23033))).intValue());
     }
 }

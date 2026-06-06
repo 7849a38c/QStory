@@ -2,10 +2,10 @@ package androidx.compose.ui.semantics;
 
 import java.util.Comparator;
 import kotlin.Pair;
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1936 implements Comparator {
 
@@ -29,36 +29,36 @@ public final class C1936 implements Comparator {
     public final int compare(Object obj, Object obj2) {
         switch (this.f5698) {
             case 0:
-                C7324 c7324M3655 = ((C1953) obj).m3655();
-                C7324 c7324M36552 = ((C1953) obj2).m3655();
-                int iCompare = Float.compare(c7324M3655.f19544, c7324M36552.f19544);
+                C7327 c7327M3655 = ((C1953) obj).m3655();
+                C7327 c7327M36552 = ((C1953) obj2).m3655();
+                int iCompare = Float.compare(c7327M3655.f19545, c7327M36552.f19545);
                 if (iCompare != 0) {
                     return iCompare;
                 }
-                int iCompare2 = Float.compare(c7324M3655.f19543, c7324M36552.f19543);
+                int iCompare2 = Float.compare(c7327M3655.f19544, c7327M36552.f19544);
                 if (iCompare2 != 0) {
                     return iCompare2;
                 }
-                int iCompare3 = Float.compare(c7324M3655.f19541, c7324M36552.f19541);
-                return iCompare3 != 0 ? iCompare3 : Float.compare(c7324M3655.f19542, c7324M36552.f19542);
+                int iCompare3 = Float.compare(c7327M3655.f19542, c7327M36552.f19542);
+                return iCompare3 != 0 ? iCompare3 : Float.compare(c7327M3655.f19543, c7327M36552.f19543);
             case 1:
-                C7324 c7324M36553 = ((C1953) obj).m3655();
-                C7324 c7324M36554 = ((C1953) obj2).m3655();
-                int iCompare4 = Float.compare(c7324M36554.f19542, c7324M36553.f19542);
+                C7327 c7327M36553 = ((C1953) obj).m3655();
+                C7327 c7327M36554 = ((C1953) obj2).m3655();
+                int iCompare4 = Float.compare(c7327M36554.f19543, c7327M36553.f19543);
                 if (iCompare4 != 0) {
                     return iCompare4;
                 }
-                int iCompare5 = Float.compare(c7324M36553.f19543, c7324M36554.f19543);
+                int iCompare5 = Float.compare(c7327M36553.f19544, c7327M36554.f19544);
                 if (iCompare5 != 0) {
                     return iCompare5;
                 }
-                int iCompare6 = Float.compare(c7324M36553.f19541, c7324M36554.f19541);
-                return iCompare6 != 0 ? iCompare6 : Float.compare(c7324M36554.f19544, c7324M36553.f19544);
+                int iCompare6 = Float.compare(c7327M36553.f19542, c7327M36554.f19542);
+                return iCompare6 != 0 ? iCompare6 : Float.compare(c7327M36554.f19545, c7327M36553.f19545);
             default:
                 Pair pair = (Pair) obj;
                 Pair pair2 = (Pair) obj2;
-                int iCompare7 = Float.compare(((C7324) pair.getFirst()).f19543, ((C7324) pair2.getFirst()).f19543);
-                return iCompare7 != 0 ? iCompare7 : Float.compare(((C7324) pair.getFirst()).f19541, ((C7324) pair2.getFirst()).f19541);
+                int iCompare7 = Float.compare(((C7327) pair.getFirst()).f19544, ((C7327) pair2.getFirst()).f19544);
+                return iCompare7 != 0 ? iCompare7 : Float.compare(((C7327) pair.getFirst()).f19542, ((C7327) pair2.getFirst()).f19542);
         }
     }
 }

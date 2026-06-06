@@ -12,11 +12,11 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentHashMap;
-import p007.AbstractC6133;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class GeneratedMessageLite extends AbstractC3528 {
     private static final int MEMOIZED_SERIALIZED_SIZE_MASK = Integer.MAX_VALUE;
@@ -27,7 +27,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
     private int memoizedSerializedSize = -1;
     protected C3706 unknownFields = C3706.f11511;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum MethodToInvoke {
         GET_MEMOIZED_IS_INITIALIZED,
         SET_MEMOIZED_IS_INITIALIZED,
@@ -38,7 +38,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
         GET_PARSER
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class SerializedForm implements Serializable {
         private static final long serialVersionUID = 0;
         private final byte[] asBytes;
@@ -95,7 +95,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
         if (abstractC3581.mo7806()) {
             return (C3602) abstractC3581;
         }
-        C5880.m11230("Expected a lite extension.");
+        C5919.m11249("Expected a lite extension.");
         return null;
     }
 
@@ -152,7 +152,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
                 Class.forName(cls.getName(), true, cls.getClassLoader());
                 t = (T) defaultInstanceMap.get(cls);
             } catch (ClassNotFoundException e) {
-                C8890.m14523("Class initialization cannot fail.", e);
+                C8796.m14449("Class initialization cannot fail.", e);
                 return null;
             }
         }
@@ -366,7 +366,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
             if (iComputeSerializedSize >= 0) {
                 return iComputeSerializedSize;
             }
-            C5880.m11233(AbstractC6133.m11556(iComputeSerializedSize, "serialized size must be non-negative, was "));
+            C5919.m11250(AbstractC6136.m11556(iComputeSerializedSize, "serialized size must be non-negative, was "));
             return 0;
         }
         if (getMemoizedSerializedSize() != Integer.MAX_VALUE) {
@@ -413,7 +413,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
         if (i != 0) {
             c3706.m7965((i << 3) | 2, byteString);
         } else {
-            C5880.m11230("Zero is not a valid field number.");
+            C5919.m11249("Zero is not a valid field number.");
         }
     }
 
@@ -428,7 +428,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
         if (i != 0) {
             c3706.m7965(i << 3, Long.valueOf(i2));
         } else {
-            C5880.m11230("Zero is not a valid field number.");
+            C5919.m11249("Zero is not a valid field number.");
         }
     }
 
@@ -460,7 +460,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
     @Override // com.google.protobuf.AbstractC3528
     public void setMemoizedSerializedSize(int i) {
         if (i < 0) {
-            C5880.m11233(AbstractC6133.m11556(i, "serialized size must be non-negative, was "));
+            C5919.m11250(AbstractC6136.m11556(i, "serialized size must be non-negative, was "));
         } else {
             this.memoizedSerializedSize = (i & Integer.MAX_VALUE) | (this.memoizedSerializedSize & MUTABLE_FLAG_MASK);
         }
@@ -582,7 +582,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.GeneratedMessageLite$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractC3305 extends GeneratedMessageLite implements InterfaceC3439 {
         protected C3679 extensions = C3679.f11472;
 
@@ -653,7 +653,7 @@ public abstract class GeneratedMessageLite extends AbstractC3528 {
             if (c3602.f11240 == getDefaultInstanceForType()) {
                 return;
             }
-            C5880.m11230("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
+            C5919.m11249("This extension is for a different message type.  Please make sure that you are not suppressing any generics type warnings.");
         }
 
         public C3679 ensureExtensionsAreMutable() {

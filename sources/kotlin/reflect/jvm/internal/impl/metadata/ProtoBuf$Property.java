@@ -9,13 +9,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.C4707;
 import kotlin.reflect.jvm.internal.impl.protobuf.C4719;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
-import p071.C6913;
-import p075.C6956;
+import p071.C6916;
+import p075.C6959;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Property extends GeneratedMessageLite.ExtendableMessage<ProtoBuf$Property> {
-    public static InterfaceC4698 PARSER = new C6913(15);
+    public static InterfaceC4698 PARSER = new C6916(15);
     private static final ProtoBuf$Property defaultInstance;
     private List<ProtoBuf$Annotation> annotation_;
     private List<ProtoBuf$Annotation> backingFieldAnnotation_;
@@ -100,10 +100,10 @@ public final class ProtoBuf$Property extends GeneratedMessageLite.ExtendableMess
         this.setterContract_ = ProtoBuf$Contract.getDefaultInstance();
     }
 
-    public static C6956 newBuilder(ProtoBuf$Property protoBuf$Property) {
-        C6956 c6956NewBuilder = newBuilder();
-        c6956NewBuilder.m12244(protoBuf$Property);
-        return c6956NewBuilder;
+    public static C6959 newBuilder(ProtoBuf$Property protoBuf$Property) {
+        C6959 c6959NewBuilder = newBuilder();
+        c6959NewBuilder.m12243(protoBuf$Property);
+        return c6959NewBuilder;
     }
 
     public ProtoBuf$Annotation getAnnotation(int i) {
@@ -611,17 +611,17 @@ public final class ProtoBuf$Property extends GeneratedMessageLite.ExtendableMess
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6956 newBuilderForType() {
+    public C6959 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6956 toBuilder() {
+    public C6959 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6956 newBuilder() {
-        return C6956.m12243();
+    public static C6959 newBuilder() {
+        return C6959.m12242();
     }
 
     private ProtoBuf$Property(AbstractC4720 abstractC4720) {

@@ -46,17 +46,17 @@ import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
-import p275.AbstractC8351;
-import p275.AbstractC8352;
-import p275.C8350;
-import p276.AbstractC8353;
-import top.suzhelan.qstory.hook.item.C5880;
+import p275.AbstractC8354;
+import p275.AbstractC8355;
+import p275.C8353;
+import p276.AbstractC8356;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3775 extends FrameLayout implements InterfaceC2389, InterfaceC2388, InterfaceC2287 {
-    protected AbstractC8352 blurAnimator;
+    protected AbstractC8355 blurAnimator;
     public DialogC3782 dialog;
     Runnable dismissWithRunnable;
     protected Runnable doAfterDismissTask;
@@ -67,11 +67,11 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
     private final Runnable initTask;
     protected boolean isCreated;
     protected C2386 lifecycleRegistry;
-    protected AbstractC8351 popupContentAnimator;
+    protected AbstractC8354 popupContentAnimator;
     public C3783 popupInfo;
     public PopupStatus popupStatus;
     private int preSoftMode;
-    protected C8350 shadowBgAnimator;
+    protected C8353 shadowBgAnimator;
     private RunnableC3776 showSoftInputTask;
     private final int touchSlop;
     private float x;
@@ -90,7 +90,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         this.doAfterShowTask = new RunnableC3779(abstractC3780, 1);
         this.initTask = new RunnableC3779(abstractC3780, 2);
         if (context instanceof Application) {
-            C5880.m11230("XPopup的Context必须是Activity类型！");
+            C5919.m11249("XPopup的Context必须是Activity类型！");
             throw null;
         }
         this.lifecycleRegistry = new C2386(this, true);
@@ -164,8 +164,8 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
             this.dialog.f11808 = null;
             this.dialog = null;
         }
-        C8350 c8350 = this.shadowBgAnimator;
-        if (c8350 == null || (view = c8350.f23034) == null) {
+        C8353 c8353 = this.shadowBgAnimator;
+        if (c8353 == null || (view = c8353.f23036) == null) {
             return;
         }
         view.animate().cancel();
@@ -243,7 +243,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         }
     }
 
-    public AbstractC8351 genAnimatorByPopupType() {
+    public AbstractC8354 genAnimatorByPopupType() {
         C3783 c3783 = this.popupInfo;
         if (c3783 == null) {
             return null;
@@ -272,7 +272,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         if (PopupAnimation.NoAnimation == null) {
             return 1;
         }
-        return AbstractC8353.f23037 + 1;
+        return AbstractC8356.f23039 + 1;
     }
 
     public Window getHostWindow() {
@@ -312,7 +312,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         return 0;
     }
 
-    public AbstractC8351 getPopupAnimator() {
+    public AbstractC8354 getPopupAnimator() {
         return null;
     }
 
@@ -339,7 +339,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         if (c3783 != null) {
             c3783.getClass();
         }
-        return AbstractC8353.f23035;
+        return AbstractC8356.f23037;
     }
 
     public int getStatusBarBgColor() {
@@ -347,7 +347,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         if (c3783 != null) {
             c3783.getClass();
         }
-        return AbstractC8353.f23036;
+        return AbstractC8356.f23038;
     }
 
     public View getWindowDecorView() {
@@ -361,10 +361,10 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         if (this.shadowBgAnimator == null) {
             int animationDuration = getAnimationDuration();
             int shadowBgColor = getShadowBgColor();
-            C8350 c8350 = new C8350(this, animationDuration, null);
-            c8350.f23032 = new ArgbEvaluator();
-            c8350.f23031 = shadowBgColor;
-            this.shadowBgAnimator = c8350;
+            C8353 c8353 = new C8353(this, animationDuration, null);
+            c8353.f23034 = new ArgbEvaluator();
+            c8353.f23033 = shadowBgColor;
+            this.shadowBgAnimator = c8353;
         }
         this.popupInfo.getClass();
         if (!this.isCreated) {
@@ -381,17 +381,17 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
 
     public void initAnimator() {
         getPopupContentView().setAlpha(1.0f);
-        AbstractC8351 abstractC8351GenAnimatorByPopupType = genAnimatorByPopupType();
-        this.popupContentAnimator = abstractC8351GenAnimatorByPopupType;
-        if (abstractC8351GenAnimatorByPopupType == null) {
+        AbstractC8354 abstractC8354GenAnimatorByPopupType = genAnimatorByPopupType();
+        this.popupContentAnimator = abstractC8354GenAnimatorByPopupType;
+        if (abstractC8354GenAnimatorByPopupType == null) {
             this.popupContentAnimator = getPopupAnimator();
         }
         if (this.popupInfo != null) {
-            this.shadowBgAnimator.mo13845();
+            this.shadowBgAnimator.mo13847();
         }
-        AbstractC8351 abstractC8351 = this.popupContentAnimator;
-        if (abstractC8351 != null) {
-            abstractC8351.mo13845();
+        AbstractC8354 abstractC8354 = this.popupContentAnimator;
+        if (abstractC8354 != null) {
+            abstractC8354.mo13847();
         }
     }
 
@@ -560,7 +560,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
         Activity activityM8120 = AbstractC3787.m8120(this);
         if (activityM8120 != null && !activityM8120.isFinishing()) {
             if (this.popupInfo == null) {
-                C5880.m11230("popupInfo is null, if your popup object is used once, do not set isDestroyOnDismiss(true) !");
+                C5919.m11249("popupInfo is null, if your popup object is used once, do not set isDestroyOnDismiss(true) !");
                 return null;
             }
             PopupStatus popupStatus = this.popupStatus;
@@ -570,7 +570,7 @@ public abstract class AbstractC3775 extends FrameLayout implements InterfaceC238
                 DialogC3782 dialogC3782 = this.dialog;
                 if (dialogC3782 == null || !dialogC3782.isShowing()) {
                     if (this.popupInfo == null) {
-                        C5880.m11230("如果弹窗对象是复用的，则不要设置isDestroyOnDismiss(true)");
+                        C5919.m11249("如果弹窗对象是复用的，则不要设置isDestroyOnDismiss(true)");
                         return null;
                     }
                     if (getContext() instanceof FragmentActivity) {

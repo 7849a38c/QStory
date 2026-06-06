@@ -27,16 +27,16 @@ import kotlin.LazyThreadSafetyMode;
 import kotlin.collections.AbstractC4344;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
-import p167.C7708;
-import p194.C7827;
-import p194.C7828;
-import p253.AbstractC8186;
+import p052.InterfaceC6557;
+import p167.C7712;
+import p194.C7831;
+import p194.C7832;
+import p253.AbstractC8189;
 import top.linl.dexparser.bean.DexMap;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0851 implements InterfaceC1858 {
 
@@ -62,10 +62,10 @@ public final class C0851 implements InterfaceC1858 {
     public Rect f2401;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public InterfaceC6554 f2394 = new C0862(2);
+    public InterfaceC6557 f2394 = new C0862(2);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public InterfaceC6554 f2393 = new C0862(3);
+    public InterfaceC6557 f2393 = new C0862(3);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public C2013 f2398 = new C2013(4, C2035.f6002, "");
@@ -79,10 +79,10 @@ public final class C0851 implements InterfaceC1858 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public final InterfaceC5183 f2400 = AbstractC5186.m10211(LazyThreadSafetyMode.NONE, new C0869(this, 3));
 
-    public C0851(View view, InterfaceC6554 interfaceC6554, InterfaceC0863 interfaceC0863) {
+    public C0851(View view, InterfaceC6557 interfaceC6557, InterfaceC0863 interfaceC0863) {
         this.f2396 = view;
         this.f2395 = interfaceC0863;
-        this.f2397 = new C0866(interfaceC6554, interfaceC0863);
+        this.f2397 = new C0866(interfaceC6557, interfaceC0863);
     }
 
     @Override // androidx.compose.ui.platform.InterfaceC1858
@@ -113,19 +113,19 @@ public final class C0851 implements InterfaceC1858 {
             i = 4;
         } else {
             if (i3 != 7) {
-                C5880.m11233("invalid ImeAction");
+                C5919.m11250("invalid ImeAction");
                 return null;
             }
         }
         editorInfo.imeOptions = i;
-        C7827 c7827 = c2025.f5968;
-        if (AbstractC4394.m8917(c7827, C7827.f21373)) {
+        C7831 c7831 = c2025.f5968;
+        if (AbstractC4394.m8917(c7831, C7831.f21375)) {
             editorInfo.hintLocales = null;
         } else {
-            ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c7827, 10));
-            Iterator it = c7827.f21375.iterator();
+            ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c7831, 10));
+            Iterator it = c7831.f21377.iterator();
             while (it.hasNext()) {
-                arrayList.add(((C7828) it.next()).f21376);
+                arrayList.add(((C7832) it.next()).f21378);
             }
             Locale[] localeArr = (Locale[]) arrayList.toArray(new Locale[0]);
             editorInfo.hintLocales = new LocaleList((Locale[]) Arrays.copyOf(localeArr, localeArr.length));
@@ -149,7 +149,7 @@ public final class C0851 implements InterfaceC1858 {
             i2 = 18;
         } else {
             if (i4 != 9) {
-                C5880.m11233("Invalid Keyboard Type");
+                C5919.m11250("Invalid Keyboard Type");
                 return null;
             }
             i2 = DexMap.TYPE_STRING_DATA_ITEM;
@@ -184,12 +184,12 @@ public final class C0851 implements InterfaceC1858 {
             AbstractC3054.m6590(editorInfo, false);
         } else {
             AbstractC3054.m6590(editorInfo, true);
-            editorInfo.setSupportedHandwritingGestures(AbstractC8186.m13658(AbstractC0789.m1603(), AbstractC0789.m1589(), AbstractC0789.m1602(), AbstractC0789.m1600(), AbstractC0789.m1587(), AbstractC0789.m1586(), AbstractC0789.m1585()));
+            editorInfo.setSupportedHandwritingGestures(AbstractC8189.m13659(AbstractC0789.m1603(), AbstractC0789.m1589(), AbstractC0789.m1602(), AbstractC0789.m1600(), AbstractC0789.m1587(), AbstractC0789.m1586(), AbstractC0789.m1585()));
             editorInfo.setSupportedHandwritingGesturePreviews(AbstractC4346.m8852(new Class[]{AbstractC0789.m1603(), AbstractC0789.m1589(), AbstractC0789.m1602(), AbstractC0789.m1600()}));
         }
-        InterfaceC6554 interfaceC6554 = AbstractC0852.f2404;
-        if (C7708.m12966()) {
-            C7708.m12967().m12974(editorInfo);
+        InterfaceC6557 interfaceC6557 = AbstractC0852.f2404;
+        if (C7712.m12979()) {
+            C7712.m12980().m12987(editorInfo);
         }
         InputConnectionC0850 inputConnectionC0850 = new InputConnectionC0850(this.f2398, new C0113(this, 14), this.f2402.f5971, this.f2392, this.f2391, this.f2399);
         this.f2403.add(new WeakReference(inputConnectionC0850));

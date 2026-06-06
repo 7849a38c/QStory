@@ -25,16 +25,16 @@ import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AnnotationValue<T, S> {
 
     @AlwaysNull
     public static final AnnotationValue<?, ?> UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase<U, V> implements AnnotationValue<U, V> {
         @Override // net.bytebuddy.description.annotation.AnnotationValue
         public AnnotationValue<U, V> filter(MethodDescription.InDefinedShape inDefinedShape) {
@@ -47,12 +47,12 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForMismatchedType<U, V> extends AbstractBase<U, V> {
         private final MethodDescription.InDefinedShape property;
         private final String value;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<W> extends Loaded.AbstractBase.ForUnresolvedProperty<W> {
             private final Method property;
             private final String value;
@@ -116,13 +116,13 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Loaded<U> {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class AbstractBase<W> implements Loaded<W> {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class ForUnresolvedProperty<Z> extends AbstractBase<Z> {
                 @Override // net.bytebuddy.description.annotation.AnnotationValue.Loaded
                 public State getState() {
@@ -150,7 +150,7 @@ public interface AnnotationValue<T, S> {
         <V> V resolve(Class<? extends V> cls);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Sort {
         BOOLEAN(90),
         BYTE(66),
@@ -186,7 +186,7 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum State {
         UNDEFINED,
         UNRESOLVED,
@@ -215,7 +215,7 @@ public interface AnnotationValue<T, S> {
 
     <W> W resolve(Class<? extends W> cls);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForAnnotationDescription<U extends Annotation> extends AbstractBase<AnnotationDescription, U> {
         private final AnnotationDescription annotationDescription;
 
@@ -270,7 +270,7 @@ public interface AnnotationValue<T, S> {
             return this.annotationDescription.toString();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<V extends Annotation> extends Loaded.AbstractBase<V> {
             private final V annotation;
 
@@ -319,7 +319,7 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForEnumerationDescription<U extends Enum<U>> extends AbstractBase<EnumerationDescription, U> {
         private final EnumerationDescription enumerationDescription;
 
@@ -380,11 +380,11 @@ public interface AnnotationValue<T, S> {
             return this.enumerationDescription.toString();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<V extends Enum<V>> extends Loaded.AbstractBase<V> {
             private final V enumeration;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithIncompatibleRuntimeType extends Loaded.AbstractBase<Enum<?>> {
                 private final Class<?> type;
 
@@ -452,12 +452,12 @@ public interface AnnotationValue<T, S> {
             return this.enumerationDescription;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class WithUnknownConstant<U extends Enum<U>> extends AbstractBase<EnumerationDescription, U> {
             private final TypeDescription typeDescription;
             private final String value;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Loaded extends Loaded.AbstractBase.ForUnresolvedProperty<Enum<?>> {
                 private final Class<? extends Enum<?>> enumType;
                 private final String value;
@@ -517,7 +517,7 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForTypeDescription<U extends Class<U>> extends AbstractBase<TypeDescription, U> {
         private static final boolean NO_INITIALIZATION = false;
         private static final Map<TypeDescription, Class<?>> PRIMITIVE_TYPES = new HashMap();
@@ -587,7 +587,7 @@ public interface AnnotationValue<T, S> {
             return RenderingDispatcher.CURRENT.toSourceString(this.typeDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<U extends Class<U>> extends Loaded.AbstractBase<U> {
             private final U type;
 
@@ -636,13 +636,13 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForConstant<U> extends AbstractBase<U, U> {
         private transient /* synthetic */ int hashCode;
         private final PropertyDelegate propertyDelegate;
         private final U value;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<V> extends Loaded.AbstractBase<V> {
             private transient /* synthetic */ int hashCode;
             private final PropertyDelegate propertyDelegate;
@@ -754,7 +754,7 @@ public interface AnnotationValue<T, S> {
             if (obj instanceof String[]) {
                 return of((String[]) obj);
             }
-            C5880.m11230(AbstractC0053.m153(obj, "Not a constant annotation value: "));
+            C5919.m11249(AbstractC0053.m153(obj, "Not a constant annotation value: "));
             return null;
         }
 
@@ -813,10 +813,10 @@ public interface AnnotationValue<T, S> {
             return this.propertyDelegate.toString(this.value);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface PropertyDelegate {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForArrayType implements PropertyDelegate {
                 BOOLEAN { // from class: net.bytebuddy.description.annotation.AnnotationValue.ForConstant.PropertyDelegate.ForArrayType.1
                     @Override // net.bytebuddy.description.annotation.AnnotationValue.ForConstant.PropertyDelegate.ForArrayType
@@ -1035,7 +1035,7 @@ public interface AnnotationValue<T, S> {
 
             String toString(Object obj);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForNonArrayType implements PropertyDelegate {
                 BOOLEAN { // from class: net.bytebuddy.description.annotation.AnnotationValue.ForConstant.PropertyDelegate.ForNonArrayType.1
                     @Override // net.bytebuddy.description.annotation.AnnotationValue.ForConstant.PropertyDelegate
@@ -1182,11 +1182,11 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForIncompatibleType<U, V> extends AbstractBase<U, V> {
         private final TypeDescription typeDescription;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<W> extends Loaded.AbstractBase.ForUnresolvedProperty<W> {
             private final Class<?> type;
 
@@ -1242,11 +1242,11 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForMissingType<U, V> extends AbstractBase<U, V> {
         private final String typeName;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<U> extends Loaded.AbstractBase.ForUnresolvedProperty<U> {
             private final ClassNotFoundException exception;
             private final String typeName;
@@ -1301,12 +1301,12 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForMissingValue<U, V> extends AbstractBase<U, V> {
         private final String property;
         private final TypeDescription typeDescription;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<W> extends Loaded.AbstractBase<W> {
             private final String property;
             private final Class<? extends Annotation> type;
@@ -1368,14 +1368,14 @@ public interface AnnotationValue<T, S> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForDescriptionArray<U, V> extends AbstractBase<U, V> {
         private final TypeDescription componentType;
         private transient /* synthetic */ int hashCode;
         private final Class<?> unloadedComponentType;
         private final List<? extends AnnotationValue<?, ?>> values;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Loaded<W> extends Loaded.AbstractBase<W> {
             private final Class<W> componentType;
             private transient /* synthetic */ int hashCode;
@@ -1483,7 +1483,7 @@ public interface AnnotationValue<T, S> {
             ArrayList arrayList = new ArrayList(annotationDescriptionArr.length);
             for (AnnotationDescription annotationDescription : annotationDescriptionArr) {
                 if (!annotationDescription.getAnnotationType().equals(typeDescription)) {
-                    C5553.m10807(annotationDescription, " is not of ", typeDescription);
+                    C5553.m10808(annotationDescription, " is not of ", typeDescription);
                     return null;
                 }
                 arrayList.add(new ForAnnotationDescription(annotationDescription));
@@ -1594,7 +1594,7 @@ public interface AnnotationValue<T, S> {
                 if (enumerationDescription.getEnumerationType().equals(typeDescription)) {
                     arrayList.add(ForEnumerationDescription.of(enumerationDescription));
                 } else {
-                    C5553.m10807(enumerationDescription, " is not of ", typeDescription);
+                    C5553.m10808(enumerationDescription, " is not of ", typeDescription);
                     return null;
                 }
             }
@@ -1620,7 +1620,7 @@ public interface AnnotationValue<T, S> {
     	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
      */
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class RenderingDispatcher {
         private static final /* synthetic */ RenderingDispatcher[] $VALUES;
         private static final String ARRAY_PREFIX = "Array with component tag: ";

@@ -13,10 +13,10 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class MethodAccess {
     private String[] methodNames;
@@ -39,7 +39,7 @@ public abstract class MethodAccess {
         Class[] clsArr;
         boolean zIsInterface = cls.isInterface();
         if (!zIsInterface && cls.getSuperclass() == null && cls != Object.class) {
-            C5880.m11230("The type must not be an interface, a primitive type, or void.");
+            C5919.m11249("The type must not be an interface, a primitive type, or void.");
             return null;
         }
         ArrayList arrayList = new ArrayList();
@@ -332,7 +332,7 @@ public abstract class MethodAccess {
                 return i;
             }
         }
-        C4210.m8613(Arrays.toString(clsArr), AbstractC6133.m11550("Unable to find non-private method: ", str, " "));
+        C4210.m8613(Arrays.toString(clsArr), AbstractC6136.m11550("Unable to find non-private method: ", str, " "));
         return 0;
     }
 
@@ -343,7 +343,7 @@ public abstract class MethodAccess {
                 return i;
             }
         }
-        C5880.m11230(AbstractC0053.m152("Unable to find non-private method: ", str));
+        C5919.m11249(AbstractC0053.m152("Unable to find non-private method: ", str));
         return 0;
     }
 }

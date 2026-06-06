@@ -32,13 +32,13 @@ import net.bytebuddy.utility.Invoker;
 import net.bytebuddy.utility.MethodComparator;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import p007.AbstractC6133;
-import p251.C8173;
-import p355.C8890;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import p330.C8796;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class JavaDispatcher<T> implements PrivilegedAction<T> {
@@ -54,21 +54,21 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
     private final boolean generate;
     private final Class<T> proxy;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Container {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.TYPE, ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Defaults {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class DirectInvoker implements Invoker {
         private DirectInvoker() {
@@ -96,10 +96,10 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Dispatcher {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForConstructor implements Dispatcher {
             private final Constructor<?> constructor;
@@ -147,7 +147,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForContainerCreation implements Dispatcher {
             private final Class<?> target;
@@ -181,7 +181,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForDefaultValue implements Dispatcher {
             VOID(null, 0, 177, 0),
             BOOLEAN(Boolean.FALSE, 3, 172, 1),
@@ -202,7 +202,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             @MaybeNull
             private final Object value;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfNonPrimitiveArray implements Dispatcher {
                 private final Class<?> componentType;
@@ -244,7 +244,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum OfPrimitiveArray implements Dispatcher {
                 BOOLEAN(new boolean[0], 4),
                 BYTE(new byte[0], 8),
@@ -337,7 +337,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForInstanceCheck implements Dispatcher {
             private final Class<?> target;
@@ -371,7 +371,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForNonStaticMethod implements Dispatcher {
             private static final Object[] NO_ARGUMENTS = new Object[0];
@@ -427,7 +427,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForStaticMethod implements Dispatcher {
             private final Method method;
@@ -474,7 +474,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForUnresolvedMethod implements Dispatcher {
             private final String message;
@@ -516,28 +516,28 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         Object invoke(Object[] objArr);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Instance {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface IsConstructor {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
     public @interface IsStatic {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.TYPE, ElementType.METHOD, ElementType.PARAMETER})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -545,7 +545,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         String value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ProxiedInvocationHandler implements InvocationHandler {
         private static final Object[] NO_ARGUMENTS = new Object[0];
@@ -569,7 +569,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         }
 
         public int hashCode() {
-            return this.targets.hashCode() + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name);
+            return this.targets.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
         }
 
         @Override // java.lang.reflect.InvocationHandler
@@ -590,7 +590,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                     return Boolean.valueOf(z);
                 }
                 if (!method.getName().equals("toString")) {
-                    C8173.m13643(method, "Unexpected object method: ");
+                    C7546.m12745(method, "Unexpected object method: ");
                     return null;
                 }
                 return "Call proxy for " + this.name;
@@ -618,7 +618,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                         throw th;
                     }
                 }
-                C5553.m10817("Failed to invoke proxy for ", method, th);
+                C5553.m10818("Failed to invoke proxy for ", method, th);
                 return null;
             }
         }
@@ -654,17 +654,17 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
 
     public static <T> PrivilegedAction<T> of(Class<T> cls, @MaybeNull ClassLoader classLoader, boolean z) {
         if (!cls.isInterface()) {
-            C5880.m11230(AbstractC9029.m14588(cls, "Expected an interface instead of "));
+            C5919.m11249(AbstractC9032.m14590(cls, "Expected an interface instead of "));
             return null;
         }
         if (!cls.isAnnotationPresent(Proxied.class)) {
-            C5553.m10813("Expected ", cls.getName(), " to be annotated with ", Proxied.class.getName());
+            C5553.m10814("Expected ", cls.getName(), " to be annotated with ", Proxied.class.getName());
             return null;
         }
         if (!((Proxied) cls.getAnnotation(Proxied.class)).value().startsWith("java.security.")) {
             return new JavaDispatcher(cls, classLoader, z);
         }
-        C5880.m11230("Classes related to Java security cannot be proxied: ".concat(cls.getName()));
+        C5919.m11249("Classes related to Java security cannot be proxied: ".concat(cls.getName()));
         return null;
     }
 
@@ -882,7 +882,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         throw new UnsupportedOperationException("Method not decompiled: net.bytebuddy.utility.dispatcher.JavaDispatcher.run():java.lang.Object");
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class InvokerCreationAction implements PrivilegedAction<Invoker> {
         private InvokerCreationAction() {
@@ -905,7 +905,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DynamicClassLoader extends ClassLoader {
 
         @MaybeNull
@@ -991,7 +991,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
             } catch (UnsupportedOperationException unused2) {
                 return new DirectInvoker();
             } catch (Exception e) {
-                C8890.m14523("Failed to create invoker for ".concat(Invoker.class.getName()), e);
+                C8796.m14449("Failed to create invoker for ".concat(Invoker.class.getName()), e);
                 return null;
             }
         }
@@ -1054,15 +1054,15 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                 return new DynamicClassLoader(cls2).defineClass(cls2.getName() + "$Proxy", byteArray, 0, byteArray.length, JavaDispatcher.class.getProtectionDomain()).getConstructor(NO_PARAMETER).newInstance(NO_ARGUMENT);
             } catch (Exception e2) {
                 e = e2;
-                C8890.m14523("Failed to create proxy for ".concat(cls2.getName()), e);
+                C8796.m14449("Failed to create proxy for ".concat(cls2.getName()), e);
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Resolver {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum CreationAction implements PrivilegedAction<Resolver> {
                 INSTANCE;
 
@@ -1077,7 +1077,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForModuleSystem implements Resolver {
                 private final Method addExports;
@@ -1103,7 +1103,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
                             }
                             this.addExports.invoke(objInvoke, r0.getName(), this.getUnnamedModule.invoke(classLoader, null));
                         } catch (Exception e) {
-                            C8890.m14523("Failed to adjust module graph for dispatcher", e);
+                            C8796.m14449("Failed to adjust module graph for dispatcher", e);
                         }
                     }
                 }
@@ -1126,7 +1126,7 @@ public class JavaDispatcher<T> implements PrivilegedAction<T> {
 
             void accept(@MaybeNull ClassLoader classLoader, Class<?> cls);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum NoOp implements Resolver {
                 INSTANCE;
 

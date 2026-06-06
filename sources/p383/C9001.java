@@ -1,25 +1,22 @@
 package p383;
 
 import com.bumptech.glide.AbstractC3056;
-import java.util.List;
-import kotlin.InterfaceC5183;
-import kotlin.collections.EmptyList;
-import kotlin.jvm.internal.AbstractC4394;
-import p035.C6335;
-import p087.C7125;
-import p087.InterfaceC7075;
-import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p090.InterfaceC7184;
+import p087.C7128;
+import p087.InterfaceC7078;
+import p089.InterfaceC7183;
 import p090.InterfaceC7185;
-import p091.InterfaceC7187;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p090.InterfaceC7188;
+import p091.InterfaceC7190;
+import p144.C7546;
+import p316.C8675;
 
-/* JADX INFO: renamed from: 飘花落叶言苏楪世子兰哲.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏楪世子兰哲.飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C9001 implements InterfaceC7075 {
-    private static final InterfaceC7187 descriptor;
+public final /* synthetic */ class C9001 implements InterfaceC7078 {
+    private static final InterfaceC7190 descriptor;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static final C9001 f25293;
@@ -27,62 +24,68 @@ public final /* synthetic */ class C9001 implements InterfaceC7075 {
     static {
         C9001 c9001 = new C9001();
         f25293 = c9001;
-        C7125 c7125 = new C7125(AbstractC3056.m6668(-3540648650573369011L), c9001, 1);
-        AbstractC9029.m14587(-3540648985580818099L, c7125, true, 2);
-        descriptor = c7125;
+        C7128 c7128 = new C7128(AbstractC3056.m6668(-3937711478317254055L), c9001, 2);
+        AbstractC9032.m14589(-3937711207734314407L, c7128, true, 1);
+        AbstractC9032.m14589(-3937711104655099303L, c7128, true, 16);
+        descriptor = c7128;
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    @Override // p087.InterfaceC7075
-    public final InterfaceC7180[] childSerializers() {
-        return new InterfaceC7180[]{C9057.f25364[0].getValue()};
+    @Override // p087.InterfaceC7078
+    public final InterfaceC7183[] childSerializers() {
+        return new InterfaceC7183[]{C8675.m14355(C8999.f25292), C8675.m14355(C9003.f25294)};
     }
 
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        AbstractC3056.m6668(-3540425539907243699L);
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7185 interfaceC7185Mo6876 = interfaceC7183.mo6876(interfaceC7187);
-        InterfaceC5183[] interfaceC5183Arr = C9057.f25364;
-        interfaceC7185Mo6876.getClass();
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        AbstractC3056.m6668(-3937685991981319591L);
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7188 interfaceC7188Mo6876 = interfaceC7186.mo6876(interfaceC7190);
+        interfaceC7188Mo6876.getClass();
         boolean z = true;
         int i = 0;
-        List list = null;
+        C9055 c9055 = null;
+        C8998 c8998 = null;
         while (z) {
-            int iMo10672 = interfaceC7185Mo6876.mo10672(interfaceC7187);
+            int iMo10672 = interfaceC7188Mo6876.mo10672(interfaceC7190);
             if (iMo10672 == -1) {
                 z = false;
+            } else if (iMo10672 == 0) {
+                c9055 = (C9055) interfaceC7188Mo6876.mo6875(interfaceC7190, 0, C8999.f25292, c9055);
+                i |= 1;
             } else {
-                if (iMo10672 != 0) {
-                    C6335.m11893(iMo10672);
+                if (iMo10672 != 1) {
+                    C7546.m12738(iMo10672);
                     return null;
                 }
-                list = (List) interfaceC7185Mo6876.mo6874(interfaceC7187, 0, (InterfaceC7180) interfaceC5183Arr[0].getValue(), list);
-                i = 1;
+                c8998 = (C8998) interfaceC7188Mo6876.mo6875(interfaceC7190, 1, C9003.f25294, c8998);
+                i |= 2;
             }
         }
-        interfaceC7185Mo6876.mo6877(interfaceC7187);
-        return new C9057(i, list);
+        interfaceC7188Mo6876.mo6877(interfaceC7190);
+        return new C9059(i, c9055, c8998);
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
         return descriptor;
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        C9057 c9057 = (C9057) obj;
-        AbstractC3056.m6668(-3540425617216655027L);
-        AbstractC3056.m6668(-3540425582856916659L);
-        c9057.getClass();
-        List list = c9057.f25365;
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7184 interfaceC7184Mo6800 = interfaceC7182.mo6800(interfaceC7187);
-        InterfaceC5183[] interfaceC5183Arr = C9057.f25364;
-        if (interfaceC7184Mo6800.mo10671(interfaceC7187) || !AbstractC4394.m8917(list, EmptyList.INSTANCE)) {
-            interfaceC7184Mo6800.mo6791(interfaceC7187, 0, (InterfaceC7180) interfaceC5183Arr[0].getValue(), list);
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        C9059 c9059 = (C9059) obj;
+        AbstractC3056.m6668(-3937686069290730919L);
+        AbstractC3056.m6668(-3937685966211515815L);
+        c9059.getClass();
+        C8998 c8998 = c9059.f25364;
+        C9055 c9055 = c9059.f25365;
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7187 interfaceC7187Mo6800 = interfaceC7185.mo6800(interfaceC7190);
+        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || c9055 != null) {
+            interfaceC7187Mo6800.mo6807(interfaceC7190, 0, C8999.f25292, c9055);
         }
-        interfaceC7184Mo6800.mo6801(interfaceC7187);
+        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || c8998 != null) {
+            interfaceC7187Mo6800.mo6807(interfaceC7190, 1, C9003.f25294, c8998);
+        }
+        interfaceC7187Mo6800.mo6801(interfaceC7190);
     }
 }

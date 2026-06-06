@@ -8,41 +8,41 @@ import com.kongzue.dialogx.interfaces.AbstractC3737;
 import io.ktor.client.plugins.AbstractC3932;
 import lin.xposed.hook.javaplugin.dialog.PluginDialog;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p010.AbstractC6151;
 import p010.AbstractC6154;
-import p257.C8223;
-import p257.RunnableC8230;
-import p319.C8681;
-import p319.C8682;
+import p010.AbstractC6157;
+import p257.C8226;
+import p257.RunnableC8233;
+import p319.C8684;
+import p319.C8685;
 import top.suzhelan.plugin.sdk.online.net.PluginSdkConfig;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class JavaPluginLoad {
     public static void showOnlinePluginDialog(Context context) {
         try {
-            PluginSdkConfig.setDOWNLOAD_DIR(AbstractC3932.m8321(AbstractC3056.m6668(-3540491394640793267L)));
-            PluginSdkConfig.setINSTALL_DIR(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L)));
+            PluginSdkConfig.setDOWNLOAD_DIR(AbstractC3932.m8321(AbstractC3056.m6668(-3937620394945807783L)));
+            PluginSdkConfig.setINSTALL_DIR(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L)));
             PluginSdkConfig.setUSER_UIN(QQEnvTool.getCurrentUin());
             PluginSdkConfig.setUSER_NICKNAME(QQEnvTool.getCurrentAccountNickName());
             C3004 c3004 = new C3004((Activity) context, 5);
-            C8223 c8223 = (C8223) c3004.f9535;
+            C8226 c8226 = (C8226) c3004.f9535;
             int i = 0;
-            c8223.f22706 = new C8681(c3004, (byte) 0);
-            if (c8223.f22708 != null) {
-                AbstractC3737.m8043(new RunnableC8230(c8223, i));
+            c8226.f22707 = new C8684(c3004, (byte) 0);
+            if (c8226.f22709 != null) {
+                AbstractC3737.m8043(new RunnableC8233(c8226, i));
             }
-            C8682 c8682 = new C8682(c3004, 4);
-            c8223.f22700 = c8682;
-            if (c8223.f11579) {
-                c8682.mo8079(c8223.f22701);
+            C8685 c8685 = new C8685(c3004, 4);
+            c8226.f22701 = c8685;
+            if (c8226.f11579) {
+                c8685.mo8079(c8226.f22702);
             }
-            c8223.m13732();
+            c8226.m13733();
         } catch (Exception e) {
-            AbstractC6151.m11561(e);
-            String strM6668 = AbstractC3056.m6668(-3540491437590466227L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
+            AbstractC6154.m11561(e);
+            String strM6668 = AbstractC3056.m6668(-3937620506614957479L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
         }
     }
 
@@ -50,10 +50,10 @@ public class JavaPluginLoad {
         try {
             new PluginDialog(context).show();
         } catch (Exception e) {
-            AbstractC6151.m11561(e);
-            String strM6668 = AbstractC3056.m6668(-3540491437590466227L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
+            AbstractC6154.m11561(e);
+            String strM6668 = AbstractC3056.m6668(-3937620506614957479L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
         }
     }
 }

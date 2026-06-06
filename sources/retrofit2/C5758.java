@@ -10,19 +10,19 @@ import java.util.regex.Pattern;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
 import kotlin.text.Regex;
 import lin.xposed.hook.javaplugin.C5553;
-import p004.AbstractC6095;
-import p015.AbstractC6203;
-import p015.C6212;
-import p015.C6214;
+import p004.AbstractC6098;
+import p015.AbstractC6206;
 import p015.C6215;
+import p015.C6217;
 import p015.C6218;
-import p015.C6219;
 import p015.C6221;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p015.C6222;
+import p015.C6224;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5758 {
 
@@ -33,13 +33,13 @@ public final class C5758 {
     public final C1245 f15776 = new C1245(6);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C6218 f15777;
+    public C6221 f15777;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public String f15778;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6219 f15779;
+    public final C6222 f15779;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final String f15780;
@@ -48,10 +48,10 @@ public final class C5758 {
     public final boolean f15781;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public C6214 f15782;
+    public C6217 f15782;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public AbstractC6203 f15783;
+    public AbstractC6206 f15783;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final C0108 f15784;
@@ -65,14 +65,14 @@ public final class C5758 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public static final Pattern f15773 = Pattern.compile("(.*/)?(\\.|%2e|%2E){1,2}(/.*)?");
 
-    public C5758(String str, C6219 c6219, String str2, C6221 c6221, C6214 c6214, boolean z, boolean z2, boolean z3) {
+    public C5758(String str, C6222 c6222, String str2, C6224 c6224, C6217 c6217, boolean z, boolean z2, boolean z3) {
         this.f15780 = str;
-        this.f15779 = c6219;
+        this.f15779 = c6222;
         this.f15778 = str2;
-        this.f15782 = c6214;
+        this.f15782 = c6217;
         this.f15781 = z;
-        if (c6221 != null) {
-            this.f15775 = c6221.m11678();
+        if (c6224 != null) {
+            this.f15775 = c6224.m11678();
         } else {
             this.f15775 = new C1562(6, false);
         }
@@ -83,77 +83,77 @@ public final class C5758 {
         if (z3) {
             C0108 c0108 = new C0108(19);
             this.f15784 = c0108;
-            C6214 c62142 = C6212.f17059;
-            c62142.getClass();
-            if (c62142.f17099.equals("multipart")) {
-                c0108.f320 = c62142;
+            C6217 c62172 = C6215.f17060;
+            c62172.getClass();
+            if (c62172.f17100.equals("multipart")) {
+                c0108.f320 = c62172;
             } else {
-                C5553.m10814(c62142, "multipart != ");
+                C5553.m10815(c62172, "multipart != ");
                 throw null;
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m11086(String str, String str2, boolean z) {
-        C6218 c6218;
+    public final void m11087(String str, String str2, boolean z) {
+        C6221 c6221;
         String str3 = this.f15778;
         if (str3 != null) {
-            C6219 c6219 = this.f15779;
-            c6219.getClass();
+            C6222 c6222 = this.f15779;
+            c6222.getClass();
             try {
-                c6218 = new C6218(0);
-                c6218.m11667(c6219, str3);
+                c6221 = new C6221(0);
+                c6221.m11667(c6222, str3);
             } catch (IllegalArgumentException unused) {
-                c6218 = null;
+                c6221 = null;
             }
-            this.f15777 = c6218;
-            if (c6218 == null) {
+            this.f15777 = c6221;
+            if (c6221 == null) {
                 StringBuilder sb = new StringBuilder("Malformed URL. Base: ");
-                sb.append(c6219);
-                C5553.m10818(sb, ", Relative: ", this.f15778);
+                sb.append(c6222);
+                C5553.m10819(sb, ", Relative: ", this.f15778);
                 return;
             }
             this.f15778 = null;
         }
-        C6218 c62182 = this.f15777;
+        C6221 c62212 = this.f15777;
         if (!z) {
-            c62182.m11666(str, str2);
+            c62212.m11666(str, str2);
             return;
         }
-        c62182.getClass();
+        c62212.getClass();
         str.getClass();
-        if (((ArrayList) c62182.f17116) == null) {
-            c62182.f17116 = new ArrayList();
+        if (((ArrayList) c62212.f17117) == null) {
+            c62212.f17117 = new ArrayList();
         }
-        ArrayList arrayList = (ArrayList) c62182.f17116;
+        ArrayList arrayList = (ArrayList) c62212.f17117;
         arrayList.getClass();
-        arrayList.add(AbstractC6095.m11455(0, 0, str, " \"'<>#&=", 83));
-        ArrayList arrayList2 = (ArrayList) c62182.f17116;
+        arrayList.add(AbstractC6098.m11455(0, 0, str, " \"'<>#&=", 83));
+        ArrayList arrayList2 = (ArrayList) c62212.f17117;
         arrayList2.getClass();
-        arrayList2.add(str2 != null ? AbstractC6095.m11455(0, 0, str2, " \"'<>#&=", 83) : null);
+        arrayList2.add(str2 != null ? AbstractC6098.m11455(0, 0, str2, " \"'<>#&=", 83) : null);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m11087(C6221 c6221, AbstractC6203 abstractC6203) {
+    public final void m11088(C6224 c6224, AbstractC6206 abstractC6206) {
         C0108 c0108 = this.f15784;
         c0108.getClass();
-        abstractC6203.getClass();
-        if (c6221.m11680("Content-Type") != null) {
-            C5880.m11230("Unexpected header: Content-Type");
-        } else if (c6221.m11680("Content-Length") != null) {
-            C5880.m11230("Unexpected header: Content-Length");
+        abstractC6206.getClass();
+        if (c6224.m11680("Content-Type") != null) {
+            C5919.m11249("Unexpected header: Content-Type");
+        } else if (c6224.m11680("Content-Length") != null) {
+            C5919.m11249("Unexpected header: Content-Length");
         } else {
-            ((ArrayList) c0108.f318).add(new C6215(c6221, abstractC6203));
+            ((ArrayList) c0108.f318).add(new C6218(c6224, abstractC6206));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m11088(String str, String str2, boolean z) {
+    public final void m11089(String str, String str2, boolean z) {
         if ("Content-Type".equalsIgnoreCase(str)) {
             try {
-                Regex regex = C6214.f17097;
-                this.f15782 = AbstractC8186.m13678(str2);
+                Regex regex = C6217.f17098;
+                this.f15782 = AbstractC8189.m13679(str2);
                 return;
             } catch (IllegalArgumentException e) {
                 throw new IllegalArgumentException(AbstractC0053.m152("Malformed content type: ", str2), e);
@@ -172,18 +172,18 @@ public final class C5758 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m11089(String str, String str2, boolean z) {
+    public final void m11090(String str, String str2, boolean z) {
         C4870 c4870 = this.f15785;
         if (z) {
             c4870.getClass();
             str.getClass();
-            ((ArrayList) c4870.f14160).add(AbstractC6095.m11454(str, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", true, false, true, false, 83));
-            ((ArrayList) c4870.f14161).add(AbstractC6095.m11454(str2, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", true, false, true, false, 83));
+            ((ArrayList) c4870.f14160).add(AbstractC6098.m11454(str, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", true, false, true, false, 83));
+            ((ArrayList) c4870.f14161).add(AbstractC6098.m11454(str2, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", true, false, true, false, 83));
             return;
         }
         c4870.getClass();
         str.getClass();
-        ((ArrayList) c4870.f14160).add(AbstractC6095.m11454(str, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
-        ((ArrayList) c4870.f14161).add(AbstractC6095.m11454(str2, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+        ((ArrayList) c4870.f14160).add(AbstractC6098.m11454(str, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
+        ((ArrayList) c4870.f14161).add(AbstractC6098.m11454(str2, 0, 0, " !\"#$&'()+,/:;<=>?@[\\]^`{|}~", false, false, false, false, 91));
     }
 }

@@ -22,16 +22,16 @@ import net.bytebuddy.implementation.bytecode.assign.Assigner;
 import net.bytebuddy.implementation.bytecode.constant.NullConstant;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p251.C8173;
+import p144.C7546;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface DefaultCall {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<DefaultCall> {
         INSTANCE;
 
@@ -39,10 +39,10 @@ public @interface DefaultCall {
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY;
         private static final MethodDescription.InDefinedShape TARGET_TYPE;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface DefaultMethodLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements DefaultMethodLocator {
                 private final TypeDescription typeDescription;
@@ -67,12 +67,12 @@ public @interface DefaultCall {
                     if (this.typeDescription.isInterface()) {
                         return target.invokeDefault(methodDescription.asSignatureToken(), this.typeDescription);
                     }
-                    C5553.m10821(methodDescription, " method carries default method call parameter on non-interface type");
+                    C5553.m10822(methodDescription, " method carries default method call parameter on non-interface type");
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Implicit implements DefaultMethodLocator {
                 INSTANCE;
 
@@ -97,7 +97,7 @@ public @interface DefaultCall {
             StackManipulation assignableSignatureCall;
             TypeDescription typeDescriptionAsErasure = parameterDescription.getType().asErasure();
             if (!typeDescriptionAsErasure.represents(Runnable.class) && !typeDescriptionAsErasure.represents(Callable.class) && !typeDescriptionAsErasure.represents(Object.class)) {
-                C8173.m13643(parameterDescription, "A default method call proxy can only be assigned to Runnable or Callable types: ");
+                C7546.m12745(parameterDescription, "A default method call proxy can only be assigned to Runnable or Callable types: ");
                 return null;
             }
             if (methodDescription.isConstructor()) {

@@ -1,33 +1,40 @@
 package p056;
 
+import java.util.List;
+import kotlin.AbstractC5186;
+import kotlin.InterfaceC5183;
+import kotlin.LazyThreadSafetyMode;
 import kotlin.jvm.internal.AbstractC4394;
-import p087.AbstractC7140;
-import p089.InterfaceC7177;
+import p088.C7151;
+import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子兰楪哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
+@InterfaceC7180
 public final class C6570 {
     public static final C6571 Companion = new C6571();
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static final InterfaceC5183[] f17946 = {null, AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6630(28)), null};
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C6567 f17950;
+    public final String f17947;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f17951;
+    public final List f17948;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f17952;
+    public final C7151 f17949;
 
-    public /* synthetic */ C6570(int i, String str, String str2, C6567 c6567) {
-        if (7 != (i & 7)) {
-            AbstractC7140.m12394(i, 7, C6575.f17955.getDescriptor());
-            throw null;
+    public C6570(int i, String str, List list, C7151 c7151) {
+        this.f17949 = (i & 1) == 0 ? AbstractC6601.f17981 : c7151;
+        this.f17948 = (i & 2) == 0 ? null : list;
+        if ((i & 4) == 0) {
+            this.f17947 = "object";
+        } else {
+            this.f17947 = str;
         }
-        this.f17952 = str;
-        this.f17951 = str2;
-        this.f17950 = c6567;
     }
 
     public final boolean equals(Object obj) {
@@ -38,16 +45,16 @@ public final class C6570 {
             return false;
         }
         C6570 c6570 = (C6570) obj;
-        return AbstractC4394.m8917(this.f17952, c6570.f17952) && AbstractC4394.m8917(this.f17951, c6570.f17951) && AbstractC4394.m8917(this.f17950, c6570.f17950);
+        return AbstractC4394.m8917(this.f17949, c6570.f17949) && AbstractC4394.m8917(this.f17948, c6570.f17948);
     }
 
     public final int hashCode() {
-        int iHashCode = this.f17952.hashCode() * 31;
-        String str = this.f17951;
-        return this.f17950.hashCode() + ((iHashCode + (str == null ? 0 : str.hashCode())) * 31);
+        int iHashCode = this.f17949.f19121.hashCode() * 31;
+        List list = this.f17948;
+        return iHashCode + (list == null ? 0 : list.hashCode());
     }
 
     public final String toString() {
-        return "Tool(name=" + this.f17952 + ", description=" + this.f17951 + ", inputSchema=" + this.f17950 + ')';
+        return "Input(properties=" + this.f17949 + ", required=" + this.f17948 + ')';
     }
 }

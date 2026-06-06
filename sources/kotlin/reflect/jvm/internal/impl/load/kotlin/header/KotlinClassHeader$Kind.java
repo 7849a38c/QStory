@@ -5,16 +5,16 @@ import java.util.Map;
 import kotlin.collections.AbstractC4338;
 import kotlin.enums.AbstractC4363;
 import kotlin.enums.InterfaceC4364;
-import p072.C6920;
+import p072.C6923;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class KotlinClassHeader$Kind {
     private static final /* synthetic */ InterfaceC4364 $ENTRIES;
     private static final /* synthetic */ KotlinClassHeader$Kind[] $VALUES;
-    public static final C6920 Companion;
+    public static final C6923 Companion;
     private static final Map<Integer, KotlinClassHeader$Kind> entryById;
     private final int id;
     public static final KotlinClassHeader$Kind UNKNOWN = new KotlinClassHeader$Kind("UNKNOWN", 0, 0);
@@ -32,7 +32,7 @@ public final class KotlinClassHeader$Kind {
         KotlinClassHeader$Kind[] kotlinClassHeader$KindArr$values = $values();
         $VALUES = kotlinClassHeader$KindArr$values;
         $ENTRIES = AbstractC4363.m8876(kotlinClassHeader$KindArr$values);
-        Companion = new C6920();
+        Companion = new C6923();
         KotlinClassHeader$Kind[] kotlinClassHeader$KindArrValues = values();
         int iM8779 = AbstractC4338.m8779(kotlinClassHeader$KindArrValues.length);
         LinkedHashMap linkedHashMap = new LinkedHashMap(iM8779 < 16 ? 16 : iM8779);

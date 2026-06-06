@@ -2,10 +2,10 @@ package androidx.compose.ui.spatial;
 
 import androidx.collection.AbstractC0273;
 import androidx.collection.C0246;
-import p205.C7903;
+import p205.C7907;
 
 /* JADX INFO: renamed from: androidx.compose.ui.spatial.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1966 {
 
@@ -41,13 +41,13 @@ public final class C1966 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean m3682(long j, long j2, float[] fArr, int i, int i2) {
         boolean z;
-        if (C7903.m13323(j2, this.f5837)) {
+        if (C7907.m13336(j2, this.f5837)) {
             z = false;
         } else {
             this.f5837 = j2;
             z = true;
         }
-        if (!C7903.m13323(j, this.f5836)) {
+        if (!C7907.m13336(j, this.f5836)) {
             this.f5836 = j;
             z = true;
         }

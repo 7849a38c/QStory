@@ -4,14 +4,14 @@ import androidx.compose.foundation.layout.C0657;
 import androidx.compose.runtime.internal.AbstractC1254;
 import io.ktor.util.C4210;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p122.C7391;
-import p124.AbstractC7411;
-import p124.C7407;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p122.C7394;
+import p124.AbstractC7414;
+import p124.C7410;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1274 {
 
@@ -49,12 +49,12 @@ public abstract class AbstractC1274 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final boolean m2223(C1265 c1265, int i, C7391 c7391) {
+    public static final boolean m2223(C1265 c1265, int i, C7394 c7394) {
         boolean z;
         synchronized (f3704) {
             int i2 = c1265.f3678;
             if (i2 == i) {
-                c1265.f3679 = c7391;
+                c1265.f3679 = c7394;
                 z = true;
                 c1265.f3678 = i2 + 1;
             } else {
@@ -65,13 +65,13 @@ public abstract class AbstractC1274 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final boolean m2224(C1260 c1260, int i, AbstractC7411 abstractC7411, boolean z) {
+    public static final boolean m2224(C1260 c1260, int i, AbstractC7414 abstractC7414, boolean z) {
         boolean z2;
         synchronized (f3706) {
             try {
                 int i2 = c1260.f3658;
                 if (i2 == i) {
-                    c1260.f3659 = abstractC7411;
+                    c1260.f3659 = abstractC7414;
                     z2 = true;
                     if (z) {
                         c1260.f3657++;
@@ -100,15 +100,15 @@ public abstract class AbstractC1274 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static void m2227(AbstractC1286 abstractC1286, AbstractC1286 abstractC12862, InterfaceC6554 interfaceC6554) {
+    public static void m2227(AbstractC1286 abstractC1286, AbstractC1286 abstractC12862, InterfaceC6557 interfaceC6557) {
         if (abstractC1286 != abstractC12862) {
             abstractC12862.getClass();
             AbstractC1286.m2274(abstractC1286);
             abstractC12862.mo2195();
         } else if (abstractC1286 instanceof C1262) {
-            ((C1262) abstractC1286).f3668 = interfaceC6554;
+            ((C1262) abstractC1286).f3668 = interfaceC6557;
         } else if (abstractC1286 instanceof C1261) {
-            ((C1261) abstractC1286).f3662 = interfaceC6554;
+            ((C1261) abstractC1286).f3662 = interfaceC6557;
         } else {
             C4210.m8602(abstractC1286, "Non-transparent snapshot was reused: ");
         }
@@ -129,9 +129,9 @@ public abstract class AbstractC1274 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final boolean m2230(SnapshotStateList snapshotStateList, InterfaceC6554 interfaceC6554) {
+    public static final boolean m2230(SnapshotStateList snapshotStateList, InterfaceC6557 interfaceC6557) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         Object objInvoke;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
@@ -141,20 +141,20 @@ public abstract class AbstractC1274 {
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            C7407 c7407Mo12604 = abstractC7411.mo12604();
-            objInvoke = interfaceC6554.invoke(c7407Mo12604);
-            AbstractC7411 abstractC7411M12585 = c7407Mo12604.m12585();
-            if (AbstractC4394.m8917(abstractC7411M12585, abstractC7411)) {
+            abstractC7414.getClass();
+            C7410 c7410Mo12603 = abstractC7414.mo12603();
+            objInvoke = interfaceC6557.invoke(c7410Mo12603);
+            AbstractC7414 abstractC7414M12584 = c7410Mo12603.m12584();
+            if (AbstractC4394.m8917(abstractC7414M12584, abstractC7414)) {
                 break;
             }
             C1260 c12603 = snapshotStateList.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = m2224((C1260) AbstractC1280.m2256(c12603, snapshotStateList, abstractC1286M2270), i, abstractC7411M12585, true);
+                zM2224 = m2224((C1260) AbstractC1280.m2256(c12603, snapshotStateList, abstractC1286M2270), i, abstractC7414M12584, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, snapshotStateList);
         } while (!zM2224);
@@ -162,21 +162,21 @@ public abstract class AbstractC1274 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static Object m2231(C0657 c0657, InterfaceC6539 interfaceC6539) {
+    public static Object m2231(C0657 c0657, InterfaceC6542 interfaceC6542) {
         AbstractC1286 c1262;
         AbstractC1286 abstractC1286 = (AbstractC1286) AbstractC1280.f3745.m391();
         if (abstractC1286 instanceof C1262) {
             C1262 c12622 = (C1262) abstractC1286;
             if (c12622.f3665 == AbstractC1254.m2181()) {
-                InterfaceC6554 interfaceC6554 = c12622.f3668;
-                InterfaceC6554 interfaceC65542 = c12622.f3666;
+                InterfaceC6557 interfaceC6557 = c12622.f3668;
+                InterfaceC6557 interfaceC65572 = c12622.f3666;
                 try {
-                    ((C1262) abstractC1286).f3668 = AbstractC1280.m2267(c0657, interfaceC6554, true);
-                    ((C1262) abstractC1286).f3666 = interfaceC65542;
-                    return interfaceC6539.invoke();
+                    ((C1262) abstractC1286).f3668 = AbstractC1280.m2267(c0657, interfaceC6557, true);
+                    ((C1262) abstractC1286).f3666 = interfaceC65572;
+                    return interfaceC6542.invoke();
                 } finally {
-                    c12622.f3668 = interfaceC6554;
-                    c12622.f3666 = interfaceC65542;
+                    c12622.f3668 = interfaceC6557;
+                    c12622.f3666 = interfaceC65572;
                 }
             }
         }
@@ -188,7 +188,7 @@ public abstract class AbstractC1274 {
         try {
             AbstractC1286 abstractC1286M2277 = c1262.m2277();
             try {
-                Object objInvoke = interfaceC6539.invoke();
+                Object objInvoke = interfaceC6542.invoke();
                 AbstractC1286.m2274(abstractC1286M2277);
                 c1262.mo2195();
                 return objInvoke;

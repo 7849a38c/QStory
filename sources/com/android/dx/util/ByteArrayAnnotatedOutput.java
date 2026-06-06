@@ -8,12 +8,12 @@ import com.bumptech.glide.AbstractC3065;
 import java.io.Writer;
 import java.util.ArrayList;
 import java.util.Arrays;
-import p284.InterfaceC8381;
-import top.suzhelan.qstory.hook.item.C5880;
+import p284.InterfaceC8384;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, InterfaceC8381 {
+public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, InterfaceC8384 {
     private static final int DEFAULT_SIZE = 1000;
     private int annotationWidth;
     private ArrayList<Annotation> annotations;
@@ -54,7 +54,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
     public void alignTo(int i) {
         int i2 = i - 1;
         if (i < 0 || (i & i2) != 0) {
-            C5880.m11230("bogus alignment");
+            C5919.m11249("bogus alignment");
             return;
         }
         int i3 = (this.cursor + i2) & (~i2);
@@ -137,7 +137,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
             return
         L2e:
             java.lang.String r3 = "annotationWidth < 40"
-            top.suzhelan.qstory.hook.item.C5880.m11230(r3)
+            top.suzhelan.qstory.hook.item.C5919.m11249(r3)
             return
         L34:
             java.lang.String r3 = "cannot enable annotations"
@@ -267,7 +267,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         twoColumnOutput.flush();
     }
 
-    @Override // com.android.dx.util.Output, p284.InterfaceC8381
+    @Override // com.android.dx.util.Output, p284.InterfaceC8384
     public void writeByte(int i) {
         int i2 = this.cursor;
         int i3 = i2 + 1;
@@ -362,7 +362,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
     @Override // com.android.dx.util.Output
     public void writeZeroes(int i) {
         if (i < 0) {
-            C5880.m11230("count < 0");
+            C5919.m11249("count < 0");
             return;
         }
         int i2 = this.cursor + i;
@@ -376,7 +376,7 @@ public final class ByteArrayAnnotatedOutput implements AnnotatedOutput, Interfac
         this.cursor = i2;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Annotation {
         private int end;
         private final int start;

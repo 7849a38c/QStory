@@ -1,55 +1,58 @@
 package p292;
 
-import com.android.dex.MethodHandle$MethodHandleType;
-import p316.C8672;
+import p316.C8675;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰苏世.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8559 implements Comparable {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final int f23875;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final int f23876;
+    public final int f23865;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final MethodHandle$MethodHandleType f23877;
+    public final int f23866;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final int f23878;
+    public final int f23867;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C8563 f23879;
+    public final C8566 f23868;
 
-    public C8559(C8563 c8563, MethodHandle$MethodHandleType methodHandle$MethodHandleType, int i, int i2, int i3) {
-        this.f23879 = c8563;
-        this.f23877 = methodHandle$MethodHandleType;
-        this.f23878 = i;
-        this.f23876 = i2;
-        this.f23875 = i3;
+    public C8559(C8566 c8566, int i, int i2, int i3) {
+        this.f23868 = c8566;
+        this.f23866 = i;
+        this.f23867 = i2;
+        this.f23865 = i3;
     }
 
     @Override // java.lang.Comparable
     public final int compareTo(Object obj) {
         C8559 c8559 = (C8559) obj;
-        MethodHandle$MethodHandleType methodHandle$MethodHandleType = c8559.f23877;
-        MethodHandle$MethodHandleType methodHandle$MethodHandleType2 = this.f23877;
-        return methodHandle$MethodHandleType2 != methodHandle$MethodHandleType ? methodHandle$MethodHandleType2.compareTo(methodHandle$MethodHandleType) : C8672.m14365(this.f23876, c8559.f23876);
+        int i = c8559.f23866;
+        int i2 = this.f23866;
+        if (i2 != i) {
+            return C8675.m14367(i2, i);
+        }
+        int i3 = c8559.f23865;
+        int i4 = this.f23865;
+        return i4 != i3 ? C8675.m14367(i4, i3) : C8675.m14367(this.f23867, c8559.f23867);
     }
 
     public final String toString() {
-        int i = this.f23876;
-        C8563 c8563 = this.f23879;
-        MethodHandle$MethodHandleType methodHandle$MethodHandleType = this.f23877;
-        if (c8563 == null) {
-            return methodHandle$MethodHandleType + " " + i;
+        int i = this.f23865;
+        int i2 = this.f23867;
+        int i3 = this.f23866;
+        C8566 c8566 = this.f23868;
+        if (c8566 == null) {
+            return i3 + " " + i2 + " " + i;
         }
         StringBuilder sb = new StringBuilder();
-        sb.append(methodHandle$MethodHandleType);
-        sb.append(" ");
-        sb.append(methodHandle$MethodHandleType.isField() ? (Comparable) c8563.f23898.get(i) : (Comparable) c8563.f23900.get(i));
+        sb.append((String) c8566.f23894.get(i3));
+        sb.append(".");
+        sb.append(c8566.f23896.m14118(i));
+        int i4 = ((C8560) c8566.f23901.get(i2)).f23869;
+        sb.append(i4 == 0 ? C8556.f23857 : c8566.m14114(i4).m14103());
         return sb.toString();
     }
 }

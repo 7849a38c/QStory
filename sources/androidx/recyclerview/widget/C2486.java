@@ -2,10 +2,10 @@ package androidx.recyclerview.widget;
 
 import android.view.View;
 import java.util.ArrayList;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子哲苏世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2486 {
 
@@ -67,7 +67,7 @@ public final class C2486 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final void m4894() {
         StaggeredGridLayoutManager$LazySpanLookup$FullSpanItem staggeredGridLayoutManager$LazySpanLookup$FullSpanItemM4918;
-        View view = (View) AbstractC6133.m11555(1, this.f7444);
+        View view = (View) AbstractC6136.m11555(1, this.f7444);
         C2475 c2475 = (C2475) view.getLayoutParams();
         StaggeredGridLayoutManager staggeredGridLayoutManager = this.f7439;
         this.f7442 = staggeredGridLayoutManager.f7272.mo4829(view);

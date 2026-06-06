@@ -8,25 +8,25 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlinx.coroutines.AbstractC5394;
 import kotlinx.coroutines.AbstractC5398;
 import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6294;
-import p392.AbstractC9118;
+import p026.AbstractC6298;
+import p392.AbstractC9121;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.api.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/api/飘花落叶言子楪世哲兰苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5810 extends AbstractC6294 {
+public final class C5810 extends AbstractC6298 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public String f15933;
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public final void loadHook(ClassLoader classLoader) {
         Method method;
-        AbstractC3056.m6668(-3540420089593745075L);
+        AbstractC3056.m6668(-3937693744397288871L);
         classLoader.getClass();
-        Method[] declaredMethods = AbstractC9118.m14655(AbstractC3056.m6668(-3540512491520151219L)).getDeclaredMethods();
-        AbstractC3056.m6668(-3540661110273494707L);
+        Method[] declaredMethods = AbstractC9121.m14657(AbstractC3056.m6668(-3937566175278663079L)).getDeclaredMethods();
+        AbstractC3056.m6668(-3937714304405734823L);
         declaredMethods.getClass();
         int length = declaredMethods.length;
         int i = 0;
@@ -36,7 +36,7 @@ public final class C5810 extends AbstractC6294 {
                 break;
             }
             method = declaredMethods[i];
-            if (AbstractC4394.m8917(method.getName(), AbstractC3056.m6668(-3540504794938756787L)) && method.getParameterCount() == 1) {
+            if (AbstractC4394.m8917(method.getName(), AbstractC3056.m6668(-3937554080650757543L)) && method.getParameterCount() == 1) {
                 break;
             } else {
                 i++;

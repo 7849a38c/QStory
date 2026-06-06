@@ -1,31 +1,32 @@
 package p328;
 
 import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3069;
-import p009.InterfaceC6149;
-import p026.AbstractC6289;
+import de.robv.android.xposed.XposedBridge;
+import java.util.ArrayList;
+import p026.AbstractC6296;
+import p032.AbstractC6314;
+import top.suzhelan.qstory.hook.api.C5811;
 
-/* JADX INFO: renamed from: 飘花落叶言苏世哲子楪兰.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏世哲子楪兰.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C8782 extends AbstractC6289 implements InterfaceC6149 {
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540407943426231987L);
+@Deprecated(since = "弃用")
+public class C8782 extends AbstractC6296 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final ArrayList f24733 = new ArrayList();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final CountDownTimerC8775 f24732 = new CountDownTimerC8775(this);
+
+    @Override // p026.AbstractC6296
+    public final boolean isLoadedByDefault() {
+        return true;
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public final void loadHook(ClassLoader classLoader) {
-    }
-
-    @Override // p009.InterfaceC6149
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11178(C3069 c3069) {
-    }
-
-    @Override // p009.InterfaceC6149
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11179(C3069 c3069) {
+        this.f24732.start();
+        this.f24733.add(XposedBridge.hookMethod(AbstractC6314.m11815(ClassLoader.class, Class.class, AbstractC3056.m6668(-3937668790637299111L), new Class[]{String.class}), new C5811(this, 23)));
     }
 }

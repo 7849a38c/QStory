@@ -10,11 +10,11 @@ import java.io.StringReader;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedList;
-import p250.InterfaceC8156;
-import p253.AbstractC8186;
+import p250.InterfaceC8160;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3835 implements Iterator {
 
@@ -42,8 +42,8 @@ public final class C3835 implements Iterator {
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public int f12039 = 1;
 
-    public C3835(InterfaceC8156 interfaceC8156, StringReader stringReader, boolean z) {
-        C3837 c3837 = (C3837) interfaceC8156;
+    public C3835(InterfaceC8160 interfaceC8160, StringReader stringReader, boolean z) {
+        C3837 c3837 = (C3837) interfaceC8160;
         this.f12045 = c3837;
         this.f12043 = stringReader;
         this.f12040 = z;
@@ -214,7 +214,7 @@ public final class C3835 implements Iterator {
                         sb2.append('\t');
                     } else {
                         if (iM82164 != 117) {
-                            throw m8212(this.f12038, AbstractC8186.m13670(iM82164), AbstractC0053.m156("backslash followed by '", AbstractC8186.m13670(iM82164), "', this is not a valid escape sequence (quoted strings use JSON escaping, so use double-backslash \\\\ for literal backslash)"), false, null);
+                            throw m8212(this.f12038, AbstractC8189.m13671(iM82164), AbstractC0053.m156("backslash followed by '", AbstractC8189.m13671(iM82164), "', this is not a valid escape sequence (quoted strings use JSON escaping, so use double-backslash \\\\ for literal backslash)"), false, null);
                         }
                         char[] cArr = new char[i3];
                         int i4 = 0;
@@ -278,7 +278,7 @@ public final class C3835 implements Iterator {
                 } else {
                     i = 4;
                     if (iM82163 >= 0 && iM82163 <= 31) {
-                        throw m8212(this.f12038, AbstractC8186.m13670(iM82163), "JSON does not allow unescaped " + AbstractC8186.m13670(iM82163) + " in quoted strings, use a backslash escape", false, null);
+                        throw m8212(this.f12038, AbstractC8189.m13671(iM82163), "JSON does not allow unescaped " + AbstractC8189.m13671(iM82163) + " in quoted strings, use a backslash escape", false, null);
                     }
                     sb2.appendCodePoint(iM82163);
                     sb3.appendCodePoint(iM82163);
@@ -289,7 +289,7 @@ public final class C3835 implements Iterator {
             C3837 c38375 = this.f12038;
             int iM82168 = m8216();
             if (iM82168 != 123) {
-                throw m8212(this.f12038, AbstractC8186.m13670(iM82168), "'$' not followed by {, '" + AbstractC8186.m13670(iM82168) + "' not allowed after '$'", true, null);
+                throw m8212(this.f12038, AbstractC8189.m13671(iM82168), "'$' not followed by {, '" + AbstractC8189.m13671(iM82168) + "' not allowed after '$'", true, null);
             }
             int iM82169 = m8216();
             if (iM82169 == 63) {
@@ -332,7 +332,7 @@ public final class C3835 implements Iterator {
         } else {
             int iM821610 = m8216();
             if (iM821610 != 61) {
-                throw m8212(this.f12038, AbstractC8186.m13670(iM821610), "'+' not followed by =, '" + AbstractC8186.m13670(iM821610) + "' not allowed after '+'", true, null);
+                throw m8212(this.f12038, AbstractC8189.m13671(iM821610), "'+' not followed by =, '" + AbstractC8189.m13671(iM821610) + "' not allowed after '+'", true, null);
             }
             c3823 = AbstractC3821.f12018;
         }
@@ -341,7 +341,7 @@ public final class C3835 implements Iterator {
         }
         if ("0123456789-".indexOf(iM8216) < 0) {
             if ("$\"{}[]:=,+#`^?!@*&\\".indexOf(iM8216) >= 0) {
-                throw m8212(this.f12038, AbstractC8186.m13670(iM8216), "Reserved character '" + AbstractC8186.m13670(iM8216) + "' is not allowed outside quotes", true, null);
+                throw m8212(this.f12038, AbstractC8189.m13671(iM8216), "Reserved character '" + AbstractC8189.m13671(iM8216) + "' is not allowed outside quotes", true, null);
             }
             m8214(iM8216);
             C3837 c38376 = this.f12038;
@@ -392,11 +392,11 @@ public final class C3835 implements Iterator {
             }
             long j = Long.parseLong(string7);
             C3836 c383610 = AbstractC3821.f12014;
-            return new C3823(ConfigNumber.newNumber((InterfaceC8156) c38377, j, string7), string7);
+            return new C3823(ConfigNumber.newNumber((InterfaceC8160) c38377, j, string7), string7);
         } catch (NumberFormatException unused) {
             for (char c : string7.toCharArray()) {
                 if ("$\"{}[]:=,+#`^?!@*&\\".indexOf(c) >= 0) {
-                    throw m8212(this.f12038, AbstractC8186.m13670(c), "Reserved character '" + AbstractC8186.m13670(c) + "' is not allowed outside quotes", true, null);
+                    throw m8212(this.f12038, AbstractC8189.m13671(c), "Reserved character '" + AbstractC8189.m13671(c) + "' is not allowed outside quotes", true, null);
                 }
             }
             C3837 c38378 = this.f12038;

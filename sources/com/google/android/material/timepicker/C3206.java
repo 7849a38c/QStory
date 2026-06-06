@@ -10,12 +10,12 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.EditText;
 import androidx.core.view.C2246;
 import com.davemorrissey.labs.subscaleview.R;
-import p124.C7409;
-import p155.C7602;
-import p155.C7605;
+import p124.C7412;
+import p155.C7606;
+import p155.C7609;
 
 /* JADX INFO: renamed from: com.google.android.material.timepicker.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3206 extends C2246 {
 
@@ -32,28 +32,28 @@ public final class C3206 extends C2246 {
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
+    public final void mo3581(View view, C7606 c7606) {
         int i = this.f10840;
         ViewGroup viewGroup = this.f10839;
         View.AccessibilityDelegate accessibilityDelegate = this.f6546;
         switch (i) {
             case 0:
-                AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+                AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
-                c7602.m12794(((EditText) view).getText());
+                c7606.m12807(((EditText) view).getText());
                 accessibilityNodeInfo.setHintText(((ChipTextInputComboView) viewGroup).f10798.getText());
                 accessibilityNodeInfo.setMaxTextLength(2);
                 break;
             default:
-                AccessibilityNodeInfo accessibilityNodeInfo2 = c7602.f20633;
+                AccessibilityNodeInfo accessibilityNodeInfo2 = c7606.f20635;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
                 int iIntValue = ((Integer) view.getTag(R.id.material_value_index)).intValue();
                 if (iIntValue > 0) {
                     accessibilityNodeInfo2.setTraversalAfter((View) ((ClockFaceView) viewGroup).f10811.get(iIntValue - 1));
                 }
-                c7602.m12799(C7409.m12616(view.isSelected(), 0, 1, iIntValue, 1));
+                c7606.m12812(C7412.m12615(view.isSelected(), 0, 1, iIntValue, 1));
                 accessibilityNodeInfo2.setClickable(true);
-                c7602.m12792(C7605.f20635);
+                c7606.m12805(C7609.f20637);
                 break;
         }
     }

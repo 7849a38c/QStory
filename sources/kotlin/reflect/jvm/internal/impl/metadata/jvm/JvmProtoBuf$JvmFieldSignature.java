@@ -11,13 +11,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6912;
-import p071.C6913;
+import p071.C6915;
+import p071.C6916;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class JvmProtoBuf$JvmFieldSignature extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(0);
+    public static InterfaceC4698 PARSER = new C6916(0);
     private static final JvmProtoBuf$JvmFieldSignature defaultInstance;
     private int bitField0_;
     private int desc_;
@@ -92,10 +92,10 @@ public final class JvmProtoBuf$JvmFieldSignature extends GeneratedMessageLite im
         this.desc_ = 0;
     }
 
-    public static C6912 newBuilder(JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignature) {
-        C6912 c6912NewBuilder = newBuilder();
-        c6912NewBuilder.m12183(jvmProtoBuf$JvmFieldSignature);
-        return c6912NewBuilder;
+    public static C6915 newBuilder(JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignature) {
+        C6915 c6915NewBuilder = newBuilder();
+        c6915NewBuilder.m12182(jvmProtoBuf$JvmFieldSignature);
+        return c6915NewBuilder;
     }
 
     public int getDesc() {
@@ -165,17 +165,17 @@ public final class JvmProtoBuf$JvmFieldSignature extends GeneratedMessageLite im
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6912 newBuilderForType() {
+    public C6915 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6912 toBuilder() {
+    public C6915 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6912 newBuilder() {
-        return new C6912();
+    public static C6915 newBuilder() {
+        return new C6915();
     }
 
     private JvmProtoBuf$JvmFieldSignature(AbstractC4728 abstractC4728) {

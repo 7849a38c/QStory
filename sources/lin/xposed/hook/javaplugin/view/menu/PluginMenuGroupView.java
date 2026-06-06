@@ -19,9 +19,9 @@ import lin.xposed.hook.javaplugin.controller.PluginLoader;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.view.ViewOnClickListenerC5543;
 import lin.xposed.hook.javaplugin.view.menu.PluginMenuGroupView;
-import p010.AbstractC6151;
+import p010.AbstractC6154;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginMenuGroupView extends LinearLayout {
     private final PluginLoader pluginLoader;
@@ -61,17 +61,17 @@ public class PluginMenuGroupView extends LinearLayout {
             button.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰楪子苏.飘花落叶言子楪世苏哲兰
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ PluginMenuGroupView f17366;
+                public final /* synthetic */ PluginMenuGroupView f17368;
 
                 {
-                    this.f17366 = this;
+                    this.f17368 = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     int i2 = i;
                     String str = key;
-                    PluginMenuGroupView pluginMenuGroupView = this.f17366;
+                    PluginMenuGroupView pluginMenuGroupView = this.f17368;
                     switch (i2) {
                         case 0:
                             pluginMenuGroupView.lambda$initView$2(str, view);
@@ -94,17 +94,17 @@ public class PluginMenuGroupView extends LinearLayout {
             button2.setOnClickListener(new View.OnClickListener(this) { // from class: 飘花落叶言世哲兰楪子苏.飘花落叶言子楪世苏哲兰
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-                public final /* synthetic */ PluginMenuGroupView f17366;
+                public final /* synthetic */ PluginMenuGroupView f17368;
 
                 {
-                    this.f17366 = this;
+                    this.f17368 = this;
                 }
 
                 @Override // android.view.View.OnClickListener
                 public final void onClick(View view) {
                     int i22 = i2;
                     String str = key2;
-                    PluginMenuGroupView pluginMenuGroupView = this.f17366;
+                    PluginMenuGroupView pluginMenuGroupView = this.f17368;
                     switch (i22) {
                         case 0:
                             pluginMenuGroupView.lambda$initView$2(str, view);
@@ -139,7 +139,7 @@ public class PluginMenuGroupView extends LinearLayout {
             try {
                 pluginLoader.loadPlugin();
             } catch (Exception e) {
-                AbstractC6151.m11561(AbstractC3056.m6668(-3540440147091017395L) + Log.getStackTraceString(e));
+                AbstractC6154.m11561(AbstractC3056.m6668(-3937638416628581799L) + Log.getStackTraceString(e));
                 PluginManager.stopPlugin(pluginLoader.getJavaPluginInfo());
             }
         } finally {
@@ -151,12 +151,12 @@ public class PluginMenuGroupView extends LinearLayout {
     public /* synthetic */ void lambda$new$1(String str, PluginLoader pluginLoader, View view) {
         TextView textView = this.pluginNameTextView;
         StringBuilder sbM149 = AbstractC0053.m149(str);
-        sbM149.append(AbstractC3056.m6668(-3540440207220559539L));
+        sbM149.append(AbstractC3056.m6668(-3937638476758123943L));
         textView.setText(sbM149.toString());
         pluginLoader.stopPlugin();
         TextView textView2 = this.pluginNameTextView;
         StringBuilder sbM1492 = AbstractC0053.m149(str);
-        sbM1492.append(AbstractC3056.m6668(-3540440185745723059L));
+        sbM1492.append(AbstractC3056.m6668(-3937638515412829607L));
         textView2.setText(sbM1492.toString());
         new Thread(new RunnableC2346(this, pluginLoader, str, 5)).start();
     }

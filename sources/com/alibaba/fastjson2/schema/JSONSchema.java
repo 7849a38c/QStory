@@ -22,13 +22,13 @@ import java.util.LinkedHashMap;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
-import p279.InterfaceC8362;
-import p289.AbstractC8419;
-import p289.C8418;
+import p279.InterfaceC8365;
+import p289.AbstractC8422;
+import p289.C8421;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC8362(serializer = AbstractC8419.class)
+@InterfaceC8365(serializer = AbstractC8422.class)
 public abstract class JSONSchema {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -76,7 +76,7 @@ public abstract class JSONSchema {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
     public static final C0748 f8686 = new C0748("required", new Object[0], false);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Type {
         Null,
         Boolean,
@@ -503,6 +503,6 @@ public abstract class JSONSchema {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void mo5600(C8418 c8418) {
+    public void mo5600(C8421 c8421) {
     }
 }

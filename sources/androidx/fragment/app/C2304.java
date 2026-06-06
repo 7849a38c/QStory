@@ -32,16 +32,16 @@ import java.util.WeakHashMap;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5092;
-import p143.C7540;
-import p143.C7541;
-import p156.AbstractC7617;
-import p156.C7618;
-import p160.C7632;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p143.C7543;
+import p143.C7544;
+import p156.AbstractC7621;
+import p156.C7622;
+import p160.C7636;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2304 {
 
@@ -112,7 +112,7 @@ public final class C2304 {
             int i = abstractComponentCallbacksC2338.f6884;
             if (i != 0) {
                 if (i == -1) {
-                    C8890.m14524(abstractComponentCallbacksC2338, "Cannot create fragment ", " for a container view with no id");
+                    C8796.m14448(abstractComponentCallbacksC2338, "Cannot create fragment ", " for a container view with no id");
                     return;
                 }
                 viewGroup = (ViewGroup) abstractComponentCallbacksC2338.f6897.f6791.mo4407(i);
@@ -126,12 +126,12 @@ public final class C2304 {
                         throw new IllegalArgumentException("No view found for id 0x" + Integer.toHexString(abstractComponentCallbacksC2338.f6884) + " (" + resourceName + ") for fragment " + abstractComponentCallbacksC2338);
                     }
                 } else if (!(viewGroup instanceof FragmentContainerView)) {
-                    C7618 c7618 = AbstractC7617.f20655;
+                    C7622 c7622 = AbstractC7621.f20657;
                     WrongFragmentContainerViolation wrongFragmentContainerViolation = new WrongFragmentContainerViolation(abstractComponentCallbacksC2338, viewGroup);
-                    AbstractC7617.m12813(wrongFragmentContainerViolation);
-                    C7618 c7618M12815 = AbstractC7617.m12815(abstractComponentCallbacksC2338);
-                    if (c7618M12815.f20658.contains(FragmentStrictMode$Flag.DETECT_WRONG_FRAGMENT_CONTAINER) && AbstractC7617.m12811(c7618M12815, abstractComponentCallbacksC2338.getClass(), WrongFragmentContainerViolation.class)) {
-                        AbstractC7617.m12814(c7618M12815, wrongFragmentContainerViolation);
+                    AbstractC7621.m12826(wrongFragmentContainerViolation);
+                    C7622 c7622M12828 = AbstractC7621.m12828(abstractComponentCallbacksC2338);
+                    if (c7622M12828.f20660.contains(FragmentStrictMode$Flag.DETECT_WRONG_FRAGMENT_CONTAINER) && AbstractC7621.m12824(c7622M12828, abstractComponentCallbacksC2338.getClass(), WrongFragmentContainerViolation.class)) {
+                        AbstractC7621.m12827(c7622M12828, wrongFragmentContainerViolation);
                     }
                 }
             }
@@ -317,7 +317,7 @@ public final class C2304 {
                     StringBuilder sb2 = new StringBuilder("Fragment ");
                     sb2.append(abstractComponentCallbacksC2338);
                     sb2.append(" declared target fragment ");
-                    C5880.m11233(AbstractC0053.m146(sb2, abstractComponentCallbacksC2338.f6902, " that does not belong to this FragmentManager!"));
+                    C5919.m11250(AbstractC0053.m146(sb2, abstractComponentCallbacksC2338.f6902, " that does not belong to this FragmentManager!"));
                     return;
                 }
             } else {
@@ -336,10 +336,10 @@ public final class C2304 {
         Iterator it = arrayList.iterator();
         while (it.hasNext()) {
             AbstractComponentCallbacksC2338 abstractComponentCallbacksC23383 = ((C2344) ((AbstractC2333) it.next())).f6941;
-            abstractComponentCallbacksC23383.f6911.m12731();
+            abstractComponentCallbacksC23383.f6911.m12730();
             AbstractC2435.m4520(abstractComponentCallbacksC23383);
             Bundle bundle = abstractComponentCallbacksC23383.f6906;
-            abstractComponentCallbacksC23383.f6911.m12730(bundle != null ? bundle.getBundle("registryState") : null);
+            abstractComponentCallbacksC23383.f6911.m12729(bundle != null ? bundle.getBundle("registryState") : null);
         }
         arrayList.clear();
         abstractComponentCallbacksC2338.f6895.m4378(abstractComponentCallbacksC2338.f6896, abstractComponentCallbacksC2338.mo4435(), abstractComponentCallbacksC2338);
@@ -387,12 +387,12 @@ public final class C2304 {
         AbstractComponentCallbacksC2338 abstractComponentCallbacksC23384 = abstractComponentCallbacksC23382.f6894;
         if (abstractComponentCallbacksC2338 != null && abstractComponentCallbacksC2338 != abstractComponentCallbacksC23384) {
             int i = abstractComponentCallbacksC23382.f6884;
-            C7618 c7618 = AbstractC7617.f20655;
+            C7622 c7622 = AbstractC7621.f20657;
             WrongNestedHierarchyViolation wrongNestedHierarchyViolation = new WrongNestedHierarchyViolation(abstractComponentCallbacksC23382, abstractComponentCallbacksC2338, i);
-            AbstractC7617.m12813(wrongNestedHierarchyViolation);
-            C7618 c7618M12815 = AbstractC7617.m12815(abstractComponentCallbacksC23382);
-            if (c7618M12815.f20658.contains(FragmentStrictMode$Flag.DETECT_WRONG_NESTED_HIERARCHY) && AbstractC7617.m12811(c7618M12815, abstractComponentCallbacksC23382.getClass(), WrongNestedHierarchyViolation.class)) {
-                AbstractC7617.m12814(c7618M12815, wrongNestedHierarchyViolation);
+            AbstractC7621.m12826(wrongNestedHierarchyViolation);
+            C7622 c7622M12828 = AbstractC7621.m12828(abstractComponentCallbacksC23382);
+            if (c7622M12828.f20660.contains(FragmentStrictMode$Flag.DETECT_WRONG_NESTED_HIERARCHY) && AbstractC7621.m12824(c7622M12828, abstractComponentCallbacksC23382.getClass(), WrongNestedHierarchyViolation.class)) {
+                AbstractC7621.m12827(c7622M12828, wrongNestedHierarchyViolation);
             }
         }
         ArrayList arrayList = (ArrayList) this.f6754.f1095;
@@ -651,7 +651,7 @@ public final class C2304 {
             abstractComponentCallbacksC2338.f6907 = sparseArray;
         }
         Bundle bundle = new Bundle();
-        abstractComponentCallbacksC2338.f6914.f6964.m12729(bundle);
+        abstractComponentCallbacksC2338.f6914.f6964.m12728(bundle);
         if (bundle.isEmpty()) {
             return;
         }
@@ -715,18 +715,18 @@ public final class C2304 {
             return;
         }
         C2423 viewModelStore = abstractComponentCallbacksC2338.getViewModelStore();
-        C7541 c7541 = C7540.f20429;
+        C7544 c7544 = C7543.f20430;
         viewModelStore.getClass();
-        C7632 c7632 = C7632.f20728;
-        c7632.getClass();
-        C0325 c0325 = new C0325(viewModelStore, c7541, c7632);
-        InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7540.class);
+        C7636 c7636 = C7636.f20730;
+        c7636.getClass();
+        C0325 c0325 = new C0325(viewModelStore, c7544, c7636);
+        InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7543.class);
         String strMo8895 = interfaceC5092Mo8927.mo8895();
         if (strMo8895 == null) {
-            C5880.m11230("Local and anonymous classes can not be ViewModels");
+            C5919.m11249("Local and anonymous classes can not be ViewModels");
             return;
         }
-        C0282 c0282 = ((C7540) c0325.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20430;
+        C0282 c0282 = ((C7543) c0325.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20431;
         if (c0282.f991 > 0) {
             c0282.m856(0).getClass();
             C2941.m6336();

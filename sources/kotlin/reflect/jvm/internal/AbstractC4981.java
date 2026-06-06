@@ -28,13 +28,13 @@ import kotlin.reflect.jvm.internal.impl.km.C4542;
 import kotlin.reflect.jvm.internal.impl.km.Modality;
 import kotlin.reflect.jvm.internal.impl.km.jvm.C4515;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
-import p033.AbstractC6321;
-import p047.InterfaceC6485;
-import p251.AbstractC8170;
+import p007.AbstractC6136;
+import p033.AbstractC6325;
+import p047.InterfaceC6488;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰苏世哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5074 {
 
@@ -104,16 +104,16 @@ public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5
             for (C4542 c4542 : arrayList) {
                 ClassLoader classLoader = abstractC5002.mo8889().getClassLoader();
                 classLoader.getClass();
-                arrayList2.add(AbstractC6321.m11840(c4542, classLoader));
+                arrayList2.add(AbstractC6325.m11845(c4542, classLoader));
             }
             return arrayList2;
         }
         if (!(abstractC5002 instanceof C4991)) {
-            C5553.m10814(this, "Annotations are only supported for top-level properties for now: ");
+            C5553.m10815(this, "Annotations are only supported for top-level properties for now: ");
             return null;
         }
         c4535.getClass();
-        C4515 c4515 = AbstractC8170.m13598(c4535).f18944;
+        C4515 c4515 = AbstractC8174.m13610(c4535).f18945;
         if (c4515 == null) {
             return EmptyList.INSTANCE;
         }
@@ -152,11 +152,11 @@ public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5
 
     @Override // kotlin.reflect.InterfaceC5093
     public final KVisibility getVisibility() {
-        return AbstractC6321.m11838(AbstractC4544.m9142(this.f14376));
+        return AbstractC6325.m11843(AbstractC4544.m9142(this.f14376));
     }
 
     public final int hashCode() {
-        return this.f14383.hashCode() + AbstractC6133.m11539(this.f14382.hashCode() * 31, 31, this.f14376.f13213);
+        return this.f14383.hashCode() + AbstractC6136.m11539(this.f14382.hashCode() * 31, 31, this.f14376.f13213);
     }
 
     @Override // kotlin.reflect.InterfaceC5087
@@ -193,7 +193,7 @@ public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6485 mo9942() {
+    public final InterfaceC6488 mo9942() {
         mo9963().getClass();
         return null;
     }
@@ -206,7 +206,7 @@ public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC6485 mo9944() {
+    public final InterfaceC6488 mo9944() {
         return mo9963().mo9944();
     }
 
@@ -242,7 +242,7 @@ public abstract class AbstractC4981 extends AbstractC5006 implements InterfaceC5
         if (!AbstractC4544.f13260.m576(c4535, AbstractC4544.f13259[41])) {
             return null;
         }
-        C4515 c4515 = AbstractC8170.m13598(c4535).f18943;
+        C4515 c4515 = AbstractC8174.m13610(c4535).f18944;
         if (c4515 == null) {
             return mo9943();
         }

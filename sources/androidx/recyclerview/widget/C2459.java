@@ -8,10 +8,10 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.animation.DecelerateInterpolator;
 import android.view.animation.LinearInterpolator;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2459 {
 
@@ -90,7 +90,7 @@ public class C2459 {
             if (i5 == 1) {
                 return i4 - i2;
             }
-            C5880.m11230("snap preference should be one of the constants defined in SmoothScroller, starting with SNAP_");
+            C5919.m11249("snap preference should be one of the constants defined in SmoothScroller, starting with SNAP_");
             return 0;
         }
         int i6 = i3 - i;

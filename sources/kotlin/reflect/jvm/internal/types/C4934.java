@@ -11,35 +11,35 @@ import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4772;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4860;
-import p052.InterfaceC6554;
-import p079.AbstractC6985;
-import p082.C7025;
-import p082.C7030;
+import p052.InterfaceC6557;
+import p079.AbstractC6988;
+import p082.C7028;
+import p082.C7033;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.types.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4934 implements InterfaceC6554 {
+public final class C4934 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC6985 f14284;
+    public final AbstractC6988 f14284;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f14285;
 
-    public C4934(AbstractC6985 abstractC6985, C7025 c7025, AbstractC4877 abstractC4877, C7030 c7030) {
+    public C4934(AbstractC6988 abstractC6988, C7028 c7028, AbstractC4877 abstractC4877, C7033 c7033) {
         this.f14285 = 2;
-        this.f14284 = abstractC6985;
+        this.f14284 = abstractC6988;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f14285;
-        AbstractC6985 abstractC6985 = this.f14284;
+        AbstractC6988 abstractC6988 = this.f14284;
         switch (i) {
             case 0:
                 C4928 c4928 = (C4928) obj;
                 c4928.getClass();
-                List<InterfaceC4462> listMo9025 = abstractC6985.mo9025();
+                List<InterfaceC4462> listMo9025 = abstractC6988.mo9025();
                 listMo9025.getClass();
                 ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listMo9025, 10));
                 for (InterfaceC4462 interfaceC4462 : listMo9025) {
@@ -49,7 +49,7 @@ public final class C4934 implements InterfaceC6554 {
                 return arrayList;
             case 1:
                 ((C4928) obj).getClass();
-                Collection collectionMo9504 = abstractC6985.mo9011().mo9504();
+                Collection collectionMo9504 = abstractC6988.mo9011().mo9504();
                 collectionMo9504.getClass();
                 Collection collection = collectionMo9504;
                 ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(collection, 10));
@@ -60,13 +60,13 @@ public final class C4934 implements InterfaceC6554 {
                 return arrayList2;
             default:
                 ((AbstractC4860) obj).getClass();
-                AbstractC4772.m9508(abstractC6985);
+                AbstractC4772.m9508(abstractC6988);
                 return null;
         }
     }
 
-    public /* synthetic */ C4934(AbstractC6985 abstractC6985, int i) {
+    public /* synthetic */ C4934(AbstractC6988 abstractC6988, int i) {
         this.f14285 = i;
-        this.f14284 = abstractC6985;
+        this.f14284 = abstractC6988;
     }
 }

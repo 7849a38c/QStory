@@ -6,13 +6,13 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p024.AbstractC6287;
-import p026.AbstractC6292;
-import p331.C8795;
-import p336.AbstractC8801;
-import p342.C8817;
+import p024.AbstractC6291;
+import p026.AbstractC6296;
+import p331.C8799;
+import p336.AbstractC8805;
+import p342.C8821;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ItemUiInfoManager {
     public static final List<Object> rootContainer = new ArrayList();
@@ -59,27 +59,27 @@ public class ItemUiInfoManager {
         if (isInit.getAndSet(true)) {
             return;
         }
-        Iterator it = AbstractC6287.f17373.entrySet().iterator();
+        Iterator it = AbstractC6291.f17375.entrySet().iterator();
         while (it.hasNext()) {
-            AbstractC6292 abstractC6292 = (AbstractC6292) ((Map.Entry) it.next()).getValue();
-            if (abstractC6292 instanceof AbstractC8801) {
-                AbstractC8801 abstractC8801 = (AbstractC8801) abstractC6292;
-                C8795 c8795 = new C8795();
-                c8795.f24758 = AbstractC3056.m6668(-3540499731172314803L);
-                c8795.f24757 = AbstractC3056.m6668(-3540653606965628595L);
-                c8795.f24756 = 0;
-                c8795.f24755 = AbstractC3056.m6668(-3540653606965628595L);
-                C8795 c87952 = (C8795) new C8817().m14462(C8795.class, AbstractC3056.m6668(-3540653632735432371L));
-                if (c87952 != null) {
-                    c8795 = c87952;
+            AbstractC6296 abstractC6296 = (AbstractC6296) ((Map.Entry) it.next()).getValue();
+            if (abstractC6296 instanceof AbstractC8805) {
+                AbstractC8805 abstractC8805 = (AbstractC8805) abstractC6296;
+                C8799 c8799 = new C8799();
+                c8799.f24761 = AbstractC3056.m6668(-3937561652678100391L);
+                c8799.f24760 = AbstractC3056.m6668(-3937706809687803303L);
+                c8799.f24759 = 0;
+                c8799.f24758 = AbstractC3056.m6668(-3937706809687803303L);
+                C8799 c87992 = (C8799) new C8821().m14466(C8799.class, AbstractC3056.m6668(-3937706766738130343L));
+                if (c87992 != null) {
+                    c8799 = c87992;
                 }
-                if (!abstractC8801.mo11255(c8795)) {
+                if (!abstractC8805.mo11255(c8799)) {
                 }
             }
-            if (!abstractC6292.getItemPath().equals(AbstractC3056.m6668(-3540398550332755635L))) {
-                String[] strArrSplit = abstractC6292.getItemPath().split(AbstractC3056.m6668(-3540499374690029235L));
+            if (!abstractC6296.getItemPath().equals(AbstractC3056.m6668(-3937662781978052007L))) {
+                String[] strArrSplit = abstractC6296.getItemPath().split(AbstractC3056.m6668(-3937561854541563303L));
                 ItemUiInfo itemUiInfo = new ItemUiInfo(strArrSplit);
-                itemUiInfo.item = abstractC6292;
+                itemUiInfo.item = abstractC6296;
                 int length = strArrSplit.length;
                 if (length == 3) {
                     List<Object> list = rootContainer;

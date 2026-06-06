@@ -8,11 +8,11 @@ import java.lang.reflect.Constructor;
 import java.util.Comparator;
 import kotlin.jvm.internal.AbstractC4394;
 import lin.xposed.hook.javaplugin.dialog.PluginDialog;
-import p033.C6322;
-import p048.C6515;
+import p033.C6326;
+import p048.C6518;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C0707 implements Comparator {
 
@@ -41,9 +41,9 @@ public final /* synthetic */ class C0707 implements Comparator {
             case 4:
                 return Integer.compare(((Constructor) obj2).getParameterCount(), ((Constructor) obj).getParameterCount());
             case 5:
-                return PluginDialog.lambda$sortPlugins$6((String) obj, (String) obj2);
+                return PluginDialog.lambda$sortPlugins$7((String) obj, (String) obj2);
             case 6:
-                long j = ((C6322) obj2).f17427 - ((C6322) obj).f17427;
+                long j = ((C6326) obj2).f17429 - ((C6326) obj).f17429;
                 if (j == 0) {
                     return 0;
                 }
@@ -73,9 +73,9 @@ public final /* synthetic */ class C0707 implements Comparator {
                 }
                 return 0;
             default:
-                C6515 c6515 = (C6515) obj;
-                C6515 c65152 = (C6515) obj2;
-                return (c6515.f17819 - c6515.f17821) - (c65152.f17819 - c65152.f17821);
+                C6518 c6518 = (C6518) obj;
+                C6518 c65182 = (C6518) obj2;
+                return (c6518.f17820 - c6518.f17822) - (c65182.f17820 - c65182.f17822);
         }
     }
 }

@@ -7,11 +7,11 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.jvm.internal.AbstractC4387;
-import p052.InterfaceC6547;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6550;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.util.pipeline.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4200 extends AbstractC4193 {
 
@@ -66,7 +66,7 @@ public final class C4200 extends AbstractC4193 {
             if (m8595(true)) {
                 int i2 = this.f12681;
                 if (i2 < 0) {
-                    C5880.m11233("No more continuations to resume");
+                    C5919.m11250("No more continuations to resume");
                     return null;
                 }
                 this.f12681 = i2 - 1;
@@ -105,7 +105,7 @@ public final class C4200 extends AbstractC4193 {
         if (this.f12681 < 0) {
             return mo8576(interfaceC4356);
         }
-        C5880.m11233("Already started");
+        C5919.m11250("Already started");
         return null;
     }
 
@@ -113,7 +113,7 @@ public final class C4200 extends AbstractC4193 {
     public final void m8594(Object obj) {
         int i = this.f12681;
         if (i < 0) {
-            C5880.m11233("No more continuations to resume");
+            C5919.m11250("No more continuations to resume");
             return;
         }
         InterfaceC4356[] interfaceC4356Arr = this.f12679;
@@ -144,7 +144,7 @@ public final class C4200 extends AbstractC4193 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public final boolean m8595(boolean z) {
-        InterfaceC6547 interfaceC6547;
+        InterfaceC6550 interfaceC6550;
         Object obj;
         C4199 c4199;
         do {
@@ -158,19 +158,19 @@ public final class C4200 extends AbstractC4193 {
                 return false;
             }
             this.f12682 = i + 1;
-            interfaceC6547 = (InterfaceC6547) list.get(i);
+            interfaceC6550 = (InterfaceC6550) list.get(i);
             try {
                 obj = this.f12680;
                 c4199 = this.f12684;
-                interfaceC6547.getClass();
+                interfaceC6550.getClass();
                 obj.getClass();
                 c4199.getClass();
-                AbstractC4387.m8898(3, interfaceC6547);
+                AbstractC4387.m8898(3, interfaceC6550);
             } catch (Throwable th) {
                 m8594(Result.m8755constructorimpl(new Result.Failure(th)));
                 return false;
             }
-        } while (interfaceC6547.invoke(this, obj, c4199) != CoroutineSingletons.COROUTINE_SUSPENDED);
+        } while (interfaceC6550.invoke(this, obj, c4199) != CoroutineSingletons.COROUTINE_SUSPENDED);
         return false;
     }
 

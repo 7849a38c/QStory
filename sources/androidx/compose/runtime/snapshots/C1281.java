@@ -6,13 +6,13 @@ import io.ktor.http.cio.C3973;
 import java.util.Collection;
 import java.util.List;
 import kotlin.C5175;
-import p052.InterfaceC6554;
-import p325.C8755;
+import p052.InterfaceC6557;
+import p325.C8758;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1281 implements InterfaceC6554 {
+public final /* synthetic */ class C1281 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ int f3752;
@@ -29,7 +29,7 @@ public final /* synthetic */ class C1281 implements InterfaceC6554 {
         this.f3752 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f3754;
         Object obj2 = this.f3753;
@@ -40,9 +40,9 @@ public final /* synthetic */ class C1281 implements InterfaceC6554 {
             case 1:
                 return Boolean.valueOf(((C3973) obj2).f12216[((Integer) obj).intValue()] == i2);
             default:
-                C8755 c8755 = (C8755) obj;
-                c8755.m14432(Integer.valueOf(i2), AbstractC2442.m4573(-3540602977891143347L, c8755, -3540433872143797939L));
-                c8755.m14432((String) obj2, AbstractC3056.m6668(-3540432063962566323L));
+                C8758 c8758 = (C8758) obj;
+                c8758.m14434(Integer.valueOf(i2), AbstractC2442.m4573(-3937791360413992359L, c8758, -3937627185289102759L));
+                c8758.m14434((String) obj2, AbstractC3056.m6668(-3937627103684724135L));
                 return C5175.f14739;
         }
     }

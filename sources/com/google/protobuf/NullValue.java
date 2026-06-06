@@ -1,8 +1,8 @@
 package com.google.protobuf;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public enum NullValue implements InterfaceC3380 {
     NULL_VALUE(0),
@@ -43,7 +43,7 @@ public enum NullValue implements InterfaceC3380 {
             int i = c3663.f11380;
             return i == -1 ? UNRECOGNIZED : VALUES[i];
         }
-        C5880.m11230("EnumValueDescriptor is not for this type.");
+        C5919.m11249("EnumValueDescriptor is not for this type.");
         return null;
     }
 
@@ -56,13 +56,13 @@ public enum NullValue implements InterfaceC3380 {
         if (this != UNRECOGNIZED) {
             return this.value;
         }
-        C5880.m11230("Can't get the number of an unknown enum value.");
+        C5919.m11249("Can't get the number of an unknown enum value.");
         return 0;
     }
 
     public final C3663 getValueDescriptor() {
         if (this == UNRECOGNIZED) {
-            C5880.m11233("Can't get the descriptor of an unrecognized enum value.");
+            C5919.m11250("Can't get the descriptor of an unrecognized enum value.");
             return null;
         }
         C3665 descriptor = getDescriptor();

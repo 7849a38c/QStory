@@ -24,15 +24,15 @@ import net.bytebuddy.implementation.bytecode.member.MethodReturn;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodDelegationBinder {
 
     /* JADX INFO: renamed from: net.bytebuddy.implementation.bind.MethodDelegationBinder$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static /* synthetic */ class AnonymousClass1 {
         static final /* synthetic */ int[] $SwitchMap$net$bytebuddy$implementation$bind$MethodDelegationBinder$AmbiguityResolver$Resolution;
 
@@ -58,10 +58,10 @@ public interface MethodDelegationBinder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodBinding extends StackManipulation {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class Builder {
             private final MethodDescription candidate;
             private final MethodInvoker methodInvoker;
@@ -69,7 +69,7 @@ public interface MethodDelegationBinder {
             private final LinkedHashMap<Object, Integer> registeredTargetIndices = new LinkedHashMap<>();
             private int nextParameterIndex = 0;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Build implements MethodBinding {
                 private final StackManipulation methodInvocation;
@@ -114,7 +114,7 @@ public interface MethodDelegationBinder {
                 }
 
                 public int hashCode() {
-                    return this.terminatingStackManipulation.hashCode() + AbstractC0053.m159(this.parameterStackManipulations, AbstractC2442.m4578(this.methodInvocation, AbstractC6133.m11538(this.registeredTargetIndices, AbstractC2442.m4557(this.target, getClass().hashCode() * 31, 31), 31), 31), 31);
+                    return this.terminatingStackManipulation.hashCode() + AbstractC0053.m159(this.parameterStackManipulations, AbstractC2442.m4578(this.methodInvocation, AbstractC6136.m11538(this.registeredTargetIndices, AbstractC2442.m4557(this.target, getClass().hashCode() * 31, 31), 31), 31), 31);
                 }
 
                 @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -148,12 +148,12 @@ public interface MethodDelegationBinder {
                     MethodDescription methodDescription = this.candidate;
                     return new Build(methodDescription, this.registeredTargetIndices, this.methodInvoker.invoke(methodDescription), this.parameterStackManipulations, stackManipulation);
                 }
-                C5880.m11233("The number of parameters bound does not equal the target's number of parameters");
+                C5919.m11250("The number of parameters bound does not equal the target's number of parameters");
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Illegal implements MethodBinding {
             INSTANCE;
 
@@ -184,10 +184,10 @@ public interface MethodDelegationBinder {
         Integer getTargetParameterIndex(Object obj);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodInvoker {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Simple implements MethodInvoker {
             INSTANCE;
 
@@ -197,7 +197,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Virtual implements MethodInvoker {
             private final TypeDescription typeDescription;
@@ -226,10 +226,10 @@ public interface MethodDelegationBinder {
         StackManipulation invoke(MethodDescription methodDescription);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ParameterBinding<T> extends StackManipulation {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Anonymous implements ParameterBinding<Object> {
 
@@ -268,7 +268,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Illegal implements ParameterBinding<Void> {
             INSTANCE;
 
@@ -288,7 +288,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Unique<T> implements ParameterBinding<T> {
             private final StackManipulation delegate;
@@ -337,7 +337,7 @@ public interface MethodDelegationBinder {
         T getIdentificationToken();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Processor implements Record {
         private final AmbiguityResolver ambiguityResolver;
@@ -374,7 +374,7 @@ public interface MethodDelegationBinder {
             if (!arrayList.isEmpty()) {
                 return this.bindingResolver.resolve(this.ambiguityResolver, methodDescription3, arrayList);
             }
-            C5553.m10813("None of ", this.records, " allows for delegation from ", methodDescription3);
+            C5553.m10814("None of ", this.records, " allows for delegation from ", methodDescription3);
             return null;
         }
 
@@ -394,10 +394,10 @@ public interface MethodDelegationBinder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Record {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Illegal implements Record {
             INSTANCE;
 
@@ -412,11 +412,11 @@ public interface MethodDelegationBinder {
 
     Record compile(MethodDescription methodDescription);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface TerminationHandler {
         StackManipulation resolve(Assigner assigner, Assigner.Typing typing, MethodDescription methodDescription, MethodDescription methodDescription2);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Default implements TerminationHandler {
             RETURNING { // from class: net.bytebuddy.implementation.bind.MethodDelegationBinder.TerminationHandler.Default.1
                 @Override // net.bytebuddy.implementation.bind.MethodDelegationBinder.TerminationHandler
@@ -437,10 +437,10 @@ public interface MethodDelegationBinder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface BindingResolver {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Default implements BindingResolver {
             INSTANCE;
 
@@ -464,14 +464,14 @@ public interface MethodDelegationBinder {
                         return methodBinding2;
                     }
                     if (i != 3 && i != 4) {
-                        C5553.m10812();
+                        C5553.m10813();
                         return null;
                     }
                     StringBuilder sb = new StringBuilder("Cannot resolve ambiguous delegation of ");
                     sb.append(methodDescription);
                     sb.append(" to ");
                     sb.append(methodBinding.getTarget());
-                    C5553.m10818(sb, " or ", methodBinding2.getTarget());
+                    C5553.m10819(sb, " or ", methodBinding2.getTarget());
                     return null;
                 }
                 MethodBinding methodBinding3 = list.get(0);
@@ -487,7 +487,7 @@ public interface MethodDelegationBinder {
                     return doResolve(ambiguityResolver, methodDescription, list);
                 }
                 if (i2 != 3 && i2 != 4) {
-                    C5880.m11225(list.size(), "Unexpected amount of targets: ");
+                    C5919.m11244(list.size(), "Unexpected amount of targets: ");
                     return null;
                 }
                 list.remove(1);
@@ -499,7 +499,7 @@ public interface MethodDelegationBinder {
                         return methodBindingDoResolve;
                     }
                     if (i3 != 3 && i3 != 4) {
-                        C5553.m10812();
+                        C5553.m10813();
                         return null;
                     }
                 }
@@ -507,7 +507,7 @@ public interface MethodDelegationBinder {
                 sb2.append(methodDescription);
                 sb2.append(" to ");
                 sb2.append(methodBinding3.getTarget());
-                C5553.m10818(sb2, " or ", methodBinding4.getTarget());
+                C5553.m10819(sb2, " or ", methodBinding4.getTarget());
                 return null;
             }
 
@@ -517,7 +517,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Unique implements BindingResolver {
             INSTANCE;
 
@@ -528,14 +528,14 @@ public interface MethodDelegationBinder {
                 if (list.size() == 1) {
                     return list.get(0);
                 }
-                C5553.m10815(methodDescription, " allowed for more than one binding: ", list);
+                C5553.m10816(methodDescription, " allowed for more than one binding: ", list);
                 return null;
             }
         }
 
         MethodBinding resolve(AmbiguityResolver ambiguityResolver, MethodDescription methodDescription, List<MethodBinding> list);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class StreamWriting implements BindingResolver {
             private final BindingResolver delegate;
@@ -586,11 +586,11 @@ public interface MethodDelegationBinder {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface AmbiguityResolver {
         public static final AmbiguityResolver DEFAULT = new Compound(BindingPriority.Resolver.INSTANCE, DeclaringTypeResolver.INSTANCE, ArgumentTypeResolver.INSTANCE, MethodNameEqualityResolver.INSTANCE, ParameterLengthResolver.INSTANCE);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Directional implements AmbiguityResolver {
             LEFT(true),
             RIGHT(false);
@@ -607,7 +607,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NoOp implements AmbiguityResolver {
             INSTANCE;
 
@@ -617,7 +617,7 @@ public interface MethodDelegationBinder {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Resolution {
             UNKNOWN(true),
             LEFT(false),
@@ -645,14 +645,14 @@ public interface MethodDelegationBinder {
                 if (i == 4) {
                     return resolution;
                 }
-                C5553.m10812();
+                C5553.m10813();
                 return null;
             }
         }
 
         Resolution resolve(MethodDescription methodDescription, MethodBinding methodBinding, MethodBinding methodBinding2);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Compound implements AmbiguityResolver {
             private final List<AmbiguityResolver> ambiguityResolvers;

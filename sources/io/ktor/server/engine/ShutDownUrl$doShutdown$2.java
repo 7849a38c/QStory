@@ -14,15 +14,15 @@ import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.C5459;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5440;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.server.engine.ShutDownUrl$doShutdown$2", f = "ShutDownUrl.kt", l = {37}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.server.engine.ShutDownUrl$doShutdown$2", f = "ShutDownUrl.kt", l = {37}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 0, 0})
-final class ShutDownUrl$doShutdown$2 extends SuspendLambda implements InterfaceC6550 {
+final class ShutDownUrl$doShutdown$2 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ C4057 $application;
     final /* synthetic */ InterfaceC4054 $environment;
     final /* synthetic */ int $exitCode;
@@ -43,7 +43,7 @@ final class ShutDownUrl$doShutdown$2 extends SuspendLambda implements InterfaceC
         return new ShutDownUrl$doShutdown$2(this.$latch, this.$application, this.$environment, this.$exitCode, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ShutDownUrl$doShutdown$2) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -61,12 +61,12 @@ final class ShutDownUrl$doShutdown$2 extends SuspendLambda implements InterfaceC
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);
         }
-        this.$application.f12342.m13493(AbstractC4059.f12351, this.$environment);
+        this.$application.f12342.m13505(AbstractC4059.f12351, this.$environment);
         this.$application.m8473();
         System.exit(this.$exitCode);
         C2632.m5294("System.exit returned normally, while it was supposed to halt JVM.");

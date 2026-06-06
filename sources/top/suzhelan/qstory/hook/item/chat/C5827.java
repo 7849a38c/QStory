@@ -9,87 +9,87 @@ import java.util.Arrays;
 import kotlin.Metadata;
 import net.bytebuddy.description.method.MethodDescription;
 import org.luckypray.dexkit.query.enums.MatchType;
-import p009.InterfaceC6149;
-import p026.AbstractC6289;
-import p026.InterfaceC6290;
-import p392.AbstractC9118;
-import p394.C9124;
-import p394.C9125;
+import p009.InterfaceC6152;
+import p026.AbstractC6293;
+import p026.InterfaceC6294;
+import p392.AbstractC9121;
+import p394.C9127;
+import p394.C9128;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0007¢\u0006\u0004\b\u0003\u0010\u0004¨\u0006\u0005"}, d2 = {"Ltop/suzhelan/qstory/hook/item/chat/飘花落叶言子世哲楪苏兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", "L飘花落叶言世兰子楪苏哲/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
+public final class C5827 extends AbstractC6293 implements InterfaceC6152 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public boolean f15962;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static Method m11183() {
-        C9124 c9124 = new C9124();
-        c9124.m14686(AbstractC3056.m6668(-3540592687149502131L));
-        Class clsM14655 = AbstractC9118.m14655(AbstractC3056.m6668(-3540593103761329843L));
-        clsM14655.getClass();
-        c9124.m14687(clsM14655);
-        c9124.m14685(AbstractC3056.m6668(-3540592944847539891L), AbstractC3056.m6668(-3540645760060378803L));
-        Method methodM14690 = c9124.m14690();
-        if (methodM14690 != null) {
-            return methodM14690;
+    public static Method m11184() {
+        C9127 c9127 = new C9127();
+        c9127.m14689(AbstractC3056.m6668(-3937799211614209447L));
+        Class clsM14657 = AbstractC9121.m14657(AbstractC3056.m6668(-3937799069880288679L));
+        clsM14657.getClass();
+        c9127.m14690(clsM14657);
+        c9127.m14688(AbstractC3056.m6668(-3937798919556433319L), AbstractC3056.m6668(-3937694487426631079L));
+        Method methodM14693 = c9127.m14693();
+        if (methodM14693 != null) {
+            return methodM14693;
         }
-        C9124 c91242 = new C9124();
-        c91242.m14686(AbstractC3056.m6668(-3540592687149502131L));
-        Class clsM146552 = AbstractC9118.m14655(AbstractC3056.m6668(-3540511898814664371L));
-        clsM146552.getClass();
-        c91242.m14687(clsM146552);
-        c91242.m14685(AbstractC3056.m6668(-3540592944847539891L), AbstractC3056.m6668(-3540645760060378803L));
-        Method methodM146902 = c91242.m14690();
-        if (methodM146902 != null) {
-            return methodM146902;
+        C9127 c91272 = new C9127();
+        c91272.m14689(AbstractC3056.m6668(-3937799211614209447L));
+        Class clsM146572 = AbstractC9121.m14657(AbstractC3056.m6668(-3937564551781025191L));
+        clsM146572.getClass();
+        c91272.m14690(clsM146572);
+        c91272.m14688(AbstractC3056.m6668(-3937798919556433319L), AbstractC3056.m6668(-3937694487426631079L));
+        Method methodM146932 = c91272.m14693();
+        if (methodM146932 != null) {
+            return methodM146932;
         }
-        C9124 c91243 = new C9124();
-        c91243.m14686(AbstractC3056.m6668(-3540592687149502131L));
-        Class clsM146553 = AbstractC9118.m14655(AbstractC3056.m6668(-3540511898814664371L));
-        clsM146553.getClass();
-        c91243.m14687(clsM146553);
-        c91243.m14685(AbstractC3056.m6668(-3540593438768778931L));
-        return c91243.m14690();
+        C9127 c91273 = new C9127();
+        c91273.m14689(AbstractC3056.m6668(-3937799211614209447L));
+        Class clsM146573 = AbstractC9121.m14657(AbstractC3056.m6668(-3937564551781025191L));
+        clsM146573.getClass();
+        c91273.m14690(clsM146573);
+        c91273.m14688(AbstractC3056.m6668(-3937798958211138983L));
+        return c91273.m14693();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static Method m11184() throws NoSuchFieldException, NoSuchMethodException {
-        Class clsM14655 = AbstractC9118.m14655(AbstractC3056.m6668(-3540511898814664371L));
-        clsM14655.getClass();
-        Method method = clsM14655.getMethod(AbstractC3056.m6668(-3540515309018697395L), null);
-        Field field = method.getReturnType().getField(AbstractC3056.m6668(-3540593318509694643L));
-        C9124 c9124 = new C9124();
-        c9124.m14686(AbstractC3056.m6668(-3540593245495250611L));
-        c9124.f25511 = Boolean.TYPE;
-        c9124.m14687(clsM14655);
-        c9124.f25518.addAll(Arrays.asList(method));
+    public static Method m11185() throws NoSuchFieldException, NoSuchMethodException {
+        Class clsM14657 = AbstractC9121.m14657(AbstractC3056.m6668(-3937564551781025191L));
+        clsM14657.getClass();
+        Method method = clsM14657.getMethod(AbstractC3056.m6668(-3937563495219070375L), null);
+        Field field = method.getReturnType().getField(AbstractC3056.m6668(-3937798837952054695L));
+        C9127 c9127 = new C9127();
+        c9127.m14689(AbstractC3056.m6668(-3937798773527545255L));
+        c9127.f25516 = Boolean.TYPE;
+        c9127.m14690(clsM14657);
+        c9127.f25523.addAll(Arrays.asList(method));
         Field field2 = new Field[]{field}[0];
-        C9125 c9125 = new C9125();
-        c9125.f25526 = field2.getDeclaringClass();
-        c9125.f25525 = field2.getName();
-        c9125.f25524 = field2.getType();
-        c9125.f25523 = field2.getModifiers();
-        c9125.f25528 = MatchType.Equals;
-        c9124.f25516.add(c9125);
-        return c9124.m14690();
+        C9128 c9128 = new C9128();
+        c9128.f25531 = field2.getDeclaringClass();
+        c9128.f25530 = field2.getName();
+        c9128.f25529 = field2.getType();
+        c9128.f25528 = field2.getModifiers();
+        c9128.f25533 = MatchType.Equals;
+        c9127.f25521.add(c9128);
+        return c9127.m14693();
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public final void loadHook(ClassLoader classLoader) throws NoSuchFieldException, NoSuchMethodException {
-        AbstractC3056.m6668(-3540420089593745075L);
+        AbstractC3056.m6668(-3937693744397288871L);
         classLoader.getClass();
+        Method methodM11185 = m11185();
         Method methodM11184 = m11184();
-        Method methodM11183 = m11183();
-        if (methodM11184 == null) {
-            m11798(methodM11183, new C5864(9));
+        if (methodM11185 == null) {
+            m11803(methodM11184, new C5864(9));
             return;
         }
         final int i = 0;
-        m11798(methodM11183, new InterfaceC6290(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
+        m11803(methodM11184, new InterfaceC6294(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ C5827 f15981;
@@ -98,7 +98,7 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
                 this.f15981 = this;
             }
 
-            @Override // p026.InterfaceC6290
+            @Override // p026.InterfaceC6294
             /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
             public final void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
                 int i2 = i;
@@ -119,7 +119,7 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
             }
         });
         final int i2 = 1;
-        m11797(methodM11183, new InterfaceC6290(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
+        m11802(methodM11184, new InterfaceC6294(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ C5827 f15981;
@@ -128,7 +128,7 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
                 this.f15981 = this;
             }
 
-            @Override // p026.InterfaceC6290
+            @Override // p026.InterfaceC6294
             /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
             public final void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
                 int i22 = i2;
@@ -149,7 +149,7 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
             }
         });
         final int i3 = 2;
-        m11798(methodM11184, new InterfaceC6290(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
+        m11803(methodM11185, new InterfaceC6294(this) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子世苏兰哲楪
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ C5827 f15981;
@@ -158,7 +158,7 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
                 this.f15981 = this;
             }
 
-            @Override // p026.InterfaceC6290
+            @Override // p026.InterfaceC6294
             /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
             public final void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
                 int i22 = i3;
@@ -180,17 +180,17 @@ public final class C5827 extends AbstractC6289 implements InterfaceC6149 {
         });
     }
 
-    @Override // p009.InterfaceC6149
+    @Override // p009.InterfaceC6152
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11178(C3069 c3069) {
-        AbstractC3056.m6668(-3540610167666396851L);
+    public final void mo11179(C3069 c3069) {
+        AbstractC3056.m6668(-3937729770582967719L);
     }
 
-    @Override // p009.InterfaceC6149
+    @Override // p009.InterfaceC6152
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo11179(C3069 c3069) throws NoSuchFieldException, NoSuchMethodException {
-        AbstractC3056.m6668(-3540610167666396851L);
+    public final void mo11180(C3069 c3069) throws NoSuchFieldException, NoSuchMethodException {
+        AbstractC3056.m6668(-3937729770582967719L);
+        m11185();
         m11184();
-        m11183();
     }
 }

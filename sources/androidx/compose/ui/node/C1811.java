@@ -8,10 +8,10 @@ import androidx.compose.ui.InterfaceC2129;
 import androidx.compose.ui.platform.C1911;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import java.util.HashSet;
-import p210.AbstractC7931;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1811 {
 
@@ -65,7 +65,7 @@ public final class C1811 {
         if (z) {
             C0252 c0252 = AbstractC1793.f5233;
             if (!z) {
-                AbstractC7931.m13382("autoInvalidateRemovedNode called on unattached node");
+                AbstractC7935.m13395("autoInvalidateRemovedNode called on unattached node");
             }
             AbstractC1793.m3367(abstractC2128, -1, 2);
             abstractC2128.mo3355();
@@ -99,7 +99,7 @@ public final class C1811 {
             abstractC2128Mo1096 = c1768;
         }
         if (abstractC2128Mo1096.f6278) {
-            AbstractC7931.m13382("A ModifierNodeElement cannot return an already attached node from create() ");
+            AbstractC7935.m13395("A ModifierNodeElement cannot return an already attached node from create() ");
         }
         abstractC2128Mo1096.f6286 = true;
         AbstractC2128 abstractC21282 = abstractC2128.f6287;
@@ -143,14 +143,14 @@ public final class C1811 {
             }
         }
         if (!(abstractC2128 instanceof C1768)) {
-            AbstractC7931.m13382("Unknown Modifier.Node type");
+            AbstractC7935.m13395("Unknown Modifier.Node type");
             return;
         }
         C1768 c1768 = (C1768) abstractC2128;
         boolean z = c1768.f6278;
         if (z) {
             if (!z) {
-                AbstractC7931.m13382("unInitializeModifier called on unattached node");
+                AbstractC7935.m13395("unInitializeModifier called on unattached node");
             }
             if ((c1768.f6290 & 8) != 0) {
                 ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(c1768)).m3517();
@@ -386,7 +386,7 @@ public final class C1811 {
             if (abstractC2128.f6286) {
                 C0252 c0252 = AbstractC1793.f5233;
                 if (!abstractC2128.f6278) {
-                    AbstractC7931.m13382("autoInvalidateInsertedNode called on unattached node");
+                    AbstractC7935.m13395("autoInvalidateInsertedNode called on unattached node");
                 }
                 AbstractC1793.m3367(abstractC2128, -1, 1);
             }

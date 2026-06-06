@@ -1,28 +1,37 @@
 package p056;
 
-import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
-import p089.InterfaceC7177;
+import p087.AbstractC7143;
+import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪世子苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪世子哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6744 implements InterfaceC6836 {
-    public static final C6808 Companion = new C6808();
+@InterfaceC7180
+public final class C6744 {
+    public static final C6745 Companion = new C6745();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final String f18176;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Double f18177;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6812 f18179;
+    public final int f18178;
 
-    public /* synthetic */ C6744(int i, InterfaceC6812 interfaceC6812) {
-        if ((i & 1) == 0) {
-            this.f18179 = Method$Defined.Ping;
-        } else {
-            this.f18179 = interfaceC6812;
+    public /* synthetic */ C6744(int i, int i2, Double d, String str) {
+        if (7 != (i & 7)) {
+            AbstractC7143.m12393(i, 7, C6746.f18179.getDescriptor());
+            throw null;
         }
+        this.f18178 = i2;
+        this.f18177 = d;
+        this.f18176 = str;
     }
 
-    @Override // p056.InterfaceC6836
-    public final InterfaceC6812 getMethod() {
-        return this.f18179;
+    public C6744(int i, Double d, String str) {
+        this.f18178 = i;
+        this.f18177 = d;
+        this.f18176 = str;
     }
 }

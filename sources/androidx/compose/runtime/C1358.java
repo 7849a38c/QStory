@@ -2,11 +2,11 @@ package androidx.compose.runtime;
 
 import androidx.activity.compose.C0011;
 import androidx.appcompat.widget.C0194;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1358 extends AbstractC1390 {
 
@@ -16,9 +16,9 @@ public final class C1358 extends AbstractC1390 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final /* synthetic */ int f3931 = 1;
 
-    public C1358(InterfaceC6554 interfaceC6554) {
+    public C1358(InterfaceC6557 interfaceC6557) {
         super(new C0011(24));
-        this.f3930 = new C1357(interfaceC6554);
+        this.f3930 = new C1357(interfaceC6557);
     }
 
     @Override // androidx.compose.runtime.AbstractC1390
@@ -44,8 +44,8 @@ public final class C1358 extends AbstractC1390 {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C1358(InterfaceC6539 interfaceC6539) {
-        super(interfaceC6539);
+    public C1358(InterfaceC6542 interfaceC6542) {
+        super(interfaceC6542);
         C1353 c1353 = C1353.f3921;
         this.f3930 = c1353;
     }

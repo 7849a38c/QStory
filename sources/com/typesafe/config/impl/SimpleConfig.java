@@ -30,22 +30,22 @@ import java.util.Stack;
 import java.util.concurrent.TimeUnit;
 import java.util.function.Function;
 import java.util.stream.Collectors;
-import p250.C8159;
-import p250.InterfaceC8156;
-import p250.InterfaceC8157;
-import p250.InterfaceC8158;
+import p250.C8163;
 import p250.InterfaceC8160;
 import p250.InterfaceC8161;
 import p250.InterfaceC8162;
+import p250.InterfaceC8164;
+import p250.InterfaceC8165;
+import p250.InterfaceC8166;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable {
+final class SimpleConfig implements InterfaceC8165, InterfaceC3856, Serializable {
     static final /* synthetic */ boolean $assertionsDisabled = false;
     private static final long serialVersionUID = 1;
     private final AbstractC3845 object;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum MemoryUnit {
         BYTES("", 1024, 0),
         KILOBYTES("kilo", DescriptorProtos$Edition.EDITION_2023_VALUE, 1),
@@ -121,12 +121,12 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         this.object = abstractC3845;
     }
 
-    private static void addMissing(List<ConfigException.ValidationProblem> list, String str, C3857 c3857, InterfaceC8156 interfaceC8156) {
-        addProblem(list, c3857, interfaceC8156, "No setting at '" + c3857.m8249() + "', expecting: " + str);
+    private static void addMissing(List<ConfigException.ValidationProblem> list, String str, C3857 c3857, InterfaceC8160 interfaceC8160) {
+        addProblem(list, c3857, interfaceC8160, "No setting at '" + c3857.m8249() + "', expecting: " + str);
     }
 
-    private static void addProblem(List<ConfigException.ValidationProblem> list, C3857 c3857, InterfaceC8156 interfaceC8156, String str) {
-        list.add(new ConfigException.ValidationProblem(c3857.m8249(), interfaceC8156, str));
+    private static void addProblem(List<ConfigException.ValidationProblem> list, C3857 c3857, InterfaceC8160 interfaceC8160, String str) {
+        list.add(new ConfigException.ValidationProblem(c3857.m8249(), interfaceC8160, str));
     }
 
     private static void addWrongType(List<ConfigException.ValidationProblem> list, String str, AbstractC3842 abstractC3842, C3857 c3857) {
@@ -138,7 +138,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
             return;
         }
         AbstractC3842 abstractC3842 = simpleConfigList.get(0);
-        Iterator<InterfaceC8162> it = simpleConfigList2.iterator();
+        Iterator<InterfaceC8166> it = simpleConfigList2.iterator();
         while (it.hasNext()) {
             AbstractC3842 abstractC38422 = (AbstractC3842) it.next();
             if (!haveCompatibleTypes(abstractC3842, abstractC38422)) {
@@ -182,9 +182,9 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
             }
             AbstractC3842 abstractC3842 = abstractC38452.get((Object) str);
             if (abstractC3842 == null) {
-                addMissing(list, (InterfaceC8162) entry.getValue(), c38572, abstractC38452.origin());
+                addMissing(list, (InterfaceC8166) entry.getValue(), c38572, abstractC38452.origin());
             } else {
-                checkValid(c38572, (InterfaceC8162) entry.getValue(), abstractC3842, list);
+                checkValid(c38572, (InterfaceC8166) entry.getValue(), abstractC3842, list);
             }
         }
     }
@@ -234,10 +234,10 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         }
     }
 
-    private static void findPaths(Set<Map.Entry<String, InterfaceC8162>> set, C3857 c3857, AbstractC3845 abstractC3845) {
+    private static void findPaths(Set<Map.Entry<String, InterfaceC8166>> set, C3857 c3857, AbstractC3845 abstractC3845) {
         for (Map.Entry entry : abstractC3845.entrySet()) {
             String str = (String) entry.getKey();
-            InterfaceC8162 interfaceC8162 = (InterfaceC8162) entry.getValue();
+            InterfaceC8166 interfaceC8166 = (InterfaceC8166) entry.getValue();
             C3857 c38572 = new C3857(str, null);
             if (c3857 != null) {
                 Stack stack = new Stack();
@@ -266,10 +266,10 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
                     c38572 = new C3857((String) stack.pop(), c38572);
                 }
             }
-            if (interfaceC8162 instanceof AbstractC3845) {
-                findPaths(set, c38572, (AbstractC3845) interfaceC8162);
-            } else if (!(interfaceC8162 instanceof ConfigNull)) {
-                set.add(new AbstractMap.SimpleImmutableEntry(c38572.m8249(), interfaceC8162));
+            if (interfaceC8166 instanceof AbstractC3845) {
+                findPaths(set, c38572, (AbstractC3845) interfaceC8166);
+            } else if (!(interfaceC8166 instanceof ConfigNull)) {
+                set.add(new AbstractMap.SimpleImmutableEntry(c38572.m8249(), interfaceC8166));
             }
         }
     }
@@ -291,17 +291,17 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     private List<BigInteger> getBytesListBigInteger(String str) {
         BigInteger bytes;
         ArrayList arrayList = new ArrayList();
-        for (InterfaceC8162 interfaceC8162 : getList(str)) {
-            if (interfaceC8162.valueType() == ConfigValueType.NUMBER) {
-                bytes = BigInteger.valueOf(((Number) interfaceC8162.unwrapped()).longValue());
+        for (InterfaceC8166 interfaceC8166 : getList(str)) {
+            if (interfaceC8166.valueType() == ConfigValueType.NUMBER) {
+                bytes = BigInteger.valueOf(((Number) interfaceC8166.unwrapped()).longValue());
             } else {
-                if (interfaceC8162.valueType() != ConfigValueType.STRING) {
-                    throw new ConfigException.WrongType(interfaceC8162.origin(), str, "memory size string or number of bytes", interfaceC8162.valueType().name());
+                if (interfaceC8166.valueType() != ConfigValueType.STRING) {
+                    throw new ConfigException.WrongType(interfaceC8166.origin(), str, "memory size string or number of bytes", interfaceC8166.valueType().name());
                 }
-                bytes = parseBytes((String) interfaceC8162.unwrapped(), interfaceC8162.origin(), str);
+                bytes = parseBytes((String) interfaceC8166.unwrapped(), interfaceC8166.origin(), str);
             }
             if (bytes.signum() < 0) {
-                throw new ConfigException.BadValue(interfaceC8162.origin(), str, "Attempt to construct ConfigMemorySize with negative number: " + bytes);
+                throw new ConfigException.BadValue(interfaceC8166.origin(), str, "Attempt to construct ConfigMemorySize with negative number: " + bytes);
             }
             arrayList.add(bytes);
         }
@@ -312,19 +312,19 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return (ConfigNumber) find(str, ConfigValueType.NUMBER);
     }
 
-    private static String getDesc(InterfaceC8162 interfaceC8162) {
-        if (!(interfaceC8162 instanceof AbstractC3845)) {
-            return getDesc(interfaceC8162.valueType());
+    private static String getDesc(InterfaceC8166 interfaceC8166) {
+        if (!(interfaceC8166 instanceof AbstractC3845)) {
+            return getDesc(interfaceC8166.valueType());
         }
-        AbstractC3845 abstractC3845 = (AbstractC3845) interfaceC8162;
+        AbstractC3845 abstractC3845 = (AbstractC3845) interfaceC8166;
         if (abstractC3845.isEmpty()) {
-            return getDesc(interfaceC8162.valueType());
+            return getDesc(interfaceC8166.valueType());
         }
         return "object with keys " + abstractC3845.keySet();
     }
 
-    private <T extends Enum<T>> T getEnumValue(String str, Class<T> cls, InterfaceC8162 interfaceC8162) {
-        String str2 = (String) interfaceC8162.unwrapped();
+    private <T extends Enum<T>> T getEnumValue(String str, Class<T> cls, InterfaceC8166 interfaceC8166) {
+        String str2 = (String) interfaceC8166.unwrapped();
         try {
             return (T) Enum.valueOf(cls, str2);
         } catch (IllegalArgumentException unused) {
@@ -335,7 +335,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
                     arrayList.add(t.name());
                 }
             }
-            throw new ConfigException.BadValue(interfaceC8162.origin(), str, String.format("The enum class %s has no constant of the name '%s' (should be one of %s.)", cls.getSimpleName(), str2, arrayList));
+            throw new ConfigException.BadValue(interfaceC8166.origin(), str, String.format("The enum class %s has no constant of the name '%s' (should be one of %s.)", cls.getSimpleName(), str2, arrayList));
         }
     }
 
@@ -343,7 +343,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         ArrayList arrayList = new ArrayList();
         Iterator it = getList(str).iterator();
         while (it.hasNext()) {
-            AbstractC3842 abstractC3842M8243 = (AbstractC3842) ((InterfaceC8162) it.next());
+            AbstractC3842 abstractC3842M8243 = (AbstractC3842) ((InterfaceC8166) it.next());
             if (configValueType != null) {
                 abstractC3842M8243 = AbstractC3853.m8243(configValueType, abstractC3842M8243);
             }
@@ -355,11 +355,11 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return arrayList;
     }
 
-    private <T extends InterfaceC8162> List<T> getHomogeneousWrappedList(String str, ConfigValueType configValueType) {
+    private <T extends InterfaceC8166> List<T> getHomogeneousWrappedList(String str, ConfigValueType configValueType) {
         ArrayList arrayList = new ArrayList();
         Iterator it = getList(str).iterator();
         while (it.hasNext()) {
-            AbstractC3842 abstractC3842M8243 = (AbstractC3842) ((InterfaceC8162) it.next());
+            AbstractC3842 abstractC3842M8243 = (AbstractC3842) ((InterfaceC8166) it.next());
             if (configValueType != null) {
                 abstractC3842M8243 = AbstractC3853.m8243(configValueType, abstractC3842M8243);
             }
@@ -379,7 +379,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return str.substring(length + 1);
     }
 
-    private InterfaceC8162 hasPathPeek(String str) {
+    private InterfaceC8166 hasPathPeek(String str) {
         C3857 c3857M8247 = C3857.m8247(str);
         try {
             return this.object.peekPath(c3857M8247);
@@ -396,35 +396,35 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ Long lambda$getBytesList$0(InterfaceC8162 interfaceC8162, String str, BigInteger bigInteger) {
-        return toLong(bigInteger, interfaceC8162.origin(), str);
+    public /* synthetic */ Long lambda$getBytesList$0(InterfaceC8166 interfaceC8166, String str, BigInteger bigInteger) {
+        return toLong(bigInteger, interfaceC8166.origin(), str);
     }
 
-    public static BigInteger parseBytes(String str, InterfaceC8156 interfaceC8156, String str2) {
+    public static BigInteger parseBytes(String str, InterfaceC8160 interfaceC8160, String str2) {
         String strM8258 = AbstractC3863.m8258(str);
         String units = getUnits(strM8258);
         String strM82582 = AbstractC3863.m8258(strM8258.substring(0, strM8258.length() - units.length()));
         if (strM82582.length() == 0) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("No number in size-in-bytes value '", str, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("No number in size-in-bytes value '", str, "'"));
         }
         MemoryUnit unit = MemoryUnit.parseUnit(units);
         if (unit == null) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse size-in-bytes unit '", units, "' (try k, K, kB, KiB, kilobytes, kibibytes)"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse size-in-bytes unit '", units, "' (try k, K, kB, KiB, kilobytes, kibibytes)"));
         }
         try {
             return strM82582.matches("[0-9]+") ? unit.bytes.multiply(new BigInteger(strM82582)) : new BigDecimal(unit.bytes).multiply(new BigDecimal(strM82582)).toBigInteger();
         } catch (NumberFormatException unused) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse size-in-bytes number '", strM82582, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse size-in-bytes number '", strM82582, "'"));
         }
     }
 
-    public static long parseDuration(String str, InterfaceC8156 interfaceC8156, String str2) {
+    public static long parseDuration(String str, InterfaceC8160 interfaceC8160, String str2) {
         TimeUnit timeUnit;
         String strM8258 = AbstractC3863.m8258(str);
         String units = getUnits(strM8258);
         String strM82582 = AbstractC3863.m8258(strM8258.substring(0, strM8258.length() - units.length()));
         if (strM82582.length() == 0) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("No number in duration value '", str, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("No number in duration value '", str, "'"));
         }
         String strConcat = (units.length() <= 2 || units.endsWith("s")) ? units : units.concat("s");
         if (strConcat.equals("") || strConcat.equals("ms") || strConcat.equals("millis") || strConcat.equals("milliseconds")) {
@@ -441,7 +441,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
             timeUnit = TimeUnit.SECONDS;
         } else {
             if (!strConcat.equals("m") && !strConcat.equals("minutes")) {
-                throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse time unit '", units, "' (try ns, us, ms, s, m, h, d)"));
+                throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse time unit '", units, "' (try ns, us, ms, s, m, h, d)"));
             }
             timeUnit = TimeUnit.MINUTES;
         }
@@ -451,17 +451,17 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
             }
             return (long) (Double.parseDouble(strM82582) * timeUnit.toNanos(serialVersionUID));
         } catch (NumberFormatException unused) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse duration number '", strM82582, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse duration number '", strM82582, "'"));
         }
     }
 
-    public static Period parsePeriod(String str, InterfaceC8156 interfaceC8156, String str2) {
+    public static Period parsePeriod(String str, InterfaceC8160 interfaceC8160, String str2) {
         ChronoUnit chronoUnit;
         String strM8258 = AbstractC3863.m8258(str);
         String units = getUnits(strM8258);
         String strM82582 = AbstractC3863.m8258(strM8258.substring(0, strM8258.length() - units.length()));
         if (strM82582.length() == 0) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("No number in period value '", str, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("No number in period value '", str, "'"));
         }
         String strConcat = (units.length() <= 2 || units.endsWith("s")) ? units : units.concat("s");
         if (strConcat.equals("") || strConcat.equals("d") || strConcat.equals("days")) {
@@ -472,14 +472,14 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
             chronoUnit = ChronoUnit.MONTHS;
         } else {
             if (!strConcat.equals("y") && !strConcat.equals("years")) {
-                throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse time unit '", units, "' (try d, w, mo, y)"));
+                throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse time unit '", units, "' (try d, w, mo, y)"));
             }
             chronoUnit = ChronoUnit.YEARS;
         }
         try {
             return periodOf(Integer.parseInt(strM82582), chronoUnit);
         } catch (NumberFormatException unused) {
-            throw new ConfigException.BadValue(interfaceC8156, str2, AbstractC0053.m156("Could not parse duration number '", strM82582, "'"));
+            throw new ConfigException.BadValue(interfaceC8160, str2, AbstractC0053.m156("Could not parse duration number '", strM82582, "'"));
         }
     }
 
@@ -514,27 +514,27 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return abstractC3842;
     }
 
-    private Long toLong(BigInteger bigInteger, InterfaceC8156 interfaceC8156, String str) {
+    private Long toLong(BigInteger bigInteger, InterfaceC8160 interfaceC8160, String str) {
         if (bigInteger.bitLength() < 64) {
             return Long.valueOf(bigInteger.longValue());
         }
-        throw new ConfigException.BadValue(interfaceC8156, str, "size-in-bytes value is out of range for a 64-bit long: '" + bigInteger + "'");
+        throw new ConfigException.BadValue(interfaceC8160, str, "size-in-bytes value is out of range for a 64-bit long: '" + bigInteger + "'");
     }
 
     private Object writeReplace() {
         return new SerializedConfigValue(this);
     }
 
-    public SimpleConfig atKey(InterfaceC8156 interfaceC8156, String str) {
-        return root().atKey(interfaceC8156, str);
+    public SimpleConfig atKey(InterfaceC8160 interfaceC8160, String str) {
+        return root().atKey(interfaceC8160, str);
     }
 
-    public InterfaceC8161 atPath(String str) {
+    public InterfaceC8165 atPath(String str) {
         return root().m8231atPath(str);
     }
 
-    public void checkValid(InterfaceC8161 interfaceC8161, String... strArr) {
-        SimpleConfig simpleConfig = (SimpleConfig) interfaceC8161;
+    public void checkValid(InterfaceC8165 interfaceC8165, String... strArr) {
+        SimpleConfig simpleConfig = (SimpleConfig) interfaceC8165;
         ResolveStatus resolveStatus = simpleConfig.root().resolveStatus();
         ResolveStatus resolveStatus2 = ResolveStatus.RESOLVED;
         if (resolveStatus != resolveStatus2) {
@@ -566,7 +566,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         }
     }
 
-    public Set<Map.Entry<String, InterfaceC8162>> entrySet() {
+    public Set<Map.Entry<String, InterfaceC8166>> entrySet() {
         HashSet hashSet = new HashSet();
         findPaths(hashSet, null, this.object);
         return hashSet;
@@ -591,7 +591,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         ArrayList arrayList = new ArrayList();
         Iterator it = getList(str).iterator();
         while (it.hasNext()) {
-            arrayList.add(((InterfaceC8162) it.next()).unwrapped());
+            arrayList.add(((InterfaceC8166) it.next()).unwrapped());
         }
         return arrayList;
     }
@@ -623,10 +623,10 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return m8191getObject(str).toConfig();
     }
 
-    public List<? extends InterfaceC8161> getConfigList(String str) {
-        List<InterfaceC8157> objectList = getObjectList(str);
+    public List<? extends InterfaceC8165> getConfigList(String str) {
+        List<InterfaceC8161> objectList = getObjectList(str);
         ArrayList arrayList = new ArrayList();
-        Iterator<InterfaceC8157> it = objectList.iterator();
+        Iterator<InterfaceC8161> it = objectList.iterator();
         while (it.hasNext()) {
             arrayList.add(it.next().toConfig());
         }
@@ -653,14 +653,14 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
 
     public List<Long> getDurationList(String str, TimeUnit timeUnit) {
         ArrayList arrayList = new ArrayList();
-        for (InterfaceC8162 interfaceC8162 : getList(str)) {
-            if (interfaceC8162.valueType() == ConfigValueType.NUMBER) {
-                arrayList.add(Long.valueOf(timeUnit.convert(((Number) interfaceC8162.unwrapped()).longValue(), TimeUnit.MILLISECONDS)));
+        for (InterfaceC8166 interfaceC8166 : getList(str)) {
+            if (interfaceC8166.valueType() == ConfigValueType.NUMBER) {
+                arrayList.add(Long.valueOf(timeUnit.convert(((Number) interfaceC8166.unwrapped()).longValue(), TimeUnit.MILLISECONDS)));
             } else {
-                if (interfaceC8162.valueType() != ConfigValueType.STRING) {
-                    throw new ConfigException.WrongType(interfaceC8162.origin(), str, "duration string or number of milliseconds", interfaceC8162.valueType().name());
+                if (interfaceC8166.valueType() != ConfigValueType.STRING) {
+                    throw new ConfigException.WrongType(interfaceC8166.origin(), str, "duration string or number of milliseconds", interfaceC8166.valueType().name());
                 }
-                arrayList.add(Long.valueOf(timeUnit.convert(parseDuration((String) interfaceC8162.unwrapped(), interfaceC8162.origin(), str), TimeUnit.NANOSECONDS)));
+                arrayList.add(Long.valueOf(timeUnit.convert(parseDuration((String) interfaceC8166.unwrapped(), interfaceC8166.origin(), str), TimeUnit.NANOSECONDS)));
             }
         }
         return arrayList;
@@ -697,8 +697,8 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return findOrNull(str, null).valueType() == ConfigValueType.NULL;
     }
 
-    public InterfaceC8160 getList(String str) {
-        return (InterfaceC8160) find(str, ConfigValueType.LIST);
+    public InterfaceC8164 getList(String str) {
+        return (InterfaceC8164) find(str, ConfigValueType.LIST);
     }
 
     public long getLong(String str) {
@@ -714,11 +714,11 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return arrayList;
     }
 
-    public C8159 getMemorySize(String str) {
-        return C8159.m13575(getBytesBigInteger(str));
+    public C8163 getMemorySize(String str) {
+        return C8163.m13587(getBytesBigInteger(str));
     }
 
-    public List<C8159> getMemorySizeList(String str) {
+    public List<C8163> getMemorySizeList(String str) {
         return (List) getBytesListBigInteger(str).stream().map(new C2699(10)).collect(Collectors.toList());
     }
 
@@ -755,7 +755,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return (AbstractC3845) find(str, ConfigValueType.OBJECT);
     }
 
-    public List<InterfaceC8157> getObjectList(String str) {
+    public List<InterfaceC8161> getObjectList(String str) {
         return getHomogeneousWrappedList(str, ConfigValueType.OBJECT);
     }
 
@@ -786,8 +786,8 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     }
 
     public boolean hasPath(String str) {
-        InterfaceC8162 interfaceC8162HasPathPeek = hasPathPeek(str);
-        return (interfaceC8162HasPathPeek == null || interfaceC8162HasPathPeek.valueType() == ConfigValueType.NULL) ? false : true;
+        InterfaceC8166 interfaceC8166HasPathPeek = hasPathPeek(str);
+        return (interfaceC8166HasPathPeek == null || interfaceC8166HasPathPeek.valueType() == ConfigValueType.NULL) ? false : true;
     }
 
     public boolean hasPathOrNull(String str) {
@@ -806,7 +806,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return root().resolveStatus() == ResolveStatus.RESOLVED;
     }
 
-    public InterfaceC8156 origin() {
+    public InterfaceC8160 origin() {
         return this.object.origin();
     }
 
@@ -816,9 +816,9 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     }
 
     /* JADX INFO: renamed from: resolveWith, reason: merged with bridge method [inline-methods] */
-    public SimpleConfig m8196resolveWith(InterfaceC8161 interfaceC8161, C3864 c3864) {
+    public SimpleConfig m8196resolveWith(InterfaceC8165 interfaceC8165, C3864 c3864) {
         AbstractC3845 abstractC3845 = this.object;
-        C3848 c3848 = new C3848(((SimpleConfig) interfaceC8161).object);
+        C3848 c3848 = new C3848(((SimpleConfig) interfaceC8165).object);
         C3846 c3846 = new C3846(new C3850(new C3841(0, C3841.f12060)), c3864, null, new ArrayList(), Collections.newSetFromMap(new IdentityHashMap()));
         if (AbstractC3862.m8253()) {
             AbstractC3862.m8255(c3846.m8239(), "ResolveContext restrict to child null");
@@ -836,8 +836,8 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     }
 
     /* JADX INFO: renamed from: withFallback, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-    public SimpleConfig m8198withFallback(InterfaceC8158 interfaceC8158) {
-        return this.object.mo8233withFallback(interfaceC8158).toConfig();
+    public SimpleConfig m8198withFallback(InterfaceC8162 interfaceC8162) {
+        return this.object.mo8233withFallback(interfaceC8162).toConfig();
     }
 
     /* JADX INFO: renamed from: withOnlyPath, reason: merged with bridge method [inline-methods] */
@@ -846,8 +846,8 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
     }
 
     /* JADX INFO: renamed from: withValue, reason: merged with bridge method [inline-methods] */
-    public SimpleConfig m8200withValue(String str, InterfaceC8162 interfaceC8162) {
-        return new SimpleConfig(root().withValue(C3857.m8247(str), interfaceC8162));
+    public SimpleConfig m8200withValue(String str, InterfaceC8166 interfaceC8166) {
+        return new SimpleConfig(root().withValue(C3857.m8247(str), interfaceC8166));
     }
 
     /* JADX INFO: renamed from: withoutPath, reason: merged with bridge method [inline-methods] */
@@ -855,7 +855,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return new SimpleConfig(root().withoutPath(C3857.m8247(str)));
     }
 
-    @Override // p250.InterfaceC8161
+    @Override // p250.InterfaceC8165
     public AbstractC3845 root() {
         return this.object;
     }
@@ -877,7 +877,7 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
 
     /* JADX INFO: renamed from: resolve, reason: merged with bridge method [inline-methods] */
     public SimpleConfig m8194resolve(C3864 c3864) {
-        return m8196resolveWith((InterfaceC8161) this, c3864);
+        return m8196resolveWith((InterfaceC8165) this, c3864);
     }
 
     public Duration getDuration(String str) {
@@ -885,16 +885,16 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return Duration.ofNanos(parseDuration((String) abstractC3842Find.unwrapped(), abstractC3842Find.origin(), str));
     }
 
-    private static void addMissing(List<ConfigException.ValidationProblem> list, InterfaceC8162 interfaceC8162, C3857 c3857, InterfaceC8156 interfaceC8156) {
-        addMissing(list, getDesc(interfaceC8162), c3857, interfaceC8156);
+    private static void addMissing(List<ConfigException.ValidationProblem> list, InterfaceC8166 interfaceC8166, C3857 c3857, InterfaceC8160 interfaceC8160) {
+        addMissing(list, getDesc(interfaceC8166), c3857, interfaceC8160);
     }
 
-    public static void addMissing(List<ConfigException.ValidationProblem> list, ConfigValueType configValueType, C3857 c3857, InterfaceC8156 interfaceC8156) {
-        addMissing(list, getDesc(configValueType), c3857, interfaceC8156);
+    public static void addMissing(List<ConfigException.ValidationProblem> list, ConfigValueType configValueType, C3857 c3857, InterfaceC8160 interfaceC8160) {
+        addMissing(list, getDesc(configValueType), c3857, interfaceC8160);
     }
 
-    private static void addWrongType(List<ConfigException.ValidationProblem> list, InterfaceC8162 interfaceC8162, AbstractC3842 abstractC3842, C3857 c3857) {
-        addWrongType(list, getDesc(interfaceC8162), abstractC3842, c3857);
+    private static void addWrongType(List<ConfigException.ValidationProblem> list, InterfaceC8166 interfaceC8166, AbstractC3842 abstractC3842, C3857 c3857) {
+        addWrongType(list, getDesc(interfaceC8166), abstractC3842, c3857);
     }
 
     private static void addWrongType(List<ConfigException.ValidationProblem> list, ConfigValueType configValueType, AbstractC3842 abstractC3842, C3857 c3857) {
@@ -914,43 +914,43 @@ final class SimpleConfig implements InterfaceC8161, InterfaceC3856, Serializable
         return findOrNull(c3857M8247, configValueType, c3857M8247);
     }
 
-    private static boolean haveCompatibleTypes(InterfaceC8162 interfaceC8162, AbstractC3842 abstractC3842) {
-        if (couldBeNull((AbstractC3842) interfaceC8162)) {
+    private static boolean haveCompatibleTypes(InterfaceC8166 interfaceC8166, AbstractC3842 abstractC3842) {
+        if (couldBeNull((AbstractC3842) interfaceC8166)) {
             return true;
         }
-        return haveCompatibleTypes(interfaceC8162.valueType(), abstractC3842);
+        return haveCompatibleTypes(interfaceC8166.valueType(), abstractC3842);
     }
 
     /* JADX INFO: renamed from: resolveWith, reason: merged with bridge method [inline-methods] */
-    public SimpleConfig m8195resolveWith(InterfaceC8161 interfaceC8161) {
-        return m8196resolveWith(interfaceC8161, new C3864());
+    public SimpleConfig m8195resolveWith(InterfaceC8165 interfaceC8165) {
+        return m8196resolveWith(interfaceC8165, new C3864());
     }
 
-    private static void checkValid(C3857 c3857, InterfaceC8162 interfaceC8162, AbstractC3842 abstractC3842, List<ConfigException.ValidationProblem> list) {
-        if (haveCompatibleTypes(interfaceC8162, abstractC3842)) {
-            if ((interfaceC8162 instanceof AbstractC3845) && (abstractC3842 instanceof AbstractC3845)) {
-                checkValidObject(c3857, (AbstractC3845) interfaceC8162, (AbstractC3845) abstractC3842, list);
+    private static void checkValid(C3857 c3857, InterfaceC8166 interfaceC8166, AbstractC3842 abstractC3842, List<ConfigException.ValidationProblem> list) {
+        if (haveCompatibleTypes(interfaceC8166, abstractC3842)) {
+            if ((interfaceC8166 instanceof AbstractC3845) && (abstractC3842 instanceof AbstractC3845)) {
+                checkValidObject(c3857, (AbstractC3845) interfaceC8166, (AbstractC3845) abstractC3842, list);
                 return;
             }
-            boolean z = interfaceC8162 instanceof SimpleConfigList;
+            boolean z = interfaceC8166 instanceof SimpleConfigList;
             if (z && (abstractC3842 instanceof SimpleConfigList)) {
-                checkListCompatibility(c3857, (SimpleConfigList) interfaceC8162, (SimpleConfigList) abstractC3842, list);
+                checkListCompatibility(c3857, (SimpleConfigList) interfaceC8166, (SimpleConfigList) abstractC3842, list);
                 return;
             }
             if (z && (abstractC3842 instanceof SimpleConfigObject)) {
-                SimpleConfigList simpleConfigList = (SimpleConfigList) interfaceC8162;
+                SimpleConfigList simpleConfigList = (SimpleConfigList) interfaceC8166;
                 AbstractC3842 abstractC3842M8243 = AbstractC3853.m8243(ConfigValueType.LIST, abstractC3842);
                 if (abstractC3842M8243 instanceof SimpleConfigList) {
                     checkListCompatibility(c3857, simpleConfigList, (SimpleConfigList) abstractC3842M8243, list);
                     return;
                 } else {
-                    addWrongType(list, interfaceC8162, abstractC3842, c3857);
+                    addWrongType(list, interfaceC8166, abstractC3842, c3857);
                     return;
                 }
             }
             return;
         }
-        addWrongType(list, interfaceC8162, abstractC3842, c3857);
+        addWrongType(list, interfaceC8166, abstractC3842, c3857);
     }
 
     public List<Duration> getDurationList(String str) {

@@ -12,11 +12,11 @@ import androidx.lifecycle.Lifecycle$Event;
 import io.ktor.util.C4210;
 import java.util.HashMap;
 import java.util.List;
-import p142.C7535;
-import top.suzhelan.qstory.hook.item.C5880;
+import p142.C7538;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0020 implements InterfaceC2380 {
 
@@ -54,7 +54,7 @@ public final class C0020 implements InterfaceC2380 {
                     c0035.m70(false);
                     break;
                 } else if (i2 == 3) {
-                    c0035.m12738();
+                    c0035.m12751();
                     ((AbstractC2402) obj2).mo4492(this);
                     break;
                 }
@@ -81,7 +81,7 @@ public final class C0020 implements InterfaceC2380 {
                         interfaceC2409.getClass();
                         break;
                     case 7:
-                        C5880.m11230("ON_ANY must not been send by anybody");
+                        C5919.m11249("ON_ANY must not been send by anybody");
                         break;
                     default:
                         C4210.m8621();
@@ -95,7 +95,7 @@ public final class C0020 implements InterfaceC2380 {
             case 2:
                 if (lifecycle$Event == Lifecycle$Event.ON_START) {
                     ((AbstractC2402) obj2).mo4492(this);
-                    ((C7535) obj).m12732();
+                    ((C7538) obj).m12731();
                 }
                 break;
             default:
@@ -112,9 +112,9 @@ public final class C0020 implements InterfaceC2380 {
         this.f45 = interfaceC2380;
     }
 
-    public C0020(AbstractC2402 abstractC2402, C7535 c7535) {
+    public C0020(AbstractC2402 abstractC2402, C7538 c7538) {
         this.f45 = abstractC2402;
-        this.f44 = c7535;
+        this.f44 = c7538;
     }
 
     public C0020(C0035 c0035, C0023 c0023, AbstractC2402 abstractC2402) {

@@ -16,11 +16,11 @@ import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5143;
-import p236.C8094;
-import p253.AbstractC8186;
+import p236.C8098;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3972 {
 
@@ -31,10 +31,10 @@ public abstract class AbstractC3972 {
     public static final Set f12215 = AbstractC4346.m8852(new Character[]{'/', '?', '#', '@'});
 
     static {
-        List listM13658 = AbstractC8186.m13658("HTTP/1.0", "HTTP/1.1");
-        listM13658.getClass();
+        List listM13659 = AbstractC8189.m13659("HTTP/1.0", "HTTP/1.1");
+        listM13659.getClass();
         int i = 12;
-        f12214 = AbstractC3056.m6680(listM13658, new C3806(i), new C0753(i));
+        f12214 = AbstractC3056.m6680(listM13659, new C3806(i), new C0753(i));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:31:0x0089 A[RETURN] */
@@ -81,17 +81,17 @@ public abstract class AbstractC3972 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C8094 m8379(C3952 c3952, C3955 c3955) {
+    public static final C8098 m8379(C3952 c3952, C3955 c3955) {
         AbstractC3055.m6619(c3952, c3955);
-        C8094 c8094 = (C8094) AbstractC4343.m8815(C2242.m4131(AbstractC3949.f12159, c3952, c3955.f12177, c3955.f12176, new C0753(10), 8));
-        if (c8094 != null) {
-            c3955.f12177 = c8094.f22374.length() + c3955.f12177;
-            return c8094;
+        C8098 c8098 = (C8098) AbstractC4343.m8815(C2242.m4131(AbstractC3949.f12159, c3952, c3955.f12177, c3955.f12176, new C0753(10), 8));
+        if (c8098 != null) {
+            c3955.f12177 = c8098.f22376.length() + c3955.f12177;
+            return c8098;
         }
         int iM6647 = AbstractC3055.m6647(c3952, c3955);
         CharSequence charSequenceSubSequence = c3952.subSequence(c3955.f12177, iM6647);
         c3955.f12177 = iM6647;
-        return new C8094(charSequenceSubSequence.toString());
+        return new C8098(charSequenceSubSequence.toString());
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:52:0x00cc, code lost:

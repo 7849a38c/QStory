@@ -5,9 +5,9 @@ import com.google.protobuf.AbstractC3532;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DescriptorProtos$FeatureSet extends GeneratedMessage.ExtendableMessage<DescriptorProtos$FeatureSet> implements InterfaceC3505 {
     private static final DescriptorProtos$FeatureSet DEFAULT_INSTANCE;
@@ -364,7 +364,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         getUnknownFields().writeTo(abstractC3461);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class VisibilityFeature extends GeneratedMessage implements InterfaceC3519 {
         private static final VisibilityFeature DEFAULT_INSTANCE;
         private static final InterfaceC3374 PARSER;
@@ -482,7 +482,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
 
         /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FeatureSet$VisibilityFeature$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static final class C3271 extends GeneratedMessage.AbstractC3304 implements InterfaceC3519 {
             public static final C3662 getDescriptor() {
                 return AbstractC3669.f11451;
@@ -614,7 +614,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             return (VisibilityFeature) ((AbstractC3527) PARSER).m7767(byteString, c3696);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum DefaultSymbolVisibility implements InterfaceC3380 {
             DEFAULT_SYMBOL_VISIBILITY_UNKNOWN(0),
             EXPORT_ALL(1),
@@ -672,7 +672,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
                 if (c3663.f11379 == getDescriptor()) {
                     return VALUES[c3663.f11380];
                 }
-                C5880.m11230("EnumValueDescriptor is not for this type.");
+                C5919.m11249("EnumValueDescriptor is not for this type.");
                 return null;
             }
 
@@ -722,7 +722,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FeatureSet$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class C3272 extends GeneratedMessage.AbstractC3303 implements InterfaceC3505 {
         private int bitField0_;
         private int defaultSymbolVisibility_;
@@ -1310,7 +1310,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         return (DescriptorProtos$FeatureSet) ((AbstractC3527) PARSER).m7767(byteString, c3696);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EnforceNamingStyle implements InterfaceC3380 {
         ENFORCE_NAMING_STYLE_UNKNOWN(0),
         STYLE2024(1),
@@ -1358,7 +1358,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1382,7 +1382,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EnumType implements InterfaceC3380 {
         ENUM_TYPE_UNKNOWN(0),
         OPEN(1),
@@ -1430,7 +1430,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1454,7 +1454,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum FieldPresence implements InterfaceC3380 {
         FIELD_PRESENCE_UNKNOWN(0),
         EXPLICIT(1),
@@ -1507,7 +1507,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1531,7 +1531,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum JsonFormat implements InterfaceC3380 {
         JSON_FORMAT_UNKNOWN(0),
         ALLOW(1),
@@ -1579,7 +1579,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1603,7 +1603,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum MessageEncoding implements InterfaceC3380 {
         MESSAGE_ENCODING_UNKNOWN(0),
         LENGTH_PREFIXED(1),
@@ -1651,7 +1651,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1675,7 +1675,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum RepeatedFieldEncoding implements InterfaceC3380 {
         REPEATED_FIELD_ENCODING_UNKNOWN(0),
         PACKED(1),
@@ -1723,7 +1723,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1747,7 +1747,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Utf8Validation implements InterfaceC3380 {
         UTF8_VALIDATION_UNKNOWN(0),
         VERIFY(2),
@@ -1795,7 +1795,7 @@ public final class DescriptorProtos$FeatureSet extends GeneratedMessage.Extendab
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 

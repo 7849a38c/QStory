@@ -65,9 +65,9 @@ import java.util.jar.Manifest;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.pool.TypePool;
 import org.slf4j.Marker;
-import p292.C8563;
+import p292.C8566;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Main {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -99,7 +99,7 @@ public class Main {
     private List<byte[]> dexOutputArrays = new ArrayList();
     private OutputStreamWriter humanOutWriter = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class BestEffortMainDexListFilter implements ClassPathOpener.FileNameFilter {
         Map<String, List<String>> map = new HashMap();
 
@@ -142,7 +142,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class ClassDefItemConsumer implements Callable<Boolean> {
         Future<ClassDefItem> futureClazz;
         int maxFieldIdsInClass;
@@ -196,7 +196,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class ClassParserTask implements Callable<DirectClassFile> {
         byte[] bytes;
         String name;
@@ -213,7 +213,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class ClassTranslatorTask implements Callable<ClassDefItem> {
         byte[] bytes;
         DirectClassFile classFile;
@@ -232,7 +232,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class DexWriter implements Callable<byte[]> {
         private final DexFile dexFile;
 
@@ -246,7 +246,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class FileBytesConsumer implements ClassPathOpener.Consumer {
         private FileBytesConsumer() {
         }
@@ -294,7 +294,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class MainDexListFilter implements ClassPathOpener.FileNameFilter {
         private MainDexListFilter() {
         }
@@ -308,7 +308,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class NotFilter implements ClassPathOpener.FileNameFilter {
         private final ClassPathOpener.FileNameFilter filter;
 
@@ -322,7 +322,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class RemoveModuleInfoFilter implements ClassPathOpener.FileNameFilter {
         protected final ClassPathOpener.FileNameFilter delegate;
 
@@ -336,7 +336,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class StopProcessing extends RuntimeException {
         private StopProcessing() {
         }
@@ -571,34 +571,34 @@ public class Main {
     }
 
     private byte[] mergeIncremental(byte[] bArr, File file) throws IOException {
-        C8563 c8563 = bArr != null ? new C8563(bArr) : null;
-        C8563 c85632 = file.exists() ? new C8563(file) : null;
-        if (c8563 == null && c85632 == null) {
+        C8566 c8566 = bArr != null ? new C8566(bArr) : null;
+        C8566 c85662 = file.exists() ? new C8566(file) : null;
+        if (c8566 == null && c85662 == null) {
             return null;
         }
-        if (c8563 == null) {
-            c8563 = c85632;
-        } else if (c85632 != null) {
-            c8563 = new DexMerger(new C8563[]{c8563, c85632}, CollisionPolicy.KEEP_FIRST, this.context).merge();
+        if (c8566 == null) {
+            c8566 = c85662;
+        } else if (c85662 != null) {
+            c8566 = new DexMerger(new C8566[]{c8566, c85662}, CollisionPolicy.KEEP_FIRST, this.context).merge();
         }
         ByteArrayOutputStream byteArrayOutputStream = new ByteArrayOutputStream();
-        c8563.m14115(byteArrayOutputStream);
+        c8566.m14117(byteArrayOutputStream);
         return byteArrayOutputStream.toByteArray();
     }
 
     private byte[] mergeLibraryDexBuffers(byte[] bArr) {
         ArrayList arrayList = new ArrayList();
         if (bArr != null) {
-            arrayList.add(new C8563(bArr));
+            arrayList.add(new C8566(bArr));
         }
         Iterator<byte[]> it = this.libraryDexBuffers.iterator();
         while (it.hasNext()) {
-            arrayList.add(new C8563(it.next()));
+            arrayList.add(new C8566(it.next()));
         }
         if (arrayList.isEmpty()) {
             return null;
         }
-        ByteBuffer byteBufferDuplicate = new DexMerger((C8563[]) arrayList.toArray(new C8563[arrayList.size()]), CollisionPolicy.FAIL, this.context).merge().f23897.duplicate();
+        ByteBuffer byteBufferDuplicate = new DexMerger((C8566[]) arrayList.toArray(new C8566[arrayList.size()]), CollisionPolicy.FAIL, this.context).merge().f23899.duplicate();
         byte[] bArr2 = new byte[byteBufferDuplicate.capacity()];
         byteBufferDuplicate.get(bArr2);
         return bArr2;
@@ -1030,7 +1030,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Arguments {
         private static final String INCREMENTAL_OPTION = "--incremental";
         private static final String INPUT_LIST_OPTION = "--input-list";
@@ -1074,7 +1074,7 @@ public class Main {
         public boolean verboseDump;
         public boolean warnings;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class ArgumentsParser {
             private final String[] arguments;
             private String current;
@@ -1394,7 +1394,7 @@ public class Main {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class DirectClassFileConsumer implements Callable<Boolean> {
         byte[] bytes;
         Future<DirectClassFile> dcff;

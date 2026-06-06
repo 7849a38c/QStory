@@ -29,15 +29,15 @@ import kotlin.reflect.full.AbstractC4405;
 import kotlin.reflect.jvm.AbstractC5080;
 import kotlin.reflect.jvm.internal.types.C4928;
 import kotlin.reflect.jvm.internal.types.C4936;
-import p175.AbstractC7734;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5056 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C1945 f14596 = AbstractC7734.m13028(C5015.f14456, C5015.f14455);
+    public static final C1945 f14596 = AbstractC7738.m13041(C5015.f14456, C5015.f14455);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public static final void m10006(Object obj) {
@@ -197,7 +197,7 @@ public abstract class AbstractC5056 {
 
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C5053 m10012(AbstractC5023 abstractC5023, AbstractC7734 abstractC7734) {
+    public static final C5053 m10012(AbstractC5023 abstractC5023, AbstractC7738 abstractC7738) {
         SignatureKind signatureKind;
         Field fieldM10092;
         Class<?> declaringClass;
@@ -237,6 +237,6 @@ public abstract class AbstractC5056 {
         if (parameterTypes == null) {
             parameterTypes = new Class[0];
         }
-        return new C5053(signatureKind2, abstractC5023.getName(), methodM10091 != null ? methodM10091.getName() : null, abstractC5023.getTypeParameters(), arrayList2, AbstractC4346.m8850(parameterTypes), listM8850, m10007(abstractC5023), abstractC7734);
+        return new C5053(signatureKind2, abstractC5023.getName(), methodM10091 != null ? methodM10091.getName() : null, abstractC5023.getTypeParameters(), arrayList2, AbstractC4346.m8850(parameterTypes), listM8850, m10007(abstractC5023), abstractC7738);
     }
 }

@@ -1,11 +1,11 @@
 package com.google.gson.internal;
 
 import java.lang.reflect.Method;
-import p232.C8060;
-import top.suzhelan.qstory.hook.item.C5880;
+import p232.C8064;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3233 extends AbstractC3226 {
 
@@ -23,11 +23,11 @@ public final class C3233 extends AbstractC3226 {
     @Override // com.google.gson.internal.AbstractC3226
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final Object mo7337(Class cls) {
-        String strM13507 = C8060.m13507(cls);
-        if (strM13507 == null) {
+        String strM13519 = C8064.m13519(cls);
+        if (strM13519 == null) {
             return this.f10888.invoke(this.f10887, cls);
         }
-        C5880.m11224("UnsafeAllocator is used for non-instantiable type: ".concat(strM13507));
+        C5919.m11243("UnsafeAllocator is used for non-instantiable type: ".concat(strM13519));
         return null;
     }
 }

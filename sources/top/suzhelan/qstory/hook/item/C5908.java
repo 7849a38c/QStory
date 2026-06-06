@@ -1,74 +1,37 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.os.Bundle;
-import androidx.compose.foundation.C1030;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import java.lang.reflect.Field;
-import kotlin.jvm.internal.AbstractC4394;
-import p064.C6861;
+import de.robv.android.xposed.XposedHelpers;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6293;
+import p032.AbstractC6318;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5908 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ Object f16092;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ Object f16093;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16094;
-
-    public C5908(Class cls, C5876 c5876) {
-        this.f16094 = 1;
-        this.f16093 = cls;
-        this.f16092 = c5876;
-    }
-
-    /* JADX WARN: Removed duplicated region for block: B:51:0x00dc  */
-    /* JADX WARN: Removed duplicated region for block: B:70:0x012d  */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public void afterHookedMethod(de.robv.android.xposed.XC_MethodHook.MethodHookParam r10) throws java.lang.IllegalAccessException, java.lang.reflect.InvocationTargetException {
-        /*
-            Method dump skipped, instruction units count: 394
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: top.suzhelan.qstory.hook.item.C5908.afterHookedMethod(de.robv.android.xposed.XC_MethodHook$MethodHookParam):void");
-    }
-
-    public void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) throws IllegalAccessException {
-        switch (this.f16094) {
-            case 2:
-                AbstractC3056.m6668(-3540643140130328243L);
-                methodHookParam.getClass();
-                Object obj = ((Field) this.f16092).get(methodHookParam.thisObject);
-                Bundle bundle = obj instanceof Bundle ? (Bundle) obj : null;
-                if (bundle != null && AbstractC4394.m8917(bundle.getString(AbstractC3056.m6668(-3540636714859253427L)), AbstractC3056.m6668(-3540636663319645875L)) && C5946.f16131 != null) {
-                    methodHookParam.setResult(Boolean.FALSE);
-                    new C6861(new C1030(bundle, (C5946) this.f16093)).start();
-                }
-                break;
-            default:
-                super.beforeHookedMethod(methodHookParam);
-                break;
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子楪世苏兰哲;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5908 extends AbstractC6293 {
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC3056.m6668(-3937693744397288871L);
+        classLoader.getClass();
+        try {
+            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937731930951517607L));
+            C5909 c5909 = new C5909(0);
+            XposedHelpers.findAndHookMethod(clsM11838, AbstractC3056.m6668(-3937731660368577959L), new Object[]{String.class, Boolean.TYPE, c5909});
+            XposedHelpers.findAndHookMethod(clsM11838, AbstractC3056.m6668(-3937731587354133927L), new Object[]{String.class, c5909});
+        } catch (Exception unused) {
+        }
+        try {
+            XposedHelpers.findAndHookMethod(AbstractC6318.m11838(AbstractC3056.m6668(-3937731552994395559L)), AbstractC3056.m6668(-3937730990353679783L), new Object[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937731286706423207L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937731192217142695L)), AbstractC6318.m11838(AbstractC3056.m6668(-3937731041893287335L)), new C5909(1)});
+        } catch (Exception unused2) {
         }
     }
 
-    public /* synthetic */ C5908(Object obj, int i, Object obj2) {
-        this.f16094 = i;
-        this.f16092 = obj;
-        this.f16093 = obj2;
-    }
-
-    public C5908(Field field, C5946 c5946, ClassLoader classLoader) {
-        this.f16094 = 2;
-        this.f16092 = field;
-        this.f16093 = c5946;
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937732111340144039L);
     }
 }

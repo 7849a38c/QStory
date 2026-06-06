@@ -5,16 +5,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1", f = "SnapshotFlow.kt", l = {476, 479, 484}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.runtime.SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1", f = "SnapshotFlow.kt", l = {476, 479, 484}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u000e\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0003\u001a\u00020\u0002\"\u0004\b\u0000\u0010\u0000*\b\u0012\u0004\u0012\u00028\u00000\u0001H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"T", "Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/flow/飘花落叶言子楪苏世兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6539 $block;
+final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6542 $block;
     final /* synthetic */ C1329 $externalManager;
     private /* synthetic */ Object L$0;
     Object L$1;
@@ -23,10 +23,10 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(C1329 c1329, InterfaceC6539 interfaceC6539, InterfaceC4356<? super SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1> interfaceC4356) {
+    public SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1(C1329 c1329, InterfaceC6542 interfaceC6542, InterfaceC4356<? super SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1> interfaceC4356) {
         super(2, interfaceC4356);
         this.$externalManager = c1329;
-        this.$block = interfaceC6539;
+        this.$block = interfaceC6542;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -36,7 +36,7 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
         return snapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5317 interfaceC5317, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1) create(interfaceC5317, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -119,7 +119,7 @@ final class SnapshotStateKt__SnapshotFlowKt$snapshotFlowImpl$1 extends SuspendLa
             goto La6
         L25:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
             return r5
         L2b:
             java.lang.Object r1 = r9.L$3

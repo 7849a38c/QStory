@@ -19,9 +19,6 @@ import kotlin.reflect.jvm.internal.impl.name.C4687;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.sequences.AbstractC5121;
 import net.bytebuddy.pool.TypePool;
-import p052.InterfaceC6534;
-import p052.InterfaceC6535;
-import p052.InterfaceC6536;
 import p052.InterfaceC6537;
 import p052.InterfaceC6538;
 import p052.InterfaceC6539;
@@ -42,13 +39,16 @@ import p052.InterfaceC6553;
 import p052.InterfaceC6554;
 import p052.InterfaceC6555;
 import p052.InterfaceC6556;
-import p053.AbstractC6557;
-import p253.AbstractC8186;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p052.InterfaceC6558;
+import p052.InterfaceC6559;
+import p053.AbstractC6560;
+import p253.AbstractC8189;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4430 {
 
@@ -67,25 +67,25 @@ public abstract class AbstractC4430 {
     static {
         C4396 c4396 = AbstractC4395.f12971;
         int i = 0;
-        List<InterfaceC5092> listM13658 = AbstractC8186.m13658(c4396.mo8927(Boolean.TYPE), c4396.mo8927(Byte.TYPE), c4396.mo8927(Character.TYPE), c4396.mo8927(Double.TYPE), c4396.mo8927(Float.TYPE), c4396.mo8927(Integer.TYPE), c4396.mo8927(Long.TYPE), c4396.mo8927(Short.TYPE));
-        f13051 = listM13658;
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM13658, 10));
-        for (InterfaceC5092 interfaceC5092 : listM13658) {
-            arrayList.add(new Pair(AbstractC6557.m12027(interfaceC5092), AbstractC6557.m12028(interfaceC5092)));
+        List<InterfaceC5092> listM13659 = AbstractC8189.m13659(c4396.mo8927(Boolean.TYPE), c4396.mo8927(Byte.TYPE), c4396.mo8927(Character.TYPE), c4396.mo8927(Double.TYPE), c4396.mo8927(Float.TYPE), c4396.mo8927(Integer.TYPE), c4396.mo8927(Long.TYPE), c4396.mo8927(Short.TYPE));
+        f13051 = listM13659;
+        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM13659, 10));
+        for (InterfaceC5092 interfaceC5092 : listM13659) {
+            arrayList.add(new Pair(AbstractC6560.m12026(interfaceC5092), AbstractC6560.m12027(interfaceC5092)));
         }
         f13050 = AbstractC4338.m8783(arrayList);
         List<InterfaceC5092> list = f13051;
         ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(list, 10));
         for (InterfaceC5092 interfaceC50922 : list) {
-            arrayList2.add(new Pair(AbstractC6557.m12028(interfaceC50922), AbstractC6557.m12027(interfaceC50922)));
+            arrayList2.add(new Pair(AbstractC6560.m12027(interfaceC50922), AbstractC6560.m12026(interfaceC50922)));
         }
         f13049 = AbstractC4338.m8783(arrayList2);
-        List listM136582 = AbstractC8186.m13658(InterfaceC6539.class, InterfaceC6554.class, InterfaceC6550.class, InterfaceC6547.class, InterfaceC6548.class, InterfaceC6541.class, InterfaceC6540.class, InterfaceC6543.class, InterfaceC6544.class, InterfaceC6542.class, InterfaceC6538.class, InterfaceC6537.class, InterfaceC6536.class, InterfaceC6535.class, InterfaceC6534.class, InterfaceC6552.class, InterfaceC6551.class, InterfaceC6555.class, InterfaceC6556.class, InterfaceC6553.class, InterfaceC6546.class, InterfaceC6545.class, InterfaceC6549.class);
-        ArrayList arrayList3 = new ArrayList(AbstractC4344.m8832(listM136582, 10));
-        for (Object obj : listM136582) {
+        List listM136592 = AbstractC8189.m13659(InterfaceC6542.class, InterfaceC6557.class, InterfaceC6553.class, InterfaceC6550.class, InterfaceC6551.class, InterfaceC6544.class, InterfaceC6543.class, InterfaceC6546.class, InterfaceC6547.class, InterfaceC6545.class, InterfaceC6541.class, InterfaceC6540.class, InterfaceC6539.class, InterfaceC6538.class, InterfaceC6537.class, InterfaceC6555.class, InterfaceC6554.class, InterfaceC6558.class, InterfaceC6559.class, InterfaceC6556.class, InterfaceC6549.class, InterfaceC6548.class, InterfaceC6552.class);
+        ArrayList arrayList3 = new ArrayList(AbstractC4344.m8832(listM136592, 10));
+        for (Object obj : listM136592) {
             int i2 = i + 1;
             if (i < 0) {
-                AbstractC8186.m13661();
+                AbstractC8189.m13662();
                 throw null;
             }
             arrayList3.add(new Pair((Class) obj, Integer.valueOf(i)));
@@ -186,7 +186,7 @@ public abstract class AbstractC4430 {
                 }
                 break;
         }
-        C5880.m11230(AbstractC9029.m14588(cls, "Unsupported primitive type: "));
+        C5919.m11249(AbstractC9032.m14590(cls, "Unsupported primitive type: "));
         return null;
     }
 
@@ -194,11 +194,11 @@ public abstract class AbstractC4430 {
     public static final C4687 m8987(Class cls) {
         cls.getClass();
         if (cls.isPrimitive()) {
-            C5880.m11230(AbstractC9029.m14588(cls, "Can't compute ClassId for primitive type: "));
+            C5919.m11249(AbstractC9032.m14590(cls, "Can't compute ClassId for primitive type: "));
             return null;
         }
         if (cls.isArray()) {
-            C5880.m11230(AbstractC9029.m14588(cls, "Can't compute ClassId for array type: "));
+            C5919.m11249(AbstractC9032.m14590(cls, "Can't compute ClassId for array type: "));
             return null;
         }
         if (cls.getEnclosingMethod() != null || cls.getEnclosingConstructor() != null || cls.getSimpleName().length() == 0) {

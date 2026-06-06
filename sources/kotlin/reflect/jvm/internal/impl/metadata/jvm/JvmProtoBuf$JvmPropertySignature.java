@@ -11,15 +11,15 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6910;
-import p071.C6911;
-import p071.C6912;
 import p071.C6913;
+import p071.C6914;
+import p071.C6915;
+import p071.C6916;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class JvmProtoBuf$JvmPropertySignature extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(2);
+    public static InterfaceC4698 PARSER = new C6916(2);
     private static final JvmProtoBuf$JvmPropertySignature defaultInstance;
     private int bitField0_;
     private JvmProtoBuf$JvmMethodSignature delegateMethod_;
@@ -50,48 +50,48 @@ public final class JvmProtoBuf$JvmPropertySignature extends GeneratedMessageLite
                     int iM9397 = c4708.m9397();
                     if (iM9397 != 0) {
                         if (iM9397 == 10) {
-                            C6912 builder = (this.bitField0_ & 1) == 1 ? this.field_.toBuilder() : null;
+                            C6915 builder = (this.bitField0_ & 1) == 1 ? this.field_.toBuilder() : null;
                             JvmProtoBuf$JvmFieldSignature jvmProtoBuf$JvmFieldSignature = (JvmProtoBuf$JvmFieldSignature) c4708.m9390(JvmProtoBuf$JvmFieldSignature.PARSER, c4725);
                             this.field_ = jvmProtoBuf$JvmFieldSignature;
                             if (builder != null) {
-                                builder.m12183(jvmProtoBuf$JvmFieldSignature);
-                                this.field_ = builder.m12184();
+                                builder.m12182(jvmProtoBuf$JvmFieldSignature);
+                                this.field_ = builder.m12183();
                             }
                             this.bitField0_ |= 1;
                         } else if (iM9397 == 18) {
-                            C6911 builder2 = (this.bitField0_ & 2) == 2 ? this.syntheticMethod_.toBuilder() : null;
+                            C6914 builder2 = (this.bitField0_ & 2) == 2 ? this.syntheticMethod_.toBuilder() : null;
                             JvmProtoBuf$JvmMethodSignature jvmProtoBuf$JvmMethodSignature = (JvmProtoBuf$JvmMethodSignature) c4708.m9390(JvmProtoBuf$JvmMethodSignature.PARSER, c4725);
                             this.syntheticMethod_ = jvmProtoBuf$JvmMethodSignature;
                             if (builder2 != null) {
-                                builder2.m12181(jvmProtoBuf$JvmMethodSignature);
-                                this.syntheticMethod_ = builder2.m12182();
+                                builder2.m12180(jvmProtoBuf$JvmMethodSignature);
+                                this.syntheticMethod_ = builder2.m12181();
                             }
                             this.bitField0_ |= 2;
                         } else if (iM9397 == 26) {
-                            C6911 builder3 = (this.bitField0_ & 4) == 4 ? this.getter_.toBuilder() : null;
+                            C6914 builder3 = (this.bitField0_ & 4) == 4 ? this.getter_.toBuilder() : null;
                             JvmProtoBuf$JvmMethodSignature jvmProtoBuf$JvmMethodSignature2 = (JvmProtoBuf$JvmMethodSignature) c4708.m9390(JvmProtoBuf$JvmMethodSignature.PARSER, c4725);
                             this.getter_ = jvmProtoBuf$JvmMethodSignature2;
                             if (builder3 != null) {
-                                builder3.m12181(jvmProtoBuf$JvmMethodSignature2);
-                                this.getter_ = builder3.m12182();
+                                builder3.m12180(jvmProtoBuf$JvmMethodSignature2);
+                                this.getter_ = builder3.m12181();
                             }
                             this.bitField0_ |= 4;
                         } else if (iM9397 == 34) {
-                            C6911 builder4 = (this.bitField0_ & 8) == 8 ? this.setter_.toBuilder() : null;
+                            C6914 builder4 = (this.bitField0_ & 8) == 8 ? this.setter_.toBuilder() : null;
                             JvmProtoBuf$JvmMethodSignature jvmProtoBuf$JvmMethodSignature3 = (JvmProtoBuf$JvmMethodSignature) c4708.m9390(JvmProtoBuf$JvmMethodSignature.PARSER, c4725);
                             this.setter_ = jvmProtoBuf$JvmMethodSignature3;
                             if (builder4 != null) {
-                                builder4.m12181(jvmProtoBuf$JvmMethodSignature3);
-                                this.setter_ = builder4.m12182();
+                                builder4.m12180(jvmProtoBuf$JvmMethodSignature3);
+                                this.setter_ = builder4.m12181();
                             }
                             this.bitField0_ |= 8;
                         } else if (iM9397 == 42) {
-                            C6911 builder5 = (this.bitField0_ & 16) == 16 ? this.delegateMethod_.toBuilder() : null;
+                            C6914 builder5 = (this.bitField0_ & 16) == 16 ? this.delegateMethod_.toBuilder() : null;
                             JvmProtoBuf$JvmMethodSignature jvmProtoBuf$JvmMethodSignature4 = (JvmProtoBuf$JvmMethodSignature) c4708.m9390(JvmProtoBuf$JvmMethodSignature.PARSER, c4725);
                             this.delegateMethod_ = jvmProtoBuf$JvmMethodSignature4;
                             if (builder5 != null) {
-                                builder5.m12181(jvmProtoBuf$JvmMethodSignature4);
-                                this.delegateMethod_ = builder5.m12182();
+                                builder5.m12180(jvmProtoBuf$JvmMethodSignature4);
+                                this.delegateMethod_ = builder5.m12181();
                             }
                             this.bitField0_ |= 16;
                         } else if (!parseUnknownField(c4708, c4707M9375, c4725, iM9397)) {
@@ -139,10 +139,10 @@ public final class JvmProtoBuf$JvmPropertySignature extends GeneratedMessageLite
         this.delegateMethod_ = JvmProtoBuf$JvmMethodSignature.getDefaultInstance();
     }
 
-    public static C6910 newBuilder(JvmProtoBuf$JvmPropertySignature jvmProtoBuf$JvmPropertySignature) {
-        C6910 c6910NewBuilder = newBuilder();
-        c6910NewBuilder.m12179(jvmProtoBuf$JvmPropertySignature);
-        return c6910NewBuilder;
+    public static C6913 newBuilder(JvmProtoBuf$JvmPropertySignature jvmProtoBuf$JvmPropertySignature) {
+        C6913 c6913NewBuilder = newBuilder();
+        c6913NewBuilder.m12178(jvmProtoBuf$JvmPropertySignature);
+        return c6913NewBuilder;
     }
 
     public JvmProtoBuf$JvmMethodSignature getDelegateMethod() {
@@ -254,17 +254,17 @@ public final class JvmProtoBuf$JvmPropertySignature extends GeneratedMessageLite
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6910 newBuilderForType() {
+    public C6913 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6910 toBuilder() {
+    public C6913 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6910 newBuilder() {
-        return C6910.m12178();
+    public static C6913 newBuilder() {
+        return C6913.m12177();
     }
 
     private JvmProtoBuf$JvmPropertySignature(AbstractC4728 abstractC4728) {

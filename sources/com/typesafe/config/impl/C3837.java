@@ -7,13 +7,13 @@ import java.util.ArrayList;
 import java.util.EnumMap;
 import java.util.Iterator;
 import java.util.List;
-import p007.AbstractC6133;
-import p250.InterfaceC8156;
+import p007.AbstractC6136;
+import p250.InterfaceC8160;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3837 implements InterfaceC8156 {
+public final class C3837 implements InterfaceC8160 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final String f12049;
@@ -116,7 +116,7 @@ public final class C3837 implements InterfaceC8156 {
             if (strM82232.startsWith("merge of ")) {
                 strM82232 = strM82232.substring(9);
             }
-            strM11548 = AbstractC6133.m11548("merge of ", strM8223, ",", strM82232);
+            strM11548 = AbstractC6136.m11548("merge of ", strM8223, ",", strM82232);
             i = -1;
             iMax = -1;
         }
@@ -139,13 +139,13 @@ public final class C3837 implements InterfaceC8156 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static InterfaceC8156 m8221(ArrayList arrayList) {
+    public static InterfaceC8160 m8221(ArrayList arrayList) {
         if (arrayList.isEmpty()) {
             C2941.m6350("can't merge empty list of origins");
             return null;
         }
         if (arrayList.size() == 1) {
-            return (InterfaceC8156) arrayList.iterator().next();
+            return (InterfaceC8160) arrayList.iterator().next();
         }
         if (arrayList.size() == 2) {
             Iterator it = arrayList.iterator();
@@ -154,10 +154,10 @@ public final class C3837 implements InterfaceC8156 {
         ArrayList arrayList2 = new ArrayList(arrayList.size());
         Iterator it2 = arrayList.iterator();
         while (it2.hasNext()) {
-            arrayList2.add((C3837) ((InterfaceC8156) it2.next()));
+            arrayList2.add((C3837) ((InterfaceC8160) it2.next()));
         }
         while (arrayList2.size() > 2) {
-            C3837 c3837 = (C3837) AbstractC6133.m11555(1, arrayList2);
+            C3837 c3837 = (C3837) AbstractC6136.m11555(1, arrayList2);
             arrayList2.remove(arrayList2.size() - 1);
             C3837 c38372 = (C3837) arrayList2.get(arrayList2.size() - 1);
             arrayList2.remove(arrayList2.size() - 1);
@@ -179,13 +179,13 @@ public final class C3837 implements InterfaceC8156 {
     }
 
     public final int hashCode() {
-        int iHashCode = (this.f12051.hashCode() + ((((AbstractC6133.m11539(41, 41, this.f12054) + this.f12053) * 41) + this.f12052) * 41)) * 41;
+        int iHashCode = (this.f12051.hashCode() + ((((AbstractC6136.m11539(41, 41, this.f12054) + this.f12053) * 41) + this.f12052) * 41)) * 41;
         String str = this.f12050;
         if (str != null) {
-            iHashCode = AbstractC6133.m11539(iHashCode, 41, str);
+            iHashCode = AbstractC6136.m11539(iHashCode, 41, str);
         }
         String str2 = this.f12049;
-        return str2 != null ? AbstractC6133.m11539(iHashCode, 41, str2) : iHashCode;
+        return str2 != null ? AbstractC6136.m11539(iHashCode, 41, str2) : iHashCode;
     }
 
     public final String toString() {

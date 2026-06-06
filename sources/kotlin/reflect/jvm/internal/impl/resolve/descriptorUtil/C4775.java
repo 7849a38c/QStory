@@ -7,12 +7,12 @@ import kotlin.collections.AbstractC4344;
 import kotlin.collections.EmptyList;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4455;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
-import p079.C6975;
-import p103.InterfaceC7268;
+import p079.C6978;
+import p103.InterfaceC7271;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4775 implements InterfaceC7268 {
+public final class C4775 implements InterfaceC7271 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final C4775 f13910 = new C4775(0);
@@ -24,18 +24,18 @@ public final class C4775 implements InterfaceC7268 {
         this.f13911 = i;
     }
 
-    @Override // p103.InterfaceC7268
+    @Override // p103.InterfaceC7271
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
     public final Iterable mo4150(Object obj) {
         Collection collectionMo9040;
         switch (this.f13911) {
             case 0:
                 int i = AbstractC4772.f13905;
-                Collection collectionMo90402 = ((C6975) ((InterfaceC4455) obj)).mo9040();
+                Collection collectionMo90402 = ((C6978) ((InterfaceC4455) obj)).mo9040();
                 ArrayList arrayList = new ArrayList(AbstractC4344.m8832(collectionMo90402, 10));
                 Iterator it = ((ArrayList) collectionMo90402).iterator();
                 while (it.hasNext()) {
-                    arrayList.add(((C6975) ((InterfaceC4455) it.next())).mo9012());
+                    arrayList.add(((C6978) ((InterfaceC4455) it.next())).mo9012());
                 }
                 return arrayList;
             default:

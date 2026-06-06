@@ -1,24 +1,26 @@
 package p277;
 
+import android.app.Activity;
 import com.davemorrissey.labs.subscaleview.R;
-import io.ktor.client.plugins.AbstractC3932;
+import com.kongzue.dialogx.util.views.C3761;
+import p000.AbstractC6087;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲苏子世兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8358 extends AbstractC3932 {
+public final class C8358 extends AbstractC6087 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ int f23042;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final /* synthetic */ int f23041;
 
     public /* synthetic */ C8358(int i) {
-        this.f23042 = i;
+        this.f23041 = i;
     }
 
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public final int mo8327(boolean z) {
-        switch (this.f23042) {
+    @Override // p000.AbstractC6087
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏 */
+    public final int mo11429(boolean z) {
+        switch (this.f23041) {
             case 0:
                 if (z) {
                 }
@@ -28,49 +30,14 @@ public final class C8358 extends AbstractC3932 {
                 }
                 break;
         }
-        return R.mipmap.img_dialogx_bottom_menu_material_item_non_select;
+        return R.color.black;
     }
 
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
-    public final int mo8328(boolean z) {
-        switch (this.f23042) {
-            case 0:
-                if (z) {
-                }
-                break;
-            default:
-                if (z) {
-                }
-                break;
+    @Override // p000.AbstractC6087
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲 */
+    public final C3761 mo11430(Activity activity) {
+        switch (this.f23041) {
         }
-        return R.color.white90;
-    }
-
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final int mo8330(boolean z) {
-        switch (this.f23042) {
-            case 0:
-                return z ? R.layout.layout_dialogx_bottom_material : R.layout.layout_dialogx_bottom_material_dark;
-            default:
-                return z ? R.layout.layout_dialogx_bottom_material_you : R.layout.layout_dialogx_bottom_material_you_dark;
-        }
-    }
-
-    @Override // io.ktor.client.plugins.AbstractC3932
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final int mo8331(boolean z) {
-        switch (this.f23042) {
-            case 0:
-                if (z) {
-                }
-                break;
-            default:
-                if (z) {
-                }
-                break;
-        }
-        return R.drawable.rect_dialogx_material_menu_split_divider_night;
+        return new C3761(activity);
     }
 }

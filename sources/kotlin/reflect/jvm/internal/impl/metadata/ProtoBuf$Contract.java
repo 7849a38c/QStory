@@ -14,13 +14,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6944;
+import p071.C6916;
+import p075.C6947;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Contract extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(8);
+    public static InterfaceC4698 PARSER = new C6916(8);
     private static final ProtoBuf$Contract defaultInstance;
     private List<ProtoBuf$Effect> effect_;
     private byte memoizedIsInitialized;
@@ -99,10 +99,10 @@ public final class ProtoBuf$Contract extends GeneratedMessageLite implements Int
         this.effect_ = Collections.EMPTY_LIST;
     }
 
-    public static C6944 newBuilder() {
-        C6944 c6944 = new C6944();
-        c6944.f18547 = Collections.EMPTY_LIST;
-        return c6944;
+    public static C6947 newBuilder() {
+        C6947 c6947 = new C6947();
+        c6947.f18548 = Collections.EMPTY_LIST;
+        return c6947;
     }
 
     public ProtoBuf$Effect getEffect(int i) {
@@ -171,19 +171,19 @@ public final class ProtoBuf$Contract extends GeneratedMessageLite implements Int
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6944 newBuilderForType() {
+    public C6947 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6944 toBuilder() {
+    public C6947 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6944 newBuilder(ProtoBuf$Contract protoBuf$Contract) {
-        C6944 c6944NewBuilder = newBuilder();
-        c6944NewBuilder.m12213(protoBuf$Contract);
-        return c6944NewBuilder;
+    public static C6947 newBuilder(ProtoBuf$Contract protoBuf$Contract) {
+        C6947 c6947NewBuilder = newBuilder();
+        c6947NewBuilder.m12212(protoBuf$Contract);
+        return c6947NewBuilder;
     }
 
     private ProtoBuf$Contract(AbstractC4728 abstractC4728) {

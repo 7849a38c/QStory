@@ -16,17 +16,17 @@ import java.util.Iterator;
 import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
 import net.bytebuddy.jar.asm.Opcodes;
-import p052.InterfaceC6539;
-import p253.AbstractC8186;
+import p052.InterfaceC6542;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: com.equationl.ncnnandroidppocr.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3070 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC5183 f9825 = AbstractC5186.m10210(new InterfaceC6539() { // from class: com.equationl.ncnnandroidppocr.OCR$ocrNative$2
-        @Override // p052.InterfaceC6539
+    public final InterfaceC5183 f9825 = AbstractC5186.m10210(new InterfaceC6542() { // from class: com.equationl.ncnnandroidppocr.OCR$ocrNative$2
+        @Override // p052.InterfaceC6542
         public final OCRNative invoke() {
             return new OCRNative();
         }
@@ -69,7 +69,7 @@ public final class C3070 {
                 int i3 = i2 + 1;
                 if (i2 < 0) {
                     ?? r17 = ocrResult2;
-                    AbstractC8186.m13661();
+                    AbstractC8189.m13662();
                     throw r17;
                 }
                 OcrTextLineResult ocrTextLineResult = (OcrTextLineResult) obj;

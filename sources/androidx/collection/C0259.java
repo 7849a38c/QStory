@@ -4,10 +4,10 @@ import bsh.C2632;
 import java.util.Iterator;
 import java.util.Map;
 import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0259 implements Iterator, Map.Entry {
 
@@ -31,7 +31,7 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final boolean equals(Object obj) {
         if (!this.f938) {
-            C5880.m11233("This container does not support retaining Map.Entry objects");
+            C5919.m11250("This container does not support retaining Map.Entry objects");
             return false;
         }
         if (obj instanceof Map.Entry) {
@@ -51,7 +51,7 @@ public final class C0259 implements Iterator, Map.Entry {
         if (this.f938) {
             return this.f936.m861(this.f937);
         }
-        C5880.m11233("This container does not support retaining Map.Entry objects");
+        C5919.m11250("This container does not support retaining Map.Entry objects");
         return null;
     }
 
@@ -60,7 +60,7 @@ public final class C0259 implements Iterator, Map.Entry {
         if (this.f938) {
             return this.f936.m870(this.f937);
         }
-        C5880.m11233("This container does not support retaining Map.Entry objects");
+        C5919.m11250("This container does not support retaining Map.Entry objects");
         return null;
     }
 
@@ -72,7 +72,7 @@ public final class C0259 implements Iterator, Map.Entry {
     @Override // java.util.Map.Entry
     public final int hashCode() {
         if (!this.f938) {
-            C5880.m11233("This container does not support retaining Map.Entry objects");
+            C5919.m11250("This container does not support retaining Map.Entry objects");
             return 0;
         }
         int i = this.f937;
@@ -110,7 +110,7 @@ public final class C0259 implements Iterator, Map.Entry {
         if (this.f938) {
             return this.f936.mo869(this.f937, obj);
         }
-        C5880.m11233("This container does not support retaining Map.Entry objects");
+        C5919.m11250("This container does not support retaining Map.Entry objects");
         return null;
     }
 

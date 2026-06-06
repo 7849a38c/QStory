@@ -3,13 +3,13 @@ package io.ktor.util.pipeline;
 import kotlin.Result;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.InterfaceC4359;
-import p063.InterfaceC6859;
-import top.suzhelan.qstory.hook.item.C5880;
+import p063.InterfaceC6862;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.util.pipeline.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4199 implements InterfaceC4356, InterfaceC6859 {
+public final class C4199 implements InterfaceC4356, InterfaceC6862 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ C4200 f12677;
@@ -21,8 +21,8 @@ public final class C4199 implements InterfaceC4356, InterfaceC6859 {
         this.f12677 = c4200;
     }
 
-    @Override // p063.InterfaceC6859
-    public final InterfaceC6859 getCallerFrame() {
+    @Override // p063.InterfaceC6862
+    public final InterfaceC6862 getCallerFrame() {
         InterfaceC4356 interfaceC4356 = C4202.f12686;
         int i = this.f12678;
         C4200 c4200 = this.f12677;
@@ -43,8 +43,8 @@ public final class C4199 implements InterfaceC4356, InterfaceC6859 {
             } catch (Throwable unused) {
             }
         }
-        if (interfaceC4356 instanceof InterfaceC6859) {
-            return (InterfaceC6859) interfaceC4356;
+        if (interfaceC4356 instanceof InterfaceC6862) {
+            return (InterfaceC6862) interfaceC4356;
         }
         return null;
     }
@@ -67,7 +67,7 @@ public final class C4199 implements InterfaceC4356, InterfaceC6859 {
             }
             i2 = i3;
         }
-        C5880.m11233("Not started");
+        C5919.m11250("Not started");
         return null;
     }
 

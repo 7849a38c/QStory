@@ -1,44 +1,25 @@
 package p166;
 
-import android.graphics.Rect;
-import android.text.method.TransformationMethod;
-import android.view.View;
-import p167.C7708;
+import android.text.Editable;
+import p167.C7701;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C7683 implements TransformationMethod {
+/* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C7683 extends Editable.Factory {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final TransformationMethod f20873;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static Class f20867;
 
-    public C7683(TransformationMethod transformationMethod) {
-        this.f20873 = transformationMethod;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static volatile C7683 f20868;
 
-    @Override // android.text.method.TransformationMethod
-    public final CharSequence getTransformation(CharSequence charSequence, View view) {
-        if (view.isInEditMode()) {
-            return charSequence;
-        }
-        TransformationMethod transformationMethod = this.f20873;
-        if (transformationMethod != null) {
-            charSequence = transformationMethod.getTransformation(charSequence, view);
-        }
-        if (charSequence == null || C7708.m12967().m12970() != 1) {
-            return charSequence;
-        }
-        C7708 c7708M12967 = C7708.m12967();
-        c7708M12967.getClass();
-        return c7708M12967.m12973(0, charSequence.length(), 0, charSequence);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static final Object f20869 = new Object();
 
-    @Override // android.text.method.TransformationMethod
-    public final void onFocusChanged(View view, CharSequence charSequence, boolean z, int i, Rect rect) {
-        TransformationMethod transformationMethod = this.f20873;
-        if (transformationMethod != null) {
-            transformationMethod.onFocusChanged(view, charSequence, z, i, rect);
-        }
+    @Override // android.text.Editable.Factory
+    public final Editable newEditable(CharSequence charSequence) {
+        Class cls = f20867;
+        return cls != null ? new C7701(cls, charSequence) : super.newEditable(charSequence);
     }
 }

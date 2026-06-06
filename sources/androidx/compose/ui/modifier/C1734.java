@@ -7,10 +7,10 @@ import androidx.compose.ui.node.AbstractC1788;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.C1768;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p210.AbstractC7931;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.modifier.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1734 {
 
@@ -56,7 +56,7 @@ public final class C1734 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static void m3135(AbstractC2128 abstractC2128, C1732 c1732) {
         if (!abstractC2128.f6291.f6278) {
-            AbstractC7931.m13382("visitSubtreeIf called on an unattached node");
+            AbstractC7935.m13395("visitSubtreeIf called on an unattached node");
         }
         C1224 c1224 = new C1224(0, new AbstractC2128[16]);
         AbstractC2128 abstractC21282 = abstractC2128.f6291;

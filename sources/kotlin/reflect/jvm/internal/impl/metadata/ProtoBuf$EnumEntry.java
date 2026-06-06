@@ -14,13 +14,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.C4725;
 import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6943;
+import p071.C6916;
+import p075.C6946;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$EnumEntry extends GeneratedMessageLite.ExtendableMessage<ProtoBuf$EnumEntry> {
-    public static InterfaceC4698 PARSER = new C6913(10);
+    public static InterfaceC4698 PARSER = new C6916(10);
     private static final ProtoBuf$EnumEntry defaultInstance;
     private List<ProtoBuf$Annotation> annotation_;
     private int bitField0_;
@@ -107,10 +107,10 @@ public final class ProtoBuf$EnumEntry extends GeneratedMessageLite.ExtendableMes
         this.annotation_ = Collections.EMPTY_LIST;
     }
 
-    public static C6943 newBuilder() {
-        C6943 c6943 = new C6943();
-        c6943.f18545 = Collections.EMPTY_LIST;
-        return c6943;
+    public static C6946 newBuilder() {
+        C6946 c6946 = new C6946();
+        c6946.f18546 = Collections.EMPTY_LIST;
+        return c6946;
     }
 
     public ProtoBuf$Annotation getAnnotation(int i) {
@@ -196,19 +196,19 @@ public final class ProtoBuf$EnumEntry extends GeneratedMessageLite.ExtendableMes
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6943 newBuilderForType() {
+    public C6946 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite.ExtendableMessage, kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6943 toBuilder() {
+    public C6946 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6943 newBuilder(ProtoBuf$EnumEntry protoBuf$EnumEntry) {
-        C6943 c6943NewBuilder = newBuilder();
-        c6943NewBuilder.m12211(protoBuf$EnumEntry);
-        return c6943NewBuilder;
+    public static C6946 newBuilder(ProtoBuf$EnumEntry protoBuf$EnumEntry) {
+        C6946 c6946NewBuilder = newBuilder();
+        c6946NewBuilder.m12210(protoBuf$EnumEntry);
+        return c6946NewBuilder;
     }
 
     private ProtoBuf$EnumEntry(AbstractC4720 abstractC4720) {

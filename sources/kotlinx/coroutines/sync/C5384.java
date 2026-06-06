@@ -13,12 +13,12 @@ import kotlinx.coroutines.InterfaceC5446;
 import kotlinx.coroutines.internal.AbstractC5352;
 import kotlinx.coroutines.internal.AbstractC5360;
 import kotlinx.coroutines.selects.InterfaceC5367;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.sync.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5384 {
 
@@ -52,7 +52,7 @@ public class C5384 {
     public final C1093 f15011;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f15010 = unsafe.objectFieldOffset(C5384.class.getDeclaredField("head$volatile"));
         f15007 = AtomicLongFieldUpdater.newUpdater(C5384.class, "deqIdx$volatile");
         f15006 = AtomicReferenceFieldUpdater.newUpdater(C5384.class, Object.class, "tail$volatile");
@@ -74,7 +74,7 @@ public class C5384 {
         Object objM10362;
         Unsafe unsafe;
         f15008.getClass();
-        Unsafe unsafe2 = AbstractC8498.f23598;
+        Unsafe unsafe2 = AbstractC8501.f23600;
         long j = f15010;
         C5385 c5385 = (C5385) unsafe2.getObjectVolatile(this, j);
         long andIncrement = f15007.getAndIncrement(this);
@@ -87,7 +87,7 @@ public class C5384 {
             }
             AbstractC5360 abstractC5360M10361 = AbstractC5352.m10361(objM10362);
             while (true) {
-                AbstractC5360 abstractC5360 = (AbstractC5360) AbstractC8498.f23598.getObjectVolatile(this, j);
+                AbstractC5360 abstractC5360 = (AbstractC5360) AbstractC8501.f23600.getObjectVolatile(this, j);
                 if (abstractC5360.f14944 >= abstractC5360M10361.f14944) {
                     break loop0;
                 }
@@ -95,7 +95,7 @@ public class C5384 {
                     break;
                 }
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(this, f15010, abstractC5360, abstractC5360M10361)) {
                         if (abstractC5360.m10385()) {
                             abstractC5360.m10356();
@@ -168,7 +168,7 @@ public class C5384 {
                         break;
                     }
                 } while (!atomicIntegerFieldUpdater.compareAndSet(this, i, 1));
-                C5880.m11228("The number of released permits cannot be greater than 1");
+                C5919.m11251("The number of released permits cannot be greater than 1");
                 return;
             }
             if (andIncrement >= 0) {
@@ -183,7 +183,7 @@ public class C5384 {
         Unsafe unsafe;
         C5384 c5384 = this;
         f15006.getClass();
-        Unsafe unsafe2 = AbstractC8498.f23598;
+        Unsafe unsafe2 = AbstractC8501.f23600;
         long j = f15009;
         C5385 c5385 = (C5385) unsafe2.getObjectVolatile(c5384, j);
         long andIncrement = f15005.getAndIncrement(c5384);
@@ -196,7 +196,7 @@ public class C5384 {
             }
             AbstractC5360 abstractC5360M10361 = AbstractC5352.m10361(objM10362);
             while (true) {
-                AbstractC5360 abstractC5360 = (AbstractC5360) AbstractC8498.f23598.getObjectVolatile(c5384, j);
+                AbstractC5360 abstractC5360 = (AbstractC5360) AbstractC8501.f23600.getObjectVolatile(c5384, j);
                 if (abstractC5360.f14944 >= abstractC5360M10361.f14944) {
                     c5384 = this;
                     break loop0;
@@ -205,7 +205,7 @@ public class C5384 {
                     break;
                 }
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     c5384 = this;
                     if (unsafe.compareAndSwapObject(c5384, f15009, abstractC5360, abstractC5360M10361)) {
                         if (abstractC5360.m10385()) {

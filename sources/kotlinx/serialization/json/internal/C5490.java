@@ -3,11 +3,11 @@ package kotlinx.serialization.json.internal;
 import androidx.compose.runtime.internal.C1245;
 import com.bumptech.glide.AbstractC3064;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import p088.C7157;
-import p091.InterfaceC7187;
+import p088.C7160;
+import p091.InterfaceC7190;
 
 /* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5490 extends AbstractC3064 {
 
@@ -26,10 +26,10 @@ public final class C5490 extends AbstractC3064 {
     public C5490(C5498 c5498, String str) {
         this.f15176 = c5498;
         this.f15174 = str;
-        this.f15173 = c5498.f15210.f19131;
+        this.f15173 = c5498.f15210.f19132;
     }
 
-    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7182
+    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏 */
     public void mo6790(int i) {
         switch (this.f15175) {
@@ -42,18 +42,18 @@ public final class C5490 extends AbstractC3064 {
         }
     }
 
-    @Override // p090.InterfaceC7182
+    @Override // p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C1245 mo10641() {
         switch (this.f15175) {
             case 0:
-                return this.f15176.f15210.f19131;
+                return this.f15176.f15210.f19132;
             default:
                 return (C1245) this.f15173;
         }
     }
 
-    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7182
+    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
     public void mo6810(byte b) {
         switch (this.f15175) {
@@ -66,7 +66,7 @@ public final class C5490 extends AbstractC3064 {
         }
     }
 
-    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7182
+    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
     public void mo6812(short s) {
         switch (this.f15175) {
@@ -79,13 +79,13 @@ public final class C5490 extends AbstractC3064 {
         }
     }
 
-    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7182
+    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪 */
     public void mo6813(String str) {
         switch (this.f15175) {
             case 0:
                 str.getClass();
-                this.f15176.mo10676(this.f15174, new C7157(str, false, (InterfaceC7187) this.f15173));
+                this.f15176.mo10676(this.f15174, new C7160(str, false, (InterfaceC7190) this.f15173));
                 break;
             default:
                 super.mo6813(str);
@@ -96,10 +96,10 @@ public final class C5490 extends AbstractC3064 {
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
     public void m10642(String str) {
         str.getClass();
-        this.f15176.mo10676(this.f15174, new C7157(str, false, null));
+        this.f15176.mo10676(this.f15174, new C7160(str, false, null));
     }
 
-    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7182
+    @Override // com.bumptech.glide.AbstractC3064, p090.InterfaceC7185
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
     public void mo6817(long j) {
         switch (this.f15175) {
@@ -112,9 +112,9 @@ public final class C5490 extends AbstractC3064 {
         }
     }
 
-    public C5490(C5498 c5498, String str, InterfaceC7187 interfaceC7187) {
+    public C5490(C5498 c5498, String str, InterfaceC7190 interfaceC7190) {
         this.f15176 = c5498;
         this.f15174 = str;
-        this.f15173 = interfaceC7187;
+        this.f15173 = interfaceC7190;
     }
 }

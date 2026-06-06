@@ -8,12 +8,12 @@ import java.io.InputStream;
 import java.lang.reflect.Type;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
-import p291.C8529;
-import p291.C8544;
-import p291.InterfaceC8528;
+import p291.C8532;
+import p291.C8547;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC2915 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -115,21 +115,21 @@ public interface InterfaceC2915 {
                 c2894 = new C2894(AbstractC2932.f9292, jSONWriter$FeatureArr);
             }
             Class<?> cls = obj.getClass();
-            InterfaceC8528 interfaceC8528M5981 = c2894.m5981(cls, cls);
-            if (interfaceC8528M5981 instanceof C8529) {
+            InterfaceC8531 interfaceC8531M5981 = c2894.m5981(cls, cls);
+            if (interfaceC8531M5981 instanceof C8532) {
                 JSONWriter$Feature jSONWriter$Feature = JSONWriter$Feature.ReferenceDetection;
                 long j = c2894.f9151;
                 if ((jSONWriter$Feature.mask & j) == 0) {
-                    C8529 c8529 = (C8529) interfaceC8528M5981;
-                    if ((c8529.f23725 & JSONWriter$Feature.WriteClassName.mask) == 0) {
-                        return c8529.mo14071(obj, j);
+                    C8532 c8532 = (C8532) interfaceC8531M5981;
+                    if ((c8532.f23727 & JSONWriter$Feature.WriteClassName.mask) == 0) {
+                        return c8532.mo14073(obj, j);
                     }
                 }
             }
             try {
                 AbstractC2896 abstractC2896M6011 = AbstractC2896.m6011(c2894);
                 try {
-                    interfaceC8528M5981.mo5634(abstractC2896M6011, obj, null, null, c2894.f9151);
+                    interfaceC8531M5981.mo5634(abstractC2896M6011, obj, null, null, c2894.f9151);
                     String string = abstractC2896M6011.toString();
                     abstractC2896M6011.close();
                     if (string != null && !string.isEmpty()) {
@@ -185,7 +185,7 @@ public interface InterfaceC2915 {
                 abstractC2896M6011.f9166 = obj;
                 abstractC2896M6011.f9164 = C2893.f9141;
                 Class<?> cls = obj.getClass();
-                c2894.f9152.m14085(cls, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0).mo5634(abstractC2896M6011, obj, null, null, 0L);
+                c2894.f9152.m14087(cls, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0).mo5634(abstractC2896M6011, obj, null, null, 0L);
             }
             String string = abstractC2896M6011.toString();
             abstractC2896M6011.close();
@@ -261,8 +261,8 @@ public interface InterfaceC2915 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     static String m6317(Object obj) {
         Object obj2;
-        C8544 c8544 = AbstractC2932.f9292;
-        C2894 c2894 = new C2894(c8544);
+        C8547 c8547 = AbstractC2932.f9292;
+        C2894 c2894 = new C2894(c8547);
         try {
             AbstractC2896 abstractC2896M6011 = AbstractC2896.m6011(c2894);
             try {
@@ -277,7 +277,7 @@ public interface InterfaceC2915 {
                             long j = JSONWriter$Feature.FieldBased.mask;
                             obj2 = obj;
                             try {
-                                c8544.m14085(cls, cls, 0 != 0).mo5634(abstractC2896M6011, obj2, null, null, 0L);
+                                c8547.m14087(cls, cls, 0 != 0).mo5634(abstractC2896M6011, obj2, null, null, 0L);
                                 String string = abstractC2896M6011.toString();
                                 abstractC2896M6011.close();
                                 return string;

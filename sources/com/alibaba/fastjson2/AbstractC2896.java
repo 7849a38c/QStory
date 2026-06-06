@@ -25,13 +25,13 @@ import java.util.IdentityHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
-import p007.AbstractC6133;
-import p291.AbstractC8499;
-import p291.C8544;
-import p291.InterfaceC8528;
+import p007.AbstractC6136;
+import p291.AbstractC8502;
+import p291.C8547;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2896 implements Closeable {
 
@@ -196,7 +196,7 @@ public abstract class AbstractC2896 implements Closeable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public static IllegalArgumentException m6009(int i) {
-        return new IllegalArgumentException(AbstractC6133.m11556(i, "Only 4 digits numbers are supported. Provided: "));
+        return new IllegalArgumentException(AbstractC6136.m11556(i, "Only 4 digits numbers are supported. Provided: "));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
@@ -685,7 +685,7 @@ public abstract class AbstractC2896 implements Closeable {
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public final boolean m6027(Object obj) {
         long j = this.f9176.f9151;
-        return ((JSONWriter$Feature.ReferenceDetection.mask & j) == 0 || (j & 144115188075855872L) != 0 || obj == null || C8544.m14084(obj.getClass())) ? false : true;
+        return ((JSONWriter$Feature.ReferenceDetection.mask & j) == 0 || (j & 144115188075855872L) != 0 || obj == null || C8547.m14086(obj.getClass())) ? false : true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
@@ -705,9 +705,9 @@ public abstract class AbstractC2896 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final InterfaceC8528 m6031(Class cls) {
+    public final InterfaceC8531 m6031(Class cls) {
         C2894 c2894 = this.f9176;
-        return c2894.f9152.m14085(cls, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0);
+        return c2894.f9152.m14087(cls, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
@@ -721,9 +721,9 @@ public abstract class AbstractC2896 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final InterfaceC8528 m6034(Class cls, Type type) {
+    public final InterfaceC8531 m6034(Class cls, Type type) {
         C2894 c2894 = this.f9176;
-        return c2894.f9152.m14085(type, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0);
+        return c2894.f9152.m14087(type, cls, (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
@@ -919,7 +919,7 @@ public abstract class AbstractC2896 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */
-    public final String m6042(AbstractC8499 abstractC8499, Object obj) {
+    public final String m6042(AbstractC8502 abstractC8502, Object obj) {
         C2893 c2893;
         IdentityHashMap identityHashMap;
         if (!m6027(obj)) {
@@ -928,13 +928,13 @@ public abstract class AbstractC2896 implements Closeable {
         C2893 c28932 = this.f9164;
         C2893 c28933 = C2893.f9141;
         if (c28932 == c28933) {
-            c2893 = abstractC8499.f23614;
+            c2893 = abstractC8502.f23616;
         } else {
-            String str = abstractC8499.f23625;
-            C2893 c28934 = abstractC8499.f23604;
+            String str = abstractC8502.f23627;
+            C2893 c28934 = abstractC8502.f23606;
             if (c28934 == null) {
                 c28934 = new C2893(c28932, str);
-                abstractC8499.f23604 = c28934;
+                abstractC8502.f23606 = c28934;
             } else if (c28934.f9147 != c28932) {
                 c2893 = new C2893(c28932, str);
             }
@@ -1045,7 +1045,7 @@ public abstract class AbstractC2896 implements Closeable {
         if (i < i4) {
             return i4;
         }
-        throw new JSONLargeObjectException(AbstractC6133.m11559(i, i4, "Maximum array size exceeded. Try enabling LargeObject feature instead. Requested size: ", ", max size: "));
+        throw new JSONLargeObjectException(AbstractC6136.m11559(i, i4, "Maximum array size exceeded. Try enabling LargeObject feature instead. Requested size: ", ", max size: "));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏 */

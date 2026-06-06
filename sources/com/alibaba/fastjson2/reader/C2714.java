@@ -19,10 +19,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.concurrent.ConcurrentMap;
 import java.util.function.Function;
-import p251.C8173;
+import p144.C7546;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰苏哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2714 implements InterfaceC2787 {
 
@@ -266,7 +266,7 @@ public class C2714 implements InterfaceC2787 {
                         }
                         value = this.f8273.mo5424((Collection) value, j);
                     } else if (!cls2.isInstance(value)) {
-                        C8173.m13641("can not convert from ", cls2, " to ", type2);
+                        C7546.m12742("can not convert from ", cls2, " to ", type2);
                         return null;
                     }
                 }

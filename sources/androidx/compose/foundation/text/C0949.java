@@ -23,12 +23,12 @@ import androidx.compose.ui.text.font.InterfaceC1996;
 import com.android.dx.io.Opcodes;
 import io.ktor.util.C4210;
 import kotlin.collections.AbstractC4338;
-import p000.AbstractC6084;
-import p176.AbstractC7736;
-import p205.C7893;
+import p000.AbstractC6087;
+import p176.AbstractC7740;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0949 extends AbstractC2128 implements InterfaceC1783, InterfaceC1773, InterfaceC1791 {
 
@@ -76,7 +76,7 @@ public final class C0949 extends AbstractC2128 implements InterfaceC1783, Interf
         if (c2031 != null) {
             return c2031;
         }
-        AbstractC7736.m13055("Resolved style is not set.");
+        AbstractC7740.m13068("Resolved style is not set.");
         C4210.m8612();
         return null;
     }
@@ -130,9 +130,9 @@ public final class C0949 extends AbstractC2128 implements InterfaceC1783, Interf
             this.f2705 = false;
         }
         int i3 = this.f2704;
-        int iM11420 = i3 != -1 ? AbstractC6084.m11420(i3, C7893.m13299(j), C7893.m13297(j)) : C7893.m13299(j);
+        int iM11420 = i3 != -1 ? AbstractC6087.m11420(i3, C7897.m13312(j), C7897.m13310(j)) : C7897.m13312(j);
         int i4 = this.f2703;
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(C7893.m13295(0, 0, iM11420, i4 != -1 ? AbstractC6084.m11420(i4, C7893.m13299(j), C7893.m13297(j)) : C7893.m13297(j), 3, j));
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(C7897.m13308(0, 0, iM11420, i4 != -1 ? AbstractC6087.m11420(i4, C7897.m13312(j), C7897.m13310(j)) : C7897.m13310(j), 3, j));
         return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C0946(abstractC1724Mo3045, 0));
     }
 

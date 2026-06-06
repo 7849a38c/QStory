@@ -9,11 +9,11 @@ import kotlin.C5175;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0477 implements InterfaceC0513 {
 
@@ -27,7 +27,7 @@ public final class C0477 implements InterfaceC0513 {
     public final InterfaceC1395 f1439;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6554 f1442;
+    public final InterfaceC6557 f1442;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C0478 f1441 = new C0478(this);
@@ -35,8 +35,8 @@ public final class C0477 implements InterfaceC0513 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final C1087 f1440 = new C1087();
 
-    public C0477(InterfaceC6554 interfaceC6554) {
-        this.f1442 = interfaceC6554;
+    public C0477(InterfaceC6557 interfaceC6557) {
+        this.f1442 = interfaceC6557;
         Boolean bool = Boolean.FALSE;
         this.f1439 = AbstractC1367.m2465(bool);
         this.f1438 = AbstractC1367.m2465(bool);
@@ -51,8 +51,8 @@ public final class C0477 implements InterfaceC0513 {
 
     @Override // androidx.compose.foundation.gestures.InterfaceC0513
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object mo1239(MutatePriority mutatePriority, InterfaceC6550 interfaceC6550, ContinuationImpl continuationImpl) {
-        Object objM10503 = AbstractC5398.m10503(new DefaultScrollableState$scroll$2(this, mutatePriority, interfaceC6550, null), continuationImpl);
+    public final Object mo1239(MutatePriority mutatePriority, InterfaceC6553 interfaceC6553, ContinuationImpl continuationImpl) {
+        Object objM10503 = AbstractC5398.m10503(new DefaultScrollableState$scroll$2(this, mutatePriority, interfaceC6553, null), continuationImpl);
         return objM10503 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM10503 : C5175.f14739;
     }
 

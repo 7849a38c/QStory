@@ -6,15 +6,15 @@ import kotlin.collections.AbstractC4343;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
 import kotlin.reflect.jvm.internal.impl.incremental.components.NoLookupLocation;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
-import p052.InterfaceC6539;
-import p101.C7244;
-import p101.C7248;
-import p101.C7258;
-import p101.InterfaceC7250;
+import p052.InterfaceC6542;
+import p101.C7247;
+import p101.C7251;
+import p101.C7261;
+import p101.InterfaceC7253;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4585 implements InterfaceC6539 {
+public final class C4585 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final AbstractC4574 f13369;
@@ -37,37 +37,37 @@ public final class C4585 implements InterfaceC6539 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f13370;
         AbstractC4574 abstractC4574 = this.f13369;
         switch (i) {
             case 0:
-                C7244 c7244 = C7244.f19319;
-                InterfaceC7250.f19339.getClass();
-                C7258 c7258 = C7258.f19359;
-                c7244.getClass();
-                List list = c7244.f19331;
+                C7247 c7247 = C7247.f19320;
+                InterfaceC7253.f19340.getClass();
+                C7261 c7261 = C7261.f19360;
+                c7247.getClass();
+                List list = c7247.f19332;
                 NoLookupLocation noLookupLocation = NoLookupLocation.WHEN_GET_ALL_DESCRIPTORS;
                 LinkedHashSet linkedHashSet = new LinkedHashSet();
-                if (c7244.m12448(C7244.f19327)) {
-                    for (C4690 c4690 : abstractC4574.mo9169(c7244, c7258)) {
-                        c7258.invoke(c4690);
+                if (c7247.m12447(C7247.f19328)) {
+                    for (C4690 c4690 : abstractC4574.mo9169(c7247, c7261)) {
+                        c7261.invoke(c4690);
                         InterfaceC4476 interfaceC4476Mo9165 = abstractC4574.mo9165(c4690, noLookupLocation);
                         if (interfaceC4476Mo9165 != null) {
                             linkedHashSet.add(interfaceC4476Mo9165);
                         }
                     }
                 }
-                if (c7244.m12448(C7244.f19328) && !list.contains(C7248.f19336)) {
-                    for (C4690 c46902 : abstractC4574.mo9171(c7244, c7258)) {
-                        c7258.invoke(c46902);
+                if (c7247.m12447(C7247.f19329) && !list.contains(C7251.f19337)) {
+                    for (C4690 c46902 : abstractC4574.mo9171(c7247, c7261)) {
+                        c7261.invoke(c46902);
                         linkedHashSet.addAll(abstractC4574.mo9175(c46902, noLookupLocation));
                     }
                 }
-                if (c7244.m12448(C7244.f19329) && !list.contains(C7248.f19336)) {
-                    for (C4690 c46903 : abstractC4574.mo9168(c7244)) {
-                        c7258.invoke(c46903);
+                if (c7247.m12447(C7247.f19330) && !list.contains(C7251.f19337)) {
+                    for (C4690 c46903 : abstractC4574.mo9168(c7247)) {
+                        c7261.invoke(c46903);
                         linkedHashSet.addAll(abstractC4574.mo9177(c46903, noLookupLocation));
                     }
                 }
@@ -75,11 +75,11 @@ public final class C4585 implements InterfaceC6539 {
             case 1:
                 return abstractC4574.mo9170();
             case 2:
-                return abstractC4574.mo9171(C7244.f19323, null);
+                return abstractC4574.mo9171(C7247.f19324, null);
             case 3:
-                return abstractC4574.mo9168(C7244.f19320);
+                return abstractC4574.mo9168(C7247.f19321);
             default:
-                return abstractC4574.mo9169(C7244.f19322, null);
+                return abstractC4574.mo9169(C7247.f19323, null);
         }
     }
 }

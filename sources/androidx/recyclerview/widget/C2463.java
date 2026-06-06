@@ -3,11 +3,11 @@ package androidx.recyclerview.widget;
 import android.view.GestureDetector;
 import android.view.MotionEvent;
 import android.view.View;
-import p329.C8784;
+import p329.C8787;
 import top.suzhelan.qstory.ui.views.DialogXRecycleView;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2463 extends GestureDetector.SimpleOnGestureListener {
 
@@ -30,12 +30,12 @@ public final class C2463 extends GestureDetector.SimpleOnGestureListener {
     public final void onLongPress(MotionEvent motionEvent) {
         View viewM4873;
         C2473 c2473 = this.f7334;
-        C8784 c8784 = c2473.f7404;
+        C8787 c8787 = c2473.f7404;
         if (!this.f7335 || (viewM4873 = c2473.m4873(motionEvent)) == null || c2473.f7406.m4698(viewM4873) == null) {
             return;
         }
         DialogXRecycleView dialogXRecycleView = c2473.f7406;
-        c8784.getClass();
+        c8787.getClass();
         if ((AbstractC2464.m4856(196611, dialogXRecycleView.getLayoutDirection()) & 16711680) != 0) {
             int pointerId = motionEvent.getPointerId(0);
             int i = c2473.f7412;
@@ -47,7 +47,7 @@ public final class C2463 extends GestureDetector.SimpleOnGestureListener {
                 c2473.f7392 = y;
                 c2473.f7413 = 0.0f;
                 c2473.f7409 = 0.0f;
-                c8784.getClass();
+                c8787.getClass();
             }
         }
     }

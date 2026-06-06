@@ -2,22 +2,22 @@ package androidx.compose.ui.layout;
 
 import androidx.compose.ui.node.AbstractC1745;
 import androidx.compose.ui.node.AbstractC1794;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1660 implements InterfaceC1659 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public InterfaceC6539 f4857;
+    public InterfaceC6542 f4857;
 
     @Override // androidx.compose.ui.layout.InterfaceC1659
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final InterfaceC1695 mo1120(AbstractC1708 abstractC1708) {
-        InterfaceC6539 interfaceC6539 = this.f4857;
-        interfaceC6539.getClass();
-        return (InterfaceC1695) interfaceC6539.invoke();
+        InterfaceC6542 interfaceC6542 = this.f4857;
+        interfaceC6542.getClass();
+        return (InterfaceC1695) interfaceC6542.invoke();
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1659

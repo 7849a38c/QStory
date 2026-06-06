@@ -1,59 +1,33 @@
 package p291;
 
-import com.alibaba.fastjson2.AbstractC2896;
-import com.alibaba.fastjson2.JSONWriter$Feature;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
 import java.lang.reflect.Type;
-import java.util.UUID;
+import java.util.concurrent.atomic.AtomicIntegerArray;
+import java.util.concurrent.atomic.AtomicLongArray;
+import java.util.concurrent.atomic.AtomicReferenceArray;
 import java.util.function.Function;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8539 extends AbstractC8423 {
+public final class C8539 extends AbstractC8426 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public final Function f23781;
+    public final Function f23777;
 
     public C8539(int i, long j, Class cls, String str, String str2, String str3, Field field, Method method, Type type, Function function) {
         super(str, i, j, str2, str3, type, cls, field, method);
-        this.f23781 = function;
+        this.f23777 = function;
+        if (cls == AtomicIntegerArray.class || cls == AtomicLongArray.class || cls == AtomicReferenceArray.class) {
+            return;
+        }
+        cls.isArray();
     }
 
-    @Override // p291.AbstractC8499
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Function mo13979() {
-        return this.f23781;
-    }
-
-    @Override // p291.AbstractC8499
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13974(Object obj) {
-        return this.f23781.apply(obj);
-    }
-
-    @Override // p291.AbstractC8423, p291.C8426, p291.AbstractC8499
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final boolean mo13978(AbstractC2896 abstractC2896, Object obj) {
-        UUID uuid = (UUID) this.f23781.apply(obj);
-        if (uuid == null) {
-            if (((this.f23618 | abstractC2896.f9176.f9151) & JSONWriter$Feature.WriteNulls.mask) == 0) {
-                return false;
-            }
-            m14057(abstractC2896);
-            abstractC2896.mo5922();
-            return true;
-        }
-        m14057(abstractC2896);
-        if (this.f23331 == null) {
-            this.f23331 = mo13973(abstractC2896, UUID.class);
-        }
-        if (this.f23331 != C8493.f23579) {
-            this.f23331.mo5634(abstractC2896, uuid, this.f23625, this.f23330, this.f23618);
-            return true;
-        }
-        abstractC2896.mo5957(uuid);
-        return true;
+    public final Object mo13976(Object obj) {
+        return this.f23777.apply(obj);
     }
 }

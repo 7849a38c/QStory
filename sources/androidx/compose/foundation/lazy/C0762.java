@@ -8,10 +8,10 @@ import androidx.compose.runtime.C1389;
 import androidx.compose.runtime.InterfaceC1373;
 import androidx.compose.runtime.internal.AbstractC1254;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0762 {
 
@@ -69,7 +69,7 @@ public final class C0762 {
         C0760 c0760 = this.f2227;
         c0760.getClass();
         C0720 c0720M1466 = c0760.f2223.m1466(i);
-        return ((InterfaceC6554) c0720M1466.f2026.f320).invoke(Integer.valueOf(i - c0720M1466.f2028));
+        return ((InterfaceC6557) c0720M1466.f2026.f320).invoke(Integer.valueOf(i - c0720M1466.f2028));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */

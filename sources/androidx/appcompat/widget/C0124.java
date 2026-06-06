@@ -10,10 +10,10 @@ import android.util.AttributeSet;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0124 extends C0133 {
 
@@ -70,7 +70,7 @@ public final class C0124 extends C0133 {
         super.mo530(attributeSet, R.attr.seekBarStyle);
         C0125 c0125 = this.f552;
         Context context = c0125.getContext();
-        int[] iArr = AbstractC7768.f21104;
+        int[] iArr = AbstractC7772.f21106;
         C0108 c0108M353 = C0108.m353(R.attr.seekBarStyle, 0, context, attributeSet, iArr);
         TypedArray typedArray = (TypedArray) c0108M353.f320;
         AbstractC2270.m4233(c0125, c0125.getContext(), iArr, attributeSet, (TypedArray) c0108M353.f320, R.attr.seekBarStyle);

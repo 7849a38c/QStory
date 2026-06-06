@@ -38,30 +38,30 @@ import lin.xposed.hook.javaplugin.dialog.ViewOnClickListenerC5532;
 import lin.xposed.hook.javaplugin.view.C5548;
 import lin.xposed.hook.view.main.itemview.info.ItemUiInfoManager;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.C6129;
-import p007.C6130;
-import p007.C6146;
-import p007.ViewOnClickListenerC6136;
-import p008.C6147;
-import p011.ViewOnClickListenerC6159;
-import p035.AbstractC6336;
-import p257.C8204;
-import p331.C8795;
-import p335.AbstractC8800;
-import p342.C8817;
-import p348.InterfaceC8857;
-import p349.C8861;
-import p352.RunnableC8868;
-import p398.C9149;
+import p007.C6132;
+import p007.C6133;
+import p007.C6149;
+import p007.ViewOnClickListenerC6139;
+import p008.C6150;
+import p011.ViewOnClickListenerC6162;
+import p035.AbstractC6340;
+import p257.C8207;
+import p331.C8799;
+import p335.AbstractC8804;
+import p342.C8821;
+import p348.InterfaceC8861;
+import p349.C8865;
+import p352.RunnableC8872;
+import p398.C9152;
 import top.sacz.xphelper.activity.BaseActivity;
 import top.suzhelan.qstory.hook.item.chat.ViewOnClickListenerC5839;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000L\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0010\u000e\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\u0006\n\u0002\u0018\u0002\n\u0002\b\n\b\u0007\u0018\u0000 .2\u00020\u0001:\u0001/B\u0007¢\u0006\u0004\b\u0002\u0010\u0003J\u000f\u0010\u0005\u001a\u00020\u0004H\u0002¢\u0006\u0004\b\u0005\u0010\u0003J\u000f\u0010\u0006\u001a\u00020\u0004H\u0002¢\u0006\u0004\b\u0006\u0010\u0003J\u0015\u0010\t\u001a\u00020\u00042\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\t\u0010\nJ\u0017\u0010\r\u001a\u00020\u00042\u0006\u0010\f\u001a\u00020\u000bH\u0014¢\u0006\u0004\b\r\u0010\u000eJ\u0019\u0010\u0011\u001a\u00020\u00042\b\u0010\u0010\u001a\u0004\u0018\u00010\u000fH\u0014¢\u0006\u0004\b\u0011\u0010\u0012J\u0017\u0010\u0015\u001a\u00020\u00042\u0006\u0010\u0014\u001a\u00020\u0013H\u0016¢\u0006\u0004\b\u0015\u0010\u0016J\u000f\u0010\u0017\u001a\u00020\u0004H\u0014¢\u0006\u0004\b\u0017\u0010\u0003R\"\u0010\u0019\u001a\u00020\u00188\u0006@\u0006X\u0086.¢\u0006\u0012\n\u0004\b\u0019\u0010\u001a\u001a\u0004\b\u001b\u0010\u001c\"\u0004\b\u001d\u0010\u001eR\"\u0010 \u001a\u00020\u001f8\u0006@\u0006X\u0086.¢\u0006\u0012\n\u0004\b \u0010!\u001a\u0004\b\"\u0010#\"\u0004\b$\u0010%R\"\u0010'\u001a\u00020&8\u0006@\u0006X\u0086.¢\u0006\u0012\n\u0004\b'\u0010(\u001a\u0004\b)\u0010*\"\u0004\b+\u0010,R\u0016\u0010-\u001a\u00020&8\u0002@\u0002X\u0082.¢\u0006\u0006\n\u0004\b-\u0010(¨\u00060"}, d2 = {"Llin/xposed/hook/view/main/MainSettingActivity;", "Ltop/sacz/xphelper/activity/BaseActivity;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "Lkotlin/飘花落叶言子楪兰苏哲世;", "initView", "setTitleBarAttribute", "", "text", "setTitleCenterText", "(Ljava/lang/String;)V", "Landroid/content/Context;", "newBase", "attachBaseContext", "(Landroid/content/Context;)V", "Landroid/os/Bundle;", "savedInstanceState", "onCreate", "(Landroid/os/Bundle;)V", "Landroid/content/res/Configuration;", "newConfig", "onConfigurationChanged", "(Landroid/content/res/Configuration;)V", "onResume", "Landroid/view/View;", "titleLayout", "Landroid/view/View;", "getTitleLayout", "()Landroid/view/View;", "setTitleLayout", "(Landroid/view/View;)V", "Landroid/widget/TextView;", "centerText", "Landroid/widget/TextView;", "getCenterText", "()Landroid/widget/TextView;", "setCenterText", "(Landroid/widget/TextView;)V", "Landroid/widget/ImageView;", "leftIcon", "Landroid/widget/ImageView;", "getLeftIcon", "()Landroid/widget/ImageView;", "setLeftIcon", "(Landroid/widget/ImageView;)V", "searchIcon", "Companion", "飘花落叶言世兰子哲楪苏/飘花落叶言子楪苏哲兰世", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
 public final class MainSettingActivity extends BaseActivity {
     public static final int $stable = 8;
-    public static final C6146 Companion = new C6146();
+    public static final C6149 Companion = new C6149();
     private static boolean isSponsorDialog = true;
     public static ImageView setting_bar_right;
     public TextView centerText;
@@ -75,96 +75,96 @@ public final class MainSettingActivity extends BaseActivity {
         if (imageView != null) {
             return imageView;
         }
-        AbstractC4394.m8918(AbstractC3056.m6668(-3540421786105826995L));
+        AbstractC4394.m8918(AbstractC3056.m6668(-3937689866041820583L));
         throw null;
     }
 
     private final void initView() {
-        String strM6668 = AbstractC3056.m6668(-3540424186992545459L);
+        String strM6668 = AbstractC3056.m6668(-3937689526739404199L);
         ItemUiInfoManager.init();
         View viewFindViewById = findViewById(R.id.setting_title_bar);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById.getClass();
         setTitleLayout(viewFindViewById);
-        C6146 c6146 = Companion;
+        C6149 c6149 = Companion;
         View viewFindViewById2 = findViewById(R.id.setting_title_bar_user_avatar);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById2.getClass();
-        c6146.getClass();
-        AbstractC3056.m6668(-3540421691616546483L);
+        c6149.getClass();
+        AbstractC3056.m6668(-3937689840272016807L);
         setting_bar_right = (ImageView) viewFindViewById2;
         View viewFindViewById3 = getTitleLayout().findViewById(R.id.ic_top_left);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById3.getClass();
         setLeftIcon((ImageView) viewFindViewById3);
         View viewFindViewById4 = getTitleLayout().findViewById(R.id.title_center_text);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById4.getClass();
         setCenterText((TextView) viewFindViewById4);
-        ((TextView) findViewById(R.id.tv_version)).setText(AbstractC3056.m6668(-3540396222460481203L) + AbstractC6336.f17460 + AbstractC3056.m6668(-3540424668028882611L));
+        ((TextView) findViewById(R.id.tv_version)).setText(AbstractC3056.m6668(-3937664852152288679L) + AbstractC6340.f17462 + AbstractC3056.m6668(-3937689458019927463L));
         View viewFindViewById5 = getTitleLayout().findViewById(R.id.ic_top_search);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById5.getClass();
         this.searchIcon = (ImageView) viewFindViewById5;
         setTitleBarAttribute();
         String string = getString(R.string.app_name);
-        AbstractC3056.m6668(-3540424590719471283L);
+        AbstractC3056.m6668(-3937689380710516135L);
         string.getClass();
         setTitleCenterText(string);
         AbstractC2313 supportFragmentManager = getSupportFragmentManager();
-        AbstractC3056.m6668(-3540424526294961843L);
+        AbstractC3056.m6668(-3937689307696072103L);
         supportFragmentManager.getClass();
         C2332 c2332 = new C2332(supportFragmentManager);
-        AbstractC3056.m6668(-3540424960086658739L);
+        AbstractC3056.m6668(-3937689200321889703L);
         AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338M4365 = supportFragmentManager.m4365(strM6668);
         if (abstractComponentCallbacksC2338M4365 == null) {
-            abstractComponentCallbacksC2338M4365 = new C6147();
+            abstractComponentCallbacksC2338M4365 = new C6150();
         }
-        c2332.m4421(R.id.itemList_container, abstractComponentCallbacksC2338M4365, AbstractC3056.m6668(-3540424848417509043L));
+        c2332.m4421(R.id.itemList_container, abstractComponentCallbacksC2338M4365, AbstractC3056.m6668(-3937689157372216743L));
         c2332.m4418(false);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void onResume$lambda$0() {
-        C8795 c8795 = new C8795();
-        c8795.f24758 = AbstractC3056.m6668(-3540499731172314803L);
-        c8795.f24757 = AbstractC3056.m6668(-3540653606965628595L);
+        C8799 c8799 = new C8799();
+        c8799.f24761 = AbstractC3056.m6668(-3937561652678100391L);
+        c8799.f24760 = AbstractC3056.m6668(-3937706809687803303L);
         int i = 0;
-        c8795.f24756 = 0;
-        c8795.f24755 = AbstractC3056.m6668(-3540653606965628595L);
-        C8795 c87952 = (C8795) new C8817().m14462(C8795.class, AbstractC3056.m6668(-3540653632735432371L));
-        if (c87952 != null) {
-            c8795 = c87952;
+        c8799.f24759 = 0;
+        c8799.f24758 = AbstractC3056.m6668(-3937706809687803303L);
+        C8799 c87992 = (C8799) new C8821().m14466(C8799.class, AbstractC3056.m6668(-3937706766738130343L));
+        if (c87992 != null) {
+            c8799 = c87992;
         }
-        Integer num = c8795.f24756;
+        Integer num = c8799.f24759;
         if (num != null && num.intValue() == 0 && isSponsorDialog) {
-            C8861 c8861 = C8861.f24973;
+            C8865 c8865 = C8865.f24976;
             C3251 c3251 = new C3251();
             c3251.m7347();
             C3252 c3252M7348 = c3251.m7348();
             C0325 c0325 = new C0325(19);
-            c0325.m971(AbstractC3056.m6668(-3540785410922008243L));
-            C8861.f24973.getClass();
-            c0325.f1095 = C8861.m14507(false);
-            ((ArrayList) c0325.f1094).add(new C9149(c3252M7348));
-            Object objM547 = c0325.m970().m547(InterfaceC8857.class);
-            AbstractC3056.m6668(-3540785840418737843L);
+            c0325.m971(AbstractC3056.m6668(-3937274572769068455L));
+            C8865.f24976.getClass();
+            c0325.f1095 = C8865.m14511(false);
+            ((ArrayList) c0325.f1094).add(new C9152(c3252M7348));
+            Object objM547 = c0325.m970().m547(InterfaceC8861.class);
+            AbstractC3056.m6668(-3937274383790507431L);
             objM547.getClass();
-            C8204 c8204 = new C8204();
-            c8204.f22614 = AbstractC3056.m6668(-3540766126518849203L);
-            c8204.mo13703();
-            c8204.mo13702(false);
-            c8204.mo13704(AbstractC3056.m6668(-3540766113633947315L));
-            c8204.mo13701(AbstractC3056.m6668(-3540766899612962483L), new C5548(4));
-            c8204.m13713();
-            AbstractC8800.f24774.execute(new RunnableC8868(c8204, i));
+            C8207 c8207 = new C8207();
+            c8207.f22615 = AbstractC3056.m6668(-3937326790981453223L);
+            c8207.mo13704();
+            c8207.mo13703(false);
+            c8207.mo13705(AbstractC3056.m6668(-3937326700787140007L));
+            c8207.mo13702(AbstractC3056.m6668(-3937326464563938727L), new C5548(4));
+            c8207.m13714();
+            AbstractC8804.f24777.execute(new RunnableC8872(c8207, i));
             isSponsorDialog = false;
         }
     }
 
     public static final void setSetting_bar_right(ImageView imageView) {
         Companion.getClass();
-        AbstractC3056.m6668(-3540421691616546483L);
+        AbstractC3056.m6668(-3937689840272016807L);
         imageView.getClass();
         setting_bar_right = imageView;
     }
@@ -173,7 +173,7 @@ public final class MainSettingActivity extends BaseActivity {
         Companion.getClass();
         ImageView imageView = setting_bar_right;
         if (imageView == null) {
-            AbstractC4394.m8918(AbstractC3056.m6668(-3540421786105826995L));
+            AbstractC4394.m8918(AbstractC3056.m6668(-3937689866041820583L));
             throw null;
         }
         int i = 10;
@@ -182,7 +182,7 @@ public final class MainSettingActivity extends BaseActivity {
         if (imageView2 != null) {
             imageView2.setOnClickListener(new ViewOnClickListenerC3182(this, i));
         } else {
-            AbstractC4394.m8918(AbstractC3056.m6668(-3540424814057770675L));
+            AbstractC4394.m8918(AbstractC3056.m6668(-3937689054293001639L));
             throw null;
         }
     }
@@ -190,54 +190,54 @@ public final class MainSettingActivity extends BaseActivity {
     /* JADX INFO: Access modifiers changed from: private */
     public static final void setTitleBarAttribute$lambda$0(View view) {
         Context context = view.getContext();
-        AbstractC3056.m6668(-3540424766813130419L);
+        AbstractC3056.m6668(-3937689067177903527L);
         context.getClass();
-        AbstractC3056.m6668(-3540495801277238963L);
-        ViewOnClickListenerC6159 viewOnClickListenerC6159 = new ViewOnClickListenerC6159(context);
-        View viewInflate = LayoutInflater.from(viewOnClickListenerC6159.getContext()).inflate(R.layout.user_info_templates, (ViewGroup) null, false);
-        AbstractC3056.m6668(-3540422000854191795L);
+        AbstractC3056.m6668(-3937616005489231271L);
+        ViewOnClickListenerC6162 viewOnClickListenerC6162 = new ViewOnClickListenerC6162(context);
+        View viewInflate = LayoutInflater.from(viewOnClickListenerC6162.getContext()).inflate(R.layout.user_info_templates, (ViewGroup) null, false);
+        AbstractC3056.m6668(-3937691730057627047L);
         viewInflate.getClass();
         ViewGroup viewGroup = (ViewGroup) viewInflate;
         View viewFindViewById = viewGroup.findViewById(R.id.user_uin);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById.getClass();
         View viewFindViewById2 = viewGroup.findViewById(R.id.user_name);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById2.getClass();
-        viewOnClickListenerC6159.f16788 = (TextView) viewFindViewById2;
+        viewOnClickListenerC6162.f16789 = (TextView) viewFindViewById2;
         View viewFindViewById3 = viewGroup.findViewById(R.id.user_identityName);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById3.getClass();
-        viewOnClickListenerC6159.f16786 = (TextView) viewFindViewById3;
+        viewOnClickListenerC6162.f16787 = (TextView) viewFindViewById3;
         View viewFindViewById4 = viewGroup.findViewById(R.id.user_label);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById4.getClass();
-        viewOnClickListenerC6159.f16787 = (TextView) viewFindViewById4;
+        viewOnClickListenerC6162.f16788 = (TextView) viewFindViewById4;
         View viewFindViewById5 = viewGroup.findViewById(R.id.user_avatar);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById5.getClass();
-        viewOnClickListenerC6159.f16784 = (ImageView) viewFindViewById5;
+        viewOnClickListenerC6162.f16785 = (ImageView) viewFindViewById5;
         View viewFindViewById6 = viewGroup.findViewById(R.id.enter_sponsorship);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById6.getClass();
-        viewOnClickListenerC6159.f16782 = (Button) viewFindViewById6;
+        viewOnClickListenerC6162.f16783 = (Button) viewFindViewById6;
         View viewFindViewById7 = viewGroup.findViewById(R.id.refreshUserInformation);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById7.getClass();
-        viewOnClickListenerC6159.f16785 = (Button) viewFindViewById7;
+        viewOnClickListenerC6162.f16786 = (Button) viewFindViewById7;
         View viewFindViewById8 = viewGroup.findViewById(R.id.tv_sponsor_end_date);
-        AbstractC3056.m6668(-3540422292911967923L);
+        AbstractC3056.m6668(-3937691541079066023L);
         viewFindViewById8.getClass();
-        viewOnClickListenerC6159.f16783 = (TextView) viewFindViewById8;
-        viewOnClickListenerC6159.m11584();
-        viewOnClickListenerC6159.setContentView(viewGroup);
-        viewOnClickListenerC6159.show();
+        viewOnClickListenerC6162.f16784 = (TextView) viewFindViewById8;
+        viewOnClickListenerC6162.m11584();
+        viewOnClickListenerC6162.setContentView(viewGroup);
+        viewOnClickListenerC6162.show();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final void setTitleBarAttribute$lambda$1(MainSettingActivity mainSettingActivity, View view) {
-        C6129.f16714.getClass();
-        AbstractC3056.m6668(-3540499941625712307L);
+        C6132.f16715.getClass();
+        AbstractC3056.m6668(-3937561390685095335L);
         mainSettingActivity.getClass();
         Dialog dialog = new Dialog(mainSettingActivity, 605225662);
         View viewInflate = LayoutInflater.from(mainSettingActivity).inflate(R.layout.dialog_search, (ViewGroup) null);
@@ -268,10 +268,10 @@ public final class MainSettingActivity extends BaseActivity {
         linearLayout.getClass();
         textView.getClass();
         editText.getClass();
-        C6129.m11524(flexboxLayout, linearLayout, textView, editText);
+        C6132.m11524(flexboxLayout, linearLayout, textView, editText);
         recyclerView.setLayoutManager(new LinearLayoutManager(1));
-        editText.addTextChangedListener(new C6130(imageView, linearLayout, recyclerView, textView2, textView3, mainSettingActivity, dialog));
-        imageView.setOnClickListener(new ViewOnClickListenerC6136(editText, 0));
+        editText.addTextChangedListener(new C6133(imageView, linearLayout, recyclerView, textView2, textView3, mainSettingActivity, dialog));
+        imageView.setOnClickListener(new ViewOnClickListenerC6139(editText, 0));
         textView.setOnClickListener(new ViewOnClickListenerC5839(flexboxLayout, linearLayout, textView, editText, dialog));
         dialog.show();
         editText.requestFocus();
@@ -283,7 +283,7 @@ public final class MainSettingActivity extends BaseActivity {
 
     @Override // android.app.Activity, android.view.ContextThemeWrapper, android.content.ContextWrapper
     public void attachBaseContext(Context newBase) {
-        AbstractC3056.m6668(-3540424247122087603L);
+        AbstractC3056.m6668(-3937689586868946343L);
         newBase.getClass();
         super.attachBaseContext(newBase);
     }
@@ -293,7 +293,7 @@ public final class MainSettingActivity extends BaseActivity {
         if (textView != null) {
             return textView;
         }
-        AbstractC4394.m8918(AbstractC3056.m6668(-3540424354496270003L));
+        AbstractC4394.m8918(AbstractC3056.m6668(-3937689754372670887L));
         throw null;
     }
 
@@ -302,7 +302,7 @@ public final class MainSettingActivity extends BaseActivity {
         if (imageView != null) {
             return imageView;
         }
-        AbstractC4394.m8918(AbstractC3056.m6668(-3540424324431498931L));
+        AbstractC4394.m8918(AbstractC3056.m6668(-3937689664178357671L));
         throw null;
     }
 
@@ -311,13 +311,13 @@ public final class MainSettingActivity extends BaseActivity {
         if (view != null) {
             return view;
         }
-        AbstractC4394.m8918(AbstractC3056.m6668(-3540424406035877555L));
+        AbstractC4394.m8918(AbstractC3056.m6668(-3937689737192801703L));
         throw null;
     }
 
     @Override // androidx.activity.ComponentActivity, android.app.Activity, android.content.ComponentCallbacks
     public void onConfigurationChanged(Configuration newConfig) {
-        AbstractC3056.m6668(-3540424212762349235L);
+        AbstractC3056.m6668(-3937689621228684711L);
         newConfig.getClass();
         super.onConfigurationChanged(newConfig);
     }
@@ -327,24 +327,24 @@ public final class MainSettingActivity extends BaseActivity {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.root_layout);
         requestTranslucentStatusBar();
-        C8795 c8795 = new C8795();
-        c8795.f24758 = AbstractC3056.m6668(-3540499731172314803L);
-        c8795.f24757 = AbstractC3056.m6668(-3540653606965628595L);
-        c8795.f24756 = 0;
-        c8795.f24755 = AbstractC3056.m6668(-3540653606965628595L);
-        C8795 c87952 = (C8795) new C8817().m14462(C8795.class, AbstractC3056.m6668(-3540653632735432371L));
-        if (c87952 != null) {
-            c8795 = c87952;
+        C8799 c8799 = new C8799();
+        c8799.f24761 = AbstractC3056.m6668(-3937561652678100391L);
+        c8799.f24760 = AbstractC3056.m6668(-3937706809687803303L);
+        c8799.f24759 = 0;
+        c8799.f24758 = AbstractC3056.m6668(-3937706809687803303L);
+        C8799 c87992 = (C8799) new C8821().m14466(C8799.class, AbstractC3056.m6668(-3937706766738130343L));
+        if (c87992 != null) {
+            c8799 = c87992;
         }
-        if (c8795.f24756.intValue() < 0) {
+        if (c8799.f24759.intValue() < 0) {
             System.exit(0);
-            C2632.m5294(AbstractC3056.m6668(-3540419273549958835L));
+            C2632.m5294(AbstractC3056.m6668(-3937692378597688743L));
             return;
         }
         ViewGroup viewGroup = (ViewGroup) findViewById(R.id.setting_title_bar);
         Context context = viewGroup.getContext();
         AbstractC3055.m6621((Activity) context);
-        int identifier = context.getResources().getIdentifier(AbstractC3056.m6668(-3540502587325566643L), AbstractC3056.m6668(-3540502664634977971L), AbstractC3056.m6668(-3540502621685305011L));
+        int identifier = context.getResources().getIdentifier(AbstractC3056.m6668(-3937556271084078503L), AbstractC3056.m6668(-3937556348393489831L), AbstractC3056.m6668(-3937556374163293607L));
         int dimensionPixelSize = identifier > 0 ? context.getResources().getDimensionPixelSize(identifier) : 0;
         viewGroup.getLayoutParams().height += dimensionPixelSize;
         viewGroup.setPadding(viewGroup.getPaddingLeft(), viewGroup.getPaddingTop() + dimensionPixelSize, viewGroup.getPaddingRight(), viewGroup.getPaddingBottom());
@@ -358,25 +358,25 @@ public final class MainSettingActivity extends BaseActivity {
     }
 
     public final void setCenterText(TextView textView) {
-        AbstractC3056.m6668(-3540421691616546483L);
+        AbstractC3056.m6668(-3937689840272016807L);
         textView.getClass();
         this.centerText = textView;
     }
 
     public final void setLeftIcon(ImageView imageView) {
-        AbstractC3056.m6668(-3540421691616546483L);
+        AbstractC3056.m6668(-3937689840272016807L);
         imageView.getClass();
         this.leftIcon = imageView;
     }
 
     public final void setTitleCenterText(String text) {
-        AbstractC3056.m6668(-3540424268596924083L);
+        AbstractC3056.m6668(-3937689599753848231L);
         text.getClass();
         getCenterText().setText(text);
     }
 
     public final void setTitleLayout(View view) {
-        AbstractC3056.m6668(-3540421691616546483L);
+        AbstractC3056.m6668(-3937689840272016807L);
         view.getClass();
         this.titleLayout = view;
     }

@@ -10,17 +10,17 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$BooleanRef;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.animation.core.Animatable$runAnimation$2", f = "Animatable.kt", l = {308}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.animation.core.Animatable$runAnimation$2", f = "Animatable.kt", l = {308}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u0010\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u000e\u0012\u0004\u0012\u00028\u0000\u0012\u0004\u0012\u00028\u00010\u0003\"\u0004\b\u0000\u0010\u0000\"\b\b\u0001\u0010\u0002*\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"T", "Landroidx/compose/animation/core/飘花落叶言子楪哲苏世兰;", "V", "Landroidx/compose/animation/core/飘花落叶言子楪苏世哲兰;", "<anonymous>", "()Landroidx/compose/animation/core/飘花落叶言子楪苏世哲兰;"}, k = 3, mv = {2, 1, 0})
-final class Animatable$runAnimation$2 extends SuspendLambda implements InterfaceC6554 {
+final class Animatable$runAnimation$2 extends SuspendLambda implements InterfaceC6557 {
     final /* synthetic */ InterfaceC0327 $animation;
-    final /* synthetic */ InterfaceC6554 $block;
+    final /* synthetic */ InterfaceC6557 $block;
     final /* synthetic */ Object $initialVelocity;
     final /* synthetic */ long $startTime;
     Object L$0;
@@ -29,30 +29,30 @@ final class Animatable$runAnimation$2 extends SuspendLambda implements Interface
     final /* synthetic */ C0331 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public Animatable$runAnimation$2(C0331 c0331, Object obj, InterfaceC0327 interfaceC0327, long j, InterfaceC6554 interfaceC6554, InterfaceC4356<? super Animatable$runAnimation$2> interfaceC4356) {
+    public Animatable$runAnimation$2(C0331 c0331, Object obj, InterfaceC0327 interfaceC0327, long j, InterfaceC6557 interfaceC6557, InterfaceC4356<? super Animatable$runAnimation$2> interfaceC4356) {
         super(1, interfaceC4356);
         this.this$0 = c0331;
         this.$initialVelocity = obj;
         this.$animation = interfaceC0327;
         this.$startTime = j;
-        this.$block = interfaceC6554;
+        this.$block = interfaceC6557;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final C5175 invokeSuspend$lambda$0(C0331 c0331, C0350 c0350, InterfaceC6554 interfaceC6554, Ref$BooleanRef ref$BooleanRef, C0345 c0345) {
+    public static final C5175 invokeSuspend$lambda$0(C0331 c0331, C0350 c0350, InterfaceC6557 interfaceC6557, Ref$BooleanRef ref$BooleanRef, C0345 c0345) {
         AbstractC0330.m1014(c0345, c0331.f1127);
         AbstractC1347 abstractC1347 = (AbstractC1347) c0345.f1183;
         Object objM1033 = c0331.m1033(abstractC1347.getValue());
         if (!AbstractC4394.m8917(objM1033, abstractC1347.getValue())) {
             ((AbstractC1347) c0331.f1127.f1199).setValue(objM1033);
             ((AbstractC1347) c0350.f1199).setValue(objM1033);
-            if (interfaceC6554 != null) {
-                interfaceC6554.invoke(c0331);
+            if (interfaceC6557 != null) {
+                interfaceC6557.invoke(c0331);
             }
             c0345.m1045();
             ref$BooleanRef.element = true;
-        } else if (interfaceC6554 != null) {
-            interfaceC6554.invoke(c0331);
+        } else if (interfaceC6557 != null) {
+            interfaceC6557.invoke(c0331);
         }
         return C5175.f14739;
     }
@@ -62,7 +62,7 @@ final class Animatable$runAnimation$2 extends SuspendLambda implements Interface
         return new Animatable$runAnimation$2(this.this$0, this.$initialVelocity, this.$animation, this.$startTime, this.$block, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(InterfaceC4356<? super C0346> interfaceC4356) {
         return ((Animatable$runAnimation$2) create(interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -96,7 +96,7 @@ final class Animatable$runAnimation$2 extends SuspendLambda implements Interface
                 ref$BooleanRef = ref$BooleanRef2;
             } else {
                 if (i != 1) {
-                    C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                    C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 ref$BooleanRef = (Ref$BooleanRef) this.L$1;

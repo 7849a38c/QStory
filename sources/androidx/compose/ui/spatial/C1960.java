@@ -5,7 +5,7 @@ import androidx.compose.foundation.lazy.layout.C0704;
 import java.util.Arrays;
 
 /* JADX INFO: renamed from: androidx.compose.ui.spatial.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1960 {
 
@@ -80,13 +80,13 @@ public final class C1960 {
         L2d:
             long r2 = r6.f5814
             long r4 = r7.f5814
-            boolean r2 = p205.C7903.m13323(r2, r4)
+            boolean r2 = p205.C7907.m13336(r2, r4)
             if (r2 != 0) goto L38
             goto L61
         L38:
             long r2 = r6.f5813
             long r4 = r7.f5813
-            boolean r2 = p205.C7903.m13323(r2, r4)
+            boolean r2 = p205.C7907.m13336(r2, r4)
             if (r2 != 0) goto L43
             goto L61
         L43:

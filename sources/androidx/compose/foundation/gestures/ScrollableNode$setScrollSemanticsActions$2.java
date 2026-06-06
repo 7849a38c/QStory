@@ -6,16 +6,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ScrollableNode$setScrollSemanticsActions$2", f = "Scrollable.kt", l = {610}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ScrollableNode$setScrollSemanticsActions$2", f = "Scrollable.kt", l = {610}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0002\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"L飘花落叶言子世哲兰楪苏/飘花落叶言子楪世苏兰哲;", "offset", "<anonymous>", "(L飘花落叶言子世哲兰楪苏/飘花落叶言子楪世苏兰哲;)L飘花落叶言子世哲兰楪苏/飘花落叶言子楪世苏兰哲;"}, k = 3, mv = {2, 1, 0})
-final class ScrollableNode$setScrollSemanticsActions$2 extends SuspendLambda implements InterfaceC6550 {
+final class ScrollableNode$setScrollSemanticsActions$2 extends SuspendLambda implements InterfaceC6553 {
     /* synthetic */ long J$0;
     int label;
     final /* synthetic */ C0517 this$0;
@@ -29,18 +29,18 @@ final class ScrollableNode$setScrollSemanticsActions$2 extends SuspendLambda imp
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
     public final InterfaceC4356<C5175> create(Object obj, InterfaceC4356<?> interfaceC4356) {
         ScrollableNode$setScrollSemanticsActions$2 scrollableNode$setScrollSemanticsActions$2 = new ScrollableNode$setScrollSemanticsActions$2(this.this$0, interfaceC4356);
-        scrollableNode$setScrollSemanticsActions$2.J$0 = ((C7325) obj).f19545;
+        scrollableNode$setScrollSemanticsActions$2.J$0 = ((C7328) obj).f19546;
         return scrollableNode$setScrollSemanticsActions$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* synthetic */ Object invoke(Object obj, Object obj2) {
-        return m1198invoke3MmeM6k(((C7325) obj).f19545, (InterfaceC4356) obj2);
+        return m1198invoke3MmeM6k(((C7328) obj).f19546, (InterfaceC4356) obj2);
     }
 
     /* JADX INFO: renamed from: invoke-3MmeM6k, reason: not valid java name */
-    public final Object m1198invoke3MmeM6k(long j, InterfaceC4356<? super C7325> interfaceC4356) {
-        return ((ScrollableNode$setScrollSemanticsActions$2) create(new C7325(j), interfaceC4356)).invokeSuspend(C5175.f14739);
+    public final Object m1198invoke3MmeM6k(long j, InterfaceC4356<? super C7328> interfaceC4356) {
+        return ((ScrollableNode$setScrollSemanticsActions$2) create(new C7328(j), interfaceC4356)).invokeSuspend(C5175.f14739);
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -52,7 +52,7 @@ final class ScrollableNode$setScrollSemanticsActions$2 extends SuspendLambda imp
                 AbstractC5184.m10206(obj);
                 return obj;
             }
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         AbstractC5184.m10206(obj);

@@ -4,12 +4,12 @@ import java.util.concurrent.atomic.AtomicIntegerFieldUpdater;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.reflect.jvm.internal.impl.descriptors.C4484;
 import kotlinx.coroutines.AbstractC5398;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.sync.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5379 extends C5384 implements InterfaceC5382 {
 
@@ -17,7 +17,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
     public static final /* synthetic */ AtomicReferenceFieldUpdater f14991 = AtomicReferenceFieldUpdater.newUpdater(C5379.class, Object.class, "owner$volatile");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static final /* synthetic */ long f14992 = AbstractC8498.f23598.objectFieldOffset(C5379.class.getDeclaredField("owner$volatile"));
+    public static final /* synthetic */ long f14992 = AbstractC8501.f23600.objectFieldOffset(C5379.class.getDeclaredField("owner$volatile"));
     private volatile /* synthetic */ Object owner$volatile = AbstractC5378.f14990;
 
     public final String toString() {
@@ -27,7 +27,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
         sb.append(m10424());
         sb.append(",owner=");
         f14991.getClass();
-        sb.append(AbstractC8498.f23598.getObjectVolatile(this, f14992));
+        sb.append(AbstractC8501.f23600.getObjectVolatile(this, f14992));
         sb.append(']');
         return sb.toString();
     }
@@ -108,7 +108,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
     public final int m10425(Object obj) {
         while (m10424()) {
             f14991.getClass();
-            Object objectVolatile = AbstractC8498.f23598.getObjectVolatile(this, f14992);
+            Object objectVolatile = AbstractC8501.f23600.getObjectVolatile(this, f14992);
             if (objectVolatile != AbstractC5378.f14990) {
                 return objectVolatile == obj ? 1 : 2;
             }
@@ -134,7 +134,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
                 }
                 if (atomicIntegerFieldUpdater.compareAndSet(this, i2, i2 - 1)) {
                     f14991.getClass();
-                    AbstractC8498.f23598.putObjectVolatile(this, f14992, (Object) null);
+                    AbstractC8501.f23600.putObjectVolatile(this, f14992, (Object) null);
                     return 0;
                 }
             }
@@ -151,10 +151,10 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
             return false;
         }
         if (iM10426 != 2) {
-            C5880.m11233("unexpected");
+            C5919.m11250("unexpected");
             return false;
         }
-        C5880.m11228("This mutex is already locked by the specified owner: null");
+        C5919.m11251("This mutex is already locked by the specified owner: null");
         return false;
     }
 
@@ -162,7 +162,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
     public final void m10428(Object obj) {
         while (this.m10424()) {
             f14991.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14992;
             Object objectVolatile = unsafe.getObjectVolatile(this, j);
             C4484 c4484 = AbstractC5378.f14990;
@@ -171,7 +171,7 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
                     throw new IllegalStateException(("This mutex is locked by " + objectVolatile + ", but " + obj + " is expected").toString());
                 }
                 while (true) {
-                    Unsafe unsafe2 = AbstractC8498.f23598;
+                    Unsafe unsafe2 = AbstractC8501.f23600;
                     C5379 c5379 = this;
                     if (unsafe2.compareAndSwapObject(c5379, f14992, objectVolatile, c4484)) {
                         c5379.m10434();
@@ -186,6 +186,6 @@ public final class C5379 extends C5384 implements InterfaceC5382 {
                 }
             }
         }
-        C5880.m11233("This mutex is not locked");
+        C5919.m11250("This mutex is not locked");
     }
 }

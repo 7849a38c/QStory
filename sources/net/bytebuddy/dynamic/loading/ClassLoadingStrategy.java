@@ -15,9 +15,9 @@ import net.bytebuddy.dynamic.loading.ClassLoaderDecorator;
 import net.bytebuddy.dynamic.loading.PackageDefinitionStrategy;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ClassLoadingStrategy<T extends ClassLoader> {
 
@@ -27,7 +27,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
     @AlwaysNull
     public static final ProtectionDomain NO_PROTECTION_DOMAIN = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Configurable<S extends ClassLoader> extends ClassLoadingStrategy<S> {
         Configurable<S> allowExistingTypes();
 
@@ -40,7 +40,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
         Configurable<S> with(PackageDefinitionStrategy packageDefinitionStrategy);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForBootstrapInjection implements ClassLoadingStrategy<ClassLoader> {
         private final File folder;
@@ -74,7 +74,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
 
     Map<TypeDescription, Class<?>> load(@MaybeNull T t, Map<TypeDescription, byte[]> map);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForJnaInjection implements ClassLoadingStrategy<ClassLoader> {
 
@@ -141,7 +141,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForUnsafeInjection implements ClassLoadingStrategy<ClassLoader> {
 
@@ -218,7 +218,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
     	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
      */
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class Default implements Configurable<ClassLoader> {
         private static final /* synthetic */ Default[] $VALUES;
         public static final Default CHILD_FIRST;
@@ -287,7 +287,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
             return this.dispatcher.with(factory);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class InjectionDispatcher implements Configurable<ClassLoader> {
             private final boolean forbidExisting;
@@ -375,7 +375,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
                 if (classLoader != null) {
                     return new ClassInjector.UsingReflection(classLoader, this.protectionDomain, this.packageDefinitionStrategy, this.forbidExisting).inject(map);
                 }
-                C5880.m11230("Cannot inject classes into the bootstrap class loader");
+                C5919.m11249("Cannot inject classes into the bootstrap class loader");
                 return null;
             }
 
@@ -404,7 +404,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WrappingDispatcher implements Configurable<ClassLoader> {
             private static final boolean CHILD_FIRST = true;
@@ -552,7 +552,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class UsingLookup implements ClassLoadingStrategy<ClassLoader> {
         private final ClassInjector classInjector;
@@ -580,7 +580,7 @@ public interface ClassLoadingStrategy<T extends ClassLoader> {
             if (z) {
                 return Default.WRAPPER;
             }
-            C5880.m11233("Neither lookup or unsafe class injection is available");
+            C5919.m11250("Neither lookup or unsafe class injection is available");
             return null;
         }
 

@@ -12,10 +12,10 @@ import androidx.compose.foundation.C1030;
 import androidx.compose.foundation.interaction.C0575;
 import androidx.compose.ui.graphics.AbstractC1581;
 import androidx.compose.ui.graphics.C1599;
-import p053.AbstractC6557;
+import p053.AbstractC6560;
 
 /* JADX INFO: renamed from: androidx.compose.material.ripple.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1111 extends View {
 
@@ -113,7 +113,7 @@ public final class C1111 extends View {
             c1106.f3248 = new C1599(jM2940);
             c1106.setColor(ColorStateList.valueOf(AbstractC1581.m2863(jM2940)));
         }
-        Rect rect = new Rect(0, 0, AbstractC6557.m12007(Float.intBitsToFloat((int) (j >> 32))), AbstractC6557.m12007(Float.intBitsToFloat((int) (j & 4294967295L))));
+        Rect rect = new Rect(0, 0, AbstractC6560.m12006(Float.intBitsToFloat((int) (j >> 32))), AbstractC6560.m12006(Float.intBitsToFloat((int) (j & 4294967295L))));
         setLeft(rect.left);
         setTop(rect.top);
         setRight(rect.right);

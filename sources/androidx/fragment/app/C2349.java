@@ -20,10 +20,10 @@ import java.util.ListIterator;
 import java.util.WeakHashMap;
 import kotlin.collections.AbstractC4343;
 import kotlin.jvm.internal.AbstractC4394;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2349 {
 
@@ -383,12 +383,12 @@ public final class C2349 {
                 context.getClass();
                 C0076 c0076M44152 = c23292.m4415(context);
                 if (c0076M44152 == null) {
-                    C5880.m11233("Required value was null.");
+                    C5919.m11250("Required value was null.");
                     return;
                 }
                 Animation animation = (Animation) c0076M44152.f227;
                 if (animation == null) {
-                    C5880.m11233("Required value was null.");
+                    C5919.m11250("Required value was null.");
                     return;
                 }
                 if (c23577.f6982 != SpecialEffectsController$Operation$State.REMOVED) {

@@ -1,6 +1,6 @@
 package com.esotericsoftware.asm;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AnnotationVisitor {
@@ -9,7 +9,7 @@ public abstract class AnnotationVisitor {
 
     public AnnotationVisitor(int i, AnnotationVisitor annotationVisitor) {
         if (i != 262144 && i != 327680) {
-            C5880.m11226();
+            C5919.m11245();
             throw null;
         }
         this.api = i;

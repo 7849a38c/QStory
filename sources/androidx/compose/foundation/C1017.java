@@ -4,11 +4,11 @@ import androidx.compose.ui.graphics.AbstractC1581;
 import androidx.compose.ui.graphics.C1585;
 import androidx.compose.ui.graphics.InterfaceC1569;
 import androidx.compose.ui.unit.LayoutDirection;
-import p112.C7324;
-import p205.InterfaceC7891;
+import p112.C7327;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1017 implements InterfaceC1569 {
 
@@ -27,14 +27,14 @@ public final class C1017 implements InterfaceC1569 {
 
     @Override // androidx.compose.ui.graphics.InterfaceC1569
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final AbstractC1581 mo1912(long j, LayoutDirection layoutDirection, InterfaceC7891 interfaceC7891) {
+    public final AbstractC1581 mo1912(long j, LayoutDirection layoutDirection, InterfaceC7895 interfaceC7895) {
         switch (this.f2976) {
             case 0:
-                float fMo1333 = interfaceC7891.mo1333(30.0f);
-                return new C1585(new C7324(0.0f, -fMo1333, Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)) + fMo1333));
+                float fMo1333 = interfaceC7895.mo1333(30.0f);
+                return new C1585(new C7327(0.0f, -fMo1333, Float.intBitsToFloat((int) (j >> 32)), Float.intBitsToFloat((int) (j & 4294967295L)) + fMo1333));
             default:
-                float fMo13332 = interfaceC7891.mo1333(30.0f);
-                return new C1585(new C7324(-fMo13332, 0.0f, Float.intBitsToFloat((int) (j >> 32)) + fMo13332, Float.intBitsToFloat((int) (j & 4294967295L))));
+                float fMo13332 = interfaceC7895.mo1333(30.0f);
+                return new C1585(new C7327(-fMo13332, 0.0f, Float.intBitsToFloat((int) (j >> 32)) + fMo13332, Float.intBitsToFloat((int) (j & 4294967295L))));
         }
     }
 }

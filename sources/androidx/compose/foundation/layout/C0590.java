@@ -6,10 +6,10 @@ import androidx.compose.ui.layout.AbstractC1724;
 import androidx.compose.ui.layout.InterfaceC1655;
 import androidx.compose.ui.layout.InterfaceC1698;
 import io.ktor.util.C4210;
-import p205.C7893;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0590 {
 
@@ -57,13 +57,13 @@ public final class C0590 {
     public final void m1358(InterfaceC1698 interfaceC1698, InterfaceC1698 interfaceC16982, long j) {
         long jM1412 = AbstractC0628.m1412(j, LayoutOrientation.Horizontal);
         if (interfaceC1698 != null) {
-            int iMo3049 = interfaceC1698.mo3049(C7893.m13297(jM1412));
+            int iMo3049 = interfaceC1698.mo3049(C7897.m13310(jM1412));
             this.f1651 = new C0277(C0277.m853(iMo3049, interfaceC1698.mo3044(iMo3049)));
             this.f1655 = interfaceC1698 instanceof InterfaceC1655 ? (InterfaceC1655) interfaceC1698 : null;
             this.f1654 = null;
         }
         if (interfaceC16982 != null) {
-            int iMo30492 = interfaceC16982.mo3049(C7893.m13297(jM1412));
+            int iMo30492 = interfaceC16982.mo3049(C7897.m13310(jM1412));
             this.f1657 = new C0277(C0277.m853(iMo30492, interfaceC16982.mo3044(iMo30492)));
             this.f1653 = interfaceC16982 instanceof InterfaceC1655 ? (InterfaceC1655) interfaceC16982 : null;
             this.f1652 = null;

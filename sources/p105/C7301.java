@@ -1,42 +1,27 @@
 package p105;
 
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4868;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4869;
+import kotlin.reflect.jvm.internal.impl.types.C4884;
+import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
+import kotlin.reflect.jvm.internal.impl.types.Variance;
+import p069.InterfaceC6895;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏楪子哲兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C7301 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object f19451;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object f19452;
-
-    public C7301(Object obj, Object obj2) {
-        this.f19452 = obj;
-        this.f19451 = obj2;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+/* JADX INFO: renamed from: 飘花落叶言世苏楪子哲兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C7301 extends AbstractC4868 {
+    @Override // kotlin.reflect.jvm.internal.impl.types.AbstractC4868
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final AbstractC4869 mo9748(InterfaceC4872 interfaceC4872) {
+        interfaceC4872.getClass();
+        InterfaceC6895 interfaceC6895 = interfaceC4872 instanceof InterfaceC6895 ? (InterfaceC6895) interfaceC4872 : null;
+        if (interfaceC6895 == null) {
+            return null;
         }
-        if (!(obj instanceof C7301)) {
-            return false;
+        if (interfaceC6895.mo9730().mo9750()) {
+            return new C4884(interfaceC6895.mo9730().mo9751(), Variance.OUT_VARIANCE);
         }
-        C7301 c7301 = (C7301) obj;
-        return AbstractC4394.m8917(this.f19452, c7301.f19452) && AbstractC4394.m8917(this.f19451, c7301.f19451);
-    }
-
-    public final int hashCode() {
-        Object obj = this.f19452;
-        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
-        Object obj2 = this.f19451;
-        return iHashCode + (obj2 != null ? obj2.hashCode() : 0);
-    }
-
-    public final String toString() {
-        return "ApproximationBounds(lower=" + this.f19452 + ", upper=" + this.f19451 + ')';
+        return interfaceC6895.mo9730();
     }
 }

@@ -16,12 +16,12 @@ import kotlin.reflect.jvm.internal.impl.name.C4685;
 import kotlin.reflect.jvm.internal.impl.name.C4686;
 import kotlin.reflect.jvm.internal.impl.name.C4687;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
-import p049.AbstractC6522;
-import p049.AbstractC6523;
-import p251.AbstractC8170;
+import p049.AbstractC6525;
+import p049.AbstractC6526;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4605 {
 
@@ -38,12 +38,12 @@ public abstract class AbstractC4605 {
     public static final Map f13453;
 
     static {
-        C4685 c4685 = AbstractC6523.f17906;
-        Pair pair = new Pair(c4685.m9326(C4690.m9340("name")).m9329(), AbstractC6522.f17843);
+        C4685 c4685 = AbstractC6526.f17907;
+        Pair pair = new Pair(c4685.m9326(C4690.m9340("name")).m9329(), AbstractC6525.f17844);
         Pair pair2 = new Pair(c4685.m9326(C4690.m9340("ordinal")).m9329(), C4690.m9340("ordinal"));
-        Pair pair3 = new Pair(AbstractC8170.m13596("size", AbstractC6523.f17872), C4690.m9340("size"));
-        C4686 c4686 = AbstractC6523.f17880;
-        Map mapM8777 = AbstractC4338.m8777(pair, pair2, pair3, new Pair(AbstractC8170.m13596("size", c4686), C4690.m9340("size")), new Pair(AbstractC6523.f17884.m9326(C4690.m9340("length")).m9329(), C4690.m9340("length")), new Pair(AbstractC8170.m13596("keys", c4686), C4690.m9340("keySet")), new Pair(AbstractC8170.m13596("values", c4686), C4690.m9340("values")), new Pair(AbstractC8170.m13596("entries", c4686), C4690.m9340("entrySet")), new Pair(AbstractC8170.m13596("size", AbstractC6523.f17914), C4690.m9340("length")), new Pair(AbstractC8170.m13596("size", AbstractC6523.f17915), C4690.m9340("length")), new Pair(AbstractC8170.m13596("size", AbstractC6523.f17911), C4690.m9340("length")));
+        Pair pair3 = new Pair(AbstractC8174.m13608("size", AbstractC6526.f17873), C4690.m9340("size"));
+        C4686 c4686 = AbstractC6526.f17881;
+        Map mapM8777 = AbstractC4338.m8777(pair, pair2, pair3, new Pair(AbstractC8174.m13608("size", c4686), C4690.m9340("size")), new Pair(AbstractC6526.f17885.m9326(C4690.m9340("length")).m9329(), C4690.m9340("length")), new Pair(AbstractC8174.m13608("keys", c4686), C4690.m9340("keySet")), new Pair(AbstractC8174.m13608("values", c4686), C4690.m9340("values")), new Pair(AbstractC8174.m13608("entries", c4686), C4690.m9340("entrySet")), new Pair(AbstractC8174.m13608("size", AbstractC6526.f17915), C4690.m9340("length")), new Pair(AbstractC8174.m13608("size", AbstractC6526.f17916), C4690.m9340("length")), new Pair(AbstractC8174.m13608("size", AbstractC6526.f17912), C4690.m9340("length")));
         f13453 = mapM8777;
         Set<Map.Entry> setEntrySet = mapM8777.entrySet();
         ArrayList<Pair> arrayList = new ArrayList(AbstractC4344.m8832(setEntrySet, 10));

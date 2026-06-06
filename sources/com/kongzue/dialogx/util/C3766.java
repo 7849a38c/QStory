@@ -3,13 +3,13 @@ package com.kongzue.dialogx.util;
 import android.widget.RelativeLayout;
 import com.kongzue.dialogx.interfaces.InterfaceC3745;
 import com.kongzue.dialogx.util.views.MaxRelativeLayout;
-import p257.C8219;
-import p257.C8223;
-import p257.C8235;
-import p257.C8236;
+import p257.C8222;
+import p257.C8226;
+import p257.C8238;
+import p257.C8239;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.util.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3766 {
 
@@ -23,19 +23,19 @@ public final class C3766 {
     public boolean f11723;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public void m8104(C8223 c8223, C8219 c8219) {
+    public void m8104(C8226 c8226, C8222 c8222) {
         RelativeLayout relativeLayout;
-        if (c8223 == null || c8219 == null || (relativeLayout = c8219.f22683) == null) {
+        if (c8226 == null || c8222 == null || (relativeLayout = c8222.f22684) == null) {
             return;
         }
-        boolean z = c8223.f22705;
-        RelativeLayout relativeLayout2 = c8219.f22682;
-        InterfaceC3745 interfaceC3745 = c8219.f22689;
+        boolean z = c8226.f22706;
+        RelativeLayout relativeLayout2 = c8222.f22683;
+        InterfaceC3745 interfaceC3745 = c8222.f22690;
         if (z) {
             if (interfaceC3745 == null) {
                 relativeLayout = relativeLayout2;
             }
-            relativeLayout.setOnTouchListener(new ViewOnTouchListenerC3769(this, c8219, c8223));
+            relativeLayout.setOnTouchListener(new ViewOnTouchListenerC3769(this, c8222, c8226));
         } else {
             if (interfaceC3745 == null) {
                 relativeLayout = relativeLayout2;
@@ -48,16 +48,16 @@ public final class C3766 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void m8105(C8236 c8236, C8235 c8235) {
+    public void m8105(C8239 c8239, C8238 c8238) {
         MaxRelativeLayout maxRelativeLayout;
-        if (c8236 == null || c8235 == null || (maxRelativeLayout = c8235.f22738) == null || c8235.f22752 == null) {
+        if (c8239 == null || c8238 == null || (maxRelativeLayout = c8238.f22740) == null || c8238.f22754 == null) {
             return;
         }
-        if (c8236.m13743()) {
-            maxRelativeLayout.setOnTouchListener(new ViewOnTouchListenerC3767(this, c8236, c8235, maxRelativeLayout));
+        if (c8239.m13745()) {
+            maxRelativeLayout.setOnTouchListener(new ViewOnTouchListenerC3767(this, c8239, c8238, maxRelativeLayout));
             return;
         }
-        InterfaceC3745 interfaceC3745 = c8235.f22752;
+        InterfaceC3745 interfaceC3745 = c8238.f22754;
         if (interfaceC3745 != null) {
             interfaceC3745.mo8078(false);
         }

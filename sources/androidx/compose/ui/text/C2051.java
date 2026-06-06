@@ -2,10 +2,10 @@ package androidx.compose.ui.text;
 
 import java.util.ArrayList;
 import java.util.List;
-import p195.AbstractC7829;
+import p195.AbstractC7833;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2051 implements Appendable {
 
@@ -60,7 +60,7 @@ public final class C2051 implements Appendable {
                 length = i2;
             }
             if (length == Integer.MIN_VALUE) {
-                AbstractC7829.m13156("Item.end should be set first");
+                AbstractC7833.m13169("Item.end should be set first");
             }
             Object obj = c2052.f6082;
             arrayList2.add(new C2050(c2052.f6079, c2052.f6081, obj, length));

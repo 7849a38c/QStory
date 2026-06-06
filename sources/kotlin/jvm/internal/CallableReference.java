@@ -12,7 +12,7 @@ import kotlin.reflect.InterfaceC5093;
 import kotlin.reflect.InterfaceC5107;
 import kotlin.reflect.KVisibility;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class CallableReference implements InterfaceC5093, Serializable, InterfaceC4397 {
     public static final Object NO_RECEIVER = NoReceiver.INSTANCE;
@@ -23,7 +23,7 @@ public abstract class CallableReference implements InterfaceC5093, Serializable,
     private transient InterfaceC5093 reflected;
     private final String signature;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class NoReceiver implements Serializable {
         private static final NoReceiver INSTANCE = new NoReceiver();
 

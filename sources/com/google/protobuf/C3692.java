@@ -4,10 +4,10 @@ import io.ktor.util.C4210;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪苏子世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3692 extends C3696 {
 
@@ -53,7 +53,7 @@ public class C3692 extends C3696 {
             Extension$ExtensionType extension$ExtensionType2 = c3615.f11252;
             C3656 c3656 = c3577.f11201;
             if (!c3656.f11350.hasExtendee()) {
-                C5880.m11230("ExtensionRegistry.add() was given a FieldDescriptor for a regular (non-extension) field.");
+                C5919.m11249("ExtensionRegistry.add() was given a FieldDescriptor for a regular (non-extension) field.");
                 return;
             }
             int i = AbstractC3580.f11202[extension$ExtensionType2.ordinal()];

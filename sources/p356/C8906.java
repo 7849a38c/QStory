@@ -1,126 +1,184 @@
 package p356;
 
 import android.content.Context;
-import android.view.MotionEvent;
+import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
-import android.widget.CompoundButton;
+import android.widget.CheckBox;
 import android.widget.ImageView;
-import android.widget.Switch;
-import android.widget.TextView;
-import androidx.activity.compose.C0004;
 import androidx.recyclerview.widget.AbstractC2484;
 import com.bumptech.glide.AbstractC3056;
+import com.bumptech.glide.ComponentCallbacks2C3057;
 import com.davemorrissey.labs.subscaleview.R;
-import com.google.android.material.textfield.ViewOnClickListenerC3182;
 import java.util.ArrayList;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4344;
-import p217.AbstractC7964;
-import p253.AbstractC8186;
-import p315.C8668;
-import top.suzhelan.qstory.hook.item.mcp.config.C5867;
-import top.yukonga.miuix.kmp.utils.C6048;
+import java.util.Iterator;
+import java.util.List;
+import kotlin.jvm.internal.AbstractC4394;
+import lin.xposed.hook.javaplugin.bean.GroupInfo;
+import lin.xposed.hook.view.main.itemview.ViewOnClickListenerC5561;
+import p217.InterfaceC7965;
+import p253.AbstractC8189;
+import p315.C8671;
 
-/* JADX INFO: renamed from: 飘花落叶言苏哲楪子兰世.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏哲楪子兰世.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8906 extends AbstractC7964 {
+public final class C8906 implements InterfaceC7965 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public C0004 f25092;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C8907 f25086;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final ArrayList f25093;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f25087;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public C6048 f25094;
-
-    public C8906(ArrayList arrayList) {
-        AbstractC3056.m6668(-3540469292739088051L);
-        this.f25093 = arrayList;
-        AbstractC7964.m13418(this, AbstractC4343.m8804(arrayList));
+    public /* synthetic */ C8906(C8907 c8907, int i) {
+        this.f25087 = i;
+        this.f25086 = c8907;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final ArrayList m14527() {
-        ArrayList arrayList = this.f25093;
-        ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(arrayList, 10));
-        int i = 0;
-        for (Object obj : arrayList) {
-            int i2 = i + 1;
-            if (i < 0) {
-                AbstractC8186.m13661();
-                throw null;
-            }
-            arrayList2.add(C5867.m11208((C5867) obj, false, i, 15));
-            i = i2;
-        }
-        return arrayList2;
-    }
-
-    @Override // p217.AbstractC7964
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final AbstractC2484 mo13415(Context context, ViewGroup viewGroup, int i) {
-        AbstractC3056.m6668(-3540495801277238963L);
-        AbstractC3056.m6668(-3540420970062040755L);
-        return new C8668(R.layout.item_mcp_server_config, viewGroup);
-    }
-
-    @Override // p217.AbstractC7964
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final void mo13417(AbstractC2484 abstractC2484, int i, Object obj) {
-        final C8668 c8668 = (C8668) abstractC2484;
-        C5867 c5867 = (C5867) obj;
-        AbstractC3056.m6668(-3540420957177138867L);
-        if (c5867 == null) {
-            return;
-        }
-        boolean z = c5867.f16035;
-        c8668.m14339(R.id.tv_mcp_order, String.valueOf(i + 1));
-        c8668.m14339(R.id.tv_mcp_title, c5867.f16037);
-        c8668.m14339(R.id.tv_mcp_description, c5867.f16036);
-        c8668.m14339(R.id.tv_mcp_status, AbstractC3056.m6668(z ? -3540798274349059763L : -3540798257169190579L));
-        TextView textView = (TextView) c8668.m14340(R.id.tv_mcp_status);
-        textView.setBackground(textView.getContext().getDrawable(z ? R.drawable.mcp_config_status_enabled : R.drawable.mcp_config_status_disabled));
-        Switch r5 = (Switch) c8668.m14340(R.id.switch_mcp_enabled);
-        r5.setOnCheckedChangeListener(null);
-        r5.setChecked(z);
-        r5.setOnCheckedChangeListener(new CompoundButton.OnCheckedChangeListener() { // from class: 飘花落叶言苏哲楪子兰世.飘花落叶言子楪苏世哲兰
-            @Override // android.widget.CompoundButton.OnCheckedChangeListener
-            public final void onCheckedChanged(CompoundButton compoundButton, boolean z2) throws NoSuchMethodException {
-                AbstractC3056.m6668(-3540420927112367795L);
-                compoundButton.getClass();
-                int bindingAdapterPosition = c8668.getBindingAdapterPosition();
-                if (bindingAdapterPosition == -1) {
+    @Override // p217.InterfaceC7965
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo11521(AbstractC2484 abstractC2484, int i, Object obj) {
+        int i2;
+        int i3 = this.f25087;
+        C8907 c8907 = this.f25086;
+        switch (i3) {
+            case 0:
+                C8671 c8671 = (C8671) abstractC2484;
+                AbstractC8903 abstractC8903 = (AbstractC8903) obj;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c8671.getClass();
+                C8902 c8902 = abstractC8903 instanceof C8902 ? (C8902) abstractC8903 : null;
+                if (c8902 == null) {
                     return;
                 }
-                C8906 c8906 = this;
-                ArrayList arrayList = c8906.f25093;
-                C5867 c58672 = (C5867) AbstractC4343.m8831(bindingAdapterPosition, arrayList);
-                if (c58672 == null) {
+                int i4 = c8902.f25081;
+                c8671.m14341(R.id.tv_group_name, c8902.f25080);
+                StringBuilder sb = new StringBuilder();
+                sb.append(c8902.f25079);
+                sb.append((char) 20010);
+                c8671.m14341(R.id.tv_group_count, sb.toString());
+                ((ImageView) c8671.m14342(R.id.iv_group_arrow)).setRotation(c8902.f25078 ? 90.0f : 0.0f);
+                List list = c8907.f25092;
+                ArrayList arrayList = new ArrayList();
+                Iterator it = list.iterator();
+                while (true) {
+                    int i5 = 2;
+                    if (!it.hasNext()) {
+                        ArrayList arrayList2 = new ArrayList();
+                        for (Object obj2 : arrayList) {
+                            if (!((C8901) obj2).f25076) {
+                                arrayList2.add(obj2);
+                            }
+                        }
+                        if (arrayList2.isEmpty()) {
+                            i2 = 0;
+                        } else {
+                            Iterator it2 = arrayList2.iterator();
+                            i2 = 0;
+                            while (it2.hasNext()) {
+                                if (AbstractC4394.m8917(c8907.f25091.get(((C8901) it2.next()).f25077.GroupUin), Boolean.TRUE) && (i2 = i2 + 1) < 0) {
+                                    AbstractC8189.m13663();
+                                    throw null;
+                                }
+                            }
+                        }
+                        ImageView imageView = (ImageView) c8671.m14342(R.id.iv_group_checkbox);
+                        boolean zIsEmpty = arrayList2.isEmpty();
+                        int i6 = R.drawable.cb_group_unchecked;
+                        if (zIsEmpty) {
+                            imageView.setImageResource(R.drawable.cb_group_unchecked);
+                            imageView.setVisibility(4);
+                        } else {
+                            imageView.setVisibility(0);
+                            if (i2 != 0) {
+                                i6 = i2 == arrayList2.size() ? R.drawable.cb_group_checked : R.drawable.cb_indeterminate;
+                            }
+                            imageView.setImageResource(i6);
+                        }
+                        c8671.itemView.setOnClickListener(new ViewOnClickListenerC8900(c8902, c8907, i4, i5));
+                        imageView.setOnClickListener(new ViewOnClickListenerC8900(arrayList2, i2, c8907));
+                        return;
+                    }
+                    Object next = it.next();
+                    C8901 c8901 = (C8901) next;
+                    if (c8901.f25076) {
+                        i5 = 0;
+                    } else if (c8901.f25077.IsOwnerOrAdmin) {
+                        i5 = 1;
+                    }
+                    if (i5 == i4) {
+                        arrayList.add(next);
+                    }
+                }
+                break;
+            default:
+                C8671 c86712 = (C8671) abstractC2484;
+                AbstractC8903 abstractC89032 = (AbstractC8903) obj;
+                AbstractC3056.m6668(-3937690694970508711L);
+                c86712.getClass();
+                C8901 c89012 = abstractC89032 instanceof C8901 ? (C8901) abstractC89032 : null;
+                if (c89012 == null) {
                     return;
                 }
-                arrayList.set(bindingAdapterPosition, C5867.m11208(c58672, z2, 0, 23));
-                AbstractC7964.m13418(c8906, AbstractC4343.m8804(arrayList));
-                C0004 c0004 = c8906.f25092;
-                if (c0004 != null) {
-                    c0004.invoke();
+                GroupInfo groupInfo = c89012.f25077;
+                c86712.m14341(R.id.tv_troop_name, groupInfo.GroupName);
+                StringBuilder sb2 = new StringBuilder();
+                sb2.append(AbstractC3056.m6668(-3937296623131166119L));
+                sb2.append(groupInfo.GroupUin);
+                boolean z = c89012.f25076;
+                if (z) {
+                    sb2.append(AbstractC3056.m6668(-3937296507167049127L));
+                } else if (groupInfo.IsOwnerOrAdmin) {
+                    sb2.append(AbstractC3056.m6668(-3937296550116722087L));
                 }
-            }
-        });
-        ImageView imageView = (ImageView) c8668.m14340(R.id.iv_mcp_drag);
-        c8668.itemView.setOnClickListener(new ViewOnClickListenerC3182(r5, 29));
-        imageView.setOnTouchListener(new View.OnTouchListener() { // from class: 飘花落叶言苏哲楪子兰世.飘花落叶言子楪苏世兰哲
-            @Override // android.view.View.OnTouchListener
-            public final boolean onTouch(View view, MotionEvent motionEvent) {
-                C6048 c6048;
-                if (motionEvent.getActionMasked() != 0 || (c6048 = this.f25094) == null) {
-                    return false;
+                c86712.m14341(R.id.tv_troop_info, sb2.toString());
+                CheckBox checkBox = (CheckBox) c86712.m14342(R.id.cb_troop_select);
+                if (z) {
+                    checkBox.setChecked(false);
+                    checkBox.setEnabled(false);
+                    checkBox.setAlpha(0.4f);
+                } else {
+                    checkBox.setChecked(AbstractC4394.m8917(c8907.f25091.get(groupInfo.GroupUin), Boolean.TRUE));
+                    checkBox.setEnabled(true);
+                    checkBox.setAlpha(1.0f);
                 }
-                c6048.invoke(c8668);
-                return false;
-            }
-        });
+                String str = AbstractC3056.m6668(-3937296773455021479L) + groupInfo.GroupUin + '/' + groupInfo.GroupUin + AbstractC3056.m6668(-3937296597361362343L);
+                ImageView imageView2 = (ImageView) c86712.m14342(R.id.iv_troop_avatar);
+                ComponentCallbacks2C3057.m6720(imageView2.getContext()).m6751(str).m6744(imageView2);
+                return;
+        }
+    }
+
+    @Override // p217.InterfaceC7965
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final AbstractC2484 mo11522(Context context, ViewGroup viewGroup) {
+        switch (this.f25087) {
+            case 0:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                View viewInflate = LayoutInflater.from(context).inflate(R.layout.item_troop_group_header, viewGroup, false);
+                viewInflate.getClass();
+                return new C8671(viewInflate);
+            default:
+                AbstractC3056.m6668(-3937616005489231271L);
+                AbstractC3056.m6668(-3937690699265476007L);
+                C8671 c8671 = new C8671(R.layout.item_troop_checkbox, viewGroup);
+                c8671.itemView.setOnClickListener(new ViewOnClickListenerC5561(c8671, 19, this.f25086));
+                return c8671;
+        }
+    }
+
+    @Override // p217.InterfaceC7965
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final /* bridge */ void mo11523(AbstractC2484 abstractC2484, int i, Object obj, List list) {
+        switch (this.f25087) {
+            case 0:
+                super.mo11523((C8671) abstractC2484, i, (AbstractC8903) obj, list);
+                break;
+            default:
+                super.mo11523((C8671) abstractC2484, i, (AbstractC8903) obj, list);
+                break;
+        }
     }
 }

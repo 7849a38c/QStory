@@ -4,7 +4,7 @@ import java.io.InputStream;
 import java.util.zip.CRC32;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5593 {
 
@@ -40,7 +40,7 @@ public final class C5593 {
         ZipArchiveEntry$NameSource zipArchiveEntry$NameSource = ZipArchiveEntry$NameSource.NAME;
         ZipArchiveEntry$CommentSource zipArchiveEntry$CommentSource = ZipArchiveEntry$CommentSource.COMMENT;
         c5584.f15361 = -1L;
-        c5584.m10895("");
+        c5584.m10896("");
         this.f15407 = c5584;
         this.f15402 = new CRC32();
     }

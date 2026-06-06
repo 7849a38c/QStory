@@ -5,10 +5,10 @@ import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4708 {
 
@@ -181,7 +181,7 @@ public final class C4708 {
         int i3 = i2 + i;
         int i4 = this.f13765;
         if (i3 <= i4) {
-            C5880.m11233(AbstractC0053.m161(i, "refillBuffer() called when ", " bytes were already available in buffer"));
+            C5919.m11250(AbstractC0053.m161(i, "refillBuffer() called when ", " bytes were already available in buffer"));
             return false;
         }
         if (this.f13768 + i2 + i <= this.f13767 && (inputStream = this.f13762) != null) {
@@ -197,7 +197,7 @@ public final class C4708 {
             int i5 = this.f13765;
             int i6 = inputStream.read(bArr, i5, bArr.length - i5);
             if (i6 == 0 || i6 < -1 || i6 > bArr.length) {
-                C5880.m11233(AbstractC0053.m161(i6, "InputStream#read(byte[]) returned invalid result: ", "\nThe InputStream implementation is buggy."));
+                C5919.m11250(AbstractC0053.m161(i6, "InputStream#read(byte[]) returned invalid result: ", "\nThe InputStream implementation is buggy."));
             } else if (i6 > 0) {
                 this.f13765 += i6;
                 if ((this.f13768 + i) - 67108864 > 0) {

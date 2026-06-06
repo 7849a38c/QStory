@@ -11,11 +11,11 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.Button;
 import androidx.core.widget.ActionModeCallbackC2299;
-import p053.AbstractC6557;
-import p251.AbstractC8170;
+import p053.AbstractC6560;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0195 extends Button {
 
@@ -175,7 +175,7 @@ public class C0195 extends Button {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(AbstractC8170.m13582(callback, this));
+        super.setCustomSelectionActionModeCallback(AbstractC8174.m13594(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -184,7 +184,7 @@ public class C0195 extends Button {
 
     @Override // android.widget.TextView
     public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(((AbstractC6557) getEmojiTextViewHelper().f561.f16007).mo12046(inputFilterArr));
+        super.setFilters(((AbstractC6560) getEmojiTextViewHelper().f561.f16007).mo12045(inputFilterArr));
     }
 
     public void setSupportAllCaps(boolean z) {

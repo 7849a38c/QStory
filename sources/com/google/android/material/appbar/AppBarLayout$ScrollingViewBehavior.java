@@ -10,13 +10,13 @@ import androidx.core.view.AbstractC2270;
 import io.ktor.client.plugins.AbstractC3932;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p201.C7868;
-import p314.AbstractC8666;
-import p318.AbstractC8678;
+import p201.C7872;
+import p314.AbstractC8669;
+import p318.AbstractC8681;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class AppBarLayout$ScrollingViewBehavior extends AbstractC8678 {
+public class AppBarLayout$ScrollingViewBehavior extends AbstractC8681 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final int f9941;
@@ -24,7 +24,7 @@ public class AppBarLayout$ScrollingViewBehavior extends AbstractC8678 {
     public AppBarLayout$ScrollingViewBehavior(Context context, AttributeSet attributeSet) {
         new Rect();
         new Rect();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24419);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24421);
         this.f9941 = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         typedArrayObtainStyledAttributes.recycle();
     }
@@ -36,10 +36,10 @@ public class AppBarLayout$ScrollingViewBehavior extends AbstractC8678 {
         }
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public boolean mo7010(CoordinatorLayout coordinatorLayout, View view, View view2) {
-        if (((C7868) view2.getLayoutParams()).f21658 instanceof AppBarLayout$BaseBehavior) {
+        if (((C7872) view2.getLayoutParams()).f21660 instanceof AppBarLayout$BaseBehavior) {
             int bottom = view2.getBottom() - view.getTop();
             int i = this.f9941;
             int iM8306 = bottom - (i == 0 ? 0 : AbstractC3932.m8306((int) (0.0f * i), 0, i));
@@ -49,14 +49,14 @@ public class AppBarLayout$ScrollingViewBehavior extends AbstractC8678 {
         return false;
     }
 
-    @Override // p318.AbstractC8678
+    @Override // p318.AbstractC8681
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final void mo7012(CoordinatorLayout coordinatorLayout, View view, int i) {
         m7009(coordinatorLayout.m3935(view));
         coordinatorLayout.m3929(view, i);
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final boolean mo7005(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         int i4 = view.getLayoutParams().height;
@@ -67,14 +67,14 @@ public class AppBarLayout$ScrollingViewBehavior extends AbstractC8678 {
         return false;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final boolean mo7013(CoordinatorLayout coordinatorLayout, View view, Rect rect) {
         m7009(coordinatorLayout.m3935(view));
         return false;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final void mo7011(View view) {
     }

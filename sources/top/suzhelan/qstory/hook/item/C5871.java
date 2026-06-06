@@ -1,86 +1,117 @@
 package top.suzhelan.qstory.hook.item;
 
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.view.View;
+import android.widget.ImageView;
+import android.widget.TextView;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import java.lang.reflect.Method;
-import java.util.ArrayList;
-import java.util.Arrays;
-import java.util.Iterator;
-import kotlin.Metadata;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6289;
-import p392.AbstractC9118;
-import p392.C9122;
-import p394.C9124;
+import kotlin.text.AbstractC5143;
+import p193.C7827;
+import p352.C8873;
+import p356.C8898;
+import p356.C8907;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子世兰哲楪苏;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5871 extends AbstractC6289 {
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        Class clsM14655;
-        Object next;
-        AbstractC3056.m6668(-3540420089593745075L);
-        classLoader.getClass();
-        try {
-            Class clsM146552 = AbstractC9118.m14655(AbstractC3056.m6668(-3540633721267048115L));
-            if (clsM146552 == null) {
-                clsM146552 = AbstractC9118.m14655(AbstractC3056.m6668(-3540634073454366387L));
-            }
-            if (clsM146552 != null) {
-                XposedBridge.hookAllConstructors(clsM146552, new C5875(this, 0));
-                C9124 c9124 = new C9124();
-                c9124.f25513 = clsM146552;
-                c9124.m14685(AbstractC3056.m6668(-3540632222323461811L), AbstractC3056.m6668(-3540632145014050483L), AbstractC3056.m6668(-3540632106359344819L));
-                ArrayList arrayListM14692 = c9124.m14692();
-                AbstractC3056.m6668(-3540618113355894451L);
-                Iterator it = arrayListM14692.iterator();
-                while (true) {
-                    if (!it.hasNext()) {
-                        next = null;
-                        break;
-                    } else {
-                        next = it.next();
-                        if (((Method) next).getParameterTypes().length == 3) {
-                            break;
-                        }
+public final class C5871 implements TextWatcher {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ Object f16042;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ View f16043;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f16044;
+
+    public /* synthetic */ C5871(int i, View view, Object obj) {
+        this.f16044 = i;
+        this.f16042 = obj;
+        this.f16043 = view;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        switch (this.f16044) {
+            case 0:
+                if (((C5872) this.f16042).f17376.booleanValue() && String.valueOf(editable).equals(AbstractC3056.m6668(-3937761050829784487L))) {
+                    Object parent = ((TextView) this.f16043).getParent();
+                    View view = parent instanceof View ? (View) parent : null;
+                    if (view != null) {
+                        view.setVisibility(8);
                     }
+                    break;
                 }
-                Method method = (Method) next;
-                if (method != null) {
-                    XposedBridge.hookMethod(method, new C5875(this, 1));
-                }
-            }
-            Class clsM146553 = AbstractC9118.m14655(AbstractC3056.m6668(-3540519492316843699L));
-            if (clsM146553 != null) {
-                C9124 c91242 = new C9124();
-                c91242.f25513 = clsM146553;
-                c91242.m14685(AbstractC3056.m6668(-3540632084884508339L), AbstractC3056.m6668(-3540631981805293235L), AbstractC3056.m6668(-3540632424186924723L));
-                Method methodM14690 = c91242.m14690();
-                if (methodM14690 == null && (clsM14655 = AbstractC9118.m14655(AbstractC3056.m6668(-3540632316812742323L))) != null) {
-                    C9122 c9122M14677 = C9122.m14677(clsM14655);
-                    c9122M14677.f25499 = AbstractC3056.m6668(-3540632686179929779L);
-                    Method method2 = (Method) c9122M14677.m14683();
-                    if (method2 != null) {
-                        C9124 c91243 = new C9124();
-                        c91243.f25513 = clsM146553;
-                        c91243.f25518.addAll(Arrays.asList(method2));
-                        methodM14690 = c91243.m14690();
-                    }
-                }
-                if (methodM14690 != null) {
-                    XposedBridge.hookMethod(methodM14690, new C5875(this, 2));
-                }
-            }
-        } catch (Exception unused) {
+                break;
         }
     }
 
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540633755626786483L);
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        int i4 = this.f16044;
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        int i4 = this.f16044;
+        int i5 = 8;
+        View view = this.f16043;
+        Object obj = this.f16042;
+        switch (i4) {
+            case 0:
+                break;
+            case 1:
+                C8898 c8898 = ((C8873) obj).f25011;
+                String strValueOf = String.valueOf(charSequence);
+                c8898.getClass();
+                AbstractC3056.m6668(-3937297129937307047L);
+                c8898.f25066 = AbstractC5143.m10150(strValueOf).toString();
+                c8898.m14527();
+                ImageView imageView = (ImageView) view;
+                if (charSequence != null && charSequence.length() != 0) {
+                    i5 = 0;
+                }
+                imageView.setVisibility(i5);
+                break;
+            default:
+                C8907 c8907 = (C8907) ((C7827) obj).f21371;
+                String strValueOf2 = String.valueOf(charSequence);
+                c8907.getClass();
+                AbstractC3056.m6668(-3937297129937307047L);
+                c8907.f25088 = AbstractC5143.m10150(strValueOf2).toString();
+                c8907.m14528();
+                ImageView imageView2 = (ImageView) view;
+                if (charSequence != null && charSequence.length() != 0) {
+                    i5 = 0;
+                }
+                imageView2.setVisibility(i5);
+                break;
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    private final void m11220(Editable editable) {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    private final void m11221(Editable editable) {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    private final void m11216(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    private final void m11217(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    private final void m11218(int i, int i2, int i3, CharSequence charSequence) {
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    private final void m11219(int i, int i2, int i3, CharSequence charSequence) {
     }
 }

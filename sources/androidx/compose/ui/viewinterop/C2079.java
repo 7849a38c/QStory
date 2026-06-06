@@ -10,11 +10,11 @@ import androidx.core.view.AbstractC2279;
 import androidx.core.view.C2225;
 import androidx.core.view.C2274;
 import java.util.List;
-import p164.C7660;
-import p175.AbstractC7734;
+import p164.C7664;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: androidx.compose.ui.viewinterop.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2079 extends AbstractC2279 {
 
@@ -65,12 +65,12 @@ public final class C2079 extends AbstractC2279 {
                 if (!c1771.f5202.f6278) {
                     return c0076;
                 }
-                long jM13009 = AbstractC7734.m13009(c1771.mo3066(0L));
-                int i3 = (int) (jM13009 >> 32);
+                long jM13022 = AbstractC7738.m13022(c1771.mo3066(0L));
+                int i3 = (int) (jM13022 >> 32);
                 if (i3 < 0) {
                     i3 = 0;
                 }
-                int i4 = (int) (jM13009 & 4294967295L);
+                int i4 = (int) (jM13022 & 4294967295L);
                 if (i4 < 0) {
                     i4 = 0;
                 }
@@ -78,14 +78,14 @@ public final class C2079 extends AbstractC2279 {
                 int i5 = (int) (jMo3078 >> 32);
                 int i6 = (int) (jMo3078 & 4294967295L);
                 long j = c1771.f4997;
-                long jM130092 = AbstractC7734.m13009(c1771.mo3066((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
-                int i7 = i5 - ((int) (jM130092 >> 32));
+                long jM130222 = AbstractC7738.m13022(c1771.mo3066((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
+                int i7 = i5 - ((int) (jM130222 >> 32));
                 if (i7 < 0) {
                     i7 = 0;
                 }
-                int i8 = i6 - ((int) (jM130092 & 4294967295L));
+                int i8 = i6 - ((int) (jM130222 & 4294967295L));
                 int i9 = i8 >= 0 ? i8 : 0;
-                return (i3 == 0 && i4 == 0 && i7 == 0 && i9 == 0) ? c0076 : new C0076(AbstractC2076.m3809((C7660) c0076.f227, i3, i4, i7, i9), i2, AbstractC2076.m3809((C7660) c0076.f228, i3, i4, i7, i9));
+                return (i3 == 0 && i4 == 0 && i7 == 0 && i9 == 0) ? c0076 : new C0076(AbstractC2076.m3809((C7664) c0076.f227, i3, i4, i7, i9), i2, AbstractC2076.m3809((C7664) c0076.f228, i3, i4, i7, i9));
             default:
                 C2103 c2103 = (C2103) viewGroup;
                 if (c2103.f6229) {
@@ -99,13 +99,13 @@ public final class C2079 extends AbstractC2279 {
                 if (iMax == 0 && iMax2 == 0 && iMax3 == 0 && iMax4 == 0) {
                     return c0076;
                 }
-                C7660 c7660M12897 = C7660.m12897(iMax, iMax2, iMax3, iMax4);
-                int i10 = c7660M12897.f20813;
-                C7660 c7660 = (C7660) c0076.f227;
-                int i11 = c7660M12897.f20812;
-                int i12 = c7660M12897.f20811;
-                int i13 = c7660M12897.f20810;
-                return new C0076(C2225.m4052(c7660, i10, i11, i12, i13), i2, C2225.m4052((C7660) c0076.f228, i10, i11, i12, i13));
+                C7664 c7664M12910 = C7664.m12910(iMax, iMax2, iMax3, iMax4);
+                int i10 = c7664M12910.f20815;
+                C7664 c7664 = (C7664) c0076.f227;
+                int i11 = c7664M12910.f20814;
+                int i12 = c7664M12910.f20813;
+                int i13 = c7664M12910.f20812;
+                return new C0076(C2225.m4052(c7664, i10, i11, i12, i13), i2, C2225.m4052((C7664) c0076.f228, i10, i11, i12, i13));
         }
     }
 }

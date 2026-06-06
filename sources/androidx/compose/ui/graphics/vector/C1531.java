@@ -8,17 +8,17 @@ import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.graphics.C1607;
 import androidx.compose.ui.graphics.drawscope.InterfaceC1504;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p112.C7322;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p112.C7325;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1531 extends AbstractC1532 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public InterfaceC6539 f4443;
+    public InterfaceC6542 f4443;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final C1548 f4444;
@@ -33,7 +33,7 @@ public final class C1531 extends AbstractC1532 {
     public final C1546 f4447;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final InterfaceC6554 f4448;
+    public final InterfaceC6557 f4448;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public C1607 f4449;
@@ -55,7 +55,7 @@ public final class C1531 extends AbstractC1532 {
 
     public C1531(C1546 c1546) {
         this.f4447 = c1546;
-        c1546.f4530 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$1
+        c1546.f4530 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$1
             {
                 super(1);
             }
@@ -66,7 +66,7 @@ public final class C1531 extends AbstractC1532 {
                 c1531.f4443.invoke();
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((AbstractC1532) obj);
                 return C5175.f14739;
@@ -75,8 +75,8 @@ public final class C1531 extends AbstractC1532 {
         this.f4446 = "";
         this.f4445 = true;
         this.f4444 = new C1548();
-        this.f4443 = new InterfaceC6539() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$invalidateCallback$1
-            @Override // p052.InterfaceC6539
+        this.f4443 = new InterfaceC6542() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$invalidateCallback$1
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m2802invoke();
                 return C5175.f14739;
@@ -87,11 +87,11 @@ public final class C1531 extends AbstractC1532 {
             }
         };
         this.f4450 = AbstractC1367.m2465(null);
-        this.f4453 = AbstractC1367.m2465(new C7322(0L));
+        this.f4453 = AbstractC1367.m2465(new C7325(0L));
         this.f4454 = 9205357640488583168L;
         this.f4451 = 1.0f;
         this.f4452 = 1.0f;
-        this.f4448 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$drawVectorBlock$1
+        this.f4448 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.vector.VectorComponent$drawVectorBlock$1
             {
                 super(1);
             }
@@ -113,7 +113,7 @@ public final class C1531 extends AbstractC1532 {
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1504) obj);
                 return C5175.f14739;
@@ -126,9 +126,9 @@ public final class C1531 extends AbstractC1532 {
         sb.append(this.f4446);
         sb.append("\n\tviewportWidth: ");
         InterfaceC1395 interfaceC1395 = this.f4453;
-        sb.append(Float.intBitsToFloat((int) (((C7322) ((AbstractC1347) interfaceC1395).getValue()).f19531 >> 32)));
+        sb.append(Float.intBitsToFloat((int) (((C7325) ((AbstractC1347) interfaceC1395).getValue()).f19532 >> 32)));
         sb.append("\n\tviewportHeight: ");
-        sb.append(Float.intBitsToFloat((int) (((C7322) ((AbstractC1347) interfaceC1395).getValue()).f19531 & 4294967295L)));
+        sb.append(Float.intBitsToFloat((int) (((C7325) ((AbstractC1347) interfaceC1395).getValue()).f19532 & 4294967295L)));
         sb.append("\n");
         return sb.toString();
     }

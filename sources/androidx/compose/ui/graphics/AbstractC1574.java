@@ -4,10 +4,10 @@ import android.graphics.Paint;
 import android.graphics.Shader;
 import androidx.appcompat.app.C0113;
 import kotlin.jvm.internal.AbstractC4394;
-import p112.C7322;
+import p112.C7325;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1574 extends AbstractC1598 {
 
@@ -25,8 +25,8 @@ public abstract class AbstractC1574 extends AbstractC1598 {
     public final void mo2841(float f, long j, C1609 c1609) {
         Paint paint = (Paint) c1609.f4715;
         C0113 c0113 = this.f4654;
-        if (c0113 == null || !C7322.m12489(this.f4653, j)) {
-            if (C7322.m12487(j)) {
+        if (c0113 == null || !C7325.m12488(this.f4653, j)) {
+            if (C7325.m12486(j)) {
                 this.f4654 = null;
                 this.f4653 = 9205357640488583168L;
                 c0113 = null;

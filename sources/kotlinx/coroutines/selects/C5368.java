@@ -20,17 +20,17 @@ import kotlinx.coroutines.InterfaceC5445;
 import kotlinx.coroutines.InterfaceC5446;
 import kotlinx.coroutines.channels.C5189;
 import kotlinx.coroutines.internal.AbstractC5360;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p063.InterfaceC6859;
-import p253.AbstractC8186;
-import p291.AbstractC8498;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p063.InterfaceC6862;
+import p253.AbstractC8189;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.selects.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5368 implements InterfaceC5445, InterfaceC5374 {
 
@@ -38,7 +38,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
     public static final /* synthetic */ AtomicReferenceFieldUpdater f14964 = AtomicReferenceFieldUpdater.newUpdater(C5368.class, Object.class, "state$volatile");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public static final /* synthetic */ long f14965 = AbstractC8498.f23598.objectFieldOffset(C5368.class.getDeclaredField("state$volatile"));
+    public static final /* synthetic */ long f14965 = AbstractC8501.f23600.objectFieldOffset(C5368.class.getDeclaredField("state$volatile"));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public Object f14969;
@@ -72,7 +72,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
             }
         }
         f14964.getClass();
-        AbstractC8498.f23598.putObjectVolatile(this, f14965, AbstractC5371.f14984);
+        AbstractC8501.f23600.putObjectVolatile(this, f14965, AbstractC5371.f14984);
         this.f14966 = AbstractC5371.f14982;
         this.f14968 = null;
     }
@@ -89,14 +89,14 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
         C5368 c5368;
         while (true) {
             f14964.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14965;
             Object objectVolatile = unsafe.getObjectVolatile(this, j);
             if (objectVolatile == AbstractC5371.f14984) {
                 return;
             }
             while (true) {
-                Unsafe unsafe2 = AbstractC8498.f23598;
+                Unsafe unsafe2 = AbstractC8501.f23600;
                 c5368 = this;
                 if (unsafe2.compareAndSwapObject(c5368, f14965, objectVolatile, AbstractC5371.f14983)) {
                     ArrayList arrayList = c5368.f14968;
@@ -147,21 +147,21 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
         Unsafe unsafe2;
         while (true) {
             f14964.getClass();
-            Unsafe unsafe3 = AbstractC8498.f23598;
+            Unsafe unsafe3 = AbstractC8501.f23600;
             long j = f14965;
             Object objectVolatile = unsafe3.getObjectVolatile(this, j);
             if (objectVolatile instanceof InterfaceC5446) {
                 C5369 c5369M10420 = this.m10420(obj);
                 if (c5369M10420 != null) {
-                    InterfaceC6547 interfaceC6547 = c5369M10420.f14971;
-                    InterfaceC6547 interfaceC65472 = interfaceC6547 != null ? (InterfaceC6547) interfaceC6547.invoke(this, c5369M10420.f14973, obj2) : null;
+                    InterfaceC6550 interfaceC6550 = c5369M10420.f14971;
+                    InterfaceC6550 interfaceC65502 = interfaceC6550 != null ? (InterfaceC6550) interfaceC6550.invoke(this, c5369M10420.f14973, obj2) : null;
                     while (true) {
-                        Unsafe unsafe4 = AbstractC8498.f23598;
+                        Unsafe unsafe4 = AbstractC8501.f23600;
                         c5368 = this;
                         if (unsafe4.compareAndSwapObject(c5368, f14965, objectVolatile, c5369M10420)) {
                             InterfaceC5446 interfaceC5446 = (InterfaceC5446) objectVolatile;
                             c5368.f14966 = obj2;
-                            C4484 c4484Mo10432 = interfaceC5446.mo10432(C5175.f14739, interfaceC65472);
+                            C4484 c4484Mo10432 = interfaceC5446.mo10432(C5175.f14739, interfaceC65502);
                             if (c4484Mo10432 == null) {
                                 c5368.f14966 = AbstractC5371.f14982;
                                 return 2;
@@ -186,10 +186,10 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
                     return 2;
                 }
                 if (AbstractC4394.m8917(objectVolatile, AbstractC5371.f14985)) {
-                    List listM13659 = AbstractC8186.m13659(obj);
+                    List listM13660 = AbstractC8189.m13660(obj);
                     do {
-                        unsafe2 = AbstractC8498.f23598;
-                        if (unsafe2.compareAndSwapObject(c5368, f14965, objectVolatile, listM13659)) {
+                        unsafe2 = AbstractC8501.f23600;
+                        if (unsafe2.compareAndSwapObject(c5368, f14965, objectVolatile, listM13660)) {
                             return 1;
                         }
                     } while (unsafe2.getObjectVolatile(c5368, j) == objectVolatile);
@@ -200,7 +200,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
                     }
                     ArrayList arrayListM8821 = AbstractC4343.m8821((Collection) objectVolatile, obj);
                     do {
-                        unsafe = AbstractC8498.f23598;
+                        unsafe = AbstractC8501.f23600;
                         if (unsafe.compareAndSwapObject(c5368, f14965, objectVolatile, arrayListM8821)) {
                             return 1;
                         }
@@ -215,7 +215,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
     public final void m10413(C5369 c5369, boolean z) {
         Object obj = c5369.f14976;
         f14964.getClass();
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         long j = f14965;
         if (unsafe.getObjectVolatile(this, j) instanceof C5369) {
             return;
@@ -227,7 +227,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
                 Iterator it = arrayList.iterator();
                 while (it.hasNext()) {
                     if (((C5369) it.next()).f14976 == obj) {
-                        C5880.m11228(AbstractC0053.m153(obj, "Cannot use select clauses on the same object: "));
+                        C5919.m11251(AbstractC0053.m153(obj, "Cannot use select clauses on the same object: "));
                         return;
                     }
                 }
@@ -235,7 +235,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
         }
         c5369.f14975.invoke(obj, this, c5369.f14973);
         if (this.f14966 != AbstractC5371.f14982) {
-            AbstractC8498.f23598.putObjectVolatile(this, j, c5369);
+            AbstractC8501.f23600.putObjectVolatile(this, j, c5369);
             return;
         }
         if (!z) {
@@ -281,7 +281,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
         Ld:
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r0 = kotlinx.coroutines.selects.C5368.f14964
             r0.getClass()
-            sun.misc.Unsafe r0 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r0 = p291.AbstractC8501.f23600
             long r7 = kotlinx.coroutines.selects.C5368.f14965
             java.lang.Object r4 = r0.getObjectVolatile(r12, r7)
             kotlin.飘花落叶言子楪兰苏哲世 r9 = kotlin.C5175.f14739
@@ -290,7 +290,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
             if (r4 != r5) goto L3b
             r5 = r0
         L22:
-            sun.misc.Unsafe r0 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r0 = p291.AbstractC8501.f23600
             long r2 = kotlinx.coroutines.selects.C5368.f14965
             r1 = r12
             boolean r2 = r0.compareAndSwapObject(r1, r2, r4, r5)
@@ -311,7 +311,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
             r11 = 0
             if (r0 == 0) goto L74
         L41:
-            sun.misc.Unsafe r0 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r0 = p291.AbstractC8501.f23600
             long r2 = kotlinx.coroutines.selects.C5368.f14965
             r1 = r12
             boolean r2 = r0.compareAndSwapObject(r1, r2, r4, r5)
@@ -345,7 +345,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
             java.lang.Object r3 = r4.f14973
             java.lang.Object r0 = r2.invoke(r12, r3, r0)
             r11 = r0
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲兰世苏 r11 = (p052.InterfaceC6547) r11
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲兰世苏 r11 = (p052.InterfaceC6550) r11
         L89:
             r10.mo10430(r9, r11)
         L8c:
@@ -371,29 +371,29 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final Object m10416(ContinuationImpl continuationImpl) {
         f14964.getClass();
-        Object objectVolatile = AbstractC8498.f23598.getObjectVolatile(this, f14965);
+        Object objectVolatile = AbstractC8501.f23600.getObjectVolatile(this, f14965);
         objectVolatile.getClass();
         C5369 c5369 = (C5369) objectVolatile;
         Object obj = this.f14966;
         m10410(c5369);
-        InterfaceC6547 interfaceC6547 = c5369.f14974;
+        InterfaceC6550 interfaceC6550 = c5369.f14974;
         Object obj2 = c5369.f14976;
         Object obj3 = c5369.f14973;
-        Object objInvoke = interfaceC6547.invoke(obj2, obj3, obj);
-        InterfaceC6859 interfaceC6859 = c5369.f14972;
-        return obj3 == AbstractC5371.f14981 ? ((InterfaceC6554) interfaceC6859).invoke(continuationImpl) : ((InterfaceC6550) interfaceC6859).invoke(objInvoke, continuationImpl);
+        Object objInvoke = interfaceC6550.invoke(obj2, obj3, obj);
+        InterfaceC6862 interfaceC6862 = c5369.f14972;
+        return obj3 == AbstractC5371.f14981 ? ((InterfaceC6557) interfaceC6862).invoke(continuationImpl) : ((InterfaceC6553) interfaceC6862).invoke(objInvoke, continuationImpl);
     }
 
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void m10417(C0325 c0325, InterfaceC6550 interfaceC6550) {
-        m10413(new C5369(this, (C5189) c0325.f1095, (InterfaceC6547) c0325.f1096, (InterfaceC6547) c0325.f1094, null, (SuspendLambda) interfaceC6550, (InterfaceC6547) c0325.f1093), false);
+    public final void m10417(C0325 c0325, InterfaceC6553 interfaceC6553) {
+        m10413(new C5369(this, (C5189) c0325.f1095, (InterfaceC6550) c0325.f1096, (InterfaceC6550) c0325.f1094, null, (SuspendLambda) interfaceC6553, (InterfaceC6550) c0325.f1093), false);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final boolean m10418() {
         f14964.getClass();
-        return AbstractC8498.f23598.getObjectVolatile(this, f14965) instanceof C5369;
+        return AbstractC8501.f23600.getObjectVolatile(this, f14965) instanceof C5369;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -432,7 +432,7 @@ public class C5368 implements InterfaceC5445, InterfaceC5374 {
             return r6
         L2a:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             r5 = 0
             return r5
         L31:

@@ -1,89 +1,159 @@
 package p234;
 
+import android.content.Context;
+import android.graphics.Bitmap;
+import android.os.SystemClock;
+import android.util.Log;
+import androidx.activity.AbstractC0053;
 import com.alibaba.fastjson2.AbstractC2904;
+import com.bumptech.glide.ComponentCallbacks2C3057;
+import com.bumptech.glide.load.DecodeFormat;
 import com.bumptech.glide.load.ImageHeaderParser$ImageType;
+import com.bumptech.glide.load.engine.InterfaceC2988;
 import com.bumptech.glide.load.engine.bitmap_recycle.C2973;
-import java.io.InputStream;
+import com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2978;
+import java.nio.ByteBuffer;
+import java.nio.ByteOrder;
 import java.util.ArrayList;
-import p286.C8393;
-import p286.InterfaceC8396;
+import java.util.Arrays;
+import p075.C6960;
+import p129.C7486;
+import p222.AbstractC7985;
+import p230.C8049;
+import p230.C8052;
+import p285.C8386;
+import p285.C8387;
+import p285.C8388;
+import p286.C8396;
+import p286.InterfaceC8399;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世苏哲兰子.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪世苏哲兰子.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8082 implements InterfaceC8396 {
+public final class C8082 implements InterfaceC8399 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final C6960 f22287 = new C6960(17);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public static final C8049 f22288 = new C8049(1);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final C8052 f22289;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C6960 f22290 = f22287;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C2973 f22310;
+    public final C8049 f22291 = f22288;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8078 f22311;
+    public final ArrayList f22292;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final ArrayList f22312;
+    public final Context f22293;
 
-    public C8082(ArrayList arrayList, C8078 c8078, C2973 c2973) {
-        this.f22312 = arrayList;
-        this.f22311 = c8078;
-        this.f22310 = c2973;
+    public C8082(Context context, ArrayList arrayList, InterfaceC2978 interfaceC2978, C2973 c2973) {
+        this.f22293 = context.getApplicationContext();
+        this.f22292 = arrayList;
+        this.f22289 = new C8052(interfaceC2978, c2973);
     }
 
-    /* JADX WARN: Removed duplicated region for block: B:17:0x0034  */
-    /* JADX WARN: Removed duplicated region for block: B:22:? A[RETURN, SYNTHETIC] */
-    @Override // p286.InterfaceC8396
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public static int m13532(C8388 c8388, int i, int i2) {
+        int iMin = Math.min(c8388.f23255 / i2, c8388.f23248 / i);
+        int iMax = Math.max(1, iMin == 0 ? 0 : Integer.highestOneBit(iMin));
+        if (Log.isLoggable("BufferGifDecoder", 2) && iMax > 1) {
+            StringBuilder sbM151 = AbstractC0053.m151(iMax, i, "Downsampling GIF, sampleSize: ", ", target dimens: [", "x");
+            sbM151.append(i2);
+            sbM151.append("], actual dimens: [");
+            sbM151.append(c8388.f23248);
+            sbM151.append("x");
+            sbM151.append(c8388.f23255);
+            sbM151.append("]");
+            Log.v("BufferGifDecoder", sbM151.toString());
+        }
+        return iMax;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C8080 m13533(ByteBuffer byteBuffer, int i, int i2, C8387 c8387, C8396 c8396) {
+        StringBuilder sb;
+        int i3 = AbstractC7985.f22067;
+        long jElapsedRealtimeNanos = SystemClock.elapsedRealtimeNanos();
+        try {
+            C8388 c8388M13945 = c8387.m13945();
+            if (c8388M13945.f23251 > 0 && c8388M13945.f23252 == 0) {
+                Bitmap.Config config = c8396.m13947(AbstractC8085.f22311) == DecodeFormat.PREFER_RGB_565 ? Bitmap.Config.RGB_565 : Bitmap.Config.ARGB_8888;
+                int iM13532 = m13532(c8388M13945, i, i2);
+                C6960 c6960 = this.f22290;
+                C8052 c8052 = this.f22289;
+                c6960.getClass();
+                C8386 c8386 = new C8386(c8052, c8388M13945, byteBuffer, iM13532);
+                c8386.m13938(config);
+                c8386.f23240 = (c8386.f23240 + 1) % c8386.f23241.f23251;
+                Bitmap bitmapM13939 = c8386.m13939();
+                if (bitmapM13939 == null) {
+                    if (Log.isLoggable("BufferGifDecoder", 2)) {
+                        sb = new StringBuilder("Decoded GIF from stream in ");
+                        sb.append(AbstractC7985.m13439(jElapsedRealtimeNanos));
+                        Log.v("BufferGifDecoder", sb.toString());
+                        return null;
+                    }
+                    return null;
+                }
+                C8080 c8080 = new C8080(new C8081(new C7486(new C8083(ComponentCallbacks2C3057.m6722(this.f22293), c8386, i, i2, bitmapM13939), 1)), 0);
+                if (Log.isLoggable("BufferGifDecoder", 2)) {
+                    Log.v("BufferGifDecoder", "Decoded GIF from stream in " + AbstractC7985.m13439(jElapsedRealtimeNanos));
+                }
+                return c8080;
+            }
+            if (Log.isLoggable("BufferGifDecoder", 2)) {
+                sb = new StringBuilder("Decoded GIF from stream in ");
+                sb.append(AbstractC7985.m13439(jElapsedRealtimeNanos));
+                Log.v("BufferGifDecoder", sb.toString());
+                return null;
+            }
+            return null;
+        } finally {
+        }
+    }
+
+    @Override // p286.InterfaceC8399
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
-    public final com.bumptech.glide.load.engine.InterfaceC2988 mo6464(java.lang.Object r6, int r7, int r8, p286.C8393 r9) {
-        /*
-            r5 = this;
-            java.io.InputStream r6 = (java.io.InputStream) r6
-            java.io.ByteArrayOutputStream r0 = new java.io.ByteArrayOutputStream
-            r1 = 16384(0x4000, float:2.2959E-41)
-            r0.<init>(r1)
-            r2 = 0
-            byte[] r1 = new byte[r1]     // Catch: java.io.IOException -> L18
-        Lc:
-            int r3 = r6.read(r1)     // Catch: java.io.IOException -> L18
-            r4 = -1
-            if (r3 == r4) goto L1a
-            r4 = 0
-            r0.write(r1, r4, r3)     // Catch: java.io.IOException -> L18
-            goto Lc
-        L18:
-            r6 = move-exception
-            goto L22
-        L1a:
-            r0.flush()     // Catch: java.io.IOException -> L18
-            byte[] r6 = r0.toByteArray()
-            goto L31
-        L22:
-            r0 = 5
-            java.lang.String r1 = "StreamGifDecoder"
-            boolean r0 = android.util.Log.isLoggable(r1, r0)
-            if (r0 == 0) goto L30
-            java.lang.String r0 = "Error reading data from stream"
-            android.util.Log.w(r1, r0, r6)
-        L30:
-            r6 = r2
-        L31:
-            if (r6 != 0) goto L34
-            goto L3e
-        L34:
-            java.nio.ByteBuffer r6 = java.nio.ByteBuffer.wrap(r6)
-            飘花落叶言楪世苏哲兰子.飘花落叶言子楪世苏哲兰 r5 = r5.f22311
-            com.bumptech.glide.load.engine.飘花落叶言子世楪苏兰哲 r2 = r5.mo6464(r6, r7, r8, r9)
-        L3e:
-            return r2
-        */
-        throw new UnsupportedOperationException("Method not decompiled: p234.C8082.mo6464(java.lang.Object, int, int, 飘花落叶言楪子兰哲苏世.飘花落叶言子楪苏世兰哲):com.bumptech.glide.load.engine.飘花落叶言子世楪苏兰哲");
+    public final InterfaceC2988 mo6464(Object obj, int i, int i2, C8396 c8396) {
+        C8387 c8387;
+        ByteBuffer byteBuffer = (ByteBuffer) obj;
+        C8049 c8049 = this.f22291;
+        synchronized (c8049) {
+            try {
+                C8387 c83872 = (C8387) c8049.f22223.poll();
+                if (c83872 == null) {
+                    c83872 = new C8387();
+                }
+                c8387 = c83872;
+                c8387.f23246 = null;
+                Arrays.fill(c8387.f23247, (byte) 0);
+                c8387.f23245 = new C8388();
+                c8387.f23244 = 0;
+                ByteBuffer byteBufferAsReadOnlyBuffer = byteBuffer.asReadOnlyBuffer();
+                c8387.f23246 = byteBufferAsReadOnlyBuffer;
+                byteBufferAsReadOnlyBuffer.position(0);
+                c8387.f23246.order(ByteOrder.LITTLE_ENDIAN);
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        try {
+            return m13533(byteBuffer, i, i2, c8387, c8396);
+        } finally {
+            this.f22291.m13511(c8387);
+        }
     }
 
-    @Override // p286.InterfaceC8396
+    @Override // p286.InterfaceC8399
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo6465(Object obj, C8393 c8393) {
-        return !((Boolean) c8393.m13945(AbstractC8081.f22308)).booleanValue() && AbstractC2904.m6246(this.f22312, (InputStream) obj, this.f22310) == ImageHeaderParser$ImageType.GIF;
+    public final boolean mo6465(Object obj, C8396 c8396) {
+        return !((Boolean) c8396.m13947(AbstractC8085.f22310)).booleanValue() && AbstractC2904.m6245(this.f22292, (ByteBuffer) obj) == ImageHeaderParser$ImageType.GIF;
     }
 }

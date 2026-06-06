@@ -1,11 +1,11 @@
 package com.materialkolor.dynamiccolor;
 
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C3799 implements InterfaceC6554 {
+public final /* synthetic */ class C3799 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f11961;
@@ -17,7 +17,7 @@ public final /* synthetic */ class C3799 implements InterfaceC6554 {
     /* JADX WARN: Removed duplicated region for block: B:105:0x01e0  */
     /* JADX WARN: Removed duplicated region for block: B:80:0x0179 A[PHI: r15
       0x0179: PHI (r15v2 double) = (r15v1 double), (r15v1 double), (r15v3 double) binds: [B:60:0x0125, B:63:0x0138, B:127:0x0179] A[DONT_GENERATE, DONT_INLINE]] */
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

@@ -1,11 +1,11 @@
 package androidx.collection;
 
 import java.util.Arrays;
-import p000.AbstractC6084;
-import p048.C6515;
+import p000.AbstractC6087;
+import p048.C6518;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0255 {
 
@@ -27,9 +27,9 @@ public final class C0255 {
             if (i == i2) {
                 long[] jArr = this.f931;
                 long[] jArr2 = c0255.f931;
-                C6515 c6515M11422 = AbstractC6084.m11422(0, i2);
-                int i3 = c6515M11422.f17821;
-                int i4 = c6515M11422.f17819;
+                C6518 c6518M11422 = AbstractC6087.m11422(0, i2);
+                int i3 = c6518M11422.f17822;
+                int i4 = c6518M11422.f17820;
                 if (i3 > i4) {
                     return true;
                 }

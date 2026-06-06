@@ -15,18 +15,18 @@ import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlin.jvm.internal.AbstractC4387;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlinx.coroutines.C5437;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p056.C6670;
-import p056.C6675;
-import p056.C6744;
-import p056.InterfaceC6832;
-import p088.AbstractC7155;
-import p316.C8672;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p056.C6673;
+import p056.C6678;
+import p056.C6747;
+import p056.InterfaceC6835;
+import p088.AbstractC7158;
+import p316.C8675;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.modelcontextprotocol.kotlin.sdk.shared.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4306 {
 
@@ -51,28 +51,28 @@ public abstract class AbstractC4306 {
     public AbstractC4306(C4298 c4298) {
         this.f12879 = c4298;
         m8748(Method$Defined.NotificationsProgress, new C4300(this, 0));
-        m8747(AbstractC4395.m8922(C6744.class), Method$Defined.Ping, new Protocol$2(null));
+        m8747(AbstractC4395.m8922(C6747.class), Method$Defined.Ping, new Protocol$2(null));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final void m8744(AbstractC4306 abstractC4306, C6675 c6675, C6670 c6670) {
+    public static final void m8744(AbstractC4306 abstractC4306, C6678 c6678, C6673 c6673) {
         LinkedHashMap linkedHashMap = abstractC4306.f12875;
-        InterfaceC6832 interfaceC6832 = c6675 != null ? c6675.f18093 : null;
-        InterfaceC6550 interfaceC6550 = (InterfaceC6550) linkedHashMap.get(interfaceC6832);
-        if (interfaceC6550 == null) {
-            AbstractC7155 abstractC7155M8753 = AbstractC4310.m8753();
-            abstractC7155M8753.getClass();
-            new Error("Received a response for an unknown message ID: ".concat(abstractC7155M8753.m12398(C8672.m14353(C6675.Companion.serializer()), c6675)));
+        InterfaceC6835 interfaceC6835 = c6678 != null ? c6678.f18094 : null;
+        InterfaceC6553 interfaceC6553 = (InterfaceC6553) linkedHashMap.get(interfaceC6835);
+        if (interfaceC6553 == null) {
+            AbstractC7158 abstractC7158M8753 = AbstractC4310.m8753();
+            abstractC7158M8753.getClass();
+            new Error("Received a response for an unknown message ID: ".concat(abstractC7158M8753.m12397(C8675.m14355(C6678.Companion.serializer()), c6678)));
             return;
         }
-        AbstractC4387.m8900(linkedHashMap).remove(interfaceC6832);
-        AbstractC4387.m8900(abstractC4306.f12874).remove(interfaceC6832);
-        if (c6675 != null) {
-            interfaceC6550.invoke(c6675, null);
-        } else if (c6670 != null) {
-            interfaceC6550.invoke(null, new McpError(c6670.f18080.getCode(), c6670.f18079, c6670.f18078));
+        AbstractC4387.m8900(linkedHashMap).remove(interfaceC6835);
+        AbstractC4387.m8900(abstractC4306.f12874).remove(interfaceC6835);
+        if (c6678 != null) {
+            interfaceC6553.invoke(c6678, null);
+        } else if (c6673 != null) {
+            interfaceC6553.invoke(null, new McpError(c6673.f18081.getCode(), c6673.f18080, c6673.f18079));
         } else {
-            C5880.m11233("Check failed.");
+            C5919.m11250("Check failed.");
         }
     }
 
@@ -83,7 +83,7 @@ public abstract class AbstractC4306 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8745(io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306 r16, p056.C6674 r17, kotlin.coroutines.jvm.internal.ContinuationImpl r18) {
+    public static final java.lang.Object m8745(io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306 r16, p056.C6677 r17, kotlin.coroutines.jvm.internal.ContinuationImpl r18) {
         /*
             Method dump skipped, instruction units count: 318
             To view this dump add '--comments-level debug' option
@@ -97,7 +97,7 @@ public abstract class AbstractC4306 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8746(io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306 r7, final p056.C6656 r8, kotlin.coroutines.jvm.internal.ContinuationImpl r9) {
+    public static final java.lang.Object m8746(io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4306 r7, final p056.C6659 r8, kotlin.coroutines.jvm.internal.ContinuationImpl r9) {
         /*
             r7.getClass()
             boolean r0 = r9 instanceof io.modelcontextprotocol.kotlin.sdk.shared.Protocol$onNotification$1
@@ -125,7 +125,7 @@ public abstract class AbstractC4306 {
             if (r2 != r5) goto L34
             java.lang.Object r7 = r0.L$0
             r8 = r7
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世兰苏楪 r8 = (p056.C6656) r8
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世兰苏楪 r8 = (p056.C6659) r8
             kotlin.AbstractC5184.m10206(r9)     // Catch: java.lang.Throwable -> L32
             return r4
         L32:
@@ -133,7 +133,7 @@ public abstract class AbstractC4306 {
             goto L6d
         L34:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r3
         L3a:
             kotlin.AbstractC5184.m10206(r9)
@@ -143,9 +143,9 @@ public abstract class AbstractC4306 {
             r2.<init>()
             r9.mo9057(r2)
             java.util.LinkedHashMap r7 = r7.f12876
-            java.lang.String r2 = r8.f18064
+            java.lang.String r2 = r8.f18065
             java.lang.Object r7 = r7.get(r2)
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6550) r7
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r7 = (p052.InterfaceC6553) r7
             if (r7 != 0) goto L55
             goto L56
         L55:
@@ -184,7 +184,7 @@ public abstract class AbstractC4306 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m8747(kotlin.reflect.InterfaceC5086 r5, io.modelcontextprotocol.kotlin.sdk.Method$Defined r6, p052.InterfaceC6547 r7) {
+    public final void m8747(kotlin.reflect.InterfaceC5086 r5, io.modelcontextprotocol.kotlin.sdk.Method$Defined r6, p052.InterfaceC6550 r7) {
         /*
             Method dump skipped, instruction units count: 268
             To view this dump add '--comments-level debug' option
@@ -193,14 +193,14 @@ public abstract class AbstractC4306 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m8748(Method$Defined method$Defined, InterfaceC6554 interfaceC6554) {
+    public final void m8748(Method$Defined method$Defined, InterfaceC6557 interfaceC6557) {
         method$Defined.getClass();
-        this.f12876.put(method$Defined.getValue(), new Protocol$setNotificationHandler$1(interfaceC6554, null));
+        this.f12876.put(method$Defined.getValue(), new Protocol$setNotificationHandler$1(interfaceC6557, null));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public Object m8749(InterfaceC4308 interfaceC4308, InterfaceC4356 interfaceC4356) {
-        InterfaceC6550 abstractTransport$onMessage$old$1;
+        InterfaceC6553 abstractTransport$onMessage$old$1;
         this.f12878 = interfaceC4308;
         C4307 c4307 = new C4307(this, 4);
         AbstractC4305 abstractC4305 = (AbstractC4305) interfaceC4308;

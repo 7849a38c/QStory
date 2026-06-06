@@ -7,15 +7,15 @@ import java.util.Collections;
 import java.util.Date;
 import java.util.HashMap;
 import java.util.Objects;
-import p270.AbstractC8267;
-import p270.C8268;
-import p271.AbstractC8318;
-import p271.AbstractC8323;
-import p271.C8275;
-import p271.C8317;
+import p270.AbstractC8270;
+import p270.C8271;
+import p271.AbstractC8321;
+import p271.AbstractC8326;
+import p271.C8278;
+import p271.C8320;
 
 /* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3251 {
 
@@ -86,8 +86,8 @@ public final class C3251 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final C3252 m7348() {
-        C8275 c8275;
-        C8275 c82752;
+        C8278 c8278;
+        C8278 c82782;
         ArrayList arrayList = this.f10917;
         int size = arrayList.size();
         ArrayList arrayList2 = this.f10916;
@@ -97,28 +97,28 @@ public final class C3251 {
         ArrayList arrayList4 = new ArrayList(arrayList2);
         Collections.reverse(arrayList4);
         arrayList3.addAll(arrayList4);
-        boolean z = AbstractC8267.f22893;
+        boolean z = AbstractC8270.f22895;
         int i = this.f10926;
         int i2 = this.f10925;
         if (i != 2 || i2 != 2) {
-            C8317 c8317 = new C8317(AbstractC8318.f22953, i, i2);
-            C8275 c82753 = AbstractC8323.f22971;
-            C8275 c82754 = new C8275(Date.class, c8317, 0);
+            C8320 c8320 = new C8320(AbstractC8321.f22955, i, i2);
+            C8278 c82783 = AbstractC8326.f22973;
+            C8278 c82784 = new C8278(Date.class, c8320, 0);
             if (z) {
-                C8268 c8268 = AbstractC8267.f22891;
-                c8268.getClass();
-                c8275 = new C8275(c8268.f22954, new C8317(c8268, i, i2), 0);
-                C8268 c82682 = AbstractC8267.f22892;
-                c82682.getClass();
-                c82752 = new C8275(c82682.f22954, new C8317(c82682, i, i2), 0);
+                C8271 c8271 = AbstractC8270.f22893;
+                c8271.getClass();
+                c8278 = new C8278(c8271.f22956, new C8320(c8271, i, i2), 0);
+                C8271 c82712 = AbstractC8270.f22894;
+                c82712.getClass();
+                c82782 = new C8278(c82712.f22956, new C8320(c82712, i, i2), 0);
             } else {
-                c8275 = null;
-                c82752 = null;
+                c8278 = null;
+                c82782 = null;
             }
-            arrayList3.add(c82754);
+            arrayList3.add(c82784);
             if (z) {
-                arrayList3.add(c8275);
-                arrayList3.add(c82752);
+                arrayList3.add(c8278);
+                arrayList3.add(c82782);
             }
         }
         return new C3252(this.f10921, this.f10919, new HashMap(this.f10918), this.f10929, this.f10930, this.f10927, this.f10928, this.f10920, new ArrayList(arrayList), new ArrayList(arrayList2), arrayList3, this.f10923, this.f10922, new ArrayList(this.f10924));

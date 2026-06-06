@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import kotlin.Result;
 import kotlin.coroutines.jvm.internal.BaseContinuationImpl;
 import net.bytebuddy.utility.JavaConstant;
-import p175.AbstractC7734;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5357 {
 
@@ -18,7 +18,7 @@ public abstract class AbstractC5357 {
         Object objM162;
         Object objM1622;
         Exception exc = new Exception();
-        String simpleName = AbstractC7734.class.getSimpleName();
+        String simpleName = AbstractC7738.class.getSimpleName();
         StackTraceElement stackTraceElement = exc.getStackTrace()[0];
         new StackTraceElement("_COROUTINE.".concat(simpleName), JavaConstant.Dynamic.DEFAULT_NAME, stackTraceElement.getFileName(), stackTraceElement.getLineNumber());
         try {

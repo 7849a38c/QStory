@@ -18,14 +18,14 @@ import kotlinx.coroutines.C5416;
 import kotlinx.coroutines.C5443;
 import kotlinx.coroutines.CoroutineStart;
 import kotlinx.coroutines.DispatchException;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p205.InterfaceC7891;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1627 extends AbstractC2128 implements InterfaceC1635, InterfaceC7891, InterfaceC1796 {
+public final class C1627 extends AbstractC2128 implements InterfaceC1635, InterfaceC7895, InterfaceC1796 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public C1652 f4750;
@@ -129,15 +129,15 @@ public final class C1627 extends AbstractC2128 implements InterfaceC1635, Interf
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
-    public final Object m2995(InterfaceC6550 interfaceC6550, InterfaceC4356 interfaceC4356) {
+    public final Object m2995(InterfaceC6553 interfaceC6553, InterfaceC4356 interfaceC4356) {
         C5443 c5443 = new C5443(1, AbstractC3054.m6602(interfaceC4356));
         c5443.m10539();
         final C1621 c1621 = new C1621(this, c5443);
         synchronized (this.f4754) {
             this.f4755.m2037(c1621);
-            new C4361(AbstractC3054.m6602(AbstractC3054.m6617(interfaceC6550, c1621, c1621)), CoroutineSingletons.COROUTINE_SUSPENDED).resumeWith(Result.m8755constructorimpl(C5175.f14739));
+            new C4361(AbstractC3054.m6602(AbstractC3054.m6617(interfaceC6553, c1621, c1621)), CoroutineSingletons.COROUTINE_SUSPENDED).resumeWith(Result.m8755constructorimpl(C5175.f14739));
         }
-        c5443.m10537(new InterfaceC6554() { // from class: androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$awaitPointerEventScope$2$2
+        c5443.m10537(new InterfaceC6557() { // from class: androidx.compose.ui.input.pointer.SuspendingPointerInputModifierNodeImpl$awaitPointerEventScope$2$2
             {
                 super(1);
             }
@@ -151,7 +151,7 @@ public final class C1627 extends AbstractC2128 implements InterfaceC1635, Interf
                 c16212.f4742 = null;
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) throws DispatchException {
                 invoke((Throwable) obj);
                 return C5175.f14739;
@@ -227,7 +227,7 @@ public final class C1627 extends AbstractC2128 implements InterfaceC1635, Interf
         m2996();
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return AbstractC1785.m3336(this).f5098.mo1246();
@@ -239,7 +239,7 @@ public final class C1627 extends AbstractC2128 implements InterfaceC1635, Interf
         m2996();
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return AbstractC1785.m3336(this).f5098.mo1247();

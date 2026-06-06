@@ -1,90 +1,195 @@
 package p033;
 
-import android.content.Context;
-import android.graphics.drawable.Drawable;
 import android.text.TextUtils;
-import android.util.SparseArray;
-import android.view.ViewGroup;
-import android.widget.ImageView;
+import android.view.View;
+import android.widget.HorizontalScrollView;
 import android.widget.LinearLayout;
-import com.bumptech.glide.C3061;
+import android.widget.TextView;
+import androidx.activity.AbstractC0053;
+import androidx.compose.foundation.lazy.layout.C0707;
+import androidx.compose.material.ripple.RunnableC1107;
+import com.alibaba.fastjson2.AbstractC2904;
+import com.bumptech.glide.AbstractC3056;
+import com.bumptech.glide.C3060;
 import com.bumptech.glide.ComponentCallbacks2C3057;
 import com.bumptech.glide.ComponentCallbacks2C3063;
 import com.davemorrissey.labs.subscaleview.R;
+import com.kongzue.dialogx.util.C3763;
+import com.lxj.xpopup.core.AbstractC3780;
 import com.lxj.xpopup.util.AbstractC3787;
+import com.lxj.xpopup.widget.VerticalRecyclerView;
 import java.io.File;
-import java.net.MalformedURLException;
-import java.net.URL;
 import java.util.ArrayList;
+import java.util.Arrays;
 import java.util.HashSet;
 import lin.xposed.hook.javaplugin.view.ViewOnLongClickListenerC5544;
 import lin.xposed.hook.view.main.itemview.ViewOnClickListenerC5561;
-import p035.AbstractC6336;
-import p230.C8044;
-import p273.AbstractC8338;
-import p273.C8335;
-import p273.C8339;
+import p035.AbstractC6340;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲楪兰子苏.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C6327 extends AbstractC8338 {
+/* JADX INFO: renamed from: 飘花落叶言世哲楪兰子苏.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C6327 extends AbstractC3780 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final /* synthetic */ C6323 f17444;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public static int f17431;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C6327(C6323 c6323, ArrayList arrayList) {
-        super(arrayList);
-        this.f17444 = c6323;
-        arrayList.getClass();
-        this.f23004 = R.layout.emo_pic_container;
-        C8339 c8339 = new C8339(this);
-        C8044 c8044 = this.f23003;
-        c8044.getClass();
-        SparseArray sparseArray = (SparseArray) c8044.f22219;
-        sparseArray.put(sparseArray.size(), c8339);
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public static String f17432 = AbstractC3056.m6668(-3937561979095614887L);
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public HorizontalScrollView f17433;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public VerticalRecyclerView f17434;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public final void m11880(C8335 c8335, Object obj) {
-        LinearLayout linearLayout = (LinearLayout) c8335.f22999;
-        linearLayout.removeAllViews();
-        ViewGroup.LayoutParams layoutParams = linearLayout.getLayoutParams();
-        C6323 c6323 = this.f17444;
-        Context context = c6323.getContext();
-        HashSet hashSet = c6323.f17436;
-        int i = 5;
-        layoutParams.height = (AbstractC3787.m8122(context) / 5) + 20;
-        linearLayout.requestLayout();
-        for (C6325 c6325 : (ArrayList) obj) {
-            ImageView imageView = new ImageView(c6323.getContext());
-            imageView.setScaleType(ImageView.ScaleType.FIT_CENTER);
-            LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(AbstractC3787.m8122(c6323.getContext()) / 5, AbstractC3787.m8122(c6323.getContext()) / 5);
-            layoutParams2.setMargins((AbstractC3787.m8122(c6323.getContext()) / 5) / 5, 10, 0, 10);
-            int i2 = c6325.f17441;
-            int i3 = 2;
-            if (i2 == 1) {
-                ((C3061) ComponentCallbacks2C3057.m6720(AbstractC6336.f17458).m6754(new File(c6325.f17442)).m6554()).m6744(imageView);
-                hashSet.add(imageView);
-                imageView.setOnLongClickListener(new ViewOnLongClickListenerC5544(this, i3, c6325));
-            } else if (i2 == 2) {
-                try {
-                    if (TextUtils.isEmpty(null)) {
-                        ComponentCallbacks2C3063 componentCallbacks2C3063M6720 = ComponentCallbacks2C3057.m6720(AbstractC6336.f17458);
-                        ((C3061) ((C3061) componentCallbacks2C3063M6720.m6755(Drawable.class).m6741(new URL(c6325.f17439)).m6565(R.drawable.loading)).m6554()).m6744(imageView);
-                    } else {
-                        ComponentCallbacks2C3063 componentCallbacks2C3063M67202 = ComponentCallbacks2C3057.m6720(AbstractC6336.f17458);
-                        ((C3061) ((C3061) componentCallbacks2C3063M67202.m6755(Drawable.class).m6741(new URL(null)).m6565(R.drawable.loading)).m6554()).m6744(imageView);
-                    }
-                    hashSet.add(imageView);
-                    imageView.setOnClickListener(null);
-                } catch (MalformedURLException e) {
-                    e.printStackTrace();
+    public ArrayList f17435;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public C6331 f17436;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final ArrayList f17437;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final HashSet f17438;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final ArrayList f17439;
+
+    public C6327(C3763 c3763) {
+        super(c3763);
+        this.f17439 = new ArrayList();
+        this.f17437 = new ArrayList();
+        this.f17438 = new HashSet();
+        this.f17435 = new ArrayList();
+    }
+
+    @Override // com.lxj.xpopup.core.AbstractC3780, com.lxj.xpopup.core.AbstractC3775
+    public int getImplLayoutId() {
+        return R.layout.emo_list_panel;
+    }
+
+    @Override // com.lxj.xpopup.core.AbstractC3775
+    public int getMaxHeight() {
+        return (int) (AbstractC3787.m8115(getContext()) * 0.7f);
+    }
+
+    @Override // com.lxj.xpopup.core.AbstractC3775
+    public int getPopupHeight() {
+        return (int) (AbstractC3787.m8115(getContext()) * 0.7f);
+    }
+
+    @Override // com.lxj.xpopup.core.AbstractC3775
+    public final void onCreate() {
+        this.f17433 = (HorizontalScrollView) findViewById(R.id.emo_title);
+        LinearLayout linearLayout = (LinearLayout) findViewById(R.id.PathBar);
+        for (String str : AbstractC6328.m11884()) {
+            TextView textView = new TextView(getContext());
+            textView.setText(str);
+            textView.setTextColor(getResources().getColor(R.color.font_plugin, null));
+            textView.setTextSize(24.0f);
+            LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-2, -2);
+            layoutParams.setMargins(AbstractC2904.m6267(getContext(), 10.0f), 0, AbstractC2904.m6267(getContext(), 10.0f), 0);
+            linearLayout.addView(textView, layoutParams);
+            textView.requestLayout();
+            this.f17439.add(textView);
+            textView.setOnClickListener(new ViewOnClickListenerC5561(this, 4, str));
+            textView.setOnLongClickListener(new ViewOnLongClickListenerC5544(this, 1, str));
+        }
+        linearLayout.measure(View.MeasureSpec.makeMeasureSpec(0, 0), View.MeasureSpec.makeMeasureSpec(0, 0));
+        this.f17434 = (VerticalRecyclerView) findViewById(R.id.recyclerView);
+        C6331 c6331 = new C6331(this, this.f17437);
+        this.f17436 = c6331;
+        this.f17434.setAdapter(c6331);
+        m11883(f17432);
+        this.f17434.addOnScrollListener(new C6332());
+    }
+
+    @Override // com.lxj.xpopup.core.AbstractC3775
+    public final void onDismiss() {
+        for (View view : this.f17438) {
+            ComponentCallbacks2C3063 componentCallbacks2C3063M6720 = ComponentCallbacks2C3057.m6720(AbstractC6340.f17460);
+            componentCallbacks2C3063M6720.getClass();
+            componentCallbacks2C3063M6720.m6750(new C3060(view));
+        }
+        ComponentCallbacks2C3057.m6722(AbstractC6340.f17460).m6723();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final void m11882(String str) {
+        ArrayList arrayList = this.f17437;
+        arrayList.clear();
+        String str2 = AbstractC6328.f17440;
+        File[] fileArrListFiles = new File(AbstractC0053.m146(new StringBuilder(), AbstractC6328.f17440, str)).listFiles();
+        ArrayList arrayList2 = new ArrayList();
+        if (fileArrListFiles != null) {
+            int length = fileArrListFiles.length;
+            C6326[] c6326Arr = new C6326[length];
+            for (int i = 0; i < fileArrListFiles.length; i++) {
+                C6326 c6326 = new C6326();
+                c6326Arr[i] = c6326;
+                File file = fileArrListFiles[i];
+                c6326.f17430 = file;
+                c6326.f17429 = file.lastModified();
+            }
+            Arrays.sort(c6326Arr, new C0707(6));
+            for (int i2 = 0; i2 < length; i2++) {
+                fileArrListFiles[i2] = c6326Arr[i2].f17430;
+            }
+            for (File file2 : fileArrListFiles) {
+                if (file2.isFile() && !file2.getName().endsWith(AbstractC3056.m6668(-3937589758944085415L))) {
+                    C6329 c6329 = new C6329();
+                    c6329.f17443 = 1;
+                    file2.getName();
+                    c6329.f17444 = file2.getAbsolutePath();
+                    arrayList2.add(c6329);
                 }
             }
-            linearLayout.addView(imageView, layoutParams2);
-            imageView.setOnClickListener(new ViewOnClickListenerC5561(this, i, c6325));
         }
+        this.f17435 = arrayList2;
+        int size = (arrayList2.size() / 4) + 1;
+        for (int i3 = 0; i3 < size; i3++) {
+            arrayList.add(new ArrayList());
+        }
+        for (int i4 = 0; i4 < this.f17435.size(); i4++) {
+            ((ArrayList) arrayList.get(i4 / 4)).add((C6329) this.f17435.get(i4));
+        }
+        this.f17436.m4781();
+        this.f17434.postDelayed(new RunnableC1107(this, 17), 100L);
+        f17432 = str;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m11883(String str) {
+        ArrayList arrayListM11884 = AbstractC6328.m11884();
+        if (arrayListM11884.isEmpty()) {
+            return;
+        }
+        boolean zIsEmpty = TextUtils.isEmpty(str);
+        ArrayList arrayList = this.f17439;
+        if (zIsEmpty) {
+            m11882((String) arrayListM11884.get(0));
+            ((View) arrayList.get(0)).setBackground(getResources().getDrawable(R.drawable.menu_item_base, null));
+            return;
+        }
+        if (!arrayListM11884.contains(str)) {
+            m11882((String) arrayListM11884.get(0));
+            ((View) arrayList.get(0)).setBackground(getResources().getDrawable(R.drawable.menu_item_base, null));
+            return;
+        }
+        int i = 0;
+        while (true) {
+            if (i >= arrayListM11884.size()) {
+                break;
+            }
+            if (((String) arrayListM11884.get(i)).equals(str)) {
+                this.f17433.post(new RunnableC6334(this, i, 0));
+                break;
+            }
+            i++;
+        }
+        m11882(str);
     }
 }

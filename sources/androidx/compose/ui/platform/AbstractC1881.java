@@ -41,17 +41,17 @@ import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5466;
 import kotlinx.coroutines.internal.C5350;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p093.AbstractC7196;
-import p093.C7197;
-import p142.InterfaceC7533;
-import p210.AbstractC7931;
-import p392.AbstractC9121;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p093.AbstractC7199;
+import p093.C7200;
+import p142.InterfaceC7536;
+import p210.AbstractC7935;
+import p392.AbstractC9124;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1881 extends ViewGroup {
 
@@ -68,7 +68,7 @@ public abstract class AbstractC1881 extends ViewGroup {
     public boolean f5402;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public InterfaceC6539 f5403;
+    public InterfaceC6542 f5403;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public boolean f5404;
@@ -90,7 +90,7 @@ public abstract class AbstractC1881 extends ViewGroup {
         ViewOnAttachStateChangeListenerC1859 viewOnAttachStateChangeListenerC1859 = new ViewOnAttachStateChangeListenerC1859(this);
         addOnAttachStateChangeListener(viewOnAttachStateChangeListenerC1859);
         C1862 c1862 = new C1862(this);
-        AbstractC0455.m1163(this).f20932.add(c1862);
+        AbstractC0455.m1163(this).f20934.add(c1862);
         this.f5403 = new ViewCompositionStrategy$DisposeOnDetachedFromWindowOrReleasedFromPool$installFor$1(this, viewOnAttachStateChangeListenerC1859, c1862);
     }
 
@@ -243,15 +243,15 @@ public abstract class AbstractC1881 extends ViewGroup {
     }
 
     public final void setViewCompositionStrategy(InterfaceC1864 interfaceC1864) {
-        InterfaceC6539 interfaceC6539 = this.f5403;
-        if (interfaceC6539 != null) {
-            interfaceC6539.invoke();
+        InterfaceC6542 interfaceC6542 = this.f5403;
+        if (interfaceC6542 != null) {
+            interfaceC6542.invoke();
         }
         ((AbstractC1916) interfaceC1864).getClass();
         ViewOnAttachStateChangeListenerC1859 viewOnAttachStateChangeListenerC1859 = new ViewOnAttachStateChangeListenerC1859(this);
         addOnAttachStateChangeListener(viewOnAttachStateChangeListenerC1859);
         C1862 c1862 = new C1862(this);
-        AbstractC0455.m1163(this).f20932.add(c1862);
+        AbstractC0455.m1163(this).f20934.add(c1862);
         this.f5403 = new ViewCompositionStrategy$DisposeOnDetachedFromWindowOrReleasedFromPool$installFor$1(this, viewOnAttachStateChangeListenerC1859, c1862);
     }
 
@@ -271,7 +271,7 @@ public abstract class AbstractC1881 extends ViewGroup {
                     if (c1903M3493 == null) {
                         c1903M3493 = m3493();
                     }
-                    this.f5406 = AbstractC1850.m3468(this, c1903M3493, new C1242(1003123809, true, new InterfaceC6550() { // from class: androidx.compose.ui.platform.AbstractComposeView$ensureCompositionCreated$1$1
+                    this.f5406 = AbstractC1850.m3468(this, c1903M3493, new C1242(1003123809, true, new InterfaceC6553() { // from class: androidx.compose.ui.platform.AbstractComposeView$ensureCompositionCreated$1$1
                         {
                             super(2);
                         }
@@ -285,7 +285,7 @@ public abstract class AbstractC1881 extends ViewGroup {
                             }
                         }
 
-                        @Override // p052.InterfaceC6550
+                        @Override // p052.InterfaceC6553
                         public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
                             invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
                             return C5175.f14739;
@@ -323,7 +323,7 @@ public abstract class AbstractC1881 extends ViewGroup {
         C1903 c1903;
         View view;
         if (this.f5400 == null && !isAttachedToWindow() && ((c1903 = this.f5399) == null || (view = c1903.f5598) == null || !view.isAttachedToWindow())) {
-            C5880.m11233("createComposition requires a previous call to createComposition(ComposeViewContext), a parent reference, or the View to be attached to a window. Attach the View or call setParentCompositionReference.");
+            C5919.m11250("createComposition requires a previous call to createComposition(ComposeViewContext), a parent reference, or the View to be attached to a window. Attach the View or call setParentCompositionReference.");
         } else {
             m3484();
         }
@@ -386,11 +386,11 @@ public abstract class AbstractC1881 extends ViewGroup {
         AbstractC1372 abstractC1372M3494 = m3494();
         InterfaceC2388 interfaceC2388M4519 = AbstractC2435.m4519(view);
         InterfaceC2421 interfaceC2421M4518 = AbstractC2435.m4518(view);
-        InterfaceC7533 interfaceC7533M14673 = AbstractC9121.m14673(view);
+        InterfaceC7536 interfaceC7536M14675 = AbstractC9124.m14675(view);
         AbstractC1372 abstractC1372 = c1903.f5597;
-        InterfaceC7533 interfaceC7533 = c1903.f5595;
+        InterfaceC7536 interfaceC7536 = c1903.f5595;
         InterfaceC2388 interfaceC2388 = c1903.f5596;
-        if (abstractC1372M3494 == abstractC1372 && interfaceC2388M4519 == interfaceC2388 && interfaceC2421M4518 == c1903.f5594 && interfaceC7533M14673 == interfaceC7533) {
+        if (abstractC1372M3494 == abstractC1372 && interfaceC2388M4519 == interfaceC2388 && interfaceC2421M4518 == c1903.f5594 && interfaceC7536M14675 == interfaceC7536) {
             return c1903;
         }
         if (abstractC1372M3494.mo2324() != c1903.f5597.mo2324()) {
@@ -399,7 +399,7 @@ public abstract class AbstractC1881 extends ViewGroup {
         if (interfaceC2388M4519 == null) {
             interfaceC2388M4519 = interfaceC2388;
         }
-        C1903 c19032 = new C1903(c1903, view, abstractC1372M3494, interfaceC2388M4519, interfaceC7533M14673 == null ? interfaceC7533 : interfaceC7533M14673, interfaceC2421M4518);
+        C1903 c19032 = new C1903(c1903, view, abstractC1372M3494, interfaceC2388M4519, interfaceC7536M14675 == null ? interfaceC7536 : interfaceC7536M14675, interfaceC2421M4518);
         view.setTag(R.id.androidx_compose_ui_view_compose_view_context, new WeakReference(c19032));
         return c19032;
     }
@@ -450,10 +450,10 @@ public abstract class AbstractC1881 extends ViewGroup {
             goto L40
         L3a:
             java.lang.String r9 = "Composed into the View which doesn't propagate ViewTreeLifecycleOwner!"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
             return r1
         L40:
-            飘花落叶言子兰楪哲苏世.飘花落叶言子楪世兰哲苏 r9 = p392.AbstractC9121.m14673(r4)
+            飘花落叶言子兰楪哲苏世.飘花落叶言子楪世兰哲苏 r9 = p392.AbstractC9124.m14675(r4)
             if (r9 != 0) goto L4e
             if (r0 == 0) goto L4b
             飘花落叶言子兰楪哲苏世.飘花落叶言子楪世兰哲苏 r9 = r0.f5595
@@ -467,7 +467,7 @@ public abstract class AbstractC1881 extends ViewGroup {
             goto L56
         L50:
             java.lang.String r9 = "Composed into the View which doesn't propagate ViewTreeSavedStateRegistryOwner!"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
             return r1
         L56:
             androidx.lifecycle.飘花落叶言子苏兰世楪哲 r9 = androidx.lifecycle.AbstractC2435.m4518(r4)
@@ -535,7 +535,7 @@ public abstract class AbstractC1881 extends ViewGroup {
                 }
                 if (abstractC1372M3463 == null) {
                     if (!isAttachedToWindow()) {
-                        AbstractC7931.m13382("Cannot locate windowRecomposer; View " + this + " is not attached to a window");
+                        AbstractC7935.m13395("Cannot locate windowRecomposer; View " + this + " is not attached to a window");
                     }
                     Object objM6643 = AbstractC3055.m6643(this);
                     View view2 = this;
@@ -558,7 +558,7 @@ public abstract class AbstractC1881 extends ViewGroup {
                             } else {
                                 interfaceC4359 = (InterfaceC4359) C1822.f5300.get();
                                 if (interfaceC4359 == null) {
-                                    C5880.m11233("no AndroidUiDispatcher for this thread");
+                                    C5919.m11250("no AndroidUiDispatcher for this thread");
                                     return null;
                                 }
                             }
@@ -598,7 +598,7 @@ public abstract class AbstractC1881 extends ViewGroup {
                         InterfaceC2388 interfaceC2388M4519 = AbstractC2435.m4519(view2);
                         AbstractC2402 lifecycle = interfaceC2388M4519 != null ? interfaceC2388M4519.getLifecycle() : null;
                         if (lifecycle == null) {
-                            AbstractC7931.m13381("ViewTreeLifecycleOwner not found from " + view2);
+                            AbstractC7935.m13394("ViewTreeLifecycleOwner not found from " + view2);
                             C4210.m8612();
                             return null;
                         }
@@ -607,11 +607,11 @@ public abstract class AbstractC1881 extends ViewGroup {
                         view2.setTag(R.id.androidx_compose_ui_view_composition_context, c1383);
                         C5466 c5466 = C5466.f15126;
                         Handler handler = view2.getHandler();
-                        int i3 = AbstractC7196.f19216;
-                        view2.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC1592(AbstractC5398.m10473(c5466, new C7197(handler, "windowRecomposer cleanup", false).f19217, null, new WindowRecomposerPolicy$createAndInstallWindowRecomposer$unsetJob$1(c1383, view2, null), 2), i));
+                        int i3 = AbstractC7199.f19217;
+                        view2.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC1592(AbstractC5398.m10473(c5466, new C7200(handler, "windowRecomposer cleanup", false).f19218, null, new WindowRecomposerPolicy$createAndInstallWindowRecomposer$unsetJob$1(c1383, view2, null), 2), i));
                     } else {
                         if (!(abstractC1372M34632 instanceof C1383)) {
-                            C5880.m11233("root viewTreeParentCompositionContext is not a Recomposer");
+                            C5919.m11250("root viewTreeParentCompositionContext is not a Recomposer");
                             return null;
                         }
                         c1383 = (C1383) abstractC1372M34632;

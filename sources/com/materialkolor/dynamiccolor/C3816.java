@@ -4,20 +4,20 @@ import androidx.compose.foundation.text.C0995;
 import com.materialkolor.scheme.DynamicScheme$Platform;
 import com.materialkolor.scheme.Variant;
 import io.ktor.util.C4210;
-import p033.AbstractC6321;
-import p053.AbstractC6557;
-import p263.AbstractC8252;
-import p263.C8251;
-import p265.C8256;
-import p266.C8259;
+import p033.AbstractC6325;
+import p053.AbstractC6560;
+import p263.AbstractC8255;
+import p263.C8254;
+import p265.C8259;
+import p266.C8262;
 
 /* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3816 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static boolean m8186(C8256 c8256) {
-        Variant variant = c8256.f22866;
+    public static boolean m8186(C8259 c8259) {
+        Variant variant = c8259.f22868;
         return variant == Variant.FIDELITY || variant == Variant.CONTENT;
     }
 
@@ -75,31 +75,31 @@ public class C3816 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public C8259 mo8164(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public C8262 mo8164(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         switch (AbstractC3819.f12008[variant.ordinal()]) {
             case 1:
             case 2:
-                return AbstractC6557.m12033(d, c8251.f22854 / 8.0d);
+                return AbstractC6560.m12032(d, c8254.f22856 / 8.0d);
             case 3:
-                return AbstractC6557.m12033(d, 10.0d);
+                return AbstractC6560.m12032(d, 10.0d);
             case 4:
-                return AbstractC6557.m12033(d, 0.0d);
+                return AbstractC6560.m12032(d, 0.0d);
             case 5:
-                return AbstractC6557.m12033(d, 2.0d);
+                return AbstractC6560.m12032(d, 2.0d);
             case 6:
-                return AbstractC6557.m12033(d, 0.0d);
+                return AbstractC6560.m12032(d, 0.0d);
             case 7:
-                return AbstractC6557.m12033(d, 6.0d);
+                return AbstractC6560.m12032(d, 6.0d);
             case 8:
                 double d2 = (d + 15.0d) % 360.0d;
                 if (d2 < 0.0d) {
                     d2 += 360.0d;
                 }
-                return AbstractC6557.m12033(d2, 8.0d);
+                return AbstractC6560.m12032(d2, 8.0d);
             case 9:
-                return AbstractC6557.m12033(d, 10.0d);
+                return AbstractC6560.m12032(d, 10.0d);
             default:
                 C4210.m8621();
                 return null;
@@ -107,14 +107,14 @@ public class C3816 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public C8251 mo8165(C8256 c8256, C3805 c3805) {
-        double dMo8183 = mo8183(c8256, c3805);
-        C8259 c8259 = (C8259) c3805.f11984.invoke(c8256);
-        return AbstractC8252.m13804(c8259.f22877, c8259.f22876, dMo8183);
+    public C8254 mo8165(C8259 c8259, C3805 c3805) {
+        double dMo8183 = mo8183(c8259, c3805);
+        C8262 c8262 = (C8262) c3805.f11984.invoke(c8259);
+        return AbstractC8255.m13806(c8262.f22879, c8262.f22878, dMo8183);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public C8259 mo8166(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public C8262 mo8166(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
         switch (AbstractC3819.f12008[variant.ordinal()]) {
             default:
@@ -304,35 +304,35 @@ public class C3816 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public C8259 mo8181(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public C8262 mo8181(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         switch (AbstractC3819.f12008[variant.ordinal()]) {
             case 1:
             case 2:
-                return AbstractC6557.m12033(d, c8251.f22854);
+                return AbstractC6560.m12032(d, c8254.f22856);
             case 3:
                 double d2 = (d - 50.0d) % 360.0d;
                 if (d2 < 0.0d) {
                     d2 += 360.0d;
                 }
-                return AbstractC6557.m12033(d2, 48.0d);
+                return AbstractC6560.m12032(d2, 48.0d);
             case 4:
-                return AbstractC6557.m12033(d, 0.0d);
+                return AbstractC6560.m12032(d, 0.0d);
             case 5:
-                return AbstractC6557.m12033(d, 12.0d);
+                return AbstractC6560.m12032(d, 12.0d);
             case 6:
-                return AbstractC6557.m12033(d, 48.0d);
+                return AbstractC6560.m12032(d, 48.0d);
             case 7:
-                return AbstractC6557.m12033(d, 36.0d);
+                return AbstractC6560.m12032(d, 36.0d);
             case 8:
                 double d3 = (d + 240.0d) % 360.0d;
                 if (d3 < 0.0d) {
                     d3 += 360.0d;
                 }
-                return AbstractC6557.m12033(d3, 40.0d);
+                return AbstractC6560.m12032(d3, 40.0d);
             case 9:
-                return AbstractC6557.m12033(d, 200.0d);
+                return AbstractC6560.m12032(d, 200.0d);
             default:
                 C4210.m8621();
                 return null;
@@ -340,33 +340,33 @@ public class C3816 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public C8259 mo8182(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public C8262 mo8182(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22854;
-        double d2 = c8251.f22855;
+        double d = c8254.f22856;
+        double d2 = c8254.f22857;
         switch (AbstractC3819.f12008[variant.ordinal()]) {
             case 1:
-                return AbstractC6557.m12033(d2, (d / 8.0d) + 4.0d);
+                return AbstractC6560.m12032(d2, (d / 8.0d) + 4.0d);
             case 2:
-                return AbstractC6557.m12033(d2, (d / 8.0d) + 4.0d);
+                return AbstractC6560.m12032(d2, (d / 8.0d) + 4.0d);
             case 3:
-                return AbstractC6557.m12033(d2, 16.0d);
+                return AbstractC6560.m12032(d2, 16.0d);
             case 4:
-                return AbstractC6557.m12033(d2, 0.0d);
+                return AbstractC6560.m12032(d2, 0.0d);
             case 5:
-                return AbstractC6557.m12033(d2, 2.0d);
+                return AbstractC6560.m12032(d2, 2.0d);
             case 6:
-                return AbstractC6557.m12033(d2, 0.0d);
+                return AbstractC6560.m12032(d2, 0.0d);
             case 7:
-                return AbstractC6557.m12033(d2, 8.0d);
+                return AbstractC6560.m12032(d2, 8.0d);
             case 8:
                 double d3 = (d2 + 15.0d) % 360.0d;
                 if (d3 < 0.0d) {
                     d3 += 360.0d;
                 }
-                return AbstractC6557.m12033(d3, 12.0d);
+                return AbstractC6560.m12032(d3, 12.0d);
             case 9:
-                return AbstractC6557.m12033(d2, 12.0d);
+                return AbstractC6560.m12032(d2, 12.0d);
             default:
                 C4210.m8621();
                 return null;
@@ -379,7 +379,7 @@ public class C3816 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public double mo8183(p265.C8256 r31, com.materialkolor.dynamiccolor.C3805 r32) {
+    public double mo8183(p265.C8259 r31, com.materialkolor.dynamiccolor.C3805 r32) {
         /*
             Method dump skipped, instruction units count: 560
             To view this dump add '--comments-level debug' option
@@ -388,37 +388,37 @@ public class C3816 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final C3805 m8187(C8256 c8256) {
-        return c8256.f22865 ? mo8172() : mo8173();
+    public final C3805 m8187(C8259 c8259) {
+        return c8259.f22867 ? mo8172() : mo8173();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public C8259 mo8184(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public C8262 mo8184(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         switch (AbstractC3819.f12008[variant.ordinal()]) {
             case 1:
             case 2:
-                double d2 = c8251.f22854;
-                return AbstractC6557.m12033(d, Math.max(d2 - 32.0d, d2 * 0.5d));
+                double d2 = c8254.f22856;
+                return AbstractC6560.m12032(d, Math.max(d2 - 32.0d, d2 * 0.5d));
             case 3:
                 double d3 = (d - 50.0d) % 360.0d;
                 if (d3 < 0.0d) {
                     d3 += 360.0d;
                 }
-                return AbstractC6557.m12033(d3, 36.0d);
+                return AbstractC6560.m12032(d3, 36.0d);
             case 4:
-                return AbstractC6557.m12033(d, 0.0d);
+                return AbstractC6560.m12032(d, 0.0d);
             case 5:
-                return AbstractC6557.m12033(d, 8.0d);
+                return AbstractC6560.m12032(d, 8.0d);
             case 6:
-                return AbstractC6557.m12033(d, 16.0d);
+                return AbstractC6560.m12032(d, 16.0d);
             case 7:
-                return AbstractC6557.m12033(d, 16.0d);
+                return AbstractC6560.m12032(d, 16.0d);
             case 8:
-                return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 21.0d, 51.0d, 121.0d, 151.0d, 191.0d, 271.0d, 321.0d, 360.0d}, new double[]{45.0d, 95.0d, 45.0d, 20.0d, 45.0d, 90.0d, 45.0d, 45.0d, 45.0d}), 24.0d);
+                return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 21.0d, 51.0d, 121.0d, 151.0d, 191.0d, 271.0d, 321.0d, 360.0d}, new double[]{45.0d, 95.0d, 45.0d, 20.0d, 45.0d, 90.0d, 45.0d, 45.0d, 45.0d}), 24.0d);
             case 9:
-                return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 41.0d, 61.0d, 101.0d, 131.0d, 181.0d, 251.0d, 301.0d, 360.0d}, new double[]{18.0d, 15.0d, 10.0d, 12.0d, 15.0d, 18.0d, 15.0d, 12.0d, 12.0d}), 24.0d);
+                return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 41.0d, 61.0d, 101.0d, 131.0d, 181.0d, 251.0d, 301.0d, 360.0d}, new double[]{18.0d, 15.0d, 10.0d, 12.0d, 15.0d, 18.0d, 15.0d, 12.0d, 12.0d}), 24.0d);
             default:
                 C4210.m8621();
                 return null;
@@ -431,7 +431,7 @@ public class C3816 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public p266.C8259 mo8185(com.materialkolor.scheme.Variant r22, p263.C8251 r23, boolean r24, com.materialkolor.scheme.DynamicScheme$Platform r25) {
+    public p266.C8262 mo8185(com.materialkolor.scheme.Variant r22, p263.C8254 r23, boolean r24, com.materialkolor.scheme.DynamicScheme$Platform r25) {
         /*
             Method dump skipped, instruction units count: 836
             To view this dump add '--comments-level debug' option

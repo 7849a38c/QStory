@@ -12,10 +12,10 @@ import kotlin.Pair;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.AbstractC4394;
-import p253.AbstractC8186;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C3970 {
 
@@ -41,7 +41,7 @@ public final class C3970 {
         C3970 c3970 = new C3970(14);
         C3970 c39702 = new C3970(13);
         f12207 = c39702;
-        f12206 = AbstractC3056.m6680(AbstractC8186.m13658(new Pair("close", c3970), new Pair("keep-alive", c39702), new Pair("upgrade", new C3970(11))), new C3806(10), new C0753(8));
+        f12206 = AbstractC3056.m6680(AbstractC8189.m13659(new Pair("close", c3970), new Pair("keep-alive", c39702), new Pair("upgrade", new C3970(11))), new C3806(10), new C0753(8));
     }
 
     public C3970(int i) {

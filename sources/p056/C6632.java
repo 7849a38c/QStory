@@ -1,56 +1,45 @@
 package p056;
 
-import java.util.ArrayList;
+import androidx.window.area.C2558;
 import java.util.List;
 import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
 import kotlin.LazyThreadSafetyMode;
-import p087.AbstractC7140;
-import p088.C7148;
-import p089.InterfaceC7177;
+import p087.AbstractC7143;
+import p089.InterfaceC7180;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子兰世哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6632 implements InterfaceC6792 {
-    public static final C6631 Companion = new C6631();
+@InterfaceC7180
+public final class C6632 {
+    public static final C6633 Companion = new C6633();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final InterfaceC5183[] f18028 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6627(11)), null, null};
+    public static final InterfaceC5183[] f18025 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C2558(28)), null, null};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7148 f18029;
+    public final Boolean f18026;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f18030;
+    public final Integer f18027;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List f18031;
+    public final List f18028;
 
-    public C6632(int i, String str, List list, C7148 c7148) {
-        if (1 != (i & 1)) {
-            AbstractC7140.m12394(i, 1, C6635.f18033.getDescriptor());
+    public /* synthetic */ C6632(int i, List list, Integer num, Boolean bool) {
+        if (7 != (i & 7)) {
+            AbstractC7143.m12393(i, 7, C6622.f18013.getDescriptor());
             throw null;
         }
-        this.f18031 = list;
-        if ((i & 2) == 0) {
-            this.f18030 = null;
-        } else {
-            this.f18030 = str;
+        this.f18028 = list;
+        this.f18027 = num;
+        this.f18026 = bool;
+        if (list.size() <= 100) {
+            return;
         }
-        if ((i & 4) == 0) {
-            this.f18029 = AbstractC6598.f17980;
-        } else {
-            this.f18029 = c7148;
-        }
-    }
-
-    public C6632(ArrayList arrayList) {
-        C7148 c7148 = AbstractC6598.f17980;
-        c7148.getClass();
-        this.f18031 = arrayList;
-        this.f18030 = null;
-        this.f18029 = c7148;
+        C5919.m11249("'values' field must not exceed 100 items");
+        throw null;
     }
 }

@@ -4,11 +4,11 @@ import androidx.activity.AbstractC0053;
 import java.util.Arrays;
 import java.util.Iterator;
 import java.util.RandomAccess;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.collections.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4325 extends AbstractC4329 implements RandomAccess {
 
@@ -27,11 +27,11 @@ public final class C4325 extends AbstractC4329 implements RandomAccess {
     public C4325(int i, Object[] objArr) {
         this.f12902 = objArr;
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "ring buffer filled size should not be negative but it is "));
+            C5919.m11253(AbstractC6136.m11556(i, "ring buffer filled size should not be negative but it is "));
             throw null;
         }
         if (i > objArr.length) {
-            C5880.m11234(AbstractC0053.m148(i, "ring buffer filled size: ", " cannot be larger than the buffer size: "), objArr.length);
+            C5919.m11248(AbstractC0053.m148(i, "ring buffer filled size: ", " cannot be larger than the buffer size: "), objArr.length);
             throw null;
         }
         this.f12900 = objArr.length;
@@ -91,11 +91,11 @@ public final class C4325 extends AbstractC4329 implements RandomAccess {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void m8769(int i) {
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "n shouldn't be negative but it is "));
+            C5919.m11253(AbstractC6136.m11556(i, "n shouldn't be negative but it is "));
             return;
         }
         if (i > size()) {
-            C5880.m11234(AbstractC0053.m148(i, "n shouldn't be greater than the buffer size: n = ", ", size = "), size());
+            C5919.m11248(AbstractC0053.m148(i, "n shouldn't be greater than the buffer size: n = ", ", size = "), size());
             return;
         }
         if (i > 0) {

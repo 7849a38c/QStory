@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal.impl.protobuf;
 
 import java.lang.reflect.Method;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4724 {
 
@@ -25,11 +25,11 @@ public final class C4724 {
 
     public C4724(InterfaceC4700 interfaceC4700, Object obj, InterfaceC4700 interfaceC47002, C4723 c4723, Class cls) {
         if (interfaceC4700 == null) {
-            C5880.m11230("Null containingTypeDefaultInstance");
+            C5919.m11249("Null containingTypeDefaultInstance");
             throw null;
         }
         if (c4723.f13792 == WireFormat$FieldType.MESSAGE && interfaceC47002 == null) {
-            C5880.m11230("Null messageDefaultInstance");
+            C5919.m11249("Null messageDefaultInstance");
             throw null;
         }
         this.f13798 = interfaceC4700;

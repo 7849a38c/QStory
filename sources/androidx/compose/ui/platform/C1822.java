@@ -12,12 +12,12 @@ import kotlinx.coroutines.AbstractC5394;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.AbstractC5431;
 import kotlinx.coroutines.internal.AbstractC5364;
-import p033.AbstractC6321;
-import p052.InterfaceC6539;
-import p095.C7203;
+import p033.AbstractC6325;
+import p052.InterfaceC6542;
+import p095.C7206;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1822 extends AbstractC5431 {
 
@@ -37,17 +37,17 @@ public final class C1822 extends AbstractC5431 {
     public final Handler f5311;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public static final InterfaceC5183 f5301 = AbstractC5186.m10210(new InterfaceC6539() { // from class: androidx.compose.ui.platform.AndroidUiDispatcher$Companion$Main$2
-        @Override // p052.InterfaceC6539
+    public static final InterfaceC5183 f5301 = AbstractC5186.m10210(new InterfaceC6542() { // from class: androidx.compose.ui.platform.AndroidUiDispatcher$Companion$Main$2
+        @Override // p052.InterfaceC6542
         public final InterfaceC4359 invoke() {
             Choreographer choreographer;
             if (Looper.myLooper() == Looper.getMainLooper()) {
                 choreographer = Choreographer.getInstance();
             } else {
-                C7203 c7203 = AbstractC5394.f15030;
+                C7206 c7206 = AbstractC5394.f15030;
                 choreographer = (Choreographer) AbstractC5398.m10481(AbstractC5364.f14960, new AndroidUiDispatcher$Companion$Main$2$dispatcher$1(null));
             }
-            C1822 c1822 = new C1822(choreographer, AbstractC6321.m11868(Looper.getMainLooper()));
+            C1822 c1822 = new C1822(choreographer, AbstractC6325.m11873(Looper.getMainLooper()));
             return c1822.plus(c1822.f5302);
         }
     });

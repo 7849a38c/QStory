@@ -5,9 +5,9 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.view.View;
 import android.widget.LinearLayout;
-import p261.AbstractC8243;
+import p261.AbstractC8246;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaxLinearLayout extends LinearLayout {
 
@@ -30,7 +30,7 @@ public class MaxLinearLayout extends LinearLayout {
         super(context, attributeSet);
         this.f11636 = -1;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8243.f22815);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8246.f22817);
             this.f11640 = typedArrayObtainStyledAttributes.getDimensionPixelSize(4, 0);
             this.f11638 = typedArrayObtainStyledAttributes.getDimensionPixelSize(3, 0);
             this.f11639 = typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0);

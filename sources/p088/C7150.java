@@ -1,55 +1,105 @@
 package p088;
 
-import androidx.profileinstaller.AbstractC2442;
-import kotlin.jvm.internal.AbstractC4395;
-import kotlin.reflect.jvm.internal.AbstractC5061;
-import kotlinx.serialization.json.JsonDecodingException;
-import kotlinx.serialization.json.internal.AbstractC5506;
-import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p091.C7186;
-import p091.C7188;
-import p091.InterfaceC7187;
-import p392.AbstractC9121;
+import java.util.List;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.types.AbstractC4921;
+import p087.C7077;
+import p087.C7134;
+import p091.C7197;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7150 implements InterfaceC7180 {
+public final class C7150 implements InterfaceC7190 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7150 f19122 = new C7150();
+    public final /* synthetic */ C7077 f19120;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7186 f19121 = AbstractC5061.m10032("kotlinx.serialization.json.JsonPrimitive", C7188.f19190, new InterfaceC7187[0]);
+    public static final C7150 f19119 = new C7150();
 
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        InterfaceC7174 interfaceC7174M14659 = AbstractC9121.m14659(interfaceC7183);
-        AbstractC7172 abstractC7172Mo10655 = interfaceC7174M14659.mo10655();
-        if (abstractC7172Mo10655 instanceof AbstractC7144) {
-            return (AbstractC7144) abstractC7172Mo10655;
-        }
-        String strM4555 = AbstractC2442.m4555(AbstractC4395.f12971, abstractC7172Mo10655.getClass(), new StringBuilder("Unexpected JSON element, expected JsonPrimitive, had "));
-        String string = interfaceC7174M14659.mo10643().f19132.f19165 ? AbstractC5506.m10694(-1, abstractC7172Mo10655.toString()).toString() : null;
-        throw new JsonDecodingException(AbstractC5506.m10701(strM4555, null, null, -1, string), strM4555, -1, null, string, null);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final String f19118 = "kotlinx.serialization.json.JsonObject";
+
+    public C7150() {
+        C7134 c7134 = C7134.f19094;
+        C7170 c7170 = C7170.f19144;
+        InterfaceC7190 descriptor = c7134.getDescriptor();
+        InterfaceC7190 descriptor2 = c7170.getDescriptor();
+        descriptor.getClass();
+        descriptor2.getClass();
+        this.f19120 = new C7077("kotlin.collections.LinkedHashMap", descriptor, descriptor2);
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return f19121;
+    @Override // p091.InterfaceC7190
+    public final List getAnnotations() {
+        this.f19120.getClass();
+        return EmptyList.INSTANCE;
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        AbstractC7144 abstractC7144 = (AbstractC7144) obj;
-        abstractC7144.getClass();
-        AbstractC9121.m14661(interfaceC7182);
-        if (abstractC7144 instanceof C7159) {
-            interfaceC7182.mo10670(C7160.f19137, C7159.INSTANCE);
-        } else {
-            interfaceC7182.mo10670(C7161.f19139, (C7157) abstractC7144);
-        }
+    @Override // p091.InterfaceC7190
+    public final AbstractC4921 getKind() {
+        this.f19120.getClass();
+        return C7197.f19215;
+    }
+
+    @Override // p091.InterfaceC7190
+    public final boolean isInline() {
+        this.f19120.getClass();
+        return false;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo12352(int i) {
+        this.f19120.getClass();
+        return String.valueOf(i);
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final int mo12353() {
+        this.f19120.getClass();
+        return 2;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final int mo12354(String str) {
+        str.getClass();
+        return this.f19120.mo12354(str);
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final boolean mo12383() {
+        this.f19120.getClass();
+        return false;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final String mo12355() {
+        return f19118;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final InterfaceC7190 mo12356(int i) {
+        return this.f19120.mo12356(i);
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final List mo12357(int i) {
+        return this.f19120.mo12357(i);
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public final boolean mo12358(int i) {
+        this.f19120.mo12358(i);
+        return false;
     }
 }

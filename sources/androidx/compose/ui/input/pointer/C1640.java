@@ -1,10 +1,10 @@
 package androidx.compose.ui.input.pointer;
 
 import androidx.compose.ui.InterfaceC2124;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1640 implements InterfaceC2124 {
 
@@ -18,5 +18,5 @@ public final class C1640 implements InterfaceC2124 {
     public boolean f4799;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public InterfaceC6554 f4800;
+    public InterfaceC6557 f4800;
 }

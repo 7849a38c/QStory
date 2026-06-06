@@ -7,16 +7,16 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.ViewGroup;
-import p306.AbstractC8653;
+import p306.AbstractC8656;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class Snackbar$SnackbarLayout extends AbstractC8653 {
+public final class Snackbar$SnackbarLayout extends AbstractC8656 {
     public Snackbar$SnackbarLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
     }
 
-    @Override // p306.AbstractC8653, android.widget.FrameLayout, android.view.View
+    @Override // p306.AbstractC8656, android.widget.FrameLayout, android.view.View
     public final void onMeasure(int i, int i2) {
         super.onMeasure(i, i2);
         int childCount = getChildCount();
@@ -29,32 +29,32 @@ public final class Snackbar$SnackbarLayout extends AbstractC8653 {
         }
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setBackground(Drawable drawable) {
         super.setBackground(drawable);
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundDrawable(Drawable drawable) {
         super.setBackgroundDrawable(drawable);
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundTintList(ColorStateList colorStateList) {
         super.setBackgroundTintList(colorStateList);
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setBackgroundTintMode(PorterDuff.Mode mode) {
         super.setBackgroundTintMode(mode);
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setLayoutParams(ViewGroup.LayoutParams layoutParams) {
         super.setLayoutParams(layoutParams);
     }
 
-    @Override // p306.AbstractC8653, android.view.View
+    @Override // p306.AbstractC8656, android.view.View
     public /* bridge */ /* synthetic */ void setOnClickListener(View.OnClickListener onClickListener) {
         super.setOnClickListener(onClickListener);
     }

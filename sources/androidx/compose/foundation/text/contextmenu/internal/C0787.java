@@ -15,12 +15,12 @@ import androidx.compose.ui.InterfaceC2129;
 import androidx.compose.ui.draw.AbstractC1445;
 import androidx.compose.ui.platform.AbstractC1835;
 import kotlin.C5175;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p177.AbstractC7738;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p177.AbstractC7742;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0787 {
 
@@ -30,7 +30,7 @@ public final class C0787 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final void m1583(final Icon icon, InterfaceC1373 interfaceC1373, final int i) {
         C1389 c1389M2365;
-        InterfaceC6550 interfaceC6550;
+        InterfaceC6553 interfaceC6553;
         C1324 c1324 = (C1324) interfaceC1373;
         c1324.m2381(2116504409);
         int i2 = (c1324.m2368(icon) ? 4 : 2) | i;
@@ -48,7 +48,7 @@ public final class C0787 {
             if (drawable == null) {
                 c1389M2365 = c1324.m2365();
                 if (c1389M2365 != null) {
-                    interfaceC6550 = new InterfaceC6550(this, icon, i, i3) { // from class: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子世楪哲苏兰
+                    interfaceC6553 = new InterfaceC6553(this, icon, i, i3) { // from class: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子世楪哲苏兰
 
                         /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
                         public final /* synthetic */ C0787 f2258;
@@ -64,7 +64,7 @@ public final class C0787 {
                             this.f2258 = this;
                         }
 
-                        @Override // p052.InterfaceC6550
+                        @Override // p052.InterfaceC6553
                         public final Object invoke(Object obj, Object obj2) {
                             int i5 = this.f2260;
                             C5175 c5175 = C5175.f14739;
@@ -83,7 +83,7 @@ public final class C0787 {
                             return c5175;
                         }
                     };
-                    c1389M2365.f4033 = interfaceC6550;
+                    c1389M2365.f4033 = interfaceC6553;
                 }
                 return;
             }
@@ -93,7 +93,7 @@ public final class C0787 {
         }
         c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            interfaceC6550 = new InterfaceC6550(this, icon, i, i4) { // from class: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子世楪哲苏兰
+            interfaceC6553 = new InterfaceC6553(this, icon, i, i4) { // from class: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子世楪哲苏兰
 
                 /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
                 public final /* synthetic */ C0787 f2258;
@@ -109,7 +109,7 @@ public final class C0787 {
                     this.f2258 = this;
                 }
 
-                @Override // p052.InterfaceC6550
+                @Override // p052.InterfaceC6553
                 public final Object invoke(Object obj, Object obj2) {
                     int i5 = this.f2260;
                     C5175 c5175 = C5175.f14739;
@@ -128,7 +128,7 @@ public final class C0787 {
                     return c5175;
                 }
             };
-            c1389M2365.f4033 = interfaceC6550;
+            c1389M2365.f4033 = interfaceC6553;
         }
     }
 
@@ -138,14 +138,14 @@ public final class C0787 {
         c1324.m2381(257732500);
         int i2 = (c1324.m2368(drawable) ? 4 : 2) | i;
         if (c1324.m2333(i2 & 1, (i2 & 3) != 2)) {
-            InterfaceC2129 interfaceC2129M1369 = AbstractC0619.m1369(C2125.f6275, AbstractC7738.f21005);
+            InterfaceC2129 interfaceC2129M1369 = AbstractC0619.m1369(C2125.f6275, AbstractC7742.f21007);
             boolean zM2368 = c1324.m2368(drawable);
             Object objM2335 = c1324.m2335();
             if (zM2368 || objM2335 == C1369.f3973) {
                 objM2335 = new C0803(drawable, 2);
                 c1324.m2376(objM2335);
             }
-            AbstractC0643.m1444(AbstractC1445.m2575(interfaceC2129M1369, (InterfaceC6554) objM2335), c1324, 0);
+            AbstractC0643.m1444(AbstractC1445.m2575(interfaceC2129M1369, (InterfaceC6557) objM2335), c1324, 0);
         } else {
             c1324.m2329();
         }

@@ -8,13 +8,13 @@ import androidx.compose.ui.graphics.C1599;
 import java.io.IOException;
 import kotlin.C5175;
 import org.xmlpull.v1.XmlPullParserException;
-import p052.InterfaceC6547;
-import p121.C7383;
+import p052.InterfaceC6550;
+import p121.C7386;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0801 implements InterfaceC6547 {
+public final class C0801 implements InterfaceC6550 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f2289;
@@ -27,7 +27,7 @@ public final class C0801 implements InterfaceC6547 {
         this.f2289 = obj;
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public final Object invoke(Object obj, Object obj2, Object obj3) throws XmlPullParserException, IOException {
         int i = this.f2290;
         C0787 c0787 = C0787.f2257;
@@ -45,7 +45,7 @@ public final class C0801 implements InterfaceC6547 {
                 if (!c1324.m2333(iIntValue & 1, (iIntValue & 19) != 18)) {
                     c1324.m2329();
                 } else {
-                    AbstractC0802.m1619(((C7383) obj4).f20035, j, c1324, (iIntValue << 3) & 112);
+                    AbstractC0802.m1619(((C7386) obj4).f20036, j, c1324, (iIntValue << 3) & 112);
                 }
                 break;
             case 1:

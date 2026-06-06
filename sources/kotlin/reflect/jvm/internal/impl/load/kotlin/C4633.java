@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal.impl.load.kotlin;
 
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4633 implements InterfaceC6550 {
+public final class C4633 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final C4633 f13547 = new C4633(0);
@@ -19,7 +19,7 @@ public final class C4633 implements InterfaceC6550 {
         this.f13549 = i;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         C4628 c4628 = (C4628) obj;
         C4638 c4638 = (C4638) obj2;

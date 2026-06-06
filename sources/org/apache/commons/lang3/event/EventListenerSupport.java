@@ -17,9 +17,9 @@ import org.apache.commons.lang3.AbstractC5685;
 import org.apache.commons.lang3.AbstractC5691;
 import org.apache.commons.lang3.AbstractC5700;
 import org.apache.commons.lang3.ObjectUtils$Null;
-import p373.C8970;
+import p373.C8973;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class EventListenerSupport<L> implements Serializable {
     private static final long serialVersionUID = 3593265990380473632L;
@@ -34,7 +34,7 @@ public class EventListenerSupport<L> implements Serializable {
         boolean zIsInterface = cls.isInterface();
         Object[] objArr = {cls.getName()};
         if (!zIsInterface) {
-            throw new IllegalArgumentException(AbstractC5685.m10994(objArr) ? "Class %s is not an interface" : String.format("Class %s is not an interface", objArr));
+            throw new IllegalArgumentException(AbstractC5685.m10995(objArr) ? "Class %s is not an interface" : String.format("Class %s is not an interface", objArr));
         }
         initializeTransientFields(cls, classLoader);
     }
@@ -83,7 +83,7 @@ public class EventListenerSupport<L> implements Serializable {
     }
 
     public InvocationHandler createInvocationHandler() {
-        return new C8970(this, 0);
+        return new C8973(this, 0);
     }
 
     public L fire() {

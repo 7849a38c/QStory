@@ -12,11 +12,11 @@ import kotlin.collections.AbstractC4344;
 import kotlin.collections.AbstractC4346;
 import kotlin.collections.C4341;
 import kotlin.collections.EmptyList;
-import p007.AbstractC6133;
-import p048.C6508;
-import p048.C6515;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p048.C6511;
+import p048.C6518;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
@@ -47,10 +47,10 @@ public abstract class AbstractC5143 extends AbstractC5138 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世楪苏兰, reason: contains not printable characters */
-    public static final String m10140(CharSequence charSequence, C6515 c6515) {
+    public static final String m10140(CharSequence charSequence, C6518 c6518) {
         charSequence.getClass();
-        c6515.getClass();
-        return charSequence.subSequence(c6515.f17821, c6515.f17819 + 1).toString();
+        c6518.getClass();
+        return charSequence.subSequence(c6518.f17822, c6518.f17820 + 1).toString();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
@@ -74,7 +74,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         m10144(i);
         int iM10153 = m10153(charSequence, str, 0, false);
         if (iM10153 == -1 || i == 1) {
-            return AbstractC8186.m13659(charSequence.toString());
+            return AbstractC8189.m13660(charSequence.toString());
         }
         boolean z = i > 0;
         int i2 = 10;
@@ -100,7 +100,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         if (i >= 0) {
             return;
         }
-        C5880.m11232(AbstractC6133.m11556(i, "Limit must be non-negative, but was "));
+        C5919.m11253(AbstractC6136.m11556(i, "Limit must be non-negative, but was "));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰世苏, reason: contains not printable characters */
@@ -126,7 +126,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         ArrayList arrayList = new ArrayList(AbstractC4344.m8832(new C4341(c5129, 2), 10));
         Iterator it = c5129.iterator();
         while (it.hasNext()) {
-            arrayList.add(m10140(charSequence, (C6515) it.next()));
+            arrayList.add(m10140(charSequence, (C6518) it.next()));
         }
         return arrayList;
     }
@@ -146,7 +146,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         ArrayList arrayList = new ArrayList(AbstractC4344.m8832(new C4341(c5129M10158, i2), 10));
         Iterator it = c5129M10158.iterator();
         while (it.hasNext()) {
-            arrayList.add(m10140(charSequence, (C6515) it.next()));
+            arrayList.add(m10140(charSequence, (C6518) it.next()));
         }
         return arrayList;
     }
@@ -155,7 +155,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
     public static String m10149(int i, String str) {
         str.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
             return null;
         }
         int length = str.length();
@@ -198,7 +198,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
     public static final int m10152(CharSequence charSequence, CharSequence charSequence2, int i, int i2, boolean z, boolean z2) {
-        C6508 c6508;
+        C6511 c6511;
         if (z2) {
             int iM10154 = m10154(charSequence);
             if (i > iM10154) {
@@ -207,7 +207,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
             if (i2 < 0) {
                 i2 = 0;
             }
-            c6508 = new C6508(i, i2, -1);
+            c6511 = new C6511(i, i2, -1);
         } else {
             if (i < 0) {
                 i = 0;
@@ -216,12 +216,12 @@ public abstract class AbstractC5143 extends AbstractC5138 {
             if (i2 > length) {
                 i2 = length;
             }
-            c6508 = new C6515(i, i2, 1);
+            c6511 = new C6518(i, i2, 1);
         }
         boolean z3 = charSequence instanceof String;
-        int i3 = c6508.f17820;
-        int i4 = c6508.f17819;
-        int i5 = c6508.f17821;
+        int i3 = c6511.f17821;
+        int i4 = c6511.f17820;
+        int i5 = c6511.f17822;
         if (!z3 || !(charSequence2 instanceof String)) {
             boolean z4 = z;
             if ((i3 > 0 && i5 <= i4) || (i3 < 0 && i4 <= i5)) {
@@ -326,7 +326,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         }
         Object next = c5146.next();
         if (!c5146.hasNext()) {
-            return AbstractC8186.m13659(next);
+            return AbstractC8189.m13660(next);
         }
         ArrayList arrayList = new ArrayList();
         arrayList.add(next);
@@ -341,7 +341,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
         CharSequence charSequenceSubSequence;
         str.getClass();
         if (i < 0) {
-            C5880.m11230(AbstractC0053.m161(i, "Desired length ", " is less than zero."));
+            C5919.m11249(AbstractC0053.m161(i, "Desired length ", " is less than zero."));
             return null;
         }
         if (i <= str.length()) {
@@ -447,7 +447,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
     public static String m10169(int i, String str) {
         str.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
             return null;
         }
         int length = str.length();
@@ -461,7 +461,7 @@ public abstract class AbstractC5143 extends AbstractC5138 {
     public static String m10170(int i, String str) {
         str.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested character count ", " is less than zero."));
             return null;
         }
         int length = str.length() - i;

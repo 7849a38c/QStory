@@ -6,11 +6,11 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
-import p222.AbstractC7984;
-import p305.C8628;
+import p222.AbstractC7988;
+import p305.C8631;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.bitmap_recycle.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2980 implements InterfaceC2978 {
 
@@ -39,7 +39,7 @@ public final class C2980 implements InterfaceC2978 {
     public final Set f9422;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C8628 f9423;
+    public final C8631 f9423;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final C2981 f9424;
@@ -53,7 +53,7 @@ public final class C2980 implements InterfaceC2978 {
         this.f9417 = j;
         this.f9424 = c2981;
         this.f9422 = setUnmodifiableSet;
-        this.f9423 = new C8628(16);
+        this.f9423 = new C8631(16);
     }
 
     @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2978
@@ -68,16 +68,16 @@ public final class C2980 implements InterfaceC2978 {
             }
             if (bitmap.isMutable()) {
                 this.f9424.getClass();
-                if (AbstractC7984.m13428(bitmap) <= this.f9417 && this.f9422.contains(bitmap.getConfig())) {
+                if (AbstractC7988.m13440(bitmap) <= this.f9417 && this.f9422.contains(bitmap.getConfig())) {
                     this.f9424.getClass();
-                    int iM13428 = AbstractC7984.m13428(bitmap);
+                    int iM13440 = AbstractC7988.m13440(bitmap);
                     this.f9424.m6406(bitmap);
                     this.f9423.getClass();
                     this.f9418++;
-                    this.f9416 += (long) iM13428;
+                    this.f9416 += (long) iM13440;
                     if (Log.isLoggable("LruBitmapPool", 2)) {
                         this.f9424.getClass();
-                        Log.v("LruBitmapPool", "Put bitmap in pool=".concat(C2981.m6405(AbstractC7984.m13428(bitmap), bitmap.getConfig())));
+                        Log.v("LruBitmapPool", "Put bitmap in pool=".concat(C2981.m6405(AbstractC7988.m13440(bitmap), bitmap.getConfig())));
                     }
                     if (Log.isLoggable("LruBitmapPool", 2)) {
                         m6404();
@@ -89,7 +89,7 @@ public final class C2980 implements InterfaceC2978 {
             if (Log.isLoggable("LruBitmapPool", 2)) {
                 StringBuilder sb = new StringBuilder("Reject bitmap from pool, bitmap: ");
                 this.f9424.getClass();
-                sb.append(C2981.m6405(AbstractC7984.m13428(bitmap), bitmap.getConfig()));
+                sb.append(C2981.m6405(AbstractC7988.m13440(bitmap), bitmap.getConfig()));
                 sb.append(", is mutable: ");
                 sb.append(bitmap.isMutable());
                 sb.append(", is allowed config: ");
@@ -109,7 +109,7 @@ public final class C2980 implements InterfaceC2978 {
                 C2981 c2981 = this.f9424;
                 Bitmap bitmap = (Bitmap) c2981.f9431.m256();
                 if (bitmap != null) {
-                    c2981.m6409(Integer.valueOf(AbstractC7984.m13428(bitmap)), bitmap);
+                    c2981.m6409(Integer.valueOf(AbstractC7988.m13440(bitmap)), bitmap);
                 }
                 if (bitmap == null) {
                     if (Log.isLoggable("LruBitmapPool", 5)) {
@@ -122,13 +122,13 @@ public final class C2980 implements InterfaceC2978 {
                 this.f9423.getClass();
                 long j2 = this.f9416;
                 this.f9424.getClass();
-                this.f9416 = j2 - ((long) AbstractC7984.m13428(bitmap));
+                this.f9416 = j2 - ((long) AbstractC7988.m13440(bitmap));
                 this.f9419++;
                 if (Log.isLoggable("LruBitmapPool", 3)) {
                     StringBuilder sb = new StringBuilder();
                     sb.append("Evicting bitmap=");
                     this.f9424.getClass();
-                    sb.append(C2981.m6405(AbstractC7984.m13428(bitmap), bitmap.getConfig()));
+                    sb.append(C2981.m6405(AbstractC7988.m13440(bitmap), bitmap.getConfig()));
                     Log.d("LruBitmapPool", sb.toString());
                 }
                 if (Log.isLoggable("LruBitmapPool", 2)) {
@@ -165,21 +165,21 @@ public final class C2980 implements InterfaceC2978 {
             if (bitmapM6408 == null) {
                 if (Log.isLoggable("LruBitmapPool", 3)) {
                     this.f9424.getClass();
-                    Log.d("LruBitmapPool", "Missing bitmap=".concat(C2981.m6405(AbstractC7984.m13435(config) * i * i2, config)));
+                    Log.d("LruBitmapPool", "Missing bitmap=".concat(C2981.m6405(AbstractC7988.m13447(config) * i * i2, config)));
                 }
                 this.f9421++;
             } else {
                 this.f9420++;
                 long j = this.f9416;
                 this.f9424.getClass();
-                this.f9416 = j - ((long) AbstractC7984.m13428(bitmapM6408));
+                this.f9416 = j - ((long) AbstractC7988.m13440(bitmapM6408));
                 this.f9423.getClass();
                 bitmapM6408.setHasAlpha(true);
                 bitmapM6408.setPremultiplied(true);
             }
             if (Log.isLoggable("LruBitmapPool", 2)) {
                 this.f9424.getClass();
-                Log.v("LruBitmapPool", "Get bitmap=".concat(C2981.m6405(AbstractC7984.m13435(config) * i * i2, config)));
+                Log.v("LruBitmapPool", "Get bitmap=".concat(C2981.m6405(AbstractC7988.m13447(config) * i * i2, config)));
             }
             if (Log.isLoggable("LruBitmapPool", 2)) {
                 m6404();

@@ -7,7 +7,7 @@ import java.lang.reflect.Field;
 import kotlin.jvm.internal.AbstractC4394;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5855 extends XC_MethodHook {
 
@@ -26,14 +26,14 @@ public final class C5855 extends XC_MethodHook {
         Field field;
         int i = this.f16013;
         C5854 c5854 = this.f16012;
-        AbstractC3056.m6668(-3540643140130328243L);
+        AbstractC3056.m6668(-3937697365054719399L);
         methodHookParam.getClass();
         switch (i) {
             case 0:
-                if (c5854.f17374.booleanValue()) {
+                if (c5854.f17376.booleanValue()) {
                     try {
                         Field[] declaredFields = methodHookParam.thisObject.getClass().getDeclaredFields();
-                        AbstractC3056.m6668(-3540638097838722739L);
+                        AbstractC3056.m6668(-3937756103027459495L);
                         declaredFields.getClass();
                         int length = declaredFields.length;
                         int i2 = 0;
@@ -53,7 +53,7 @@ public final class C5855 extends XC_MethodHook {
                             EditText editText = obj instanceof EditText ? (EditText) obj : null;
                             if (editText != null) {
                                 int i3 = C5854.f16010;
-                                editText.setHint(c5854.m11201());
+                                editText.setHint(c5854.m11202());
                             }
                         }
                     } catch (Exception unused) {
@@ -63,14 +63,14 @@ public final class C5855 extends XC_MethodHook {
                 }
                 break;
             default:
-                if (c5854.f17374.booleanValue()) {
+                if (c5854.f17376.booleanValue()) {
                     try {
                         Object obj2 = methodHookParam.thisObject;
-                        AbstractC3056.m6668(-3540625620958727859L);
+                        AbstractC3056.m6668(-3937749621921809831L);
                         obj2.getClass();
-                        EditText editTextM11200 = C5854.m11200(obj2);
-                        if (editTextM11200 != null) {
-                            editTextM11200.setHint(c5854.m11201());
+                        EditText editTextM11201 = C5854.m11201(obj2);
+                        if (editTextM11201 != null) {
+                            editTextM11201.setHint(c5854.m11202());
                         }
                     } catch (Exception unused2) {
                         return;

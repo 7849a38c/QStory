@@ -1,54 +1,58 @@
 package top.suzhelan.qstory.hook.item;
 
-import androidx.compose.runtime.internal.C1245;
+import android.view.View;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import kotlin.Metadata;
-import kotlin.Result;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6289;
-import p032.AbstractC6314;
-import p032.C6312;
+import de.robv.android.xposed.XC_MethodHook;
+import java.lang.reflect.Method;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏兰哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏兰哲世楪;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5933 extends AbstractC6289 {
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        Object objM8755constructorimpl;
-        Object objM8755constructorimpl2;
-        Class cls = Integer.TYPE;
-        AbstractC3056.m6668(-3540420089593745075L);
-        classLoader.getClass();
-        try {
-            Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540575687668944563L));
+public final class C5933 extends XC_MethodHook {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final /* synthetic */ Method f16125;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final /* synthetic */ Class f16126;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ Class f16127;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ C5932 f16128;
+
+    public C5933(C5932 c5932, Class cls, Class cls2, Method method) {
+        this.f16128 = c5932;
+        this.f16127 = cls;
+        this.f16126 = cls2;
+        this.f16125 = method;
+    }
+
+    public final void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        Method method;
+        AbstractC3056.m6668(-3937697365054719399L);
+        methodHookParam.getClass();
+        C5932 c5932 = this.f16128;
+        if (c5932.f17376.booleanValue()) {
             try {
-                C6312 c6312M11821 = C6312.m11821(clsM11833);
-                String strM6668 = AbstractC3056.m6668(-3540578256059387571L);
-                C1245 c1245 = c6312M11821.f17407;
-                c1245.f3617 = strM6668;
-                c1245.f3618 = new Class[]{cls};
-                c1245.f3616 = cls;
-                objM8755constructorimpl = Result.m8755constructorimpl(XposedBridge.hookMethod(c6312M11821.m11822(), new C5906(22)));
-            } catch (Throwable th) {
-                objM8755constructorimpl = Result.m8755constructorimpl(new Result.Failure(th));
+                Object obj = methodHookParam.args[0];
+                AbstractC3056.m6668(-3937715665910367655L);
+                obj.getClass();
+                View view = (View) obj;
+                Object tag = view.getTag();
+                if (tag != null && this.f16127.isInstance(tag)) {
+                    Object obj2 = methodHookParam.thisObject;
+                    AbstractC3056.m6668(-3937749621921809831L);
+                    obj2.getClass();
+                    Object objM11262 = C5932.m11262(c5932, obj2, this.f16126);
+                    if (objM11262 == null || (method = this.f16125) == null) {
+                        return;
+                    }
+                    new Thread(new RunnableC5949(method, objM11262, tag, view, 0)).start();
+                }
+            } catch (Exception unused) {
             }
-            Result.m8758exceptionOrNullimpl(objM8755constructorimpl);
-            try {
-                C6312 c6312M118212 = C6312.m11821(clsM11833);
-                String strM66682 = AbstractC3056.m6668(-3540578191634878131L);
-                C1245 c12452 = c6312M118212.f17407;
-                c12452.f3617 = strM66682;
-                c12452.f3618 = new Class[]{cls, cls};
-                c12452.f3616 = cls;
-                objM8755constructorimpl2 = Result.m8755constructorimpl(XposedBridge.hookMethod(c6312M118212.m11822(), new C5906(23)));
-            } catch (Throwable th2) {
-                objM8755constructorimpl2 = Result.m8755constructorimpl(new Result.Failure(th2));
-            }
-            Result.m8758exceptionOrNullimpl(objM8755constructorimpl2);
-        } catch (Exception unused) {
         }
     }
 }

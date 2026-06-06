@@ -50,28 +50,28 @@ import java.util.Set;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.Consumer;
 import java.util.function.Supplier;
-import p291.AbstractC8499;
-import p291.C8518;
-import p291.C8519;
-import p291.C8520;
+import p291.AbstractC8502;
 import p291.C8521;
 import p291.C8522;
 import p291.C8523;
-import p291.C8529;
-import p291.C8530;
-import p291.C8531;
+import p291.C8524;
+import p291.C8525;
+import p291.C8526;
 import p291.C8532;
 import p291.C8533;
 import p291.C8534;
 import p291.C8535;
-import p291.InterfaceC8528;
-import p296.InterfaceC8586;
-import p296.InterfaceC8587;
-import p296.InterfaceC8588;
+import p291.C8536;
+import p291.C8537;
+import p291.C8538;
+import p291.InterfaceC8531;
+import p296.InterfaceC8589;
+import p296.InterfaceC8590;
 import p296.InterfaceC8591;
+import p296.InterfaceC8594;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2863 extends ClassLoader {
 
@@ -99,7 +99,7 @@ public final class C2863 extends ClassLoader {
             contextClassLoader = C2863.class.getClassLoader();
         }
         f9006 = new C2863(contextClassLoader);
-        Class[] clsArr = {Object.class, Type.class, Field.class, Method.class, AbstractC2859.class, AbstractC2898.class, AbstractC2761.class, InterfaceC2787.class, C2675.class, C2674.class, C2670.class, C2671.class, C2785.class, C2784.class, C2784.class, C2788.class, C2789.class, C2786.class, C2677.class, C2673.class, C2672.class, C2771.class, AbstractC2896.class, C2894.class, AbstractC8499.class, InterfaceC8586.class, InterfaceC8587.class, InterfaceC8588.class, InterfaceC8591.class, InterfaceC8528.class, C8520.class, C8519.class, C8518.class, C8534.class, C8535.class, C8531.class, C8530.class, C8533.class, C8532.class, C8523.class, C8522.class, C8521.class, C8529.class, AbstractC2853.class, AbstractC2866.class, AbstractC2865.class, PropertyNamingStrategy.class, Collection.class, Set.class, List.class, ArrayList.class, LinkedList.class, Map.class, HashMap.class, LinkedHashMap.class, EnumSet.class, Optional.class, OptionalInt.class, OptionalLong.class, Date.class, Calendar.class, ConcurrentHashMap.class, Supplier.class, Consumer.class, Exception.class, Enum.class, Class.class, Boolean.class, Byte.class, Short.class, Integer.class, Long.class, Float.class, Double.class, String.class, BigInteger.class, BigDecimal.class, Instant.class, LocalTime.class, LocalDate.class, LocalDateTime.class, ZonedDateTime.class, InterfaceC2746.class, InterfaceC2747.class};
+        Class[] clsArr = {Object.class, Type.class, Field.class, Method.class, AbstractC2859.class, AbstractC2898.class, AbstractC2761.class, InterfaceC2787.class, C2675.class, C2674.class, C2670.class, C2671.class, C2785.class, C2784.class, C2784.class, C2788.class, C2789.class, C2786.class, C2677.class, C2673.class, C2672.class, C2771.class, AbstractC2896.class, C2894.class, AbstractC8502.class, InterfaceC8589.class, InterfaceC8590.class, InterfaceC8591.class, InterfaceC8594.class, InterfaceC8531.class, C8523.class, C8522.class, C8521.class, C8537.class, C8538.class, C8534.class, C8533.class, C8536.class, C8535.class, C8526.class, C8525.class, C8524.class, C8532.class, AbstractC2853.class, AbstractC2866.class, AbstractC2865.class, PropertyNamingStrategy.class, Collection.class, Set.class, List.class, ArrayList.class, LinkedList.class, Map.class, HashMap.class, LinkedHashMap.class, EnumSet.class, Optional.class, OptionalInt.class, OptionalLong.class, Date.class, Calendar.class, ConcurrentHashMap.class, Supplier.class, Consumer.class, Exception.class, Enum.class, Class.class, Boolean.class, Byte.class, Short.class, Integer.class, Long.class, Float.class, Double.class, String.class, BigInteger.class, BigDecimal.class, Instant.class, LocalTime.class, LocalDate.class, LocalDateTime.class, ZonedDateTime.class, InterfaceC2746.class, InterfaceC2747.class};
         for (int i = 0; i < 84; i++) {
             Class cls = clsArr[i];
             f9007.put(cls.getName(), cls);

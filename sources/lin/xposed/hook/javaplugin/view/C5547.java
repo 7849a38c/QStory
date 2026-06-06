@@ -3,10 +3,10 @@ package lin.xposed.hook.javaplugin.view;
 import android.view.View;
 import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.InterfaceC3749;
-import p257.C8204;
+import p257.C8207;
 
 /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.view.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C5547 implements InterfaceC3749 {
 
@@ -25,12 +25,12 @@ public final /* synthetic */ class C5547 implements InterfaceC3749 {
     public final boolean onClick(AbstractC3737 abstractC3737, View view) {
         int i = this.f15311;
         PluginItemView pluginItemView = this.f15310;
-        C8204 c8204 = (C8204) abstractC3737;
+        C8207 c8207 = (C8207) abstractC3737;
         switch (i) {
             case 0:
-                return pluginItemView.lambda$showDeleteDialog$14(c8204, view);
+                return pluginItemView.lambda$showDeleteDialog$14(c8207, view);
             default:
-                return pluginItemView.lambda$showUploadDialog$12(c8204, view);
+                return pluginItemView.lambda$showUploadDialog$12(c8207, view);
         }
     }
 }

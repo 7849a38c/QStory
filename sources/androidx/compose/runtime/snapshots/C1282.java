@@ -7,13 +7,13 @@ import androidx.drawerlayout.widget.DrawerLayout$SavedState;
 import androidx.viewpager.widget.ViewPager$SavedState;
 import com.google.android.material.internal.ParcelableSparseArray;
 import com.google.android.material.stateful.ExtendableSavedState;
-import p122.C7391;
-import p124.C7407;
-import p124.C7415;
-import top.suzhelan.qstory.hook.item.C5880;
+import p122.C7394;
+import p124.C7410;
+import p124.C7418;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1282 implements Parcelable.ClassLoaderCreator {
 
@@ -27,10 +27,10 @@ public final class C1282 implements Parcelable.ClassLoaderCreator {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static SnapshotStateSet m2271(Parcel parcel, ClassLoader classLoader) {
         SnapshotStateSet snapshotStateSet = new SnapshotStateSet();
-        C7391 c7391 = C7391.f20051;
-        C1265 c1265 = new C1265(AbstractC1280.m2270().mo2200(), c7391);
+        C7394 c7394 = C7394.f20052;
+        C1265 c1265 = new C1265(AbstractC1280.m2270().mo2200(), c7394);
         if (AbstractC1280.f3745.m391() != null) {
-            c1265.f3645 = new C1265(1L, c7391);
+            c1265.f3645 = new C1265(1L, c7394);
         }
         snapshotStateSet.f3644 = c1265;
         if (classLoader == null) {
@@ -52,11 +52,11 @@ public final class C1282 implements Parcelable.ClassLoaderCreator {
         if (i == 0) {
             return new SnapshotStateList();
         }
-        C7407 c7407Mo12604 = C7415.f20114.mo12604();
+        C7410 c7410Mo12603 = C7418.f20115.mo12603();
         for (int i2 = 0; i2 < i; i2++) {
-            c7407Mo12604.add(parcel.readValue(classLoader));
+            c7410Mo12603.add(parcel.readValue(classLoader));
         }
-        return new SnapshotStateList(c7407Mo12604.m12585());
+        return new SnapshotStateList(c7410Mo12603.m12584());
     }
 
     @Override // android.os.Parcelable.ClassLoaderCreator
@@ -70,7 +70,7 @@ public final class C1282 implements Parcelable.ClassLoaderCreator {
                 if (parcel.readParcelable(classLoader) == null) {
                     return AbsSavedState.f6697;
                 }
-                C5880.m11233("superState must be null");
+                C5919.m11250("superState must be null");
                 return null;
             case 3:
                 return new ParcelableSparseArray(parcel, classLoader);
@@ -114,7 +114,7 @@ public final class C1282 implements Parcelable.ClassLoaderCreator {
                 if (parcel.readParcelable(null) == null) {
                     return AbsSavedState.f6697;
                 }
-                C5880.m11233("superState must be null");
+                C5919.m11250("superState must be null");
                 return null;
             case 3:
                 return new ParcelableSparseArray(parcel, null);

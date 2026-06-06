@@ -14,11 +14,11 @@ import kotlin.reflect.jvm.internal.impl.km.C4537;
 import kotlin.reflect.jvm.internal.impl.km.Modality;
 import kotlin.reflect.jvm.internal.impl.km.Visibility;
 import kotlin.reflect.jvm.internal.impl.km.jvm.C4515;
-import p033.AbstractC6321;
-import p251.AbstractC8170;
+import p033.AbstractC6325;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4975 extends AbstractC5007 {
 
@@ -56,7 +56,7 @@ public final class C4975 extends AbstractC5007 {
         InterfaceC5087[] interfaceC5087Arr = AbstractC4544.f13259;
         C4537 c4537 = this.f14362;
         c4537.getClass();
-        return AbstractC6321.m11838((Visibility) AbstractC4544.f13272.m959(c4537, AbstractC4544.f13259[22]));
+        return AbstractC6325.m11843((Visibility) AbstractC4544.f13272.m959(c4537, AbstractC4544.f13259[22]));
     }
 
     @Override // kotlin.reflect.InterfaceC5109
@@ -116,7 +116,7 @@ public final class C4975 extends AbstractC5007 {
     public final C4515 mo9969() {
         C4537 c4537 = this.f14362;
         c4537.getClass();
-        C4515 c4515 = AbstractC8170.m13605(c4537).f18952;
+        C4515 c4515 = AbstractC8174.m13617(c4537).f18953;
         if (c4515 != null) {
             return c4515;
         }

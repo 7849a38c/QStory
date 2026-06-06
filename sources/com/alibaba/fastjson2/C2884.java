@@ -2,12 +2,12 @@ package com.alibaba.fastjson2;
 
 import java.util.Map;
 import java.util.Objects;
-import p291.AbstractC8499;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2884 extends AbstractC2879 {
 
@@ -45,7 +45,7 @@ public final class C2884 extends AbstractC2879 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public boolean mo5910(C2925 c2925, Object obj) {
         long j;
-        AbstractC8499 abstractC8499Mo14070;
+        AbstractC8502 abstractC8502Mo14072;
         Object obj2;
         Object obj3;
         switch (this.f9117) {
@@ -57,14 +57,14 @@ public final class C2884 extends AbstractC2879 {
                         obj2 = map.get(this.f9107);
                         obj3 = map.get(this.f9118);
                     } else {
-                        InterfaceC8528 interfaceC8528M5982 = c2894M6321.m5982(obj.getClass());
-                        if ((interfaceC8528M5982 instanceof C8529) && (abstractC8499Mo14070 = interfaceC8528M5982.mo14070((j = this.f9106))) != null) {
-                            Object objMo13974 = abstractC8499Mo14070.mo13974(obj);
-                            AbstractC8499 abstractC8499Mo140702 = interfaceC8528M5982.mo14070(j);
-                            if (abstractC8499Mo140702 != null) {
-                                Object objMo139742 = abstractC8499Mo140702.mo13974(obj);
-                                obj2 = objMo13974;
-                                obj3 = objMo139742;
+                        InterfaceC8531 interfaceC8531M5982 = c2894M6321.m5982(obj.getClass());
+                        if ((interfaceC8531M5982 instanceof C8532) && (abstractC8502Mo14072 = interfaceC8531M5982.mo14072((j = this.f9106))) != null) {
+                            Object objMo13976 = abstractC8502Mo14072.mo13976(obj);
+                            AbstractC8502 abstractC8502Mo140722 = interfaceC8531M5982.mo14072(j);
+                            if (abstractC8502Mo140722 != null) {
+                                Object objMo139762 = abstractC8502Mo140722.mo13976(obj);
+                                obj2 = objMo13976;
+                                obj3 = objMo139762;
                             }
                         }
                     }

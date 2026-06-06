@@ -16,27 +16,27 @@ import kotlinx.coroutines.C5416;
 import kotlinx.coroutines.CoroutineStart;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5451;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲兰楪苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0503 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final InterfaceC6547 f1499 = new TapGestureDetectorKt$NoPressGesture$1(null);
+    public static final InterfaceC6550 f1499 = new TapGestureDetectorKt$NoPressGesture$1(null);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static Object m1261(InterfaceC1635 interfaceC1635, InterfaceC6554 interfaceC6554, InterfaceC4356 interfaceC4356) throws Throwable {
-        Object objM10503 = AbstractC5398.m10503(new TapGestureDetectorKt$detectTapGestures$2(interfaceC1635, null, null, f1499, interfaceC6554, null), interfaceC4356);
+    public static Object m1261(InterfaceC1635 interfaceC1635, InterfaceC6557 interfaceC6557, InterfaceC4356 interfaceC4356) throws Throwable {
+        Object objM10503 = AbstractC5398.m10503(new TapGestureDetectorKt$detectTapGestures$2(interfaceC1635, null, null, f1499, interfaceC6557, null), interfaceC4356);
         return objM10503 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM10503 : C5175.f14739;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final Object m1262(InterfaceC1635 interfaceC1635, InterfaceC6547 interfaceC6547, C1004 c1004, InterfaceC4356 interfaceC4356) throws Throwable {
-        Object objM10503 = AbstractC5398.m10503(new TapGestureDetectorKt$detectTapAndPress$2(interfaceC1635, interfaceC6547, c1004, new C0553(interfaceC1635), null), interfaceC4356);
+    public static final Object m1262(InterfaceC1635 interfaceC1635, InterfaceC6550 interfaceC6550, C1004 c1004, InterfaceC4356 interfaceC4356) throws Throwable {
+        Object objM10503 = AbstractC5398.m10503(new TapGestureDetectorKt$detectTapAndPress$2(interfaceC1635, interfaceC6550, c1004, new C0553(interfaceC1635), null), interfaceC4356);
         return objM10503 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM10503 : C5175.f14739;
     }
 
@@ -79,7 +79,7 @@ public abstract class AbstractC0503 {
             goto L40
         L2b:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             r8 = 0
             return r8
         L32:
@@ -172,7 +172,7 @@ public abstract class AbstractC0503 {
             goto L58
         L37:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             r7 = 0
             return r7
         L3e:
@@ -268,7 +268,7 @@ public abstract class AbstractC0503 {
             goto L50
         L35:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             r6 = 0
             return r6
         L3c:
@@ -295,8 +295,8 @@ public abstract class AbstractC0503 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static C5416 m1267(InterfaceC5400 interfaceC5400, InterfaceC5451 interfaceC5451, InterfaceC6550 interfaceC6550) {
-        return AbstractC5398.m10473(interfaceC5400, null, CoroutineStart.UNDISPATCHED, new TapGestureDetectorKt$launchAwaitingReset$1(interfaceC5451, interfaceC6550, null), 1);
+    public static C5416 m1267(InterfaceC5400 interfaceC5400, InterfaceC5451 interfaceC5451, InterfaceC6553 interfaceC6553) {
+        return AbstractC5398.m10473(interfaceC5400, null, CoroutineStart.UNDISPATCHED, new TapGestureDetectorKt$launchAwaitingReset$1(interfaceC5451, interfaceC6553, null), 1);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
@@ -372,7 +372,7 @@ public abstract class AbstractC0503 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1270(androidx.compose.ui.input.pointer.InterfaceC1633 r19, kotlinx.coroutines.InterfaceC5400 r20, androidx.compose.foundation.gestures.C0553 r21, p052.InterfaceC6554 r22, p052.InterfaceC6554 r23, p052.InterfaceC6547 r24, p052.InterfaceC6554 r25, kotlin.coroutines.jvm.internal.BaseContinuationImpl r26) {
+    public static final java.lang.Object m1270(androidx.compose.ui.input.pointer.InterfaceC1633 r19, kotlinx.coroutines.InterfaceC5400 r20, androidx.compose.foundation.gestures.C0553 r21, p052.InterfaceC6557 r22, p052.InterfaceC6557 r23, p052.InterfaceC6550 r24, p052.InterfaceC6557 r25, kotlin.coroutines.jvm.internal.BaseContinuationImpl r26) {
         /*
             Method dump skipped, instruction units count: 972
             To view this dump add '--comments-level debug' option
@@ -417,7 +417,7 @@ public abstract class AbstractC0503 {
             goto L59
         L2c:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r3
         L32:
             kotlin.AbstractC5184.m10206(r9)

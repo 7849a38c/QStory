@@ -8,11 +8,11 @@ import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5091;
 import kotlin.reflect.InterfaceC5092;
-import p053.AbstractC6557;
-import p175.AbstractC7734;
+import p053.AbstractC6560;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5055 implements Comparator {
 
@@ -35,7 +35,7 @@ public final class C5055 implements Comparator {
             return 0;
         }
         if (interfaceC5091Mo8909 instanceof InterfaceC5092) {
-            strMo8911 = AbstractC6557.m12030((InterfaceC5092) interfaceC5091Mo8909).getName();
+            strMo8911 = AbstractC6560.m12029((InterfaceC5092) interfaceC5091Mo8909).getName();
         } else {
             if (!(interfaceC5091Mo8909 instanceof AbstractC4393)) {
                 cls = interfaceC5091Mo8909.getClass();
@@ -50,7 +50,7 @@ public final class C5055 implements Comparator {
             return 0;
         }
         if (interfaceC5091Mo89092 instanceof InterfaceC5092) {
-            strMo89112 = AbstractC6557.m12030((InterfaceC5092) interfaceC5091Mo89092).getName();
+            strMo89112 = AbstractC6560.m12029((InterfaceC5092) interfaceC5091Mo89092).getName();
         } else {
             if (!(interfaceC5091Mo89092 instanceof AbstractC4393)) {
                 cls = interfaceC5091Mo89092.getClass();
@@ -59,6 +59,6 @@ public final class C5055 implements Comparator {
             }
             strMo89112 = ((AbstractC4393) interfaceC5091Mo89092).mo8911();
         }
-        return AbstractC7734.m13027(strMo8911, strMo89112);
+        return AbstractC7738.m13040(strMo8911, strMo89112);
     }
 }

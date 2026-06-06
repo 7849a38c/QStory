@@ -5,11 +5,11 @@ import java.lang.reflect.Type;
 import java.util.List;
 import kotlin.collections.AbstractC4346;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4431 implements InterfaceC6554 {
+public final class C4431 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f13056;
@@ -30,7 +30,7 @@ public final class C4431 implements InterfaceC6554 {
         this.f13056 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         switch (this.f13056) {
             case 0:

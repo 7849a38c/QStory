@@ -6,24 +6,24 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ForEachGestureKt$awaitEachGesture$2", f = "ForEachGesture.kt", l = {102, 105, 110}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ForEachGestureKt$awaitEachGesture$2", f = "ForEachGesture.kt", l = {102, 105, 110}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class ForEachGestureKt$awaitEachGesture$2 extends RestrictedSuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6550 $block;
+final class ForEachGestureKt$awaitEachGesture$2 extends RestrictedSuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6553 $block;
     final /* synthetic */ InterfaceC4359 $currentContext;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ForEachGestureKt$awaitEachGesture$2(InterfaceC4359 interfaceC4359, InterfaceC6550 interfaceC6550, InterfaceC4356<? super ForEachGestureKt$awaitEachGesture$2> interfaceC4356) {
+    public ForEachGestureKt$awaitEachGesture$2(InterfaceC4359 interfaceC4359, InterfaceC6553 interfaceC6553, InterfaceC4356<? super ForEachGestureKt$awaitEachGesture$2> interfaceC4356) {
         super(2, interfaceC4356);
         this.$currentContext = interfaceC4359;
-        this.$block = interfaceC6550;
+        this.$block = interfaceC6553;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -33,7 +33,7 @@ final class ForEachGestureKt$awaitEachGesture$2 extends RestrictedSuspendLambda 
         return forEachGestureKt$awaitEachGesture$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ForEachGestureKt$awaitEachGesture$2) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -102,7 +102,7 @@ final class ForEachGestureKt$awaitEachGesture$2 extends RestrictedSuspendLambda 
             goto L25
         L17:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             r7 = 0
             return r7
         L1e:

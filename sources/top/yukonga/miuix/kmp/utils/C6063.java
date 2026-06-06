@@ -1,80 +1,66 @@
 package top.yukonga.miuix.kmp.utils;
 
-import androidx.compose.foundation.layout.C0640;
-import androidx.compose.runtime.AbstractC1367;
-import androidx.compose.runtime.C1324;
-import androidx.compose.runtime.C1353;
-import androidx.compose.runtime.C1369;
-import androidx.compose.runtime.C1389;
-import androidx.compose.runtime.InterfaceC1373;
-import androidx.compose.runtime.snapshots.C1276;
-import androidx.compose.runtime.snapshots.SnapshotStateList;
-import androidx.compose.ui.platform.AbstractC1902;
-import androidx.compose.ui.platform.C1865;
-import androidx.compose.ui.platform.InterfaceC1848;
-import com.alibaba.fastjson2.C2941;
+import androidx.compose.foundation.C1067;
+import androidx.compose.runtime.C1318;
+import androidx.compose.ui.layout.AbstractC1708;
+import androidx.compose.ui.layout.AbstractC1724;
 import kotlin.C5175;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p205.C7888;
-import p205.C7898;
+import p052.InterfaceC6557;
 
-/* JADX INFO: renamed from: top.yukonga.miuix.kmp.utils.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.yukonga.miuix.kmp.utils.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6063 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void m11367(InterfaceC1373 interfaceC1373, int i) {
-        C1324 c1324 = (C1324) interfaceC1373;
-        c1324.m2381(-74985928);
-        int i2 = i & 1;
-        if (c1324.m2333(i2, i2 != 0)) {
-            SnapshotStateList snapshotStateList = (SnapshotStateList) c1324.m2373(AbstractC6064.f16596);
-            SnapshotStateList snapshotStateList2 = (SnapshotStateList) c1324.m2373(AbstractC6064.f16597);
-            C1865 c1865 = (C1865) ((InterfaceC1848) c1324.m2373(AbstractC1902.f5579));
-            float fM13312 = C7898.m13312(c1865.m3474());
-            if (C7888.m13278(C7898.m13313(c1865.m3474()), 480.0f) >= 0) {
-                C7888.m13278(fM13312, 840.0f);
-            }
-            c1324.m2382(952973683);
-            C1276 c1276 = (C1276) snapshotStateList.listIterator();
-            if (c1276.hasNext()) {
-                c1276.next().getClass();
-                C2941.m6336();
-                return;
-            }
-            c1324.m2367(false);
-            c1324.m2382(952982109);
-            C1276 c12762 = (C1276) snapshotStateList2.listIterator();
-            if (c12762.hasNext()) {
-                c12762.next().getClass();
-                C2941.m6336();
-                return;
-            }
-            c1324.m2367(false);
-            Integer numValueOf = Integer.valueOf(snapshotStateList.size());
-            Integer numValueOf2 = Integer.valueOf(snapshotStateList2.size());
-            boolean zM2350 = c1324.m2350(snapshotStateList) | c1324.m2350(snapshotStateList2);
-            Object objM2335 = c1324.m2335();
-            C1353 c1353 = C1369.f3973;
-            if (zM2350 || objM2335 == c1353) {
-                objM2335 = new MiuixPopupUtils$Companion$MiuixPopupHost$1$1(snapshotStateList, snapshotStateList2, null);
-                c1324.m2376(objM2335);
-            }
-            AbstractC1367.m2489(numValueOf, numValueOf2, (InterfaceC6550) objM2335, c1324);
-            boolean zM23502 = c1324.m2350(snapshotStateList) | c1324.m2350(snapshotStateList2);
-            Object objM23352 = c1324.m2335();
-            if (zM23502 || objM23352 == c1353) {
-                objM23352 = new C6060(snapshotStateList, 2, snapshotStateList2);
-                c1324.m2376(objM23352);
-            }
-            AbstractC1367.m2475(C5175.f14739, (InterfaceC6554) objM23352, c1324);
-        } else {
-            c1324.m2329();
+public final /* synthetic */ class C6063 implements InterfaceC6557 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ Object f16581;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ Object f16582;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f16583;
+
+    public /* synthetic */ C6063(Object obj, int i, Object obj2) {
+        this.f16583 = i;
+        this.f16581 = obj;
+        this.f16582 = obj2;
+    }
+
+    @Override // p052.InterfaceC6557
+    public final Object invoke(Object obj) {
+        int i = this.f16583;
+        C5175 c5175 = C5175.f14739;
+        Object obj2 = this.f16582;
+        Object obj3 = this.f16581;
+        switch (i) {
+            case 0:
+                break;
+            case 1:
+                AbstractC1708 abstractC1708 = (AbstractC1708) obj;
+                abstractC1708.getClass();
+                AbstractC1708.m3120(abstractC1708, (AbstractC1724) obj3, 0, 0, new C6071((C6076) obj2, 1), 4);
+                break;
+            case 2:
+                ((C1318) obj).getClass();
+                break;
+            case 3:
+                AbstractC1724 abstractC1724 = (AbstractC1724) obj3;
+                AbstractC1708 abstractC17082 = (AbstractC1708) obj;
+                abstractC17082.getClass();
+                AbstractC1708.m3120(abstractC17082, abstractC1724, 0, 0, new C1067((C6064) obj2, 28), 4);
+                break;
+            case 4:
+                AbstractC1708 abstractC17083 = (AbstractC1708) obj;
+                abstractC17083.getClass();
+                AbstractC1708.m3120(abstractC17083, (AbstractC1724) obj3, 0, 0, new C1067((C6045) obj2, 29), 4);
+                break;
+            default:
+                AbstractC1708 abstractC17084 = (AbstractC1708) obj;
+                abstractC17084.getClass();
+                AbstractC1708.m3120(abstractC17084, (AbstractC1724) obj3, 0, 0, new C6051((C6050) obj2, 0), 4);
+                break;
         }
-        C1389 c1389M2365 = c1324.m2365();
-        if (c1389M2365 != null) {
-            c1389M2365.f4033 = new C0640(this, i, 14);
-        }
+        return c5175;
     }
 }

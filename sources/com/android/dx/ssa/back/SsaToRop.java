@@ -23,9 +23,9 @@ import java.util.Arrays;
 import java.util.BitSet;
 import java.util.Comparator;
 import java.util.Iterator;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class SsaToRop {
     private static final boolean DEBUG = false;
@@ -33,7 +33,7 @@ public class SsaToRop {
     private final boolean minimizeRegisters;
     private final SsaMethod ssaMeth;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class PhiVisitor implements PhiInsn.Visitor {
         private final ArrayList<SsaBasicBlock> blocks;
 
@@ -176,7 +176,7 @@ public class SsaToRop {
     }
 
     private void verifyValidExitPredecessor(SsaBasicBlock ssaBasicBlock) {
-        Rop opcode = ((SsaInsn) AbstractC6133.m11555(1, ssaBasicBlock.getInsns())).getOpcode();
+        Rop opcode = ((SsaInsn) AbstractC6136.m11555(1, ssaBasicBlock.getInsns())).getOpcode();
         if (opcode.getBranchingness() == 2 || opcode == Rops.THROW) {
             return;
         }

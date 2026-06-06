@@ -6,12 +6,12 @@ import androidx.compose.ui.layout.InterfaceC1695;
 import java.util.List;
 import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
-import p232.C8060;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p232.C8064;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1639 {
 
@@ -36,27 +36,27 @@ public final class C1639 {
         if (this.f4795 == PointerInteropFilter$DispatchToViewState.Dispatching) {
             InterfaceC1695 interfaceC1695 = this.f4796;
             if (interfaceC1695 == null) {
-                C5880.m11233("layoutCoordinates not set");
+                C5919.m11250("layoutCoordinates not set");
                 return;
             } else {
                 long jMo3066 = interfaceC1695.mo3066(0L);
                 final C1640 c1640 = this.f4793;
-                AbstractC1646.m3023(c1652, jMo3066, new InterfaceC6554() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$stopDispatching$1
+                AbstractC1646.m3023(c1652, jMo3066, new InterfaceC6557() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$stopDispatching$1
                     {
                         super(1);
                     }
 
                     public final void invoke(MotionEvent motionEvent) {
-                        InterfaceC6554 interfaceC6554 = c1640.f4800;
-                        if (interfaceC6554 != null) {
-                            interfaceC6554.invoke(motionEvent);
+                        InterfaceC6557 interfaceC6557 = c1640.f4800;
+                        if (interfaceC6557 != null) {
+                            interfaceC6557.invoke(motionEvent);
                         } else {
                             AbstractC4394.m8918("onTouchEvent");
                             throw null;
                         }
                     }
 
-                    @Override // p052.InterfaceC6554
+                    @Override // p052.InterfaceC6557
                     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                         invoke((MotionEvent) obj);
                         return C5175.f14739;
@@ -173,22 +173,22 @@ public final class C1639 {
         if (this.f4795 == PointerInteropFilter$DispatchToViewState.Dispatching) {
             long jUptimeMillis = SystemClock.uptimeMillis();
             final C1640 c1640 = this.f4793;
-            InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$onCancel$1
+            InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$onCancel$1
                 {
                     super(1);
                 }
 
                 public final void invoke(MotionEvent motionEvent) {
-                    InterfaceC6554 interfaceC65542 = c1640.f4800;
-                    if (interfaceC65542 != null) {
-                        interfaceC65542.invoke(motionEvent);
+                    InterfaceC6557 interfaceC65572 = c1640.f4800;
+                    if (interfaceC65572 != null) {
+                        interfaceC65572.invoke(motionEvent);
                     } else {
                         AbstractC4394.m8918("onTouchEvent");
                         throw null;
                     }
                 }
 
-                @Override // p052.InterfaceC6554
+                @Override // p052.InterfaceC6557
                 public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                     invoke((MotionEvent) obj);
                     return C5175.f14739;
@@ -196,7 +196,7 @@ public final class C1639 {
             };
             MotionEvent motionEventObtain = MotionEvent.obtain(jUptimeMillis, jUptimeMillis, 3, 0.0f, 0.0f, 0);
             motionEventObtain.setSource(0);
-            interfaceC6554.invoke(motionEventObtain);
+            interfaceC6557.invoke(motionEventObtain);
             motionEventObtain.recycle();
             this.f4795 = PointerInteropFilter$DispatchToViewState.Unknown;
             c1640.f4799 = false;
@@ -216,12 +216,12 @@ public final class C1639 {
         }
         InterfaceC1695 interfaceC1695 = this.f4796;
         if (interfaceC1695 == null) {
-            C5880.m11233("layoutCoordinates not set");
+            C5919.m11250("layoutCoordinates not set");
             return;
         }
         long jMo3066 = interfaceC1695.mo3066(0L);
         final C1640 c1640 = this.f4793;
-        AbstractC1646.m3023(c1652, jMo3066, new InterfaceC6554() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$dispatchToView$2
+        AbstractC1646.m3023(c1652, jMo3066, new InterfaceC6557() { // from class: androidx.compose.ui.input.pointer.PointerInteropFilter$pointerInputFilter$1$dispatchToView$2
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -229,9 +229,9 @@ public final class C1639 {
 
             public final void invoke(MotionEvent motionEvent) {
                 if (motionEvent.getActionMasked() != 0) {
-                    InterfaceC6554 interfaceC6554 = c1640.f4800;
-                    if (interfaceC6554 != null) {
-                        interfaceC6554.invoke(motionEvent);
+                    InterfaceC6557 interfaceC6557 = c1640.f4800;
+                    if (interfaceC6557 != null) {
+                        interfaceC6557.invoke(motionEvent);
                         return;
                     } else {
                         AbstractC4394.m8918("onTouchEvent");
@@ -239,16 +239,16 @@ public final class C1639 {
                     }
                 }
                 C1639 c1639 = this.this$0;
-                InterfaceC6554 interfaceC65542 = c1640.f4800;
-                if (interfaceC65542 != null) {
-                    c1639.f4795 = ((Boolean) interfaceC65542.invoke(motionEvent)).booleanValue() ? PointerInteropFilter$DispatchToViewState.Dispatching : PointerInteropFilter$DispatchToViewState.NotDispatching;
+                InterfaceC6557 interfaceC65572 = c1640.f4800;
+                if (interfaceC65572 != null) {
+                    c1639.f4795 = ((Boolean) interfaceC65572.invoke(motionEvent)).booleanValue() ? PointerInteropFilter$DispatchToViewState.Dispatching : PointerInteropFilter$DispatchToViewState.NotDispatching;
                 } else {
                     AbstractC4394.m8918("onTouchEvent");
                     throw null;
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((MotionEvent) obj);
                 return C5175.f14739;
@@ -261,9 +261,9 @@ public final class C1639 {
                     ((C1643) list.get(i2)).m3014();
                 }
             }
-            C8060 c8060 = c1652.f4850;
-            if (c8060 != null) {
-                c8060.f22245 = !c1640.f4799;
+            C8064 c8064 = c1652.f4850;
+            if (c8064 != null) {
+                c8064.f22247 = !c1640.f4799;
             }
         }
     }

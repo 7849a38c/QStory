@@ -1,9 +1,9 @@
 package androidx.compose.ui.graphics.colorspace;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.colorspace.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1496 {
 
@@ -37,7 +37,7 @@ public final class C1496 {
         this.f4260 = d6;
         this.f4266 = d7;
         if (Double.isNaN(d2) || Double.isNaN(d3) || Double.isNaN(d4) || Double.isNaN(d5) || Double.isNaN(d6) || Double.isNaN(d7) || Double.isNaN(d)) {
-            C5880.m11230("Parameters cannot be NaN");
+            C5919.m11249("Parameters cannot be NaN");
             throw null;
         }
         if (d == -2.0d || d == -3.0d) {
@@ -47,23 +47,23 @@ public final class C1496 {
             throw new IllegalArgumentException("Parameter d must be in the range [0..1], was " + d5);
         }
         if (d5 == 0.0d && (d2 == 0.0d || d == 0.0d)) {
-            C5880.m11230("Parameter a or g is zero, the transfer function is constant");
+            C5919.m11249("Parameter a or g is zero, the transfer function is constant");
             throw null;
         }
         if (d5 >= 1.0d && d4 == 0.0d) {
-            C5880.m11230("Parameter c is zero, the transfer function is constant");
+            C5919.m11249("Parameter c is zero, the transfer function is constant");
             throw null;
         }
         if ((d2 == 0.0d || d == 0.0d) && d4 == 0.0d) {
-            C5880.m11230("Parameter a or g is zero, and c is zero, the transfer function is constant");
+            C5919.m11249("Parameter a or g is zero, and c is zero, the transfer function is constant");
             throw null;
         }
         if (d4 < 0.0d) {
-            C5880.m11230("The transfer function must be increasing");
+            C5919.m11249("The transfer function must be increasing");
             throw null;
         }
         if (d2 < 0.0d || d < 0.0d) {
-            C5880.m11230("The transfer function must be positive or increasing");
+            C5919.m11249("The transfer function must be positive or increasing");
             throw null;
         }
     }

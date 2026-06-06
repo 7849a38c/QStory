@@ -4,12 +4,12 @@ import android.view.View;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
-import p301.AbstractC8612;
-import p301.C8609;
-import p301.InterfaceC8606;
+import p301.AbstractC8615;
+import p301.C8612;
+import p301.InterfaceC8609;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3152 {
 
@@ -56,13 +56,13 @@ public final class C3152 {
         InterfaceC3153 interfaceC3153 = this.f10494;
         if (interfaceC3153 != null) {
             new HashSet(this.f10495);
-            AbstractC8612 abstractC8612 = ((C8609) interfaceC3153).f24084;
-            InterfaceC8606 interfaceC8606 = abstractC8612.f24153;
-            if (interfaceC8606 != null) {
-                abstractC8612.f24150.m7188(abstractC8612);
-                AbstractC8612 abstractC86122 = ((C8609) interfaceC8606).f24084;
-                if (abstractC86122.f24150.f10493) {
-                    abstractC86122.getCheckedChipId();
+            AbstractC8615 abstractC8615 = ((C8612) interfaceC3153).f24086;
+            InterfaceC8609 interfaceC8609 = abstractC8615.f24155;
+            if (interfaceC8609 != null) {
+                abstractC8615.f24152.m7188(abstractC8615);
+                AbstractC8615 abstractC86152 = ((C8612) interfaceC8609).f24086;
+                if (abstractC86152.f24152.f10493) {
+                    abstractC86152.getCheckedChipId();
                     throw null;
                 }
             }
@@ -82,11 +82,11 @@ public final class C3152 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList m7188(AbstractC8612 abstractC8612) {
+    public final ArrayList m7188(AbstractC8615 abstractC8615) {
         HashSet hashSet = new HashSet(this.f10495);
         ArrayList arrayList = new ArrayList();
-        for (int i = 0; i < abstractC8612.getChildCount(); i++) {
-            View childAt = abstractC8612.getChildAt(i);
+        for (int i = 0; i < abstractC8615.getChildCount(); i++) {
+            View childAt = abstractC8615.getChildAt(i);
             if ((childAt instanceof InterfaceC3165) && hashSet.contains(Integer.valueOf(childAt.getId()))) {
                 arrayList.add(Integer.valueOf(childAt.getId()));
             }

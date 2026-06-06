@@ -6,14 +6,14 @@ import kotlin.InterfaceC5183;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.util.cio.FileChannelsKt$readChannel$writer$1", f = "FileChannels.kt", l = {42}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.util.cio.FileChannelsKt$readChannel$writer$1", f = "FileChannels.kt", l = {42}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lio/ktor/utils/io/飘花落叶言子世楪兰苏哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lio/ktor/utils/io/飘花落叶言子世楪兰苏哲;)V"}, k = 3, mv = {2, 0, 0})
-final class FileChannelsKt$readChannel$writer$1 extends SuspendLambda implements InterfaceC6550 {
+final class FileChannelsKt$readChannel$writer$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ long $endInclusive;
     final /* synthetic */ long $fileLength;
     final /* synthetic */ InterfaceC5183 $randomAccessFile$delegate;
@@ -38,7 +38,7 @@ final class FileChannelsKt$readChannel$writer$1 extends SuspendLambda implements
         return fileChannelsKt$readChannel$writer$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(C4225 c4225, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((FileChannelsKt$readChannel$writer$1) create(c4225, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -70,7 +70,7 @@ final class FileChannelsKt$readChannel$writer$1 extends SuspendLambda implements
             goto L67
         L15:
             java.lang.String r12 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r12)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r12)
             return r2
         L1b:
             kotlin.AbstractC5184.m10206(r13)
@@ -142,7 +142,7 @@ final class FileChannelsKt$readChannel$writer$1 extends SuspendLambda implements
         L93:
             java.lang.String r12 = "start position shouldn't be negative but it is "
             java.lang.String r12 = androidx.profileinstaller.AbstractC2442.m4572(r6, r12)
-            top.suzhelan.qstory.hook.item.C5880.m11232(r12)
+            top.suzhelan.qstory.hook.item.C5919.m11253(r12)
             return r2
         */
         throw new UnsupportedOperationException("Method not decompiled: io.ktor.util.cio.FileChannelsKt$readChannel$writer$1.invokeSuspend(java.lang.Object):java.lang.Object");

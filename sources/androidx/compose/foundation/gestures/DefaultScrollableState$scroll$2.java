@@ -11,35 +11,35 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.DefaultScrollableState$scroll$2", f = "ScrollableState.kt", l = {Opcodes.ADD_INT_LIT16}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.DefaultScrollableState$scroll$2", f = "ScrollableState.kt", l = {Opcodes.ADD_INT_LIT16}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class DefaultScrollableState$scroll$2 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6550 $block;
+final class DefaultScrollableState$scroll$2 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6553 $block;
     final /* synthetic */ MutatePriority $scrollPriority;
     int label;
     final /* synthetic */ C0477 this$0;
 
     /* JADX INFO: renamed from: androidx.compose.foundation.gestures.DefaultScrollableState$scroll$2$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子哲楪世苏兰;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子哲楪世苏兰;)V"}, k = 3, mv = {2, 1, 0})
-    @InterfaceC6858(c = "androidx.compose.foundation.gestures.DefaultScrollableState$scroll$2$1", f = "ScrollableState.kt", l = {Opcodes.DIV_INT_LIT16}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6550 {
-        final /* synthetic */ InterfaceC6550 $block;
+    @InterfaceC6861(c = "androidx.compose.foundation.gestures.DefaultScrollableState$scroll$2$1", f = "ScrollableState.kt", l = {Opcodes.DIV_INT_LIT16}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6553 {
+        final /* synthetic */ InterfaceC6553 $block;
         private /* synthetic */ Object L$0;
         int label;
         final /* synthetic */ C0477 this$0;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass1(C0477 c0477, InterfaceC6550 interfaceC6550, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
+        public AnonymousClass1(C0477 c0477, InterfaceC6553 interfaceC6553, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
             super(2, interfaceC4356);
             this.this$0 = c0477;
-            this.$block = interfaceC6550;
+            this.$block = interfaceC6553;
         }
 
         @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -49,7 +49,7 @@ final class DefaultScrollableState$scroll$2 extends SuspendLambda implements Int
             return anonymousClass1;
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC0507 interfaceC0507, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC0507, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -65,14 +65,14 @@ final class DefaultScrollableState$scroll$2 extends SuspendLambda implements Int
                     AbstractC5184.m10206(obj);
                     InterfaceC0507 interfaceC0507 = (InterfaceC0507) this.L$0;
                     ((AbstractC1347) this.this$0.f1439).setValue(Boolean.TRUE);
-                    InterfaceC6550 interfaceC6550 = this.$block;
+                    InterfaceC6553 interfaceC6553 = this.$block;
                     this.label = 1;
-                    if (interfaceC6550.invoke(interfaceC0507, this) == coroutineSingletons) {
+                    if (interfaceC6553.invoke(interfaceC0507, this) == coroutineSingletons) {
                         return coroutineSingletons;
                     }
                 } else {
                     if (i != 1) {
-                        C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                        C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                         return null;
                     }
                     AbstractC5184.m10206(obj);
@@ -88,11 +88,11 @@ final class DefaultScrollableState$scroll$2 extends SuspendLambda implements Int
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public DefaultScrollableState$scroll$2(C0477 c0477, MutatePriority mutatePriority, InterfaceC6550 interfaceC6550, InterfaceC4356<? super DefaultScrollableState$scroll$2> interfaceC4356) {
+    public DefaultScrollableState$scroll$2(C0477 c0477, MutatePriority mutatePriority, InterfaceC6553 interfaceC6553, InterfaceC4356<? super DefaultScrollableState$scroll$2> interfaceC4356) {
         super(2, interfaceC4356);
         this.this$0 = c0477;
         this.$scrollPriority = mutatePriority;
-        this.$block = interfaceC6550;
+        this.$block = interfaceC6553;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -100,7 +100,7 @@ final class DefaultScrollableState$scroll$2 extends SuspendLambda implements Int
         return new DefaultScrollableState$scroll$2(this.this$0, this.$scrollPriority, this.$block, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((DefaultScrollableState$scroll$2) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -122,7 +122,7 @@ final class DefaultScrollableState$scroll$2 extends SuspendLambda implements Int
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

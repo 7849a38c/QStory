@@ -20,12 +20,12 @@ import androidx.appcompat.widget.C0225;
 import com.android.dx.io.Opcodes;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.ArrayList;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
-import p317.AbstractC8677;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
+import p317.AbstractC8680;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3184 {
 
@@ -118,13 +118,13 @@ public final class C3184 {
         this.f10711 = context;
         this.f10710 = textInputLayout;
         this.f10705 = context.getResources().getDimensionPixelSize(R.dimen.design_textinput_caption_translate_y);
-        this.f10697 = AbstractC7734.m13011(context, R.attr.motionDurationShort4, Opcodes.RSUB_INT_LIT8);
-        this.f10696 = AbstractC7734.m13011(context, R.attr.motionDurationMedium4, 167);
-        this.f10695 = AbstractC7734.m13011(context, R.attr.motionDurationShort4, 167);
-        this.f10694 = AbstractC7734.m13014(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, AbstractC8677.f24471);
-        LinearInterpolator linearInterpolator = AbstractC8677.f24474;
-        this.f10693 = AbstractC7734.m13014(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, linearInterpolator);
-        this.f10692 = AbstractC7734.m13014(context, R.attr.motionEasingLinearInterpolator, linearInterpolator);
+        this.f10697 = AbstractC7738.m13024(context, R.attr.motionDurationShort4, Opcodes.RSUB_INT_LIT8);
+        this.f10696 = AbstractC7738.m13024(context, R.attr.motionDurationMedium4, 167);
+        this.f10695 = AbstractC7738.m13024(context, R.attr.motionDurationShort4, 167);
+        this.f10694 = AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, AbstractC8680.f24473);
+        LinearInterpolator linearInterpolator = AbstractC8680.f24476;
+        this.f10693 = AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedDecelerateInterpolator, linearInterpolator);
+        this.f10692 = AbstractC7738.m13027(context, R.attr.motionEasingLinearInterpolator, linearInterpolator);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -193,18 +193,18 @@ public final class C3184 {
             if (textInputLayout.getEditText() != null) {
                 EditText editText = textInputLayout.getEditText();
                 Context context = this.f10711;
-                boolean zM13673 = AbstractC8186.m13673(context);
+                boolean zM13674 = AbstractC8189.m13674(context);
                 LinearLayout linearLayout = this.f10714;
                 int paddingStart = editText.getPaddingStart();
-                if (zM13673) {
+                if (zM13674) {
                     paddingStart = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_horizontal);
                 }
                 int dimensionPixelSize = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_default_padding_top);
-                if (zM13673) {
+                if (zM13674) {
                     dimensionPixelSize = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_top);
                 }
                 int paddingEnd = editText.getPaddingEnd();
-                if (zM13673) {
+                if (zM13674) {
                     paddingEnd = context.getResources().getDimensionPixelSize(R.dimen.material_helper_text_font_1_3_padding_horizontal);
                 }
                 linearLayout.setPaddingRelative(paddingStart, dimensionPixelSize, paddingEnd, 0);

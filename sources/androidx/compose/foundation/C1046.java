@@ -20,12 +20,12 @@ import androidx.compose.ui.semantics.C1958;
 import androidx.compose.ui.semantics.InterfaceC1944;
 import kotlin.collections.AbstractC4338;
 import kotlin.reflect.InterfaceC5087;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p205.C7893;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子哲楪兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1046 extends AbstractC2128 implements InterfaceC1773, InterfaceC1761 {
 
@@ -41,7 +41,7 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
         AbstractC1946.m3633(interfaceC1944);
         final int i = 0;
         final int i2 = 1;
-        C1958 c1958 = new C1958(new InterfaceC6539(this) { // from class: androidx.compose.foundation.飘花落叶言子哲楪苏兰世
+        C1958 c1958 = new C1958(new InterfaceC6542(this) { // from class: androidx.compose.foundation.飘花落叶言子哲楪苏兰世
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ C1046 f3094;
@@ -50,7 +50,7 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
                 this.f3094 = this;
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final Object invoke() {
                 int iM1935;
                 int i3 = i;
@@ -65,7 +65,7 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
                 }
                 return Float.valueOf(iM1935);
             }
-        }, new InterfaceC6539(this) { // from class: androidx.compose.foundation.飘花落叶言子哲楪苏兰世
+        }, new InterfaceC6542(this) { // from class: androidx.compose.foundation.飘花落叶言子哲楪苏兰世
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ C1046 f3094;
@@ -74,7 +74,7 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
                 this.f3094 = this;
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final Object invoke() {
                 int iM1935;
                 int i3 = i2;
@@ -143,16 +143,16 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
         AbstractC1072.m1969(j, this.f3087 ? Orientation.Vertical : Orientation.Horizontal);
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(C7893.m13295(0, this.f3087 ? C7893.m13296(j) : Integer.MAX_VALUE, 0, this.f3087 ? Integer.MAX_VALUE : C7893.m13297(j), 5, j));
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(C7897.m13308(0, this.f3087 ? C7897.m13309(j) : Integer.MAX_VALUE, 0, this.f3087 ? Integer.MAX_VALUE : C7897.m13310(j), 5, j));
         int i = abstractC1724Mo3045.f4998;
-        int iM13296 = C7893.m13296(j);
-        if (i > iM13296) {
-            i = iM13296;
+        int iM13309 = C7897.m13309(j);
+        if (i > iM13309) {
+            i = iM13309;
         }
         int i2 = abstractC1724Mo3045.f4996;
-        int iM13297 = C7893.m13297(j);
-        if (i2 > iM13297) {
-            i2 = iM13297;
+        int iM13310 = C7897.m13310(j);
+        if (i2 > iM13310) {
+            i2 = iM13310;
         }
         int i3 = abstractC1724Mo3045.f4996 - i2;
         int i4 = abstractC1724Mo3045.f4998 - i;
@@ -162,18 +162,18 @@ public final class C1046 extends AbstractC2128 implements InterfaceC1773, Interf
         C1040 c1040 = this.f3086;
         ((AbstractC1346) c1040.f3056).m2423(i3);
         AbstractC1286 abstractC1286M2221 = AbstractC1274.m2221();
-        InterfaceC6554 interfaceC6554Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
+        InterfaceC6557 interfaceC6557Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
         AbstractC1286 abstractC1286M2233 = AbstractC1274.m2233(abstractC1286M2221);
         try {
             if (c1040.m1935() > i3) {
                 ((AbstractC1346) c1040.f3060).m2423(i3);
             }
-            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
             ((AbstractC1346) this.f3086.f3059).m2423(this.f3087 ? i2 : i);
             ((AbstractC1346) this.f3086.f3058).m2423(this.f3087 ? abstractC1724Mo3045.f4996 : abstractC1724Mo3045.f4998);
             return interfaceC1653.mo1485(i, i2, AbstractC4338.m8781(), new C1048(i3, 0, this, abstractC1724Mo3045));
         } catch (Throwable th) {
-            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
             throw th;
         }
     }

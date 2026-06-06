@@ -7,9 +7,9 @@ import com.android.dx.rop.cst.CstInterfaceMethodRef;
 import com.android.dx.rop.cst.CstMethodHandle;
 import com.android.dx.util.AnnotatedOutput;
 import com.android.dx.util.Hex;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MethodHandleItem extends IndexedItem {
     private final int ITEM_SIZE = 8;
@@ -25,7 +25,7 @@ public final class MethodHandleItem extends IndexedItem {
             return dexFile.getFieldIds().indexOf((CstFieldRef) ref);
         }
         if (!this.methodHandle.isInvocation()) {
-            C5880.m11233("Unhandled invocation type");
+            C5919.m11250("Unhandled invocation type");
             return 0;
         }
         if (ref instanceof CstInterfaceMethodRef) {

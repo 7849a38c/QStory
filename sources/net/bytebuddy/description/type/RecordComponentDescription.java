@@ -27,19 +27,19 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface RecordComponentDescription extends DeclaredByType.WithMandatoryDeclaration, NamedElement.WithDescriptor, AnnotationSource, ByteCodeElement.TypeDependant<InDefinedShape, Token> {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedRecordComponent extends InDefinedShape.AbstractBase {
         private static final boolean ACCESS_CONTROLLER;
         protected static final RecordComponent RECORD_COMPONENT;
         private final AnnotatedElement recordComponent;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @JavaDispatcher.Proxied("java.lang.reflect.RecordComponent")
         public interface RecordComponent {
             @JavaDispatcher.Proxied("getAccessor")
@@ -96,7 +96,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
             if (RECORD_COMPONENT.isInstance(obj)) {
                 return new ForLoadedRecordComponent((AnnotatedElement) obj);
             }
-            C5880.m11230(AbstractC0053.m153(obj, "Not a record component: "));
+            C5919.m11249(AbstractC0053.m153(obj, "Not a record component: "));
             return null;
         }
 
@@ -133,13 +133,13 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface InGenericShape extends RecordComponentDescription {
         @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.type.RecordComponentDescription.InDefinedShape
         MethodDescription.InGenericShape getAccessor();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TypeSubstituting extends AbstractBase implements InGenericShape {
         private final TypeDescription.Generic declaringType;
         private final RecordComponentDescription recordComponentDescription;
@@ -190,7 +190,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
 
     TypeDescription.Generic getType();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface InDefinedShape extends RecordComponentDescription {
         MethodDescription.InDefinedShape getAccessor();
 
@@ -198,7 +198,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         @Nonnull
         TypeDescription getDeclaringType();
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class AbstractBase extends AbstractBase implements InDefinedShape {
             @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.type.RecordComponentDescription.InDefinedShape
             public MethodDescription.InDefinedShape getAccessor() {
@@ -212,7 +212,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Latent extends InDefinedShape.AbstractBase {
         private final List<? extends AnnotationDescription> annotations;
         private final TypeDescription declaringType;
@@ -252,7 +252,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Token implements ByteCodeElement.Token<Token> {
         private final List<? extends AnnotationDescription> annotations;
         private transient /* synthetic */ int hashCode;
@@ -320,7 +320,7 @@ public interface RecordComponentDescription extends DeclaredByType.WithMandatory
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase implements RecordComponentDescription {
         @Override // net.bytebuddy.description.type.RecordComponentDescription, net.bytebuddy.description.ByteCodeElement.TypeDependant
         public Token asToken(ElementMatcher<? super TypeDescription> elementMatcher) {

@@ -14,13 +14,13 @@ import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
 import kotlin.collections.AbstractC4343;
 import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6084;
-import p052.InterfaceC6554;
-import p205.AbstractC7892;
-import p205.C7888;
+import p000.AbstractC6087;
+import p052.InterfaceC6557;
+import p205.AbstractC7896;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0585 implements InterfaceC1727, InterfaceC0661 {
 
@@ -61,7 +61,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
             jM853 = C0277.m853(0, 0);
         } else {
             int i6 = Integer.MAX_VALUE;
-            C0602 c0602 = new C0602(c0590, AbstractC7892.m13284(0, i, 0, Integer.MAX_VALUE), i2, i3);
+            C0602 c0602 = new C0602(c0590, AbstractC7896.m13297(0, i, 0, Integer.MAX_VALUE), i2, i3);
             InterfaceC1698 interfaceC1698 = (InterfaceC1698) AbstractC4343.m8831(0, list);
             int iMo3044 = interfaceC1698 != null ? interfaceC1698.mo3044(i) : 0;
             int iMo3049 = interfaceC1698 != null ? interfaceC1698.mo3049(iMo3044) : 0;
@@ -148,7 +148,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
             return false;
         }
         C0585 c0585 = (C0585) obj;
-        return this.f1638.equals(c0585.f1638) && this.f1637.equals(c0585.f1637) && C7888.m13277(this.f1636, c0585.f1636) && this.f1635.equals(c0585.f1635) && C7888.m13277(this.f1634, c0585.f1634) && AbstractC4394.m8917(this.f1633, c0585.f1633);
+        return this.f1638.equals(c0585.f1638) && this.f1637.equals(c0585.f1637) && C7892.m13290(this.f1636, c0585.f1636) && this.f1635.equals(c0585.f1635) && C7892.m13290(this.f1634, c0585.f1634) && AbstractC4394.m8917(this.f1633, c0585.f1633);
     }
 
     public final int hashCode() {
@@ -156,7 +156,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
     }
 
     public final String toString() {
-        return "FlowMeasurePolicy(isHorizontal=true, horizontalArrangement=" + this.f1638 + ", verticalArrangement=" + this.f1637 + ", mainAxisSpacing=" + ((Object) C7888.m13276(this.f1636)) + ", crossAxisAlignment=" + this.f1635 + ", crossAxisArrangementSpacing=" + ((Object) C7888.m13276(this.f1634)) + ", maxItemsInMainAxis=2147483647, maxLines=2147483647, overflow=" + this.f1633 + ')';
+        return "FlowMeasurePolicy(isHorizontal=true, horizontalArrangement=" + this.f1638 + ", verticalArrangement=" + this.f1637 + ", mainAxisSpacing=" + ((Object) C7892.m13289(this.f1636)) + ", crossAxisAlignment=" + this.f1635 + ", crossAxisArrangementSpacing=" + ((Object) C7892.m13289(this.f1634)) + ", maxItemsInMainAxis=2147483647, maxLines=2147483647, overflow=" + this.f1633 + ')';
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0661
@@ -169,7 +169,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final long mo1352(int i, int i2, int i3, boolean z) {
         C0660 c0660 = AbstractC0658.f1838;
-        return !z ? AbstractC7892.m13284(i, i2, 0, i3) : AbstractC6084.m11408(i, i2, 0, i3);
+        return !z ? AbstractC7896.m13297(i, i2, 0, i3) : AbstractC6087.m11408(i, i2, 0, i3);
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0661
@@ -182,7 +182,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final InterfaceC1657 mo1354(final AbstractC1724[] abstractC1724Arr, InterfaceC1653 interfaceC1653, final int[] iArr, int i, final int i2, final int[] iArr2, final int i3, final int i4, final int i5) {
         final LayoutDirection layoutDirection = LayoutDirection.Ltr;
-        return interfaceC1653.mo1485(i, i2, AbstractC4338.m8781(), new InterfaceC6554(iArr2, i3, i4, i5, abstractC1724Arr, this, i2, layoutDirection, iArr) { // from class: androidx.compose.foundation.layout.飘花落叶言子世兰楪苏哲
+        return interfaceC1653.mo1485(i, i2, AbstractC4338.m8781(), new InterfaceC6557(iArr2, i3, i4, i5, abstractC1724Arr, this, i2, layoutDirection, iArr) { // from class: androidx.compose.foundation.layout.飘花落叶言子世兰楪苏哲
 
             /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
             public final /* synthetic */ AbstractC1724[] f1639;
@@ -212,7 +212,7 @@ public final class C0585 implements InterfaceC1727, InterfaceC0661 {
                 this.f1641 = iArr;
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final Object invoke(Object obj) {
                 C0598 c0598;
                 AbstractC1708 abstractC1708 = (AbstractC1708) obj;

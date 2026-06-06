@@ -10,11 +10,11 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.InterfaceC4360;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlinx.coroutines.C5443;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1354 implements InterfaceC1304 {
 
@@ -29,8 +29,8 @@ public final class C1354 implements InterfaceC1304 {
     }
 
     @Override // kotlin.coroutines.InterfaceC4359
-    public final Object fold(Object obj, InterfaceC6550 interfaceC6550) {
-        return AbstractC3055.m6648(this, obj, interfaceC6550);
+    public final Object fold(Object obj, InterfaceC6553 interfaceC6553) {
+        return AbstractC3055.m6648(this, obj, interfaceC6553);
     }
 
     @Override // kotlin.coroutines.InterfaceC4359
@@ -50,12 +50,12 @@ public final class C1354 implements InterfaceC1304 {
 
     @Override // androidx.compose.runtime.InterfaceC1304
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏 */
-    public final Object mo2295(InterfaceC6554 interfaceC6554, InterfaceC4356 interfaceC4356) {
+    public final Object mo2295(InterfaceC6557 interfaceC6557, InterfaceC4356 interfaceC4356) {
         C5443 c5443 = new C5443(1, AbstractC3054.m6602(interfaceC4356));
         c5443.m10539();
         C1355 c1355 = new C1355();
         c1355.f3928 = c5443;
-        c1355.f3927 = interfaceC6554;
+        c1355.f3927 = interfaceC6557;
         c5443.m10537(new C1012(this.f3925.m2142(c1355, this.f3926), 1));
         Object objM10536 = c5443.m10536();
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;

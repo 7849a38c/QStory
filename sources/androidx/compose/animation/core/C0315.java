@@ -10,10 +10,10 @@ import androidx.compose.runtime.InterfaceC1373;
 import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.runtime.collection.C1224;
 import kotlin.C5175;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0315 {
 
@@ -50,7 +50,7 @@ public final class C0315 {
                     objM23352 = new InfiniteTransition$run$1$1(interfaceC1395, this, null);
                     c1324.m2376(objM23352);
                 }
-                AbstractC1367.m2490(c1324, this, (InterfaceC6550) objM23352);
+                AbstractC1367.m2490(c1324, this, (InterfaceC6553) objM23352);
                 c1324.m2367(false);
             } else {
                 c1324.m2382(-143455237);
@@ -61,8 +61,8 @@ public final class C0315 {
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new InterfaceC6550(i) { // from class: androidx.compose.animation.core.飘花落叶言子世苏楪哲兰
-                @Override // p052.InterfaceC6550
+            c1389M2365.f4033 = new InterfaceC6553(i) { // from class: androidx.compose.animation.core.飘花落叶言子世苏楪哲兰
+                @Override // p052.InterfaceC6553
                 public final Object invoke(Object obj, Object obj2) {
                     ((Integer) obj2).getClass();
                     int iM2460 = AbstractC1367.m2460(1);

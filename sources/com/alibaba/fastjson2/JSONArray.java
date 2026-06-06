@@ -29,13 +29,13 @@ import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import java.util.function.Function;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.C8532;
+import p291.InterfaceC8531;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class JSONArray extends ArrayList<Object> {
-    static InterfaceC8528 arrayWriter = null;
+    static InterfaceC8531 arrayWriter = null;
     private static final long serialVersionUID = 1;
 
     public JSONArray(Object... objArr) {
@@ -446,10 +446,10 @@ public class JSONArray extends ArrayList<Object> {
             return jSONObject;
         }
         Class<?> cls = obj.getClass();
-        InterfaceC8528 interfaceC8528M14085 = AbstractC2932.f9292.m14085(cls, cls, false);
-        JSONObject jSONObjectMo14071 = interfaceC8528M14085 instanceof C8529 ? ((C8529) interfaceC8528M14085).mo14071(obj, 0L) : (JSONObject) InterfaceC2915.m6313(obj, null);
-        set(i, jSONObjectMo14071);
-        return jSONObjectMo14071;
+        InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(cls, cls, false);
+        JSONObject jSONObjectMo14073 = interfaceC8531M14087 instanceof C8532 ? ((C8532) interfaceC8531M14087).mo14073(obj, 0L) : (JSONObject) InterfaceC2915.m6313(obj, null);
+        set(i, jSONObjectMo14073);
+        return jSONObjectMo14073;
     }
 
     public LocalDate getLocalDate(int i, LocalDate localDate) {

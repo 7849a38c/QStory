@@ -6,7 +6,7 @@ import java.util.zip.CRC32;
 import java.util.zip.ZipException;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5598 implements InterfaceC5588, Cloneable {
 
@@ -116,12 +116,12 @@ public final class C5598 implements InterfaceC5588, Cloneable {
             this.f15421 = new String(bArr3, Charset.defaultCharset());
         }
         this.f15420 = (value3 & 16384) != 0;
-        this.f15425 = m10910(this.f15425);
-        this.f15425 = m10910(value3);
+        this.f15425 = m10911(this.f15425);
+        this.f15425 = m10911(value3);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int m10910(int i) {
+    public final int m10911(int i) {
         return (!this.f15421.isEmpty() ? 40960 : (this.f15420 && this.f15421.isEmpty()) ? 16384 : 32768) | (i & 4095);
     }
 }

@@ -5,16 +5,16 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.net.Socket;
 import java.util.concurrent.atomic.AtomicInteger;
-import p005.AbstractC6108;
-import p005.C6096;
-import p005.C6098;
-import p005.C6104;
-import p005.InterfaceC6107;
+import p005.AbstractC6111;
+import p005.C6099;
+import p005.C6101;
+import p005.C6107;
+import p005.InterfaceC6110;
 
 /* JADX INFO: renamed from: okio.internal.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5568 implements InterfaceC6107 {
+public final class C5568 implements InterfaceC6110 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C5567 f15346;
@@ -68,14 +68,14 @@ public final class C5568 implements InterfaceC6107 {
                     }
                 }
                 if (c5567.m11502()) {
-                    throw c5567.mo10873(null);
+                    throw c5567.mo10874(null);
                 }
             }
         } catch (IOException e) {
             if (!c5567.m11502()) {
                 throw e;
             }
-            throw c5567.mo10873(e);
+            throw c5567.mo10874(e);
         } finally {
             c5567.m11502();
         }
@@ -85,49 +85,49 @@ public final class C5568 implements InterfaceC6107 {
         return "source(" + ((Socket) this.f15347.f1095) + ')';
     }
 
-    @Override // p005.InterfaceC6107
+    @Override // p005.InterfaceC6110
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C6096 mo10874() {
+    public final C6099 mo10875() {
         return this.f15346;
     }
 
-    @Override // p005.InterfaceC6107
+    @Override // p005.InterfaceC6110
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final long mo10875(C6098 c6098, long j) throws IOException {
-        c6098.getClass();
+    public final long mo10876(C6101 c6101, long j) throws IOException {
+        c6101.getClass();
         C5567 c5567 = this.f15346;
         c5567.mo11456();
-        C6104 c6104M11469 = c6098.m11469(1);
-        int iMin = (int) Math.min(8192L, 8192 - c6104M11469.f16676);
+        C6107 c6107M11469 = c6101.m11469(1);
+        int iMin = (int) Math.min(8192L, 8192 - c6107M11469.f16677);
         try {
             c5567.m11501();
             try {
-                int i = this.f15348.read(c6104M11469.f16678, c6104M11469.f16676, iMin);
+                int i = this.f15348.read(c6107M11469.f16679, c6107M11469.f16677, iMin);
                 if (c5567.m11502()) {
-                    throw c5567.mo10873(null);
+                    throw c5567.mo10874(null);
                 }
                 if (i != -1) {
-                    c6104M11469.f16676 += i;
+                    c6107M11469.f16677 += i;
                     long j2 = i;
-                    c6098.f16656 += j2;
+                    c6101.f16657 += j2;
                     return j2;
                 }
-                if (c6104M11469.f16677 != c6104M11469.f16676) {
+                if (c6107M11469.f16678 != c6107M11469.f16677) {
                     return -1L;
                 }
-                c6098.f16657 = c6104M11469.m11507();
-                AbstractC6108.m11512(c6104M11469);
+                c6101.f16658 = c6107M11469.m11507();
+                AbstractC6111.m11512(c6107M11469);
                 return -1L;
             } catch (IOException e) {
                 if (c5567.m11502()) {
-                    throw c5567.mo10873(e);
+                    throw c5567.mo10874(e);
                 }
                 throw e;
             } finally {
                 c5567.m11502();
             }
         } catch (AssertionError e2) {
-            if (AbstractC5566.m10871(e2)) {
+            if (AbstractC5566.m10872(e2)) {
                 throw new IOException(e2);
             }
             throw e2;

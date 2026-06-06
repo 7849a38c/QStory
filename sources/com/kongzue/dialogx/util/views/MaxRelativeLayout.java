@@ -8,12 +8,12 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.RelativeLayout;
 import com.google.android.material.textfield.C3176;
-import p033.AbstractC6321;
-import p257.C8228;
-import p261.AbstractC8243;
-import p261.AbstractC8244;
+import p033.AbstractC6325;
+import p257.C8231;
+import p261.AbstractC8246;
+import p261.AbstractC8247;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaxRelativeLayout extends RelativeLayout {
 
@@ -33,7 +33,7 @@ public class MaxRelativeLayout extends RelativeLayout {
     public int f11645;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public C8228 f11646;
+    public C8231 f11646;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public int f11647;
@@ -58,7 +58,7 @@ public class MaxRelativeLayout extends RelativeLayout {
         this.f11649 = -1;
         int i = 1;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8243.f22815);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8246.f22817);
             this.f11652 = typedArrayObtainStyledAttributes.getDimensionPixelSize(4, 0);
             this.f11650 = typedArrayObtainStyledAttributes.getDimensionPixelSize(3, 0);
             this.f11651 = typedArrayObtainStyledAttributes.getDimensionPixelSize(6, 0);
@@ -99,7 +99,7 @@ public class MaxRelativeLayout extends RelativeLayout {
     public final void onDraw(Canvas canvas) {
         super.onDraw(canvas);
         if (this.f11647 != 0) {
-            AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+            AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         }
     }
 
@@ -156,9 +156,9 @@ public class MaxRelativeLayout extends RelativeLayout {
     @Override // android.view.View
     public void setTranslationY(float f) {
         super.setTranslationY(f);
-        C8228 c8228 = this.f11646;
-        if (c8228 != null) {
-            c8228.m13734(f);
+        C8231 c8231 = this.f11646;
+        if (c8231 != null) {
+            c8231.m13735(f);
         }
     }
 

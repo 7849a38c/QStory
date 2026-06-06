@@ -9,10 +9,10 @@ import org.apache.commons.io.filefilter.AndFileFilter;
 import org.apache.commons.io.filefilter.OrFileFilter;
 import org.apache.commons.lang3.CharSet;
 import org.apache.commons.lang3.text.StrBuilder;
-import p359.InterfaceC8918;
+import p359.InterfaceC8921;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C2663 implements Consumer {
 
@@ -49,10 +49,10 @@ public final /* synthetic */ class C2663 implements Consumer {
                 ((StrBuilder) obj2).append(obj);
                 break;
             case 5:
-                ((AndFileFilter) obj2).addFileFilter((InterfaceC8918) obj);
+                ((AndFileFilter) obj2).addFileFilter((InterfaceC8921) obj);
                 break;
             default:
-                ((OrFileFilter) obj2).addFileFilter((InterfaceC8918) obj);
+                ((OrFileFilter) obj2).addFileFilter((InterfaceC8921) obj);
                 break;
         }
     }

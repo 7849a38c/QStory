@@ -1,42 +1,62 @@
 package p257;
 
-import android.view.View;
+import android.widget.LinearLayout;
+import androidx.appcompat.app.RunnableC0062;
+import androidx.lifecycle.Lifecycle$State;
+import androidx.recyclerview.widget.C2492;
+import com.kongzue.dialogx.interfaces.AbstractC3737;
+import java.util.ArrayList;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC8212 implements Runnable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ View f22668;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ C8208 f22669;
+    public final /* synthetic */ C2492 f22664;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f22670;
+    public final /* synthetic */ int f22665;
 
-    public /* synthetic */ RunnableC8212(C8208 c8208, View view, int i) {
-        this.f22670 = i;
-        this.f22669 = c8208;
-        this.f22668 = view;
+    public /* synthetic */ RunnableC8212(C2492 c2492, int i) {
+        this.f22665 = i;
+        this.f22664 = c2492;
     }
 
-    /* JADX WARN: Code restructure failed: missing block: B:45:0x00f0, code lost:
-    
-        if (r1 != 5) goto L51;
-     */
-    /* JADX WARN: Removed duplicated region for block: B:21:0x0061  */
     @Override // java.lang.Runnable
-    /*
-        Code decompiled incorrectly, please refer to instructions dump.
-        To view partially-correct add '--show-bad-code' argument
-    */
     public final void run() {
-        /*
-            Method dump skipped, instruction units count: 356
-            To view this dump add '--comments-level debug' option
-        */
-        throw new UnsupportedOperationException("Method not decompiled: p257.RunnableC8212.run():void");
+        LinearLayout linearLayout;
+        int i = this.f22665;
+        int i2 = 4;
+        C2492 c2492 = this.f22664;
+        switch (i) {
+            case 0:
+                C8211 c8211 = (C8211) c2492.f7462;
+                if (c8211.f22659 == null) {
+                    c8211.f22659 = new C8216(c2492, i2);
+                }
+                c8211.f22659.m13725(c8211.f22657);
+                c8211.m8059(Lifecycle$State.RESUMED);
+                break;
+            default:
+                C8211 c82112 = (C8211) c2492.f7462;
+                if (c82112.f22659 == null) {
+                    c82112.f22659 = new C8216(c2492, i2);
+                }
+                c82112.f22659.m13726(c82112.f22657);
+                AbstractC3737.m8042(c2492.m4921(null), new RunnableC0062(this, 24));
+                ArrayList arrayList = C8211.f22650;
+                if (arrayList != null) {
+                    int iIndexOf = arrayList.indexOf(c82112.f22657);
+                    for (int i3 = 0; i3 < iIndexOf; i3++) {
+                        C8211 c82113 = (C8211) C8211.f22650.get(i3);
+                        C2492 c24922 = c82113.f22654;
+                        if (c24922 != null && (linearLayout = (LinearLayout) c24922.f7460) != null) {
+                            linearLayout.post(new RunnableC8215(c82113, linearLayout, 1));
+                        }
+                    }
+                }
+                break;
+        }
     }
 }

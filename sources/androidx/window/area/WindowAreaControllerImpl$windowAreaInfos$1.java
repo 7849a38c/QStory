@@ -14,16 +14,16 @@ import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.channels.AbstractC5204;
 import kotlinx.coroutines.channels.C5203;
 import kotlinx.coroutines.channels.InterfaceC5195;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.window.area.WindowAreaControllerImpl$windowAreaInfos$1", f = "WindowAreaControllerImpl.kt", l = {92}, m = "invokeSuspend")
+@InterfaceC6861(c = "androidx.window.area.WindowAreaControllerImpl$windowAreaInfos$1", f = "WindowAreaControllerImpl.kt", l = {92}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\u000e\u0012\n\u0012\b\u0012\u0004\u0012\u00020\u00020\u00010\u0000H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lkotlinx/coroutines/channels/飘花落叶言子楪兰世苏哲;", "", "Landroidx/window/area/飘花落叶言子楪哲世苏兰;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/channels/飘花落叶言子楪兰世苏哲;)V"}, k = 3, mv = {2, 0, 0})
-final class WindowAreaControllerImpl$windowAreaInfos$1 extends SuspendLambda implements InterfaceC6550 {
+final class WindowAreaControllerImpl$windowAreaInfos$1 extends SuspendLambda implements InterfaceC6553 {
     private /* synthetic */ Object L$0;
     int label;
     final /* synthetic */ C2567 this$0;
@@ -70,7 +70,7 @@ final class WindowAreaControllerImpl$windowAreaInfos$1 extends SuspendLambda imp
         return windowAreaControllerImpl$windowAreaInfos$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5195 interfaceC5195, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((WindowAreaControllerImpl$windowAreaInfos$1) create(interfaceC5195, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -101,19 +101,19 @@ final class WindowAreaControllerImpl$windowAreaInfos$1 extends SuspendLambda imp
             this.this$0.f7723.addRearDisplayStatusListener((Consumer) r3);
             this.this$0.f7723.addRearDisplayPresentationStatusListener((Consumer) r4);
             final C2567 c25673 = this.this$0;
-            InterfaceC6539 interfaceC6539 = new InterfaceC6539() { // from class: androidx.window.area.飘花落叶言子楪苏哲兰世
-                @Override // p052.InterfaceC6539
+            InterfaceC6542 interfaceC6542 = new InterfaceC6542() { // from class: androidx.window.area.飘花落叶言子楪苏哲兰世
+                @Override // p052.InterfaceC6542
                 public final Object invoke() {
                     return WindowAreaControllerImpl$windowAreaInfos$1.invokeSuspend$lambda$2(c25673, r3, r4);
                 }
             };
             this.label = 1;
-            if (AbstractC5204.m10275(interfaceC5195, interfaceC6539, this) == coroutineSingletons) {
+            if (AbstractC5204.m10275(interfaceC5195, interfaceC6542, this) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

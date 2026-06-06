@@ -6,19 +6,19 @@ import java.util.Collection;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import p250.C8163;
-import p250.InterfaceC8156;
-import p250.InterfaceC8158;
+import p250.C8167;
+import p250.InterfaceC8160;
 import p250.InterfaceC8162;
+import p250.InterfaceC8166;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
+public abstract class AbstractC3842 implements InterfaceC8166, InterfaceC3856 {
     private final C3837 origin;
 
-    public AbstractC3842(InterfaceC8156 interfaceC8156) {
-        this.origin = (C3837) interfaceC8156;
+    public AbstractC3842(InterfaceC8160 interfaceC8160) {
+        this.origin = (C3837) interfaceC8160;
     }
 
     public static boolean hasDescendantInList(List<AbstractC3842> list, AbstractC3842 abstractC3842) {
@@ -28,16 +28,16 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
                 return true;
             }
         }
-        for (InterfaceC8158 interfaceC8158 : list) {
-            if ((interfaceC8158 instanceof InterfaceC3860) && ((InterfaceC3860) interfaceC8158).hasDescendant(abstractC3842)) {
+        for (InterfaceC8162 interfaceC8162 : list) {
+            if ((interfaceC8162 instanceof InterfaceC3860) && ((InterfaceC3860) interfaceC8162).hasDescendant(abstractC3842)) {
                 return true;
             }
         }
         return false;
     }
 
-    public static void indent(StringBuilder sb, int i, C8163 c8163) {
-        if (c8163.f22501) {
+    public static void indent(StringBuilder sb, int i, C8167 c8167) {
+        if (c8167.f22503) {
             while (i > 0) {
                 sb.append("    ");
                 i--;
@@ -75,7 +75,7 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
         return atKey(C3837.m8219("atKey(" + str + ")"), str);
     }
 
-    public SimpleConfig atPath(InterfaceC8156 interfaceC8156, C3857 c3857) {
+    public SimpleConfig atPath(InterfaceC8160 interfaceC8160, C3857 c3857) {
         while (true) {
             C3857 c38572 = c3857.f12080;
             if (c38572 == null) {
@@ -83,7 +83,7 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
             }
             c3857 = c38572;
         }
-        SimpleConfig simpleConfigAtKey = atKey(interfaceC8156, c3857.f12081);
+        SimpleConfig simpleConfigAtKey = atKey(interfaceC8160, c3857.f12081);
         for (C3857 c3857M8250 = c3857.m8250(); c3857M8250 != null; c3857M8250 = c3857M8250.m8250()) {
             C3857 c38573 = c3857M8250;
             while (true) {
@@ -92,25 +92,25 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
                     c38573 = c38574;
                 }
             }
-            simpleConfigAtKey = simpleConfigAtKey.atKey(interfaceC8156, c38573.f12081);
+            simpleConfigAtKey = simpleConfigAtKey.atKey(interfaceC8160, c38573.f12081);
         }
         return simpleConfigAtKey;
     }
 
     public boolean canEqual(Object obj) {
-        return obj instanceof InterfaceC8162;
+        return obj instanceof InterfaceC8166;
     }
 
-    public AbstractC3842 constructDelayedMerge(InterfaceC8156 interfaceC8156, List<AbstractC3842> list) {
-        return new C3840(interfaceC8156, list);
+    public AbstractC3842 constructDelayedMerge(InterfaceC8160 interfaceC8160, List<AbstractC3842> list) {
+        return new C3840(interfaceC8160, list);
     }
 
     public boolean equals(Object obj) {
-        if (!(obj instanceof InterfaceC8162) || !canEqual(obj)) {
+        if (!(obj instanceof InterfaceC8166) || !canEqual(obj)) {
             return false;
         }
-        InterfaceC8162 interfaceC8162 = (InterfaceC8162) obj;
-        return valueType() == interfaceC8162.valueType() && AbstractC3863.m8262(unwrapped(), interfaceC8162.unwrapped());
+        InterfaceC8166 interfaceC8166 = (InterfaceC8166) obj;
+        return valueType() == interfaceC8166.valueType() && AbstractC3863.m8262(unwrapped(), interfaceC8166.unwrapped());
     }
 
     public int hashCode() {
@@ -121,8 +121,8 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
         return objUnwrapped.hashCode();
     }
 
-    public boolean hideEnvVariableValue(C8163 c8163) {
-        c8163.getClass();
+    public boolean hideEnvVariableValue(C8167 c8167) {
+        c8167.getClass();
         return false;
     }
 
@@ -158,19 +158,19 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
         return constructDelayedMerge(AbstractC3845.mergeOrigins(arrayList), arrayList);
     }
 
-    public abstract AbstractC3842 newCopy(InterfaceC8156 interfaceC8156);
+    public abstract AbstractC3842 newCopy(InterfaceC8160 interfaceC8160);
 
-    public void render(StringBuilder sb, int i, boolean z, String str, C8163 c8163) {
+    public void render(StringBuilder sb, int i, boolean z, String str, C8167 c8167) {
         if (str != null) {
-            c8163.getClass();
+            c8167.getClass();
             sb.append(AbstractC3863.m8259(str));
-            if (c8163.f22501) {
+            if (c8167.f22503) {
                 sb.append(" : ");
             } else {
                 sb.append(":");
             }
         }
-        render(sb, i, z, c8163);
+        render(sb, i, z, c8167);
     }
 
     public final void requireNotIgnoringFallbacks() {
@@ -189,7 +189,7 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
 
     public String toString() {
         StringBuilder sb = new StringBuilder();
-        render(sb, 0, true, null, new C8163(false, false, false));
+        render(sb, 0, true, null, new C8167(false, false, false));
         return getClass().getSimpleName() + "(" + sb.toString() + ")";
     }
 
@@ -199,11 +199,11 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
 
     @Override // 
     /* JADX INFO: renamed from: withFallback, reason: merged with bridge method [inline-methods] and merged with bridge method [inline-methods] */
-    public AbstractC3842 mo8233withFallback(InterfaceC8158 interfaceC8158) {
+    public AbstractC3842 mo8233withFallback(InterfaceC8162 interfaceC8162) {
         if (ignoresFallbacks()) {
             return this;
         }
-        InterfaceC8162 fallbackValue = ((InterfaceC3856) interfaceC8158).toFallbackValue();
+        InterfaceC8166 fallbackValue = ((InterfaceC3856) interfaceC8162).toFallbackValue();
         return fallbackValue instanceof InterfaceC3820 ? mergedWithTheUnmergeable((InterfaceC3820) fallbackValue) : fallbackValue instanceof AbstractC3845 ? mergedWithObject((AbstractC3845) fallbackValue) : mergedWithNonObject((AbstractC3842) fallbackValue);
     }
 
@@ -217,11 +217,11 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
 
     @Override // 
     /* JADX INFO: renamed from: withOrigin, reason: merged with bridge method [inline-methods] */
-    public AbstractC3842 mo8234withOrigin(InterfaceC8156 interfaceC8156) {
-        return this.origin == interfaceC8156 ? this : newCopy(interfaceC8156);
+    public AbstractC3842 mo8234withOrigin(InterfaceC8160 interfaceC8160) {
+        return this.origin == interfaceC8160 ? this : newCopy(interfaceC8160);
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public C3837 origin() {
         return this.origin;
     }
@@ -245,16 +245,16 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
         return mergedWithTheUnmergeable(Collections.singletonList(this), interfaceC3820);
     }
 
-    public SimpleConfig atKey(InterfaceC8156 interfaceC8156, String str) {
-        return new SimpleConfigObject(interfaceC8156, Collections.singletonMap(str, this)).toConfig();
+    public SimpleConfig atKey(InterfaceC8160 interfaceC8160, String str) {
+        return new SimpleConfigObject(interfaceC8160, Collections.singletonMap(str, this)).toConfig();
     }
 
     public final String render() {
-        return render(new C8163(true, true, true));
+        return render(new C8167(true, true, true));
     }
 
-    public void render(StringBuilder sb, int i, boolean z, C8163 c8163) {
-        if (hideEnvVariableValue(c8163)) {
+    public void render(StringBuilder sb, int i, boolean z, C8167 c8167) {
+        if (hideEnvVariableValue(c8167)) {
             sb.append("<env variable>");
         } else {
             sb.append(unwrapped().toString());
@@ -266,9 +266,9 @@ public abstract class AbstractC3842 implements InterfaceC8162, InterfaceC3856 {
         return mergedWithNonObject(Collections.singletonList(this), abstractC3842);
     }
 
-    public final String render(C8163 c8163) {
+    public final String render(C8167 c8167) {
         StringBuilder sb = new StringBuilder();
-        render(sb, 0, true, null, c8163);
+        render(sb, 0, true, null, c8167);
         return sb.toString();
     }
 

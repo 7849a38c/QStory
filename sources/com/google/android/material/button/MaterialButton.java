@@ -35,26 +35,26 @@ import com.bumptech.glide.AbstractC3054;
 import com.google.android.material.internal.AbstractC3159;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
-import p053.AbstractC6557;
-import p162.AbstractC7648;
-import p165.C7672;
-import p165.C7673;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
-import p268.AbstractC8263;
-import p305.C8622;
-import p305.C8627;
-import p305.C8645;
+import p053.AbstractC6560;
+import p162.AbstractC7652;
+import p165.C7676;
+import p165.C7677;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
+import p268.AbstractC8266;
+import p305.C8625;
+import p305.C8630;
 import p305.C8648;
-import p305.InterfaceC8624;
-import p305.InterfaceC8640;
-import p307.AbstractC8655;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p305.C8651;
+import p305.InterfaceC8627;
+import p305.InterfaceC8643;
+import p307.AbstractC8658;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
+public class MaterialButton extends C0195 implements Checkable, InterfaceC8627 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public boolean f10087;
@@ -150,13 +150,13 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     public int f10117;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public C8627 f10118;
+    public C8630 f10118;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
     public float f10119;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public C7673 f10120;
+    public C7677 f10120;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
     public WidthChangeDirection f10121;
@@ -173,7 +173,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
     public static final C3095 f10084 = new C3095();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C3092();
 
@@ -195,7 +195,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum WidthChangeDirection {
         NONE,
         START,
@@ -204,7 +204,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     }
 
     public MaterialButton(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13811(com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button, context, attributeSet, new int[]{com.davemorrissey.labs.subscaleview.R.attr.materialSizeOverlay}), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle);
+        super(AbstractC8266.m13813(com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button, context, attributeSet, new int[]{com.davemorrissey.labs.subscaleview.R.attr.materialSizeOverlay}), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle);
         this.f10111 = new LinkedHashSet();
         this.f10105 = false;
         this.f10096 = false;
@@ -215,25 +215,25 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         this.f10088 = Integer.MIN_VALUE;
         this.f10121 = WidthChangeDirection.BOTH;
         Context context2 = getContext();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8666.f24443, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button, new int[0]);
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24445, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button, new int[0]);
         this.f10108 = typedArrayM7195.getDimensionPixelSize(13, 0);
         int i = typedArrayM7195.getInt(16, -1);
         PorterDuff.Mode mode = PorterDuff.Mode.SRC_IN;
         this.f10116 = AbstractC3159.m7194(i, mode);
-        this.f10113 = AbstractC8186.m13677(getContext(), typedArrayM7195, 15);
-        this.f10114 = AbstractC8186.m13682(getContext(), typedArrayM7195, 11);
+        this.f10113 = AbstractC8189.m13678(getContext(), typedArrayM7195, 15);
+        this.f10114 = AbstractC8189.m13683(getContext(), typedArrayM7195, 11);
         this.f10095 = typedArrayM7195.getInteger(12, 1);
         this.f10099 = typedArrayM7195.getDimensionPixelSize(14, 0);
         this.f10104 = AbstractC3159.m7194(typedArrayM7195.getInt(22, -1), mode);
-        this.f10103 = typedArrayM7195.hasValue(21) ? AbstractC8186.m13677(getContext(), typedArrayM7195, 21) : this.f10113;
+        this.f10103 = typedArrayM7195.hasValue(21) ? AbstractC8189.m13678(getContext(), typedArrayM7195, 21) : this.f10113;
         this.f10098 = typedArrayM7195.getInteger(20, 3);
-        Drawable drawableM13682 = AbstractC8186.m13682(getContext(), typedArrayM7195, 19);
-        this.f10102 = drawableM13682;
-        this.f10101 = drawableM13682 == null;
-        InterfaceC8640 interfaceC8640M14267 = C8622.m14267(context2, typedArrayM7195, 23);
-        interfaceC8640M14267 = interfaceC8640M14267 == null ? C8645.m14301(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button).m14299() : interfaceC8640M14267;
+        Drawable drawableM13683 = AbstractC8189.m13683(getContext(), typedArrayM7195, 19);
+        this.f10102 = drawableM13683;
+        this.f10101 = drawableM13683 == null;
+        InterfaceC8643 interfaceC8643M14269 = C8625.m14269(context2, typedArrayM7195, 23);
+        interfaceC8643M14269 = interfaceC8643M14269 == null ? C8648.m14303(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.materialButtonStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_MaterialComponents_Button).m14301() : interfaceC8643M14269;
         boolean z = typedArrayM7195.getBoolean(17, false);
-        C3097 c3097 = new C3097(this, interfaceC8640M14267);
+        C3097 c3097 = new C3097(this, interfaceC8643M14269);
         this.f10112 = c3097;
         c3097.f10135 = typedArrayM7195.getDimensionPixelOffset(2, 0);
         c3097.f10134 = typedArrayM7195.getDimensionPixelOffset(3, 0);
@@ -242,15 +242,15 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         if (typedArrayM7195.hasValue(9)) {
             int dimensionPixelSize = typedArrayM7195.getDimensionPixelSize(9, -1);
             c3097.f10154 = dimensionPixelSize;
-            c3097.f10138 = c3097.f10138.mo14274(dimensionPixelSize);
+            c3097.f10138 = c3097.f10138.mo14276(dimensionPixelSize);
             c3097.m7076();
             c3097.f10147 = true;
         }
         c3097.f10155 = typedArrayM7195.getDimensionPixelSize(26, 0);
         c3097.f10152 = AbstractC3159.m7194(typedArrayM7195.getInt(8, -1), mode);
-        c3097.f10153 = AbstractC8186.m13677(getContext(), typedArrayM7195, 7);
-        c3097.f10145 = AbstractC8186.m13677(getContext(), typedArrayM7195, 25);
-        c3097.f10144 = AbstractC8186.m13677(getContext(), typedArrayM7195, 18);
+        c3097.f10153 = AbstractC8189.m13678(getContext(), typedArrayM7195, 7);
+        c3097.f10145 = AbstractC8189.m13678(getContext(), typedArrayM7195, 25);
+        c3097.f10144 = AbstractC8189.m13678(getContext(), typedArrayM7195, 18);
         c3097.f10141 = typedArrayM7195.getBoolean(6, false);
         c3097.f10143 = typedArrayM7195.getDimensionPixelSize(10, 0);
         c3097.f10140 = typedArrayM7195.getBoolean(27, true);
@@ -267,9 +267,9 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         }
         setPaddingRelative(paddingStart + c3097.f10135, paddingTop + c3097.f10151, paddingEnd + c3097.f10134, paddingBottom + c3097.f10150);
         setCheckedInternal(typedArrayM7195.getBoolean(1, false));
-        if (interfaceC8640M14267 instanceof C8622) {
-            c3097.f10137 = AbstractC7734.m13013(getContext());
-            if (c3097.f10138 instanceof C8622) {
+        if (interfaceC8643M14269 instanceof C8625) {
+            c3097.f10137 = AbstractC7738.m13026(getContext());
+            if (c3097.f10138 instanceof C8625) {
                 c3097.m7076();
             }
         }
@@ -296,9 +296,9 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     }
 
     private int getOpticalCenterShift() {
-        C8648 c8648M7079;
-        if (this.f10092 && this.f10087 && (c8648M7079 = this.f10112.m7079(false)) != null) {
-            return (int) (c8648M7079.m14324() * 0.11f);
+        C8651 c8651M7079;
+        if (this.f10092 && this.f10087 && (c8651M7079 = this.f10112.m7079(false)) != null) {
+            return (int) (c8651M7079.m14326() * 0.11f);
         }
         return 0;
     }
@@ -422,7 +422,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         return 0;
     }
 
-    public C7672 getCornerSpringForce() {
+    public C7676 getCornerSpringForce() {
         return this.f10112.f10137;
     }
 
@@ -489,19 +489,19 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         return this.f10104;
     }
 
-    public InterfaceC8640 getShapeAppearance() {
+    public InterfaceC8643 getShapeAppearance() {
         if (m7061()) {
             return this.f10112.f10138;
         }
-        C5880.m11233("Attempted to get ShapeAppearance from a MaterialButton which has an overwritten background.");
+        C5919.m11250("Attempted to get ShapeAppearance from a MaterialButton which has an overwritten background.");
         return null;
     }
 
-    public C8645 getShapeAppearanceModel() {
+    public C8648 getShapeAppearanceModel() {
         if (m7061()) {
-            return this.f10112.f10138.mo14271();
+            return this.f10112.f10138.mo14273();
         }
-        C5880.m11233("Attempted to get ShapeAppearanceModel from a MaterialButton which has an overwritten background.");
+        C5919.m11250("Attempted to get ShapeAppearanceModel from a MaterialButton which has an overwritten background.");
         return null;
     }
 
@@ -538,7 +538,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         if (m7061()) {
-            AbstractC6557.m12001(this, this.f10112.m7079(false));
+            AbstractC6560.m12000(this, this.f10112.m7079(false));
         }
     }
 
@@ -753,7 +753,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             }
             c3097.f10154 = i;
             c3097.f10147 = true;
-            c3097.f10138 = c3097.f10138.mo14274(i);
+            c3097.f10138 = c3097.f10138.mo14276(i);
             c3097.m7076();
         }
     }
@@ -764,10 +764,10 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         }
     }
 
-    public void setCornerSpringForce(C7672 c7672) {
+    public void setCornerSpringForce(C7676 c7676) {
         C3097 c3097 = this.f10112;
-        c3097.f10137 = c7672;
-        if (c3097.f10138 instanceof C8622) {
+        c3097.f10137 = c7676;
+        if (c3097.f10138 instanceof C8625) {
             c3097.m7076();
         }
     }
@@ -782,7 +782,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     public void setElevation(float f) {
         super.setElevation(f);
         if (m7061()) {
-            this.f10112.m7079(false).m14320(f);
+            this.f10112.m7079(false).m14322(f);
         }
     }
 
@@ -799,7 +799,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     public void setIconGravity(int i) {
         if (this.f10095 != i) {
             if (this.f10114 != null && this.f10102 != null && m7052()) {
-                C5880.m11230("iconGravity cannot have the same alignment as secondaryIconGravity");
+                C5919.m11249("iconGravity cannot have the same alignment as secondaryIconGravity");
             } else {
                 this.f10095 = i;
                 m7057(getMeasuredWidth(), getMeasuredHeight());
@@ -820,7 +820,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
 
     public void setIconSize(int i) {
         if (i < 0) {
-            C5880.m11230("iconSize cannot be less than 0");
+            C5919.m11249("iconSize cannot be less than 0");
             return;
         }
         if (this.f10099 == i || m7054(new RunnableC0876(this, i, 1))) {
@@ -847,7 +847,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     }
 
     public void setIconTintResource(int i) {
-        setIconTint(AbstractC7648.m12877(getContext(), i));
+        setIconTint(AbstractC7652.m12890(getContext(), i));
     }
 
     public void setInsetBottom(int i) {
@@ -908,7 +908,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             if (c3097.f10144 != colorStateList) {
                 c3097.f10144 = colorStateList;
                 if (materialButton.getBackground() instanceof RippleDrawable) {
-                    ((RippleDrawable) materialButton.getBackground()).setColor(AbstractC8655.m14330(colorStateList));
+                    ((RippleDrawable) materialButton.getBackground()).setColor(AbstractC8658.m14332(colorStateList));
                 }
             }
         }
@@ -916,7 +916,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
 
     public void setRippleColorResource(int i) {
         if (m7061()) {
-            setRippleColor(AbstractC7648.m12877(getContext(), i));
+            setRippleColor(AbstractC7652.m12890(getContext(), i));
         }
     }
 
@@ -934,7 +934,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     public void setSecondaryIconGravity(int i) {
         if (this.f10098 != i) {
             if (this.f10102 != null && this.f10114 != null && m7052()) {
-                C5880.m11230("secondaryIconGravity cannot have the same alignment as iconGravity");
+                C5919.m11249("secondaryIconGravity cannot have the same alignment as iconGravity");
             } else {
                 this.f10098 = i;
                 m7056(getMeasuredWidth(), getMeasuredHeight());
@@ -961,33 +961,33 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
     }
 
     public void setSecondaryIconTintResource(int i) {
-        setSecondaryIconTint(AbstractC7648.m12877(getContext(), i));
+        setSecondaryIconTint(AbstractC7652.m12890(getContext(), i));
     }
 
-    public void setShapeAppearance(InterfaceC8640 interfaceC8640) {
+    public void setShapeAppearance(InterfaceC8643 interfaceC8643) {
         if (!m7061()) {
-            C5880.m11233("Attempted to set ShapeAppearance on a MaterialButton which has an overwritten background.");
+            C5919.m11250("Attempted to set ShapeAppearance on a MaterialButton which has an overwritten background.");
             return;
         }
         C3097 c3097 = this.f10112;
-        if (c3097.f10137 == null && interfaceC8640.mo14269()) {
-            c3097.f10137 = AbstractC7734.m13013(getContext());
-            if (c3097.f10138 instanceof C8622) {
+        if (c3097.f10137 == null && interfaceC8643.mo14271()) {
+            c3097.f10137 = AbstractC7738.m13026(getContext());
+            if (c3097.f10138 instanceof C8625) {
                 c3097.m7076();
             }
         }
-        c3097.f10138 = interfaceC8640;
+        c3097.f10138 = interfaceC8643;
         c3097.m7076();
     }
 
-    @Override // p305.InterfaceC8624
-    public void setShapeAppearanceModel(C8645 c8645) {
+    @Override // p305.InterfaceC8627
+    public void setShapeAppearanceModel(C8648 c8648) {
         if (!m7061()) {
-            C5880.m11233("Attempted to set ShapeAppearanceModel on a MaterialButton which has an overwritten background.");
+            C5919.m11250("Attempted to set ShapeAppearanceModel on a MaterialButton which has an overwritten background.");
             return;
         }
         C3097 c3097 = this.f10112;
-        c3097.f10138 = c8645;
+        c3097.f10138 = c8648;
         c3097.m7076();
     }
 
@@ -999,9 +999,9 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         }
     }
 
-    public void setSizeChange(C8627 c8627) {
-        if (this.f10118 != c8627) {
-            this.f10118 = c8627;
+    public void setSizeChange(C8630 c8630) {
+        if (this.f10118 != c8630) {
+            this.f10118 = c8630;
             m7062(true);
         }
     }
@@ -1018,7 +1018,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
 
     public void setStrokeColorResource(int i) {
         if (m7061()) {
-            setStrokeColor(AbstractC7648.m12877(getContext(), i));
+            setStrokeColor(AbstractC7652.m12890(getContext(), i));
         }
     }
 
@@ -1195,7 +1195,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             this.f10114.setVisible(true, z);
         }
         if (this.f10114 != null && this.f10102 != null && m7052()) {
-            C5880.m11230("iconGravity cannot have the same alignment as secondaryIconGravity");
+            C5919.m11249("iconGravity cannot have the same alignment as secondaryIconGravity");
             return;
         }
         if (this.f10114 == null && this.f10102 != null && m7052()) {
@@ -1216,8 +1216,8 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final boolean m7054(Runnable runnable) {
-        C7673 c7673 = this.f10120;
-        if (c7673 == null || !c7673.f20822) {
+        C7677 c7677 = this.f10120;
+        if (c7677 == null || !c7677.f20824) {
             return false;
         }
         post(new RunnableC0099(this, 3, runnable));
@@ -1250,7 +1250,7 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             this.f10102.setVisible(true, z);
         }
         if (this.f10102 != null && this.f10114 != null && m7052()) {
-            C5880.m11230("secondaryIconGravity cannot have the same alignment as iconGravity");
+            C5919.m11249("secondaryIconGravity cannot have the same alignment as iconGravity");
             return;
         }
         if (this.f10102 == null) {
@@ -1406,8 +1406,8 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             r0.<init>(r8, r1)
             r8.f10120 = r0
             android.content.Context r1 = r8.getContext()
-            飘花落叶言子哲苏世兰楪.飘花落叶言子楪苏世兰哲 r1 = p175.AbstractC7734.m13013(r1)
-            r0.f20853 = r1
+            飘花落叶言子哲苏世兰楪.飘花落叶言子楪苏世兰哲 r1 = p175.AbstractC7738.m13026(r1)
+            r0.f20855 = r1
         L1d:
             boolean r0 = r8.f10087
             if (r0 == 0) goto La0
@@ -1431,10 +1431,10 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         L39:
             飘花落叶言楪苏兰世子哲.飘花落叶言子世苏楪哲兰 r1 = r8.f10118
             int[] r3 = r8.getDrawableState()
-            int[][] r4 = r1.f24223
+            int[][] r4 = r1.f24225
             r5 = r2
         L42:
-            int r6 = r1.f24225
+            int r6 = r1.f24227
             r7 = -1
             if (r5 >= r6) goto L53
             r6 = r4[r5]
@@ -1449,10 +1449,10 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
         L54:
             if (r5 >= 0) goto L6d
             int[] r3 = android.util.StateSet.WILD_CARD
-            int[][] r4 = r1.f24223
+            int[][] r4 = r1.f24225
             r5 = r2
         L5b:
-            int r6 = r1.f24225
+            int r6 = r1.f24227
             if (r5 >= r6) goto L6c
             r6 = r4[r5]
             boolean r6 = android.util.StateSet.stateSetMatches(r6, r3)
@@ -1466,17 +1466,17 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             r5 = r7
         L6d:
             if (r5 >= 0) goto L72
-            飘花落叶言楪世子苏兰哲.飘花落叶言子楪世哲兰苏 r1 = r1.f24224
+            飘花落叶言楪世子苏兰哲.飘花落叶言子楪世哲兰苏 r1 = r1.f24226
             goto L76
         L72:
-            飘花落叶言楪世子苏兰哲.飘花落叶言子楪世哲兰苏[] r1 = r1.f24222
+            飘花落叶言楪世子苏兰哲.飘花落叶言子楪世哲兰苏[] r1 = r1.f24224
             r1 = r1[r5]
         L76:
-            java.lang.Object r1 = r1.f22219
-            飘花落叶言楪苏兰世子哲.飘花落叶言子世楪兰哲苏 r1 = (p305.C8621) r1
+            java.lang.Object r1 = r1.f22221
+            飘花落叶言楪苏兰世子哲.飘花落叶言子世楪兰哲苏 r1 = (p305.C8624) r1
             int r3 = r8.getWidth()
-            float r4 = r1.f24199
-            com.google.android.material.shape.StateListSizeChange$SizeChangeType r1 = r1.f24200
+            float r4 = r1.f24201
+            com.google.android.material.shape.StateListSizeChange$SizeChangeType r1 = r1.f24202
             com.google.android.material.shape.StateListSizeChange$SizeChangeType r5 = com.google.android.material.shape.StateListSizeChange$SizeChangeType.PERCENT
             if (r1 != r5) goto L8a
             float r1 = (float) r3
@@ -1492,10 +1492,10 @@ public class MaterialButton extends C0195 implements Checkable, InterfaceC8624 {
             int r0 = java.lang.Math.min(r0, r2)
             飘花落叶言子哲苏世兰楪.飘花落叶言子楪苏世哲兰 r1 = r8.f10120
             float r0 = (float) r0
-            r1.m12943(r0)
+            r1.m12956(r0)
             if (r9 == 0) goto La0
             飘花落叶言子哲苏世兰楪.飘花落叶言子楪苏世哲兰 r8 = r8.f10120
-            r8.m12942()
+            r8.m12955()
         La0:
             return
         */

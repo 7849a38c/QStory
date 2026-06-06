@@ -7,10 +7,10 @@ import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ObjectIntMap<K> implements Iterable<Entry<K>> {
     K[] keyTable;
@@ -21,7 +21,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
     int threshold;
     int[] valueTable;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entry<K> {
         public K key;
         public int value;
@@ -31,7 +31,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class MapIterator<K> {
         int currentIndex;
         public boolean hasNext;
@@ -62,7 +62,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
         public void remove() {
             int i = this.currentIndex;
             if (i < 0) {
-                C5880.m11233("next must be called before remove.");
+                C5919.m11250("next must be called before remove.");
                 return;
             }
             ObjectIntMap<K> objectIntMap = this.map;
@@ -293,7 +293,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
 
     public int locateKey(K k) {
         if (k == null) {
-            C5880.m11230("key cannot be null.");
+            C5919.m11249("key cannot be null.");
             return 0;
         }
         K[] kArr = this.keyTable;
@@ -398,7 +398,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
 
     public void shrink(int i) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "maximumCapacity must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "maximumCapacity must be >= 0: "));
             return;
         }
         int iTableSize = ObjectMap.tableSize(i, this.loadFactor);
@@ -411,7 +411,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
         return new Values(this);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entries<K> extends MapIterator<K> implements Iterable<Entry<K>>, Iterator<Entry<K>> {
         Entry<K> entry;
 
@@ -464,7 +464,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Keys<K> extends MapIterator<K> implements Iterable<K>, Iterator<K> {
         public Keys(ObjectIntMap<K> objectIntMap) {
             super(objectIntMap);
@@ -527,7 +527,7 @@ public class ObjectIntMap<K> implements Iterable<Entry<K>> {
         return entries();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Values extends MapIterator<Object> {
         public Values(ObjectIntMap<?> objectIntMap) {
             super(objectIntMap);

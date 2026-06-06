@@ -5,11 +5,11 @@ import android.view.View;
 import androidx.collection.C0276;
 import java.nio.ByteBuffer;
 import kotlin.collections.builders.MapBuilder;
-import p305.C8628;
-import top.suzhelan.qstory.hook.item.C5880;
+import p305.C8631;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2192 {
 
@@ -40,7 +40,7 @@ public abstract class AbstractC2192 {
         MapBuilder mapBuilder = (MapBuilder) this.f6463;
         m3990();
         if (this.f6464 == -1) {
-            C5880.m11233("Call next() before removing element from the iterator.");
+            C5919.m11250("Call next() before removing element from the iterator.");
             return;
         }
         mapBuilder.checkIsMutable$kotlin_stdlib();
@@ -116,8 +116,8 @@ public abstract class AbstractC2192 {
     }
 
     public AbstractC2192() {
-        if (C8628.f24226 == null) {
-            C8628.f24226 = new C8628(7);
+        if (C8631.f24228 == null) {
+            C8631.f24228 = new C8631(7);
         }
     }
 }

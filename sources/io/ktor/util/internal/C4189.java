@@ -2,14 +2,14 @@ package io.ktor.util.internal;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.jvm.internal.AbstractC4395;
-import p033.AbstractC6321;
-import p240.C8129;
-import p291.AbstractC8498;
+import p033.AbstractC6325;
+import p240.C8133;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.util.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C4189 {
 
@@ -32,7 +32,7 @@ public class C4189 {
     private volatile /* synthetic */ Object _removedRef = null;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f12654 = unsafe.objectFieldOffset(C4189.class.getDeclaredField("_next"));
         f12655 = AtomicReferenceFieldUpdater.newUpdater(C4189.class, Object.class, "_prev");
         f12653 = unsafe.objectFieldOffset(C4189.class.getDeclaredField("_prev"));
@@ -49,7 +49,7 @@ public class C4189 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final C4189 m8567() {
-        return AbstractC6321.m11836(this._next);
+        return AbstractC6325.m11841(this._next);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -68,7 +68,7 @@ public class C4189 {
             AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12655;
             while (true) {
                 atomicReferenceFieldUpdater.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f12653;
                 c41892 = this;
                 C4189 c41893 = c4189;
@@ -121,7 +121,7 @@ public class C4189 {
             io.ktor.util.internal.飘花落叶言子楪世苏兰哲 r6 = r12.f12652
         L18:
             r7.getClass()
-            sun.misc.Unsafe r1 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r1 = p291.AbstractC8501.f23600
             long r3 = io.ktor.util.internal.C4189.f12654
             boolean r12 = r1.compareAndSwapObject(r2, r3, r5, r6)
             r8 = r2
@@ -140,7 +140,7 @@ public class C4189 {
         L32:
             r8 = r2
             java.lang.Object r12 = r5._prev
-            io.ktor.util.internal.飘花落叶言子楪世苏兰哲 r12 = p033.AbstractC6321.m11836(r12)
+            io.ktor.util.internal.飘花落叶言子楪世苏兰哲 r12 = p033.AbstractC6325.m11841(r12)
             r5 = r12
             goto L3
         L3b:
@@ -164,7 +164,7 @@ public class C4189 {
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r12 = io.ktor.util.internal.C4189.f12655
         L53:
             r12.getClass()
-            sun.misc.Unsafe r1 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r1 = p291.AbstractC8501.f23600
             long r3 = io.ktor.util.internal.C4189.f12653
             r2 = r11
             boolean r11 = r1.compareAndSwapObject(r2, r3, r5, r6)
@@ -196,18 +196,18 @@ public class C4189 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m8571(C8129 c8129, C4190 c4190) {
+    public final boolean m8571(C8133 c8133, C4190 c4190) {
         c4190.getClass();
-        f12655.lazySet(c8129, this);
-        f12657.lazySet(c8129, c4190);
+        f12655.lazySet(c8133, this);
+        f12657.lazySet(c8133, c4190);
         while (true) {
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f12654;
             C4189 c4189 = this;
-            C8129 c81292 = c8129;
+            C8133 c81332 = c8133;
             C4190 c41902 = c4190;
-            if (unsafe.compareAndSwapObject(c4189, j, c41902, c81292)) {
-                c81292.m8569(c41902);
+            if (unsafe.compareAndSwapObject(c4189, j, c41902, c81332)) {
+                c81332.m8569(c41902);
                 return true;
             }
             if (unsafe.getObjectVolatile(c4189, j) != c41902) {
@@ -215,12 +215,12 @@ public class C4189 {
             }
             this = c4189;
             c4190 = c41902;
-            c8129 = c81292;
+            c8133 = c81332;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m8572(C8129 c8129) {
+    public final void m8572(C8133 c8133) {
         while (true) {
             Object obj = this._prev;
             if (!(obj instanceof C4188)) {
@@ -230,7 +230,7 @@ public class C4189 {
                     m8570(c4189);
                 }
             }
-            if (((C4189) obj).m8571(c8129, (C4190) this)) {
+            if (((C4189) obj).m8571(c8133, (C4190) this)) {
                 return;
             }
         }
@@ -244,7 +244,7 @@ public class C4189 {
         Object obj = this._next;
         obj.getClass();
         C4189 c41893 = ((C4188) obj).f12652;
-        C4189 c4189M11836 = c4189M8574;
+        C4189 c4189M11841 = c4189M8574;
         C4189 c41894 = null;
         while (true) {
             Object obj2 = c41893._next;
@@ -252,7 +252,7 @@ public class C4189 {
                 c41893.m8574();
                 c41893 = ((C4188) obj2).f12652;
             } else {
-                Object obj3 = c4189M11836._next;
+                Object obj3 = c4189M11841._next;
                 if (!(obj3 instanceof C4188)) {
                     c41892 = c41894;
                     if (obj3 != this) {
@@ -261,21 +261,21 @@ public class C4189 {
                         if (c41895 == c41893) {
                             return;
                         }
-                        C4189 c41896 = c4189M11836;
-                        c4189M11836 = c41895;
+                        C4189 c41896 = c4189M11841;
+                        c4189M11841 = c41895;
                         c41894 = c41896;
                     } else {
                         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12657;
                         while (true) {
                             atomicReferenceFieldUpdater.getClass();
-                            Unsafe unsafe = AbstractC8498.f23598;
+                            Unsafe unsafe = AbstractC8501.f23600;
                             long j = f12654;
                             C4189 c41897 = this;
                             C4189 c41898 = c41893;
-                            if (unsafe.compareAndSwapObject(c4189M11836, j, c41897, c41898)) {
+                            if (unsafe.compareAndSwapObject(c4189M11841, j, c41897, c41898)) {
                                 return;
                             }
-                            if (unsafe.getObjectVolatile(c4189M11836, j) != c41897) {
+                            if (unsafe.getObjectVolatile(c4189M11841, j) != c41897) {
                                 this = c41897;
                                 c41893 = c41898;
                                 break;
@@ -287,28 +287,28 @@ public class C4189 {
                         c41894 = c41892;
                     }
                 } else if (c41894 != null) {
-                    c4189M11836.m8574();
+                    c4189M11841.m8574();
                     AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2 = f12657;
                     C4189 c41899 = ((C4188) obj3).f12652;
                     while (true) {
                         atomicReferenceFieldUpdater2.getClass();
-                        Unsafe unsafe2 = AbstractC8498.f23598;
+                        Unsafe unsafe2 = AbstractC8501.f23600;
                         long j2 = f12654;
-                        C4189 c418910 = c4189M11836;
+                        C4189 c418910 = c4189M11841;
                         c4189 = c41894;
                         boolean zCompareAndSwapObject = unsafe2.compareAndSwapObject(c4189, j2, c418910, c41899);
-                        c4189M11836 = c418910;
-                        if (zCompareAndSwapObject || unsafe2.getObjectVolatile(c4189, j2) != c4189M11836) {
+                        c4189M11841 = c418910;
+                        if (zCompareAndSwapObject || unsafe2.getObjectVolatile(c4189, j2) != c4189M11841) {
                             break;
                         } else {
                             c41894 = c4189;
                         }
                     }
                     c41894 = null;
-                    c4189M11836 = c4189;
+                    c4189M11841 = c4189;
                 } else {
                     c41892 = c41894;
-                    c4189M11836 = AbstractC6321.m11836(c4189M11836._prev);
+                    c4189M11841 = AbstractC6325.m11841(c4189M11841._prev);
                     c41894 = c41892;
                 }
             }
@@ -317,7 +317,7 @@ public class C4189 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final C4189 m8574() {
-        C4189 c4189M11836;
+        C4189 c4189M11841;
         C4189 c4189;
         while (true) {
             Object obj = this._prev;
@@ -325,28 +325,28 @@ public class C4189 {
                 return ((C4188) obj).f12652;
             }
             if (obj == this) {
-                c4189M11836 = this;
-                while (!(c4189M11836 instanceof C4190)) {
-                    c4189M11836 = AbstractC6321.m11836(c4189M11836._next);
-                    if (c4189M11836 == this) {
-                        C5880.m11233("Cannot loop to this while looking for list head");
+                c4189M11841 = this;
+                while (!(c4189M11841 instanceof C4190)) {
+                    c4189M11841 = AbstractC6325.m11841(c4189M11841._next);
+                    if (c4189M11841 == this) {
+                        C5919.m11250("Cannot loop to this while looking for list head");
                         return null;
                     }
                 }
             } else {
                 obj.getClass();
-                c4189M11836 = (C4189) obj;
+                c4189M11841 = (C4189) obj;
             }
-            C4188 c4188 = (C4188) c4189M11836._removedRef;
+            C4188 c4188 = (C4188) c4189M11841._removedRef;
             if (c4188 == null) {
-                c4188 = new C4188(c4189M11836);
-                f12656.lazySet(c4189M11836, c4188);
+                c4188 = new C4188(c4189M11841);
+                f12656.lazySet(c4189M11841, c4188);
             }
             C4188 c41882 = c4188;
             AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12655;
             while (true) {
                 atomicReferenceFieldUpdater.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f12653;
                 c4189 = this;
                 if (unsafe.compareAndSwapObject(c4189, j, obj, c41882)) {
@@ -380,12 +380,12 @@ public class C4189 {
             AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12657;
             while (true) {
                 atomicReferenceFieldUpdater.getClass();
-                Unsafe unsafe = AbstractC8498.f23598;
+                Unsafe unsafe = AbstractC8501.f23600;
                 long j = f12654;
                 c4189 = this;
                 if (unsafe.compareAndSwapObject(c4189, j, obj, c41882)) {
                     c4189.m8573();
-                    c41892.m8570(AbstractC6321.m11836(c4189._prev));
+                    c41892.m8570(AbstractC6325.m11841(c4189._prev));
                     return true;
                 }
                 if (unsafe.getObjectVolatile(c4189, j) != obj) {

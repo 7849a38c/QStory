@@ -2,10 +2,10 @@ package org.apache.commons.compress.archivers.zip;
 
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
-import p377.AbstractC8981;
+import p377.AbstractC8984;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5589 {
 
@@ -14,7 +14,7 @@ public abstract class AbstractC5589 {
 
     static {
         Charset charsetDefaultCharset = StandardCharsets.UTF_8;
-        int i = AbstractC8981.f25231;
+        int i = AbstractC8984.f25233;
         if (charsetDefaultCharset == null) {
             charsetDefaultCharset = Charset.defaultCharset();
         }

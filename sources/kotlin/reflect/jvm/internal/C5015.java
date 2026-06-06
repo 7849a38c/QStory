@@ -27,13 +27,13 @@ import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.renderer.C4743;
 import kotlin.text.Regex;
 import net.bytebuddy.utility.JavaConstant;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p251.AbstractC8170;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5015 implements InterfaceC6554 {
+public final class C5015 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f14475;
@@ -120,7 +120,7 @@ public final class C5015 implements InterfaceC6554 {
         this.f14475 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         switch (this.f14475) {
             case 0:
@@ -202,7 +202,7 @@ public final class C5015 implements InterfaceC6554 {
                 abstractC5023.getClass();
                 InterfaceC5090 interfaceC5090Mo9946 = abstractC5023.mo9946();
                 InterfaceC5092 interfaceC5092 = interfaceC5090Mo9946 instanceof InterfaceC5092 ? (InterfaceC5092) interfaceC5090Mo9946 : null;
-                return Boolean.valueOf(interfaceC5092 != null && AbstractC6557.m12030(interfaceC5092).isInterface());
+                return Boolean.valueOf(interfaceC5092 != null && AbstractC6560.m12029(interfaceC5092).isInterface());
             case 13:
                 AbstractC5023 abstractC50232 = (AbstractC5023) obj;
                 C1945 c19452 = AbstractC5056.f14596;
@@ -225,7 +225,7 @@ public final class C5015 implements InterfaceC6554 {
                 C4537 c4537 = (C4537) obj;
                 Regex regex2 = AbstractC5002.f14420;
                 c4537.getClass();
-                return c4537.f13232 + " | " + AbstractC8170.m13605(c4537).f18952;
+                return c4537.f13232 + " | " + AbstractC8174.m13617(c4537).f18953;
             case 18:
                 InterfaceC4483 interfaceC4483 = (InterfaceC4483) obj;
                 Regex regex3 = AbstractC5002.f14420;
@@ -235,7 +235,7 @@ public final class C5015 implements InterfaceC6554 {
                 C4529 c4529 = (C4529) obj;
                 Regex regex4 = AbstractC5002.f14420;
                 c4529.getClass();
-                return String.valueOf(AbstractC8170.m13604(c4529).f18954);
+                return String.valueOf(AbstractC8174.m13616(c4529).f18955);
             case 20:
                 InterfaceC5107 interfaceC5107 = (InterfaceC5107) obj;
                 interfaceC5107.getClass();
@@ -259,7 +259,7 @@ public final class C5015 implements InterfaceC6554 {
             case 23:
                 C4690 c4690 = (C4690) obj;
                 c4690.getClass();
-                return AbstractC6557.m12018(c4690);
+                return AbstractC6560.m12017(c4690);
             case 24:
                 Class cls8 = (Class) obj;
                 cls8.getClass();

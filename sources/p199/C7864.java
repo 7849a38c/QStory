@@ -1,113 +1,64 @@
 package p199;
 
-import java.util.Arrays;
+import android.content.Context;
+import android.content.res.TypedArray;
+import android.content.res.XmlResourceParser;
+import android.util.Log;
+import android.util.Xml;
+import android.view.LayoutInflater;
+import android.view.ViewGroup;
+import androidx.constraintlayout.widget.ConstraintLayout;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏兰世楪哲.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7864 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public int f21627;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public float[] f21628;
+    public final int f21538;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public int[] f21629;
+    public final float f21539;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f21630;
+    public final float f21540;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int[] f21631;
+    public final float f21541;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int[] f21632;
+    public final float f21542;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public String[] f21633;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public int[] f21634;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public boolean[] f21635;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public int f21636;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public int f21637;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public int[] f21638;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m13186(int i, boolean z) {
-        int i2 = this.f21636;
-        int[] iArr = this.f21638;
-        if (i2 >= iArr.length) {
-            this.f21638 = Arrays.copyOf(iArr, iArr.length * 2);
-            boolean[] zArr = this.f21635;
-            this.f21635 = Arrays.copyOf(zArr, zArr.length * 2);
+    public C7864(Context context, XmlResourceParser xmlResourceParser) {
+        this.f21542 = Float.NaN;
+        this.f21541 = Float.NaN;
+        this.f21540 = Float.NaN;
+        this.f21539 = Float.NaN;
+        this.f21538 = -1;
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(Xml.asAttributeSet(xmlResourceParser), AbstractC7861.f21531);
+        int indexCount = typedArrayObtainStyledAttributes.getIndexCount();
+        for (int i = 0; i < indexCount; i++) {
+            int index = typedArrayObtainStyledAttributes.getIndex(i);
+            if (index == 0) {
+                int resourceId = typedArrayObtainStyledAttributes.getResourceId(index, this.f21538);
+                this.f21538 = resourceId;
+                String resourceTypeName = context.getResources().getResourceTypeName(resourceId);
+                context.getResources().getResourceName(resourceId);
+                if ("layout".equals(resourceTypeName)) {
+                    new C7862().m13193((ConstraintLayout) LayoutInflater.from(context).inflate(resourceId, (ViewGroup) null));
+                }
+            } else if (index == 1) {
+                this.f21539 = typedArrayObtainStyledAttributes.getDimension(index, this.f21539);
+            } else if (index == 2) {
+                this.f21541 = typedArrayObtainStyledAttributes.getDimension(index, this.f21541);
+            } else if (index == 3) {
+                this.f21540 = typedArrayObtainStyledAttributes.getDimension(index, this.f21540);
+            } else if (index == 4) {
+                this.f21542 = typedArrayObtainStyledAttributes.getDimension(index, this.f21542);
+            } else {
+                Log.v("ConstraintLayoutStates", "Unknown tag");
+            }
         }
-        int[] iArr2 = this.f21638;
-        int i3 = this.f21636;
-        iArr2[i3] = i;
-        boolean[] zArr2 = this.f21635;
-        this.f21636 = i3 + 1;
-        zArr2[i3] = z;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m13187(int i, String str) {
-        int i2 = this.f21637;
-        int[] iArr = this.f21634;
-        if (i2 >= iArr.length) {
-            this.f21634 = Arrays.copyOf(iArr, iArr.length * 2);
-            String[] strArr = this.f21633;
-            this.f21633 = (String[]) Arrays.copyOf(strArr, strArr.length * 2);
-        }
-        int[] iArr2 = this.f21634;
-        int i3 = this.f21637;
-        iArr2[i3] = i;
-        String[] strArr2 = this.f21633;
-        this.f21637 = i3 + 1;
-        strArr2[i3] = str;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m13188(int i, int i2) {
-        int i3 = this.f21630;
-        int[] iArr = this.f21632;
-        if (i3 >= iArr.length) {
-            this.f21632 = Arrays.copyOf(iArr, iArr.length * 2);
-            int[] iArr2 = this.f21631;
-            this.f21631 = Arrays.copyOf(iArr2, iArr2.length * 2);
-        }
-        int[] iArr3 = this.f21632;
-        int i4 = this.f21630;
-        iArr3[i4] = i;
-        int[] iArr4 = this.f21631;
-        this.f21630 = i4 + 1;
-        iArr4[i4] = i2;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m13189(float f, int i) {
-        int i2 = this.f21627;
-        int[] iArr = this.f21629;
-        if (i2 >= iArr.length) {
-            this.f21629 = Arrays.copyOf(iArr, iArr.length * 2);
-            float[] fArr = this.f21628;
-            this.f21628 = Arrays.copyOf(fArr, fArr.length * 2);
-        }
-        int[] iArr2 = this.f21629;
-        int i3 = this.f21627;
-        iArr2[i3] = i;
-        float[] fArr2 = this.f21628;
-        this.f21627 = i3 + 1;
-        fArr2[i3] = f;
+        typedArrayObtainStyledAttributes.recycle();
     }
 }

@@ -17,13 +17,13 @@ import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.SetAccessibleAction;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface LoadedTypeInitializer {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForStaticField implements LoadedTypeInitializer, Serializable {
         private static final boolean ACCESS_CONTROLLER;
@@ -83,7 +83,7 @@ public interface LoadedTypeInitializer {
         }
 
         public int hashCode() {
-            return this.value.hashCode() + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.fieldName);
+            return this.value.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.fieldName);
         }
 
         @Override // net.bytebuddy.implementation.LoadedTypeInitializer
@@ -111,7 +111,7 @@ public interface LoadedTypeInitializer {
 
     void onLoad(Class<?> cls);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum NoOp implements LoadedTypeInitializer {
         INSTANCE;
 
@@ -125,7 +125,7 @@ public interface LoadedTypeInitializer {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Compound implements LoadedTypeInitializer, Serializable {
         private static final long serialVersionUID = 1;

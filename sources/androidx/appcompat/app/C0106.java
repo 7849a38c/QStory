@@ -15,10 +15,10 @@ import android.widget.TextView;
 import androidx.core.widget.NestedScrollView;
 import com.davemorrissey.labs.subscaleview.R;
 import java.lang.ref.WeakReference;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0106 {
 
@@ -98,7 +98,7 @@ public final class C0106 {
         HandlerC0103 handlerC0103 = new HandlerC0103();
         handlerC0103.f284 = new WeakReference(dialogInterfaceC0104);
         this.f301 = handlerC0103;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC7768.f21086, R.attr.alertDialogStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC7772.f21088, R.attr.alertDialogStyle, 0);
         this.f304 = typedArrayObtainStyledAttributes.getResourceId(0, 0);
         typedArrayObtainStyledAttributes.getResourceId(2, 0);
         this.f305 = typedArrayObtainStyledAttributes.getResourceId(4, 0);

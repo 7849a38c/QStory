@@ -3,7 +3,7 @@ package org.slf4j.helpers;
 import java.io.PrintStream;
 
 /* JADX INFO: renamed from: org.slf4j.helpers.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5749 {
 
@@ -40,40 +40,40 @@ public abstract class AbstractC5749 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final void m11080(String str) {
+    public static final void m11081(String str) {
         if (Reporter$Level.WARN.levelInt >= f15750.levelInt) {
-            m11082().println("SLF4J(W): " + str);
+            m11083().println("SLF4J(W): " + str);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static void m11081(String str) {
+    public static void m11082(String str) {
         if (Reporter$Level.INFO.levelInt >= f15750.levelInt) {
-            m11082().println("SLF4J(I): ".concat(str));
+            m11083().println("SLF4J(I): ".concat(str));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static PrintStream m11082() {
+    public static PrintStream m11083() {
         return f15751.ordinal() != 1 ? System.err : System.out;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final void m11083(String str, Throwable th) {
-        m11082().println("SLF4J(E): ".concat(str));
-        m11082().println("SLF4J(E): Reported exception:");
-        th.printStackTrace(m11082());
+    public static final void m11084(String str, Throwable th) {
+        m11083().println("SLF4J(E): ".concat(str));
+        m11083().println("SLF4J(E): Reported exception:");
+        th.printStackTrace(m11083());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final void m11084(String str) {
-        m11082().println("SLF4J(E): ".concat(str));
+    public static final void m11085(String str) {
+        m11083().println("SLF4J(E): ".concat(str));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m11085(String str) {
+    public static void m11086(String str) {
         if (Reporter$Level.DEBUG.levelInt >= f15750.levelInt) {
-            m11082().println("SLF4J(D): ".concat(str));
+            m11083().println("SLF4J(D): ".concat(str));
         }
     }
 }

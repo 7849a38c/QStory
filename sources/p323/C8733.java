@@ -1,45 +1,81 @@
 package p323;
 
-import android.content.Context;
-import android.view.LayoutInflater;
+import android.graphics.Rect;
 import android.view.View;
-import android.view.ViewGroup;
-import android.widget.ImageView;
 import androidx.recyclerview.widget.AbstractC2484;
+import androidx.recyclerview.widget.AbstractC2537;
+import androidx.recyclerview.widget.C2525;
+import androidx.recyclerview.widget.RecyclerView;
 import com.bumptech.glide.AbstractC3056;
-import com.bumptech.glide.C3061;
-import com.bumptech.glide.ComponentCallbacks2C3057;
-import com.davemorrissey.labs.subscaleview.R;
-import java.io.File;
-import p035.AbstractC6336;
-import p217.AbstractC7964;
-import p315.C8668;
-import p324.C8741;
 
-/* JADX INFO: renamed from: 飘花落叶言苏世兰楪哲子.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏世兰楪哲子.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8733 extends AbstractC7964 {
-    @Override // p217.AbstractC7964
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final AbstractC2484 mo13415(Context context, ViewGroup viewGroup, int i) {
-        AbstractC3056.m6668(-3540495801277238963L);
-        AbstractC3056.m6668(-3540420970062040755L);
-        View viewInflate = LayoutInflater.from(context).inflate(R.layout.item_sticker_image, viewGroup, false);
-        AbstractC3056.m6668(-3540553907889786547L);
-        viewInflate.getClass();
-        return new C8668(viewInflate);
+public final class C8733 extends AbstractC2537 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f24626;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f24627;
+
+    public /* synthetic */ C8733(int i, int i2) {
+        this.f24627 = i2;
+        this.f24626 = i;
     }
 
-    @Override // p217.AbstractC7964
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
-    public final void mo13417(AbstractC2484 abstractC2484, int i, Object obj) {
-        C8668 c8668 = (C8668) abstractC2484;
-        C8741 c8741 = (C8741) obj;
-        AbstractC3056.m6668(-3540420957177138867L);
-        if (c8741 == null) {
-            return;
+    @Override // androidx.recyclerview.widget.AbstractC2537
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final void mo4869(Rect rect, View view, RecyclerView recyclerView, C2525 c2525) {
+        int i = this.f24627;
+        int i2 = this.f24626;
+        switch (i) {
+            case 0:
+                AbstractC3056.m6668(-3937832476135916967L);
+                rect.getClass();
+                AbstractC3056.m6668(-3937690364258026919L);
+                view.getClass();
+                AbstractC3056.m6668(-3937690699265476007L);
+                AbstractC3056.m6668(-3937648213448983975L);
+                c2525.getClass();
+                AbstractC2484 abstractC2484M4679 = RecyclerView.m4679(view);
+                int absoluteAdapterPosition = abstractC2484M4679 != null ? abstractC2484M4679.getAbsoluteAdapterPosition() : -1;
+                int i3 = absoluteAdapterPosition % 4;
+                rect.left = i2 - ((i3 * i2) / 4);
+                rect.right = ((i3 + 1) * i2) / 4;
+                if (absoluteAdapterPosition < 4) {
+                    rect.top = i2;
+                }
+                rect.bottom = i2;
+                break;
+            case 1:
+                rect.getClass();
+                view.getClass();
+                c2525.getClass();
+                AbstractC2484 abstractC2484M46792 = RecyclerView.m4679(view);
+                if ((abstractC2484M46792 != null ? abstractC2484M46792.getAbsoluteAdapterPosition() : -1) != -1) {
+                    int i4 = i2 / 2;
+                    rect.left = i4;
+                    rect.right = i4;
+                    rect.top = i4;
+                    rect.bottom = i4;
+                    break;
+                }
+                break;
+            default:
+                rect.getClass();
+                view.getClass();
+                c2525.getClass();
+                AbstractC2484 abstractC2484M46793 = RecyclerView.m4679(view);
+                if ((abstractC2484M46793 != null ? abstractC2484M46793.getAbsoluteAdapterPosition() : -1) != -1) {
+                    int i5 = i2 / 2;
+                    rect.left = i5;
+                    rect.right = i5;
+                    rect.top = i5;
+                    rect.bottom = i5;
+                    break;
+                }
+                break;
         }
-        ((C3061) ComponentCallbacks2C3057.m6720(AbstractC6336.f17458).m6754(new File(c8741.f24647)).m6554()).m6744((ImageView) c8668.m14340(R.id.iv_sticker_img));
     }
 }

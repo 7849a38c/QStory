@@ -6,24 +6,24 @@ import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
 import java.lang.reflect.Proxy;
 import java.util.ArrayList;
-import p007.AbstractC6133;
-import p010.AbstractC6151;
-import p032.AbstractC6314;
-import p032.C6312;
+import p007.AbstractC6136;
+import p010.AbstractC6154;
+import p032.AbstractC6318;
+import p032.C6316;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class QQNTSendMsgUtils {
     public static void forwardMsg(ArrayList<Long> arrayList, Object obj, ArrayList<Object> arrayList2) {
-        Object objM11554 = AbstractC6133.m11554(-3540459521688489651L);
-        Class clsM11833 = AbstractC6314.m11833(AbstractC3056.m6668(-3540460350617177779L));
-        C6312 c6312M11821 = C6312.m11821(objM11554.getClass());
-        Class[] clsArr = {ArrayList.class, AbstractC6314.m11833(AbstractC3056.m6668(-3540513286089100979L)), ArrayList.class, ArrayList.class, clsM11833};
-        C1245 c1245 = c6312M11821.f17407;
+        Object objM11554 = AbstractC6136.m11554(-3937654484101236135L);
+        Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937653672352417191L));
+        C6316 c6316M11826 = C6316.m11826(objM11554.getClass());
+        Class[] clsArr = {ArrayList.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), ArrayList.class, ArrayList.class, clsM11838};
+        C1245 c1245 = c6316M11826.f17409;
         c1245.f3618 = clsArr;
         c1245.f3616 = Void.TYPE;
-        c6312M11821.f17407.f3617 = AbstractC3056.m6668(-3540429383902973619L);
-        c6312M11821.m11823(objM11554, arrayList, obj, arrayList2, null, Proxy.newProxyInstance(AbstractC6314.f17409, new Class[]{clsM11833}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.1
+        c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937631570450711975L);
+        c6316M11826.m11828(objM11554, arrayList, obj, arrayList2, null, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{clsM11838}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.1
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj2, Method method, Object[] objArr) {
                 return null;
@@ -68,21 +68,21 @@ public class QQNTSendMsgUtils {
 
     public static void sendMsg(Object obj, ArrayList arrayList) {
         if (obj == null) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540458426471829171L));
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937653397474510247L));
             return;
         }
         if (arrayList == null) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540458349162417843L));
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937653320165098919L));
             return;
         }
-        Object objM11554 = AbstractC6133.m11554(-3540459521688489651L);
-        C6312 c6312M11821 = C6312.m11821(objM11554.getClass());
-        Class[] clsArr = {AbstractC6314.m11833(AbstractC3056.m6668(-3540513286089100979L)), ArrayList.class, AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))};
-        C1245 c1245 = c6312M11821.f17407;
+        Object objM11554 = AbstractC6136.m11554(-3937654484101236135L);
+        C6316 c6316M11826 = C6316.m11826(objM11554.getClass());
+        Class[] clsArr = {AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), ArrayList.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))};
+        C1245 c1245 = c6316M11826.f17409;
         c1245.f3618 = clsArr;
         c1245.f3616 = Void.TYPE;
-        c6312M11821.f17407.f3617 = AbstractC3056.m6668(-3540516765012610739L);
-        c6312M11821.m11823(objM11554, obj, arrayList, Proxy.newProxyInstance(AbstractC6314.f17409, new Class[]{AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.2
+        c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579786030024103L);
+        c6316M11826.m11828(objM11554, obj, arrayList, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.2
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj2, Method method, Object[] objArr) {
                 return null;
@@ -116,21 +116,21 @@ public class QQNTSendMsgUtils {
 
     public static void sendMsg(Object obj, ArrayList arrayList, final IOperateCallback iOperateCallback) {
         if (obj == null) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540458426471829171L));
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937653397474510247L));
             return;
         }
         if (arrayList == null) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540458349162417843L));
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937653320165098919L));
             return;
         }
-        Object objM11554 = AbstractC6133.m11554(-3540459521688489651L);
-        C6312 c6312M11821 = C6312.m11821(objM11554.getClass());
-        Class[] clsArr = {AbstractC6314.m11833(AbstractC3056.m6668(-3540513286089100979L)), ArrayList.class, AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))};
-        C1245 c1245 = c6312M11821.f17407;
+        Object objM11554 = AbstractC6136.m11554(-3937654484101236135L);
+        C6316 c6316M11826 = C6316.m11826(objM11554.getClass());
+        Class[] clsArr = {AbstractC6318.m11838(AbstractC3056.m6668(-3937563181686457767L)), ArrayList.class, AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))};
+        C1245 c1245 = c6316M11826.f17409;
         c1245.f3618 = clsArr;
         c1245.f3616 = Void.TYPE;
-        c6312M11821.f17407.f3617 = AbstractC3056.m6668(-3540516765012610739L);
-        c6312M11821.m11823(objM11554, obj, arrayList, Proxy.newProxyInstance(AbstractC6314.f17409, new Class[]{AbstractC6314.m11833(AbstractC3056.m6668(-3540513999053672115L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.3
+        c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937579786030024103L);
+        c6316M11826.m11828(objM11554, obj, arrayList, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{AbstractC6318.m11838(AbstractC3056.m6668(-3937562726419924391L))}, new InvocationHandler() { // from class: lin.xposed.hook.util.qq.QQNTSendMsgUtils.3
             @Override // java.lang.reflect.InvocationHandler
             public Object invoke(Object obj2, Method method, Object[] objArr) {
                 iOperateCallback.onResult(((Integer) objArr[0]).intValue(), (String) objArr[1]);

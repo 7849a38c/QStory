@@ -1,35 +1,70 @@
 package p291;
 
-import com.alibaba.fastjson2.JSONException;
+import com.alibaba.fastjson2.AbstractC2896;
+import com.alibaba.fastjson2.C2941;
+import java.lang.reflect.Field;
 import java.lang.reflect.InvocationTargetException;
-import p251.C8173;
+import java.lang.reflect.Method;
+import java.lang.reflect.Type;
+import java.util.Locale;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8445 extends AbstractC8438 {
-    @Override // p291.AbstractC8499
+public final class C8445 extends AbstractC8508 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public final /* synthetic */ int f23359;
+
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C8445(String str, int i, long j, String str2, Locale locale, String str3, Type type, Class cls, Field field, Method method, int i2) {
+        super(str, i, j, str2, locale, str3, type, cls, field, method, 1);
+        this.f23359 = i2;
+    }
+
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13974(Object obj) {
-        String str = this.f23625;
-        try {
-            return this.f23610.invoke(obj, null);
-        } catch (IllegalAccessException e) {
-            e = e;
-            C8173.m13645("invoke getter method error, ", str, e);
-            return null;
-        } catch (IllegalArgumentException e2) {
-            e = e2;
-            C8173.m13645("invoke getter method error, ", str, e);
-            return null;
-        } catch (InvocationTargetException e3) {
-            e = e3;
-            Throwable cause = e.getCause();
-            String str2 = "invoke getter method error, " + str;
-            if (cause != null) {
-                e = cause;
-            }
-            throw new JSONException(str2, e);
+    public final Object mo13976(Object obj) {
+        switch (this.f23359) {
+            case 0:
+                try {
+                    return this.f23612.invoke(obj, null);
+                } catch (IllegalAccessException | IllegalArgumentException | InvocationTargetException e) {
+                    C2941.m6343("invoke getter method error, ", this.f23627, e);
+                    return null;
+                }
+            default:
+                throw null;
+        }
+    }
+
+    @Override // p291.AbstractC8508, p291.AbstractC8502
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
+    public void mo13979(AbstractC2896 abstractC2896, Object obj) {
+        switch (this.f23359) {
+            case 1:
+                throw null;
+            default:
+                super.mo13979(abstractC2896, obj);
+                return;
+        }
+    }
+
+    @Override // p291.AbstractC8508, p291.AbstractC8502
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
+        switch (this.f23359) {
+            case 1:
+                try {
+                    throw null;
+                } catch (RuntimeException e) {
+                    if (abstractC2896.m6026()) {
+                        return false;
+                    }
+                    throw e;
+                }
+            default:
+                return super.mo13980(abstractC2896, obj);
         }
     }
 }

@@ -15,13 +15,13 @@ import androidx.compose.ui.layout.InterfaceC1653;
 import androidx.compose.ui.text.input.C2004;
 import androidx.compose.ui.unit.LayoutDirection;
 import kotlin.C5175;
-import p052.InterfaceC6554;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0657 implements InterfaceC6554 {
+public final /* synthetic */ class C0657 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final /* synthetic */ Object f1833;
@@ -46,7 +46,7 @@ public final /* synthetic */ class C0657 implements InterfaceC6554 {
         this.f1833 = iArr;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int iM3847;
         int i = this.f1837;
@@ -99,7 +99,7 @@ public final /* synthetic */ class C0657 implements InterfaceC6554 {
                 C1241 c1241 = (C1241) obj3;
                 C0252 c0252 = (C0252) obj2;
                 if (obj == ((C1362) obj4)) {
-                    C5880.m11233("A derived state calculation cannot read itself");
+                    C5919.m11250("A derived state calculation cannot read itself");
                     return null;
                 }
                 if (obj instanceof InterfaceC1257) {

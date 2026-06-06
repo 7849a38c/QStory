@@ -1,75 +1,37 @@
 package p388;
 
 import androidx.activity.AbstractC0053;
+import java.util.List;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
-import p267.InterfaceC8261;
+import p267.InterfaceC8264;
+import top.suzhelan.plugin.sdk.online.entity.Message;
 
-/* JADX INFO: renamed from: 飘花落叶言苏楪兰哲子世.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏楪兰哲子世.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\u0018\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u000e\n\u0002\b\u0012\b\u0086\b\u0018\u00002\u00020\u0001R\u001a\u0010\u0007\u001a\u00020\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0003\u0010\u0004\u001a\u0004\b\u0005\u0010\u0006R\u001a\u0010\f\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0005\u0010\t\u001a\u0004\b\n\u0010\u000bR\u001a\u0010\u000e\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\n\u0010\t\u001a\u0004\b\r\u0010\u000bR\u001a\u0010\u0010\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\r\u0010\t\u001a\u0004\b\u000f\u0010\u000bR\u001a\u0010\u0012\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u000f\u0010\t\u001a\u0004\b\u0011\u0010\u000bR\u001a\u0010\u0014\u001a\u00020\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0013\u0010\u0004\u001a\u0004\b\u0013\u0010\u0006R\u001a\u0010\u0017\u001a\u00020\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0015\u0010\u0004\u001a\u0004\b\u0016\u0010\u0006R\u001a\u0010\u0019\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0018\u0010\t\u001a\u0004\b\u0015\u0010\u000b¨\u0006\u001a"}, d2 = {"L飘花落叶言苏楪兰哲子世/飘花落叶言子楪世苏哲兰;", "", "", "飘花落叶言子楪世苏哲兰", "I", "飘花落叶言子楪世苏兰哲", "()I", "commentId", "", "Ljava/lang/String;", "飘花落叶言子楪世哲苏兰", "()Ljava/lang/String;", "content", "飘花落叶言子楪世哲兰苏", "createdAt", "飘花落叶言子楪世兰苏哲", "nickname", "getPluginId", "pluginId", "飘花落叶言子楪世兰哲苏", "replyId", "飘花落叶言子楪苏世哲兰", "getStatus", "status", "飘花落叶言子楪苏世兰哲", "uin", "online-plugin-sdk_release"}, k = 1, mv = {2, 3, 0}, xi = 48)
+@Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010 \n\u0002\u0018\u0002\n\u0002\b\u0004\n\u0002\u0010\b\n\u0002\b\f\b\u0086\b\u0018\u00002\u00020\u0001R \u0010\u0007\u001a\b\u0012\u0004\u0012\u00020\u00030\u00028\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0004\u0010\u0005\u001a\u0004\b\u0004\u0010\u0006R\u001a\u0010\r\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\t\u0010\n\u001a\u0004\b\u000b\u0010\fR\u001a\u0010\u000e\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u000b\u0010\n\u001a\u0004\b\t\u0010\fR\u001a\u0010\u0011\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u000f\u0010\n\u001a\u0004\b\u0010\u0010\fR\u001a\u0010\u0013\u001a\u00020\b8\u0006X\u0087\u0004¢\u0006\f\n\u0004\b\u0012\u0010\n\u001a\u0004\b\u000f\u0010\f¨\u0006\u0014"}, d2 = {"L飘花落叶言苏楪兰哲子世/飘花落叶言子楪世哲兰苏;", "", "", "Ltop/suzhelan/plugin/sdk/online/entity/Message;", "飘花落叶言子楪世苏哲兰", "Ljava/util/List;", "()Ljava/util/List;", "list", "", "飘花落叶言子楪世苏兰哲", "I", "飘花落叶言子楪世哲苏兰", "()I", "total", "page", "飘花落叶言子楪世哲兰苏", "getPageSize", "pageSize", "飘花落叶言子楪世兰苏哲", "totalPages", "online-plugin-sdk_release"}, k = 1, mv = {2, 3, 0}, xi = 48)
 public final /* data */ class C9102 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("replyId")
-    private final int replyId;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("pluginId")
-    private final String pluginId;
+    @InterfaceC8264("totalPages")
+    private final int totalPages;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("nickname")
-    private final String nickname;
+    @InterfaceC8264("pageSize")
+    private final int pageSize;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("createdAt")
-    private final String createdAt;
+    @InterfaceC8264("page")
+    private final int page;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("content")
-    private final String content;
+    @InterfaceC8264("total")
+    private final int total;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("commentId")
-    private final int commentId;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("uin")
-    private final String uin;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters and from kotlin metadata */
-    @InterfaceC8261("status")
-    private final int status;
-
-    public C9102(int i, String str, String str2, String str3, String str4, int i2, int i3, String str5) {
-        this.commentId = i;
-        this.content = str;
-        this.createdAt = str2;
-        this.nickname = str3;
-        this.pluginId = str4;
-        this.replyId = i2;
-        this.status = i3;
-        this.uin = str5;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C9102 m14631(C9102 c9102, String str) {
-        int i = c9102.commentId;
-        String str2 = c9102.createdAt;
-        String str3 = c9102.nickname;
-        String str4 = c9102.pluginId;
-        int i2 = c9102.replyId;
-        int i3 = c9102.status;
-        String str5 = c9102.uin;
-        str2.getClass();
-        str3.getClass();
-        str4.getClass();
-        str5.getClass();
-        return new C9102(i, str, str2, str3, str4, i2, i3, str5);
-    }
+    @InterfaceC8264("list")
+    private final List<Message> list;
 
     public final boolean equals(Object obj) {
         if (this == obj) {
@@ -79,66 +41,48 @@ public final /* data */ class C9102 {
             return false;
         }
         C9102 c9102 = (C9102) obj;
-        return this.commentId == c9102.commentId && AbstractC4394.m8917(this.content, c9102.content) && AbstractC4394.m8917(this.createdAt, c9102.createdAt) && AbstractC4394.m8917(this.nickname, c9102.nickname) && AbstractC4394.m8917(this.pluginId, c9102.pluginId) && this.replyId == c9102.replyId && this.status == c9102.status && AbstractC4394.m8917(this.uin, c9102.uin);
+        return AbstractC4394.m8917(this.list, c9102.list) && this.total == c9102.total && this.page == c9102.page && this.pageSize == c9102.pageSize && this.totalPages == c9102.totalPages;
     }
 
     public final int hashCode() {
-        return this.uin.hashCode() + AbstractC0053.m143(this.status, AbstractC0053.m143(this.replyId, AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(AbstractC6133.m11539(Integer.hashCode(this.commentId) * 31, 31, this.content), 31, this.createdAt), 31, this.nickname), 31, this.pluginId), 31), 31);
+        return Integer.hashCode(this.totalPages) + AbstractC0053.m143(this.pageSize, AbstractC0053.m143(this.page, AbstractC0053.m143(this.total, this.list.hashCode() * 31, 31), 31), 31);
     }
 
     public final String toString() {
-        int i = this.commentId;
-        String str = this.content;
-        String str2 = this.createdAt;
-        String str3 = this.nickname;
-        String str4 = this.pluginId;
-        int i2 = this.replyId;
-        int i3 = this.status;
-        String str5 = this.uin;
-        StringBuilder sb = new StringBuilder("Comment(commentId=");
+        List<Message> list = this.list;
+        int i = this.total;
+        int i2 = this.page;
+        int i3 = this.pageSize;
+        int i4 = this.totalPages;
+        StringBuilder sb = new StringBuilder("MessageListResponse(list=");
+        sb.append(list);
+        sb.append(", total=");
         sb.append(i);
-        sb.append(", content=");
-        sb.append(str);
-        sb.append(", createdAt=");
-        AbstractC6133.m11530(sb, str2, ", nickname=", str3, ", pluginId=");
-        sb.append(str4);
-        sb.append(", replyId=");
+        sb.append(", page=");
         sb.append(i2);
-        sb.append(", status=");
+        sb.append(", pageSize=");
         sb.append(i3);
-        sb.append(", uin=");
-        sb.append(str5);
-        sb.append(")");
-        return sb.toString();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters and from getter */
-    public final int getReplyId() {
-        return this.replyId;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters and from getter */
-    public final String getNickname() {
-        return this.nickname;
+        sb.append(", totalPages=");
+        return AbstractC0053.m147(sb, ")", i4);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters and from getter */
-    public final String getCreatedAt() {
-        return this.createdAt;
+    public final int getTotalPages() {
+        return this.totalPages;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters and from getter */
-    public final String getContent() {
-        return this.content;
+    public final int getTotal() {
+        return this.total;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters and from getter */
-    public final int getCommentId() {
-        return this.commentId;
+    public final int getPage() {
+        return this.page;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters and from getter */
-    public final String getUin() {
-        return this.uin;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters and from getter */
+    public final List getList() {
+        return this.list;
     }
 }

@@ -30,30 +30,30 @@ import org.apache.commons.io.filefilter.AgeFileFilter;
 import org.apache.commons.io.filefilter.EmptyFileFilter;
 import org.apache.commons.io.filefilter.HiddenFileFilter;
 import org.apache.commons.io.filefilter.SizeFileFilter;
-import p010.AbstractC6151;
-import p026.InterfaceC6290;
-import p032.AbstractC6313;
-import p032.AbstractC6314;
-import p037.C6357;
-import p038.C6369;
-import p038.C6412;
-import p038.CallableC6390;
-import p217.AbstractC7964;
-import p217.InterfaceC7959;
-import p257.C8236;
-import p319.C8700;
-import p319.RunnableC8686;
-import p324.C8735;
-import p324.C8741;
-import p324.C8743;
-import p358.InterfaceC8912;
+import p010.AbstractC6154;
+import p026.InterfaceC6294;
+import p032.AbstractC6317;
+import p032.AbstractC6318;
+import p037.C6360;
+import p038.C6372;
+import p038.C6415;
+import p038.CallableC6393;
+import p217.AbstractC7968;
+import p217.InterfaceC7963;
+import p257.C8239;
+import p319.C8703;
+import p319.RunnableC8689;
+import p324.C8738;
+import p324.C8744;
+import p324.C8746;
+import p358.InterfaceC8915;
 import top.suzhelan.qstory.hook.item.stickerpanel.StickerPanelSettingsConfig$SortMode;
 import top.suzhelan.qstory.ui.views.DialogXRecycleView;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC2170, InterfaceC2205, InterfaceC6290, InterfaceC7959, InterfaceC8912 {
+public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC2170, InterfaceC2205, InterfaceC6294, InterfaceC7963, InterfaceC8915 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f1894;
@@ -70,7 +70,7 @@ public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC21
         this.f1895 = obj2;
     }
 
-    @Override // p358.InterfaceC8912
+    @Override // p358.InterfaceC8915
     public Object get() {
         int i = this.f1896;
         Object obj = this.f1895;
@@ -97,48 +97,48 @@ public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC21
         }
     }
 
-    @Override // p217.InterfaceC7959
+    @Override // p217.InterfaceC7963
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public void mo1468(AbstractC7964 abstractC7964, View view, int i) {
-        C8700 c8700 = (C8700) this.f1894;
-        C8236 c8236 = (C8236) this.f1895;
-        AbstractC3056.m6668(-3540562957385879219L);
-        AbstractC3056.m6668(-3540420927112367795L);
-        C8741 c8741 = (C8741) abstractC7964.f22043.get(i);
-        c8700.getClass();
+    public void mo1468(AbstractC7968 abstractC7968, View view, int i) {
+        C8703 c8703 = (C8703) this.f1894;
+        C8239 c8239 = (C8239) this.f1895;
+        AbstractC3056.m6668(-3937831088861480359L);
+        AbstractC3056.m6668(-3937690725035279783L);
+        C8744 c8744 = (C8744) abstractC7968.f22045.get(i);
+        c8703.getClass();
         try {
-            Object objCreateEmojiElement = CreateElement.createEmojiElement(c8741.f24647);
-            Object objM11826 = AbstractC6313.m11826(AbstractC6314.m11833(AbstractC3056.m6668(-3540518178056851123L)), AbstractC3056.m6668(-3540532965629251251L), objCreateEmojiElement);
-            AbstractC6313.m11832(objM11826, AbstractC3056.m6668(-3540516661933395635L), AbstractC3056.m6668(-3540471311373717171L));
+            Object objCreateEmojiElement = CreateElement.createEmojiElement(c8744.f24649);
+            Object objM11831 = AbstractC6317.m11831(AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L)), AbstractC3056.m6668(-3937581143239689639L), objCreateEmojiElement);
+            AbstractC6317.m11837(objM11831, AbstractC3056.m6668(-3937579751670285735L), AbstractC3056.m6668(-3937589935037744551L));
             int i2 = 1;
-            AbstractC6313.m11832(objM11826, AbstractC3056.m6668(-3540563030400323251L), 1);
-            AbstractC6313.m11832(objM11826, AbstractC3056.m6668(-3540516563149147827L), 0);
+            AbstractC6317.m11837(objM11831, AbstractC3056.m6668(-3937831153285989799L), 1);
+            AbstractC6317.m11837(objM11831, AbstractC3056.m6668(-3937579592756495783L), 0);
             ArrayList arrayList = new ArrayList();
             arrayList.add(objCreateEmojiElement);
             QQNTSendMsgUtils.sendMsg(QQSessionUtils.getCurrentContact(), arrayList);
-            C8735 c8735 = C8735.f24637;
-            String str = c8741.f24647;
-            c8735.getClass();
-            C8735.m14402(str);
-            C8743.f24648.getClass();
-            if (C8743.m14412() == StickerPanelSettingsConfig$SortMode.RECENT_USAGE) {
-                String strM14405 = C8735.m14405();
-                if (!AbstractC5143.m10164(strM14405)) {
-                    c8700.m14383(strM14405);
-                    DialogXRecycleView dialogXRecycleView = c8700.f24540;
+            C8738 c8738 = C8738.f24639;
+            String str = c8744.f24649;
+            c8738.getClass();
+            C8738.m14404(str);
+            C8746.f24650.getClass();
+            if (C8746.m14414() == StickerPanelSettingsConfig$SortMode.RECENT_USAGE) {
+                String strM14407 = C8738.m14407();
+                if (!AbstractC5143.m10164(strM14407)) {
+                    c8703.m14385(strM14407);
+                    DialogXRecycleView dialogXRecycleView = c8703.f24542;
                     if (dialogXRecycleView != null) {
-                        dialogXRecycleView.post(new RunnableC8686(c8700, i2));
+                        dialogXRecycleView.post(new RunnableC8689(c8703, i2));
                     }
                 }
             }
         } catch (Exception e) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540562996040584883L) + e.getMessage());
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937831187645728167L) + e.getMessage());
         }
-        C8743.f24648.getClass();
-        if (C8743.m14411()) {
+        C8746.f24650.getClass();
+        if (C8746.m14413()) {
             return;
         }
-        c8236.m13745();
+        c8239.m13747();
     }
 
     @Override // androidx.compose.runtime.InterfaceC1342
@@ -154,7 +154,7 @@ public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC21
         return c0730.f2051;
     }
 
-    @Override // p026.InterfaceC6290
+    @Override // p026.InterfaceC6294
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public void mo1469(XC_MethodHook.MethodHookParam methodHookParam) throws IllegalAccessException, InvocationTargetException {
         int i = this.f1896;
@@ -163,15 +163,15 @@ public final /* synthetic */ class C0679 implements InterfaceC1342, InterfaceC21
         switch (i) {
             case 3:
                 Object objInvoke = ((Method) obj).invoke(methodHookParam.thisObject, null);
-                Object objM11914 = C6357.m11914(objInvoke, AbstractC3056.m6668(-3540515330493533875L), R.mipmap.ic_launcher_round, new CallableC6390((C6412) obj2, objInvoke, 0));
+                Object objM11913 = C6360.m11913(objInvoke, AbstractC3056.m6668(-3937563508103972263L), R.mipmap.ic_launcher_round, new CallableC6393((C6415) obj2, objInvoke, 0));
                 List list = (List) methodHookParam.getResult();
                 ArrayList arrayList = new ArrayList();
-                arrayList.add(objM11914);
+                arrayList.add(objM11913);
                 arrayList.addAll(list);
                 methodHookParam.setResult(arrayList);
                 break;
             default:
-                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC2346((C6369) obj2, methodHookParam.thisObject, (Method) obj, 9), 200L);
+                new Handler(Looper.getMainLooper()).postDelayed(new RunnableC2346((C6372) obj2, methodHookParam.thisObject, (Method) obj, 9), 200L);
                 break;
         }
     }

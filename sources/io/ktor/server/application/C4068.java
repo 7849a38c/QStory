@@ -8,10 +8,10 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.InterfaceC4360;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: io.ktor.server.application.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4068 implements InterfaceC4354 {
 
@@ -22,9 +22,9 @@ public final class C4068 implements InterfaceC4354 {
     public static final C4071 f12359 = new C4071();
 
     @Override // kotlin.coroutines.InterfaceC4359
-    public final Object fold(Object obj, InterfaceC6550 interfaceC6550) {
-        interfaceC6550.getClass();
-        return interfaceC6550.invoke(obj, this);
+    public final Object fold(Object obj, InterfaceC6553 interfaceC6553) {
+        interfaceC6553.getClass();
+        return interfaceC6553.invoke(obj, this);
     }
 
     @Override // kotlin.coroutines.InterfaceC4359

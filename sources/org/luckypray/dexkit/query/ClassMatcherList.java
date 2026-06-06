@@ -5,9 +5,9 @@ import java.util.Collection;
 import kotlin.Metadata;
 import net.bytebuddy.description.method.MethodDescription;
 import org.luckypray.dexkit.query.matchers.C5708;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u00004\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\b\u0002\n\u0002\u0010\b\n\u0002\b\u0002\n\u0002\u0010\u001e\n\u0002\b\u0005\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u0012\u0012\u0004\u0012\u00020\u00020\u0001j\b\u0012\u0004\u0012\u00020\u0002`\u00032\u00020\u0004B\t\b\u0016¢\u0006\u0004\b\u0005\u0010\u0006B\u0011\b\u0016\u0012\u0006\u0010\b\u001a\u00020\u0007¢\u0006\u0004\b\u0005\u0010\tB\u0017\b\u0016\u0012\f\u0010\u000b\u001a\b\u0012\u0004\u0012\u00020\u00020\n¢\u0006\u0004\b\u0005\u0010\fJ\u0015\u0010\u000e\u001a\u00020\u00002\u0006\u0010\r\u001a\u00020\u0002¢\u0006\u0004\b\u000e\u0010\u000fJ!\u0010\u0013\u001a\u00020\u00002\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\u0004\b\u0013\u0010\u0014J!\u0010\u000e\u001a\u00020\u00002\u0012\u0010\u0012\u001a\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00110\u0010¢\u0006\u0004\b\u000e\u0010\u0014¨\u0006\u0015"}, d2 = {"Lorg/luckypray/dexkit/query/ClassMatcherList;", "Ljava/util/ArrayList;", "Lorg/luckypray/dexkit/query/matchers/飘花落叶言子楪世苏哲兰;", "Lkotlin/collections/ArrayList;", "", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "", "initialCapacity", "(I)V", "", "elements", "(Ljava/util/Collection;)V", "matcher", "match", "(Lorg/luckypray/dexkit/query/matchers/飘花落叶言子楪世苏哲兰;)Lorg/luckypray/dexkit/query/ClassMatcherList;", "Lkotlin/Function1;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "init", "add", "(L飘花落叶言世子哲楪兰苏/飘花落叶言子楪苏兰哲世;)Lorg/luckypray/dexkit/query/ClassMatcherList;", "dexkit-android_release"}, k = 1, mv = {1, 5, 1}, xi = 48)
 public final class ClassMatcherList extends ArrayList<C5708> {
@@ -17,7 +17,7 @@ public final class ClassMatcherList extends ArrayList<C5708> {
         collection.getClass();
     }
 
-    public final ClassMatcherList add(InterfaceC6554 init) {
+    public final ClassMatcherList add(InterfaceC6557 init) {
         init.getClass();
         C5708 c5708 = new C5708();
         init.invoke(c5708);
@@ -53,7 +53,7 @@ public final class ClassMatcherList extends ArrayList<C5708> {
         return -1;
     }
 
-    public final ClassMatcherList match(InterfaceC6554 init) {
+    public final ClassMatcherList match(InterfaceC6557 init) {
         init.getClass();
         C5708 c5708 = new C5708();
         init.invoke(c5708);

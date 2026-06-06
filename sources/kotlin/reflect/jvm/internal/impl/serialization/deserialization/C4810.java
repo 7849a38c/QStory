@@ -4,11 +4,11 @@ import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Type;
 import kotlin.reflect.jvm.internal.impl.name.C4687;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.C4777;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4810 implements InterfaceC6554 {
+public final class C4810 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final C4810 f14024 = new C4810();
@@ -19,7 +19,7 @@ public final class C4810 implements InterfaceC6554 {
     public /* synthetic */ C4810() {
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         switch (this.f14025) {
             case 0:

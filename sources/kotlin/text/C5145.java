@@ -1,21 +1,21 @@
 package kotlin.text;
 
-import p048.C6515;
+import p048.C6518;
 
 /* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5145 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6515 f14689;
+    public final C6518 f14689;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final String f14690;
 
-    public C5145(String str, C6515 c6515) {
+    public C5145(String str, C6518 c6518) {
         this.f14690 = str;
-        this.f14689 = c6515;
+        this.f14689 = c6518;
     }
 
     public final boolean equals(Object obj) {

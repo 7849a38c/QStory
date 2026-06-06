@@ -7,10 +7,10 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p112.C7325;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0901 implements InterfaceC5317 {
 
@@ -27,12 +27,12 @@ public final class C0901 implements InterfaceC5317 {
 
     @Override // kotlinx.coroutines.flow.InterfaceC5317
     public final Object emit(Object obj, InterfaceC4356 interfaceC4356) {
-        long j = ((C7325) obj).f19545;
+        long j = ((C7328) obj).f19546;
         C0331 c0331 = this.f2552;
-        long j2 = ((C7325) c0331.m1032()).f19545 & 9223372034707292159L;
+        long j2 = ((C7328) c0331.m1032()).f19546 & 9223372034707292159L;
         C5175 c5175 = C5175.f14739;
-        if (j2 == 9205357640488583168L || (9223372034707292159L & j) == 9205357640488583168L || Float.intBitsToFloat((int) (((C7325) c0331.m1032()).f19545 & 4294967295L)) == Float.intBitsToFloat((int) (j & 4294967295L))) {
-            Object objM1030 = c0331.m1030(new C7325(j), interfaceC4356);
+        if (j2 == 9205357640488583168L || (9223372034707292159L & j) == 9205357640488583168L || Float.intBitsToFloat((int) (((C7328) c0331.m1032()).f19546 & 4294967295L)) == Float.intBitsToFloat((int) (j & 4294967295L))) {
+            Object objM1030 = c0331.m1030(new C7328(j), interfaceC4356);
             return objM1030 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM1030 : c5175;
         }
         AbstractC5398.m10473(this.f2551, null, null, new SelectionMagnifierKt$rememberAnimatedMagnifierPosition$1$1$2$1(c0331, j, null), 3);

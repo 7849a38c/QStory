@@ -2,11 +2,11 @@ package kotlinx.coroutines.internal;
 
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.reflect.jvm.internal.impl.descriptors.C4484;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5351 {
 
@@ -25,7 +25,7 @@ public abstract class AbstractC5351 {
     private volatile /* synthetic */ Object _prev$volatile;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f14924 = unsafe.objectFieldOffset(AbstractC5351.class.getDeclaredField("_next$volatile"));
         f14923 = AtomicReferenceFieldUpdater.newUpdater(AbstractC5351.class, Object.class, "_prev$volatile");
         f14922 = unsafe.objectFieldOffset(AbstractC5351.class.getDeclaredField("_prev$volatile"));
@@ -38,13 +38,13 @@ public abstract class AbstractC5351 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final AbstractC5351 m10349() {
         f14923.getClass();
-        return (AbstractC5351) AbstractC8498.f23598.getObjectVolatile(this, f14922);
+        return (AbstractC5351) AbstractC8501.f23600.getObjectVolatile(this, f14922);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final Object m10350() {
         f14925.getClass();
-        return AbstractC8498.f23598.getObjectVolatile(this, f14924);
+        return AbstractC8501.f23600.getObjectVolatile(this, f14924);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -61,7 +61,7 @@ public abstract class AbstractC5351 {
         AbstractC5351 abstractC5351M10349 = m10349();
         while (abstractC5351M10349 != null && abstractC5351M10349.mo10355()) {
             f14923.getClass();
-            abstractC5351M10349 = (AbstractC5351) AbstractC8498.f23598.getObjectVolatile(abstractC5351M10349, f14922);
+            abstractC5351M10349 = (AbstractC5351) AbstractC8501.f23600.getObjectVolatile(abstractC5351M10349, f14922);
         }
         return abstractC5351M10349;
     }
@@ -69,7 +69,7 @@ public abstract class AbstractC5351 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void m10353() {
         f14923.getClass();
-        AbstractC8498.f23598.putObjectVolatile(this, f14922, (Object) null);
+        AbstractC8501.f23600.putObjectVolatile(this, f14922, (Object) null);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
@@ -77,7 +77,7 @@ public abstract class AbstractC5351 {
         C4484 c4484 = AbstractC5352.f14931;
         while (true) {
             f14925.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14924;
             AbstractC5351 abstractC5351 = this;
             if (unsafe.compareAndSwapObject(abstractC5351, j, (Object) null, c4484)) {
@@ -114,12 +114,12 @@ public abstract class AbstractC5351 {
             } while (abstractC5351M10351 != null);
             while (true) {
                 f14923.getClass();
-                Unsafe unsafe2 = AbstractC8498.f23598;
+                Unsafe unsafe2 = AbstractC8501.f23600;
                 long j = f14922;
                 Object objectVolatile = unsafe2.getObjectVolatile(abstractC5351, j);
                 AbstractC5351 abstractC53512 = ((AbstractC5351) objectVolatile) == null ? null : abstractC5351M10352;
                 do {
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     if (unsafe.compareAndSwapObject(abstractC5351, f14922, objectVolatile, abstractC53512)) {
                         break;
                     }
@@ -141,7 +141,7 @@ public abstract class AbstractC5351 {
     public final boolean m10357(AbstractC5360 abstractC5360) {
         while (true) {
             f14925.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f14924;
             AbstractC5351 abstractC5351 = this;
             AbstractC5360 abstractC53602 = abstractC5360;

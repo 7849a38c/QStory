@@ -14,12 +14,12 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.BitSet;
 import java.util.WeakHashMap;
-import p124.C7409;
-import p155.C7602;
-import p316.C8672;
-import top.suzhelan.qstory.hook.item.C5880;
+import p124.C7412;
+import p155.C7606;
+import p316.C8675;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class StaggeredGridLayoutManager extends AbstractC2519 implements InterfaceC2522 {
 
@@ -95,7 +95,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
     public final boolean f7280;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2487();
 
@@ -169,7 +169,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
         C2520 c2520M4972 = AbstractC2519.m4972(context, attributeSet, i, i2);
         int i3 = c2520M4972.f7597;
         if (i3 != 0 && i3 != 1) {
-            C5880.m11230("invalid orientation.");
+            C5919.m11249("invalid orientation.");
             throw null;
         }
         mo4664(null);
@@ -222,7 +222,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
             return 0;
         }
         boolean z = !this.f7280;
-        return C8672.m14367(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
+        return C8675.m14369(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
@@ -238,7 +238,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
             return 0;
         }
         boolean z = !this.f7280;
-        return C8672.m14369(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
+        return C8675.m14371(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
@@ -532,7 +532,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
             return 0;
         }
         boolean z = !this.f7280;
-        return C8672.m14366(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280, this.f7268);
+        return C8675.m14368(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280, this.f7268);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪世苏哲, reason: contains not printable characters */
@@ -988,7 +988,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
             return 0;
         }
         boolean z = !this.f7280;
-        return C8672.m14367(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
+        return C8675.m14369(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
@@ -998,7 +998,7 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
             return 0;
         }
         boolean z = !this.f7280;
-        return C8672.m14369(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
+        return C8675.m14371(c2525, this.f7272, m4763(z), m4766(z), this, this.f7280);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
@@ -1158,18 +1158,18 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰 */
-    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7602 c7602) {
+    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7606 c7606) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
         if (!(layoutParams instanceof C2475)) {
-            m5008(view, c7602);
+            m5008(view, c7606);
             return;
         }
         C2475 c2475 = (C2475) layoutParams;
         C2486 c2486 = c2475.f7422;
         if (this.f7270 == 0) {
-            c7602.m12799(C7409.m12616(false, c2486 == null ? -1 : c2486.f7440, c2475.f7423 ? this.f7274 : 1, -1, -1));
+            c7606.m12812(C7412.m12615(false, c2486 == null ? -1 : c2486.f7440, c2475.f7423 ? this.f7274 : 1, -1, -1));
         } else {
-            c7602.m12799(C7409.m12616(false, -1, -1, c2486 == null ? -1 : c2486.f7440, c2475.f7423 ? this.f7274 : 1));
+            c7606.m12812(C7412.m12615(false, -1, -1, c2486 == null ? -1 : c2486.f7440, c2475.f7423 ? this.f7274 : 1));
         }
     }
 
@@ -1188,9 +1188,9 @@ public class StaggeredGridLayoutManager extends AbstractC2519 implements Interfa
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰 */
-    public final void mo4618(C2531 c2531, C2525 c2525, C7602 c7602) {
-        super.mo4618(c2531, c2525, c7602);
-        c7602.m12801("androidx.recyclerview.widget.StaggeredGridLayoutManager");
+    public final void mo4618(C2531 c2531, C2525 c2525, C7606 c7606) {
+        super.mo4618(c2531, c2525, c7606);
+        c7606.m12814("androidx.recyclerview.widget.StaggeredGridLayoutManager");
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519

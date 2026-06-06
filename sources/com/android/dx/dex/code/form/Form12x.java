@@ -9,7 +9,7 @@ import com.android.dx.util.AnnotatedOutput;
 import java.util.BitSet;
 import lin.xposed.hook.javaplugin.C5553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Form12x extends InsnFormat {
     public static final InsnFormat THE_ONE = new Form12x();
@@ -35,7 +35,7 @@ public final class Form12x extends InsnFormat {
             return bitSet;
         }
         if (size != 3) {
-            C5553.m10812();
+            C5553.m10813();
             return null;
         }
         if (reg != reg2) {

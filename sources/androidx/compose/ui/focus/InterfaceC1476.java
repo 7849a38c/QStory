@@ -1,10 +1,10 @@
 package androidx.compose.ui.focus;
 
-import p052.InterfaceC6554;
-import p112.C7324;
+import p052.InterfaceC6557;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.ui.focus.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC1476 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -14,14 +14,14 @@ public interface InterfaceC1476 {
     boolean mo2626();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    default void mo2625(InterfaceC6554 interfaceC6554) {
+    default void mo2625(InterfaceC6557 interfaceC6557) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    default void mo2627(C7324 c7324) {
+    default void mo2627(C7327 c7327) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    default void mo2628(InterfaceC6554 interfaceC6554) {
+    default void mo2628(InterfaceC6557 interfaceC6557) {
     }
 }

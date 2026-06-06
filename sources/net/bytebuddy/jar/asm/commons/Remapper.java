@@ -7,10 +7,10 @@ import net.bytebuddy.jar.asm.signature.SignatureReader;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 import net.bytebuddy.jar.asm.signature.SignatureWriter;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class Remapper {
     private static final String LAMBDA_FACTORY_ALTMETAFACTORY = "(Ljava/lang/invoke/MethodHandles$Lookup;Ljava/lang/String;Ljava/lang/invoke/MethodType;[Ljava/lang/Object;)Ljava/lang/invoke/CallSite;";
@@ -22,7 +22,7 @@ public abstract class Remapper {
         if (i == 589824 || i == 524288 || i == 458752 || i == 393216 || i == 327680 || i == 262144 || i == 17432576) {
             this.api = i;
         } else {
-            C5880.m11230(stringConcat$0(i));
+            C5919.m11249(stringConcat$0(i));
             throw null;
         }
     }
@@ -51,7 +51,7 @@ public abstract class Remapper {
     }
 
     private static /* synthetic */ String stringConcat$0(int i) {
-        return AbstractC6133.m11556(i, "Unsupported api ");
+        return AbstractC6136.m11556(i, "Unsupported api ");
     }
 
     @Deprecated(forRemoval = false)

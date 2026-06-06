@@ -1,67 +1,70 @@
 package p013;
 
-import java.net.Proxy;
-import java.net.URI;
-import java.util.ArrayList;
-import java.util.List;
-import kotlin.collections.EmptyList;
-import p015.C6209;
-import p015.C6219;
-import p017.AbstractC6235;
-import top.suzhelan.qstory.hook.item.chat.C5851;
+import androidx.appcompat.app.C0108;
+import androidx.compose.foundation.lazy.layout.C0734;
+import java.io.IOException;
+import p005.C6108;
+import p005.C6116;
+import p015.C6200;
+import p015.C6204;
+import p015.InterfaceC6213;
+import p015.InterfaceC6214;
+import p020.C6252;
+import p021.C6259;
+import p021.InterfaceC6253;
+import p022.C6281;
+import p022.C6282;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪哲苏子.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪哲苏子.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6173 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public List f16857;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f16858;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final List f16859;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final boolean f16860;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C5851 f16861;
+public final class C6173 implements InterfaceC6213 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6209 f16862;
+    public static final C6173 f16854 = new C6173();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final ArrayList f16863;
-
-    public C6173(C6209 c6209, C5851 c5851, C6174 c6174, boolean z) {
-        List listM11709;
-        c5851.getClass();
-        this.f16862 = c6209;
-        this.f16861 = c5851;
-        this.f16860 = z;
-        EmptyList emptyList = EmptyList.INSTANCE;
-        this.f16859 = emptyList;
-        this.f16857 = emptyList;
-        this.f16863 = new ArrayList();
-        C6219 c6219 = c6209.f17053;
-        c6219.getClass();
-        URI uriM11674 = c6219.m11674();
-        if (uriM11674.getHost() == null) {
-            listM11709 = AbstractC6235.m11709(new Proxy[]{Proxy.NO_PROXY});
-        } else {
-            List<Proxy> listSelect = c6209.f17054.select(uriM11674);
-            listM11709 = (listSelect == null || listSelect.isEmpty()) ? AbstractC6235.m11709(new Proxy[]{Proxy.NO_PROXY}) : AbstractC6235.m11711(listSelect);
+    @Override // p015.InterfaceC6213
+    public final C6204 intercept(InterfaceC6214 interfaceC6214) throws IOException {
+        InterfaceC6253 c6252;
+        C6259 c6259 = (C6259) interfaceC6214;
+        C6177 c6177 = c6259.f17234;
+        synchronized (c6177) {
+            if (!c6177.f16865) {
+                throw new IllegalStateException("released");
+            }
+            if (c6177.f16868 || c6177.f16869 || c6177.f16866 || c6177.f16867) {
+                throw new IllegalStateException("Check failed.");
+            }
         }
-        this.f16859 = listM11709;
-        this.f16858 = 0;
-        listM11709.getClass();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final boolean m11612() {
-        return this.f16858 < this.f16859.size() || !this.f16863.isEmpty();
+        InterfaceC6184 interfaceC6184 = c6177.f16879;
+        interfaceC6184.getClass();
+        C6181 c6181Mo11200 = interfaceC6184.mo11200();
+        C6200 c6200 = c6177.f16882;
+        c6181Mo11200.getClass();
+        c6200.getClass();
+        int i = c6259.f17236;
+        C0108 c0108 = c6181Mo11200.f16911;
+        C6281 c6281 = c6181Mo11200.f16915;
+        if (c6281 != null) {
+            c6252 = new C6282(c6200, c6181Mo11200, c6259, c6281);
+        } else {
+            c6181Mo11200.f16902.setSoTimeout(i);
+            ((C6108) c0108.f320).f16683.mo10875().mo11462(i);
+            ((C6116) c0108.f318).f16698.mo10878().mo11462(c6259.f17235);
+            c6252 = new C6252(c6200, c6181Mo11200, c0108);
+        }
+        C0734 c0734 = new C0734(c6177, interfaceC6184, c6252);
+        c6177.f16870 = c0734;
+        c6177.f16872 = c0734;
+        synchronized (c6177) {
+            c6177.f16869 = true;
+            c6177.f16868 = true;
+        }
+        if (!c6177.f16873) {
+            return C6259.m11742(c6259, 0, c0734, null, 61).m11743(c6259.f17230);
+        }
+        C5919.m11246("Canceled");
+        return null;
     }
 }

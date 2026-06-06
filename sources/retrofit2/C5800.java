@@ -3,10 +3,10 @@ package retrofit2;
 import java.lang.reflect.Type;
 import java.lang.reflect.WildcardType;
 import net.bytebuddy.description.type.TypeDescription;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5800 implements WildcardType {
 
@@ -18,24 +18,24 @@ public final class C5800 implements WildcardType {
 
     public C5800(Type[] typeArr, Type[] typeArr2) {
         if (typeArr2.length > 1) {
-            C5880.m11226();
+            C5919.m11245();
             throw null;
         }
         if (typeArr.length != 1) {
-            C5880.m11226();
+            C5919.m11245();
             throw null;
         }
         if (typeArr2.length != 1) {
             typeArr[0].getClass();
-            AbstractC5784.m11119(typeArr[0]);
+            AbstractC5784.m11120(typeArr[0]);
             this.f15898 = null;
             this.f15899 = typeArr[0];
             return;
         }
         typeArr2[0].getClass();
-        AbstractC5784.m11119(typeArr2[0]);
+        AbstractC5784.m11120(typeArr2[0]);
         if (typeArr[0] != Object.class) {
-            C5880.m11226();
+            C5919.m11245();
             throw null;
         }
         this.f15898 = typeArr2[0];
@@ -43,7 +43,7 @@ public final class C5800 implements WildcardType {
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof WildcardType) && AbstractC5784.m11118(this, (WildcardType) obj);
+        return (obj instanceof WildcardType) && AbstractC5784.m11119(this, (WildcardType) obj);
     }
 
     @Override // java.lang.reflect.WildcardType
@@ -65,12 +65,12 @@ public final class C5800 implements WildcardType {
     public final String toString() {
         Type type = this.f15898;
         if (type != null) {
-            return "? super " + AbstractC5784.m11122(type);
+            return "? super " + AbstractC5784.m11123(type);
         }
         Type type2 = this.f15899;
         if (type2 == Object.class) {
             return TypeDescription.Generic.OfWildcardType.SYMBOL;
         }
-        return "? extends " + AbstractC5784.m11122(type2);
+        return "? extends " + AbstractC5784.m11123(type2);
     }
 }

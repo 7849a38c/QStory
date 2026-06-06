@@ -5,10 +5,10 @@ import androidx.compose.runtime.composer.gapbuffer.C1227;
 import java.util.ArrayList;
 import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
-import p127.C7456;
+import p127.C7459;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1321 {
 
@@ -45,7 +45,7 @@ public final class C1321 {
             C1227 c1227 = (C1227) this.f3829.get(i4);
             int i5 = c1227.f3525;
             int i6 = c1227.f3524;
-            c0246.m789(i5, new C7456(i4, i3, i6));
+            c0246.m789(i5, new C7459(i4, i3, i6));
             i3 += i6;
         }
         this.f3825 = c0246;
@@ -54,17 +54,17 @@ public final class C1321 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final boolean m2325(int i, int i2) {
-        C7456 c7456;
+        C7459 c7459;
         int i3;
         int i4;
         C0246 c0246 = this.f3825;
-        C7456 c74562 = (C7456) c0246.m832(i);
-        if (c74562 == null) {
+        C7459 c74592 = (C7459) c0246.m832(i);
+        if (c74592 == null) {
             return false;
         }
-        int i5 = c74562.f20180;
-        int i6 = i2 - c74562.f20179;
-        c74562.f20179 = i2;
+        int i5 = c74592.f20181;
+        int i6 = i2 - c74592.f20180;
+        c74592.f20180 = i2;
         if (i6 == 0) {
             return true;
         }
@@ -80,8 +80,8 @@ public final class C1321 {
             if ((((~j) << 7) & j & (-9187201950435737472L)) != -9187201950435737472L) {
                 int i8 = 8 - ((~(i7 - length)) >>> 31);
                 for (int i9 = 0; i9 < i8; i9++) {
-                    if ((255 & j) < 128 && (i3 = (c7456 = (C7456) objArr[(i7 << 3) + i9]).f20180) >= i5 && c7456 != c74562 && (i4 = i3 + i6) >= 0) {
-                        c7456.f20180 = i4;
+                    if ((255 & j) < 128 && (i3 = (c7459 = (C7459) objArr[(i7 << 3) + i9]).f20181) >= i5 && c7459 != c74592 && (i4 = i3 + i6) >= 0) {
+                        c7459.f20181 = i4;
                     }
                     j >>= 8;
                 }

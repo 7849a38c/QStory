@@ -3,10 +3,10 @@ package top.suzhelan.qstory.hook.item.mcp.config;
 import androidx.activity.AbstractC0053;
 import com.bumptech.glide.AbstractC3056;
 import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.mcp.config.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5867 {
 
@@ -26,9 +26,9 @@ public final class C5867 {
     public final String f16038;
 
     public C5867(int i, String str, String str2, String str3, boolean z) {
-        AbstractC6133.m11546(-3540469077990723251L, -3540653826008960691L, str);
+        AbstractC6136.m11546(-3937592030981784999L, -3937706470385386919L, str);
         str2.getClass();
-        AbstractC3056.m6668(-3540601551962001075L);
+        AbstractC3056.m6668(-3937808076426708391L);
         str3.getClass();
         this.f16038 = str;
         this.f16037 = str2;
@@ -38,7 +38,7 @@ public final class C5867 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C5867 m11208(C5867 c5867, boolean z, int i, int i2) {
+    public static C5867 m11209(C5867 c5867, boolean z, int i, int i2) {
         String str = c5867.f16038;
         String str2 = c5867.f16037;
         String str3 = c5867.f16036;
@@ -50,9 +50,9 @@ public final class C5867 {
             i = c5867.f16034;
         }
         c5867.getClass();
-        AbstractC3056.m6668(-3540469077990723251L);
+        AbstractC3056.m6668(-3937592030981784999L);
         str.getClass();
-        AbstractC6133.m11546(-3540653826008960691L, -3540601551962001075L, str2);
+        AbstractC6136.m11546(-3937706470385386919L, -3937808076426708391L, str2);
         str3.getClass();
         return new C5867(i, str, str2, str3, z2);
     }
@@ -69,17 +69,17 @@ public final class C5867 {
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f16034) + AbstractC0053.m140(AbstractC6133.m11539(AbstractC6133.m11539(this.f16038.hashCode() * 31, 31, this.f16037), 31, this.f16036), 31, this.f16035);
+        return Integer.hashCode(this.f16034) + AbstractC0053.m140(AbstractC6136.m11539(AbstractC6136.m11539(this.f16038.hashCode() * 31, 31, this.f16037), 31, this.f16036), 31, this.f16035);
     }
 
     public final String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3540601500422393523L));
-        AbstractC6133.m11531(sb, this.f16038, -3540651931928383155L);
-        AbstractC6133.m11531(sb, this.f16037, -3540423190560132787L);
-        AbstractC6133.m11531(sb, this.f16036, -3540439494255988403L);
+        sb.append(AbstractC3056.m6668(-3937808093606577575L));
+        AbstractC6136.m11531(sb, this.f16038, -3937706165442708903L);
+        AbstractC6136.m11531(sb, this.f16037, -3937688599026468263L);
+        AbstractC6136.m11531(sb, this.f16036, -3937637282757215655L);
         sb.append(this.f16035);
-        sb.append(AbstractC3056.m6668(-3540601938509057715L));
+        sb.append(AbstractC3056.m6668(-3937807947577689511L));
         return AbstractC0053.m154(sb, this.f16034, ')');
     }
 }

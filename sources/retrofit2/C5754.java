@@ -1,9 +1,9 @@
 package retrofit2;
 
-import p015.C6201;
+import p015.C6204;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5754<T> {
 
@@ -11,10 +11,10 @@ public final class C5754<T> {
     public final Object f15756;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6201 f15757;
+    public final C6204 f15757;
 
-    public C5754(C6201 c6201, Object obj) {
-        this.f15757 = c6201;
+    public C5754(C6204 c6204, Object obj) {
+        this.f15757 = c6204;
         this.f15756 = obj;
     }
 

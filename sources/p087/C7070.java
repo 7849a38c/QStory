@@ -1,74 +1,63 @@
 package p087;
 
-import java.util.List;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.InterfaceC5086;
-import kotlin.reflect.InterfaceC5091;
-import kotlin.reflect.InterfaceC5092;
-import p053.AbstractC6557;
+import p090.InterfaceC7187;
+import p090.InterfaceC7188;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7070 implements InterfaceC5086 {
+public final class C7070 extends AbstractC7125 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final InterfaceC5086 f18984;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C7070 f18979 = new C7070(C7071.f18981);
 
-    public C7070(InterfaceC5086 interfaceC5086) {
-        interfaceC5086.getClass();
-        this.f18984 = interfaceC5086;
+    @Override // p087.AbstractC7113, p087.AbstractC7104
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final void mo12362(InterfaceC7188 interfaceC7188, int i, Object obj) {
+        C7074 c7074 = (C7074) obj;
+        c7074.getClass();
+        long jMo6886 = interfaceC7188.mo6886(this.f19069, i);
+        c7074.mo12368(c7074.mo12367() + 1);
+        long[] jArr = c7074.f18987;
+        int i2 = c7074.f18986;
+        c7074.f18986 = i2 + 1;
+        jArr[i2] = jMo6886;
     }
 
-    public final boolean equals(Object obj) {
-        if (obj == null) {
-            return false;
+    @Override // p087.AbstractC7104
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final int mo12363(Object obj) {
+        long[] jArr = (long[]) obj;
+        jArr.getClass();
+        return jArr.length;
+    }
+
+    @Override // p087.AbstractC7104
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final Object mo12364(Object obj) {
+        long[] jArr = (long[]) obj;
+        jArr.getClass();
+        C7074 c7074 = new C7074();
+        c7074.f18987 = jArr;
+        c7074.f18986 = jArr.length;
+        c7074.mo12368(10);
+        return c7074;
+    }
+
+    @Override // p087.AbstractC7125
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public final void mo12365(InterfaceC7187 interfaceC7187, Object obj, int i) {
+        long[] jArr = (long[]) obj;
+        interfaceC7187.getClass();
+        jArr.getClass();
+        for (int i2 = 0; i2 < i; i2++) {
+            interfaceC7187.mo6796(this.f19069, i2, jArr[i2]);
         }
-        C7070 c7070 = obj instanceof C7070 ? (C7070) obj : null;
-        InterfaceC5086 interfaceC5086 = c7070 != null ? c7070.f18984 : null;
-        InterfaceC5086 interfaceC50862 = this.f18984;
-        if (!AbstractC4394.m8917(interfaceC50862, interfaceC5086)) {
-            return false;
-        }
-        InterfaceC5091 interfaceC5091Mo8909 = interfaceC50862.mo8909();
-        if (interfaceC5091Mo8909 instanceof InterfaceC5092) {
-            InterfaceC5086 interfaceC50863 = obj instanceof InterfaceC5086 ? (InterfaceC5086) obj : null;
-            InterfaceC5091 interfaceC5091Mo89092 = interfaceC50863 != null ? interfaceC50863.mo8909() : null;
-            if (interfaceC5091Mo89092 != null && (interfaceC5091Mo89092 instanceof InterfaceC5092)) {
-                return AbstractC6557.m12030((InterfaceC5092) interfaceC5091Mo8909).equals(AbstractC6557.m12030((InterfaceC5092) interfaceC5091Mo89092));
-            }
-        }
-        return false;
     }
 
-    @Override // kotlin.reflect.InterfaceC5094
-    public final List getAnnotations() {
-        return this.f18984.getAnnotations();
-    }
-
-    public final int hashCode() {
-        return this.f18984.hashCode();
-    }
-
-    public final String toString() {
-        return "KTypeWrapper: " + this.f18984;
-    }
-
-    @Override // kotlin.reflect.InterfaceC5086
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final boolean mo8906() {
-        return this.f18984.mo8906();
-    }
-
-    @Override // kotlin.reflect.InterfaceC5086
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
-    public final List mo8908() {
-        return this.f18984.mo8908();
-    }
-
-    @Override // kotlin.reflect.InterfaceC5086
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final InterfaceC5091 mo8909() {
-        return this.f18984.mo8909();
+    @Override // p087.AbstractC7125
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final Object mo12366() {
+        return new long[0];
     }
 }

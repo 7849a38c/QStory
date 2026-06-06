@@ -27,16 +27,16 @@ import androidx.core.view.C2282;
 import com.alibaba.fastjson2.C2941;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p188.AbstractC7768;
-import p190.C7795;
-import p190.MenuC7797;
-import p192.AbstractC7805;
-import p192.C7813;
-import p192.InterfaceC7806;
-import top.suzhelan.qstory.hook.item.C5880;
+import p188.AbstractC7772;
+import p190.C7799;
+import p190.MenuC7801;
+import p192.AbstractC7809;
+import p192.C7817;
+import p192.InterfaceC7810;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
 
@@ -62,7 +62,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
     public boolean f337;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public C7813 f338;
+    public C7817 f338;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public final C0112 f339;
@@ -192,11 +192,11 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
             return false;
         }
         C0159 c01592 = ((C0146) interfaceC0220).f612.f522;
-        C7795 c7795 = c01592 == null ? null : c01592.f643;
-        if (c7795 == null) {
+        C7799 c7799 = c01592 == null ? null : c01592.f643;
+        if (c7799 == null) {
             return true;
         }
-        c7795.collapseActionView();
+        c7799.collapseActionView();
         return true;
     }
 
@@ -209,9 +209,9 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
         if (!z2) {
             if (z3) {
                 this.f346 = false;
-                C7813 c7813 = this.f338;
-                if (c7813 != null) {
-                    c7813.m13140();
+                C7817 c7817 = this.f338;
+                if (c7817 != null) {
+                    c7817.m13153();
                 }
                 int i = this.f343;
                 C0112 c0112 = this.f342;
@@ -221,7 +221,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
                 }
                 this.f333.setAlpha(1.0f);
                 this.f333.setTransitioning(true);
-                C7813 c78132 = new C7813();
+                C7817 c78172 = new C7817();
                 float f = -this.f333.getHeight();
                 if (z) {
                     this.f333.getLocationInWindow(new int[]{0, 0});
@@ -233,30 +233,30 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
                 if (view2 != null) {
                     view2.animate().setUpdateListener(c0113 != null ? new C2266(c0113, view2) : null);
                 }
-                boolean z4 = c78132.f21334;
-                ArrayList arrayList = c78132.f21338;
+                boolean z4 = c78172.f21336;
+                ArrayList arrayList = c78172.f21340;
                 if (!z4) {
                     arrayList.add(c2282M4227);
                 }
                 if (this.f347 && view != null) {
                     C2282 c2282M42272 = AbstractC2270.m4227(view);
                     c2282M42272.m4258(f);
-                    if (!c78132.f21334) {
+                    if (!c78172.f21336) {
                         arrayList.add(c2282M42272);
                     }
                 }
-                boolean z5 = c78132.f21334;
+                boolean z5 = c78172.f21336;
                 if (!z5) {
-                    c78132.f21336 = f330;
+                    c78172.f21338 = f330;
                 }
                 if (!z5) {
-                    c78132.f21337 = 250L;
+                    c78172.f21339 = 250L;
                 }
                 if (!z5) {
-                    c78132.f21335 = c0112;
+                    c78172.f21337 = c0112;
                 }
-                this.f338 = c78132;
-                c78132.m13139();
+                this.f338 = c78172;
+                c78172.m13152();
                 return;
             }
             return;
@@ -265,9 +265,9 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
             return;
         }
         this.f346 = true;
-        C7813 c78133 = this.f338;
-        if (c78133 != null) {
-            c78133.m13140();
+        C7817 c78173 = this.f338;
+        if (c78173 != null) {
+            c78173.m13153();
         }
         this.f333.setVisibility(0);
         int i2 = this.f343;
@@ -280,15 +280,15 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
                 f2 -= r12[1];
             }
             this.f333.setTranslationY(f2);
-            C7813 c78134 = new C7813();
+            C7817 c78174 = new C7817();
             C2282 c2282M42273 = AbstractC2270.m4227(this.f333);
             c2282M42273.m4258(0.0f);
             View view3 = (View) c2282M42273.f6629.get();
             if (view3 != null) {
                 view3.animate().setUpdateListener(c0113 != null ? new C2266(c0113, view3) : null);
             }
-            boolean z6 = c78134.f21334;
-            ArrayList arrayList2 = c78134.f21338;
+            boolean z6 = c78174.f21336;
+            ArrayList arrayList2 = c78174.f21340;
             if (!z6) {
                 arrayList2.add(c2282M42273);
             }
@@ -296,22 +296,22 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
                 view.setTranslationY(f2);
                 C2282 c2282M42274 = AbstractC2270.m4227(view);
                 c2282M42274.m4258(0.0f);
-                if (!c78134.f21334) {
+                if (!c78174.f21336) {
                     arrayList2.add(c2282M42274);
                 }
             }
-            boolean z7 = c78134.f21334;
+            boolean z7 = c78174.f21336;
             if (!z7) {
-                c78134.f21336 = f329;
+                c78174.f21338 = f329;
             }
             if (!z7) {
-                c78134.f21337 = 250L;
+                c78174.f21339 = 250L;
             }
             if (!z7) {
-                c78134.f21335 = c01122;
+                c78174.f21337 = c01122;
             }
-            this.f338 = c78134;
-            c78134.m13139();
+            this.f338 = c78174;
+            c78174.m13152();
         } else {
             this.f333.setAlpha(1.0f);
             this.f333.setTranslationY(0.0f);
@@ -347,12 +347,12 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
     @Override // androidx.appcompat.app.AbstractC0088
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
     public final void mo174(boolean z) {
-        C7813 c7813;
+        C7817 c7817;
         this.f337 = z;
-        if (z || (c7813 = this.f338) == null) {
+        if (z || (c7817 = this.f338) == null) {
             return;
         }
-        c7813.m13140();
+        c7817.m13153();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
@@ -378,7 +378,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
         this.f333 = actionBarContainer;
         InterfaceC0220 interfaceC0220 = this.f332;
         if (interfaceC0220 == null || this.f331 == null || actionBarContainer == null) {
-            C5880.m11233(C0111.class.getSimpleName().concat(" can only be used with a compatible window decor layout"));
+            C5919.m11250(C0111.class.getSimpleName().concat(" can only be used with a compatible window decor layout"));
             return;
         }
         Context context = ((C0146) interfaceC0220).f612.getContext();
@@ -389,11 +389,11 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
         int i = context.getApplicationInfo().targetSdkVersion;
         this.f332.getClass();
         m421(context.getResources().getBoolean(com.davemorrissey.labs.subscaleview.R.bool.abc_action_bar_embed_tabs));
-        TypedArray typedArrayObtainStyledAttributes = this.f336.obtainStyledAttributes(null, AbstractC7768.f21090, com.davemorrissey.labs.subscaleview.R.attr.actionBarStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = this.f336.obtainStyledAttributes(null, AbstractC7772.f21092, com.davemorrissey.labs.subscaleview.R.attr.actionBarStyle, 0);
         if (typedArrayObtainStyledAttributes.getBoolean(14, false)) {
             ActionBarOverlayLayout actionBarOverlayLayout2 = this.f334;
             if (!actionBarOverlayLayout2.f445) {
-                C5880.m11233("Action bar must be in overlay mode (Window.FEATURE_OVERLAY_ACTION_BAR) to enable hide on content scroll");
+                C5919.m11250("Action bar must be in overlay mode (Window.FEATURE_OVERLAY_ACTION_BAR) to enable hide on content scroll");
                 return;
             } else {
                 this.f341 = true;
@@ -425,7 +425,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
 
     @Override // androidx.appcompat.app.AbstractC0088
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
-    public final AbstractC7805 mo321(C0076 c0076) {
+    public final AbstractC7809 mo321(C0076 c0076) {
         C0110 c0110 = this.f353;
         if (c0110 != null) {
             c0110.mo410();
@@ -433,10 +433,10 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
         this.f334.setHideOnContentScrollEnabled(false);
         this.f331.m464();
         C0110 c01102 = new C0110(this, this.f331.getContext(), c0076);
-        MenuC7797 menuC7797 = c01102.f325;
-        menuC7797.m13118();
+        MenuC7801 menuC7801 = c01102.f325;
+        menuC7801.m13131();
         try {
-            if (!((InterfaceC7806) c01102.f324.f227).mo271(c01102, menuC7797)) {
+            if (!((InterfaceC7810) c01102.f324.f227).mo271(c01102, menuC7801)) {
                 return null;
             }
             this.f353 = c01102;
@@ -445,7 +445,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
             m422(true);
             return c01102;
         } finally {
-            menuC7797.m13120();
+            menuC7801.m13133();
         }
     }
 
@@ -500,8 +500,8 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
             c2282M468 = this.f331.m468(8, 100L);
             c2282M4682 = c2282M4227;
         }
-        C7813 c7813 = new C7813();
-        ArrayList arrayList = c7813.f21338;
+        C7817 c7817 = new C7817();
+        ArrayList arrayList = c7817.f21340;
         arrayList.add(c2282M468);
         View view = (View) c2282M468.f6629.get();
         long duration = view != null ? view.animate().getDuration() : 0L;
@@ -510,7 +510,7 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
             view2.animate().setStartDelay(duration);
         }
         arrayList.add(c2282M4682);
-        c7813.m13139();
+        c7817.m13152();
     }
 
     @Override // androidx.appcompat.app.AbstractC0088
@@ -535,13 +535,13 @@ public final class C0111 extends AbstractC0088 implements InterfaceC0186 {
     @Override // androidx.appcompat.app.AbstractC0088
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
     public final boolean mo180(int i, KeyEvent keyEvent) {
-        MenuC7797 menuC7797;
+        MenuC7801 menuC7801;
         C0110 c0110 = this.f353;
-        if (c0110 == null || (menuC7797 = c0110.f325) == null) {
+        if (c0110 == null || (menuC7801 = c0110.f325) == null) {
             return false;
         }
-        menuC7797.setQwertyMode(KeyCharacterMap.load(keyEvent.getDeviceId()).getKeyboardType() != 1);
-        return menuC7797.performShortcut(i, keyEvent, 0);
+        menuC7801.setQwertyMode(KeyCharacterMap.load(keyEvent.getDeviceId()).getKeyboardType() != 1);
+        return menuC7801.performShortcut(i, keyEvent, 0);
     }
 
     public C0111(Dialog dialog) {

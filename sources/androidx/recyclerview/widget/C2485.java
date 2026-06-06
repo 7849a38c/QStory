@@ -7,11 +7,11 @@ import android.view.accessibility.AccessibilityEvent;
 import android.view.accessibility.AccessibilityNodeInfo;
 import androidx.core.view.C2246;
 import java.util.WeakHashMap;
-import p155.C7602;
+import p155.C7606;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2485 extends C2246 {
 
@@ -45,8 +45,8 @@ public final class C2485 extends C2246 {
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
-        AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+    public final void mo3581(View view, C7606 c7606) {
+        AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
         C2482 c2482 = this.f7438;
         RecyclerView recyclerView = c2482.f7434;
         RecyclerView recyclerView2 = c2482.f7434;
@@ -56,10 +56,10 @@ public final class C2485 extends C2246 {
             accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
             return;
         }
-        recyclerView2.getLayoutManager().m5008(view, c7602);
+        recyclerView2.getLayoutManager().m5008(view, c7606);
         C2246 c2246 = (C2246) this.f7437.get(view);
         if (c2246 != null) {
-            c2246.mo3581(view, c7602);
+            c2246.mo3581(view, c7606);
         } else {
             accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
         }

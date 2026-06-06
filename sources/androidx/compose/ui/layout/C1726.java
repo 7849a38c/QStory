@@ -29,12 +29,12 @@ import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6554;
-import p205.AbstractC7892;
-import p205.C7893;
+import p052.InterfaceC6557;
+import p205.AbstractC7896;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1726 implements InterfaceC1658 {
 
@@ -69,7 +69,7 @@ public final class C1726 implements InterfaceC1658 {
         List list2 = (List) AbstractC4343.m8831(1, arrayListM3348);
         InterfaceC1698 interfaceC1698 = list2 != null ? (InterfaceC1698) AbstractC4343.m8830(list2) : null;
         List list3 = (List) AbstractC4343.m8831(2, arrayListM3348);
-        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7892.m13283(0, i, 0, 0, 13));
+        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7896.m13296(0, i, 0, 0, 13));
         List list4 = (List) AbstractC4343.m8830(arrayListM3348);
         if (list4 == null) {
             list4 = EmptyList.INSTANCE;
@@ -86,7 +86,7 @@ public final class C1726 implements InterfaceC1658 {
         List list2 = (List) AbstractC4343.m8831(1, arrayListM3348);
         InterfaceC1698 interfaceC1698 = list2 != null ? (InterfaceC1698) AbstractC4343.m8830(list2) : null;
         List list3 = (List) AbstractC4343.m8831(2, arrayListM3348);
-        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7892.m13283(0, 0, 0, i, 7));
+        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7896.m13296(0, 0, 0, i, 7));
         List list4 = (List) AbstractC4343.m8830(arrayListM3348);
         if (list4 == null) {
             list4 = EmptyList.INSTANCE;
@@ -139,7 +139,7 @@ public final class C1726 implements InterfaceC1658 {
         final C0585 c05852 = (C0585) this.f5001;
         final C0590 c0590 = c05852.f1633;
         final int i4 = 0;
-        if (arrayListM3348.isEmpty() || (C7893.m13297(j) == 0 && c0590.f1656 != FlowLayoutOverflow$OverflowType.Visible)) {
+        if (arrayListM3348.isEmpty() || (C7897.m13310(j) == 0 && c0590.f1656 != FlowLayoutOverflow$OverflowType.Visible)) {
             return interfaceC1653.mo1485(0, 0, AbstractC4338.m8781(), new C1077(2));
         }
         List list2 = (List) AbstractC4343.m8827(arrayListM3348);
@@ -156,8 +156,8 @@ public final class C1726 implements InterfaceC1658 {
         LayoutOrientation layoutOrientation = LayoutOrientation.Horizontal;
         long jM1418 = AbstractC0628.m1418(AbstractC0628.m1411(10, AbstractC0628.m1412(j, layoutOrientation)), layoutOrientation);
         if (interfaceC16553 != null) {
-            AbstractC0628.m1434(interfaceC16553, c05852, jM1418, new InterfaceC6554() { // from class: androidx.compose.foundation.layout.飘花落叶言子世哲苏兰楪
-                @Override // p052.InterfaceC6554
+            AbstractC0628.m1434(interfaceC16553, c05852, jM1418, new InterfaceC6557() { // from class: androidx.compose.foundation.layout.飘花落叶言子世哲苏兰楪
+                @Override // p052.InterfaceC6557
                 public final Object invoke(Object obj) {
                     int iMo3128;
                     int iMo31282;
@@ -197,8 +197,8 @@ public final class C1726 implements InterfaceC1658 {
             c0590.f1655 = interfaceC16553;
         }
         if (interfaceC16554 != null) {
-            AbstractC0628.m1434(interfaceC16554, c05852, jM1418, new InterfaceC6554() { // from class: androidx.compose.foundation.layout.飘花落叶言子世哲苏兰楪
-                @Override // p052.InterfaceC6554
+            AbstractC0628.m1434(interfaceC16554, c05852, jM1418, new InterfaceC6557() { // from class: androidx.compose.foundation.layout.飘花落叶言子世哲苏兰楪
+                @Override // p052.InterfaceC6557
                 public final Object invoke(Object obj) {
                     int iMo3128;
                     int iMo31282;
@@ -243,16 +243,16 @@ public final class C1726 implements InterfaceC1658 {
         long jM1412 = AbstractC0628.m1412(j, layoutOrientation);
         C0590 c05902 = c05852.f1633;
         C1224 c1224 = new C1224(0, new InterfaceC1657[16]);
-        int iM13296 = C7893.m13296(jM1412);
-        int iM13300 = C7893.m13300(jM1412);
-        int iM13297 = C7893.m13297(jM1412);
+        int iM13309 = C7897.m13309(jM1412);
+        int iM13313 = C7897.m13313(jM1412);
+        int iM13310 = C7897.m13310(jM1412);
         C0246 c0246 = AbstractC0273.f978;
         C0246 c02462 = new C0246();
         ArrayList arrayList = new ArrayList();
         int iCeil = (int) Math.ceil(interfaceC1653.mo1334(f));
         int iCeil2 = (int) Math.ceil(interfaceC1653.mo1334(f2));
-        long jM13284 = AbstractC7892.m13284(0, iM13296, 0, iM13297);
-        long jM14182 = AbstractC0628.m1418(AbstractC0628.m1411(14, jM13284), layoutOrientation);
+        long jM13297 = AbstractC7896.m13297(0, iM13309, 0, iM13310);
+        long jM14182 = AbstractC0628.m1418(AbstractC0628.m1411(14, jM13297), layoutOrientation);
         Ref$ObjectRef ref$ObjectRef = new Ref$ObjectRef();
         if (it.hasNext()) {
             try {
@@ -295,17 +295,17 @@ public final class C1726 implements InterfaceC1658 {
         C0602 c0602 = new C0602(c05902, jM1412, i, iCeil2);
         int i6 = i;
         C0277 c02774 = c0277;
-        C0603 c0603M1364 = c0602.m1364(it.hasNext(), 0, C0277.m853(iM13296, iM13297), c02774, 0, 0, 0, false, false);
+        C0603 c0603M1364 = c0602.m1364(it.hasNext(), 0, C0277.m853(iM13309, iM13310), c02774, 0, 0, 0, false, false);
         if (c0603M1364.f1691) {
             c0603 = c0603M1364;
-            c0604M1365 = c0602.m1365(c0603, c02774 != null ? z : false, -1, 0, iM13296, 0);
+            c0604M1365 = c0602.m1365(c0603, c02774 != null ? z : false, -1, 0, iM13309, 0);
         } else {
             c0603 = c0603M1364;
             c0604M1365 = null;
         }
         C0604 c0604 = c0604M1365;
-        int i7 = iM13296;
-        int i8 = iM13300;
+        int i7 = iM13309;
+        int i8 = iM13313;
         C0603 c06033 = c0603;
         int i9 = 0;
         int i10 = 0;
@@ -359,7 +359,7 @@ public final class C1726 implements InterfaceC1658 {
             numValueOf3 = c02772 != null ? Integer.valueOf((int) (c02772.f984 & 4294967295L)) : null;
             boolean zHasNext = it.hasNext();
             int i19 = i12;
-            long jM8533 = C0277.m853(i16, iM13297);
+            long jM8533 = C0277.m853(i16, iM13310);
             if (c02772 == null) {
                 i3 = i16;
                 c02773 = null;
@@ -373,12 +373,12 @@ public final class C1726 implements InterfaceC1658 {
             C0603 c0603M13642 = c0602.m1364(zHasNext, i18, jM8533, c02773, i19, i13, iMax, false, false);
             int i20 = iMax;
             if (c0603M13642.f1692) {
-                int iMin = Math.min(Math.max(i8, i15), iM13296);
+                int iMin = Math.min(Math.max(i8, i15), iM13309);
                 int i21 = i13 + i20;
                 c06032 = c0603M13642;
                 C0604 c0604M13652 = c0602.m1365(c06032, c02772 != null ? z : false, i19, i21, i3, i18);
                 c02472.m794(i20);
-                iM13297 = (iM13297 - i21) - iCeil2;
+                iM13310 = (iM13310 - i21) - iCeil2;
                 c0247.m794(i17);
                 Integer numValueOf5 = numValueOf4 != null ? Integer.valueOf(numValueOf4.intValue() - i6) : null;
                 i12 = i19 + 1;
@@ -386,7 +386,7 @@ public final class C1726 implements InterfaceC1658 {
                 c0604 = c0604M13652;
                 numValueOf4 = numValueOf5;
                 i8 = iMin;
-                i3 = iM13296;
+                i3 = iM13309;
                 i11 = i17;
                 i20 = 0;
                 i15 = 0;
@@ -437,7 +437,7 @@ public final class C1726 implements InterfaceC1658 {
                 c = 65535;
             } else {
                 c = 65535;
-                iM855 = C7893.m13297(jM13284) == Integer.MAX_VALUE ? Integer.MAX_VALUE : C7893.m13297(jM13284) - i27;
+                iM855 = C7897.m13310(jM13297) == Integer.MAX_VALUE ? Integer.MAX_VALUE : C7897.m13310(jM13297) - i27;
             }
             c02453 = c02454;
             int[] iArr4 = iArr3;
@@ -445,7 +445,7 @@ public final class C1726 implements InterfaceC1658 {
             ArrayList arrayList2 = arrayList;
             int i30 = i24;
             int[] iArr5 = iArr2;
-            InterfaceC1657 interfaceC1657M1433 = AbstractC0628.m1433(c0585, i29, C7893.m13299(jM13284), C7893.m13296(jM13284), iM855, i6, interfaceC1653, arrayList2, abstractC1724Arr, i25, i28, iArr, i26);
+            InterfaceC1657 interfaceC1657M1433 = AbstractC0628.m1433(c0585, i29, C7897.m13312(jM13297), C7897.m13309(jM13297), iM855, i6, interfaceC1653, arrayList2, abstractC1724Arr, i25, i28, iArr, i26);
             int iMo1463 = interfaceC1657M1433.mo1463();
             int iMo1464 = interfaceC1657M1433.mo1464();
             iArr5[i26] = iMo1464;
@@ -471,24 +471,24 @@ public final class C1726 implements InterfaceC1658 {
         }
         InterfaceC0650 interfaceC0650 = c05853.f1637;
         int iM142 = AbstractC0053.m142(c1224.f3519, z ? 1 : 0, interfaceC1653.mo1333(interfaceC0650.mo1445()), i2);
-        int iM13299 = C7893.m13299(jM1412);
-        int iM132972 = C7893.m13297(jM1412);
-        if (iM142 < iM13299) {
-            iM142 = iM13299;
+        int iM13312 = C7897.m13312(jM1412);
+        int iM133102 = C7897.m13310(jM1412);
+        if (iM142 < iM13312) {
+            iM142 = iM13312;
         }
-        if (iM142 <= iM132972) {
-            iM132972 = iM142;
+        if (iM142 <= iM133102) {
+            iM133102 = iM142;
         }
-        interfaceC0650.mo1410(iM132972, interfaceC1653, iArr6, iArr);
-        int iM133002 = C7893.m13300(jM1412);
-        int iM132962 = C7893.m13296(jM1412);
-        if (i31 < iM133002) {
-            i31 = iM133002;
+        interfaceC0650.mo1410(iM133102, interfaceC1653, iArr6, iArr);
+        int iM133132 = C7897.m13313(jM1412);
+        int iM133092 = C7897.m13309(jM1412);
+        if (i31 < iM133132) {
+            i31 = iM133132;
         }
-        if (i31 <= iM132962) {
-            iM132962 = i31;
+        if (i31 <= iM133092) {
+            iM133092 = i31;
         }
-        return interfaceC1653.mo1485(iM132962, iM132972, AbstractC4338.m8781(), new C1067(c1224, 2));
+        return interfaceC1653.mo1485(iM133092, iM133102, AbstractC4338.m8781(), new C1067(c1224, 2));
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -529,7 +529,7 @@ public final class C1726 implements InterfaceC1658 {
         List list2 = (List) AbstractC4343.m8831(1, arrayListM3348);
         InterfaceC1698 interfaceC1698 = list2 != null ? (InterfaceC1698) AbstractC4343.m8830(list2) : null;
         List list3 = (List) AbstractC4343.m8831(2, arrayListM3348);
-        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7892.m13283(0, i, 0, 0, 13));
+        c0590.m1358(interfaceC1698, list3 != null ? (InterfaceC1698) AbstractC4343.m8830(list3) : null, AbstractC7896.m13296(0, i, 0, 0, 13));
         List list4 = (List) AbstractC4343.m8830(arrayListM3348);
         if (list4 == null) {
             list4 = EmptyList.INSTANCE;

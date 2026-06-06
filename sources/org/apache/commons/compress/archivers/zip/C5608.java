@@ -3,7 +3,7 @@ package org.apache.commons.compress.archivers.zip;
 import java.util.Arrays;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5608 implements InterfaceC5588 {
 
@@ -19,7 +19,7 @@ public final class C5608 implements InterfaceC5588 {
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
     public final byte[] getCentralDirectoryData() {
         byte[] bArr = this.f15458;
-        return bArr == null ? AbstractC5580.m10888(this.f15459) : AbstractC5580.m10888(bArr);
+        return bArr == null ? AbstractC5580.m10889(this.f15459) : AbstractC5580.m10889(bArr);
     }
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
@@ -34,7 +34,7 @@ public final class C5608 implements InterfaceC5588 {
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
     public final byte[] getLocalFileDataData() {
-        return AbstractC5580.m10888(this.f15459);
+        return AbstractC5580.m10889(this.f15459);
     }
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588

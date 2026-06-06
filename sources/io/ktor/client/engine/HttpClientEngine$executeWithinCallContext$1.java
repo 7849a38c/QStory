@@ -9,13 +9,13 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5406;
-import p063.InterfaceC6858;
-import p241.C8134;
-import top.suzhelan.qstory.hook.item.C5880;
+import p063.InterfaceC6861;
+import p241.C8138;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "io.ktor.client.engine.HttpClientEngine$DefaultImpls", f = "HttpClientEngine.kt", l = {91, 100}, m = "executeWithinCallContext")
+@InterfaceC6861(c = "io.ktor.client.engine.HttpClientEngine$DefaultImpls", f = "HttpClientEngine.kt", l = {91, 100}, m = "executeWithinCallContext")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class HttpClientEngine$executeWithinCallContext$1 extends ContinuationImpl {
     Object L$0;
@@ -49,10 +49,10 @@ final class HttpClientEngine$executeWithinCallContext$1 extends ContinuationImpl
                 AbstractC5184.m10206(obj2);
                 return obj2;
             }
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
-        C8134 c8134 = (C8134) this.L$1;
+        C8138 c8138 = (C8138) this.L$1;
         if (this.L$0 != null) {
             C2941.m6336();
             return null;
@@ -60,7 +60,7 @@ final class HttpClientEngine$executeWithinCallContext$1 extends ContinuationImpl
         AbstractC5184.m10206(obj2);
         InterfaceC4359 interfaceC4359 = (InterfaceC4359) obj2;
         interfaceC4359.getClass();
-        C5406 c5406M10482 = AbstractC5398.m10482(null, interfaceC4359.plus(new C3876()), new HttpClientEngine$executeWithinCallContext$2(null, c8134, null), 2);
+        C5406 c5406M10482 = AbstractC5398.m10482(null, interfaceC4359.plus(new C3876()), new HttpClientEngine$executeWithinCallContext$2(null, c8138, null), 2);
         this.L$0 = null;
         this.L$1 = null;
         this.label = 2;

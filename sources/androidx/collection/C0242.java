@@ -9,13 +9,13 @@ import java.util.ListIterator;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4381;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6561;
-import p253.AbstractC8186;
+import p054.InterfaceC6564;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0242 implements List, InterfaceC6561 {
+public final class C0242 implements List, InterfaceC6564 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f894;
@@ -87,7 +87,7 @@ public final class C0242 implements List, InterfaceC6561 {
                 for (Object obj2 : collection) {
                     int i4 = i3 + 1;
                     if (i3 < 0) {
-                        AbstractC8186.m13661();
+                        AbstractC8189.m13662();
                         throw null;
                     }
                     objArr2[i3 + i] = obj2;

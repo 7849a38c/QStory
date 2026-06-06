@@ -14,10 +14,10 @@ import android.view.inputmethod.InputConnection;
 import android.widget.MultiAutoCompleteTextView;
 import androidx.appcompat.app.C0108;
 import com.bumptech.glide.AbstractC3054;
-import p316.C8672;
+import p316.C8675;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0135 extends MultiAutoCompleteTextView {
 
@@ -112,7 +112,7 @@ public final class C0135 extends MultiAutoCompleteTextView {
     @Override // android.widget.TextView, android.view.View
     public final InputConnection onCreateInputConnection(EditorInfo editorInfo) {
         InputConnection inputConnectionOnCreateInputConnection = super.onCreateInputConnection(editorInfo);
-        C8672.m14346(editorInfo, inputConnectionOnCreateInputConnection, this);
+        C8675.m14348(editorInfo, inputConnectionOnCreateInputConnection, this);
         return this.f589.m557(inputConnectionOnCreateInputConnection, editorInfo);
     }
 

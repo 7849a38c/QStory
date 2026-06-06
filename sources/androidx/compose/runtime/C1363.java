@@ -27,12 +27,12 @@ import java.util.concurrent.atomic.AtomicReference;
 import kotlin.Pair;
 import kotlin.collections.EmptySet;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6550;
-import p126.C7419;
-import p126.C7437;
+import p052.InterfaceC6553;
+import p126.C7422;
+import p126.C7440;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1363 implements InterfaceC1371 {
 
@@ -52,10 +52,10 @@ public final class C1363 implements InterfaceC1371 {
     public final C0236 f3947;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final C7437 f3948;
+    public final C7440 f3948;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final C7437 f3949;
+    public final C7440 f3949;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
     public final C0236 f3950;
@@ -122,16 +122,16 @@ public final class C1363 implements InterfaceC1371 {
         this.f3959 = new C0235();
         this.f3960 = new C0235();
         this.f3950 = AbstractC3054.m6614();
-        C7437 c7437 = new C7437();
-        this.f3949 = c7437;
-        C7437 c74372 = new C7437();
-        this.f3948 = c74372;
+        C7440 c7440 = new C7440();
+        this.f3949 = c7440;
+        C7440 c74402 = new C7440();
+        this.f3948 = c74402;
         this.f3947 = AbstractC3054.m6614();
         this.f3946 = AbstractC3054.m6614();
         C0113 c0113 = new C0113(abstractC1372, 17);
         this.f3952 = c0113;
         this.f3951 = new C1251();
-        C1324 c1324 = new C1324(c1778, abstractC1372, AbstractC1238.m2128(c1233), c0237, c7437, c74372, c0113, this);
+        C1324 c1324 = new C1324(c1778, abstractC1372, AbstractC1238.m2128(c1233), c0237, c7440, c74402, c0113, this);
         abstractC1372.mo2318(c1324);
         this.f3944 = c1324;
     }
@@ -145,9 +145,9 @@ public final class C1363 implements InterfaceC1371 {
                 }
                 if (this.f3943 != 3) {
                     this.f3943 = 3;
-                    C7437 c7437 = this.f3944.f3840;
-                    if (c7437 != null) {
-                        m2436(c7437);
+                    C7440 c7440 = this.f3944.f3840;
+                    if (c7440 != null) {
+                        m2436(c7440);
                     }
                     int i = 1;
                     boolean z = this.f3961.f3543 == 0;
@@ -185,7 +185,7 @@ public final class C1363 implements InterfaceC1371 {
                         c1324.f3860.mo2311(c1324);
                         c1324.f3855.clear();
                         c1324.f3863.clear();
-                        c1324.f3857.f20156.m12627();
+                        c1324.f3857.f20157.m12626();
                         c1324.f3867 = null;
                         c1324.f3861.m3317();
                         Trace.endSection();
@@ -202,18 +202,18 @@ public final class C1363 implements InterfaceC1371 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final void m2433(InterfaceC6550 interfaceC6550) {
+    public final void m2433(InterfaceC6553 interfaceC6553) {
         boolean zM2457 = m2457();
         m2452();
         AbstractC1372 abstractC1372 = this.f3965;
         if (!zM2457) {
-            abstractC1372.mo2307(this, interfaceC6550);
+            abstractC1372.mo2307(this, interfaceC6553);
             return;
         }
         C1324 c1324 = this.f3944;
         c1324.f3848 = 0;
         c1324.f3849 = true;
-        abstractC1372.mo2307(this, interfaceC6550);
+        abstractC1372.mo2307(this, interfaceC6553);
         c1324.m2357();
     }
 
@@ -301,9 +301,9 @@ public final class C1363 implements InterfaceC1371 {
     public final void m2435() {
         synchronized (this.f3958) {
             try {
-                C7437 c7437 = this.f3948;
-                c7437.getClass();
-                if (!c7437.f20156.m12626()) {
+                C7440 c7440 = this.f3948;
+                c7440.getClass();
+                if (!c7440.f20157.m12625()) {
                     m2436(this.f3948);
                 }
             } catch (Throwable th) {
@@ -332,7 +332,7 @@ public final class C1363 implements InterfaceC1371 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m2436(p126.C7437 r34) throws java.lang.Throwable {
+    public final void m2436(p126.C7440 r34) throws java.lang.Throwable {
         /*
             Method dump skipped, instruction units count: 489
             To view this dump add '--comments-level debug' option
@@ -445,8 +445,8 @@ public final class C1363 implements InterfaceC1371 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void m2440() {
         this.f3964.set(null);
-        this.f3949.f20156.m12627();
-        this.f3948.f20156.m12627();
+        this.f3949.f20157.m12626();
+        this.f3948.f20157.m12626();
         C0237 c0237 = this.f3957;
         if (c0237.f996.m872()) {
             return;
@@ -688,8 +688,8 @@ public final class C1363 implements InterfaceC1371 {
                 try {
                     C1324 c1324 = this.f3944;
                     InterfaceC1342 interfaceC1342 = this.f3956;
-                    C7419 c7419 = c1324.f3857.f20156;
-                    if (!c7419.m12626()) {
+                    C7422 c7422 = c1324.f3857.f20157;
+                    if (!c7422.m12625()) {
                         AbstractC1374.m2497("Expected applyChanges() to have been called");
                     }
                     if (c0236.f877 > 0 || !c1324.f3863.isEmpty()) {
@@ -697,7 +697,7 @@ public final class C1363 implements InterfaceC1371 {
                         try {
                             c1324.m2362(c0236, null);
                             c1324.f3839 = null;
-                            z = !c7419.m12626();
+                            z = !c7422.m12625();
                         } catch (Throwable th) {
                             c1324.f3839 = null;
                             throw th;
@@ -1132,11 +1132,11 @@ public final class C1363 implements InterfaceC1371 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final C1391 m2455(boolean z, InterfaceC6550 interfaceC6550) {
+    public final C1391 m2455(boolean z, InterfaceC6553 interfaceC6553) {
         if (this.f3955 != null) {
             AbstractC1392.m2527("A pausable composition is in progress");
         }
-        C1391 c1391 = new C1391(this, this.f3965, this.f3944, this.f3957, interfaceC6550, z, this.f3963, this.f3958);
+        C1391 c1391 = new C1391(this, this.f3965, this.f3944, this.f3957, interfaceC6553, z, this.f3963, this.f3958);
         this.f3955 = c1391;
         return c1391;
     }
@@ -1182,12 +1182,12 @@ public final class C1363 implements InterfaceC1371 {
                 this.f3962.m753();
                 this.f3950.m753();
                 this.f3946.m753();
-                this.f3949.f20156.m12627();
-                this.f3948.f20156.m12627();
+                this.f3949.f20157.m12626();
+                this.f3948.f20157.m12626();
                 C1324 c1324 = this.f3944;
                 c1324.f3855.clear();
                 c1324.f3863.clear();
-                c1324.f3857.f20156.m12627();
+                c1324.f3857.f20157.m12626();
                 c1324.f3867 = null;
                 this.f3943 = 1;
             } catch (Throwable th3) {
@@ -1212,7 +1212,7 @@ public final class C1363 implements InterfaceC1371 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final void m2458(InterfaceC6550 interfaceC6550) {
+    public final void m2458(InterfaceC6553 interfaceC6553) {
         try {
             synchronized (this.f3958) {
                 m2448();
@@ -1221,12 +1221,12 @@ public final class C1363 implements InterfaceC1371 {
                 try {
                     C1324 c1324 = this.f3944;
                     InterfaceC1342 interfaceC1342 = this.f3956;
-                    if (!c1324.f3857.f20156.m12626()) {
+                    if (!c1324.f3857.f20157.m12625()) {
                         AbstractC1374.m2497("Expected applyChanges() to have been called");
                     }
                     c1324.f3839 = interfaceC1342;
                     try {
-                        c1324.m2362(c0236, interfaceC6550);
+                        c1324.m2362(c0236, interfaceC6553);
                     } finally {
                         c1324.f3839 = null;
                     }

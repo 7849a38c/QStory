@@ -1,11 +1,11 @@
 package androidx.compose.ui.text;
 
 import androidx.activity.AbstractC0053;
-import p000.AbstractC6084;
-import p112.C7324;
+import p000.AbstractC6087;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2065 {
 
@@ -78,13 +78,13 @@ public final class C2065 {
     public final int m3788(int i) {
         int i2 = this.f6119;
         int i3 = this.f6120;
-        return AbstractC6084.m11420(i, i3, i2) - i3;
+        return AbstractC6087.m11420(i, i3, i2) - i3;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7324 m3789(C7324 c7324) {
+    public final C7327 m3789(C7327 c7327) {
         float f = -this.f6116;
-        return c7324.m12498((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(f)) & 4294967295L));
+        return c7327.m12497((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(f)) & 4294967295L));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -101,7 +101,7 @@ public final class C2065 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7324 m3791(C7324 c7324) {
-        return c7324.m12498((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(this.f6116)) & 4294967295L));
+    public final C7327 m3791(C7327 c7327) {
+        return c7327.m12497((((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(this.f6116)) & 4294967295L));
     }
 }

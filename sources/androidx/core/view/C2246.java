@@ -13,13 +13,13 @@ import com.davemorrissey.labs.subscaleview.R;
 import java.lang.ref.WeakReference;
 import java.util.Collections;
 import java.util.List;
-import p155.C7602;
-import p155.C7605;
-import p155.InterfaceC7610;
+import p155.C7606;
+import p155.C7609;
+import p155.InterfaceC7614;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2246 {
 
@@ -48,8 +48,8 @@ public class C2246 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public void mo3581(View view, C7602 c7602) {
-        this.f6546.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
+    public void mo3581(View view, C7606 c7606) {
+        this.f6546.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -91,11 +91,11 @@ public class C2246 {
             if (i2 >= list.size()) {
                 break;
             }
-            C7605 c7605 = (C7605) list.get(i2);
-            if (c7605.m12807() == i) {
-                Class cls = c7605.f20648;
-                InterfaceC7610 interfaceC7610 = c7605.f20647;
-                if (interfaceC7610 != null) {
+            C7609 c7609 = (C7609) list.get(i2);
+            if (c7609.m12820() == i) {
+                Class cls = c7609.f20650;
+                InterfaceC7614 interfaceC7614 = c7609.f20649;
+                if (interfaceC7614 != null) {
                     if (cls != null) {
                         try {
                             if (cls.getDeclaredConstructor(null).newInstance(null) == null) {
@@ -106,7 +106,7 @@ public class C2246 {
                             Log.e("A11yActionCompat", "Failed to execute command with argument class ViewCommandArgument: ".concat(cls.getName()), e);
                         }
                     }
-                    zPerformAccessibilityAction = interfaceC7610.mo340(view);
+                    zPerformAccessibilityAction = interfaceC7614.mo340(view);
                 }
             } else {
                 i2++;

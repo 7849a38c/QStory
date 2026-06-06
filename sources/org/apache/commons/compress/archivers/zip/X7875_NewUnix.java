@@ -7,9 +7,9 @@ import java.math.BigInteger;
 import java.util.Arrays;
 import java.util.zip.ZipException;
 import org.apache.commons.lang3.AbstractC5685;
-import p376.AbstractC8974;
+import p376.AbstractC8977;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
     private static final long serialVersionUID = 1;
@@ -62,7 +62,7 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
     public byte[] getCentralDirectoryData() {
-        return AbstractC8974.f25217;
+        return AbstractC8977.f25219;
     }
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
@@ -91,32 +91,32 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
         byte[] byteArray = this.uid.toByteArray();
         byte[] byteArray2 = this.gid.toByteArray();
         byte[] bArrTrimLeadingZeroesForceMinLength = trimLeadingZeroesForceMinLength(byteArray);
-        int iM10995 = AbstractC5685.m10995(bArrTrimLeadingZeroesForceMinLength);
+        int iM10996 = AbstractC5685.m10996(bArrTrimLeadingZeroesForceMinLength);
         byte[] bArrTrimLeadingZeroesForceMinLength2 = trimLeadingZeroesForceMinLength(byteArray2);
-        int iM109952 = AbstractC5685.m10995(bArrTrimLeadingZeroesForceMinLength2);
-        int i = iM10995 + 3;
-        byte[] bArr = new byte[i + iM109952];
+        int iM109962 = AbstractC5685.m10996(bArrTrimLeadingZeroesForceMinLength2);
+        int i = iM10996 + 3;
+        byte[] bArr = new byte[i + iM109962];
         if (bArrTrimLeadingZeroesForceMinLength != null) {
-            AbstractC5580.m10885(bArrTrimLeadingZeroesForceMinLength);
+            AbstractC5580.m10886(bArrTrimLeadingZeroesForceMinLength);
         }
         if (bArrTrimLeadingZeroesForceMinLength2 != null) {
-            AbstractC5580.m10885(bArrTrimLeadingZeroesForceMinLength2);
+            AbstractC5580.m10886(bArrTrimLeadingZeroesForceMinLength2);
         }
-        bArr[0] = AbstractC5580.m10883(this.version);
-        bArr[1] = AbstractC5580.m10883(iM10995);
+        bArr[0] = AbstractC5580.m10884(this.version);
+        bArr[1] = AbstractC5580.m10884(iM10996);
         if (bArrTrimLeadingZeroesForceMinLength != null) {
-            System.arraycopy(bArrTrimLeadingZeroesForceMinLength, 0, bArr, 2, iM10995);
+            System.arraycopy(bArrTrimLeadingZeroesForceMinLength, 0, bArr, 2, iM10996);
         }
-        bArr[2 + iM10995] = AbstractC5580.m10883(iM109952);
+        bArr[2 + iM10996] = AbstractC5580.m10884(iM109962);
         if (bArrTrimLeadingZeroesForceMinLength2 != null) {
-            System.arraycopy(bArrTrimLeadingZeroesForceMinLength2, 0, bArr, i, iM109952);
+            System.arraycopy(bArrTrimLeadingZeroesForceMinLength2, 0, bArr, i, iM109962);
         }
         return bArr;
     }
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5588
     public ZipShort getLocalFileDataLength() {
-        return new ZipShort(AbstractC5685.m10995(trimLeadingZeroesForceMinLength(this.uid.toByteArray())) + 3 + AbstractC5685.m10995(trimLeadingZeroesForceMinLength(this.gid.toByteArray())));
+        return new ZipShort(AbstractC5685.m10996(trimLeadingZeroesForceMinLength(this.uid.toByteArray())) + 3 + AbstractC5685.m10996(trimLeadingZeroesForceMinLength(this.gid.toByteArray())));
     }
 
     public long getUID() {
@@ -150,13 +150,13 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
         }
         int i6 = unsignedInt + i4;
         byte[] bArrCopyOfRange = Arrays.copyOfRange(bArr, i4, i6);
-        AbstractC5580.m10885(bArrCopyOfRange);
+        AbstractC5580.m10886(bArrCopyOfRange);
         this.uid = new BigInteger(1, bArrCopyOfRange);
         int i7 = i6 + 1;
         int unsignedInt2 = Byte.toUnsignedInt(bArr[i6]);
         if (i5 + unsignedInt2 <= i2) {
             byte[] bArrCopyOfRange2 = Arrays.copyOfRange(bArr, i7, unsignedInt2 + i7);
-            AbstractC5580.m10885(bArrCopyOfRange2);
+            AbstractC5580.m10886(bArrCopyOfRange2);
             this.gid = new BigInteger(1, bArrCopyOfRange2);
         } else {
             throw new ZipException("X7875_NewUnix invalid: gidSize " + unsignedInt2 + " doesn't fit into " + i2 + " bytes");
@@ -164,11 +164,11 @@ public class X7875_NewUnix implements InterfaceC5588, Cloneable, Serializable {
     }
 
     public void setGID(long j) {
-        this.gid = AbstractC5580.m10886(j);
+        this.gid = AbstractC5580.m10887(j);
     }
 
     public void setUID(long j) {
-        this.uid = AbstractC5580.m10886(j);
+        this.uid = AbstractC5580.m10887(j);
     }
 
     public String toString() {

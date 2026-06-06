@@ -5,11 +5,11 @@ import java.util.ArrayList;
 import kotlin.C5175;
 import kotlin.coroutines.InterfaceC4356;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import top.yukonga.miuix.kmp.interfaces.C6037;
-import top.yukonga.miuix.kmp.interfaces.C6038;
+import top.yukonga.miuix.kmp.interfaces.C6040;
+import top.yukonga.miuix.kmp.interfaces.C6041;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.interaction.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0567 implements InterfaceC5317 {
 
@@ -80,10 +80,10 @@ public final class C0567 implements InterfaceC5317 {
                 break;
             default:
                 InterfaceC0582 interfaceC05825 = (InterfaceC0582) obj;
-                if (interfaceC05825 instanceof C6038) {
+                if (interfaceC05825 instanceof C6041) {
                     arrayList.add(interfaceC05825);
-                } else if (interfaceC05825 instanceof C6037) {
-                    arrayList.remove(((C6037) interfaceC05825).f16519);
+                } else if (interfaceC05825 instanceof C6040) {
+                    arrayList.remove(((C6040) interfaceC05825).f16520);
                 }
                 interfaceC1395.setValue(Boolean.valueOf(!arrayList.isEmpty()));
                 break;

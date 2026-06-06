@@ -35,9 +35,9 @@ import java.util.Collection;
 import java.util.HashMap;
 import java.util.Iterator;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Ropper {
     private static final int PARAM_ASSIGNMENT = -1;
@@ -63,7 +63,7 @@ public final class Ropper {
     private final Subroutine[] subroutines;
     private boolean synchNeedsExceptionHandler;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class CatchInfo {
         private final Map<Type, ExceptionHandlerSetup> setups;
 
@@ -86,7 +86,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ExceptionHandlerSetup {
         private Type caughtType;
         private int label;
@@ -105,7 +105,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class ExceptionSetupLabelAllocator extends LabelAllocator {
         int maxSetupLabel;
 
@@ -125,7 +125,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class LabelAllocator {
         int nextAvailableLabel;
 
@@ -140,7 +140,7 @@ public final class Ropper {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class SubroutineInliner {
         private final LabelAllocator labelAllocator;
         private final ArrayList<IntList> labelToSubroutines;
@@ -638,7 +638,7 @@ public final class Ropper {
         if (iLabelToResultIndex >= 0) {
             return this.result.get(iLabelToResultIndex);
         }
-        C5880.m11230(AbstractC2442.m4550(new StringBuilder("no such label "), i));
+        C5919.m11249(AbstractC2442.m4550(new StringBuilder("no such label "), i));
         return null;
     }
 
@@ -895,7 +895,7 @@ public final class Ropper {
         return isSynchronized() ? normalRegCount + 1 : normalRegCount;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public class Subroutine {
         private BitSet callerBlocks;
         private BitSet retBlocks;

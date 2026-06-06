@@ -5,10 +5,10 @@ import com.android.dx.io.Opcodes;
 import java.io.EOFException;
 import java.io.IOException;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p376.C8975;
+import p376.C8978;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.compressors.deflate64.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5619 extends AbstractC4921 {
 
@@ -45,18 +45,18 @@ public final class C5619 extends AbstractC4921 {
         int iMin = (int) Math.min(this.f15495 - this.f15494, i2);
         while (i3 < iMin) {
             int i4 = 1;
-            if (c5618.f15492.f25219 > 0) {
-                byte bM10922 = (byte) C5618.m10922(r3, 8);
+            if (c5618.f15492.f25221 > 0) {
+                byte bM10923 = (byte) C5618.m10923(r3, 8);
                 int i5 = i + i3;
                 byte[] bArr2 = (byte[]) c0190.f743;
                 int i6 = c0190.f745;
-                bArr2[i6] = bM10922;
+                bArr2[i6] = bM10923;
                 int i7 = 65535 & (i6 + 1);
                 if (!c0190.f744 && i7 < i6) {
                     c0190.f744 = true;
                 }
                 c0190.f745 = i7;
-                bArr[i5] = bM10922;
+                bArr[i5] = bM10923;
             } else {
                 int i8 = i + i3;
                 int i9 = c5618.f15490.read(bArr, i8, iMin - i3);
@@ -92,7 +92,7 @@ public final class C5619 extends AbstractC4921 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
     public final int mo9912() {
         long j = this.f15495 - this.f15494;
-        C8975 c8975 = this.f15496.f15492;
-        return (int) Math.min(j, ((((long) c8975.f25222.available()) * 8) + ((long) c8975.f25219)) / 8);
+        C8978 c8978 = this.f15496.f15492;
+        return (int) Math.min(j, ((((long) c8978.f25224.available()) * 8) + ((long) c8978.f25221)) / 8);
     }
 }

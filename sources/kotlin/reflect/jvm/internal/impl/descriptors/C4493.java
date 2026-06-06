@@ -3,12 +3,12 @@ package kotlin.reflect.jvm.internal.impl.descriptors;
 import java.util.List;
 import kotlin.collections.C4345;
 import kotlin.reflect.jvm.internal.impl.name.C4687;
-import p052.InterfaceC6554;
-import p079.AbstractC6982;
+import p052.InterfaceC6557;
+import p079.AbstractC6985;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4493 implements InterfaceC6554 {
+public final class C4493 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f13134;
@@ -29,7 +29,7 @@ public final class C4493 implements InterfaceC6554 {
         this.f13134 = i;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         switch (this.f13134) {
             case 0:
@@ -38,7 +38,7 @@ public final class C4493 implements InterfaceC6554 {
             case 1:
                 InterfaceC4465 interfaceC4465 = (InterfaceC4465) obj;
                 interfaceC4465.getClass();
-                return ((AbstractC6982) interfaceC4465).f18691;
+                return ((AbstractC6985) interfaceC4465).f18692;
             case 2:
                 ((InterfaceC4498) obj).getClass();
                 return Boolean.valueOf(!(r2 instanceof InterfaceC4494));

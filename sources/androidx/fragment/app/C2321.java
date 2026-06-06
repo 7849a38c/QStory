@@ -12,14 +12,14 @@ import kotlin.Pair;
 import kotlin.collections.AbstractC4338;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4346;
-import p124.C7409;
-import p162.AbstractC7648;
-import p170.AbstractC7717;
+import p124.C7412;
+import p162.AbstractC7652;
+import p170.AbstractC7721;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2321 extends AbstractC7717 {
+public final class C2321 extends AbstractC7721 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final /* synthetic */ int f6821;
@@ -28,7 +28,7 @@ public final class C2321 extends AbstractC7717 {
         this.f6821 = i;
     }
 
-    @Override // p170.AbstractC7717
+    @Override // p170.AbstractC7721
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final Object mo4408(Intent intent, int i) {
         switch (this.f6821) {
@@ -56,18 +56,18 @@ public final class C2321 extends AbstractC7717 {
         }
     }
 
-    @Override // p170.AbstractC7717
+    @Override // p170.AbstractC7721
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C7409 mo4409(Context context, Object obj) {
+    public C7412 mo4409(Context context, Object obj) {
         switch (this.f6821) {
             case 1:
                 String[] strArr = (String[]) obj;
                 strArr.getClass();
                 if (strArr.length == 0) {
-                    return new C7409(AbstractC4338.m8781());
+                    return new C7412(AbstractC4338.m8781());
                 }
                 for (String str : strArr) {
-                    if (AbstractC7648.m12878(context, str) != 0) {
+                    if (AbstractC7652.m12891(context, str) != 0) {
                         return null;
                     }
                 }
@@ -80,13 +80,13 @@ public final class C2321 extends AbstractC7717 {
                     Pair pair = new Pair(str2, Boolean.TRUE);
                     linkedHashMap.put(pair.getFirst(), pair.getSecond());
                 }
-                return new C7409(linkedHashMap);
+                return new C7412(linkedHashMap);
             default:
                 return super.mo4409(context, obj);
         }
     }
 
-    @Override // p170.AbstractC7717
+    @Override // p170.AbstractC7721
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final Intent mo4410(Context context, Object obj) {
         Bundle bundleExtra;

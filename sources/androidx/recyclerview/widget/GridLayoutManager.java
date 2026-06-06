@@ -16,14 +16,14 @@ import java.util.Collections;
 import java.util.HashSet;
 import java.util.Set;
 import java.util.WeakHashMap;
-import p007.AbstractC6133;
-import p124.C7409;
-import p155.C7602;
-import p155.C7605;
-import p273.C8334;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p124.C7412;
+import p155.C7606;
+import p155.C7609;
+import p273.C8337;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class GridLayoutManager extends LinearLayoutManager {
 
@@ -173,7 +173,7 @@ public class GridLayoutManager extends LinearLayoutManager {
             int i7 = c2469.f7359;
             int iM4627 = m4627(i7, c2531, c2525);
             if (iM4627 > this.f7141) {
-                C5880.m11230(AbstractC0053.m147(AbstractC0053.m151(i7, iM4627, "Item at position ", " requires ", " spans but GridLayoutManager has only "), " spans.", this.f7141));
+                C5919.m11249(AbstractC0053.m147(AbstractC0053.m151(i7, iM4627, "Item at position ", " requires ", " spans but GridLayoutManager has only "), " spans.", this.f7141));
                 return;
             }
             iM4626 -= iM4627;
@@ -586,10 +586,10 @@ public class GridLayoutManager extends LinearLayoutManager {
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
-    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7602 c7602) {
+    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7606 c7606) {
         ViewGroup.LayoutParams layoutParams = view.getLayoutParams();
         if (!(layoutParams instanceof C2500)) {
-            m5008(view, c7602);
+            m5008(view, c7606);
             return;
         }
         C2500 c2500 = (C2500) layoutParams;
@@ -598,9 +598,9 @@ public class GridLayoutManager extends LinearLayoutManager {
         int i2 = c2500.f7485;
         int i3 = c2500.f7486;
         if (i == 0) {
-            c7602.m12799(C7409.m12616(false, i2, i3, iM4629, 1));
+            c7606.m12812(C7412.m12615(false, i2, i3, iM4629, 1));
         } else {
-            c7602.m12799(C7409.m12616(false, iM4629, 1, i2, i3));
+            c7606.m12812(C7412.m12615(false, iM4629, 1, i2, i3));
         }
     }
 
@@ -620,21 +620,21 @@ public class GridLayoutManager extends LinearLayoutManager {
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager, androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-    public final void mo4618(C2531 c2531, C2525 c2525, C7602 c7602) {
-        super.mo4618(c2531, c2525, c7602);
-        c7602.m12801(GridView.class.getName());
+    public final void mo4618(C2531 c2531, C2525 c2525, C7606 c7606) {
+        super.mo4618(c2531, c2525, c7606);
+        c7606.m12814(GridView.class.getName());
         AbstractC2450 abstractC2450 = this.f7591.f7193;
         if (abstractC2450 == null || abstractC2450.mo4784() <= 1) {
             return;
         }
-        c7602.m12792(C7605.f20638);
+        c7606.m12805(C7609.f20640);
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager
     /* JADX INFO: renamed from: 飘花落叶言楪子世兰苏哲, reason: contains not printable characters */
     public final void mo4619(boolean z) {
         if (z) {
-            C5880.m11227("GridLayoutManager does not support stack from end. Consider using reverse layout");
+            C5919.m11247("GridLayoutManager does not support stack from end. Consider using reverse layout");
         } else {
             super.mo4619(false);
         }
@@ -647,7 +647,7 @@ public class GridLayoutManager extends LinearLayoutManager {
         }
         this.f7143 = true;
         if (i < 1) {
-            C5880.m11230(AbstractC6133.m11556(i, "Span count should be at least 1. Provided "));
+            C5919.m11249(AbstractC6136.m11556(i, "Span count should be at least 1. Provided "));
             return;
         }
         this.f7141 = i;
@@ -680,8 +680,8 @@ public class GridLayoutManager extends LinearLayoutManager {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言楪子兰苏世哲, reason: contains not printable characters */
-    public void mo4622(C8334 c8334) {
-        this.f7151 = c8334;
+    public void mo4622(C8337 c8337) {
+        this.f7151 = c8337;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言楪子兰苏哲世, reason: contains not printable characters */

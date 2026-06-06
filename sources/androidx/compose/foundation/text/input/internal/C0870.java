@@ -32,11 +32,11 @@ import androidx.compose.ui.text.input.InterfaceC2022;
 import java.io.IOException;
 import kotlin.C5175;
 import kotlin.reflect.InterfaceC5087;
-import p052.InterfaceC6547;
-import p253.AbstractC8186;
+import p052.InterfaceC6550;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0870 extends AbstractC1788 implements InterfaceC1761 {
 
@@ -73,7 +73,7 @@ public final class C0870 extends AbstractC1788 implements InterfaceC1761 {
                 int length = str.length();
                 c0977.invoke(new C2013(4, AbstractC2048.m3760(length, length), str));
             } else {
-                C2013 c2013M286 = c0943.f2666.m286(AbstractC8186.m13658(new C2008(), new C2010(str, 1)));
+                C2013 c2013M286 = c0943.f2666.m286(AbstractC8189.m13659(new C2008(), new C2010(str, 1)));
                 c1997.m3699(null, c2013M286);
                 c0977.invoke(c2013M286);
             }
@@ -143,8 +143,8 @@ public final class C0870 extends AbstractC1788 implements InterfaceC1761 {
             interfaceC1944.mo3580(AbstractC1959.f5807, new C1941(null, new C0877(this, i2)));
             interfaceC1944.mo3580(AbstractC1959.f5803, new C1941(null, new C0877(this, interfaceC1944)));
         }
-        interfaceC1944.mo3580(AbstractC1959.f5810, new C1941(null, new InterfaceC6547() { // from class: androidx.compose.foundation.text.input.internal.飘花落叶言子楪苏兰哲世
-            @Override // p052.InterfaceC6547
+        interfaceC1944.mo3580(AbstractC1959.f5810, new C1941(null, new InterfaceC6550() { // from class: androidx.compose.foundation.text.input.internal.飘花落叶言子楪苏兰哲世
+            @Override // p052.InterfaceC6550
             public final Object invoke(Object obj, Object obj2, Object obj3) {
                 int iIntValue = ((Integer) obj).intValue();
                 int iIntValue2 = ((Integer) obj2).intValue();

@@ -7,10 +7,10 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import com.android.dx.util.Hex;
 import com.android.dx.util.MutabilityControl;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ExecutionStack extends MutabilityControl {
     private final boolean[] local;
@@ -36,7 +36,7 @@ public final class ExecutionStack extends MutabilityControl {
         int i = this.stackPtr - 1;
         int i2 = 0;
         while (i2 <= i) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("stack[", i2 == i ? "top0" : Hex.u2(i - i2), "]: ");
+            StringBuilder sbM11550 = AbstractC6136.m11550("stack[", i2 == i ? "top0" : Hex.u2(i - i2), "]: ");
             sbM11550.append(stackElementString(this.stack[i2]));
             exceptionWithContext.addContext(sbM11550.toString());
             i2++;
@@ -111,13 +111,13 @@ public final class ExecutionStack extends MutabilityControl {
         if (i >= 0) {
             return i >= this.stackPtr ? throwSimException("underflow") : this.stack[(r0 - i) - 1];
         }
-        C5880.m11230("n < 0");
+        C5919.m11249("n < 0");
         return null;
     }
 
     public boolean peekLocal(int i) {
         if (i < 0) {
-            C5880.m11230("n < 0");
+            C5919.m11249("n < 0");
             return false;
         }
         if (i < this.stackPtr) {

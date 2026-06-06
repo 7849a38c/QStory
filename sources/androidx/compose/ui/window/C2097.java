@@ -28,28 +28,28 @@ import java.util.UUID;
 import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$LongRef;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p205.C7900;
-import p205.C7901;
-import p205.InterfaceC7891;
-import p392.AbstractC9121;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p205.C7904;
+import p205.C7905;
+import p205.InterfaceC7895;
+import p392.AbstractC9124;
 
 /* JADX INFO: renamed from: androidx.compose.ui.window.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2097 extends AbstractC1881 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public static final InterfaceC6554 f6205 = new InterfaceC6554() { // from class: androidx.compose.ui.window.PopupLayout$Companion$onCommitAffectingPopupPosition$1
+    public static final InterfaceC6557 f6205 = new InterfaceC6557() { // from class: androidx.compose.ui.window.PopupLayout$Companion$onCommitAffectingPopupPosition$1
         public final void invoke(C2097 c2097) {
             if (c2097.isAttachedToWindow()) {
                 c2097.m3833();
             }
         }
 
-        @Override // p052.InterfaceC6554
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
             invoke((C2097) obj);
             return C5175.f14739;
@@ -72,7 +72,7 @@ public final class C2097 extends AbstractC1881 {
     public final C1362 f6210;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public C7900 f6211;
+    public C7904 f6211;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
     public final C1275 f6212;
@@ -96,7 +96,7 @@ public final class C2097 extends AbstractC1881 {
     public C2090 f6218;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public InterfaceC6539 f6219;
+    public InterfaceC6542 f6219;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
     public final InterfaceC1395 f6220;
@@ -117,11 +117,11 @@ public final class C2097 extends AbstractC1881 {
     public final WindowManager f6225;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C2097(InterfaceC6539 interfaceC6539, C2090 c2090, String str, View view, InterfaceC7891 interfaceC7891, InterfaceC2100 interfaceC2100, UUID uuid, boolean z) {
+    public C2097(InterfaceC6542 interfaceC6542, C2090 c2090, String str, View view, InterfaceC7895 interfaceC7895, InterfaceC2100 interfaceC2100, UUID uuid, boolean z) {
         super(view.getContext());
         int i = Build.VERSION.SDK_INT;
         C2099 c2102 = i >= 30 ? new C2102() : i >= 29 ? new C2101() : new C2099();
-        this.f6219 = interfaceC6539;
+        this.f6219 = interfaceC6542;
         this.f6218 = c2090;
         this.f6217 = str;
         this.f6216 = view;
@@ -153,12 +153,12 @@ public final class C2097 extends AbstractC1881 {
         this.f6222 = LayoutDirection.Ltr;
         this.f6221 = AbstractC1367.m2465(null);
         this.f6220 = AbstractC1367.m2465(null);
-        this.f6210 = AbstractC1367.m2486(new InterfaceC6539() { // from class: androidx.compose.ui.window.PopupLayout$canCalculatePosition$2
+        this.f6210 = AbstractC1367.m2486(new InterfaceC6542() { // from class: androidx.compose.ui.window.PopupLayout$canCalculatePosition$2
             {
                 super(0);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final Boolean invoke() {
                 InterfaceC1695 parentLayoutCoordinates = this.this$0.getParentLayoutCoordinates();
                 if (parentLayoutCoordinates == null || !parentLayoutCoordinates.mo3076()) {
@@ -172,20 +172,20 @@ public final class C2097 extends AbstractC1881 {
         setId(android.R.id.content);
         setTag(R.id.view_tree_lifecycle_owner, AbstractC2435.m4519(view));
         setTag(R.id.view_tree_view_model_store_owner, AbstractC2435.m4518(view));
-        setTag(R.id.view_tree_saved_state_registry_owner, AbstractC9121.m14673(view));
+        setTag(R.id.view_tree_saved_state_registry_owner, AbstractC9124.m14675(view));
         setTag(R.id.compose_view_saveable_id_tag, "Popup:" + uuid);
         setClipChildren(false);
-        setElevation(interfaceC7891.mo1334(8.0f));
+        setElevation(interfaceC7895.mo1334(8.0f));
         setOutlineProvider(new C1521(3));
         this.f6209 = AbstractC1367.m2465(AbstractC2104.f6233);
         this.f6206 = new int[2];
     }
 
-    private final InterfaceC6550 getContent() {
-        return (InterfaceC6550) ((AbstractC1347) this.f6209).getValue();
+    private final InterfaceC6553 getContent() {
+        return (InterfaceC6553) ((AbstractC1347) this.f6209).getValue();
     }
 
-    private final C7900 getDisplayBounds() {
+    private final C7904 getDisplayBounds() {
         int i = this.f6218.f6195 & 512;
         View view = this.f6216;
         Rect rect = this.f6213;
@@ -196,7 +196,7 @@ public final class C2097 extends AbstractC1881 {
         } else {
             c2099.mo3837(rect, view);
         }
-        return new C7900(rect.left, rect.top, rect.right, rect.bottom);
+        return new C7904(rect.left, rect.top, rect.right, rect.bottom);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -204,8 +204,8 @@ public final class C2097 extends AbstractC1881 {
         return (InterfaceC1695) ((AbstractC1347) this.f6220).getValue();
     }
 
-    private final void setContent(InterfaceC6550 interfaceC6550) {
-        ((AbstractC1347) this.f6209).setValue(interfaceC6550);
+    private final void setContent(InterfaceC6553 interfaceC6553) {
+        ((AbstractC1347) this.f6209).setValue(interfaceC6553);
     }
 
     private final void setParentLayoutCoordinates(InterfaceC1695 interfaceC1695) {
@@ -227,9 +227,9 @@ public final class C2097 extends AbstractC1881 {
                 return true;
             }
             if (keyEvent.getAction() == 1 && keyDispatcherState.isTracking(keyEvent) && !keyEvent.isCanceled()) {
-                InterfaceC6539 interfaceC6539 = this.f6219;
-                if (interfaceC6539 != null) {
-                    interfaceC6539.invoke();
+                InterfaceC6542 interfaceC6542 = this.f6219;
+                if (interfaceC6542 != null) {
+                    interfaceC6542.invoke();
                 }
                 return true;
             }
@@ -250,8 +250,8 @@ public final class C2097 extends AbstractC1881 {
     }
 
     /* JADX INFO: renamed from: getPopupContentSize-bOM6tXw, reason: not valid java name */
-    public final C7901 m3829getPopupContentSizebOM6tXw() {
-        return (C7901) ((AbstractC1347) this.f6221).getValue();
+    public final C7905 m3829getPopupContentSizebOM6tXw() {
+        return (C7905) ((AbstractC1347) this.f6221).getValue();
     }
 
     public final InterfaceC2100 getPositionProvider() {
@@ -280,12 +280,12 @@ public final class C2097 extends AbstractC1881 {
             return;
         }
         if (this.f6208 == null) {
-            final InterfaceC6539 interfaceC6539 = this.f6219;
+            final InterfaceC6542 interfaceC6542 = this.f6219;
             this.f6208 = new OnBackInvokedCallback() { // from class: androidx.compose.ui.window.飘花落叶言子楪苏哲兰世
                 public final void onBackInvoked() {
-                    InterfaceC6539 interfaceC65392 = interfaceC6539;
-                    if (interfaceC65392 != null) {
-                        interfaceC65392.invoke();
+                    InterfaceC6542 interfaceC65422 = interfaceC6542;
+                    if (interfaceC65422 != null) {
+                        interfaceC65422.invoke();
                     }
                 }
             };
@@ -314,18 +314,18 @@ public final class C2097 extends AbstractC1881 {
             return super.onTouchEvent(motionEvent);
         }
         if (motionEvent != null && motionEvent.getAction() == 0 && (motionEvent.getX() < 0.0f || motionEvent.getX() >= getWidth() || motionEvent.getY() < 0.0f || motionEvent.getY() >= getHeight())) {
-            InterfaceC6539 interfaceC6539 = this.f6219;
-            if (interfaceC6539 != null) {
-                interfaceC6539.invoke();
+            InterfaceC6542 interfaceC6542 = this.f6219;
+            if (interfaceC6542 != null) {
+                interfaceC6542.invoke();
                 return true;
             }
         } else {
             if (motionEvent == null || motionEvent.getAction() != 4) {
                 return super.onTouchEvent(motionEvent);
             }
-            InterfaceC6539 interfaceC65392 = this.f6219;
-            if (interfaceC65392 != null) {
-                interfaceC65392.invoke();
+            InterfaceC6542 interfaceC65422 = this.f6219;
+            if (interfaceC65422 != null) {
+                interfaceC65422.invoke();
             }
         }
         return true;
@@ -336,8 +336,8 @@ public final class C2097 extends AbstractC1881 {
     }
 
     /* JADX INFO: renamed from: setPopupContentSize-fhxjrPA, reason: not valid java name */
-    public final void m3830setPopupContentSizefhxjrPA(C7901 c7901) {
-        ((AbstractC1347) this.f6221).setValue(c7901);
+    public final void m3830setPopupContentSizefhxjrPA(C7905 c7905) {
+        ((AbstractC1347) this.f6221).setValue(c7905);
     }
 
     public final void setPositionProvider(InterfaceC2100 interfaceC2100) {
@@ -366,13 +366,13 @@ public final class C2097 extends AbstractC1881 {
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new InterfaceC6550() { // from class: androidx.compose.ui.window.PopupLayout$Content$4
+            c1389M2365.f4033 = new InterfaceC6553() { // from class: androidx.compose.ui.window.PopupLayout$Content$4
                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                 {
                     super(2);
                 }
 
-                @Override // p052.InterfaceC6550
+                @Override // p052.InterfaceC6553
                 public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
                     invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
                     return C5175.f14739;
@@ -386,8 +386,8 @@ public final class C2097 extends AbstractC1881 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final void m3831(InterfaceC6539 interfaceC6539, C2090 c2090, String str, LayoutDirection layoutDirection) {
-        this.f6219 = interfaceC6539;
+    public final void m3831(InterfaceC6542 interfaceC6542, C2090 c2090, String str, LayoutDirection layoutDirection) {
+        this.f6219 = interfaceC6542;
         this.f6217 = str;
         if (!AbstractC4394.m8917(this.f6218, c2090)) {
             c2090.getClass();
@@ -417,25 +417,25 @@ public final class C2097 extends AbstractC1881 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m3832(AbstractC1372 abstractC1372, InterfaceC6550 interfaceC6550) {
+    public final void m3832(AbstractC1372 abstractC1372, InterfaceC6553 interfaceC6553) {
         setParentCompositionContext(abstractC1372);
-        setContent(interfaceC6550);
+        setContent(interfaceC6553);
         this.f6207 = true;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final void m3833() {
-        C7901 c7901M3829getPopupContentSizebOM6tXw;
-        final C7900 c7900 = this.f6211;
-        if (c7900 == null || (c7901M3829getPopupContentSizebOM6tXw = m3829getPopupContentSizebOM6tXw()) == null) {
+        C7905 c7905M3829getPopupContentSizebOM6tXw;
+        final C7904 c7904 = this.f6211;
+        if (c7904 == null || (c7905M3829getPopupContentSizebOM6tXw = m3829getPopupContentSizebOM6tXw()) == null) {
             return;
         }
-        final long j = c7901M3829getPopupContentSizebOM6tXw.f21880;
-        C7900 displayBounds = getDisplayBounds();
-        final long j2 = (((long) (displayBounds.f21876 - displayBounds.f21878)) & 4294967295L) | (((long) (displayBounds.f21877 - displayBounds.f21879)) << 32);
+        final long j = c7905M3829getPopupContentSizebOM6tXw.f21882;
+        C7904 displayBounds = getDisplayBounds();
+        final long j2 = (((long) (displayBounds.f21878 - displayBounds.f21880)) & 4294967295L) | (((long) (displayBounds.f21879 - displayBounds.f21881)) << 32);
         final Ref$LongRef ref$LongRef = new Ref$LongRef();
         ref$LongRef.element = 0L;
-        this.f6212.m2236(this, f6205, new InterfaceC6539() { // from class: androidx.compose.ui.window.PopupLayout$updatePosition$1
+        this.f6212.m2236(this, f6205, new InterfaceC6542() { // from class: androidx.compose.ui.window.PopupLayout$updatePosition$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(0);
@@ -443,10 +443,10 @@ public final class C2097 extends AbstractC1881 {
 
             /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
             public final void m3823invoke() {
-                ref$LongRef.element = this.getPositionProvider().mo1616(c7900, j2, this.getParentLayoutDirection(), j);
+                ref$LongRef.element = this.getPositionProvider().mo1616(c7904, j2, this.getParentLayoutDirection(), j);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3823invoke();
                 return C5175.f14739;
@@ -480,11 +480,11 @@ public final class C2097 extends AbstractC1881 {
             long jRound = (((long) Math.round(Float.intBitsToFloat((int) (jMo3074 >> 32)))) << 32) | (((long) Math.round(Float.intBitsToFloat((int) (jMo3074 & 4294967295L)))) & 4294967295L);
             int i = (int) (jRound >> 32);
             int i2 = (int) (jRound & 4294967295L);
-            C7900 c7900 = new C7900(i, i2, ((int) (jMo3078 >> 32)) + i, ((int) (jMo3078 & 4294967295L)) + i2);
-            if (c7900.equals(this.f6211)) {
+            C7904 c7904 = new C7904(i, i2, ((int) (jMo3078 >> 32)) + i, ((int) (jMo3078 & 4294967295L)) + i2);
+            if (c7904.equals(this.f6211)) {
                 return;
             }
-            this.f6211 = c7900;
+            this.f6211 = c7904;
             m3833();
         }
     }
@@ -499,8 +499,8 @@ public final class C2097 extends AbstractC1881 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final void mo3490(int i, int i2) {
         this.f6218.getClass();
-        C7900 displayBounds = getDisplayBounds();
-        super.mo3490(View.MeasureSpec.makeMeasureSpec(displayBounds.f21877 - displayBounds.f21879, Integer.MIN_VALUE), View.MeasureSpec.makeMeasureSpec(displayBounds.f21876 - displayBounds.f21878, Integer.MIN_VALUE));
+        C7904 displayBounds = getDisplayBounds();
+        super.mo3490(View.MeasureSpec.makeMeasureSpec(displayBounds.f21879 - displayBounds.f21881, Integer.MIN_VALUE), View.MeasureSpec.makeMeasureSpec(displayBounds.f21878 - displayBounds.f21880, Integer.MIN_VALUE));
     }
 
     @Override // androidx.compose.ui.platform.AbstractC1881

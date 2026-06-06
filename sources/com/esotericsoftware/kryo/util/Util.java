@@ -11,10 +11,10 @@ import java.lang.reflect.Array;
 import java.lang.reflect.Type;
 import java.util.HashMap;
 import java.util.Map;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Util {
     public static final boolean isAndroid = "Dalvik".equals(System.getProperty("java.vm.name"));
@@ -113,7 +113,7 @@ public class Util {
         if (cls.isPrimitive()) {
             return primitiveWrappers.get(cls);
         }
-        C5880.m11230("Argument has to be primitive type");
+        C5919.m11249("Argument has to be primitive type");
         return null;
     }
 
@@ -176,7 +176,7 @@ public class Util {
     public static void log(String str, Object obj, int i) {
         if (obj == null) {
             if (Log.TRACE) {
-                StringBuilder sbM11553 = AbstractC6133.m11553(str, ": null");
+                StringBuilder sbM11553 = AbstractC6136.m11553(str, ": null");
                 sbM11553.append(pos(i));
                 Log.trace("kryo", sbM11553.toString());
                 return;
@@ -185,14 +185,14 @@ public class Util {
         }
         Class<?> cls = obj.getClass();
         if (!cls.isPrimitive() && !isWrapperClass(cls) && cls != String.class) {
-            StringBuilder sbM115532 = AbstractC6133.m11553(str, ": ");
+            StringBuilder sbM115532 = AbstractC6136.m11553(str, ": ");
             sbM115532.append(string(obj));
             sbM115532.append(pos(i));
             Log.debug("kryo", sbM115532.toString());
             return;
         }
         if (Log.TRACE) {
-            StringBuilder sbM115533 = AbstractC6133.m11553(str, ": ");
+            StringBuilder sbM115533 = AbstractC6136.m11553(str, ": ");
             sbM115533.append(string(obj));
             sbM115533.append(pos(i));
             Log.trace("kryo", sbM115533.toString());

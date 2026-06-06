@@ -18,11 +18,11 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.InterfaceC4359;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5440;
-import p059.C6853;
-import p236.InterfaceC8090;
+import p059.C6856;
+import p236.InterfaceC8094;
 
 /* JADX INFO: renamed from: io.ktor.server.cio.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4082 implements InterfaceC5400, InterfaceC4064 {
 
@@ -65,7 +65,7 @@ public final class C4082 implements InterfaceC5400, InterfaceC4064 {
     }
 
     @Override // io.ktor.server.application.InterfaceC4056
-    public final InterfaceC8090 getParameters() {
+    public final InterfaceC8094 getParameters() {
         return this.f12397.mo399();
     }
 
@@ -95,8 +95,8 @@ public final class C4082 implements InterfaceC5400, InterfaceC4064 {
 
     @Override // io.ktor.server.application.InterfaceC4056
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final Object mo8472(Object obj, C6853 c6853, InterfaceC4356 interfaceC4356) {
-        return AbstractC4059.m8474(this, obj, c6853, interfaceC4356);
+    public final Object mo8472(Object obj, C6856 c6856, InterfaceC4356 interfaceC4356) {
+        return AbstractC4059.m8474(this, obj, c6856, interfaceC4356);
     }
 
     @Override // io.ktor.server.application.InterfaceC4064, io.ktor.server.application.InterfaceC4056

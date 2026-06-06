@@ -21,13 +21,13 @@ import kotlin.reflect.jvm.internal.AbstractC5071;
 import kotlin.reflect.jvm.internal.C4988;
 import kotlin.reflect.jvm.internal.KotlinReflectionInternalError;
 import kotlin.reflect.jvm.internal.impl.name.C4686;
-import p049.AbstractC6523;
-import p052.InterfaceC6554;
-import p253.AbstractC8186;
+import p049.AbstractC6526;
+import p052.InterfaceC6557;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.types.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4927 implements InterfaceC6554 {
+public final class C4927 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4686 f14271;
@@ -43,7 +43,7 @@ public final class C4927 implements InterfaceC6554 {
         this.f14271 = c4686;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         InterfaceC5092 interfaceC5092Mo9924;
         switch (this.f14273) {
@@ -56,8 +56,8 @@ public final class C4927 implements InterfaceC6554 {
                 ArrayList arrayList = new ArrayList(AbstractC4344.m8832(typeParameters, 10));
                 Iterator it = typeParameters.iterator();
                 while (it.hasNext()) {
-                    C4988 c4988 = new C4988(c4928, ((AbstractC4393) it.next()).mo8911(), (AbstractC4394.m8917(c4686, AbstractC6523.f17877) || AbstractC4394.m8917(c4686, AbstractC6523.f17878)) ? KVariance.OUT : KVariance.INVARIANT);
-                    c4988.f14394 = AbstractC8186.m13659(AbstractC5071.f14618);
+                    C4988 c4988 = new C4988(c4928, ((AbstractC4393) it.next()).mo8911(), (AbstractC4394.m8917(c4686, AbstractC6526.f17878) || AbstractC4394.m8917(c4686, AbstractC6526.f17879)) ? KVariance.OUT : KVariance.INVARIANT);
+                    c4988.f14394 = AbstractC8189.m13660(AbstractC5071.f14618);
                     arrayList.add(c4988);
                 }
                 return arrayList;
@@ -66,28 +66,28 @@ public final class C4927 implements InterfaceC6554 {
                 InterfaceC5092 interfaceC50922 = this.f14272;
                 C4928 c49282 = (C4928) obj;
                 c49282.getClass();
-                if (AbstractC4394.m8917(c46862, AbstractC6523.f17868)) {
+                if (AbstractC4394.m8917(c46862, AbstractC6526.f17869)) {
                     InterfaceC5086 interfaceC5086M8921 = AbstractC4395.m8921(Iterable.class, C5084.f14636);
                     C4396 c4396 = AbstractC4395.f12971;
                     interfaceC5092Mo9924 = ((AbstractC4925) c4396.mo8925(interfaceC5086M8921)).mo9924();
                     if (interfaceC5092Mo9924 == null) {
                         throw new KotlinReflectionInternalError(AbstractC2442.m4555(c4396, Iterable.class, new StringBuilder("No mutable collection class found: ")));
                     }
-                } else if (AbstractC4394.m8917(c46862, AbstractC6523.f17867)) {
+                } else if (AbstractC4394.m8917(c46862, AbstractC6526.f17868)) {
                     InterfaceC5086 interfaceC5086M89212 = AbstractC4395.m8921(Collection.class, C5084.f14636);
                     C4396 c43962 = AbstractC4395.f12971;
                     interfaceC5092Mo9924 = ((AbstractC4925) c43962.mo8925(interfaceC5086M89212)).mo9924();
                     if (interfaceC5092Mo9924 == null) {
                         throw new KotlinReflectionInternalError(AbstractC2442.m4555(c43962, Collection.class, new StringBuilder("No mutable collection class found: ")));
                     }
-                } else if (AbstractC4394.m8917(c46862, AbstractC6523.f17869)) {
+                } else if (AbstractC4394.m8917(c46862, AbstractC6526.f17870)) {
                     InterfaceC5086 interfaceC5086M89213 = AbstractC4395.m8921(Collection.class, C5084.f14636);
                     C4396 c43963 = AbstractC4395.f12971;
                     interfaceC5092Mo9924 = ((AbstractC4925) c43963.mo8925(interfaceC5086M89213)).mo9924();
                     if (interfaceC5092Mo9924 == null) {
                         throw new KotlinReflectionInternalError(AbstractC2442.m4555(c43963, Collection.class, new StringBuilder("No mutable collection class found: ")));
                     }
-                } else if (AbstractC4394.m8917(c46862, AbstractC6523.f17870)) {
+                } else if (AbstractC4394.m8917(c46862, AbstractC6526.f17871)) {
                     InterfaceC5086 interfaceC5086M89214 = AbstractC4395.m8921(Iterator.class, C5084.f14636);
                     C4396 c43964 = AbstractC4395.f12971;
                     interfaceC5092Mo9924 = ((AbstractC4925) c43964.mo8925(interfaceC5086M89214)).mo9924();

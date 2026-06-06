@@ -26,16 +26,13 @@ import kotlin.reflect.jvm.AbstractC5080;
 import kotlin.reflect.jvm.internal.impl.km.C4533;
 import kotlin.reflect.jvm.internal.impl.km.jvm.C4515;
 import lin.xposed.hook.javaplugin.C5553;
-import p047.AbstractC6490;
-import p047.AbstractC6500;
-import p047.C6484;
-import p047.C6491;
-import p047.C6499;
-import p047.C6503;
-import p047.InterfaceC6485;
-import p052.InterfaceC6534;
-import p052.InterfaceC6535;
-import p052.InterfaceC6536;
+import p047.AbstractC6493;
+import p047.AbstractC6503;
+import p047.C6487;
+import p047.C6494;
+import p047.C6502;
+import p047.C6506;
+import p047.InterfaceC6488;
 import p052.InterfaceC6537;
 import p052.InterfaceC6538;
 import p052.InterfaceC6539;
@@ -56,11 +53,14 @@ import p052.InterfaceC6553;
 import p052.InterfaceC6554;
 import p052.InterfaceC6555;
 import p052.InterfaceC6556;
+import p052.InterfaceC6557;
+import p052.InterfaceC6558;
+import p052.InterfaceC6559;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子哲苏兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4382, InterfaceC6539, InterfaceC6554, InterfaceC6538, InterfaceC6537, InterfaceC6536, InterfaceC6535, InterfaceC6534, InterfaceC6552, InterfaceC6551, InterfaceC6555, InterfaceC6556, InterfaceC6553, InterfaceC6550, InterfaceC6546, InterfaceC6545, InterfaceC6549, InterfaceC6547, InterfaceC6548, InterfaceC6541, InterfaceC6540, InterfaceC6543, InterfaceC6544, InterfaceC6542, InterfaceC5093, InterfaceC5060 {
+public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4382, InterfaceC6542, InterfaceC6557, InterfaceC6541, InterfaceC6540, InterfaceC6539, InterfaceC6538, InterfaceC6537, InterfaceC6555, InterfaceC6554, InterfaceC6558, InterfaceC6559, InterfaceC6556, InterfaceC6553, InterfaceC6549, InterfaceC6548, InterfaceC6552, InterfaceC6550, InterfaceC6551, InterfaceC6544, InterfaceC6543, InterfaceC6546, InterfaceC6547, InterfaceC6545, InterfaceC5093, InterfaceC5060 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final InterfaceC5183 f14428;
@@ -155,8 +155,8 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
 
     @Override // kotlin.reflect.InterfaceC5094
     public final List getAnnotations() {
-        Member memberMo11954 = mo9944().mo11954();
-        AnnotatedElement annotatedElement = memberMo11954 instanceof AnnotatedElement ? (AnnotatedElement) memberMo11954 : null;
+        Member memberMo11953 = mo9944().mo11953();
+        AnnotatedElement annotatedElement = memberMo11953 instanceof AnnotatedElement ? (AnnotatedElement) memberMo11953 : null;
         if (annotatedElement == null) {
             return EmptyList.INSTANCE;
         }
@@ -167,9 +167,9 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
 
     @Override // kotlin.jvm.internal.InterfaceC4382
     public final int getArity() {
-        InterfaceC6485 interfaceC6485Mo9944 = mo9944();
-        interfaceC6485Mo9944.getClass();
-        return interfaceC6485Mo9944.getParameterTypes().size();
+        InterfaceC6488 interfaceC6488Mo9944 = mo9944();
+        interfaceC6488Mo9944.getClass();
+        return interfaceC6488Mo9944.getParameterTypes().size();
     }
 
     @Override // kotlin.reflect.InterfaceC5093
@@ -191,7 +191,7 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
         return this.f14434.hashCode() + ((getName().hashCode() + (this.f14433.hashCode() * 31)) * 31);
     }
 
-    @Override // p052.InterfaceC6544
+    @Override // p052.InterfaceC6547
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7, Object obj8) {
         return call(C2125.f6275, obj2, obj3, obj4, obj5, obj6, obj7, obj8);
     }
@@ -214,14 +214,14 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6485 mo9942() {
-        return (InterfaceC6485) this.f14430.getValue();
+    public final InterfaceC6488 mo9942() {
+        return (InterfaceC6488) this.f14430.getValue();
     }
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC6485 mo9944() {
-        return (InterfaceC6485) this.f14432.getValue();
+    public final InterfaceC6488 mo9944() {
+        return (InterfaceC6488) this.f14432.getValue();
     }
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
@@ -234,14 +234,14 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
     public abstract List mo9971();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final AbstractC6500 m9989(Method method, boolean z) {
+    public final AbstractC6503 m9989(Method method, boolean z) {
         if (!AbstractC5061.m10028(this)) {
-            return new C6491(6, 2, method, false);
+            return new C6494(6, 2, method, false);
         }
         if (this.f14433 instanceof C4991) {
-            return new C6499(method, z, AbstractC5061.m10041(this));
+            return new C6502(method, z, AbstractC5061.m10041(this));
         }
-        C5553.m10814(this, "Only top-level functions are supported for now: ");
+        C5553.m10815(this, "Only top-level functions are supported for now: ");
         return null;
     }
 
@@ -252,7 +252,7 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final AbstractC6490 m9990(Constructor constructor, boolean z) {
+    public final AbstractC6493 m9990(Constructor constructor, boolean z) {
         List parameters;
         if (!z && (this instanceof C5005)) {
             C5005 c5005 = (C5005) this;
@@ -261,12 +261,12 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
                 while (it.hasNext()) {
                     InterfaceC5092 interfaceC5092M10088 = AbstractC5080.m10088(((InterfaceC5107) it.next()).getType());
                     if (interfaceC5092M10088.mo8894() && !interfaceC5092M10088.equals(AbstractC4395.f12971.mo8927(Result.class))) {
-                        return AbstractC5061.m10028(this) ? new C6484(constructor, AbstractC5061.m10041(this), 0) : new C6503(constructor, 0);
+                        return AbstractC5061.m10028(this) ? new C6487(constructor, AbstractC5061.m10041(this), 0) : new C6506(constructor, 0);
                     }
                 }
             }
         }
-        return AbstractC5061.m10028(this) ? new C6484(constructor, AbstractC5061.m10041(this), 1) : new C6503(constructor, 1);
+        return AbstractC5061.m10028(this) ? new C6487(constructor, AbstractC5061.m10041(this), 1) : new C6506(constructor, 1);
     }
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
@@ -275,42 +275,42 @@ public abstract class AbstractC5007 extends AbstractC5006 implements InterfaceC4
         return this.f14429;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         return call(obj);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         return call(obj, obj2);
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public final Object invoke(Object obj, Object obj2, Object obj3) {
         return call(obj, obj2, obj3);
     }
 
-    @Override // p052.InterfaceC6548
+    @Override // p052.InterfaceC6551
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {
         return call(obj, obj2, obj3, obj4);
     }
 
-    @Override // p052.InterfaceC6541
+    @Override // p052.InterfaceC6544
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5) {
         return call(obj, obj2, obj3, obj4, obj5);
     }
 
-    @Override // p052.InterfaceC6540
+    @Override // p052.InterfaceC6543
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6) {
         return call(obj, obj2, obj3, obj4, obj5, obj6);
     }
 
-    @Override // p052.InterfaceC6543
+    @Override // p052.InterfaceC6546
     public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4, Object obj5, Object obj6, Object obj7) {
         return call(obj, obj2, obj3, obj4, obj5, obj6, obj7);
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         return call(new Object[0]);
     }

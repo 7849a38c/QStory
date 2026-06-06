@@ -45,26 +45,26 @@ import com.davemorrissey.labs.subscaleview.R;
 import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4387;
 import kotlinx.coroutines.AbstractC5398;
-import p000.AbstractC6084;
-import p033.AbstractC6321;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p112.C7324;
-import p142.InterfaceC7533;
-import p164.C7660;
-import p175.AbstractC7734;
-import p205.C7901;
-import p205.InterfaceC7891;
-import p210.AbstractC7931;
+import p000.AbstractC6087;
+import p033.AbstractC6325;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
+import p112.C7327;
+import p142.InterfaceC7536;
+import p164.C7664;
+import p175.AbstractC7738;
+import p205.C7905;
+import p205.InterfaceC7895;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.viewinterop.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206, InterfaceC1370, InterfaceC1804, InterfaceC2205 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public static final InterfaceC6554 f6144 = AndroidViewHolder$Companion$OnCommitAffectingUpdate$1.INSTANCE;
+    public static final InterfaceC6557 f6144 = AndroidViewHolder$Companion$OnCommitAffectingUpdate$1.INSTANCE;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
     public final C1748 f6145;
@@ -88,31 +88,31 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     public final int[] f6151;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public InterfaceC7533 f6152;
+    public InterfaceC7536 f6152;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public InterfaceC2388 f6153;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public InterfaceC6554 f6154;
+    public InterfaceC6557 f6154;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public InterfaceC7891 f6155;
+    public InterfaceC7895 f6155;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
     public final int[] f6156;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public InterfaceC6554 f6157;
+    public InterfaceC6557 f6157;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final InterfaceC6539 f6158;
+    public final InterfaceC6542 f6158;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final InterfaceC6539 f6159;
+    public final InterfaceC6542 f6159;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public InterfaceC6554 f6160;
+    public InterfaceC6557 f6160;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     public C2225 f6161;
@@ -121,19 +121,19 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     public boolean f6162;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public InterfaceC6539 f6163;
+    public InterfaceC6542 f6163;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public InterfaceC2129 f6164;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public InterfaceC6554 f6165;
+    public InterfaceC6557 f6165;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public InterfaceC6539 f6166;
+    public InterfaceC6542 f6166;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public InterfaceC6539 f6167;
+    public InterfaceC6542 f6167;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final View f6168;
@@ -157,8 +157,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
         addView(view);
         AbstractC2270.m4232(this, new C2079(0, this));
         AbstractC2193.m3994(this, this);
-        this.f6163 = new InterfaceC6539() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$update$1
-            @Override // p052.InterfaceC6539
+        this.f6163 = new InterfaceC6542() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$update$1
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3801invoke();
                 return C5175.f14739;
@@ -168,8 +168,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
             public final void m3801invoke() {
             }
         };
-        this.f6166 = new InterfaceC6539() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$reset$1
-            @Override // p052.InterfaceC6539
+        this.f6166 = new InterfaceC6542() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$reset$1
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3798invoke();
                 return C5175.f14739;
@@ -179,8 +179,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
             public final void m3798invoke() {
             }
         };
-        this.f6167 = new InterfaceC6539() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$release$1
-            @Override // p052.InterfaceC6539
+        this.f6167 = new InterfaceC6542() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$release$1
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3797invoke();
                 return C5175.f14739;
@@ -192,10 +192,10 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
         };
         C2125 c2125 = C2125.f6275;
         this.f6164 = c2125;
-        this.f6155 = AbstractC6321.m11854();
+        this.f6155 = AbstractC6325.m11859();
         this.f6151 = new int[2];
         this.f6150 = 0L;
-        this.f6159 = new InterfaceC6539() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$runUpdate$1
+        this.f6159 = new InterfaceC6542() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$runUpdate$1
             {
                 super(0);
             }
@@ -214,13 +214,13 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 }
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3800invoke();
                 return C5175.f14739;
             }
         };
-        this.f6158 = new InterfaceC6539() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$runInvalidate$1
+        this.f6158 = new InterfaceC6542() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$runInvalidate$1
             {
                 super(0);
             }
@@ -230,7 +230,7 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 this.this$0.getLayoutNode().m3226();
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3799invoke();
                 return C5175.f14739;
@@ -242,8 +242,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
         this.f6149 = new C0966();
         final C1748 c1748 = new C1748(3);
         c1748.f5115 = this;
-        final InterfaceC2129 interfaceC2129Mo3856 = AbstractC1670.m3095(AbstractC1445.m2575(AbstractC1646.m3022(AbstractC1948.m3639(AbstractC1617.m2980(c2125, AbstractC2075.f6143, c1619), true, new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$1
-            @Override // p052.InterfaceC6554
+        final InterfaceC2129 interfaceC2129Mo3856 = AbstractC1670.m3095(AbstractC1445.m2575(AbstractC1646.m3022(AbstractC1948.m3639(AbstractC1617.m2980(c2125, AbstractC2075.f6143, c1619), true, new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$1
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1944) obj);
                 return C5175.f14739;
@@ -251,7 +251,7 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
 
             public final void invoke(InterfaceC1944 interfaceC1944) {
             }
-        }), this), new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$2
+        }), this), new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$2
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -275,12 +275,12 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1504) obj);
                 return C5175.f14739;
             }
-        }), new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$3
+        }), new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$3
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -302,35 +302,35 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 C2225 c2225 = abstractC20763.f6161;
                 if (c2225 != null) {
                     int[] iArr2 = abstractC20763.f6151;
-                    if ((i2 == iArr2[0] && i3 == iArr2[1] && C7901.m13316(j, abstractC20763.f6150)) || (windowInsetsM4059 = this.$this_run.m3812(c2225).m4059()) == null) {
+                    if ((i2 == iArr2[0] && i3 == iArr2[1] && C7905.m13329(j, abstractC20763.f6150)) || (windowInsetsM4059 = this.$this_run.m3812(c2225).m4059()) == null) {
                         return;
                     }
                     this.$this_run.getView().dispatchApplyWindowInsets(windowInsetsM4059);
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1695) obj);
                 return C5175.f14739;
             }
-        }).mo3856(new C2083(new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$4
+        }).mo3856(new C2083(new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$coreModifier$4
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
-                invoke((InterfaceC6554) obj);
+                invoke((InterfaceC6557) obj);
                 return C5175.f14739;
             }
 
-            public final void invoke(InterfaceC6554 interfaceC6554) {
-                this.$this_run.f6160 = interfaceC6554;
+            public final void invoke(InterfaceC6557 interfaceC6557) {
+                this.$this_run.f6160 = interfaceC6557;
             }
         }));
         c1748.m3260(this.f6164.mo3856(interfaceC2129Mo3856));
-        this.f6165 = new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$1
+        this.f6165 = new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -340,29 +340,29 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 c1748.m3260(interfaceC2129.mo3856(interfaceC2129Mo3856));
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC2129) obj);
                 return C5175.f14739;
             }
         };
         c1748.m3265(this.f6155);
-        this.f6154 = new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$2
+        this.f6154 = new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$2
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
-                invoke((InterfaceC7891) obj);
+                invoke((InterfaceC7895) obj);
                 return C5175.f14739;
             }
 
-            public final void invoke(InterfaceC7891 interfaceC7891) {
-                c1748.m3265(interfaceC7891);
+            public final void invoke(InterfaceC7895 interfaceC7895) {
+                c1748.m3265(interfaceC7895);
             }
         };
-        c1748.f5129 = new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$3
+        c1748.f5129 = new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$3
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -386,13 +386,13 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1801) obj);
                 return C5175.f14739;
             }
         };
-        c1748.f5128 = new InterfaceC6554() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$4
+        c1748.f5128 = new InterfaceC6557() { // from class: androidx.compose.ui.viewinterop.AndroidViewHolder$layoutNode$1$4
             {
                 super(1);
             }
@@ -408,7 +408,7 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 this.$this_run.removeAllViewsInLayout();
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1801) obj);
                 return C5175.f14739;
@@ -421,32 +421,32 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     /* JADX INFO: Access modifiers changed from: private */
     public final C1803 getSnapshotObserver() {
         if (!isAttachedToWindow()) {
-            AbstractC7931.m13382("Expected AndroidViewHolder to be attached when observing reads.");
+            AbstractC7935.m13395("Expected AndroidViewHolder to be attached when observing reads.");
         }
         return ((ViewTreeObserverOnGlobalLayoutListenerC1884) this.f6169).getSnapshotObserver();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static C7660 m3809(C7660 c7660, int i, int i2, int i3, int i4) {
-        int i5 = c7660.f20813 - i;
+    public static C7664 m3809(C7664 c7664, int i, int i2, int i3, int i4) {
+        int i5 = c7664.f20815 - i;
         if (i5 < 0) {
             i5 = 0;
         }
-        int i6 = c7660.f20812 - i2;
+        int i6 = c7664.f20814 - i2;
         if (i6 < 0) {
             i6 = 0;
         }
-        int i7 = c7660.f20811 - i3;
+        int i7 = c7664.f20813 - i3;
         if (i7 < 0) {
             i7 = 0;
         }
-        int i8 = c7660.f20810 - i4;
-        return C7660.m12897(i5, i6, i7, i8 >= 0 ? i8 : 0);
+        int i8 = c7664.f20812 - i4;
+        return C7664.m12910(i5, i6, i7, i8 >= 0 ? i8 : 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public static final int m3811(AbstractC2076 abstractC2076, int i, int i2, int i3) {
-        return (i3 >= 0 || i == i2) ? View.MeasureSpec.makeMeasureSpec(AbstractC6084.m11420(i3, i, i2), 1073741824) : (i3 != -2 || i2 == Integer.MAX_VALUE) ? (i3 != -1 || i2 == Integer.MAX_VALUE) ? View.MeasureSpec.makeMeasureSpec(0, 0) : View.MeasureSpec.makeMeasureSpec(i2, 1073741824) : View.MeasureSpec.makeMeasureSpec(i2, Integer.MIN_VALUE);
+        return (i3 >= 0 || i == i2) ? View.MeasureSpec.makeMeasureSpec(AbstractC6087.m11420(i3, i, i2), 1073741824) : (i3 != -2 || i2 == Integer.MAX_VALUE) ? (i3 != -1 || i2 == Integer.MAX_VALUE) ? View.MeasureSpec.makeMeasureSpec(0, 0) : View.MeasureSpec.makeMeasureSpec(i2, 1073741824) : View.MeasureSpec.makeMeasureSpec(i2, Integer.MIN_VALUE);
     }
 
     @Override // android.view.ViewGroup, android.view.View
@@ -466,7 +466,7 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
         return getClass().getName();
     }
 
-    public final InterfaceC7891 getDensity() {
+    public final InterfaceC7895 getDensity() {
         return this.f6155;
     }
 
@@ -498,31 +498,31 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
         return c0966.f2754 | c0966.f2755;
     }
 
-    public final InterfaceC6554 getOnDensityChanged$ui() {
+    public final InterfaceC6557 getOnDensityChanged$ui() {
         return this.f6154;
     }
 
-    public final InterfaceC6554 getOnModifierChanged$ui() {
+    public final InterfaceC6557 getOnModifierChanged$ui() {
         return this.f6165;
     }
 
-    public final InterfaceC6554 getOnRequestDisallowInterceptTouchEvent$ui() {
+    public final InterfaceC6557 getOnRequestDisallowInterceptTouchEvent$ui() {
         return this.f6157;
     }
 
-    public final InterfaceC6539 getRelease() {
+    public final InterfaceC6542 getRelease() {
         return this.f6167;
     }
 
-    public final InterfaceC6539 getReset() {
+    public final InterfaceC6542 getReset() {
         return this.f6166;
     }
 
-    public final InterfaceC7533 getSavedStateRegistryOwner() {
+    public final InterfaceC7536 getSavedStateRegistryOwner() {
         return this.f6152;
     }
 
-    public final InterfaceC6539 getUpdate() {
+    public final InterfaceC6542 getUpdate() {
         return this.f6163;
     }
 
@@ -727,29 +727,29 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean requestChildRectangleOnScreen(View view, Rect rect, boolean z) {
-        InterfaceC6554 interfaceC6554 = this.f6160;
-        if (interfaceC6554 == null) {
+        InterfaceC6557 interfaceC6557 = this.f6160;
+        if (interfaceC6557 == null) {
             return true;
         }
-        interfaceC6554.invoke(rect != null ? new C7324(rect.left, rect.top, rect.right, rect.bottom) : null);
+        interfaceC6557.invoke(rect != null ? new C7327(rect.left, rect.top, rect.right, rect.bottom) : null);
         return true;
     }
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void requestDisallowInterceptTouchEvent(boolean z) {
-        InterfaceC6554 interfaceC6554 = this.f6157;
-        if (interfaceC6554 != null) {
-            interfaceC6554.invoke(Boolean.valueOf(z));
+        InterfaceC6557 interfaceC6557 = this.f6157;
+        if (interfaceC6557 != null) {
+            interfaceC6557.invoke(Boolean.valueOf(z));
         }
         super.requestDisallowInterceptTouchEvent(z);
     }
 
-    public final void setDensity(InterfaceC7891 interfaceC7891) {
-        if (interfaceC7891 != this.f6155) {
-            this.f6155 = interfaceC7891;
-            InterfaceC6554 interfaceC6554 = this.f6154;
-            if (interfaceC6554 != null) {
-                interfaceC6554.invoke(interfaceC7891);
+    public final void setDensity(InterfaceC7895 interfaceC7895) {
+        if (interfaceC7895 != this.f6155) {
+            this.f6155 = interfaceC7895;
+            InterfaceC6557 interfaceC6557 = this.f6154;
+            if (interfaceC6557 != null) {
+                interfaceC6557.invoke(interfaceC7895);
             }
         }
     }
@@ -764,42 +764,42 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     public final void setModifier(InterfaceC2129 interfaceC2129) {
         if (interfaceC2129 != this.f6164) {
             this.f6164 = interfaceC2129;
-            InterfaceC6554 interfaceC6554 = this.f6165;
-            if (interfaceC6554 != null) {
-                interfaceC6554.invoke(interfaceC2129);
+            InterfaceC6557 interfaceC6557 = this.f6165;
+            if (interfaceC6557 != null) {
+                interfaceC6557.invoke(interfaceC2129);
             }
         }
     }
 
-    public final void setOnDensityChanged$ui(InterfaceC6554 interfaceC6554) {
-        this.f6154 = interfaceC6554;
+    public final void setOnDensityChanged$ui(InterfaceC6557 interfaceC6557) {
+        this.f6154 = interfaceC6557;
     }
 
-    public final void setOnModifierChanged$ui(InterfaceC6554 interfaceC6554) {
-        this.f6165 = interfaceC6554;
+    public final void setOnModifierChanged$ui(InterfaceC6557 interfaceC6557) {
+        this.f6165 = interfaceC6557;
     }
 
-    public final void setOnRequestDisallowInterceptTouchEvent$ui(InterfaceC6554 interfaceC6554) {
-        this.f6157 = interfaceC6554;
+    public final void setOnRequestDisallowInterceptTouchEvent$ui(InterfaceC6557 interfaceC6557) {
+        this.f6157 = interfaceC6557;
     }
 
-    public final void setRelease(InterfaceC6539 interfaceC6539) {
-        this.f6167 = interfaceC6539;
+    public final void setRelease(InterfaceC6542 interfaceC6542) {
+        this.f6167 = interfaceC6542;
     }
 
-    public final void setReset(InterfaceC6539 interfaceC6539) {
-        this.f6166 = interfaceC6539;
+    public final void setReset(InterfaceC6542 interfaceC6542) {
+        this.f6166 = interfaceC6542;
     }
 
-    public final void setSavedStateRegistryOwner(InterfaceC7533 interfaceC7533) {
-        if (interfaceC7533 != this.f6152) {
-            this.f6152 = interfaceC7533;
-            setTag(R.id.view_tree_saved_state_registry_owner, interfaceC7533);
+    public final void setSavedStateRegistryOwner(InterfaceC7536 interfaceC7536) {
+        if (interfaceC7536 != this.f6152) {
+            this.f6152 = interfaceC7536;
+            setTag(R.id.view_tree_saved_state_registry_owner, interfaceC7536);
         }
     }
 
-    public final void setUpdate(InterfaceC6539 interfaceC6539) {
-        this.f6163 = interfaceC6539;
+    public final void setUpdate(InterfaceC6542 interfaceC6542) {
+        this.f6163 = interfaceC6542;
         this.f6162 = true;
         this.f6159.invoke();
     }
@@ -839,8 +839,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     public final void mo473(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
         if (this.f6168.isNestedScrollingEnabled()) {
             long jM2984 = this.f6170.m2984((((long) Float.floatToRawIntBits(i * (-1.0f))) << 32) | (((long) Float.floatToRawIntBits(i2 * (-1.0f))) & 4294967295L), (((long) Float.floatToRawIntBits(i3 * (-1.0f))) << 32) | (((long) Float.floatToRawIntBits(i4 * (-1.0f))) & 4294967295L), i5 == 0 ? 1 : 2);
-            iArr[0] = AbstractC6557.m12007(Float.intBitsToFloat((int) (jM2984 >> 32))) * (-1);
-            iArr[1] = AbstractC6557.m12007(Float.intBitsToFloat((int) (jM2984 & 4294967295L))) * (-1);
+            iArr[0] = AbstractC6560.m12006(Float.intBitsToFloat((int) (jM2984 >> 32))) * (-1);
+            iArr[1] = AbstractC6560.m12006(Float.intBitsToFloat((int) (jM2984 & 4294967295L))) * (-1);
         }
     }
 
@@ -868,8 +868,8 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     public final void mo475(View view, int i, int i2, int[] iArr, int i3) {
         if (this.f6168.isNestedScrollingEnabled()) {
             long jM2982 = this.f6170.m2982(i3 == 0 ? 1 : 2, (((long) Float.floatToRawIntBits(i * (-1.0f))) << 32) | (((long) Float.floatToRawIntBits(i2 * (-1.0f))) & 4294967295L));
-            iArr[0] = AbstractC6557.m12007(Float.intBitsToFloat((int) (jM2982 >> 32))) * (-1);
-            iArr[1] = AbstractC6557.m12007(Float.intBitsToFloat((int) (jM2982 & 4294967295L))) * (-1);
+            iArr[0] = AbstractC6560.m12006(Float.intBitsToFloat((int) (jM2982 >> 32))) * (-1);
+            iArr[1] = AbstractC6560.m12006(Float.intBitsToFloat((int) (jM2982 & 4294967295L))) * (-1);
         }
     }
 
@@ -887,17 +887,17 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final C2225 m3812(C2225 c2225) {
         C2238 c2238 = c2225.f6520;
-        C7660 c7660Mo4042 = c2238.mo4042(-1);
-        C7660 c7660 = C7660.f20809;
-        if (!c7660Mo4042.equals(c7660) || !c2238.mo4043(-9).equals(c7660) || c2238.mo4012() != null) {
+        C7664 c7664Mo4042 = c2238.mo4042(-1);
+        C7664 c7664 = C7664.f20811;
+        if (!c7664Mo4042.equals(c7664) || !c2238.mo4043(-9).equals(c7664) || c2238.mo4012() != null) {
             C1771 c1771 = this.f6145.f5093.f5285;
             if (c1771.f5202.f6278) {
-                long jM13009 = AbstractC7734.m13009(c1771.mo3066(0L));
-                int i = (int) (jM13009 >> 32);
+                long jM13022 = AbstractC7738.m13022(c1771.mo3066(0L));
+                int i = (int) (jM13022 >> 32);
                 if (i < 0) {
                     i = 0;
                 }
-                int i2 = (int) (jM13009 & 4294967295L);
+                int i2 = (int) (jM13022 & 4294967295L);
                 if (i2 < 0) {
                     i2 = 0;
                 }
@@ -905,12 +905,12 @@ public abstract class AbstractC2076 extends ViewGroup implements InterfaceC2206,
                 int i3 = (int) (jMo3078 >> 32);
                 int i4 = (int) (jMo3078 & 4294967295L);
                 long j = c1771.f4997;
-                long jM130092 = AbstractC7734.m13009(c1771.mo3066((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
-                int i5 = i3 - ((int) (jM130092 >> 32));
+                long jM130222 = AbstractC7738.m13022(c1771.mo3066((((long) Float.floatToRawIntBits((int) (j >> 32))) << 32) | (((long) Float.floatToRawIntBits((int) (j & 4294967295L))) & 4294967295L)));
+                int i5 = i3 - ((int) (jM130222 >> 32));
                 if (i5 < 0) {
                     i5 = 0;
                 }
-                int i6 = i4 - ((int) (4294967295L & jM130092));
+                int i6 = i4 - ((int) (4294967295L & jM130222));
                 int i7 = i6 >= 0 ? i6 : 0;
                 if (i != 0 || i2 != 0 || i5 != 0 || i7 != 0) {
                     return c2225.f6520.mo4039(i, i2, i5, i7);

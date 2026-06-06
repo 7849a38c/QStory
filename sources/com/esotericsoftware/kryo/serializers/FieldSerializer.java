@@ -15,11 +15,11 @@ import java.lang.annotation.Retention;
 import java.lang.annotation.RetentionPolicy;
 import java.lang.annotation.Target;
 import java.lang.reflect.Field;
-import p007.AbstractC6133;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class FieldSerializer<T> extends Serializer<T> {
     final CachedFields cachedFields;
@@ -28,7 +28,7 @@ public class FieldSerializer<T> extends Serializer<T> {
     final Kryo kryo;
     final Class type;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Bind {
@@ -45,7 +45,7 @@ public class FieldSerializer<T> extends Serializer<T> {
         boolean variableLengthEncoding() default true;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class FieldSerializerConfig implements Cloneable {
         boolean extendedFieldNames;
         boolean fixedFieldTypes;
@@ -155,13 +155,13 @@ public class FieldSerializer<T> extends Serializer<T> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface NotNull {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.FIELD})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface Optional {
@@ -170,15 +170,15 @@ public class FieldSerializer<T> extends Serializer<T> {
 
     public FieldSerializer(Kryo kryo, Class cls, FieldSerializerConfig fieldSerializerConfig) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             throw null;
         }
         if (cls.isPrimitive()) {
-            C5880.m11230(AbstractC9029.m14588(cls, "type cannot be a primitive class: "));
+            C5919.m11249(AbstractC9032.m14590(cls, "type cannot be a primitive class: "));
             throw null;
         }
         if (fieldSerializerConfig == null) {
-            C5880.m11230("config cannot be null.");
+            C5919.m11249("config cannot be null.");
             throw null;
         }
         this.kryo = kryo;
@@ -219,7 +219,7 @@ public class FieldSerializer<T> extends Serializer<T> {
                 return cachedField;
             }
         }
-        C5880.m11230(AbstractC6133.m11549(this.type, AbstractC6133.m11550("Field \"", str, "\" not found on class: ")));
+        C5919.m11249(AbstractC6136.m11549(this.type, AbstractC6136.m11550("Field \"", str, "\" not found on class: ")));
         return null;
     }
 
@@ -357,7 +357,7 @@ public class FieldSerializer<T> extends Serializer<T> {
         popTypeVariables(iPushTypeVariables);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class CachedField {
         FieldAccess access;
         boolean canBeNull;

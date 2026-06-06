@@ -8,12 +8,12 @@ import android.util.AttributeSet;
 import android.view.View;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.internal.AbstractC3159;
-import p253.AbstractC8186;
-import p268.AbstractC8263;
-import p305.C8648;
-import p314.AbstractC8666;
+import p253.AbstractC8189;
+import p268.AbstractC8266;
+import p305.C8651;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialDivider extends View {
 
@@ -30,17 +30,17 @@ public class MaterialDivider extends View {
     public int f10384;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C8648 f10385;
+    public final C8651 f10385;
 
     public MaterialDivider(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.materialDividerStyle, R.style.Widget_MaterialComponents_MaterialDivider), attributeSet, R.attr.materialDividerStyle);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.materialDividerStyle, R.style.Widget_MaterialComponents_MaterialDivider), attributeSet, R.attr.materialDividerStyle);
         Context context2 = getContext();
-        this.f10385 = new C8648();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8666.f24440, R.attr.materialDividerStyle, R.style.Widget_MaterialComponents_MaterialDivider, new int[0]);
+        this.f10385 = new C8651();
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24442, R.attr.materialDividerStyle, R.style.Widget_MaterialComponents_MaterialDivider, new int[0]);
         this.f10383 = typedArrayM7195.getDimensionPixelSize(3, getResources().getDimensionPixelSize(R.dimen.material_divider_thickness));
         this.f10382 = typedArrayM7195.getDimensionPixelOffset(2, 0);
         this.f10381 = typedArrayM7195.getDimensionPixelOffset(1, 0);
-        setDividerColor(AbstractC8186.m13677(context2, typedArrayM7195, 0).getDefaultColor());
+        setDividerColor(AbstractC8189.m13678(context2, typedArrayM7195, 0).getDefaultColor());
         typedArrayM7195.recycle();
     }
 
@@ -76,9 +76,9 @@ public class MaterialDivider extends View {
         }
         int i3 = width - i;
         int bottom = getBottom() - getTop();
-        C8648 c8648 = this.f10385;
-        c8648.setBounds(i2, 0, i3, bottom);
-        c8648.draw(canvas);
+        C8651 c8651 = this.f10385;
+        c8651.setBounds(i2, 0, i3, bottom);
+        c8651.draw(canvas);
     }
 
     @Override // android.view.View
@@ -98,7 +98,7 @@ public class MaterialDivider extends View {
     public void setDividerColor(int i) {
         if (this.f10384 != i) {
             this.f10384 = i;
-            this.f10385.m14321(ColorStateList.valueOf(i));
+            this.f10385.m14323(ColorStateList.valueOf(i));
             invalidate();
         }
     }

@@ -3,9 +3,9 @@ package com.android.dx.dex.code;
 import bsh.C2632;
 import com.android.dx.rop.code.SourcePosition;
 import com.android.dx.util.FixedSizeList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class PositionList extends FixedSizeList {
     public static final PositionList EMPTY = new PositionList(0);
@@ -13,14 +13,14 @@ public final class PositionList extends FixedSizeList {
     public static final int LINES = 2;
     public static final int NONE = 1;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entry {
         private final int address;
         private final SourcePosition position;
 
         public Entry(int i, SourcePosition sourcePosition) {
             if (i < 0) {
-                C5880.m11230("address < 0");
+                C5919.m11249("address < 0");
                 throw null;
             }
             if (sourcePosition == null) {
@@ -49,7 +49,7 @@ public final class PositionList extends FixedSizeList {
             return EMPTY;
         }
         if (i != 2 && i != 3) {
-            C5880.m11230("bogus howMuch");
+            C5919.m11249("bogus howMuch");
             return null;
         }
         SourcePosition sourcePosition = SourcePosition.NO_INFO;

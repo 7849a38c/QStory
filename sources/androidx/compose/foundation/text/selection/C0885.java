@@ -1,12 +1,12 @@
 package androidx.compose.foundation.text.selection;
 
 import kotlin.C5175;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0885 implements InterfaceC6539 {
+public final /* synthetic */ class C0885 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ C0882 f2511;
@@ -19,7 +19,7 @@ public final /* synthetic */ class C0885 implements InterfaceC6539 {
         this.f2511 = c0882;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f2512;
         C5175 c5175 = C5175.f14739;
@@ -41,9 +41,9 @@ public final /* synthetic */ class C0885 implements InterfaceC6539 {
                 c0882.m1751();
                 break;
             default:
-                InterfaceC6539 interfaceC6539 = c0882.f2484;
-                if (interfaceC6539 != null) {
-                    interfaceC6539.invoke();
+                InterfaceC6542 interfaceC6542 = c0882.f2484;
+                if (interfaceC6542 != null) {
+                    interfaceC6542.invoke();
                 }
                 break;
         }

@@ -3,11 +3,11 @@ package androidx.compose.ui.graphics;
 import androidx.compose.ui.unit.LayoutDirection;
 import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.jar.asm.Opcodes;
-import p033.AbstractC6321;
-import p205.InterfaceC7891;
+import p033.AbstractC6325;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1573 implements InterfaceC1580 {
 
@@ -42,7 +42,7 @@ public final class C1573 implements InterfaceC1580 {
     public LayoutDirection f4641;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public InterfaceC7891 f4642;
+    public InterfaceC7895 f4642;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     public long f4643;
@@ -82,7 +82,7 @@ public final class C1573 implements InterfaceC1580 {
         this.f4634 = C1615.f4726;
         this.f4633 = AbstractC1581.f4661;
         this.f4643 = 9205357640488583168L;
-        this.f4642 = AbstractC6321.m11854();
+        this.f4642 = AbstractC6325.m11859();
         this.f4641 = LayoutDirection.Ltr;
         this.f4639 = 3;
     }
@@ -122,7 +122,7 @@ public final class C1573 implements InterfaceC1580 {
         this.f4645 = f;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return this.f4642.mo1246();
@@ -254,7 +254,7 @@ public final class C1573 implements InterfaceC1580 {
         this.f4636 = f;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return this.f4642.mo1247();

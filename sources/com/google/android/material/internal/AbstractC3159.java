@@ -13,11 +13,11 @@ import androidx.compose.animation.C0426;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.appbar.MaterialToolbar;
 import java.util.ArrayList;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3159 {
 
@@ -81,7 +81,7 @@ public abstract class AbstractC3159 {
         for (int i = 0; i < iArr.length; i++) {
             if (!typedArrayObtainStyledAttributes.hasValue(i)) {
                 typedArrayObtainStyledAttributes.recycle();
-                C5880.m11230(AbstractC0053.m156("The style on this component requires your app theme to be ", str, " (or a descendant)."));
+                C5919.m11249(AbstractC0053.m156("The style on this component requires your app theme to be ", str, " (or a descendant)."));
                 return;
             }
         }
@@ -90,7 +90,7 @@ public abstract class AbstractC3159 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static void m7198(Context context, AttributeSet attributeSet, int[] iArr, int i, int i2, int... iArr2) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24424, i, i2);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24426, i, i2);
         boolean z = false;
         if (!typedArrayObtainStyledAttributes.getBoolean(2, false)) {
             typedArrayObtainStyledAttributes.recycle();
@@ -113,12 +113,12 @@ public abstract class AbstractC3159 {
         if (z) {
             return;
         }
-        C5880.m11230("This component requires that you specify a valid TextAppearance attribute. Update your app theme to inherit from Theme.MaterialComponents (or a descendant).");
+        C5919.m11249("This component requires that you specify a valid TextAppearance attribute. Update your app theme to inherit from Theme.MaterialComponents (or a descendant).");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static void m7199(Context context, AttributeSet attributeSet, int i, int i2) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24424, i, i2);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24426, i, i2);
         boolean z = typedArrayObtainStyledAttributes.getBoolean(1, false);
         typedArrayObtainStyledAttributes.recycle();
         if (z) {

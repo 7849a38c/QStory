@@ -33,10 +33,13 @@
     <color name="online_plugin_glow_shadow">#33ffffff</color>
     <color name="plugin_action_btn_bg">#283d5b</color>
     <color name="plugin_action_btn_stroke">#3364b5f6</color>
-    <color name="plugin_action_btn_text">#90caf9</color>
+    <color name="plugin_action_btn_text">#ffbbbbbb</color>
     <color name="plugin_dialog">#1a1c1e</color>
     <color name="plugin_dialog_menu_text_color">@color/white</color>
     <color name="plugin_dialog_text_color">@color/white</color>
+    <color name="plugin_item_card_bg">#ff1a1c1e</color>
+    <color name="plugin_item_card_stroke">#ff444444</color>
+    <color name="plugin_item_glow_shadow">#33ffffff</color>
     <color name="plugin_stroke_color">#40ffffff</color>
     <color name="simple_loading_dialog_bg">#ff2c2c2c</color>
     <color name="simple_loading_dialog_glow">#ff7c84ff</color>

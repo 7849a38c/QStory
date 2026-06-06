@@ -11,10 +11,10 @@ import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.C1811;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p210.AbstractC7931;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1671 implements InterfaceC1718 {
 
@@ -49,10 +49,10 @@ public final class C1671 implements InterfaceC1718 {
         }
         int i2 = ((C1224) ((C0242) c1748.m3247()).f894).f3519;
         if (i < 0 || i >= i2) {
-            AbstractC7931.m13380("Index (" + i + ") is out of bound of [0, " + i2 + ')');
+            AbstractC7935.m13393("Index (" + i + ") is out of bound of [0, " + i2 + ')');
         }
         if (c1748.m3232()) {
-            AbstractC7931.m13384("Pre-measure called on node that is not placed");
+            AbstractC7935.m13397("Pre-measure called on node that is not placed");
         }
         C1748 c17482 = c1661.f4873;
         c17482.f5113 = true;

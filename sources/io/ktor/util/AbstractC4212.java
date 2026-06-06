@@ -6,10 +6,10 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import kotlin.collections.AbstractC4343;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: io.ktor.util.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC4212 implements InterfaceC4213 {
 
@@ -90,9 +90,9 @@ public abstract class AbstractC4212 implements InterfaceC4213 {
 
     @Override // io.ktor.util.InterfaceC4213
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final void mo8365(InterfaceC6550 interfaceC6550) {
+    public final void mo8365(InterfaceC6553 interfaceC6553) {
         for (Map.Entry entry : this.f12699.entrySet()) {
-            interfaceC6550.invoke((String) entry.getKey(), (List) entry.getValue());
+            interfaceC6553.invoke((String) entry.getKey(), (List) entry.getValue());
         }
     }
 

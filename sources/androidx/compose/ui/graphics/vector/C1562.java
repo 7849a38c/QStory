@@ -8,14 +8,14 @@ import java.util.Collection;
 import java.util.Collections;
 import java.util.Iterator;
 import kotlin.reflect.jvm.internal.impl.km.KmEffectType;
-import p015.C6221;
-import p223.C7987;
-import p233.C8071;
-import p286.InterfaceC8397;
-import top.suzhelan.qstory.hook.item.C5880;
+import p015.C6224;
+import p223.C7991;
+import p233.C8075;
+import p286.InterfaceC8400;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1562 {
 
@@ -64,8 +64,8 @@ public final class C1562 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C6221 m2828() {
-        return new C6221((String[]) this.f4599.toArray(new String[0]));
+    public C6224 m2828() {
+        return new C6224((String[]) this.f4599.toArray(new String[0]));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -95,7 +95,7 @@ public final class C1562 {
             }
         } else {
             if (!(obj instanceof Iterator)) {
-                C5880.m11227(AbstractC2442.m4571(obj, new StringBuilder("Don't know how to spread ")));
+                C5919.m11247(AbstractC2442.m4571(obj, new StringBuilder("Don't know how to spread ")));
                 return;
             }
             Iterator it2 = (Iterator) obj;
@@ -173,12 +173,12 @@ public final class C1562 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public synchronized InterfaceC8397 m2839(Class cls) {
+    public synchronized InterfaceC8400 m2839(Class cls) {
         int size = this.f4599.size();
         for (int i = 0; i < size; i++) {
-            C7987 c7987 = (C7987) this.f4599.get(i);
-            if (c7987.f22079.isAssignableFrom(cls)) {
-                return c7987.f22078;
+            C7991 c7991 = (C7991) this.f4599.get(i);
+            if (c7991.f22081.isAssignableFrom(cls)) {
+                return c7991.f22080;
             }
         }
         return null;
@@ -191,9 +191,9 @@ public final class C1562 {
             arrayList.add(cls2);
             return arrayList;
         }
-        for (C8071 c8071 : this.f4599) {
-            if ((c8071.f22265.isAssignableFrom(cls) && cls2.isAssignableFrom(c8071.f22264)) && !arrayList.contains(c8071.f22264)) {
-                arrayList.add(c8071.f22264);
+        for (C8075 c8075 : this.f4599) {
+            if ((c8075.f22267.isAssignableFrom(cls) && cls2.isAssignableFrom(c8075.f22266)) && !arrayList.contains(c8075.f22266)) {
+                arrayList.add(c8075.f22266);
             }
         }
         return arrayList;

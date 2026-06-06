@@ -17,7 +17,7 @@ import org.apache.commons.lang3.AbstractC5692;
 import org.apache.commons.lang3.AbstractC5700;
 import org.apache.commons.lang3.AbstractC5702;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FastDatePrinter implements Serializable {
     public static final int FULL = 0;
@@ -104,7 +104,7 @@ public class FastDatePrinter implements Serializable {
 
     private <B extends Appendable> B applyRules(Calendar calendar, B b) {
         for (InterfaceC5652 interfaceC5652 : this.rules) {
-            interfaceC5652.mo10984(calendar, b);
+            interfaceC5652.mo10985(calendar, b);
         }
         return b;
     }
@@ -130,14 +130,14 @@ public class FastDatePrinter implements Serializable {
         InterfaceC5652[] interfaceC5652Arr = (InterfaceC5652[]) parsePattern().toArray(EMPTY_RULE_ARRAY);
         this.rules = interfaceC5652Arr;
         int length = interfaceC5652Arr.length;
-        int iMo10985 = 0;
+        int iMo10986 = 0;
         while (true) {
             length--;
             if (length < 0) {
-                this.maxLengthEstimate = iMo10985;
+                this.maxLengthEstimate = iMo10986;
                 return;
             }
-            iMo10985 += this.rules[length].mo10985();
+            iMo10986 += this.rules[length].mo10986();
         }
     }
 
@@ -217,7 +217,7 @@ public class FastDatePrinter implements Serializable {
         int i = iArr[0];
         int length = str.length();
         char cCharAt = str.charAt(i);
-        if (AbstractC5702.m11004(cCharAt)) {
+        if (AbstractC5702.m11005(cCharAt)) {
             sb.append(cCharAt);
             while (true) {
                 int i2 = i + 1;
@@ -236,7 +236,7 @@ public class FastDatePrinter implements Serializable {
                 }
                 char cCharAt2 = str.charAt(i);
                 if (cCharAt2 != '\'') {
-                    if (!z && AbstractC5702.m11004(cCharAt2)) {
+                    if (!z && AbstractC5702.m11005(cCharAt2)) {
                         i--;
                         break;
                     }

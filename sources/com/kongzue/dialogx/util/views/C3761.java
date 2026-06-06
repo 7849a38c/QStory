@@ -17,11 +17,11 @@ import android.view.animation.Interpolator;
 import android.view.animation.LinearInterpolator;
 import com.google.android.material.textfield.C3176;
 import com.kongzue.dialogx.util.C3764;
-import p257.RunnableC8195;
-import p261.AbstractC8244;
+import p257.RunnableC8198;
+import p261.AbstractC8247;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.util.views.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3761 extends View {
 
@@ -32,7 +32,7 @@ public final class C3761 extends View {
     public Runnable f11678;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-    public RunnableC8195 f11679;
+    public RunnableC8198 f11679;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public ValueAnimator f11680;
@@ -335,11 +335,11 @@ public final class C3761 extends View {
         if (interpolator != interpolator2) {
             c3764.f11708 = interpolator2;
         }
-        RunnableC8195 runnableC8195 = this.f11679;
-        if (runnableC8195 != null) {
-            runnableC8195.run();
+        RunnableC8198 runnableC8198 = this.f11679;
+        if (runnableC8198 != null) {
+            runnableC8198.run();
             this.f11679 = null;
-            if (AbstractC8244.f22832) {
+            if (AbstractC8247.f22834) {
                 if (i == 1) {
                     performHapticFeedback(3);
                 } else if (i == 2) {

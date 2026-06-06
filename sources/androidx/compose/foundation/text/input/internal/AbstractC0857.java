@@ -22,19 +22,19 @@ import androidx.compose.ui.text.input.C2013;
 import androidx.compose.ui.text.input.C2016;
 import androidx.compose.ui.text.input.InterfaceC2005;
 import kotlin.text.AbstractC5143;
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0857 implements InterfaceC0875 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final boolean m1657(C7324 c7324, float f, float f2) {
-        float f3 = c7324.f19544;
-        if (f > c7324.f19542 || f3 > f) {
+    public static final boolean m1657(C7327 c7327, float f, float f2) {
+        float f3 = c7327.f19545;
+        if (f > c7327.f19543 || f3 > f) {
             return false;
         }
-        return f2 <= c7324.f19541 && c7324.f19543 <= f2;
+        return f2 <= c7327.f19542 && c7327.f19544 <= f2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -66,12 +66,12 @@ public abstract class AbstractC0857 implements InterfaceC0875 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final long m1661(C0943 c0943, C7324 c7324, C7324 c73242, int i) {
-        long jM1668 = m1668(c0943, c7324, i);
+    public static final long m1661(C0943 c0943, C7327 c7327, C7327 c73272, int i) {
+        long jM1668 = m1668(c0943, c7327, i);
         if (C2035.m3742(jM1668)) {
             return C2035.f6002;
         }
-        long jM16682 = m1668(c0943, c73242, i);
+        long jM16682 = m1668(c0943, c73272, i);
         if (C2035.m3742(jM16682)) {
             return C2035.f6002;
         }
@@ -156,12 +156,12 @@ public abstract class AbstractC0857 implements InterfaceC0875 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static final long m1668(C0943 c0943, C7324 c7324, int i) {
+    public static final long m1668(C0943 c0943, C7327 c7327, int i) {
         C2033 c2033;
         C0963 c0963M1855 = c0943.m1855();
         C2062 c2062 = (c0963M1855 == null || (c2033 = c0963M1855.f2744) == null) ? null : c2033.f5989;
         InterfaceC1695 interfaceC1695M1856 = c0943.m1856();
-        return (c2062 == null || interfaceC1695M1856 == null) ? C2035.f6002 : c2062.m3783(c7324.m12498(interfaceC1695M1856.mo3069(0L)), i, C2043.f6044);
+        return (c2062 == null || interfaceC1695M1856 == null) ? C2035.f6002 : c2062.m3783(c7327.m12497(interfaceC1695M1856.mo3069(0L)), i, C2043.f6044);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */

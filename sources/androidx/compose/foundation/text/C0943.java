@@ -17,11 +17,11 @@ import androidx.compose.ui.text.C2068;
 import androidx.compose.ui.text.input.C1997;
 import androidx.compose.ui.text.input.C2013;
 import androidx.compose.ui.text.input.C2023;
-import p052.InterfaceC6554;
-import p205.C7888;
+import p052.InterfaceC6557;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0943 {
 
@@ -68,7 +68,7 @@ public final class C0943 {
     public final C0977 f2673;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public InterfaceC6554 f2674;
+    public InterfaceC6557 f2674;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public final C0977 f2675;
@@ -122,7 +122,7 @@ public final class C0943 {
         this.f2666 = c0076;
         Boolean bool = Boolean.FALSE;
         this.f2664 = AbstractC1367.m2465(bool);
-        this.f2683 = AbstractC1367.m2465(new C7888(0.0f));
+        this.f2683 = AbstractC1367.m2465(new C7892(0.0f));
         this.f2686 = AbstractC1367.m2465(null);
         this.f2684 = AbstractC1367.m2465(HandleState.None);
         this.f2685 = AbstractC1367.m2465(bool);

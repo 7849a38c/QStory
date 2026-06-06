@@ -28,13 +28,13 @@ import com.kongzue.dialogx.interfaces.InterfaceC3750;
 import java.lang.ref.WeakReference;
 import java.util.Objects;
 import java.util.WeakHashMap;
-import p033.AbstractC6321;
-import p251.AbstractC8170;
-import p257.C8208;
-import p261.AbstractC8243;
-import p261.AbstractC8244;
+import p033.AbstractC6325;
+import p251.AbstractC8174;
+import p257.C8211;
+import p261.AbstractC8246;
+import p261.AbstractC8247;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class DialogXBaseRelativeLayout extends RelativeLayout {
 
@@ -78,7 +78,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
     public final boolean f11630;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public AbstractC8170 f11631;
+    public AbstractC8174 f11631;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public InterfaceC3756 f11632;
@@ -110,7 +110,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
         }
         int i2 = 2;
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC8243.f22816);
+            TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC8246.f22818);
             this.f11628 = typedArrayObtainStyledAttributes.getBoolean(1, true);
             this.f11634 = typedArrayObtainStyledAttributes.getBoolean(0, true);
             this.f11627 = typedArrayObtainStyledAttributes.getBoolean(2, true);
@@ -233,9 +233,9 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
         if (isInEditMode() || getParentDialog() == null || getParentDialog().m8071() == null) {
             return;
         }
-        AbstractC8170 abstractC8170 = this.f11631;
-        if (abstractC8170 != null) {
-            abstractC8170.mo13614();
+        AbstractC8174 abstractC8174 = this.f11631;
+        if (abstractC8174 != null) {
+            abstractC8174.mo13626();
         }
         this.f11619 = (getResources().getConfiguration().uiMode & 48) == 16;
         if (this.f11628) {
@@ -246,7 +246,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
     @Override // android.view.View
     public final void onConfigurationChanged(Configuration configuration) {
         super.onConfigurationChanged(configuration);
-        if (this.f11619 == ((configuration.uiMode & 48) == 16) || AbstractC8244.f22821 != DialogX$THEME.AUTO || getParentDialog() == null) {
+        if (this.f11619 == ((configuration.uiMode & 48) == 16) || AbstractC8247.f22823 != DialogX$THEME.AUTO || getParentDialog() == null) {
             return;
         }
         getParentDialog().mo8061();
@@ -254,9 +254,9 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onDetachedFromWindow() {
-        AbstractC8170 abstractC8170 = this.f11631;
-        if (abstractC8170 != null) {
-            abstractC8170.mo13615();
+        AbstractC8174 abstractC8174 = this.f11631;
+        if (abstractC8174 != null) {
+            abstractC8174.mo13627();
         }
         C3752 c3752 = this.f11629;
         if (c3752 != null) {
@@ -287,7 +287,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
                 callOnClick();
             }
         }
-        if (getParentDialog() instanceof C8208) {
+        if (getParentDialog() instanceof C8211) {
             return super.onTouchEvent(motionEvent);
         }
         ((InputMethodManager) getContext().getSystemService("input_method")).hideSoftInputFromWindow(getWindowToken(), 2);
@@ -305,7 +305,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
     @Override // android.view.ViewGroup, android.view.View
     public final boolean requestFocus(int i, Rect rect) {
         WeakReference weakReference;
-        if (getParentDialog() != null && (getParentDialog() instanceof C8208)) {
+        if (getParentDialog() != null && (getParentDialog() instanceof C8211)) {
             return false;
         }
         if (i == 130 && (weakReference = this.f11621) != null && weakReference.get() != null && this.f11621.get() != this) {
@@ -341,7 +341,7 @@ public class DialogXBaseRelativeLayout extends RelativeLayout {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final void m8084(int i, int i2, int i3, int i4) {
         Objects.toString(getParentDialog());
-        AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         getParentDialog();
         if ((getParentDialog() instanceof InterfaceC3750) || (findViewWithTag("DialogXSafetyArea") instanceof MaxRelativeLayout)) {
             View viewFindViewWithTag = findViewWithTag("DialogXSafetyArea");

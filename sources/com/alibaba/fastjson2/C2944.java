@@ -3,11 +3,11 @@ package com.alibaba.fastjson2;
 import com.alibaba.fastjson2.util.AbstractC2848;
 import java.util.Iterator;
 import java.util.Map;
-import p291.AbstractC8499;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2944 extends C2949 {
 
@@ -48,14 +48,14 @@ public final class C2944 extends C2949 {
     @Override // com.alibaba.fastjson2.C2949, com.alibaba.fastjson2.AbstractC2921
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final Object mo5903(Object obj) {
-        AbstractC8499 abstractC8499Mo14070;
-        Object objMo13974;
+        AbstractC8502 abstractC8502Mo14072;
+        Object objMo13976;
         Long lValueOf = null;
         if (obj instanceof Map) {
             Map map = (Map) obj;
             String str = this.f9321;
-            objMo13974 = map.get(str);
-            if (objMo13974 == null) {
+            objMo13976 = map.get(str);
+            if (objMo13976 == null) {
                 boolean zM5643 = AbstractC2848.m5643(str);
                 Iterator it = map.entrySet().iterator();
                 while (true) {
@@ -65,7 +65,7 @@ public final class C2944 extends C2949 {
                     Map.Entry entry = (Map.Entry) it.next();
                     Object key = entry.getKey();
                     if ((key instanceof Enum) && ((Enum) key).name().equals(str)) {
-                        objMo13974 = entry.getValue();
+                        objMo13976 = entry.getValue();
                         break;
                     }
                     if (key instanceof Long) {
@@ -73,19 +73,19 @@ public final class C2944 extends C2949 {
                             lValueOf = Long.valueOf(Long.parseLong(str));
                         }
                         if (key.equals(lValueOf)) {
-                            objMo13974 = entry.getValue();
+                            objMo13976 = entry.getValue();
                             break;
                         }
                     }
                 }
             }
         } else {
-            InterfaceC8528 interfaceC8528M5982 = m6321().m5982(obj.getClass());
-            if (interfaceC8528M5982 == null || (abstractC8499Mo14070 = interfaceC8528M5982.mo14070(this.f9320)) == null) {
+            InterfaceC8531 interfaceC8531M5982 = m6321().m5982(obj.getClass());
+            if (interfaceC8531M5982 == null || (abstractC8502Mo14072 = interfaceC8531M5982.mo14072(this.f9320)) == null) {
                 return null;
             }
-            objMo13974 = abstractC8499Mo14070.mo13974(obj);
+            objMo13976 = abstractC8502Mo14072.mo13976(obj);
         }
-        return (this.f9260 & JSONPath$Feature.AlwaysReturnList.mask) != 0 ? objMo13974 == null ? new JSONArray() : JSONArray.of(objMo13974) : objMo13974;
+        return (this.f9260 & JSONPath$Feature.AlwaysReturnList.mask) != 0 ? objMo13976 == null ? new JSONArray() : JSONArray.of(objMo13976) : objMo13976;
     }
 }

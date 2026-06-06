@@ -15,10 +15,10 @@ import com.android.dx.ssa.BasicRegisterMapper;
 import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class OutputFinisher {
     private final DexOptions dexOptions;
@@ -161,7 +161,7 @@ public final class OutputFinisher {
         if (dopFindOpcodeForInsn != null) {
             return dopFindOpcodeForInsn;
         }
-        C8173.m13640(dalvInsn, "No expanded opcode for ");
+        C7546.m12739(dalvInsn, "No expanded opcode for ");
         return null;
     }
 
@@ -187,7 +187,7 @@ public final class OutputFinisher {
                     if (opcode.getFamily() == 40) {
                         Dop dopFindOpcodeForInsn = findOpcodeForInsn(dalvInsn, opcode);
                         if (dopFindOpcodeForInsn == null) {
-                            C5880.m11227("method too long");
+                            C5919.m11247("method too long");
                             return false;
                         }
                         this.insns.set(i, dalvInsn.withOpcode(dopFindOpcodeForInsn));
@@ -200,10 +200,10 @@ public final class OutputFinisher {
                             size++;
                             i = i2;
                         } catch (ClassCastException unused) {
-                            C5880.m11233("unpaired TargetInsn");
+                            C5919.m11250("unpaired TargetInsn");
                             return false;
                         } catch (IndexOutOfBoundsException unused2) {
-                            C5880.m11233("unpaired TargetInsn (dangling)");
+                            C5919.m11250("unpaired TargetInsn (dangling)");
                             return false;
                         }
                     }
@@ -415,7 +415,7 @@ public final class OutputFinisher {
 
     public DalvInsnList finishProcessingAndGetList() {
         if (this.reservedCount >= 0) {
-            C5880.m11227("already processed");
+            C5919.m11247("already processed");
             return null;
         }
         Dop[] dopArrMakeOpcodesArray = makeOpcodesArray();
@@ -459,9 +459,9 @@ public final class OutputFinisher {
         try {
             this.insns.set(size, ((TargetInsn) this.insns.get(size)).withNewTargetAndReversed(codeAddress));
         } catch (ClassCastException unused) {
-            C5880.m11230("non-reversible instruction");
+            C5919.m11249("non-reversible instruction");
         } catch (IndexOutOfBoundsException unused2) {
-            C5880.m11230("too few instructions");
+            C5919.m11249("too few instructions");
         }
     }
 

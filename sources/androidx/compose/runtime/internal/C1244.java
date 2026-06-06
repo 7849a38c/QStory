@@ -5,13 +5,13 @@ import androidx.compose.runtime.AbstractC1367;
 import androidx.compose.runtime.InterfaceC1373;
 import androidx.lifecycle.InterfaceC2388;
 import kotlin.C5175;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.internal.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C1244 implements InterfaceC6550 {
+public final /* synthetic */ class C1244 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final /* synthetic */ Object f3610;
@@ -40,7 +40,7 @@ public final /* synthetic */ class C1244 implements InterfaceC6550 {
         this.f3614 = i;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         int i = this.f3615;
         C5175 c5175 = C5175.f14739;
@@ -55,7 +55,7 @@ public final /* synthetic */ class C1244 implements InterfaceC6550 {
             default:
                 ((Integer) obj2).getClass();
                 int iM24602 = AbstractC1367.m2460(i2 | 1);
-                AbstractC0455.m1151((Boolean) obj3, this.f3613, (InterfaceC2388) this.f3610, (InterfaceC6554) this.f3612, (InterfaceC1373) obj, iM24602);
+                AbstractC0455.m1151((Boolean) obj3, this.f3613, (InterfaceC2388) this.f3610, (InterfaceC6557) this.f3612, (InterfaceC1373) obj, iM24602);
                 break;
         }
         return c5175;

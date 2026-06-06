@@ -8,14 +8,14 @@ import androidx.compose.runtime.InterfaceC1373;
 import androidx.compose.runtime.internal.C1242;
 import kotlin.C5175;
 import kotlin.InterfaceC5167;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p351.AbstractC8865;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p351.AbstractC8869;
 
 /* JADX INFO: renamed from: androidx.activity.compose.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0001 implements InterfaceC6550 {
+public final /* synthetic */ class C0001 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ boolean f2;
@@ -32,7 +32,7 @@ public final /* synthetic */ class C0001 implements InterfaceC6550 {
         this.f2 = z;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         int i = this.f4;
         C5175 c5175 = C5175.f14739;
@@ -41,7 +41,7 @@ public final /* synthetic */ class C0001 implements InterfaceC6550 {
         switch (i) {
             case 0:
                 ((Integer) obj2).getClass();
-                AbstractC0455.m1153(z, (InterfaceC6539) obj3, (InterfaceC1373) obj, AbstractC1367.m2460(1));
+                AbstractC0455.m1153(z, (InterfaceC6542) obj3, (InterfaceC1373) obj, AbstractC1367.m2460(1));
                 break;
             case 1:
                 ((Integer) obj2).getClass();
@@ -49,7 +49,7 @@ public final /* synthetic */ class C0001 implements InterfaceC6550 {
                 break;
             default:
                 ((Integer) obj2).getClass();
-                AbstractC8865.m14512(z, (C1242) obj3, (InterfaceC1373) obj, AbstractC1367.m2460(385));
+                AbstractC8869.m14516(z, (C1242) obj3, (InterfaceC1373) obj, AbstractC1367.m2460(385));
                 break;
         }
         return c5175;

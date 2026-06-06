@@ -32,19 +32,19 @@ import com.bumptech.glide.load.resource.bitmap.C3041;
 import com.bumptech.glide.request.C3048;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.bottomappbar.ViewOnLayoutChangeListenerC3089;
-import p007.AbstractC6133;
-import p274.AbstractC8346;
-import p274.C8342;
+import p007.AbstractC6136;
+import p274.AbstractC8349;
 import p274.C8345;
-import p274.C8347;
-import p274.ViewOnLayoutChangeListenerC8340;
-import p274.ViewOnLayoutChangeListenerC8341;
+import p274.C8348;
+import p274.C8350;
 import p274.ViewOnLayoutChangeListenerC8343;
-import p286.C8388;
-import p286.InterfaceC8395;
-import top.suzhelan.qstory.hook.item.C5880;
+import p274.ViewOnLayoutChangeListenerC8344;
+import p274.ViewOnLayoutChangeListenerC8346;
+import p286.C8391;
+import p286.InterfaceC8398;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ShadowLayout extends FrameLayout {
 
@@ -207,7 +207,7 @@ public class ShadowLayout extends FrameLayout {
         this.f11796 = -1.0f;
         this.f11787 = -101;
         this.f11786 = -1;
-        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC8346.f23027);
+        TypedArray typedArrayObtainStyledAttributes = getContext().obtainStyledAttributes(attributeSet, AbstractC8349.f23029);
         this.f11758 = typedArrayObtainStyledAttributes.getInt(46, 1);
         if (m8107()) {
             this.f11794 = typedArrayObtainStyledAttributes.getColor(48, -101);
@@ -215,16 +215,16 @@ public class ShadowLayout extends FrameLayout {
             float dimension = typedArrayObtainStyledAttributes.getDimension(51, -1.0f);
             this.f11796 = dimension;
             if (this.f11794 == -101) {
-                C5880.m11227("shapeMode为MODE_DASHLINE,需设置stroke_color值");
+                C5919.m11247("shapeMode为MODE_DASHLINE,需设置stroke_color值");
                 throw null;
             }
             float f = this.f11799;
             if (f == -1.0f) {
-                C5880.m11227("shapeMode为MODE_DASHLINE,需设置stroke_dashWidth值");
+                C5919.m11247("shapeMode为MODE_DASHLINE,需设置stroke_dashWidth值");
                 throw null;
             }
             if ((f == -1.0f && dimension != -1.0f) || (f != -1.0f && dimension == -1.0f)) {
-                C5880.m11227("使用了虚线边框,必须设置以下2个属性：ShadowLayout_hl_stroke_dashWidth，ShadowLayout_hl_stroke_dashGap");
+                C5919.m11247("使用了虚线边框,必须设置以下2个属性：ShadowLayout_hl_stroke_dashWidth，ShadowLayout_hl_stroke_dashGap");
                 throw null;
             }
             Paint paint = new Paint();
@@ -273,18 +273,18 @@ public class ShadowLayout extends FrameLayout {
                 }
             }
             if (this.f11753 != -101 && this.f11760 != null) {
-                C5880.m11227("使用了ShadowLayout_hl_layoutBackground_true属性，必须先设置ShadowLayout_hl_layoutBackground属性。且设置颜色时，必须保持都为颜色");
+                C5919.m11247("使用了ShadowLayout_hl_layoutBackground_true属性，必须先设置ShadowLayout_hl_layoutBackground属性。且设置颜色时，必须保持都为颜色");
                 throw null;
             }
             if (this.f11760 == null && this.f11756 != null) {
-                C5880.m11227("使用了ShadowLayout_hl_layoutBackground_true属性，必须先设置ShadowLayout_hl_layoutBackground属性。且设置图片时，必须保持都为图片");
+                C5919.m11247("使用了ShadowLayout_hl_layoutBackground_true属性，必须先设置ShadowLayout_hl_layoutBackground属性。且设置图片时，必须保持都为图片");
                 throw null;
             }
             this.f11794 = typedArrayObtainStyledAttributes.getColor(48, -101);
             int color = typedArrayObtainStyledAttributes.getColor(49, -101);
             this.f11798 = color;
             if (this.f11794 == -101 && color != -101) {
-                C5880.m11227("使用了ShadowLayout_hl_strokeColor_true属性，必须先设置ShadowLayout_hl_strokeColor属性");
+                C5919.m11247("使用了ShadowLayout_hl_strokeColor_true属性，必须先设置ShadowLayout_hl_strokeColor属性");
                 throw null;
             }
             this.f11795 = typedArrayObtainStyledAttributes.getDimension(50, (int) ((1.0f * getContext().getResources().getDisplayMetrics().density) + 0.5f));
@@ -293,7 +293,7 @@ public class ShadowLayout extends FrameLayout {
             this.f11796 = dimension3;
             float f2 = this.f11799;
             if ((f2 == -1.0f && dimension3 != -1.0f) || (f2 != -1.0f && dimension3 == -1.0f)) {
-                C5880.m11227("使用了虚线边框,必须设置以下2个属性：ShadowLayout_hl_stroke_dashWidth，ShadowLayout_hl_stroke_dashGap");
+                C5919.m11247("使用了虚线边框,必须设置以下2个属性：ShadowLayout_hl_stroke_dashWidth，ShadowLayout_hl_stroke_dashGap");
                 throw null;
             }
             Drawable drawable3 = typedArrayObtainStyledAttributes.getDrawable(34);
@@ -309,13 +309,13 @@ public class ShadowLayout extends FrameLayout {
             int color2 = typedArrayObtainStyledAttributes.getColor(32, -101);
             this.f11754 = color2;
             if (this.f11752 != -101 && color2 == -101) {
-                C5880.m11227("使用了ShadowLayout_hl_startColor渐变起始色，必须搭配终止色ShadowLayout_hl_endColor");
+                C5919.m11247("使用了ShadowLayout_hl_startColor渐变起始色，必须搭配终止色ShadowLayout_hl_endColor");
                 throw null;
             }
             int i = typedArrayObtainStyledAttributes.getInt(24, 0);
             this.f11750 = i;
             if (i % 45 != 0) {
-                C5880.m11230("Linear gradient requires 'angle' attribute to be a multiple of 45");
+                C5919.m11249("Linear gradient requires 'angle' attribute to be a multiple of 45");
                 throw null;
             }
             if (this.f11758 == 3) {
@@ -547,7 +547,7 @@ public class ShadowLayout extends FrameLayout {
             if (getChildAt(0) == null) {
                 return;
             }
-            C5880.m11227("shapeMode为MODE_DASHLINE，不支持子view");
+            C5919.m11247("shapeMode为MODE_DASHLINE，不支持子view");
             return;
         }
         int i = this.f11786;
@@ -571,7 +571,7 @@ public class ShadowLayout extends FrameLayout {
         }
         this.f11769 = getChildAt(0);
         if (this.f11760 != null && this.f11759 && this.f11781 > 0.0f && getChildAt(0) == null) {
-            C5880.m11227("使用了图片又加上阴影的情况下，必须加上子view才会生效!~");
+            C5919.m11247("使用了图片又加上阴影的情况下，必须加上子view才会生效!~");
             return;
         }
         if (this.f11769 == null) {
@@ -626,7 +626,7 @@ public class ShadowLayout extends FrameLayout {
                 if (hexString3.length() == 1) {
                     hexString3 = "0".concat(hexString3);
                 }
-                String strM11548 = AbstractC6133.m11548("#2a", hexString, hexString2, hexString3);
+                String strM11548 = AbstractC6136.m11548("#2a", hexString, hexString2, hexString3);
                 if (!strM11548.startsWith("#")) {
                     strM11548 = "#".concat(strM11548);
                 }
@@ -908,23 +908,23 @@ public class ShadowLayout extends FrameLayout {
         float f5 = this.f11778;
         if (f == -1.0f && f4 == -1.0f && f3 == -1.0f && f2 == -1.0f) {
             if (f5 == 0.0f) {
-                view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8343(view, drawable, str, 0));
+                view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8346(view, drawable, str, 0));
                 if (view.getMeasuredWidth() == 0 && view.getMeasuredHeight() == 0) {
                     return;
                 }
                 C3061 c3061 = (C3061) ((C3061) ComponentCallbacks2C3057.m6719(view).m6755(Drawable.class).m6741(drawable).mo6559((C3048) new C3048().m6556(C3012.f9580)).m6552(new C3041(), true)).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
-                c3061.m6743(new C8342(view, 0), c3061);
+                c3061.m6743(new C8345(view, 0), c3061);
                 return;
             }
-            view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8341(view, drawable, f5, str));
+            view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8344(view, drawable, f5, str));
             if (view.getMeasuredWidth() == 0 && view.getMeasuredHeight() == 0) {
                 return;
             }
             C3061 c3061M6753 = ComponentCallbacks2C3057.m6719(view).m6753(drawable);
-            InterfaceC8395[] interfaceC8395Arr = {new C3041(), new C3020((int) f5)};
+            InterfaceC8398[] interfaceC8398Arr = {new C3041(), new C3020((int) f5)};
             c3061M6753.getClass();
-            C3061 c30612 = (C3061) ((C3061) c3061M6753.m6552(new C8388(interfaceC8395Arr), true)).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
-            c30612.m6743(new C8342(view, 1), c30612);
+            C3061 c30612 = (C3061) ((C3061) c3061M6753.m6552(new C8391(interfaceC8398Arr), true)).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
+            c30612.m6743(new C8345(view, 1), c30612);
             return;
         }
         int i = f == -1.0f ? (int) f5 : (int) f;
@@ -933,27 +933,27 @@ public class ShadowLayout extends FrameLayout {
         float f8 = f3 == -1.0f ? (int) f5 : (int) f3;
         float f9 = f2 == -1.0f ? (int) f5 : (int) f2;
         if (f6 == 0.0f && f7 == 0.0f && f8 == 0.0f && f9 == 0.0f) {
-            view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8343(view, drawable, str, 1));
+            view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8346(view, drawable, str, 1));
             if (view.getMeasuredWidth() == 0 && view.getMeasuredHeight() == 0) {
                 return;
             }
             C3061 c30613 = (C3061) ComponentCallbacks2C3057.m6719(view).m6753(drawable).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
-            c30613.m6743(new C8342(view, 2), c30613);
+            c30613.m6743(new C8345(view, 2), c30613);
             return;
         }
         Context context = view.getContext();
-        C8345 c8345 = new C8345();
-        c8345.f23026 = ComponentCallbacks2C3057.m6722(context).f9765;
-        c8345.f23025 = f6;
-        c8345.f23024 = f7;
-        c8345.f23023 = f8;
-        c8345.f23022 = f9;
-        view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8340(view, drawable, c8345, str));
+        C8348 c8348 = new C8348();
+        c8348.f23028 = ComponentCallbacks2C3057.m6722(context).f9765;
+        c8348.f23027 = f6;
+        c8348.f23026 = f7;
+        c8348.f23025 = f8;
+        c8348.f23024 = f9;
+        view.addOnLayoutChangeListener(new ViewOnLayoutChangeListenerC8343(view, drawable, c8348, str));
         if (view.getMeasuredWidth() == 0 && view.getMeasuredHeight() == 0) {
             return;
         }
-        C3061 c30614 = (C3061) ((C3061) ComponentCallbacks2C3057.m6719(view).m6753(drawable).m6552(c8345, true)).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
-        c30614.m6743(new C8347(str, view), c30614);
+        C3061 c30614 = (C3061) ((C3061) ComponentCallbacks2C3057.m6719(view).m6753(drawable).m6552(c8348, true)).m6566(view.getMeasuredWidth(), view.getMeasuredHeight());
+        c30614.m6743(new C8350(str, view), c30614);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */

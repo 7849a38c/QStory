@@ -21,12 +21,12 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class SafeVarargsPlugin extends Plugin.ForElementMatcher implements Plugin.Factory {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.CONSTRUCTOR, ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -67,18 +67,18 @@ public class SafeVarargsPlugin extends Plugin.ForElementMatcher implements Plugi
         return this;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum SafeVarargsAppender implements MethodAttributeAppender, MethodAttributeAppender.Factory {
         INSTANCE;
 
         @Override // net.bytebuddy.implementation.attribute.MethodAttributeAppender
         public void apply(MethodVisitor methodVisitor, MethodDescription methodDescription, AnnotationValueFilter annotationValueFilter) {
             if (!methodDescription.isVarArgs()) {
-                C5553.m10821(methodDescription, " does not have variable arguments");
+                C5553.m10822(methodDescription, " does not have variable arguments");
                 return;
             }
             if (!methodDescription.isConstructor() && !methodDescription.isStatic() && !methodDescription.isFinal()) {
-                C5553.m10821(methodDescription, " is neither a constructor or final and cannot declare safe varargs");
+                C5553.m10822(methodDescription, " is neither a constructor or final and cannot declare safe varargs");
                 return;
             }
             AnnotationVisitor annotationVisitorVisitAnnotation = methodVisitor.visitAnnotation("Ljava/lang/SafeVarargs;", true);

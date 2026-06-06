@@ -5,19 +5,19 @@ import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.AbstractC4
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4789;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.DeserializedContainerAbiStability;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4801;
-import p077.C6966;
+import p077.C6969;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4634 implements InterfaceC4801 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C6966 f13550;
+    public final C6969 f13550;
 
-    public C4634(C6966 c6966, C4789 c4789, DeserializedContainerAbiStability deserializedContainerAbiStability) {
+    public C4634(C6969 c6969, C4789 c4789, DeserializedContainerAbiStability deserializedContainerAbiStability) {
         deserializedContainerAbiStability.getClass();
-        this.f13550 = c6966;
+        this.f13550 = c6969;
     }
 
     public final String toString() {
@@ -27,6 +27,6 @@ public final class C4634 implements InterfaceC4801 {
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.InterfaceC4801
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final String mo9258() {
-        return AbstractC0053.m155(new StringBuilder("Class '"), AbstractC4430.m8987(this.f13550.f18665).m9337().f13692.f13689, '\'');
+        return AbstractC0053.m155(new StringBuilder("Class '"), AbstractC4430.m8987(this.f13550.f18666).m9337().f13692.f13689, '\'');
     }
 }

@@ -11,10 +11,10 @@ import android.view.Window;
 import androidx.appcompat.app.C0108;
 import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰哲楪世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0146 implements InterfaceC0220 {
 
@@ -71,7 +71,7 @@ public final class C0146 implements InterfaceC0220 {
         this.f620 = toolbar.getSubtitle();
         this.f617 = this.f616 != null;
         this.f607 = toolbar.getNavigationIcon();
-        C0108 c0108M353 = C0108.m353(R.attr.actionBarStyle, 0, toolbar.getContext(), null, AbstractC7768.f21090);
+        C0108 c0108M353 = C0108.m353(R.attr.actionBarStyle, 0, toolbar.getContext(), null, AbstractC7772.f21092);
         TypedArray typedArray = (TypedArray) c0108M353.f320;
         int i = 15;
         this.f615 = c0108M353.m389(15);

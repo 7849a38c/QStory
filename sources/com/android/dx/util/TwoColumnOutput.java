@@ -8,9 +8,9 @@ import java.io.OutputStream;
 import java.io.OutputStreamWriter;
 import java.io.StringWriter;
 import java.io.Writer;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TwoColumnOutput {
     private final StringBuffer leftBuf;
@@ -26,11 +26,11 @@ public final class TwoColumnOutput {
             throw null;
         }
         if (i < 1) {
-            C5880.m11230("leftWidth < 1");
+            C5919.m11249("leftWidth < 1");
             throw null;
         }
         if (i2 < 1) {
-            C5880.m11230("rightWidth < 1");
+            C5919.m11249("rightWidth < 1");
             throw null;
         }
         if (str == null) {
@@ -120,7 +120,7 @@ public final class TwoColumnOutput {
             flushLeft();
             flushRight();
         } catch (IOException e) {
-            C5880.m11235(e);
+            C5919.m11252(e);
         }
     }
 

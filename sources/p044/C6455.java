@@ -1,27 +1,63 @@
 package p044;
 
-import android.graphics.Bitmap;
+import android.app.Activity;
+import android.view.View;
+import androidx.appcompat.app.RunnableC0062;
+import com.google.protobuf.DescriptorProtos$Edition;
+import java.util.ArrayList;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲苏楪子兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世哲苏楪子兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6455 {
+public final class C6455 extends View {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f17717;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final ArrayList f17697;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f17718;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f17698;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public boolean f17719;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public int f17699;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public boolean f17720;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final RunnableC0062 f17700;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public Bitmap f17721;
+    public C6455(Activity activity) {
+        super(activity);
+        this.f17700 = new RunnableC0062(this, 17);
+        this.f17697 = new ArrayList();
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public float f17722;
+    /* JADX WARN: Removed duplicated region for block: B:20:0x007a  */
+    @Override // android.view.View
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void onDraw(android.graphics.Canvas r14) {
+        /*
+            Method dump skipped, instruction units count: 209
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p044.C6455.onDraw(android.graphics.Canvas):void");
+    }
+
+    @Override // android.view.View
+    public final void onMeasure(int i, int i2) {
+        super.onMeasure(i, i2);
+        int mode = View.MeasureSpec.getMode(i2);
+        int size = View.MeasureSpec.getSize(i2);
+        if (mode != 1073741824) {
+            size = mode == Integer.MIN_VALUE ? Math.min(DescriptorProtos$Edition.EDITION_2023_VALUE, size) : 1000;
+        }
+        int mode2 = View.MeasureSpec.getMode(i);
+        int size2 = View.MeasureSpec.getSize(i);
+        if (mode2 != 1073741824) {
+            size2 = mode2 == Integer.MIN_VALUE ? Math.min(600, size2) : 600;
+        }
+        setMeasuredDimension(size2, size);
+        this.f17698 = size2;
+        this.f17699 = size;
+    }
 }

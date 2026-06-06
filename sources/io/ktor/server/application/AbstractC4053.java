@@ -11,11 +11,11 @@ import io.ktor.util.pipeline.AbstractC4194;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5092;
-import p052.InterfaceC6554;
-import p059.C6853;
+import p052.InterfaceC6557;
+import p059.C6856;
 
 /* JADX INFO: renamed from: io.ktor.server.application.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4053 {
 
@@ -30,7 +30,7 @@ public abstract class AbstractC4053 {
         } catch (Throwable unused) {
             interfaceC5086M8922 = null;
         }
-        f12328 = new C4208("ApplicationPluginRegistry", new C6853(interfaceC5092Mo8927, interfaceC5086M8922));
+        f12328 = new C4208("ApplicationPluginRegistry", new C6856(interfaceC5092Mo8927, interfaceC5086M8922));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
@@ -52,7 +52,7 @@ public abstract class AbstractC4053 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Object m8466(AbstractC4194 abstractC4194, InterfaceC4052 interfaceC4052, InterfaceC6554 interfaceC6554) throws DuplicatePluginException {
+    public static final Object m8466(AbstractC4194 abstractC4194, InterfaceC4052 interfaceC4052, InterfaceC6557 interfaceC6557) throws DuplicatePluginException {
         abstractC4194.getClass();
         if ((abstractC4194 instanceof C4153) && (interfaceC4052 instanceof InterfaceC4067)) {
             m8467((C4153) abstractC4194).m8597(null);
@@ -61,7 +61,7 @@ public abstract class AbstractC4053 {
         C4203 c4203M8467 = m8467(abstractC4194);
         Object objM8597 = c4203M8467.m8597(interfaceC4052.getKey());
         if (objM8597 == null) {
-            Object objMo8477 = interfaceC4052.mo8477(abstractC4194, interfaceC6554);
+            Object objMo8477 = interfaceC4052.mo8477(abstractC4194, interfaceC6557);
             c4203M8467.m8596(interfaceC4052.getKey(), objMo8477);
             return objMo8477;
         }

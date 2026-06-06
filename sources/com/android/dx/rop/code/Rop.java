@@ -5,10 +5,10 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.Hex;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Rop {
     public static final int BRANCH_GOTO = 3;
@@ -41,11 +41,11 @@ public final class Rop {
             throw null;
         }
         if (i2 < 1 || i2 > 6) {
-            C5880.m11230(AbstractC6133.m11556(i2, "invalid branchingness: "));
+            C5919.m11249(AbstractC6136.m11556(i2, "invalid branchingness: "));
             throw null;
         }
         if (typeList2.size() != 0 && i2 != 6) {
-            C5880.m11230("exceptions / branchingness mismatch");
+            C5919.m11249("exceptions / branchingness mismatch");
             throw null;
         }
         this.opcode = i;

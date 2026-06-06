@@ -29,7 +29,7 @@ import net.bytebuddy.utility.OpenedClassReader;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class TypeReferenceAdjustment extends AsmVisitorWrapper.AbstractBase {
@@ -73,7 +73,7 @@ public class TypeReferenceAdjustment extends AsmVisitorWrapper.AbstractBase {
         return new TypeReferenceClassVisitor(classVisitor, this.strict, this.filter, typePool);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TypeReferenceClassVisitor extends ClassVisitor {
 
         @AlwaysNull
@@ -90,7 +90,7 @@ public class TypeReferenceAdjustment extends AsmVisitorWrapper.AbstractBase {
         private final TypePool typePool;
         private final Set<String> visitedInnerTypes;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public class TypeReferenceAnnotationVisitor extends AnnotationVisitor {
             public TypeReferenceAnnotationVisitor(AnnotationVisitor annotationVisitor) {
                 super(OpenedClassReader.ASM_API, annotationVisitor);
@@ -124,7 +124,7 @@ public class TypeReferenceAdjustment extends AsmVisitorWrapper.AbstractBase {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public class TypeReferenceFieldVisitor extends FieldVisitor {
             public TypeReferenceFieldVisitor(FieldVisitor fieldVisitor) {
                 super(OpenedClassReader.ASM_API, fieldVisitor);
@@ -139,7 +139,7 @@ public class TypeReferenceAdjustment extends AsmVisitorWrapper.AbstractBase {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public class TypeReferenceMethodVisitor extends MethodVisitor {
             public TypeReferenceMethodVisitor(MethodVisitor methodVisitor) {
                 super(OpenedClassReader.ASM_API, methodVisitor);

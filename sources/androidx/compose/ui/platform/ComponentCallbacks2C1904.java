@@ -4,10 +4,10 @@ import android.content.ComponentCallbacks2;
 import android.content.res.Configuration;
 import android.view.ViewTreeObserver;
 import androidx.compose.runtime.AbstractC1347;
-import p211.C7932;
+import p211.C7936;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ComponentCallbacks2C1904 implements ComponentCallbacks2, ViewTreeObserver.OnWindowFocusChangeListener {
 
@@ -26,20 +26,20 @@ public final class ComponentCallbacks2C1904 implements ComponentCallbacks2, View
     @Override // android.content.ComponentCallbacks
     public final void onLowMemory() {
         C1903 c1903 = this.f5616;
-        c1903.f5593.f21972.clear();
-        C7932 c7932 = c1903.f5611;
-        synchronized (c7932) {
-            c7932.f21971.m788();
+        c1903.f5593.f21974.clear();
+        C7936 c7936 = c1903.f5611;
+        synchronized (c7936) {
+            c7936.f21973.m788();
         }
     }
 
     @Override // android.content.ComponentCallbacks2
     public final void onTrimMemory(int i) {
         C1903 c1903 = this.f5616;
-        c1903.f5593.f21972.clear();
-        C7932 c7932 = c1903.f5611;
-        synchronized (c7932) {
-            c7932.f21971.m788();
+        c1903.f5593.f21974.clear();
+        C7936 c7936 = c1903.f5611;
+        synchronized (c7936) {
+            c7936.f21973.m788();
         }
     }
 

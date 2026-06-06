@@ -18,10 +18,10 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import kotlin.Metadata;
 import lin.xposed.hook.javaplugin.C5553;
-import p159.AbstractC7629;
-import top.suzhelan.qstory.hook.item.C5880;
+import p159.AbstractC7633;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000.\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0010\u000b\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u0004\u0018\u00002\u00020\u0001J\u0019\u0010\u0005\u001a\u00020\u00042\b\u0010\u0003\u001a\u0004\u0018\u00010\u0002H\u0016¢\u0006\u0004\b\u0005\u0010\u0006J\u0017\u0010\t\u001a\u00020\u00042\u0006\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\t\u0010\nJ\u0017\u0010\r\u001a\u00020\u00042\u0006\u0010\f\u001a\u00020\u000bH\u0001¢\u0006\u0004\b\r\u0010\u000eJ\u0019\u0010\u0011\u001a\u00028\u0000\"\n\b\u0000\u0010\u0010*\u0004\u0018\u00010\u000f¢\u0006\u0004\b\u0011\u0010\u0012¨\u0006\u0013"}, d2 = {"Landroidx/fragment/app/FragmentContainerView;", "Landroid/widget/FrameLayout;", "Landroid/animation/LayoutTransition;", "transition", "Lkotlin/飘花落叶言子楪兰苏哲世;", "setLayoutTransition", "(Landroid/animation/LayoutTransition;)V", "Landroid/view/View$OnApplyWindowInsetsListener;", "listener", "setOnApplyWindowInsetsListener", "(Landroid/view/View$OnApplyWindowInsetsListener;)V", "", "drawDisappearingViewsFirst", "setDrawDisappearingViewsLast", "(Z)V", "Landroidx/fragment/app/飘花落叶言子楪兰苏哲世;", "F", "getFragment", "()Landroidx/fragment/app/飘花落叶言子楪兰苏哲世;", "fragment_release"}, k = 1, mv = {1, 8, 0}, xi = 48)
 public final class FragmentContainerView extends FrameLayout {
@@ -48,7 +48,7 @@ public final class FragmentContainerView extends FrameLayout {
         this.f6722 = new ArrayList();
         this.f6721 = true;
         String classAttribute = attributeSet.getClassAttribute();
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7629.f20725, 0, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7633.f20727, 0, 0);
         classAttribute = classAttribute == null ? typedArrayObtainStyledAttributes.getString(0) : classAttribute;
         String string = typedArrayObtainStyledAttributes.getString(1);
         typedArrayObtainStyledAttributes.recycle();
@@ -56,7 +56,7 @@ public final class FragmentContainerView extends FrameLayout {
         AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338M4366 = abstractC2313.m4366(id);
         if (classAttribute != null && abstractComponentCallbacksC2338M4366 == null) {
             if (id == -1) {
-                C5880.m11233(AbstractC0053.m156("FragmentContainerView must have an android:id to add Fragment ", classAttribute, string != null ? " with tag ".concat(string) : ""));
+                C5919.m11250(AbstractC0053.m156("FragmentContainerView must have an android:id to add Fragment ", classAttribute, string != null ? " with tag ".concat(string) : ""));
                 throw null;
             }
             C2324 c2324M4373 = abstractC2313.m4373();
@@ -73,7 +73,7 @@ public final class FragmentContainerView extends FrameLayout {
             abstractComponentCallbacksC2338M4413.f6881 = this;
             c2332.m4417(getId(), abstractComponentCallbacksC2338M4413, string, 1);
             if (c2332.f6855) {
-                C5880.m11233("This transaction is already being added to the back stack");
+                C5919.m11250("This transaction is already being added to the back stack");
                 throw null;
             }
             c2332.f6854 = false;
@@ -95,7 +95,7 @@ public final class FragmentContainerView extends FrameLayout {
         if ((tag instanceof AbstractComponentCallbacksC2338 ? (AbstractComponentCallbacksC2338) tag : null) != null) {
             super.addView(view, i, layoutParams);
         } else {
-            C5880.m11231(view, "Views added to a FragmentContainerView must be associated with a Fragment. View ", " is not associated with a Fragment.");
+            C5919.m11242(view, "Views added to a FragmentContainerView must be associated with a Fragment. View ", " is not associated with a Fragment.");
         }
     }
 
@@ -189,7 +189,7 @@ public final class FragmentContainerView extends FrameLayout {
                 context = ((ContextWrapper) context).getBaseContext();
             }
             if (fragmentActivity == null) {
-                C5553.m10825(this, "View ", " is not within a subclass of FragmentActivity.");
+                C5553.m10826(this, "View ", " is not within a subclass of FragmentActivity.");
                 return null;
             }
             supportFragmentManager = fragmentActivity.getSupportFragmentManager();
@@ -310,7 +310,7 @@ public final class FragmentContainerView extends FrameLayout {
         this.f6721 = true;
         if (attributeSet != null) {
             String classAttribute = attributeSet.getClassAttribute();
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7629.f20725, 0, 0);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7633.f20727, 0, 0);
             if (classAttribute == null) {
                 classAttribute = typedArrayObtainStyledAttributes.getString(0);
                 str = "android:name";

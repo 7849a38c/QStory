@@ -12,11 +12,11 @@ import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4431;
 import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4445;
 import kotlin.sequences.AbstractC5121;
 import kotlin.sequences.C5114;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4597 implements InterfaceC6539 {
+public final class C4597 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4589 f13407;
@@ -29,7 +29,7 @@ public final class C4597 implements InterfaceC6539 {
         this.f13407 = c4589;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f13408;
         C4589 c4589 = this.f13407;

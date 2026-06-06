@@ -31,9 +31,9 @@ import com.android.dx.rop.type.Type;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import java.io.IOException;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AnnotationParser {
     private final ByteArray bytes;
@@ -68,7 +68,7 @@ public final class AnnotationParser {
         CstType cstType = new CstType(Type.intern(((CstString) this.pool.get(unsignedShort)).getString()));
         if (this.observer != null) {
             parsed(2, "type: " + cstType.toHuman());
-            parsed(2, AbstractC6133.m11556(unsignedShort2, "num_elements: "));
+            parsed(2, AbstractC6136.m11556(unsignedShort2, "num_elements: "));
         }
         Annotation annotation = new Annotation(cstType, annotationVisibility);
         for (int i = 0; i < unsignedShort2; i++) {
@@ -214,7 +214,7 @@ public final class AnnotationParser {
         int unsignedShort3 = this.input.readUnsignedShort();
         CstArray.List list = new CstArray.List(unsignedShort3);
         if (this.observer != null) {
-            parsed(2, AbstractC6133.m11556(unsignedShort3, "num_values: "));
+            parsed(2, AbstractC6136.m11556(unsignedShort3, "num_values: "));
             changeIndent(1);
         }
         int i = 0;

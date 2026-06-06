@@ -3,12 +3,12 @@ package androidx.compose.ui.graphics;
 import android.graphics.Path;
 import android.graphics.RectF;
 import io.ktor.util.C4210;
-import p112.C7323;
-import p112.C7324;
-import top.suzhelan.qstory.hook.item.C5880;
+import p112.C7326;
+import p112.C7327;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1614 {
 
@@ -26,7 +26,7 @@ public final class C1614 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static void m2967(C1614 c1614, C7323 c7323) {
+    public static void m2967(C1614 c1614, C7326 c7326) {
         Path.Direction direction;
         Path$Direction path$Direction = Path$Direction.CounterClockwise;
         if (c1614.f4723 == null) {
@@ -34,12 +34,12 @@ public final class C1614 {
         }
         RectF rectF = c1614.f4723;
         rectF.getClass();
-        float f = c7323.f19537;
-        long j = c7323.f19538;
-        long j2 = c7323.f19539;
-        long j3 = c7323.f19532;
-        long j4 = c7323.f19533;
-        rectF.set(f, c7323.f19536, c7323.f19535, c7323.f19534);
+        float f = c7326.f19538;
+        long j = c7326.f19539;
+        long j2 = c7326.f19540;
+        long j3 = c7326.f19533;
+        long j4 = c7326.f19534;
+        rectF.set(f, c7326.f19537, c7326.f19536, c7326.f19535);
         if (c1614.f4722 == null) {
             c1614.f4722 = new float[8];
         }
@@ -72,13 +72,13 @@ public final class C1614 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m2968(C1614 c1614, C7324 c7324) {
+    public static void m2968(C1614 c1614, C7327 c7327) {
         Path.Direction direction;
         Path$Direction path$Direction = Path$Direction.CounterClockwise;
-        float f = c7324.f19544;
-        float f2 = c7324.f19541;
-        float f3 = c7324.f19542;
-        float f4 = c7324.f19543;
+        float f = c7327.f19545;
+        float f2 = c7327.f19542;
+        float f3 = c7327.f19543;
+        float f4 = c7327.f19544;
         if (Float.isNaN(f) || Float.isNaN(f4) || Float.isNaN(f3) || Float.isNaN(f2)) {
             AbstractC1603.m2946("Invalid rectangle, make sure no value is NaN");
         }
@@ -113,14 +113,14 @@ public final class C1614 {
     public final boolean m2970(C1614 c1614, C1614 c16142, int i) {
         Path.Op op = i == 0 ? Path.Op.DIFFERENCE : i == 1 ? Path.Op.INTERSECT : i == 4 ? Path.Op.REVERSE_DIFFERENCE : i == 2 ? Path.Op.UNION : Path.Op.XOR;
         if (!(c1614 instanceof C1614)) {
-            C5880.m11227("Unable to obtain android.graphics.Path");
+            C5919.m11247("Unable to obtain android.graphics.Path");
             return false;
         }
         Path path = c1614.f4724;
         if (c16142 instanceof C1614) {
             return this.f4724.op(path, c16142.f4724, op);
         }
-        C5880.m11227("Unable to obtain android.graphics.Path");
+        C5919.m11247("Unable to obtain android.graphics.Path");
         return false;
     }
 
@@ -130,14 +130,14 @@ public final class C1614 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C7324 m2972() {
+    public final C7327 m2972() {
         if (this.f4723 == null) {
             this.f4723 = new RectF();
         }
         RectF rectF = this.f4723;
         rectF.getClass();
         this.f4724.computeBounds(rectF, true);
-        return new C7324(rectF.left, rectF.top, rectF.right, rectF.bottom);
+        return new C7327(rectF.left, rectF.top, rectF.right, rectF.bottom);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */

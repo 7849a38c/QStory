@@ -4,7 +4,7 @@ import org.apache.commons.lang3.AbstractC5691;
 import org.apache.commons.lang3.ObjectUtils$Null;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.builder.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5638 {
 
@@ -12,7 +12,7 @@ public final class C5638 {
     public int f15521 = 0;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public void m10969(Object obj, Object obj2) {
+    public void m10970(Object obj, Object obj2) {
         int i;
         int i2;
         int i3;
@@ -185,7 +185,7 @@ public final class C5638 {
                         return;
                     }
                     while (i9 < objArr.length && this.f15521 == 0) {
-                        m10969(objArr[i9], objArr2[i9]);
+                        m10970(objArr[i9], objArr2[i9]);
                         i9++;
                     }
                     return;

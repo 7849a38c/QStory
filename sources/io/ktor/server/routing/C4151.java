@@ -5,20 +5,20 @@ import androidx.compose.runtime.internal.C1245;
 import io.ktor.client.plugins.AbstractC3932;
 import io.ktor.server.request.InterfaceC4126;
 import kotlin.jvm.internal.AbstractC4394;
-import p236.C8094;
-import p253.AbstractC8185;
+import p236.C8098;
+import p253.AbstractC8188;
 
 /* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4151 extends AbstractC3932 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C8094 f12573;
+    public final C8098 f12573;
 
-    public C4151(C8094 c8094) {
-        c8094.getClass();
-        this.f12573 = c8094;
+    public C4151(C8098 c8098) {
+        c8098.getClass();
+        this.f12573 = c8098;
     }
 
     public final boolean equals(Object obj) {
@@ -29,11 +29,11 @@ public final class C4151 extends AbstractC3932 {
     }
 
     public final int hashCode() {
-        return this.f12573.f22374.hashCode();
+        return this.f12573.f22376.hashCode();
     }
 
     public final String toString() {
-        return AbstractC0053.m155(new StringBuilder("(method:"), this.f12573.f22374, ')');
+        return AbstractC0053.m155(new StringBuilder("(method:"), this.f12573.f22376, ')');
     }
 
     @Override // io.ktor.client.plugins.AbstractC3932
@@ -41,6 +41,6 @@ public final class C4151 extends AbstractC3932 {
     public final AbstractC4159 mo8329(C4141 c4141, int i) {
         InterfaceC4126 interfaceC4126Mo8469 = c4141.f12551.mo8469();
         interfaceC4126Mo8469.getClass();
-        return ((C8094) ((C1245) AbstractC8185.m13652(interfaceC4126Mo8469)).f3618).equals(this.f12573) ? AbstractC4159.f12598 : AbstractC4159.f12600;
+        return ((C8098) ((C1245) AbstractC8188.m13653(interfaceC4126Mo8469)).f3618).equals(this.f12573) ? AbstractC4159.f12598 : AbstractC4159.f12600;
     }
 }

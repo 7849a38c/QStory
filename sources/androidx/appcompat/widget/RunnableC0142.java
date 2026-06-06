@@ -1,9 +1,9 @@
 package androidx.appcompat.widget;
 
-import p190.C7795;
+import p190.C7799;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰世苏哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class RunnableC0142 implements Runnable {
 
@@ -25,9 +25,9 @@ public final /* synthetic */ class RunnableC0142 implements Runnable {
         switch (i) {
             case 0:
                 C0159 c0159 = toolbar.f522;
-                C7795 c7795 = c0159 == null ? null : c0159.f643;
-                if (c7795 != null) {
-                    c7795.collapseActionView();
+                C7799 c7799 = c0159 == null ? null : c0159.f643;
+                if (c7799 != null) {
+                    c7799.collapseActionView();
                 }
                 break;
             default:

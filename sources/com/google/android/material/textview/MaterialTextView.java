@@ -7,19 +7,19 @@ import android.content.res.TypedArray;
 import android.util.AttributeSet;
 import android.util.TypedValue;
 import androidx.appcompat.widget.C0225;
-import p251.AbstractC8170;
-import p268.AbstractC8263;
-import p314.AbstractC8666;
+import p251.AbstractC8174;
+import p268.AbstractC8266;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialTextView extends C0225 {
     public MaterialTextView(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.textViewStyle, 0), attributeSet, R.attr.textViewStyle);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.textViewStyle, 0), attributeSet, R.attr.textViewStyle);
         Context context2 = getContext();
-        if (AbstractC8170.m13584(context2.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.textAppearanceLineHeightEnabled, true)) {
+        if (AbstractC8174.m13596(context2.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.textAppearanceLineHeightEnabled, true)) {
             Resources.Theme theme = context2.getTheme();
-            int[] iArr = AbstractC8666.f24422;
+            int[] iArr = AbstractC8669.f24424;
             TypedArray typedArrayObtainStyledAttributes = theme.obtainStyledAttributes(attributeSet, iArr, R.attr.textViewStyle, 0);
             int iM7291 = m7291(context2, typedArrayObtainStyledAttributes, 1, 2);
             typedArrayObtainStyledAttributes.recycle();
@@ -30,7 +30,7 @@ public class MaterialTextView extends C0225 {
             int resourceId = typedArrayObtainStyledAttributes2.getResourceId(0, -1);
             typedArrayObtainStyledAttributes2.recycle();
             if (resourceId != -1) {
-                TypedArray typedArrayObtainStyledAttributes3 = theme.obtainStyledAttributes(resourceId, AbstractC8666.f24423);
+                TypedArray typedArrayObtainStyledAttributes3 = theme.obtainStyledAttributes(resourceId, AbstractC8669.f24425);
                 int iM72912 = m7291(getContext(), typedArrayObtainStyledAttributes3, 2, 4);
                 typedArrayObtainStyledAttributes3.recycle();
                 if (iM72912 >= 0) {
@@ -61,8 +61,8 @@ public class MaterialTextView extends C0225 {
     @Override // androidx.appcompat.widget.C0225, android.widget.TextView
     public final void setTextAppearance(Context context, int i) {
         super.setTextAppearance(context, i);
-        if (AbstractC8170.m13584(context.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.textAppearanceLineHeightEnabled, true)) {
-            TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(i, AbstractC8666.f24423);
+        if (AbstractC8174.m13596(context.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.textAppearanceLineHeightEnabled, true)) {
+            TypedArray typedArrayObtainStyledAttributes = context.getTheme().obtainStyledAttributes(i, AbstractC8669.f24425);
             int iM7291 = m7291(getContext(), typedArrayObtainStyledAttributes, 2, 4);
             typedArrayObtainStyledAttributes.recycle();
             if (iM7291 >= 0) {

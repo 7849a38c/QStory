@@ -1,47 +1,80 @@
 package p056;
 
-import kotlin.jvm.internal.AbstractC4394;
-import p087.AbstractC7140;
-import p089.InterfaceC7177;
+import p087.AbstractC7143;
+import p087.C7128;
+import p087.InterfaceC7078;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p090.InterfaceC7188;
+import p091.InterfaceC7190;
+import p144.C7546;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪苏子哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6609 implements InterfaceC6732 {
-    public static final C6610 Companion = new C6610();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f17990;
+public final /* synthetic */ class C6609 implements InterfaceC7078 {
+    private static final InterfaceC7190 descriptor;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6779 f17991;
+    public static final C6609 f17988;
 
-    public /* synthetic */ C6609(int i, InterfaceC6779 interfaceC6779, String str) {
-        if (1 != (i & 1)) {
-            AbstractC7140.m12394(i, 1, C6614.f17999.getDescriptor());
-            throw null;
-        }
-        this.f17991 = interfaceC6779;
-        if ((i & 2) == 0) {
-            this.f17990 = "resource";
-        } else {
-            this.f17990 = str;
-        }
+    static {
+        C6609 c6609 = new C6609();
+        f17988 = c6609;
+        C7128 c7128 = new C7128("io.modelcontextprotocol.kotlin.sdk.UnknownMethodRequestOrNotification", c6609, 1);
+        c7128.m12382("method", false);
+        descriptor = c7128;
     }
 
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
+    @Override // p087.InterfaceC7078
+    public final InterfaceC7183[] childSerializers() {
+        return new InterfaceC7183[]{C6791.f18237};
+    }
+
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7188 interfaceC7188Mo6876 = interfaceC7186.mo6876(interfaceC7190);
+        interfaceC7188Mo6876.getClass();
+        boolean z = true;
+        int i = 0;
+        InterfaceC6815 interfaceC6815 = null;
+        while (z) {
+            int iMo10672 = interfaceC7188Mo6876.mo10672(interfaceC7190);
+            if (iMo10672 == -1) {
+                z = false;
+            } else {
+                if (iMo10672 != 0) {
+                    C7546.m12738(iMo10672);
+                    return null;
+                }
+                interfaceC6815 = (InterfaceC6815) interfaceC7188Mo6876.mo6874(interfaceC7190, 0, C6791.f18237, interfaceC6815);
+                i = 1;
+            }
         }
-        return (obj instanceof C6609) && AbstractC4394.m8917(this.f17991, ((C6609) obj).f17991);
+        interfaceC7188Mo6876.mo6877(interfaceC7190);
+        return new C6607(i, interfaceC6815);
     }
 
-    public final int hashCode() {
-        return this.f17991.hashCode();
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return descriptor;
     }
 
-    public final String toString() {
-        return "EmbeddedResource(resource=" + this.f17991 + ')';
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        C6607 c6607 = (C6607) obj;
+        c6607.getClass();
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7187 interfaceC7187Mo6800 = interfaceC7185.mo6800(interfaceC7190);
+        interfaceC7187Mo6800.mo6791(interfaceC7190, 0, C6791.f18237, c6607.f17987);
+        interfaceC7187Mo6800.mo6801(interfaceC7190);
+    }
+
+    @Override // p087.InterfaceC7078
+    public final InterfaceC7183[] typeParametersSerializers() {
+        return AbstractC7143.f19108;
     }
 }

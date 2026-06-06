@@ -2,9 +2,9 @@ package kotlin.jvm.internal;
 
 import java.io.Serializable;
 import kotlin.reflect.InterfaceC5090;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class AdaptedFunctionReference implements InterfaceC4382, Serializable {
     private final int arity;
@@ -53,7 +53,7 @@ public class AdaptedFunctionReference implements InterfaceC4382, Serializable {
         Object obj = this.receiver;
         int iHashCode = (obj != null ? obj.hashCode() : 0) * 31;
         Class cls = this.owner;
-        return ((((AbstractC6133.m11539(AbstractC6133.m11539((iHashCode + (cls != null ? cls.hashCode() : 0)) * 31, 31, this.name), 31, this.signature) + (this.isTopLevel ? 1231 : 1237)) * 31) + this.arity) * 31) + this.flags;
+        return ((((AbstractC6136.m11539(AbstractC6136.m11539((iHashCode + (cls != null ? cls.hashCode() : 0)) * 31, 31, this.name), 31, this.signature) + (this.isTopLevel ? 1231 : 1237)) * 31) + this.arity) * 31) + this.flags;
     }
 
     public String toString() {

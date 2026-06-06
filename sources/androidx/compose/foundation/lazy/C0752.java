@@ -15,10 +15,10 @@ import androidx.compose.runtime.InterfaceC1398;
 import com.alibaba.fastjson2.C2941;
 import java.util.List;
 import kotlin.collections.AbstractC4343;
-import p305.C8628;
+import p305.C8631;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0752 implements InterfaceC0689, InterfaceC0507 {
 
@@ -141,7 +141,7 @@ public final class C0752 implements InterfaceC0689, InterfaceC0507 {
                     }
                     size = 0 / list3.size();
                 }
-                C8628 c8628 = ((C0738) ((AbstractC1347) c0736.f2075).getValue()).f2088;
+                C8631 c8631 = ((C0738) ((AbstractC1347) c0736.f2075).getValue()).f2088;
                 return (((i / 0) - (mo1483() / 0)) * size) - mo1480();
         }
     }

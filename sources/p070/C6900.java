@@ -1,52 +1,50 @@
 package p070;
 
-import kotlin.DeprecationLevel;
-import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$VersionRequirement;
+import io.ktor.util.C4210;
+import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲兰子苏.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲兰子苏.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6900 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final String f18416;
+public final class C6900 extends AbstractC6899 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Integer f18417;
+    public final InterfaceC4721[] f18411;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final DeprecationLevel f18418;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ProtoBuf$VersionRequirement.VersionKind f18419;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6901 f18420;
-
-    public C6900(C6901 c6901, ProtoBuf$VersionRequirement.VersionKind versionKind, DeprecationLevel deprecationLevel, Integer num, String str) {
-        deprecationLevel.getClass();
-        this.f18420 = c6901;
-        this.f18419 = versionKind;
-        this.f18418 = deprecationLevel;
-        this.f18417 = num;
-        this.f18416 = str;
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C6900(int i, InterfaceC4721[] interfaceC4721Arr) {
+        if (interfaceC4721Arr == null) {
+            C5919.m11249("Argument for @NotNull parameter 'enumEntries' of kotlin/reflect/jvm/internal/impl/metadata/deserialization/Flags$EnumLiteFlagField.bitWidth must not be null");
+            throw null;
+        }
+        int i2 = 1;
+        int length = interfaceC4721Arr.length - 1;
+        if (length != 0) {
+            for (int i3 = 31; i3 >= 0; i3--) {
+                if (((1 << i3) & length) != 0) {
+                    i2 = 1 + i3;
+                }
+            }
+            C4210.m8615(interfaceC4721Arr.getClass(), "Empty enum: ");
+            throw null;
+        }
+        byte b = 0;
+        super(i, i2, b, b);
+        this.f18411 = interfaceC4721Arr;
     }
 
-    public final String toString() {
-        String str;
-        StringBuilder sb = new StringBuilder("since ");
-        sb.append(this.f18420);
-        sb.append(' ');
-        sb.append(this.f18418);
-        Integer num = this.f18417;
-        if (num != null) {
-            str = " error " + num.intValue();
-        } else {
-            str = "";
+    @Override // p070.AbstractC6899
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final Object mo12153(int i) {
+        int i2 = (1 << this.f18408) - 1;
+        int i3 = this.f18409;
+        int i4 = (i & (i2 << i3)) >> i3;
+        for (InterfaceC4721 interfaceC4721 : this.f18411) {
+            if (interfaceC4721.getNumber() == i4) {
+                return interfaceC4721;
+            }
         }
-        sb.append(str);
-        String str2 = this.f18416;
-        sb.append(str2 != null ? ": ".concat(str2) : "");
-        return sb.toString();
+        return null;
     }
 }

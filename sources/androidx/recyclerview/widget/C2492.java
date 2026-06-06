@@ -28,24 +28,24 @@ import java.util.IdentityHashMap;
 import java.util.Iterator;
 import java.util.Timer;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
-import p033.AbstractC6321;
-import p038.C6397;
-import p075.C6954;
-import p230.C8044;
-import p251.AbstractC8170;
-import p253.AbstractC8186;
-import p257.AbstractC8210;
-import p257.C8208;
-import p257.C8216;
-import p257.C8232;
-import p257.RunnableC8209;
-import p261.AbstractC8244;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p033.AbstractC6325;
+import p038.C6400;
+import p075.C6957;
+import p230.C8048;
+import p251.AbstractC8174;
+import p253.AbstractC8189;
+import p257.AbstractC8213;
+import p257.C8211;
+import p257.C8219;
+import p257.C8235;
+import p257.RunnableC8212;
+import p261.AbstractC8247;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2492 {
 
@@ -73,12 +73,12 @@ public final class C2492 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final Object f7463;
 
-    public C2492(C8208 c8208, View view) {
-        this.f7462 = c8208;
+    public C2492(C8211 c8211, View view) {
+        this.f7462 = c8211;
         if (view == null) {
             return;
         }
-        c8208.m8060(view);
+        c8211.m8060(view);
         DialogXBaseRelativeLayout dialogXBaseRelativeLayout = (DialogXBaseRelativeLayout) view.findViewById(R.id.box_root);
         this.f7461 = dialogXBaseRelativeLayout;
         LinearLayout linearLayout = (LinearLayout) view.findViewById(R.id.box_body);
@@ -89,32 +89,32 @@ public final class C2492 {
         TextView textView = (TextView) view.findViewById(R.id.txt_dialogx_button);
         this.f7463 = textView;
         this.f7459 = AbstractC3737.m8052(view);
-        c8208.m8068().setTranslationZ(0.0f);
-        AbstractC6321 abstractC6321 = AbstractC8244.f22822;
-        if (c8208.f22662 == null) {
-            c8208.f22662 = null;
+        c8211.m8068().setTranslationZ(0.0f);
+        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
+        if (c8211.f22663 == null) {
+            c8211.f22663 = null;
         }
-        Timer timer = c8208.f22660;
+        Timer timer = c8211.f22661;
         int i = 1;
         if (timer == null) {
             if (timer != null) {
                 timer.cancel();
             }
             Timer timer2 = new Timer();
-            c8208.f22660 = timer2;
-            timer2.schedule(new C6397(c8208, i), 2000L);
-            if (!c8208.f11581 && !c8208.f11579) {
-                c8208.m13720();
+            c8211.f22661 = timer2;
+            timer2.schedule(new C6400(c8211, i), 2000L);
+            if (!c8211.f11581 && !c8211.f11579) {
+                c8211.m13721();
             }
         }
-        dialogXBaseRelativeLayout.m8086(c8208.f22656);
+        dialogXBaseRelativeLayout.m8086(c8211.f22657);
         dialogXBaseRelativeLayout.f11634 = true;
-        dialogXBaseRelativeLayout.f11631 = new C8232(this, 4);
+        dialogXBaseRelativeLayout.f11631 = new C8235(this, 4);
         RelativeLayout.LayoutParams layoutParams = (RelativeLayout.LayoutParams) linearLayout.getLayoutParams();
-        if (c8208.f22654 == null) {
-            c8208.f22654 = DialogXStyle$PopTipSettings$ALIGN.BOTTOM;
+        if (c8211.f22655 == null) {
+            c8211.f22655 = DialogXStyle$PopTipSettings$ALIGN.BOTTOM;
         }
-        int i2 = AbstractC8210.f22665[c8208.f22654.ordinal()];
+        int i2 = AbstractC8213.f22666[c8211.f22655.ordinal()];
         if (i2 == 1) {
             layoutParams.removeRule(12);
             layoutParams.removeRule(13);
@@ -130,11 +130,11 @@ public final class C2492 {
         }
         linearLayout.setLayoutParams(layoutParams);
         int i3 = 7;
-        dialogXBaseRelativeLayout.f11635 = new C8044(this, i3);
-        dialogXBaseRelativeLayout.f11632 = new C6954(20);
-        dialogXBaseRelativeLayout.post(new RunnableC8209(this, 0));
+        dialogXBaseRelativeLayout.f11635 = new C8048(this, i3);
+        dialogXBaseRelativeLayout.f11632 = new C6957(20);
+        dialogXBaseRelativeLayout.post(new RunnableC8212(this, 0));
         textView.setOnClickListener(new ViewOnClickListenerC0086(this, i3));
-        c8208.f22653 = this;
+        c8211.f22654 = this;
         m4926();
     }
 
@@ -144,7 +144,7 @@ public final class C2492 {
         if (c2461 != null) {
             return c2461;
         }
-        C5553.m10829("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", this);
+        C5553.m10830("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", this);
         return null;
     }
 
@@ -155,7 +155,7 @@ public final class C2492 {
             animation = linearLayout.getAnimation();
         }
         long duration = (animation == null || animation.getDuration() == 0) ? 300L : animation.getDuration();
-        long j = ((C8208) this.f7462).f11586;
+        long j = ((C8211) this.f7462).f11586;
         return j != -1 ? j : duration;
     }
 
@@ -185,22 +185,22 @@ public final class C2492 {
         if (((C2461) c0190.f743) != null) {
             return c0190;
         }
-        C5880.m11230(AbstractC6133.m11556(i, "Cannot find wrapper for "));
+        C5919.m11249(AbstractC6136.m11556(i, "Cannot find wrapper for "));
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public void m4923(View view) {
         DialogXBaseRelativeLayout dialogXBaseRelativeLayout;
-        C8208 c8208 = (C8208) this.f7462;
+        C8211 c8211 = (C8211) this.f7462;
         if (view != null) {
             view.setEnabled(false);
         }
-        if (c8208.f11582 || (dialogXBaseRelativeLayout = (DialogXBaseRelativeLayout) this.f7461) == null) {
+        if (c8211.f11582 || (dialogXBaseRelativeLayout = (DialogXBaseRelativeLayout) this.f7461) == null) {
             return;
         }
-        c8208.f11582 = true;
-        dialogXBaseRelativeLayout.post(new RunnableC8209(this, 1));
+        c8211.f11582 = true;
+        dialogXBaseRelativeLayout.post(new RunnableC8212(this, 1));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -245,27 +245,27 @@ public final class C2492 {
         TextView textView = (TextView) this.f7457;
         TextView textView2 = (TextView) this.f7463;
         LinearLayout linearLayout = (LinearLayout) this.f7460;
-        C8208 c8208 = (C8208) this.f7462;
-        float f = c8208.f22651;
+        C8211 c8211 = (C8211) this.f7462;
+        float f = c8211.f22652;
         DialogXBaseRelativeLayout dialogXBaseRelativeLayout = (DialogXBaseRelativeLayout) this.f7461;
-        if (dialogXBaseRelativeLayout == null || c8208.m8071() == null) {
+        if (dialogXBaseRelativeLayout == null || c8211.m8071() == null) {
             return;
         }
-        int[] iArr = c8208.f11583;
+        int[] iArr = c8211.f11583;
         int i = 3;
         dialogXBaseRelativeLayout.m8085(iArr[0], iArr[1], iArr[2], iArr[3]);
         ((RelativeLayout) this.f7456).setVisibility(8);
-        AbstractC3737.m8037(textView, c8208.f22661);
+        AbstractC3737.m8037(textView, c8211.f22662);
         AbstractC3737.m8037(textView2, null);
         AbstractC3737.m8036(textView, null);
-        AbstractC3737.m8036(textView2, c8208.f22662);
-        if (c8208.f22657 != 0) {
+        AbstractC3737.m8036(textView2, c8211.f22663);
+        if (c8211.f22658 != 0) {
             imageView.setVisibility(0);
-            imageView.setImageResource(c8208.f22657);
-            AbstractC6321 abstractC6321 = c8208.f11578;
-            BaseDialog$BOOLEAN baseDialog$BOOLEAN = c8208.f22650;
+            imageView.setImageResource(c8211.f22658);
+            AbstractC6325 abstractC6325 = c8211.f11578;
+            BaseDialog$BOOLEAN baseDialog$BOOLEAN = c8211.f22651;
             if (baseDialog$BOOLEAN == null) {
-                abstractC6321.mo11874();
+                abstractC6325.mo11879();
             } else if (baseDialog$BOOLEAN != BaseDialog$BOOLEAN.TRUE) {
                 imageView.setImageTintList(null);
             }
@@ -277,7 +277,7 @@ public final class C2492 {
             if ((linearLayout.getBackground() instanceof GradientDrawable) && (gradientDrawable = (GradientDrawable) linearLayout.getBackground()) != null) {
                 gradientDrawable.setCornerRadius(f);
             }
-            linearLayout.setOutlineProvider(new C8216(this, i));
+            linearLayout.setOutlineProvider(new C8219(this, i));
             linearLayout.setClipToOutline(true);
             if (arrayList != null) {
                 Iterator it = arrayList.iterator();
@@ -291,7 +291,7 @@ public final class C2492 {
         linearLayout.setOnClickListener(null);
         linearLayout.setClickable(false);
         RelativeLayout.LayoutParams layoutParams = (RelativeLayout.LayoutParams) linearLayout.getLayoutParams();
-        int[] iArr2 = c8208.f22659;
+        int[] iArr2 = c8211.f22660;
         int i2 = iArr2[0];
         if (i2 != -1) {
             layoutParams.leftMargin = i2;
@@ -335,24 +335,24 @@ public final class C2492 {
         } else if (concatAdapter$Config$StableIdMode == ConcatAdapter$Config$StableIdMode.SHARED_STABLE_IDS) {
             this.f7462 = new C2460(2);
         } else {
-            C5880.m11230("unknown stable id mode");
+            C5919.m11249("unknown stable id mode");
             throw null;
         }
     }
 
     public C2492(Context context) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC8170.m13583(context, MaterialCalendar.class.getCanonicalName(), R.attr.materialCalendarStyle).data, AbstractC8666.f24444);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC8174.m13595(context, MaterialCalendar.class.getCanonicalName(), R.attr.materialCalendarStyle).data, AbstractC8669.f24446);
         this.f7461 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(4, 0));
         this.f7463 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(2, 0));
         this.f7460 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(3, 0));
         this.f7459 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(5, 0));
-        ColorStateList colorStateListM13677 = AbstractC8186.m13677(context, typedArrayObtainStyledAttributes, 7);
+        ColorStateList colorStateListM13678 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 7);
         this.f7458 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(9, 0));
         this.f7457 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(8, 0));
         this.f7456 = C0191.m652(context, typedArrayObtainStyledAttributes.getResourceId(10, 0));
         Paint paint = new Paint();
         this.f7462 = paint;
-        paint.setColor(colorStateListM13677.getDefaultColor());
+        paint.setColor(colorStateListM13678.getDefaultColor());
         typedArrayObtainStyledAttributes.recycle();
     }
 }

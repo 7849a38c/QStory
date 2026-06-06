@@ -22,14 +22,14 @@ import kotlin.reflect.jvm.internal.impl.storage.C4842;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.text.C5147;
 import kotlin.text.InterfaceC5149;
-import p052.InterfaceC6539;
-import p079.AbstractC7010;
-import p079.C7011;
-import p083.C7037;
+import p052.InterfaceC6542;
+import p079.AbstractC7013;
+import p079.C7014;
+import p083.C7040;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5041 implements InterfaceC6539 {
+public final class C5041 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final Object f14527;
@@ -43,14 +43,14 @@ public final class C5041 implements InterfaceC6539 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f14530;
 
-    public C5041(AbstractC7010 abstractC7010, C4844 c4844, C4460 c4460) {
+    public C5041(AbstractC7013 abstractC7013, C4844 c4844, C4460 c4460) {
         this.f14530 = 7;
-        this.f14527 = abstractC7010;
+        this.f14527 = abstractC7013;
         this.f14528 = c4844;
         this.f14529 = c4460;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14530;
         Object obj = this.f14529;
@@ -119,14 +119,14 @@ public final class C5041 implements InterfaceC6539 {
                 return new C4994(abstractC50024, str4, mutablePropertyReference1.getBoundReceiver(), abstractC50024.m9979(mutablePropertyReference1.getName(), str4));
             case 5:
                 AbstractC4574 abstractC4574 = (AbstractC4574) obj2;
-                C4844 c4844 = ((C7037) abstractC4574.f13332.f1095).f18898;
+                C4844 c4844 = ((C7040) abstractC4574.f13332.f1095).f18899;
                 C5027 c5027 = new C5027(abstractC4574, (C4445) obj, (Ref$ObjectRef) obj3);
                 c4844.getClass();
                 return new C4842(c4844, c5027);
             case 6:
                 return ((AbstractC4711) ((InterfaceC4698) obj2)).m9417((ByteArrayInputStream) obj, ((AbstractC4794) obj3).f13973.f14058.f14096);
             default:
-                return new C7011((AbstractC7010) obj3, (C4844) obj2, (C4460) obj);
+                return new C7014((AbstractC7013) obj3, (C4844) obj2, (C4460) obj);
         }
     }
 

@@ -1,25 +1,25 @@
 package io.ktor.util;
 
 import kotlin.text.AbstractC5143;
-import p059.C6853;
-import top.suzhelan.qstory.hook.item.C5880;
+import p059.C6856;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.util.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4208 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6853 f12694;
+    public final C6856 f12694;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final String f12695;
 
-    public C4208(String str, C6853 c6853) {
+    public C4208(String str, C6856 c6856) {
         this.f12695 = str;
-        this.f12694 = c6853;
+        this.f12694 = c6856;
         if (AbstractC5143.m10164(str)) {
-            C5880.m11230("Name can't be blank");
+            C5919.m11249("Name can't be blank");
             throw null;
         }
     }

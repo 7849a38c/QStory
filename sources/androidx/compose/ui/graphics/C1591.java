@@ -10,11 +10,11 @@ import androidx.compose.ui.graphics.layer.C1522;
 import androidx.compose.ui.graphics.layer.InterfaceC1514;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import com.davemorrissey.labs.subscaleview.R;
-import p113.AbstractC7328;
-import p113.C7327;
+import p113.AbstractC7331;
+import p113.C7330;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1591 implements InterfaceC1583 {
 
@@ -28,7 +28,7 @@ public final class C1591 implements InterfaceC1583 {
     public boolean f4680;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public C7327 f4681;
+    public C7330 f4681;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final Object f4682 = new Object();
@@ -51,18 +51,18 @@ public final class C1591 implements InterfaceC1583 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final AbstractC7328 m2899(ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884) {
-        C7327 c7327 = this.f4681;
-        if (c7327 != null) {
-            return c7327;
+    public final AbstractC7331 m2899(ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884) {
+        C7330 c7330 = this.f4681;
+        if (c7330 != null) {
+            return c7330;
         }
-        C7327 c73272 = new C7327(viewTreeObserverOnGlobalLayoutListenerC1884.getContext());
-        c73272.setClipChildren(false);
-        c73272.setClipToPadding(false);
-        c73272.setTag(R.id.hide_graphics_layer_in_inspector_tag, Boolean.TRUE);
-        viewTreeObserverOnGlobalLayoutListenerC1884.addView(c73272, -1);
-        this.f4681 = c73272;
-        return c73272;
+        C7330 c73302 = new C7330(viewTreeObserverOnGlobalLayoutListenerC1884.getContext());
+        c73302.setClipChildren(false);
+        c73302.setClipToPadding(false);
+        c73302.setTag(R.id.hide_graphics_layer_in_inspector_tag, Boolean.TRUE);
+        viewTreeObserverOnGlobalLayoutListenerC1884.addView(c73302, -1);
+        this.f4681 = c73302;
+        return c73302;
     }
 
     @Override // androidx.compose.ui.graphics.InterfaceC1583

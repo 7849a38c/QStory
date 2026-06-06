@@ -13,11 +13,11 @@ import kotlin.reflect.InterfaceC5092;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5450;
 import kotlinx.coroutines.InterfaceC5400;
-import p059.C6853;
-import top.suzhelan.qstory.hook.item.C5880;
+import p059.C6856;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.server.websocket.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4181 implements InterfaceC5400 {
 
@@ -51,13 +51,13 @@ public final class C4181 implements InterfaceC5400 {
         } catch (Throwable unused) {
             interfaceC5086M8922 = null;
         }
-        f12643 = new C4208("WebSockets", new C6853(interfaceC5092Mo8927, interfaceC5086M8922));
+        f12643 = new C4208("WebSockets", new C6856(interfaceC5092Mo8927, interfaceC5086M8922));
         InterfaceC5092 interfaceC5092Mo89272 = AbstractC4395.f12971.mo8927(List.class);
         try {
             interfaceC5086M8921 = AbstractC4395.m8921(List.class, AbstractC5089.m10096(AbstractC4395.m8921(InterfaceC4268.class, C5084.f14636)));
         } catch (Throwable unused2) {
         }
-        f12644 = new C4208("WebSocket extensions", new C6853(interfaceC5092Mo89272, interfaceC5086M8921));
+        f12644 = new C4208("WebSocket extensions", new C6856(interfaceC5092Mo89272, interfaceC5086M8921));
     }
 
     public C4181(long j, long j2, C1562 c1562) {
@@ -65,13 +65,13 @@ public final class C4181 implements InterfaceC5400 {
         this.f12646 = j2;
         this.f12647 = c1562;
         if (j < 0) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             throw null;
         }
         if (j2 > 0) {
             return;
         }
-        C5880.m11230("Failed requirement.");
+        C5919.m11249("Failed requirement.");
         throw null;
     }
 

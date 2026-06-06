@@ -7,11 +7,11 @@ import androidx.lifecycle.InterfaceC2388;
 import androidx.lifecycle.Lifecycle$State;
 import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
-import p144.C7546;
+import p144.C7549;
 import p144.C7553;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0023 {
 
@@ -27,8 +27,8 @@ public final class C0023 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final void m26(OnBackInvokedDispatcher onBackInvokedDispatcher) {
-        m27().f60.m12743(new C7553(onBackInvokedDispatcher, 0), 1);
-        m27().f60.m12743(new C7553(onBackInvokedDispatcher, 1000000), 0);
+        m27().f60.m12756(new C7553(onBackInvokedDispatcher, 0), 1);
+        m27().f60.m12756(new C7553(onBackInvokedDispatcher, 1000000), 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -46,7 +46,7 @@ public final class C0023 {
         C0035 c0035 = new C0035(abstractC0034, new C0033(abstractC0034, interfaceC2388));
         abstractC0034.f68.add(c0035);
         c0035.m70(false);
-        C7546.m12741(m27().f60, c0035);
+        C7549.m12754(m27().f60, c0035);
         final C0020 c0020 = new C0020(c0035, this, lifecycle);
         lifecycle.mo4493(c0020);
         abstractC0034.f66.add(new AutoCloseable() { // from class: androidx.activity.飘花落叶言子世苏哲兰楪

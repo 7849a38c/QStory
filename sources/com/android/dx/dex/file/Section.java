@@ -3,9 +3,9 @@ package com.android.dx.dex.file;
 import bsh.C2632;
 import com.android.dx.util.AnnotatedOutput;
 import java.util.Collection;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class Section {
     private final int alignment;
@@ -29,7 +29,7 @@ public abstract class Section {
 
     public static void validateAlignment(int i) {
         if (i <= 0 || (i & (i - 1)) != 0) {
-            C5880.m11230("invalid alignment");
+            C5919.m11249("invalid alignment");
         }
     }
 
@@ -41,7 +41,7 @@ public abstract class Section {
 
     public final int getAbsoluteOffset(int i) {
         if (i < 0) {
-            C5880.m11230("relative < 0");
+            C5919.m11249("relative < 0");
             return 0;
         }
         int i2 = this.fileOffset;
@@ -85,7 +85,7 @@ public abstract class Section {
 
     public final int setFileOffset(int i) {
         if (i < 0) {
-            C5880.m11230("fileOffset < 0");
+            C5919.m11249("fileOffset < 0");
             return 0;
         }
         if (this.fileOffset >= 0) {

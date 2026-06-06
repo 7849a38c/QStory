@@ -36,21 +36,21 @@ import kotlin.text.AbstractC5138;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.ClassFileVersion;
 import net.bytebuddy.pool.TypePool;
-import p052.InterfaceC6539;
-import p065.C6864;
-import p070.C6894;
-import p072.C6919;
-import p077.C6963;
+import p052.InterfaceC6542;
+import p065.C6867;
+import p070.C6897;
+import p072.C6922;
 import p077.C6966;
-import p077.C6967;
-import p101.C7251;
-import p101.InterfaceC7250;
-import p253.AbstractC8186;
-import p316.C8672;
+import p077.C6969;
+import p077.C6970;
+import p101.C7254;
+import p101.InterfaceC7253;
+import p253.AbstractC8189;
+import p316.C8675;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5011 implements InterfaceC6539 {
+public final class C5011 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f14438;
@@ -67,9 +67,9 @@ public final class C5011 implements InterfaceC6539 {
     /* JADX WARN: Type inference failed for: r7v15, types: [java.util.ArrayList] */
     /* JADX WARN: Type inference failed for: r7v5, types: [java.util.List] */
     /* JADX WARN: Type inference failed for: r7v6, types: [java.lang.Iterable] */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
-        ?? M13659;
+        ?? M13660;
         C0107 c0107;
         String property;
         List listM8850;
@@ -106,27 +106,27 @@ public final class C5011 implements InterfaceC6539 {
                 C4992 c4992 = (C4992) obj;
                 C5073 c50732 = c4992.f14407;
                 InterfaceC5087 interfaceC5087 = C4992.f14404[0];
-                C6966 c6966 = (C6966) c50732.invoke();
-                if (c6966 == null) {
-                    return C7251.f19340;
+                C6969 c6969 = (C6969) c50732.invoke();
+                if (c6969 == null) {
+                    return C7254.f19341;
                 }
                 C5073 c50733 = c4992.f14419;
                 InterfaceC5087 interfaceC50872 = AbstractC5001.f14418[0];
                 Object objInvoke = c50733.invoke();
                 objInvoke.getClass();
-                C0108 c0108 = ((C6963) objInvoke).f18659;
+                C0108 c0108 = ((C6966) objInvoke).f18660;
                 C4650 c4650 = (C4650) c0108.f319;
                 ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) c0108.f318;
-                Class cls = c6966.f18665;
+                Class cls = c6969.f18666;
                 C4687 c4687M8987 = AbstractC4430.m8987(cls);
                 Object obj3 = concurrentHashMap.get(c4687M8987);
                 if (obj3 == null) {
                     C4686 c4686 = AbstractC4430.m8987(cls).f13695;
-                    C6919 c6919 = c6966.f18664;
-                    KotlinClassHeader$Kind kotlinClassHeader$Kind = c6919.f18477;
+                    C6922 c6922 = c6969.f18665;
+                    KotlinClassHeader$Kind kotlinClassHeader$Kind = c6922.f18478;
                     KotlinClassHeader$Kind kotlinClassHeader$Kind2 = KotlinClassHeader$Kind.MULTIFILE_CLASS;
                     if (kotlinClassHeader$Kind == kotlinClassHeader$Kind2) {
-                        String[] strArr = c6919.f18475;
+                        String[] strArr = c6922.f18476;
                         if (kotlinClassHeader$Kind != kotlinClassHeader$Kind2) {
                             strArr = null;
                         }
@@ -137,36 +137,36 @@ public final class C5011 implements InterfaceC6539 {
                         if (iterableAsList == null) {
                             iterableAsList = EmptyList.INSTANCE;
                         }
-                        M13659 = new ArrayList();
+                        M13660 = new ArrayList();
                         Iterator it = iterableAsList.iterator();
                         while (it.hasNext()) {
-                            C4686 c46862 = new C4686(C6864.m12062((String) it.next()).f18314.replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH));
+                            C4686 c46862 = new C4686(C6867.m12061((String) it.next()).f18315.replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH));
                             C4687 c4687 = new C4687(c46862.m9330(), c46862.f13692.m9328());
-                            C6967 c6967 = (C6967) c0108.f320;
+                            C6970 c6970 = (C6970) c0108.f320;
                             c4650.m9266().f14086.getClass();
-                            C6966 c6966M10040 = AbstractC5061.m10040(c6967, c4687, C6894.f18360);
-                            if (c6966M10040 != null) {
-                                M13659.add(c6966M10040);
+                            C6969 c6969M10040 = AbstractC5061.m10040(c6970, c4687, C6897.f18361);
+                            if (c6969M10040 != null) {
+                                M13660.add(c6969M10040);
                             }
                         }
                     } else {
-                        M13659 = AbstractC8186.m13659(c6966);
+                        M13660 = AbstractC8189.m13660(c6969);
                     }
                     C4414 c4414 = new C4414(c4650.m9266().f14087, c4686, 1);
                     ArrayList arrayList = new ArrayList();
-                    Iterator it2 = M13659.iterator();
+                    Iterator it2 = M13660.iterator();
                     while (it2.hasNext()) {
-                        C4795 c4795M9268 = c4650.m9268(c4414, (C6966) it2.next());
+                        C4795 c4795M9268 = c4650.m9268(c4414, (C6969) it2.next());
                         if (c4795M9268 != null) {
                             arrayList.add(c4795M9268);
                         }
                     }
-                    InterfaceC7250 interfaceC7250M13666 = AbstractC8186.m13666("package " + c4686 + " (" + c6966 + ')', AbstractC4343.m8804(arrayList));
-                    Object objPutIfAbsent = concurrentHashMap.putIfAbsent(c4687M8987, interfaceC7250M13666);
-                    obj3 = objPutIfAbsent == null ? interfaceC7250M13666 : objPutIfAbsent;
+                    InterfaceC7253 interfaceC7253M13667 = AbstractC8189.m13667("package " + c4686 + " (" + c6969 + ')', AbstractC4343.m8804(arrayList));
+                    Object objPutIfAbsent = concurrentHashMap.putIfAbsent(c4687M8987, interfaceC7253M13667);
+                    obj3 = objPutIfAbsent == null ? interfaceC7253M13667 : objPutIfAbsent;
                 }
                 obj3.getClass();
-                return (InterfaceC7250) obj3;
+                return (InterfaceC7253) obj3;
             case 9:
                 return new C4995((C4996) obj);
             case 10:
@@ -183,27 +183,27 @@ public final class C5011 implements InterfaceC6539 {
                 if ((abstractC5006.mo9946() instanceof C4991) || AbstractC5061.m10027(abstractC5006)) {
                     return (Type) abstractC5006.mo9944().getParameterTypes().get(c4979.f14371);
                 }
-                C5553.m10814(abstractC5006, "Only constructors and top-level callables are supported for now: ");
+                C5553.m10815(abstractC5006, "Only constructors and top-level callables are supported for now: ");
                 return null;
             case 14:
-                return C8672.m14364((AbstractC4978) obj, true);
+                return C8675.m14366((AbstractC4978) obj, true);
             case 15:
                 return new C4984((C4983) obj);
             default:
                 AbstractC5059 abstractC5059 = (AbstractC5059) obj;
-                Member memberMo11954 = abstractC5059.mo9958().mo9944().mo11954();
-                if (memberMo11954 instanceof Method) {
-                    if (!Modifier.isStatic(((Method) memberMo11954).getModifiers())) {
-                        C5553.m10814(memberMo11954, "Only static methods are supported for now: ");
+                Member memberMo11953 = abstractC5059.mo9958().mo9944().mo11953();
+                if (memberMo11953 instanceof Method) {
+                    if (!Modifier.isStatic(((Method) memberMo11953).getModifiers())) {
+                        C5553.m10815(memberMo11953, "Only static methods are supported for now: ");
                         return null;
                     }
-                    c0107 = new C0107((Executable) memberMo11954, abstractC5059.getIndex(), 5);
+                    c0107 = new C0107((Executable) memberMo11953, abstractC5059.getIndex(), 5);
                 } else {
-                    if (!(memberMo11954 instanceof Constructor)) {
-                        C4210.m8605(memberMo11954, "Unsupported parameter owner: ");
+                    if (!(memberMo11953 instanceof Constructor)) {
+                        C4210.m8605(memberMo11953, "Unsupported parameter owner: ");
                         return null;
                     }
-                    Constructor constructor = (Constructor) memberMo11954;
+                    Constructor constructor = (Constructor) memberMo11953;
                     Class declaringClass = constructor.getDeclaringClass();
                     declaringClass.getClass();
                     if (AbstractC4395.f12971.mo8927(declaringClass).mo8892() && (property = System.getProperty(ClassFileVersion.VersionLocator.JAVA_VERSION)) != null && AbstractC5138.m10125(property, "1.", false)) {
@@ -211,7 +211,7 @@ public final class C5011 implements InterfaceC6539 {
                     } else if (constructor.getDeclaringClass().isEnum()) {
                         length = (constructor.getParameterAnnotations().length - constructor.getParameterTypes().length) + 2;
                     }
-                    c0107 = new C0107((Executable) memberMo11954, abstractC5059.getIndex() + length, 5);
+                    c0107 = new C0107((Executable) memberMo11953, abstractC5059.getIndex() + length, 5);
                 }
                 int i2 = c0107.f314;
                 Executable executable = (Executable) c0107.f315;

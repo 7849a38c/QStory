@@ -15,12 +15,12 @@ import java.io.Serializable;
 import java.io.StringReader;
 import java.lang.reflect.InvocationTargetException;
 import java.net.URL;
-import p007.AbstractC6133;
-import p103.C7267;
-import p137.InterfaceC7524;
-import p281.C8368;
+import p007.AbstractC6136;
+import p103.C7270;
+import p137.InterfaceC7527;
+import p281.C8371;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     public static boolean COMPATIBIILTY = false;
@@ -42,7 +42,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
     private int yield_for;
     public static final ThreadLocal<Boolean> DEBUG = ThreadLocal.withInitial(new C2631(0));
     private static final This SYSTEM_OBJECT = This.getThis(new NameSpace(null, null, "bsh.system"), null);
-    public static final C8368 mainSecurityGuard = new C8368();
+    public static final C8371 mainSecurityGuard = new C8371();
 
     public Interpreter(InterfaceC2626 interfaceC2626, boolean z, NameSpace nameSpace, Interpreter interpreter, String str) {
         this.strictJava = false;
@@ -256,7 +256,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
                 sb.append(cArr, 0, i);
             }
         } catch (IOException e) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("Sourced file: ", str, " read error: ");
+            StringBuilder sbM11550 = AbstractC6136.m11550("Sourced file: ", str, " read error: ");
             sbM11550.append(e.getMessage());
             throw new EvalError(sbM11550.toString(), null, null, e);
         }
@@ -302,11 +302,11 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
 
     public void addClassLoader(ClassLoader classLoader) {
         C2659 classManager = getClassManager();
-        C7267 c7267 = classManager.f7962;
+        C7270 c7270 = classManager.f7962;
         if (classLoader != null) {
-            c7267.f19373.add(classLoader);
+            c7270.f19374.add(classLoader);
         } else {
-            c7267.getClass();
+            c7270.getClass();
         }
         classManager.mo5088();
     }
@@ -462,15 +462,15 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         }
     }
 
-    public void installModule(InterfaceC7524 interfaceC7524) {
-        interfaceC7524.m12725();
+    public void installModule(InterfaceC7527 interfaceC7527) {
+        interfaceC7527.m12724();
     }
 
-    public void installModules(InterfaceC7524... interfaceC7524Arr) {
-        if (interfaceC7524Arr.length <= 0) {
+    public void installModules(InterfaceC7527... interfaceC7527Arr) {
+        if (interfaceC7527Arr.length <= 0) {
             return;
         }
-        InterfaceC7524 interfaceC7524 = interfaceC7524Arr[0];
+        InterfaceC7527 interfaceC7527 = interfaceC7527Arr[0];
         throw null;
     }
 
@@ -797,7 +797,7 @@ public class Interpreter implements Runnable, Serializable, InterfaceC2656 {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Console implements InterfaceC2626, Serializable {
         public static transient PrintStream debug = System.err;
         private static final long serialVersionUID = 1;

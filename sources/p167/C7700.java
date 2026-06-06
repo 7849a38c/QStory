@@ -1,47 +1,97 @@
 package p167;
 
-import androidx.emoji2.text.flatbuffer.C2302;
-import java.nio.ByteBuffer;
+import android.text.Editable;
+import android.text.SpanWatcher;
+import android.text.Spannable;
+import android.text.TextWatcher;
+import java.util.concurrent.atomic.AtomicInteger;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7700 {
+public final class C7700 implements TextWatcher, SpanWatcher {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public int f20899;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final AtomicInteger f20897 = new AtomicInteger(0);
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public int f20900;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final Object f20898;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C7692 f20901;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public C7692 f20902;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7692 f20903;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int f20904 = 1;
-
-    public C7700(C7692 c7692) {
-        this.f20903 = c7692;
-        this.f20902 = c7692;
+    public C7700(Object obj) {
+        this.f20898 = obj;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m12960() {
-        C2302 c2302M12952 = this.f20902.f20883.m12952();
-        int iM3991 = c2302M12952.m3991(6);
-        return !(iM3991 == 0 || ((ByteBuffer) c2302M12952.f6463).get(iM3991 + c2302M12952.f6466) == 0) || this.f20900 == 65039;
+    @Override // android.text.TextWatcher
+    public final void afterTextChanged(Editable editable) {
+        ((TextWatcher) this.f20898).afterTextChanged(editable);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m12961() {
-        this.f20904 = 1;
-        this.f20902 = this.f20903;
-        this.f20899 = 0;
+    @Override // android.text.TextWatcher
+    public final void beforeTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        ((TextWatcher) this.f20898).beforeTextChanged(charSequence, i, i2, i3);
+    }
+
+    @Override // android.text.SpanWatcher
+    public final void onSpanAdded(Spannable spannable, Object obj, int i, int i2) {
+        if (this.f20897.get() <= 0 || !(obj instanceof C7699)) {
+            ((SpanWatcher) this.f20898).onSpanAdded(spannable, obj, i, i2);
+        }
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:14:0x001c A[PHI: r11
+      0x001c: PHI (r11v1 int) = (r11v0 int), (r11v2 int) binds: [B:8:0x0011, B:12:0x0017] A[DONT_GENERATE, DONT_INLINE]] */
+    @Override // android.text.SpanWatcher
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final void onSpanChanged(android.text.Spannable r9, java.lang.Object r10, int r11, int r12, int r13, int r14) {
+        /*
+            r8 = this;
+            java.util.concurrent.atomic.AtomicInteger r0 = r8.f20897
+            int r0 = r0.get()
+            if (r0 <= 0) goto Ld
+            boolean r0 = r10 instanceof p167.C7699
+            if (r0 == 0) goto Ld
+            return
+        Ld:
+            int r0 = android.os.Build.VERSION.SDK_INT
+            r1 = 28
+            if (r0 >= r1) goto L1c
+            r0 = 0
+            if (r11 <= r12) goto L17
+            r11 = r0
+        L17:
+            if (r13 <= r14) goto L1c
+            r4 = r11
+            r6 = r0
+            goto L1e
+        L1c:
+            r4 = r11
+            r6 = r13
+        L1e:
+            java.lang.Object r8 = r8.f20898
+            r1 = r8
+            android.text.SpanWatcher r1 = (android.text.SpanWatcher) r1
+            r2 = r9
+            r3 = r10
+            r5 = r12
+            r7 = r14
+            r1.onSpanChanged(r2, r3, r4, r5, r6, r7)
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p167.C7700.onSpanChanged(android.text.Spannable, java.lang.Object, int, int, int, int):void");
+    }
+
+    @Override // android.text.SpanWatcher
+    public final void onSpanRemoved(Spannable spannable, Object obj, int i, int i2) {
+        if (this.f20897.get() <= 0 || !(obj instanceof C7699)) {
+            ((SpanWatcher) this.f20898).onSpanRemoved(spannable, obj, i, i2);
+        }
+    }
+
+    @Override // android.text.TextWatcher
+    public final void onTextChanged(CharSequence charSequence, int i, int i2, int i3) {
+        ((TextWatcher) this.f20898).onTextChanged(charSequence, i, i2, i3);
     }
 }

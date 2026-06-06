@@ -8,20 +8,20 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import p250.C8163;
-import p250.InterfaceC8156;
-import p250.InterfaceC8158;
+import p250.C8167;
+import p250.InterfaceC8160;
+import p250.InterfaceC8162;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3840 extends AbstractC3842 implements InterfaceC3820, InterfaceC3847 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final List f12058;
 
-    public C3840(InterfaceC8156 interfaceC8156, List list) {
-        super(interfaceC8156);
+    public C3840(InterfaceC8160 interfaceC8160, List list) {
+        super(interfaceC8160);
         this.f12058 = list;
         if (list.isEmpty()) {
             C2941.m6350("creating empty delayed merge value");
@@ -38,15 +38,15 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static void m8225(List list, StringBuilder sb, int i, boolean z, String str, C8163 c8163) {
-        boolean z2 = c8163.f22502;
-        boolean z3 = c8163.f22501;
+    public static void m8225(List list, StringBuilder sb, int i, boolean z, String str, C8167 c8167) {
+        boolean z2 = c8167.f22504;
+        boolean z3 = c8167.f22503;
         if (z2) {
             sb.append("# unresolved merge of " + list.size() + " values follows (\n");
             if (str == null) {
-                AbstractC3842.indent(sb, i, c8163);
+                AbstractC3842.indent(sb, i, c8167);
                 sb.append("# this unresolved merge will not be parseable because it's at the root of the object\n");
-                AbstractC3842.indent(sb, i, c8163);
+                AbstractC3842.indent(sb, i, c8167);
                 sb.append("# the HOCON format has no way to list multiple root objects in a single file\n");
             }
         }
@@ -56,7 +56,7 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
         int i2 = 0;
         for (AbstractC3842 abstractC3842 : arrayList) {
             if (z2) {
-                AbstractC3842.indent(sb, i, c8163);
+                AbstractC3842.indent(sb, i, c8167);
                 if (str != null) {
                     StringBuilder sbM148 = AbstractC0053.m148(i2, "#     unmerged value ", " for key ");
                     sbM148.append(AbstractC3863.m8259(str));
@@ -70,13 +70,13 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
                 sb.append("\n");
                 List list2 = abstractC3842.origin().f12055;
                 for (String str2 : list2 != null ? Collections.unmodifiableList(list2) : Collections.EMPTY_LIST) {
-                    AbstractC3842.indent(sb, i, c8163);
+                    AbstractC3842.indent(sb, i, c8167);
                     sb.append("# ");
                     sb.append(str2);
                     sb.append("\n");
                 }
             }
-            AbstractC3842.indent(sb, i, c8163);
+            AbstractC3842.indent(sb, i, c8167);
             if (str != null) {
                 sb.append(AbstractC3863.m8259(str));
                 if (z3) {
@@ -85,7 +85,7 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
                     sb.append(":");
                 }
             }
-            abstractC3842.render(sb, i, z, c8163);
+            abstractC3842.render(sb, i, z, c8167);
             sb.append(",");
             if (z3) {
                 sb.append('\n');
@@ -97,7 +97,7 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
             sb.append("\n");
         }
         if (z2) {
-            AbstractC3842.indent(sb, i, c8163);
+            AbstractC3842.indent(sb, i, c8167);
             sb.append("# ) end of unresolved merge\n");
         }
     }
@@ -114,7 +114,7 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
         }
         for (AbstractC3842 abstractC3842Mo8232withFallback : listSubList) {
             if (abstractC3842 != null) {
-                abstractC3842Mo8232withFallback = abstractC3842.mo8233withFallback((InterfaceC8158) abstractC3842Mo8232withFallback);
+                abstractC3842Mo8232withFallback = abstractC3842.mo8233withFallback((InterfaceC8162) abstractC3842Mo8232withFallback);
             }
             abstractC3842 = abstractC3842Mo8232withFallback;
         }
@@ -187,8 +187,8 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public final AbstractC3842 newCopy(InterfaceC8156 interfaceC8156) {
-        return new C3840(interfaceC8156, this.f12058);
+    public final AbstractC3842 newCopy(InterfaceC8160 interfaceC8160) {
+        return new C3840(interfaceC8160, this.f12058);
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
@@ -202,8 +202,8 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public final void render(StringBuilder sb, int i, boolean z, C8163 c8163) {
-        render(sb, i, z, null, c8163);
+    public final void render(StringBuilder sb, int i, boolean z, C8167 c8167) {
+        render(sb, i, z, null, c8167);
     }
 
     @Override // com.typesafe.config.impl.InterfaceC3860
@@ -225,12 +225,12 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
         return m8228(this, this.f12058, c3846, c3848);
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public final Object unwrapped() {
         throw new ConfigException.NotResolved("called unwrapped() on value with unresolved substitutions, need to Config#resolve() first, see API docs");
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public final ConfigValueType valueType() {
         throw new ConfigException.NotResolved("called valueType() on value with unresolved substitutions, need to Config#resolve() first, see API docs");
     }
@@ -248,7 +248,7 @@ public final class C3840 extends AbstractC3842 implements InterfaceC3820, Interf
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public final void render(StringBuilder sb, int i, boolean z, String str, C8163 c8163) {
-        m8225(this.f12058, sb, i, z, str, c8163);
+    public final void render(StringBuilder sb, int i, boolean z, String str, C8167 c8167) {
+        m8225(this.f12058, sb, i, z, str, c8167);
     }
 }

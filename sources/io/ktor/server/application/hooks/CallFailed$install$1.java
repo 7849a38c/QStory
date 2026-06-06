@@ -8,26 +8,26 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.server.application.hooks.CallFailed$install$1", f = "CommonHooks.kt", l = {44, 48}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.server.application.hooks.CallFailed$install$1", f = "CommonHooks.kt", l = {44, 48}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u0001*\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/util/pipeline/飘花落叶言子楪世哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "Lio/ktor/server/application/飘花落叶言子楪哲苏世兰;", "it", "<anonymous>", "(Lio/ktor/util/pipeline/PipelineContext;V)V"}, k = 3, mv = {2, 0, 0})
-final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6547 {
-    final /* synthetic */ InterfaceC6547 $handler;
+final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6550 {
+    final /* synthetic */ InterfaceC6550 $handler;
     private /* synthetic */ Object L$0;
     Object L$1;
     int label;
 
     /* JADX INFO: renamed from: io.ktor.server.application.hooks.CallFailed$install$1$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 0, 0})
-    @InterfaceC6858(c = "io.ktor.server.application.hooks.CallFailed$install$1$1", f = "CommonHooks.kt", l = {45}, m = "invokeSuspend")
-    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6550 {
+    @InterfaceC6861(c = "io.ktor.server.application.hooks.CallFailed$install$1$1", f = "CommonHooks.kt", l = {45}, m = "invokeSuspend")
+    public static final class AnonymousClass1 extends SuspendLambda implements InterfaceC6553 {
         final /* synthetic */ AbstractC4193 $$this$intercept;
         int label;
 
@@ -42,7 +42,7 @@ final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6547
             return new AnonymousClass1(this.$$this$intercept, interfaceC4356);
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -60,7 +60,7 @@ final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6547
                 }
             } else {
                 if (i != 1) {
-                    C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                    C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 AbstractC5184.m10206(obj);
@@ -70,12 +70,12 @@ final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6547
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public CallFailed$install$1(InterfaceC6547 interfaceC6547, InterfaceC4356<? super CallFailed$install$1> interfaceC4356) {
+    public CallFailed$install$1(InterfaceC6550 interfaceC6550, InterfaceC4356<? super CallFailed$install$1> interfaceC4356) {
         super(3, interfaceC4356);
-        this.$handler = interfaceC6547;
+        this.$handler = interfaceC6550;
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public final Object invoke(AbstractC4193 abstractC4193, C5175 c5175, InterfaceC4356<? super C5175> interfaceC4356) {
         CallFailed$install$1 callFailed$install$1 = new CallFailed$install$1(this.$handler, interfaceC4356);
         callFailed$install$1.L$0 = abstractC4193;
@@ -112,7 +112,7 @@ final class CallFailed$install$1 extends SuspendLambda implements InterfaceC6547
             goto L59
         L19:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r2
         L1f:
             java.lang.Object r1 = r6.L$0

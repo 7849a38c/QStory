@@ -10,12 +10,12 @@ import java.util.ArrayList;
 import java.util.List;
 import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
-import p052.InterfaceC6554;
-import p205.C7893;
-import p253.AbstractC8186;
+import p052.InterfaceC6557;
+import p205.C7897;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.window.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2095 implements InterfaceC1658 {
 
@@ -40,20 +40,20 @@ public final class C2095 implements InterfaceC1658 {
             case 0:
                 final ArrayList arrayList = new ArrayList(list.size());
                 int size = list.size();
-                int iM13300 = 0;
-                int iM13299 = 0;
+                int iM13313 = 0;
+                int iM13312 = 0;
                 while (i < size) {
                     AbstractC1724 abstractC1724Mo3045 = ((InterfaceC1655) list.get(i)).mo3045(j);
-                    iM13300 = Math.max(iM13300, abstractC1724Mo3045.f4998);
-                    iM13299 = Math.max(iM13299, abstractC1724Mo3045.f4996);
+                    iM13313 = Math.max(iM13313, abstractC1724Mo3045.f4998);
+                    iM13312 = Math.max(iM13312, abstractC1724Mo3045.f4996);
                     arrayList.add(abstractC1724Mo3045);
                     i++;
                 }
                 if (list.isEmpty()) {
-                    iM13300 = C7893.m13300(j);
-                    iM13299 = C7893.m13299(j);
+                    iM13313 = C7897.m13313(j);
+                    iM13312 = C7897.m13312(j);
                 }
-                return interfaceC1653.mo1485(iM13300, iM13299, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.ui.window.AndroidDialog_androidKt$DialogLayout$1$1$1
+                return interfaceC1653.mo1485(iM13313, iM13312, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.ui.window.AndroidDialog_androidKt$DialogLayout$1$1$1
                     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                     /* JADX WARN: Multi-variable type inference failed */
                     {
@@ -68,7 +68,7 @@ public final class C2095 implements InterfaceC1658 {
                         }
                     }
 
-                    @Override // p052.InterfaceC6554
+                    @Override // p052.InterfaceC6557
                     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                         invoke((AbstractC1708) obj);
                         return C5175.f14739;
@@ -77,8 +77,8 @@ public final class C2095 implements InterfaceC1658 {
             default:
                 int size2 = list.size();
                 if (size2 == 0) {
-                    return interfaceC1653.mo1485(0, 0, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$1
-                        @Override // p052.InterfaceC6554
+                    return interfaceC1653.mo1485(0, 0, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$1
+                        @Override // p052.InterfaceC6557
                         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                             invoke((AbstractC1708) obj);
                             return C5175.f14739;
@@ -90,12 +90,12 @@ public final class C2095 implements InterfaceC1658 {
                 }
                 if (size2 == 1) {
                     final AbstractC1724 abstractC1724Mo30452 = ((InterfaceC1655) list.get(0)).mo3045(j);
-                    return interfaceC1653.mo1485(abstractC1724Mo30452.f4998, abstractC1724Mo30452.f4996, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$2
+                    return interfaceC1653.mo1485(abstractC1724Mo30452.f4998, abstractC1724Mo30452.f4996, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$2
                         {
                             super(1);
                         }
 
-                        @Override // p052.InterfaceC6554
+                        @Override // p052.InterfaceC6557
                         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                             invoke((AbstractC1708) obj);
                             return C5175.f14739;
@@ -117,7 +117,7 @@ public final class C2095 implements InterfaceC1658 {
                     arrayList2.add(abstractC1724Mo30453);
                     i++;
                 }
-                return interfaceC1653.mo1485(iMax, iMax2, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$3
+                return interfaceC1653.mo1485(iMax, iMax2, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.ui.window.AndroidPopup_androidKt$SimpleStack$1$1$3
                     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                     /* JADX WARN: Multi-variable type inference failed */
                     {
@@ -125,14 +125,14 @@ public final class C2095 implements InterfaceC1658 {
                     }
 
                     public final void invoke(AbstractC1708 abstractC1708) {
-                        int iM13672 = AbstractC8186.m13672(arrayList2);
-                        if (iM13672 < 0) {
+                        int iM13673 = AbstractC8189.m13673(arrayList2);
+                        if (iM13673 < 0) {
                             return;
                         }
                         int i2 = 0;
                         while (true) {
                             AbstractC1708.m3122(abstractC1708, arrayList2.get(i2), 0, 0);
-                            if (i2 == iM13672) {
+                            if (i2 == iM13673) {
                                 return;
                             } else {
                                 i2++;
@@ -140,7 +140,7 @@ public final class C2095 implements InterfaceC1658 {
                         }
                     }
 
-                    @Override // p052.InterfaceC6554
+                    @Override // p052.InterfaceC6557
                     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                         invoke((AbstractC1708) obj);
                         return C5175.f14739;

@@ -1,31 +1,37 @@
 package p228;
 
-import androidx.activity.AbstractC0053;
+import java.util.ArrayDeque;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C8034 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f22201;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final ArrayDeque f22187 = new ArrayDeque(0);
 
-    public C8034(String str) {
-        this.f22201 = str;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public Object f22188;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static C8034 m13491(Object obj) {
+        C8034 c8034;
+        ArrayDeque arrayDeque = f22187;
+        synchronized (arrayDeque) {
+            c8034 = (C8034) arrayDeque.poll();
+        }
+        if (c8034 == null) {
+            c8034 = new C8034();
+        }
+        c8034.f22188 = obj;
+        return c8034;
     }
 
     public final boolean equals(Object obj) {
-        if (obj instanceof C8034) {
-            return this.f22201.equals(((C8034) obj).f22201);
-        }
-        return false;
+        return (obj instanceof C8034) && this.f22188.equals(((C8034) obj).f22188);
     }
 
     public final int hashCode() {
-        return this.f22201.hashCode();
-    }
-
-    public final String toString() {
-        return AbstractC0053.m146(new StringBuilder("StringHeaderFactory{value='"), this.f22201, "'}");
+        return this.f22188.hashCode();
     }
 }

@@ -3,10 +3,10 @@ package com.google.protobuf;
 import bsh.C2632;
 import java.io.IOException;
 import java.io.OutputStream;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3465 extends AbstractC3461 {
 
@@ -29,7 +29,7 @@ public final class C3465 extends AbstractC3461 {
         }
         this.f11132 = outputStream;
         if (i < 0) {
-            C5880.m11230("bufferSize must be >= 0");
+            C5919.m11249("bufferSize must be >= 0");
             throw null;
         }
         byte[] bArr = new byte[Math.max(i, 20)];

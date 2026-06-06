@@ -5,7 +5,7 @@ import java.lang.reflect.Array;
 import java.lang.reflect.InvocationTargetException;
 import java.util.concurrent.CompletionException;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHAllocationExpression extends SimpleNode {
     private static int innerClassCount;
@@ -121,7 +121,7 @@ class BSHAllocationExpression extends SimpleNode {
         Class<?> cls = ((C2645) object).f7917;
         boolean z = jjtGetNumChildren() > 2;
         try {
-            Interpreter.mainSecurityGuard.m13857(cls, arguments);
+            Interpreter.mainSecurityGuard.m13859(cls, arguments);
             if (!z) {
                 return constructObject(cls, arguments, callStack, interpreter);
             }

@@ -13,12 +13,12 @@ import androidx.compose.ui.text.C2062;
 import androidx.compose.ui.text.input.C2013;
 import androidx.compose.ui.text.input.InterfaceC2022;
 import androidx.compose.ui.text.style.ResolvedTextDirection;
-import p000.AbstractC6084;
-import p052.InterfaceC6554;
-import p112.C7324;
+import p000.AbstractC6087;
+import p052.InterfaceC6557;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0866 {
 
@@ -35,13 +35,13 @@ public final class C0866 {
     public final InterfaceC0863 f2428;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6554 f2429;
+    public final InterfaceC6557 f2429;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public C7324 f2430;
+    public C7327 f2430;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public C7324 f2431;
+    public C7327 f2431;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public boolean f2435;
@@ -73,8 +73,8 @@ public final class C0866 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Matrix f2432 = new Matrix();
 
-    public C0866(InterfaceC6554 interfaceC6554, InterfaceC0863 interfaceC0863) {
-        this.f2429 = interfaceC6554;
+    public C0866(InterfaceC6557 interfaceC6557, InterfaceC0863 interfaceC0863) {
+        this.f2429 = interfaceC6557;
         this.f2428 = interfaceC0863;
     }
 
@@ -90,12 +90,12 @@ public final class C0866 {
         float[] fArr = this.f2434;
         C1587.m2894(fArr);
         this.f2429.invoke(new C1587(fArr));
-        C7324 c7324 = this.f2430;
-        c7324.getClass();
-        float f = -c7324.f19544;
-        C7324 c73242 = this.f2430;
-        c73242.getClass();
-        C1587.m2892(fArr, f, -c73242.f19543);
+        C7327 c7327 = this.f2430;
+        c7327.getClass();
+        float f = -c7327.f19545;
+        C7327 c73272 = this.f2430;
+        c73272.getClass();
+        C1587.m2892(fArr, f, -c73272.f19544);
         Matrix matrix = this.f2432;
         AbstractC1581.m2875(matrix, fArr);
         C2013 c2013 = this.f2440;
@@ -106,12 +106,12 @@ public final class C0866 {
         C2033 c2033 = this.f2437;
         c2033.getClass();
         C2062 c2062 = c2033.f5989;
-        C7324 c73243 = this.f2431;
-        c73243.getClass();
-        float f2 = c73243.f19541;
-        float f3 = c73243.f19543;
-        C7324 c73244 = this.f2430;
-        c73244.getClass();
+        C7327 c73273 = this.f2431;
+        c73273.getClass();
+        float f2 = c73273.f19542;
+        float f3 = c73273.f19544;
+        C7327 c73274 = this.f2430;
+        c73274.getClass();
         boolean z3 = this.f2424;
         boolean z4 = this.f2436;
         boolean z5 = this.f2435;
@@ -128,12 +128,12 @@ public final class C0866 {
             z2 = z5;
         } else {
             interfaceC2022.mo1872(iM3747);
-            C7324 c7324M3733 = c2033.m3733(iM3747);
+            C7327 c7327M3733 = c2033.m3733(iM3747);
             z = z4;
             z2 = z5;
-            float fM11419 = AbstractC6084.m11419(c7324M3733.f19544, 0.0f, (int) (c2033.f5988 >> 32));
-            boolean zM1657 = AbstractC0857.m1657(c73243, fM11419, c7324M3733.f19543);
-            boolean zM16572 = AbstractC0857.m1657(c73243, fM11419, c7324M3733.f19541);
+            float fM11419 = AbstractC6087.m11419(c7327M3733.f19545, 0.0f, (int) (c2033.f5988 >> 32));
+            boolean zM1657 = AbstractC0857.m1657(c73273, fM11419, c7327M3733.f19544);
+            boolean zM16572 = AbstractC0857.m1657(c73273, fM11419, c7327M3733.f19542);
             boolean z7 = c2033.m3735(iM3747) == ResolvedTextDirection.Rtl;
             int i = (zM1657 || zM16572) ? 1 : 0;
             if (!zM1657 || !zM16572) {
@@ -143,8 +143,8 @@ public final class C0866 {
                 i |= 4;
             }
             int i2 = i;
-            float f4 = c7324M3733.f19543;
-            float f5 = c7324M3733.f19541;
+            float f4 = c7327M3733.f19544;
+            float f5 = c7327M3733.f19542;
             builder2.setInsertionMarkerLocation(fM11419, f4, f5, f5, i2);
             builder = builder2;
         }
@@ -167,8 +167,8 @@ public final class C0866 {
                     float f8 = fArr3[i4 + 2];
                     float f9 = fArr3[i4 + 3];
                     CursorAnchorInfo.Builder builder3 = builder;
-                    int i5 = (c73243.f19544 < f8 ? 1 : 0) & (f6 < c73243.f19542 ? 1 : 0) & (f3 < f9 ? 1 : 0) & (f7 < f2 ? 1 : 0);
-                    if (!AbstractC0857.m1657(c73243, f6, f7) || !AbstractC0857.m1657(c73243, f8, f9)) {
+                    int i5 = (c73273.f19545 < f8 ? 1 : 0) & (f6 < c73273.f19543 ? 1 : 0) & (f3 < f9 ? 1 : 0) & (f7 < f2 ? 1 : 0);
+                    if (!AbstractC0857.m1657(c73273, f6, f7) || !AbstractC0857.m1657(c73273, f8, f9)) {
                         i5 |= 2;
                     }
                     int i6 = i3;
@@ -184,15 +184,15 @@ public final class C0866 {
         }
         int i7 = Build.VERSION.SDK_INT;
         if (i7 >= 33 && z2) {
-            builder.setEditorBoundsInfo(AbstractC0040.m98().setEditorBounds(AbstractC1581.m2865(c73244)).setHandwritingBounds(AbstractC1581.m2865(c73244)).build());
+            builder.setEditorBoundsInfo(AbstractC0040.m98().setEditorBounds(AbstractC1581.m2865(c73274)).setHandwritingBounds(AbstractC1581.m2865(c73274)).build());
         }
-        if (i7 >= 34 && z6 && !c73243.m12490()) {
+        if (i7 >= 34 && z6 && !c73273.m12489()) {
             int i8 = c2062.f6099 - 1;
             if (i8 < 0) {
                 i8 = 0;
             }
-            int iM11420 = AbstractC6084.m11420(c2062.m3777(f3), 0, i8);
-            int iM114202 = AbstractC6084.m11420(c2062.m3777(f2), 0, i8);
+            int iM11420 = AbstractC6087.m11420(c2062.m3777(f3), 0, i8);
+            int iM114202 = AbstractC6087.m11420(c2062.m3777(f2), 0, i8);
             if (iM11420 <= iM114202) {
                 while (true) {
                     builder.addVisibleLineBounds(c2033.m3731(iM11420), c2062.m3776(iM11420), c2033.m3730(iM11420), c2062.m3780(iM11420));

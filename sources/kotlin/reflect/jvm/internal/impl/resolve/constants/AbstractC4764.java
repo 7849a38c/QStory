@@ -13,11 +13,11 @@ import kotlin.reflect.jvm.internal.impl.types.AbstractC4892;
 import kotlin.reflect.jvm.internal.impl.types.C4873;
 import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorScopeKind;
-import p098.C7236;
-import top.suzhelan.qstory.hook.item.C5880;
+import p098.C7239;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4764 {
     /* JADX WARN: Multi-variable type inference failed */
@@ -38,7 +38,7 @@ public abstract class AbstractC4764 {
         }
         Iterator it = arrayList.iterator();
         if (!it.hasNext()) {
-            C5880.m11227("Empty collection can't be reduced.");
+            C5919.m11247("Empty collection can't be reduced.");
             return null;
         }
         ?? next = it.next();
@@ -82,7 +82,7 @@ public abstract class AbstractC4764 {
                     C4873.f14171.getClass();
                     C4873 c4873 = C4873.f14172;
                     c4873.getClass();
-                    next = AbstractC4892.m9825(EmptyList.INSTANCE, c4873, c4765, C7236.m12446(ErrorScopeKind.INTEGER_LITERAL_TYPE_SCOPE, true, "unknown integer literal type"), false);
+                    next = AbstractC4892.m9825(EmptyList.INSTANCE, c4873, c4765, C7239.m12445(ErrorScopeKind.INTEGER_LITERAL_TYPE_SCOPE, true, "unknown integer literal type"), false);
                 } else if (z) {
                     if (((C4765) interfaceC4872Mo9732).f13900.contains(abstractC4877)) {
                         next = abstractC4877;

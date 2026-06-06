@@ -1,9 +1,9 @@
 package com.google.protobuf;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世子兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3384 extends AbstractC3412 {
 
@@ -35,7 +35,7 @@ public abstract class AbstractC3384 extends AbstractC3412 {
         f11034 = new C3618(c36622, new String[0]);
         C3656 c3656 = c3655M7858.f11332[0];
         if (c3615NewFileScopedGeneratedExtension.f11257 != null) {
-            C5880.m11233("Already initialized.");
+            C5919.m11250("Already initialized.");
         } else {
             c3615NewFileScopedGeneratedExtension.f11257 = new C3426(c3656);
             c3655M7858.m7859();

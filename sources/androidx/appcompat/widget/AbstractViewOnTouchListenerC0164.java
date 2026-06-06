@@ -2,10 +2,10 @@ package androidx.appcompat.widget;
 
 import android.view.View;
 import android.view.ViewConfiguration;
-import p190.InterfaceC7772;
+import p190.InterfaceC7776;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲世楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractViewOnTouchListenerC0164 implements View.OnTouchListener, View.OnAttachStateChangeListener {
 
@@ -75,11 +75,11 @@ public abstract class AbstractViewOnTouchListenerC0164 implements View.OnTouchLi
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public boolean mo618() {
-        InterfaceC7772 interfaceC7772Mo526 = mo526();
-        if (interfaceC7772Mo526 == null || !interfaceC7772Mo526.mo645()) {
+        InterfaceC7776 interfaceC7776Mo526 = mo526();
+        if (interfaceC7776Mo526 == null || !interfaceC7776Mo526.mo645()) {
             return true;
         }
-        interfaceC7772Mo526.dismiss();
+        interfaceC7776Mo526.dismiss();
         return true;
     }
 
@@ -87,7 +87,7 @@ public abstract class AbstractViewOnTouchListenerC0164 implements View.OnTouchLi
     public abstract boolean mo525();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public abstract InterfaceC7772 mo526();
+    public abstract InterfaceC7776 mo526();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void m619() {

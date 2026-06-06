@@ -2,10 +2,10 @@ package com.google.protobuf;
 
 import java.util.Iterator;
 import java.util.List;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪兰子哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3615 extends AbstractC3578 {
 
@@ -29,7 +29,7 @@ public final class C3615 extends AbstractC3578 {
 
     public C3615(C3642 c3642, Class cls, InterfaceC3452 interfaceC3452, Extension$ExtensionType extension$ExtensionType) {
         if (InterfaceC3452.class.isAssignableFrom(cls) && !cls.isInstance(interfaceC3452)) {
-            C5880.m11230("Bad messageDefaultInstance for ".concat(cls.getName()));
+            C5919.m11249("Bad messageDefaultInstance for ".concat(cls.getName()));
             throw null;
         }
         this.f11257 = c3642;
@@ -75,7 +75,7 @@ public final class C3615 extends AbstractC3578 {
         if (interfaceC3647 != null) {
             return interfaceC3647.getDescriptor();
         }
-        C5880.m11233("getDescriptor() called before internalInit()");
+        C5919.m11250("getDescriptor() called before internalInit()");
         return null;
     }
 

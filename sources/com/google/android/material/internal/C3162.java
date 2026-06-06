@@ -13,12 +13,12 @@ import androidx.versionedparcelable.ParcelImpl;
 import com.android.dx.io.Opcodes;
 import com.google.android.material.badge.BadgeState$State;
 import java.util.Locale;
-import p174.BinderC7731;
-import p174.C7733;
-import p174.InterfaceC7732;
+import p174.BinderC7735;
+import p174.C7737;
+import p174.InterfaceC7736;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3162 implements Parcelable.Creator {
 
@@ -32,7 +32,7 @@ public final class C3162 implements Parcelable.Creator {
     @Override // android.os.Parcelable.Creator
     public final Object createFromParcel(Parcel parcel) {
         int i = 0;
-        InterfaceC7732 interfaceC7732 = null;
+        InterfaceC7736 interfaceC7736 = null;
         switch (this.f10521) {
             case 0:
                 int i2 = parcel.readInt();
@@ -71,18 +71,18 @@ public final class C3162 implements Parcelable.Creator {
             case 5:
                 ResultReceiver resultReceiver = new ResultReceiver();
                 IBinder strongBinder = parcel.readStrongBinder();
-                int i4 = BinderC7731.f20998;
+                int i4 = BinderC7735.f21000;
                 if (strongBinder != null) {
-                    IInterface iInterfaceQueryLocalInterface = strongBinder.queryLocalInterface(InterfaceC7732.f20999);
-                    if (iInterfaceQueryLocalInterface == null || !(iInterfaceQueryLocalInterface instanceof InterfaceC7732)) {
-                        C7733 c7733 = new C7733();
-                        c7733.f21000 = strongBinder;
-                        interfaceC7732 = c7733;
+                    IInterface iInterfaceQueryLocalInterface = strongBinder.queryLocalInterface(InterfaceC7736.f21001);
+                    if (iInterfaceQueryLocalInterface == null || !(iInterfaceQueryLocalInterface instanceof InterfaceC7736)) {
+                        C7737 c7737 = new C7737();
+                        c7737.f21002 = strongBinder;
+                        interfaceC7736 = c7737;
                     } else {
-                        interfaceC7732 = (InterfaceC7732) iInterfaceQueryLocalInterface;
+                        interfaceC7736 = (InterfaceC7736) iInterfaceQueryLocalInterface;
                     }
                 }
-                resultReceiver.f0 = interfaceC7732;
+                resultReceiver.f0 = interfaceC7736;
                 return resultReceiver;
             default:
                 BadgeState$State badgeState$State = new BadgeState$State();

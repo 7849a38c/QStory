@@ -3,11 +3,11 @@ package androidx.compose.ui.graphics.vector;
 import androidx.compose.ui.graphics.C1571;
 import androidx.compose.ui.graphics.C1599;
 import java.util.ArrayList;
-import p007.AbstractC6133;
-import p210.AbstractC7931;
+import p007.AbstractC6136;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1544 {
 
@@ -67,15 +67,15 @@ public final class C1544 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static void m2812(C1544 c1544, ArrayList arrayList, int i, C1571 c1571, float f, int i2, float f2) {
         if (c1544.f4501) {
-            AbstractC7931.m13382("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+            AbstractC7935.m13395("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
         }
-        ((C1545) AbstractC6133.m11555(1, c1544.f4502)).f4513.add(new C1530("", arrayList, i, c1571, 1.0f, null, 1.0f, f, 0, i2, f2, 0.0f, 1.0f, 0.0f));
+        ((C1545) AbstractC6136.m11555(1, c1544.f4502)).f4513.add(new C1530("", arrayList, i, c1571, 1.0f, null, 1.0f, f, 0, i2, f2, 0.0f, 1.0f, 0.0f));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C1543 m2813() {
         if (this.f4501) {
-            AbstractC7931.m13382("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+            AbstractC7935.m13395("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
         }
         while (true) {
             ArrayList arrayList = this.f4502;
@@ -86,10 +86,10 @@ public final class C1544 {
                 return c1543;
             }
             if (this.f4501) {
-                AbstractC7931.m13382("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
+                AbstractC7935.m13395("ImageVector.Builder is single use, create a new instance to create a new ImageVector");
             }
             C1545 c15452 = (C1545) arrayList.remove(arrayList.size() - 1);
-            ((C1545) AbstractC6133.m11555(1, arrayList)).f4513.add(new C1540(c15452.f4509, c15452.f4508, c15452.f4507, c15452.f4506, c15452.f4505, c15452.f4504, c15452.f4511, c15452.f4510, c15452.f4512, c15452.f4513));
+            ((C1545) AbstractC6136.m11555(1, arrayList)).f4513.add(new C1540(c15452.f4509, c15452.f4508, c15452.f4507, c15452.f4506, c15452.f4505, c15452.f4504, c15452.f4511, c15452.f4510, c15452.f4512, c15452.f4513));
         }
     }
 }

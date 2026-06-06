@@ -34,14 +34,14 @@ import androidx.compose.ui.unit.LayoutDirection;
 import java.util.HashSet;
 import kotlin.C5175;
 import kotlin.InterfaceC5167;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p205.InterfaceC7891;
-import p210.AbstractC7931;
-import p253.AbstractC8186;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p205.InterfaceC7895;
+import p210.AbstractC7935;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1768 extends AbstractC2128 implements InterfaceC1773, InterfaceC1781, InterfaceC1761, InterfaceC1796, InterfaceC1733, InterfaceC1799, InterfaceC1776, InterfaceC1782, InterfaceC1462, InterfaceC1469, InterfaceC1473, InterfaceC1804, InterfaceC1437 {
 
@@ -78,7 +78,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
     public final void mo2623(InterfaceC1476 interfaceC1476) {
         InterfaceC2124 interfaceC2124 = this.f5191;
-        AbstractC7931.m13382("applyFocusProperties called on wrong node");
+        AbstractC7935.m13395("applyFocusProperties called on wrong node");
         interfaceC2124.getClass();
         throw new ClassCastException();
     }
@@ -123,14 +123,14 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
     public final void m3307(boolean z) {
         if (!this.f6278) {
-            AbstractC7931.m13382("initializeModifier called on unattached node");
+            AbstractC7935.m13395("initializeModifier called on unattached node");
         }
         InterfaceC2124 interfaceC2124 = this.f5191;
         if ((this.f6290 & 4) != 0 && !z) {
             AbstractC1785.m3338(this, 2).m3372();
         }
         if ((this.f6290 & 2) != 0) {
-            InterfaceC6554 interfaceC6554 = AbstractC1767.f5190;
+            InterfaceC6557 interfaceC6557 = AbstractC1767.f5190;
             C1760 c1760 = AbstractC1785.m3336(this).f5093.f5283;
             c1760.getClass();
             if (c1760.f5177) {
@@ -164,7 +164,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
         if (this.f6278) {
             this.f5192.clear();
             C1803 snapshotObserver = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).getSnapshotObserver();
-            snapshotObserver.f5273.m2236(this, AbstractC1767.f5190, new InterfaceC6539() { // from class: androidx.compose.ui.node.BackwardsCompatNode$updateModifierLocalConsumer$1
+            snapshotObserver.f5273.m2236(this, AbstractC1767.f5190, new InterfaceC6542() { // from class: androidx.compose.ui.node.BackwardsCompatNode$updateModifierLocalConsumer$1
                 {
                     super(0);
                 }
@@ -175,7 +175,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
                     throw new ClassCastException();
                 }
 
-                @Override // p052.InterfaceC6539
+                @Override // p052.InterfaceC6542
                 public /* bridge */ /* synthetic */ Object invoke() {
                     m3139invoke();
                     return C5175.f14739;
@@ -256,7 +256,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子哲楪苏兰世 */
     public final void mo1638(InterfaceC1456 interfaceC1456) {
         InterfaceC2124 interfaceC2124 = this.f5191;
-        AbstractC7931.m13382("onFocusEvent called on wrong node");
+        AbstractC7935.m13395("onFocusEvent called on wrong node");
         interfaceC2124.getClass();
         throw new ClassCastException();
     }
@@ -265,7 +265,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子哲苏世楪兰 */
     public final void mo1125() {
         if (!this.f6278) {
-            AbstractC7931.m13382("unInitializeModifier called on unattached node");
+            AbstractC7935.m13395("unInitializeModifier called on unattached node");
         }
         if ((this.f6290 & 8) != 0) {
             ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).m3517();
@@ -304,7 +304,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
 
     @Override // androidx.compose.ui.draw.InterfaceC1437
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC7891 mo2563() {
+    public final InterfaceC7895 mo2563() {
         return AbstractC1785.m3336(this).f5098;
     }
 
@@ -341,7 +341,7 @@ public final class C1768 extends AbstractC2128 implements InterfaceC1773, Interf
     @Override // androidx.compose.ui.draw.InterfaceC1437
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
     public final long mo2564() {
-        return AbstractC8186.m13653(AbstractC1785.m3338(this, 128).f4997);
+        return AbstractC8189.m13654(AbstractC1785.m3338(this, 128).f4997);
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1796

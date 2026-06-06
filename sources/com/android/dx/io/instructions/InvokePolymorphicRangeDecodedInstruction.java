@@ -1,10 +1,10 @@
 package com.android.dx.io.instructions;
 
 import com.android.dx.io.IndexType;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class InvokePolymorphicRangeDecodedInstruction extends DecodedInstruction {
     private final int c;
@@ -14,7 +14,7 @@ public class InvokePolymorphicRangeDecodedInstruction extends DecodedInstruction
     public InvokePolymorphicRangeDecodedInstruction(InstructionCodec instructionCodec, int i, int i2, IndexType indexType, int i3, int i4, int i5) {
         super(instructionCodec, i, i2, indexType, 0, 0L);
         if (i5 != ((short) i5)) {
-            C5880.m11230(AbstractC6133.m11556(i5, "protoIndex doesn't fit in a short: "));
+            C5919.m11249(AbstractC6136.m11556(i5, "protoIndex doesn't fit in a short: "));
             throw null;
         }
         this.c = i3;

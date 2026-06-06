@@ -5,14 +5,14 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6547;
-import p063.InterfaceC6858;
+import p052.InterfaceC6550;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.server.engine.BaseApplicationEngineKt$installDefaultTransformationChecker$1", f = "BaseApplicationEngine.kt", l = {112, 128}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.server.engine.BaseApplicationEngineKt$installDefaultTransformationChecker$1", f = "BaseApplicationEngine.kt", l = {112, 128}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0004\u001a\u00020\u0001*\u000e\u0012\u0004\u0012\u00020\u0001\u0012\u0004\u0012\u00020\u00020\u00002\u0006\u0010\u0003\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/util/pipeline/飘花落叶言子楪世哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "Lio/ktor/server/application/飘花落叶言子楪哲苏世兰;", "it", "<anonymous>", "(Lio/ktor/util/pipeline/PipelineContext;V)V"}, k = 3, mv = {2, 0, 0})
-final class BaseApplicationEngineKt$installDefaultTransformationChecker$1 extends SuspendLambda implements InterfaceC6547 {
+final class BaseApplicationEngineKt$installDefaultTransformationChecker$1 extends SuspendLambda implements InterfaceC6550 {
     private /* synthetic */ Object L$0;
     int label;
 
@@ -20,7 +20,7 @@ final class BaseApplicationEngineKt$installDefaultTransformationChecker$1 extend
         super(3, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public final Object invoke(AbstractC4193 abstractC4193, C5175 c5175, InterfaceC4356<? super C5175> interfaceC4356) {
         BaseApplicationEngineKt$installDefaultTransformationChecker$1 baseApplicationEngineKt$installDefaultTransformationChecker$1 = new BaseApplicationEngineKt$installDefaultTransformationChecker$1(interfaceC4356);
         baseApplicationEngineKt$installDefaultTransformationChecker$1.L$0 = abstractC4193;
@@ -71,7 +71,7 @@ final class BaseApplicationEngineKt$installDefaultTransformationChecker$1 extend
             goto L56
         L11:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r2
         L17:
             java.lang.Object r1 = r7.L$0
@@ -91,9 +91,9 @@ final class BaseApplicationEngineKt$installDefaultTransformationChecker$1 extend
         L32:
             java.lang.Object r8 = r1.f12660
             io.ktor.server.application.飘花落叶言子楪哲苏世兰 r8 = (io.ktor.server.application.InterfaceC4064) r8
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r1 = p236.C8092.f22350
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r1 = p236.C8096.f22352
             kotlin.jvm.internal.飘花落叶言子楪苏兰哲世 r4 = kotlin.jvm.internal.AbstractC4395.f12971
-            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r5 = p236.C8092.class
+            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r5 = p236.C8096.class
             kotlin.reflect.飘花落叶言子楪世哲兰苏 r4 = r4.mo8927(r5)
             kotlin.reflect.飘花落叶言子世楪苏兰哲 r5 = kotlin.jvm.internal.AbstractC4395.m8922(r5)     // Catch: java.lang.Throwable -> L45
             goto L46

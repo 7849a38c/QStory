@@ -22,12 +22,12 @@ import java.util.Set;
 import kotlin.Pair;
 import kotlin.jvm.internal.AbstractC4387;
 import kotlin.jvm.internal.AbstractC4394;
-import p048.C6515;
-import p052.InterfaceC6554;
-import p054.InterfaceC6562;
-import p054.InterfaceC6563;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p048.C6518;
+import p052.InterfaceC6557;
+import p054.InterfaceC6565;
+import p054.InterfaceC6566;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.collections.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
@@ -95,7 +95,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
                 }
                 Object next = it.next();
                 if (i < 0) {
-                    AbstractC8186.m13661();
+                    AbstractC8189.m13662();
                     throw null;
                 }
                 if (AbstractC4394.m8917(obj, next)) {
@@ -120,7 +120,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     public static List m8791(int i, List list) {
         list.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
             return null;
         }
         int size = list.size() - i;
@@ -134,7 +134,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     public static List m8792(int i, List list) {
         list.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
             return null;
         }
         if (i == 0) {
@@ -145,7 +145,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             return EmptyList.INSTANCE;
         }
         if (size == 1) {
-            return AbstractC8186.m13659(m8812(list));
+            return AbstractC8189.m13660(m8812(list));
         }
         ArrayList arrayList = new ArrayList(size);
         if (list instanceof RandomAccess) {
@@ -169,7 +169,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             return list.size() - i;
         }
         StringBuilder sbM148 = AbstractC0053.m148(i, "Position index ", " must be in range [");
-        sbM148.append(new C6515(0, list.size(), 1));
+        sbM148.append(new C6518(0, list.size(), 1));
         sbM148.append("].");
         throw new IndexOutOfBoundsException(sbM148.toString());
     }
@@ -194,7 +194,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             return (list.size() - 1) - i;
         }
         StringBuilder sbM148 = AbstractC0053.m148(i, "Element index ", " must be in range [");
-        sbM148.append(new C6515(0, list.size() - 1, 1));
+        sbM148.append(new C6518(0, list.size() - 1, 1));
         sbM148.append("].");
         throw new IndexOutOfBoundsException(sbM148.toString());
     }
@@ -284,7 +284,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     public static List m8803(int i, List list) {
         list.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
             return null;
         }
         if (i == 0) {
@@ -295,7 +295,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             return m8804(list);
         }
         if (i == 1) {
-            return AbstractC8186.m13659(m8811(list));
+            return AbstractC8189.m13660(m8811(list));
         }
         ArrayList arrayList = new ArrayList(i);
         if (list instanceof RandomAccess) {
@@ -315,7 +315,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     public static List m8804(Iterable iterable) {
         iterable.getClass();
         if (!(iterable instanceof Collection)) {
-            return AbstractC8186.m13655(m8798(iterable));
+            return AbstractC8189.m13656(m8798(iterable));
         }
         Collection collection = (Collection) iterable;
         int size = collection.size();
@@ -325,7 +325,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
         if (size != 1) {
             return new ArrayList(collection);
         }
-        return AbstractC8186.m13659(iterable instanceof List ? ((List) iterable).get(0) : collection.iterator().next());
+        return AbstractC8189.m13660(iterable instanceof List ? ((List) iterable).get(0) : collection.iterator().next());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰苏世, reason: contains not printable characters */
@@ -430,7 +430,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-    public static String m8813(Iterable iterable, String str, String str2, String str3, InterfaceC6554 interfaceC6554, int i) throws IOException {
+    public static String m8813(Iterable iterable, String str, String str2, String str3, InterfaceC6557 interfaceC6557, int i) throws IOException {
         if ((i & 1) != 0) {
             str = ", ";
         }
@@ -438,11 +438,11 @@ public abstract class AbstractC4343 extends AbstractC4335 {
         String str5 = (i & 2) != 0 ? "" : str2;
         String str6 = (i & 4) != 0 ? "" : str3;
         if ((i & 32) != 0) {
-            interfaceC6554 = null;
+            interfaceC6557 = null;
         }
         iterable.getClass();
         StringBuilder sb = new StringBuilder();
-        m8828(iterable, sb, str4, str5, str6, "...", interfaceC6554);
+        m8828(iterable, sb, str4, str5, str6, "...", interfaceC6557);
         return sb.toString();
     }
 
@@ -485,7 +485,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     public static List m8816(int i, List list) {
         list.getClass();
         if (i < 0) {
-            C5880.m11232(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
+            C5919.m11253(AbstractC0053.m161(i, "Requested element count ", " is less than zero."));
             return null;
         }
         if (i == 0) {
@@ -495,7 +495,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             return m8804(list);
         }
         if (i == 1) {
-            return AbstractC8186.m13659(m8788(list));
+            return AbstractC8189.m13660(m8788(list));
         }
         ArrayList arrayList = new ArrayList(i);
         Iterator it = list.iterator();
@@ -507,7 +507,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
                 break;
             }
         }
-        return AbstractC8186.m13655(arrayList);
+        return AbstractC8189.m13656(arrayList);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏兰哲楪世, reason: contains not printable characters */
@@ -543,7 +543,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
         if (size == 1) {
             return list.get(0);
         }
-        C5880.m11230("List has more than one element.");
+        C5919.m11249("List has more than one element.");
         return null;
     }
 
@@ -569,17 +569,17 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-    public static void m8820(List list, InterfaceC6554 interfaceC6554) {
+    public static void m8820(List list, InterfaceC6557 interfaceC6557) {
         int size;
-        interfaceC6554.getClass();
+        interfaceC6557.getClass();
         if (!(list instanceof RandomAccess)) {
-            if ((list instanceof InterfaceC6563) && !(list instanceof InterfaceC6562)) {
+            if ((list instanceof InterfaceC6566) && !(list instanceof InterfaceC6565)) {
                 AbstractC4387.m8905(list, "kotlin.collections.MutableIterable");
                 throw null;
             }
             Iterator it = list.iterator();
             while (it.hasNext()) {
-                if (((Boolean) interfaceC6554.invoke(it.next())).booleanValue()) {
+                if (((Boolean) interfaceC6557.invoke(it.next())).booleanValue()) {
                     it.remove();
                 }
             }
@@ -591,7 +591,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             int i2 = 0;
             while (true) {
                 Object obj = list.get(i);
-                if (!((Boolean) interfaceC6554.invoke(obj)).booleanValue()) {
+                if (!((Boolean) interfaceC6557.invoke(obj)).booleanValue()) {
                     if (i2 != i) {
                         list.set(i2, obj);
                     }
@@ -642,7 +642,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
         if (!it.hasNext()) {
             return next;
         }
-        C5880.m11230("Collection has more than one element.");
+        C5919.m11249("Collection has more than one element.");
         return null;
     }
 
@@ -710,7 +710,7 @@ public abstract class AbstractC4343 extends AbstractC4335 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public static final void m8828(Iterable iterable, Appendable appendable, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, CharSequence charSequence4, InterfaceC6554 interfaceC6554) throws IOException {
+    public static final void m8828(Iterable iterable, Appendable appendable, CharSequence charSequence, CharSequence charSequence2, CharSequence charSequence3, CharSequence charSequence4, InterfaceC6557 interfaceC6557) throws IOException {
         iterable.getClass();
         appendable.getClass();
         charSequence.getClass();
@@ -723,13 +723,13 @@ public abstract class AbstractC4343 extends AbstractC4335 {
             if (i > 1) {
                 appendable.append(charSequence);
             }
-            AbstractC3055.m6631(appendable, obj, interfaceC6554);
+            AbstractC3055.m6631(appendable, obj, interfaceC6557);
         }
         appendable.append(charSequence3);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public static /* synthetic */ void m8829(Iterable iterable, Appendable appendable, String str, String str2, String str3, InterfaceC6554 interfaceC6554, int i) throws IOException {
+    public static /* synthetic */ void m8829(Iterable iterable, Appendable appendable, String str, String str2, String str3, InterfaceC6557 interfaceC6557, int i) throws IOException {
         if ((i & 2) != 0) {
             str = ", ";
         }
@@ -737,9 +737,9 @@ public abstract class AbstractC4343 extends AbstractC4335 {
         String str5 = (i & 4) != 0 ? "" : str2;
         String str6 = (i & 8) != 0 ? "" : str3;
         if ((i & 64) != 0) {
-            interfaceC6554 = null;
+            interfaceC6557 = null;
         }
-        m8828(iterable, appendable, str4, str5, str6, "...", interfaceC6554);
+        m8828(iterable, appendable, str4, str5, str6, "...", interfaceC6557);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */

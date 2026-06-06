@@ -12,10 +12,10 @@ import androidx.compose.ui.node.InterfaceC1781;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4387;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.ui.spatial.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1963 extends AbstractC2128 implements InterfaceC1781 {
 
@@ -31,7 +31,7 @@ public final class C1963 extends AbstractC2128 implements InterfaceC1781 {
         C1961 rectManager = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).getRectManager();
         Object obj = this.f5832;
         rectManager.getClass();
-        if ((AbstractC4387.m8904(0, obj) ? (InterfaceC6539) obj : null) == null) {
+        if ((AbstractC4387.m8904(0, obj) ? (InterfaceC6542) obj : null) == null) {
             return;
         }
         rectManager.f5820.m775(obj);
@@ -41,12 +41,12 @@ public final class C1963 extends AbstractC2128 implements InterfaceC1781 {
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
     public final void mo1100() {
         C1961 rectManager = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(this)).getRectManager();
-        InterfaceC6539 interfaceC6539 = new InterfaceC6539() { // from class: androidx.compose.ui.spatial.RectListDebuggerModifierNode$onAttach$1
+        InterfaceC6542 interfaceC6542 = new InterfaceC6542() { // from class: androidx.compose.ui.spatial.RectListDebuggerModifierNode$onAttach$1
             {
                 super(0);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3671invoke();
                 return C5175.f14739;
@@ -57,8 +57,8 @@ public final class C1963 extends AbstractC2128 implements InterfaceC1781 {
                 AbstractC1785.m3341(this.this$0);
             }
         };
-        rectManager.f5820.m774(interfaceC6539);
-        this.f5832 = interfaceC6539;
+        rectManager.f5820.m774(interfaceC6542);
+        this.f5832 = interfaceC6542;
     }
 
     @Override // androidx.compose.ui.node.InterfaceC1781

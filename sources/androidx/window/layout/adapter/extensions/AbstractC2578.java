@@ -12,17 +12,17 @@ import androidx.window.layout.C2597;
 import androidx.window.layout.C2598;
 import java.util.ArrayList;
 import java.util.List;
-import p134.C7504;
-import p134.C7506;
 import p134.C7507;
-import p134.InterfaceC7505;
-import p134.InterfaceC7510;
-import p147.C7562;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p134.C7509;
+import p134.C7510;
+import p134.InterfaceC7508;
+import p134.InterfaceC7513;
+import p147.C7566;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.window.layout.adapter.extensions.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2578 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -43,33 +43,33 @@ public abstract class AbstractC2578 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static C2597 m5059(Context context, WindowLayoutInfo windowLayoutInfo) {
-        InterfaceC7510 interfaceC7510 = C7507.f20387;
-        C7506 c7506 = C7506.f20381;
-        C7504 c7504 = C7504.f20379;
+        InterfaceC7513 interfaceC7513 = C7510.f20388;
+        C7509 c7509 = C7509.f20382;
+        C7507 c7507 = C7507.f20380;
         context.getClass();
         windowLayoutInfo.getClass();
         int i = Build.VERSION.SDK_INT;
-        InterfaceC7505 interfaceC7505 = i >= 34 ? C7504.f20380 : C7507.f20383;
-        AbstractC8186.m13669(1, 2, 4, 8, 16, 32, 64, 128);
+        InterfaceC7508 interfaceC7508 = i >= 34 ? C7507.f20381 : C7510.f20384;
+        AbstractC8189.m13670(1, 2, 4, 8, 16, 32, 64, 128);
         if (i >= 30) {
             if (i >= 34) {
-                interfaceC7510 = c7504;
+                interfaceC7513 = c7507;
             } else if (i >= 30) {
-                interfaceC7510 = c7506;
+                interfaceC7513 = c7509;
             }
-            return m5058(interfaceC7510.mo12701(context, interfaceC7505), windowLayoutInfo);
+            return m5058(interfaceC7513.mo12700(context, interfaceC7508), windowLayoutInfo);
         }
         if (i < 29 || !(context instanceof Activity)) {
-            C5880.m11227("Display Features are only supported after Q. Display features for non-Activity contexts are not expected to be reported on devices running Q.");
+            C5919.m11247("Display Features are only supported after Q. Display features for non-Activity contexts are not expected to be reported on devices running Q.");
             return null;
         }
         Activity activity = (Activity) context;
         if (i >= 34) {
-            interfaceC7510 = c7504;
+            interfaceC7513 = c7507;
         } else if (i >= 30) {
-            interfaceC7510 = c7506;
+            interfaceC7513 = c7509;
         }
-        return m5058(interfaceC7510.mo12702(activity, interfaceC7505), windowLayoutInfo);
+        return m5058(interfaceC7513.mo12701(activity, interfaceC7508), windowLayoutInfo);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -98,22 +98,22 @@ public abstract class AbstractC2578 {
         }
         Rect bounds = foldingFeature.getBounds();
         bounds.getClass();
-        C7562 c7562 = new C7562(bounds);
+        C7566 c7566 = new C7566(bounds);
         Rect rectM5068 = c2598.m5068();
-        if (c7562.m12752() == 0 && c7562.m12751() == 0) {
+        if (c7566.m12765() == 0 && c7566.m12764() == 0) {
             return null;
         }
-        if (c7562.m12751() != rectM5068.width() && c7562.m12752() != rectM5068.height()) {
+        if (c7566.m12764() != rectM5068.width() && c7566.m12765() != rectM5068.height()) {
             return null;
         }
-        if (c7562.m12751() < rectM5068.width() && c7562.m12752() < rectM5068.height()) {
+        if (c7566.m12764() < rectM5068.width() && c7566.m12765() < rectM5068.height()) {
             return null;
         }
-        if (c7562.m12751() == rectM5068.width() && c7562.m12752() == rectM5068.height()) {
+        if (c7566.m12764() == rectM5068.width() && c7566.m12765() == rectM5068.height()) {
             return null;
         }
         Rect bounds2 = foldingFeature.getBounds();
         bounds2.getClass();
-        return new C2588(new C7562(bounds2), c2589, c25892);
+        return new C2588(new C7566(bounds2), c2589, c25892);
     }
 }

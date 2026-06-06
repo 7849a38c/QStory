@@ -1,9 +1,9 @@
 package com.google.protobuf;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪兰子苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3618 {
 
@@ -33,13 +33,13 @@ public class C3618 {
     public static InterfaceC3648 m7838(C3618 c3618, C3656 c3656) {
         c3618.getClass();
         if (c3656.f11341 != c3618.f11263) {
-            C5880.m11230("FieldDescriptor does not match message type.");
+            C5919.m11249("FieldDescriptor does not match message type.");
             return null;
         }
         if (!c3656.f11350.hasExtendee()) {
             return c3618.f11262[c3656.f11349];
         }
-        C5880.m11230("This type does not have extensions.");
+        C5919.m11249("This type does not have extensions.");
         return null;
     }
 
@@ -49,7 +49,7 @@ public class C3618 {
         if (c3593.f11222 == c3618.f11263) {
             return c3618.f11260[c3593.f11226];
         }
-        C5880.m11230("OneofDescriptor does not match message type.");
+        C5919.m11249("OneofDescriptor does not match message type.");
         return null;
     }
 

@@ -7,19 +7,19 @@ import androidx.compose.ui.graphics.AbstractC1581;
 import androidx.compose.ui.graphics.C1599;
 import androidx.compose.ui.graphics.colorspace.AbstractC1490;
 import androidx.compose.ui.graphics.colorspace.C1489;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0409 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final InterfaceC6554 f1357 = new InterfaceC6554() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1
-        @Override // p052.InterfaceC6554
+    public static final InterfaceC6557 f1357 = new InterfaceC6557() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1
+        @Override // p052.InterfaceC6557
         public final InterfaceC0358 invoke(final AbstractC1490 abstractC1490) {
-            return new C0357(new InterfaceC6554() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1.1
-                @Override // p052.InterfaceC6554
+            return new C0357(new InterfaceC6557() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1.1
+                @Override // p052.InterfaceC6557
                 public /* synthetic */ Object invoke(Object obj) {
                     return m895invoke8_81llA(((C1599) obj).f4699);
                 }
@@ -29,12 +29,12 @@ public abstract class AbstractC0409 {
                     long jM2941 = C1599.m2941(j, C1489.f4219);
                     return new C0339(C1599.m2938(jM2941), C1599.m2942(jM2941), C1599.m2943(jM2941), C1599.m2937(jM2941));
                 }
-            }, new InterfaceC6554() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1.2
+            }, new InterfaceC6557() { // from class: androidx.compose.animation.ColorVectorConverterKt$ColorToVector$1.2
                 {
                     super(1);
                 }
 
-                @Override // p052.InterfaceC6554
+                @Override // p052.InterfaceC6557
                 public /* synthetic */ Object invoke(Object obj) {
                     return new C1599(m896invokevNxB06k((C0339) obj));
                 }

@@ -1,43 +1,52 @@
 package p088;
 
-import androidx.compose.runtime.internal.C1245;
-import kotlinx.serialization.json.ClassDiscriminatorMode;
+import io.ktor.util.C4206;
+import io.ktor.util.C4210;
+import kotlin.reflect.jvm.internal.AbstractC5061;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p091.C7189;
+import p091.C7192;
+import p091.InterfaceC7190;
+import p392.AbstractC9124;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C7170 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public String f19145;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public boolean f19146;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public boolean f19147;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public boolean f19148;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public boolean f19149;
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C7170 implements InterfaceC7183 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public boolean f19150;
+    public static final C7170 f19144 = new C7170();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public ClassDiscriminatorMode f19151;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static final C7189 f19143 = AbstractC5061.m10033("kotlinx.serialization.json.JsonElement", C7192.f19198, new InterfaceC7190[0], new C4206(27));
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public String f19152;
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        return AbstractC9124.m14661(interfaceC7186).mo10655();
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public boolean f19153;
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return f19143;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public boolean f19154;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public C1245 f19155;
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        AbstractC7175 abstractC7175 = (AbstractC7175) obj;
+        abstractC7175.getClass();
+        AbstractC9124.m14663(interfaceC7185);
+        if (abstractC7175 instanceof AbstractC7147) {
+            interfaceC7185.mo10670(C7153.f19123, abstractC7175);
+            return;
+        }
+        if (abstractC7175 instanceof C7151) {
+            interfaceC7185.mo10670(C7149.f19117, abstractC7175);
+        } else if (abstractC7175 instanceof C7156) {
+            interfaceC7185.mo10670(C7154.f19125, abstractC7175);
+        } else {
+            C4210.m8621();
+        }
+    }
 }

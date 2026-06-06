@@ -1,10 +1,10 @@
 package com.google.protobuf;
 
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世子兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3387 implements Map.Entry {
 
@@ -28,7 +28,7 @@ public final class C3387 implements Map.Entry {
     @Override // java.util.Map.Entry
     public final Object setValue(Object obj) {
         if (!(obj instanceof InterfaceC3440)) {
-            C5880.m11230("LazyField now only used for MessageSet, and the value of MessageSet must be an instance of MessageLite");
+            C5919.m11249("LazyField now only used for MessageSet, and the value of MessageSet must be an instance of MessageLite");
             return null;
         }
         C3382 c3382 = (C3382) this.f11041.getValue();

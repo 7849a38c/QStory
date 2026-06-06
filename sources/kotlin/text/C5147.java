@@ -3,11 +3,11 @@ package kotlin.text;
 import java.util.List;
 import java.util.regex.Matcher;
 import kotlin.collections.C4327;
-import p000.AbstractC6084;
-import p048.C6515;
+import p000.AbstractC6087;
+import p048.C6518;
 
 /* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5147 implements InterfaceC5149 {
 
@@ -45,9 +45,9 @@ public final class C5147 implements InterfaceC5149 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6515 m10176() {
+    public final C6518 m10176() {
         Matcher matcher = this.f14699;
-        return AbstractC6084.m11422(matcher.start(), matcher.end());
+        return AbstractC6087.m11422(matcher.start(), matcher.end());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */

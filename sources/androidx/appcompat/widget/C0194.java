@@ -16,10 +16,10 @@ import androidx.compose.runtime.C1353;
 import androidx.core.view.AbstractC2270;
 import com.bumptech.glide.AbstractC3054;
 import io.ktor.util.C4210;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0194 {
 
@@ -56,7 +56,7 @@ public final class C0194 {
         int resourceId2;
         CompoundButton compoundButton = (CompoundButton) this.f761;
         Context context = compoundButton.getContext();
-        int[] iArr = AbstractC7768.f21098;
+        int[] iArr = AbstractC7772.f21100;
         C0108 c0108M353 = C0108.m353(i, 0, context, attributeSet, iArr);
         TypedArray typedArray = (TypedArray) c0108M353.f320;
         AbstractC2270.m4233(compoundButton, compoundButton.getContext(), iArr, attributeSet, (TypedArray) c0108M353.f320, i);

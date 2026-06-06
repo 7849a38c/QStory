@@ -16,10 +16,10 @@ import java.nio.channels.SocketChannel;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5450;
 import kotlinx.coroutines.InterfaceC5451;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.network.sockets.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4024 implements InterfaceC4007, InterfaceC4011, InterfaceC4014 {
 
@@ -41,7 +41,7 @@ public final class C4024 implements InterfaceC4007, InterfaceC4011, InterfaceC40
         this.f12283 = serverSocketChannel;
         this.f12284 = interfaceC4005;
         if (serverSocketChannel.isBlocking()) {
-            C5880.m11230("Channel need to be configured as non-blocking.");
+            C5919.m11249("Channel need to be configured as non-blocking.");
             throw null;
         }
         this.f12282 = AbstractC5398.m10484();
@@ -171,7 +171,7 @@ public final class C4024 implements InterfaceC4007, InterfaceC4011, InterfaceC40
             goto L49
         L2b:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             r4 = 0
             return r4
         L32:

@@ -11,20 +11,20 @@ import java.util.HashMap;
 import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
 import net.bytebuddy.pool.TypePool;
-import p103.C7267;
-import p138.C7525;
-import p280.C8367;
+import p103.C7270;
+import p138.C7528;
+import p280.C8370;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2659 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final C8367 f7958 = new C8367(new C2640(2), ValueReferenceMap$Type.Soft);
+    public static final C8370 f7958 = new C8370(new C2640(2), ValueReferenceMap$Type.Soft);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public C7525 f7961;
+    public C7528 f7961;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public ClassLoader f7963;
@@ -33,7 +33,7 @@ public class C2659 {
     public Interpreter f7964;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7267 f7962 = new C7267(1);
+    public final C7270 f7962 = new C7270(1);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final transient ConcurrentHashMap f7960 = new ConcurrentHashMap();
@@ -82,21 +82,21 @@ public class C2659 {
     public final void m5324() {
         this.f7959.clear();
         this.f7960.clear();
-        C8367 c8367 = f7958;
-        synchronized (c8367) {
-            HashMap map = c8367.f23112;
+        C8370 c8370 = f7958;
+        synchronized (c8370) {
+            HashMap map = c8370.f23114;
             while (true) {
-                Reference referencePoll = c8367.f23111.poll();
+                Reference referencePoll = c8370.f23113.poll();
                 if (referencePoll != null) {
                     Object obj = map.get(referencePoll);
                     if (obj != null) {
-                        c8367.f23113.remove(obj);
+                        c8370.f23115.remove(obj);
                     }
                     map.remove(referencePoll);
                 } else {
-                    c8367.f23113.clear();
-                    c8367.f23112.clear();
-                    c8367.f23110 = 0;
+                    c8370.f23115.clear();
+                    c8370.f23114.clear();
+                    c8370.f23112 = 0;
                 }
             }
         }
@@ -121,7 +121,7 @@ public class C2659 {
             this.f7959.add(str);
         } else {
             this.f7960.put(str, cls);
-            f7958.m13851(cls);
+            f7958.m13853(cls);
         }
     }
 

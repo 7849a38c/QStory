@@ -16,17 +16,17 @@ import java.security.NoSuchAlgorithmException;
 import java.util.Properties;
 import java.util.UUID;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
-import p028.C6297;
-import p035.AbstractC6336;
+import p028.C6301;
+import p035.AbstractC6340;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginDemoBuildUtil {
-    private final C6297 config = new C6297(AbstractC3056.m6668(-3540432918661058227L));
+    private final C6301 config = new C6301(AbstractC3056.m6668(-3937626231806363047L));
 
     public static String calculateMD5(InputStream inputStream) throws NoSuchAlgorithmException, IOException {
         int i;
-        MessageDigest messageDigest = MessageDigest.getInstance(AbstractC3056.m6668(-3540497811321933491L));
+        MessageDigest messageDigest = MessageDigest.getInstance(AbstractC3056.m6668(-3937560909648758183L));
         try {
             BufferedInputStream bufferedInputStream = new BufferedInputStream(inputStream);
             try {
@@ -45,7 +45,7 @@ public class PluginDemoBuildUtil {
                 byte[] bArrDigest = messageDigest.digest();
                 StringBuilder sb = new StringBuilder();
                 for (byte b : bArrDigest) {
-                    sb.append(String.format(AbstractC3056.m6668(-3540432854236548787L), Byte.valueOf(b)));
+                    sb.append(String.format(AbstractC3056.m6668(-3937626175971788199L), Byte.valueOf(b)));
                 }
                 return sb.toString();
             } finally {
@@ -63,9 +63,9 @@ public class PluginDemoBuildUtil {
     }
 
     private boolean compareFileMD5() {
-        File file = new File(new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L)), AbstractC3056.m6668(-3540432849941581491L)), AbstractC3056.m6668(-3540432828466745011L));
+        File file = new File(new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L)), AbstractC3056.m6668(-3937626163086886311L)), AbstractC3056.m6668(-3937626218921461159L));
         if (file.exists()) {
-            return calculateMD5(AbstractC6336.f17458.getResources().openRawResource(R.raw.main)).equals(calculateMD5(new FileInputStream(file)));
+            return calculateMD5(AbstractC6340.f17460.getResources().openRawResource(R.raw.main)).equals(calculateMD5(new FileInputStream(file)));
         }
         return false;
     }
@@ -78,14 +78,14 @@ public class PluginDemoBuildUtil {
 
     private void initInfoFile(File file) throws IOException {
         Properties properties = new Properties();
-        String strReplace = UUID.randomUUID().toString().replace(AbstractC3056.m6668(-3540430762587475635L), AbstractC3056.m6668(-3540498958078201523L));
-        properties.setProperty(AbstractC3056.m6668(-3540478612818120371L), AbstractC3056.m6668(-3540432849941581491L));
-        properties.setProperty(AbstractC3056.m6668(-3540469077990723251L), strReplace);
-        properties.setProperty(AbstractC3056.m6668(-3540430771177410227L), AbstractC3056.m6668(-3540432768337202867L));
-        properties.setProperty(AbstractC3056.m6668(-3540431273688583859L), AbstractC3056.m6668(-3540432764042235571L));
-        properties.setProperty(AbstractC3056.m6668(-3540431239328845491L), AbstractC3056.m6668(-3540432746862366387L));
-        properties.setProperty(AbstractC3056.m6668(-3540433554316218035L), AbstractC3056.m6668(-3540463271194939059L));
-        properties.setProperty(AbstractC3056.m6668(-3540431235033878195L), AbstractC3056.m6668(-3540432686732824243L));
+        String strReplace = UUID.randomUUID().toString().replace(AbstractC3056.m6668(-3937630191766209959L), AbstractC3056.m6668(-3937561979095614887L));
+        properties.setProperty(AbstractC3056.m6668(-3937597717518484903L), AbstractC3056.m6668(-3937626163086886311L));
+        properties.setProperty(AbstractC3056.m6668(-3937592030981784999L), strReplace);
+        properties.setProperty(AbstractC3056.m6668(-3937630200356144551L), AbstractC3056.m6668(-3937626090072442279L));
+        properties.setProperty(AbstractC3056.m6668(-3937630092981962151L), AbstractC3056.m6668(-3937626145907017127L));
+        properties.setProperty(AbstractC3056.m6668(-3937630127341700519L), AbstractC3056.m6668(-3937626128727147943L));
+        properties.setProperty(AbstractC3056.m6668(-3937627417217336743L), AbstractC3056.m6668(-3937595638754313639L));
+        properties.setProperty(AbstractC3056.m6668(-3937630114456798631L), AbstractC3056.m6668(-3937626068597605799L));
         properties.store(new FileWriter(file), (String) null);
     }
 
@@ -100,13 +100,13 @@ public class PluginDemoBuildUtil {
             return;
         }
         PluginManager.stopAllPlugin();
-        File file = new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L)), AbstractC3056.m6668(-3540432849941581491L));
+        File file = new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L)), AbstractC3056.m6668(-3937626163086886311L));
         if (!file.exists()) {
             file.mkdirs();
         }
-        File file2 = new File(file, AbstractC3056.m6668(-3540430822717017779L));
-        File file3 = new File(file, AbstractC3056.m6668(-3540432828466745011L));
-        File file4 = new File(file, AbstractC3056.m6668(-3540431213559041715L));
+        File file2 = new File(file, AbstractC3056.m6668(-3937630251895752103L));
+        File file3 = new File(file, AbstractC3056.m6668(-3937626218921461159L));
+        File file4 = new File(file, AbstractC3056.m6668(-3937630032852420007L));
         initInfoFile(file2);
         initMainJavaFile(context, file3);
         initDescFile(context, file4);

@@ -9,16 +9,16 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p205.InterfaceC7891;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p205.InterfaceC7895;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.lazy.LazyListState$animateScrollToItem$2", f = "LazyListState.kt", l = {587}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.lazy.LazyListState$animateScrollToItem$2", f = "LazyListState.kt", l = {587}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子哲楪世苏兰;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子哲楪世苏兰;)V"}, k = 3, mv = {2, 1, 0})
-final class LazyListState$animateScrollToItem$2 extends SuspendLambda implements InterfaceC6550 {
+final class LazyListState$animateScrollToItem$2 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ int $index;
     final /* synthetic */ int $scrollOffset;
     private /* synthetic */ Object L$0;
@@ -40,7 +40,7 @@ final class LazyListState$animateScrollToItem$2 extends SuspendLambda implements
         return lazyListState$animateScrollToItem$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC0507 interfaceC0507, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((LazyListState$animateScrollToItem$2) create(interfaceC0507, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -56,14 +56,14 @@ final class LazyListState$animateScrollToItem$2 extends SuspendLambda implements
             C0752 c0752 = new C0752(interfaceC0507, c0741, 0);
             int i2 = this.$index;
             int i3 = this.$scrollOffset;
-            InterfaceC7891 interfaceC7891 = ((C0757) ((AbstractC1347) c0741.f2103).getValue()).f2214;
+            InterfaceC7895 interfaceC7895 = ((C0757) ((AbstractC1347) c0741.f2103).getValue()).f2214;
             this.label = 1;
-            if (AbstractC0722.m1506(c0752, i2, i3, 100, interfaceC7891, this) == coroutineSingletons) {
+            if (AbstractC0722.m1506(c0752, i2, i3, 100, interfaceC7895, this) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

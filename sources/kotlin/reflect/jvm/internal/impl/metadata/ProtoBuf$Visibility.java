@@ -2,9 +2,9 @@ package kotlin.reflect.jvm.internal.impl.metadata;
 
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
-import p075.C6954;
+import p075.C6957;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ProtoBuf$Visibility implements InterfaceC4721 {
     INTERNAL(0, 0),
@@ -14,7 +14,7 @@ public enum ProtoBuf$Visibility implements InterfaceC4721 {
     PRIVATE_TO_THIS(4, 4),
     LOCAL(5, 5);
 
-    private static InterfaceC4722 internalValueMap = new C6954(1);
+    private static InterfaceC4722 internalValueMap = new C6957(1);
     private final int value;
 
     ProtoBuf$Visibility(int i, int i2) {

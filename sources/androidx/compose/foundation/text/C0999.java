@@ -26,12 +26,12 @@ import com.android.dx.io.Opcodes;
 import io.ktor.util.C4210;
 import kotlin.collections.AbstractC4338;
 import kotlin.jvm.internal.AbstractC4394;
-import p176.AbstractC7736;
-import p205.AbstractC7892;
-import p205.InterfaceC7891;
+import p176.AbstractC7740;
+import p205.AbstractC7896;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子苏兰哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0999 extends AbstractC2128 implements InterfaceC1783, InterfaceC1773 {
 
@@ -93,12 +93,12 @@ public final class C0999 extends AbstractC2128 implements InterfaceC1783, Interf
         InterfaceC1996 interfaceC1996 = (InterfaceC1996) AbstractC1785.m3346(this, AbstractC1902.f5589);
         m1910(c2031M3762, interfaceC1996);
         LayoutDirection layoutDirection = AbstractC1785.m3336(this).f5099;
-        InterfaceC7891 interfaceC7891 = AbstractC1785.m3336(this).f5098;
+        InterfaceC7895 interfaceC7895 = AbstractC1785.m3336(this).f5098;
         C1969 c1969 = this.f2932;
         if (c1969 != null) {
-            this.f2931 = new C0997(layoutDirection, interfaceC7891, interfaceC1996, c2031M3762, c1969.f5851);
+            this.f2931 = new C0997(layoutDirection, interfaceC7895, interfaceC1996, c2031M3762, c1969.f5851);
         } else {
-            AbstractC7736.m13055("Font resolution state is not set.");
+            AbstractC7740.m13068("Font resolution state is not set.");
             C4210.m8612();
         }
     }
@@ -118,14 +118,14 @@ public final class C0999 extends AbstractC2128 implements InterfaceC1783, Interf
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
         C0997 c0997 = this.f2931;
         if (c0997 == null) {
-            AbstractC7736.m13055("Min size state is not set.");
+            AbstractC7740.m13068("Min size state is not set.");
             C4210.m8612();
             return null;
         }
         InterfaceC1395 interfaceC1395 = c0997.f2916;
         C1969 c1969 = this.f2932;
         if (c1969 == null) {
-            AbstractC7736.m13055("Font resolution state is not set.");
+            AbstractC7740.m13068("Font resolution state is not set.");
             C4210.m8612();
             return null;
         }
@@ -139,7 +139,7 @@ public final class C0999 extends AbstractC2128 implements InterfaceC1783, Interf
             ((AbstractC1347) interfaceC1395).setValue(Boolean.FALSE);
         }
         long j2 = c0997.f2922;
-        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7892.m13280(j, AbstractC7892.m13283((int) (j2 >> 32), 0, (int) (j2 & 4294967295L), 0, 10)));
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(AbstractC7896.m13293(j, AbstractC7896.m13296((int) (j2 >> 32), 0, (int) (j2 & 4294967295L), 0, 10)));
         return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C0946(abstractC1724Mo3045, 1));
     }
 }

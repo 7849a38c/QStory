@@ -8,10 +8,10 @@ import kotlin.Pair;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.jvm.internal.AbstractC4394;
-import p253.AbstractC8186;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4542 {
 
@@ -44,10 +44,10 @@ public final class C4542 {
 
     public final String toString() throws IOException {
         Iterable iterable;
-        Iterable iterableM13659;
+        Iterable iterableM13660;
         Map map = this.f13246;
         if (map.size() == 0) {
-            iterableM13659 = EmptyList.INSTANCE;
+            iterableM13660 = EmptyList.INSTANCE;
         } else {
             Iterator it = map.entrySet().iterator();
             if (it.hasNext()) {
@@ -62,12 +62,12 @@ public final class C4542 {
                     iterable = arrayList;
                     return "@" + this.f13247 + '(' + AbstractC4343.m8813(iterable, null, null, null, C4543.f13248, 31) + ')';
                 }
-                iterableM13659 = AbstractC8186.m13659(new Pair(entry.getKey(), entry.getValue()));
+                iterableM13660 = AbstractC8189.m13660(new Pair(entry.getKey(), entry.getValue()));
             } else {
-                iterableM13659 = EmptyList.INSTANCE;
+                iterableM13660 = EmptyList.INSTANCE;
             }
         }
-        iterable = iterableM13659;
+        iterable = iterableM13660;
         return "@" + this.f13247 + '(' + AbstractC4343.m8813(iterable, null, null, null, C4543.f13248, 31) + ')';
     }
 }

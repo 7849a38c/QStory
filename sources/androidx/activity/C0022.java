@@ -3,10 +3,10 @@ package androidx.activity;
 import androidx.activity.compose.C0012;
 import androidx.appcompat.app.AbstractC0080;
 import androidx.fragment.app.AbstractC2313;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0022 extends AbstractC0034 {
 
@@ -17,10 +17,10 @@ public final class C0022 extends AbstractC0034 {
     public final /* synthetic */ int f49;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0022(InterfaceC6554 interfaceC6554) {
+    public C0022(InterfaceC6557 interfaceC6557) {
         super(true);
         this.f49 = 0;
-        this.f48 = interfaceC6554;
+        this.f48 = interfaceC6557;
     }
 
     @Override // androidx.activity.AbstractC0034
@@ -42,13 +42,13 @@ public final class C0022 extends AbstractC0034 {
         Object obj = this.f48;
         switch (i) {
             case 0:
-                ((InterfaceC6554) obj).invoke(this);
+                ((InterfaceC6557) obj).invoke(this);
                 break;
             case 1:
                 AbstractC2313 abstractC2313 = (AbstractC2313) obj;
                 abstractC2313.m4369(true);
                 if (!abstractC2313.f6798.f67) {
-                    abstractC2313.f6799.m27().m12748();
+                    abstractC2313.f6799.m27().m12758();
                 } else {
                     abstractC2313.m4360();
                 }

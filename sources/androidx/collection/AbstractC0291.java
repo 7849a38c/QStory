@@ -1,10 +1,10 @@
 package androidx.collection;
 
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0291 {
 
@@ -137,12 +137,12 @@ public abstract class AbstractC0291 {
     }
 
     public final String toString() {
-        InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.collection.OrderedScatterSet$toString$1
+        InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.collection.OrderedScatterSet$toString$1
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final CharSequence invoke(Object obj) {
                 return obj == this.this$0 ? "(this)" : String.valueOf(obj);
             }
@@ -167,7 +167,7 @@ public abstract class AbstractC0291 {
             if (i2 != 0) {
                 sb.append((CharSequence) ", ");
             }
-            sb.append((CharSequence) interfaceC6554.invoke(obj));
+            sb.append((CharSequence) interfaceC6557.invoke(obj));
             i2++;
             i = i3;
         }

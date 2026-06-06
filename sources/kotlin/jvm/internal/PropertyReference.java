@@ -3,9 +3,9 @@ package kotlin.jvm.internal;
 import kotlin.reflect.InterfaceC5087;
 import kotlin.reflect.InterfaceC5093;
 import kotlin.reflect.InterfaceC5105;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class PropertyReference extends CallableReference implements InterfaceC5087 {
     private final boolean syntheticJavaProperty;
@@ -41,7 +41,7 @@ public abstract class PropertyReference extends CallableReference implements Int
         if (!this.syntheticJavaProperty) {
             return (InterfaceC5087) super.getReflected();
         }
-        C5880.m11227("Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980");
+        C5919.m11247("Kotlin reflection is not yet supported for synthetic Java properties. Please follow/upvote https://youtrack.jetbrains.com/issue/KT-55980");
         return null;
     }
 

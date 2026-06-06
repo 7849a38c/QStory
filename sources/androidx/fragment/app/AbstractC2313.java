@@ -32,20 +32,20 @@ import java.util.concurrent.atomic.AtomicInteger;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5092;
 import lin.xposed.hook.javaplugin.C5553;
-import p142.C7535;
-import p143.C7540;
-import p143.C7541;
-import p156.AbstractC7617;
-import p160.C7632;
-import p162.C7645;
-import p162.C7651;
-import p171.AbstractC7724;
-import p171.C7725;
-import p392.AbstractC9121;
-import top.suzhelan.qstory.hook.item.C5880;
+import p142.C7538;
+import p143.C7543;
+import p143.C7544;
+import p156.AbstractC7621;
+import p160.C7636;
+import p162.C7649;
+import p162.C7655;
+import p171.AbstractC7728;
+import p171.C7729;
+import p392.AbstractC9124;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2313 {
 
@@ -65,13 +65,13 @@ public abstract class AbstractC2313 {
     public ArrayDeque f6768;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public C7725 f6769;
+    public C7729 f6769;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public C7725 f6770;
+    public C7729 f6770;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public C7725 f6771;
+    public C7729 f6771;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public final C2323 f6772;
@@ -122,7 +122,7 @@ public abstract class AbstractC2313 {
     public C2319 f6790;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public AbstractC9121 f6791;
+    public AbstractC9124 f6791;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
     public final CopyOnWriteArrayList f6792;
@@ -205,16 +205,16 @@ public abstract class AbstractC2313 {
                         }
                         break;
                     case 2:
-                        C7645 c7645 = (C7645) obj;
+                        C7649 c7649 = (C7649) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z = c7645.f20773;
+                            boolean z = c7649.f20775;
                             abstractC2313.m4387(false);
                         }
                         break;
                     default:
-                        C7651 c7651 = (C7651) obj;
+                        C7655 c7655 = (C7655) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z2 = c7651.f20788;
+                            boolean z2 = c7655.f20790;
                             abstractC2313.m4389(false);
                         }
                         break;
@@ -249,16 +249,16 @@ public abstract class AbstractC2313 {
                         }
                         break;
                     case 2:
-                        C7645 c7645 = (C7645) obj;
+                        C7649 c7649 = (C7649) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z = c7645.f20773;
+                            boolean z = c7649.f20775;
                             abstractC2313.m4387(false);
                         }
                         break;
                     default:
-                        C7651 c7651 = (C7651) obj;
+                        C7655 c7655 = (C7655) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z2 = c7651.f20788;
+                            boolean z2 = c7655.f20790;
                             abstractC2313.m4389(false);
                         }
                         break;
@@ -293,16 +293,16 @@ public abstract class AbstractC2313 {
                         }
                         break;
                     case 2:
-                        C7645 c7645 = (C7645) obj;
+                        C7649 c7649 = (C7649) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z = c7645.f20773;
+                            boolean z = c7649.f20775;
                             abstractC2313.m4387(false);
                         }
                         break;
                     default:
-                        C7651 c7651 = (C7651) obj;
+                        C7655 c7655 = (C7655) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z2 = c7651.f20788;
+                            boolean z2 = c7655.f20790;
                             abstractC2313.m4389(false);
                         }
                         break;
@@ -337,16 +337,16 @@ public abstract class AbstractC2313 {
                         }
                         break;
                     case 2:
-                        C7645 c7645 = (C7645) obj;
+                        C7649 c7649 = (C7649) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z = c7645.f20773;
+                            boolean z = c7649.f20775;
                             abstractC2313.m4387(false);
                         }
                         break;
                     default:
-                        C7651 c7651 = (C7651) obj;
+                        C7655 c7655 = (C7655) obj;
                         if (abstractC2313.m4370()) {
-                            boolean z2 = c7651.f20788;
+                            boolean z2 = c7655.f20790;
                             abstractC2313.m4389(false);
                         }
                         break;
@@ -511,7 +511,7 @@ public abstract class AbstractC2313 {
                     }
                     c2304.f6755.m266(false);
                     Bundle bundle5 = new Bundle();
-                    abstractComponentCallbacksC23382.f6911.m12729(bundle5);
+                    abstractComponentCallbacksC23382.f6911.m12728(bundle5);
                     if (!bundle5.isEmpty()) {
                         bundle3.putBundle("registryState", bundle5);
                     }
@@ -775,7 +775,7 @@ public abstract class AbstractC2313 {
             for (String str3 : arrayList) {
                 AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338M976 = c0325.m976(str3);
                 if (abstractComponentCallbacksC2338M976 == null) {
-                    C5880.m11233(AbstractC0053.m156("No instantiated fragment for (", str3, ")"));
+                    C5919.m11250(AbstractC0053.m156("No instantiated fragment for (", str3, ")"));
                     return;
                 }
                 if (m4352(2)) {
@@ -892,7 +892,7 @@ public abstract class AbstractC2313 {
             return;
         }
         if (arrayList.size() != arrayList2.size()) {
-            C5880.m11233("Internal error with the back stack records");
+            C5919.m11250("Internal error with the back stack records");
             return;
         }
         int size = arrayList.size();
@@ -966,7 +966,7 @@ public abstract class AbstractC2313 {
     public final void m4363(int i, boolean z) {
         C2319 c2319;
         if (this.f6790 == null && i != -1) {
-            C5880.m11233("No activity");
+            C5919.m11250("No activity");
             return;
         }
         if (z || i != this.f6786) {
@@ -1242,13 +1242,13 @@ public abstract class AbstractC2313 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m4378(C2319 c2319, AbstractC9121 abstractC9121, AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
+    public final void m4378(C2319 c2319, AbstractC9124 abstractC9124, AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
         if (this.f6790 != null) {
-            C5880.m11233("Already attached");
+            C5919.m11250("Already attached");
             return;
         }
         this.f6790 = c2319;
-        this.f6791 = abstractC9121;
+        this.f6791 = abstractC9124;
         this.f6788 = abstractComponentCallbacksC2338;
         if (abstractComponentCallbacksC2338 != null) {
             addFragmentOnAttachListener(new C2322(abstractComponentCallbacksC2338));
@@ -1276,13 +1276,13 @@ public abstract class AbstractC2313 {
         } else if (c2319 != null) {
             C2423 viewModelStore = c2319.f6817.getViewModelStore();
             viewModelStore.getClass();
-            C7632 c7632 = C7632.f20728;
-            c7632.getClass();
-            C0325 c0325 = new C0325(viewModelStore, C2306.f6756, c7632);
+            C7636 c7636 = C7636.f20730;
+            c7636.getClass();
+            C0325 c0325 = new C0325(viewModelStore, C2306.f6756, c7636);
             InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C2306.class);
             String strMo8895 = interfaceC5092Mo8927.mo8895();
             if (strMo8895 == null) {
-                C5880.m11230("Local and anonymous classes can not be ViewModels");
+                C5919.m11249("Local and anonymous classes can not be ViewModels");
                 return;
             }
             this.f6767 = (C2306) c0325.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927);
@@ -1295,22 +1295,22 @@ public abstract class AbstractC2313 {
         this.f6783.f1093 = c23063;
         C2319 c23192 = this.f6790;
         if (c23192 != null && abstractComponentCallbacksC2338 == null) {
-            C7535 savedStateRegistry = c23192.f6817.getSavedStateRegistry();
-            savedStateRegistry.m12733("android:support:fragments", new C2335((C2309) this, i2));
-            Bundle bundleM12735 = savedStateRegistry.m12735("android:support:fragments");
-            if (bundleM12735 != null) {
-                m4358(bundleM12735);
+            C7538 savedStateRegistry = c23192.f6817.getSavedStateRegistry();
+            savedStateRegistry.m12732("android:support:fragments", new C2335((C2309) this, i2));
+            Bundle bundleM12734 = savedStateRegistry.m12734("android:support:fragments");
+            if (bundleM12734 != null) {
+                m4358(bundleM12734);
             }
         }
         C2319 c23193 = this.f6790;
         if (c23193 != null) {
-            AbstractC7724 activityResultRegistry = c23193.f6817.getActivityResultRegistry();
+            AbstractC7728 activityResultRegistry = c23193.f6817.getActivityResultRegistry();
             String strConcat = "FragmentManager:".concat(abstractComponentCallbacksC2338 != null ? AbstractC0053.m146(new StringBuilder(), abstractComponentCallbacksC2338.f6900, ":") : "");
             int i3 = 2;
             C2309 c2309 = (C2309) this;
-            this.f6771 = activityResultRegistry.m13003(strConcat.concat("StartActivityForResult"), new C2321(i3), new C2326(c2309, i2));
-            this.f6770 = activityResultRegistry.m13003(strConcat.concat("StartIntentSenderForResult"), new C2321(i), new C2326(c2309, i3));
-            this.f6769 = activityResultRegistry.m13003(strConcat.concat("RequestPermissions"), new C2321(i2), new C2326(c2309, i));
+            this.f6771 = activityResultRegistry.m13016(strConcat.concat("StartActivityForResult"), new C2321(i3), new C2326(c2309, i2));
+            this.f6770 = activityResultRegistry.m13016(strConcat.concat("StartIntentSenderForResult"), new C2321(i), new C2326(c2309, i3));
+            this.f6769 = activityResultRegistry.m13016(strConcat.concat("RequestPermissions"), new C2321(i2), new C2326(c2309, i));
         }
         C2319 c23194 = this.f6790;
         if (c23194 != null) {
@@ -1339,7 +1339,7 @@ public abstract class AbstractC2313 {
     public final C2304 m4379(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
         String str = abstractComponentCallbacksC2338.f6920;
         if (str != null) {
-            AbstractC7617.m12812(abstractComponentCallbacksC2338, str);
+            AbstractC7621.m12825(abstractComponentCallbacksC2338, str);
         }
         if (m4352(2)) {
             Log.v("FragmentManager", "add: " + abstractComponentCallbacksC2338);
@@ -1404,15 +1404,15 @@ public abstract class AbstractC2313 {
         if (!z) {
             if (this.f6790 == null) {
                 if (this.f6776) {
-                    C5880.m11233("FragmentManager has been destroyed");
+                    C5919.m11250("FragmentManager has been destroyed");
                     return;
                 } else {
-                    C5880.m11233("FragmentManager has not been attached to a host.");
+                    C5919.m11250("FragmentManager has not been attached to a host.");
                     return;
                 }
             }
             if (this.f6778 || this.f6777) {
-                C5880.m11233("Can not perform this action after onSaveInstanceState");
+                C5919.m11250("Can not perform this action after onSaveInstanceState");
                 return;
             }
         }
@@ -1435,24 +1435,24 @@ public abstract class AbstractC2313 {
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public final void m4383(boolean z) {
         if (this.f6784) {
-            C5880.m11233("FragmentManager is already executing transactions");
+            C5919.m11250("FragmentManager is already executing transactions");
             return;
         }
         if (this.f6790 == null) {
             if (this.f6776) {
-                C5880.m11233("FragmentManager has been destroyed");
+                C5919.m11250("FragmentManager has been destroyed");
                 return;
             } else {
-                C5880.m11233("FragmentManager has not been attached to a host.");
+                C5919.m11250("FragmentManager has not been attached to a host.");
                 return;
             }
         }
         if (Looper.myLooper() != this.f6790.f6816.getLooper()) {
-            C5880.m11233("Must be called from main thread of fragment host");
+            C5919.m11250("Must be called from main thread of fragment host");
             return;
         }
         if (!z && (this.f6778 || this.f6777)) {
-            C5880.m11233("Can not perform this action after onSaveInstanceState");
+            C5919.m11250("Can not perform this action after onSaveInstanceState");
         } else if (this.f6774 == null) {
             this.f6774 = new ArrayList();
             this.f6765 = new ArrayList();
@@ -1614,18 +1614,18 @@ public abstract class AbstractC2313 {
                     }
                     if (abstractComponentCallbacksC2338.m4431() != null) {
                         C2423 viewModelStore = abstractComponentCallbacksC2338.getViewModelStore();
-                        C7541 c7541 = C7540.f20429;
+                        C7544 c7544 = C7543.f20430;
                         viewModelStore.getClass();
-                        C7632 c7632 = C7632.f20728;
-                        c7632.getClass();
-                        C0325 c03252 = new C0325(viewModelStore, c7541, c7632);
-                        InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7540.class);
+                        C7636 c7636 = C7636.f20730;
+                        c7636.getClass();
+                        C0325 c03252 = new C0325(viewModelStore, c7544, c7636);
+                        InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7543.class);
                         String strMo8895 = interfaceC5092Mo8927.mo8895();
                         if (strMo8895 == null) {
-                            C5880.m11230("Local and anonymous classes can not be ViewModels");
+                            C5919.m11249("Local and anonymous classes can not be ViewModels");
                             return;
                         }
-                        C0282 c0282 = ((C7540) c03252.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20430;
+                        C0282 c0282 = ((C7543) c03252.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20431;
                         if (c0282.f991 > 0) {
                             printWriter.print(strM1362);
                             printWriter.println("Loaders:");
@@ -1921,13 +1921,13 @@ public abstract class AbstractC2313 {
             this.f6798.m65();
             this.f6799 = null;
         }
-        C7725 c7725 = this.f6771;
-        if (c7725 != null) {
-            c7725.f20992.m13001(c7725.f20991);
-            C7725 c77252 = this.f6770;
-            c77252.f20992.m13001(c77252.f20991);
-            C7725 c77253 = this.f6769;
-            c77253.f20992.m13001(c77253.f20991);
+        C7729 c7729 = this.f6771;
+        if (c7729 != null) {
+            c7729.f20994.m13014(c7729.f20993);
+            C7729 c77292 = this.f6770;
+            c77292.f20994.m13014(c77292.f20993);
+            C7729 c77293 = this.f6769;
+            c77293.f20994.m13014(c77293.f20993);
         }
     }
 
@@ -2037,7 +2037,7 @@ public abstract class AbstractC2313 {
         if (abstractComponentCallbacksC2338 == this.f6783.m976(abstractComponentCallbacksC2338.f6900) && (abstractComponentCallbacksC2338.f6896 == null || abstractComponentCallbacksC2338.f6897 == this)) {
             abstractComponentCallbacksC2338.f6917 = lifecycle$State;
         } else {
-            C5553.m10816("Fragment ", abstractComponentCallbacksC2338, " is not an active fragment of FragmentManager ", this);
+            C5553.m10817("Fragment ", abstractComponentCallbacksC2338, " is not an active fragment of FragmentManager ", this);
         }
     }
 
@@ -2069,7 +2069,7 @@ public abstract class AbstractC2313 {
     public final void m4403(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338) {
         if (abstractComponentCallbacksC2338 != null) {
             if (abstractComponentCallbacksC2338 != this.f6783.m976(abstractComponentCallbacksC2338.f6900) || (abstractComponentCallbacksC2338.f6896 != null && abstractComponentCallbacksC2338.f6897 != this)) {
-                C5553.m10816("Fragment ", abstractComponentCallbacksC2338, " is not an active fragment of FragmentManager ", this);
+                C5553.m10817("Fragment ", abstractComponentCallbacksC2338, " is not an active fragment of FragmentManager ", this);
                 return;
             }
         }

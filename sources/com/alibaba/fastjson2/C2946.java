@@ -9,12 +9,12 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Objects;
-import p291.AbstractC8499;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏哲世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2946 extends AbstractC2951 {
 
@@ -148,13 +148,13 @@ public final class C2946 extends AbstractC2951 {
             c2925.f9273 = true;
             return;
         }
-        InterfaceC8528 interfaceC8528M5982 = abstractC2921.m6321().m5982(obj2.getClass());
-        boolean z2 = interfaceC8528M5982 instanceof C8529;
+        InterfaceC8531 interfaceC8531M5982 = abstractC2921.m6321().m5982(obj2.getClass());
+        boolean z2 = interfaceC8531M5982 instanceof C8532;
         long j = this.f9328;
         if (z2) {
-            AbstractC8499 abstractC8499Mo14070 = interfaceC8528M5982.mo14070(j);
-            if (abstractC8499Mo14070 != null) {
-                c2925.f9267 = abstractC8499Mo14070.mo13974(obj2);
+            AbstractC8502 abstractC8502Mo14072 = interfaceC8531M5982.mo14072(j);
+            if (abstractC8502Mo14072 != null) {
+                c2925.f9267 = abstractC8502Mo14072.mo13976(obj2);
                 return;
             }
             return;

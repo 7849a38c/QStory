@@ -15,26 +15,26 @@ import com.google.protobuf.DescriptorProtos$Edition;
 import java.util.concurrent.atomic.AtomicBoolean;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.dialog.PluginMenuDialog;
-import p026.AbstractC6292;
-import p028.C6297;
-import p037.C6361;
-import p037.InterfaceC6352;
-import p053.AbstractC6557;
-import p175.AbstractC7734;
+import p026.AbstractC6296;
+import p028.C6301;
+import p037.C6364;
+import p037.InterfaceC6355;
+import p053.AbstractC6560;
+import p175.AbstractC7738;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class PluginMenuFloatingWindow extends AbstractC6292 {
+public class PluginMenuFloatingWindow extends AbstractC6296 {
     private static ImageView floatingButton;
     private static WindowManager.LayoutParams layoutParams;
     private static WindowManager windowManager;
-    public InterfaceC6352 onChatShowListener = new AnonymousClass1();
-    public static final String TAG = AbstractC3056.m6668(-3540491918626803379L);
+    public InterfaceC6355 onChatShowListener = new AnonymousClass1();
+    public static final String TAG = AbstractC3056.m6668(-3937619888139666855L);
     private static final AtomicBoolean isShowing = new AtomicBoolean();
 
     /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.PluginMenuFloatingWindow$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-    public class AnonymousClass1 implements InterfaceC6352 {
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    public class AnonymousClass1 implements InterfaceC6355 {
         public AnonymousClass1() {
         }
 
@@ -48,14 +48,14 @@ public class PluginMenuFloatingWindow extends AbstractC6292 {
             PluginMenuFloatingWindow.this.showPluginFloatingWindow();
         }
 
-        @Override // p037.InterfaceC6352
+        @Override // p037.InterfaceC6355
         public void hide() {
             if (PluginMenuFloatingWindow.this.hasPluginRunning()) {
                 new Handler(Looper.getMainLooper()).post(new RunnableC5550(this, 0));
             }
         }
 
-        @Override // p037.InterfaceC6352
+        @Override // p037.InterfaceC6355
         public void show() {
             if (PluginMenuFloatingWindow.this.hasPluginRunning()) {
                 new Handler(Looper.getMainLooper()).postDelayed(new RunnableC5550(this, 1), 300L);
@@ -86,9 +86,9 @@ public class PluginMenuFloatingWindow extends AbstractC6292 {
         layoutParams2.format = 1;
         layoutParams2.width = AbstractC2904.m6267(context, 30.0f);
         layoutParams.height = AbstractC2904.m6267(context, 30.0f);
-        C6297 c6297 = new C6297(AbstractC3056.m6668(-3540491918626803379L));
-        int iIntValue = ((Integer) c6297.m11807(0, AbstractC3056.m6668(-3540492434022878899L))).intValue();
-        int iIntValue2 = ((Integer) c6297.m11807(0, AbstractC3056.m6668(-3540492403958107827L))).intValue();
+        C6301 c6301 = new C6301(AbstractC3056.m6668(-3937619888139666855L));
+        int iIntValue = ((Integer) c6301.m11812(0, AbstractC3056.m6668(-3937621434327893415L))).intValue();
+        int iIntValue2 = ((Integer) c6301.m11812(0, AbstractC3056.m6668(-3937621464392664487L))).intValue();
         WindowManager.LayoutParams layoutParams3 = layoutParams;
         if (iIntValue == 0) {
             iIntValue = 50;
@@ -113,10 +113,10 @@ public class PluginMenuFloatingWindow extends AbstractC6292 {
             atomicBoolean.set(false);
             try {
                 windowManager.removeViewImmediate(floatingButton);
-                C6297 c6297 = new C6297(AbstractC3056.m6668(-3540491918626803379L));
-                c6297.m11803(Integer.valueOf(layoutParams.x), AbstractC3056.m6668(-3540492434022878899L));
-                c6297.m11803(Integer.valueOf(layoutParams.y), AbstractC3056.m6668(-3540492403958107827L));
-                c6297.mo11802();
+                C6301 c6301 = new C6301(AbstractC3056.m6668(-3937619888139666855L));
+                c6301.m11808(Integer.valueOf(layoutParams.x), AbstractC3056.m6668(-3937621434327893415L));
+                c6301.m11808(Integer.valueOf(layoutParams.y), AbstractC3056.m6668(-3937621464392664487L));
+                c6301.mo11807();
             } catch (Exception unused) {
             }
         }
@@ -136,27 +136,27 @@ public class PluginMenuFloatingWindow extends AbstractC6292 {
         }
         atomicBoolean.set(true);
         try {
-            Activity activityM13018 = AbstractC7734.m13018();
-            WindowManager windowManager2 = activityM13018.getWindowManager();
+            Activity activityM13031 = AbstractC7738.m13031();
+            WindowManager windowManager2 = activityM13031.getWindowManager();
             windowManager = windowManager2;
-            windowManager2.addView(createIcon(activityM13018), getWindowManagerParams(activityM13018));
+            windowManager2.addView(createIcon(activityM13031), getWindowManagerParams(activityM13031));
         } catch (Exception unused) {
         }
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public boolean isLoadedByDefault() {
         return true;
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public void loadHook(ClassLoader classLoader) {
-        if (AbstractC6557.m12012()) {
-            C6361.addOnChatShowListener(this.onChatShowListener);
+        if (AbstractC6560.m12011()) {
+            C6364.addOnChatShowListener(this.onChatShowListener);
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OnTouchListener implements View.OnTouchListener {
         int x;
         int y;

@@ -1,41 +1,25 @@
 package p087;
 
-import java.util.Arrays;
-import kotlin.C5176;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏兰世哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7126 extends AbstractC7124 {
+public final class C7126 extends AbstractC7075 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f19081;
+    public final String f19070;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public byte[] f19082;
-
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo12368() {
-        return this.f19081;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public C7126(InterfaceC7190 interfaceC7190) {
+        super(interfaceC7190);
+        interfaceC7190.getClass();
+        this.f19070 = interfaceC7190.mo12355() + "Array";
     }
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo12369(int i) {
-        byte[] bArr = this.f19082;
-        if (bArr.length < i) {
-            int length = bArr.length * 2;
-            if (i < length) {
-                i = length;
-            }
-            this.f19082 = Arrays.copyOf(bArr, i);
-        }
-    }
-
-    @Override // p087.AbstractC7124
+    @Override // p091.InterfaceC7190
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo12370() {
-        return new C5176(Arrays.copyOf(this.f19082, this.f19081));
+    public final String mo12355() {
+        return this.f19070;
     }
 }

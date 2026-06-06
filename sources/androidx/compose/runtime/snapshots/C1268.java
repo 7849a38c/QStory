@@ -1,10 +1,10 @@
 package androidx.compose.runtime.snapshots;
 
 import androidx.compose.foundation.text.C0995;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1268 extends AbstractC1286 {
 
@@ -12,11 +12,11 @@ public final class C1268 extends AbstractC1286 {
     public int f3686;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final InterfaceC6554 f3687;
+    public final InterfaceC6557 f3687;
 
-    public C1268(long j, C1287 c1287, InterfaceC6554 interfaceC6554) {
+    public C1268(long j, C1287 c1287, InterfaceC6557 interfaceC6557) {
         super(j, c1287);
-        this.f3687 = interfaceC6554;
+        this.f3687 = interfaceC6557;
         this.f3686 = 1;
     }
 
@@ -28,7 +28,7 @@ public final class C1268 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6554 mo2193() {
+    public final InterfaceC6557 mo2193() {
         return this.f3687;
     }
 
@@ -47,9 +47,9 @@ public final class C1268 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final AbstractC1286 mo2196(InterfaceC6554 interfaceC6554) {
+    public final AbstractC1286 mo2196(InterfaceC6557 interfaceC6557) {
         AbstractC1280.m2251(this);
-        return new C1269(this.f3761, this.f3762, AbstractC1280.m2267(interfaceC6554, this.f3687, true), this);
+        return new C1269(this.f3761, this.f3762, AbstractC1280.m2267(interfaceC6557, this.f3687, true), this);
     }
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
@@ -77,7 +77,7 @@ public final class C1268 extends AbstractC1286 {
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final InterfaceC6554 mo2203() {
+    public final InterfaceC6557 mo2203() {
         return null;
     }
 

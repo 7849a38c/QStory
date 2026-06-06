@@ -3,11 +3,11 @@ package io.ktor.utils.io.jvm.nio;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.utils.io.jvm.nio.WriteSuspendSessionKt", f = "WriteSuspendSession.kt", l = {59}, m = "writeWhile")
+@InterfaceC6861(c = "io.ktor.utils.io.jvm.nio.WriteSuspendSessionKt", f = "WriteSuspendSession.kt", l = {59}, m = "writeWhile")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 176)
 final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
     Object L$0;
@@ -45,7 +45,7 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             java.lang.Object r0 = r10.L$2
             kotlin.jvm.internal.Ref$BooleanRef r0 = (kotlin.jvm.internal.Ref$BooleanRef) r0
             java.lang.Object r4 = r10.L$1
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6554) r4
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r4 = (p052.InterfaceC6557) r4
             java.lang.Object r5 = r10.L$0
             io.ktor.utils.io.飘花落叶言子楪哲苏世兰 r5 = (io.ktor.utils.io.InterfaceC4246) r5
             kotlin.AbstractC5184.m10206(r11)
@@ -54,7 +54,7 @@ final class WriteSuspendSessionKt$writeWhile$1 extends ContinuationImpl {
             goto L34
         L23:
             java.lang.String r10 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r10)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r10)
             return r2
         L29:
             kotlin.AbstractC5184.m10206(r11)

@@ -5,7 +5,7 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class DirectoryUiInfo extends BaseItemUiInfo {
     public List<ItemUiInfoGroupWrapper> groupWrapperList;
@@ -36,6 +36,6 @@ public class DirectoryUiInfo extends BaseItemUiInfo {
     }
 
     public String toString() {
-        return AbstractC3056.m6668(-3540395341992185523L) + ((Object) this.rightText) + AbstractC3056.m6668(-3540397974807137971L) + this.uiInfoList + AbstractC3056.m6668(-3540397897497726643L) + this.groupWrapperList + '}';
+        return AbstractC3056.m6668(-3937663430518113703L) + ((Object) this.rightText) + AbstractC3056.m6668(-3937663374683538855L) + this.uiInfoList + AbstractC3056.m6668(-3937663297374127527L) + this.groupWrapperList + '}';
     }
 }

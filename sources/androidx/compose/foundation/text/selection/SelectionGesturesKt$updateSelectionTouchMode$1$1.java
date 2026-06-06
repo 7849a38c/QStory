@@ -5,23 +5,23 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.text.selection.SelectionGesturesKt$updateSelectionTouchMode$1$1", f = "SelectionGestures.kt", l = {94}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.text.selection.SelectionGesturesKt$updateSelectionTouchMode$1$1", f = "SelectionGestures.kt", l = {94}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class SelectionGesturesKt$updateSelectionTouchMode$1$1 extends RestrictedSuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6554 $updateTouchMode;
+final class SelectionGesturesKt$updateSelectionTouchMode$1$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6557 $updateTouchMode;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public SelectionGesturesKt$updateSelectionTouchMode$1$1(InterfaceC6554 interfaceC6554, InterfaceC4356<? super SelectionGesturesKt$updateSelectionTouchMode$1$1> interfaceC4356) {
+    public SelectionGesturesKt$updateSelectionTouchMode$1$1(InterfaceC6557 interfaceC6557, InterfaceC4356<? super SelectionGesturesKt$updateSelectionTouchMode$1$1> interfaceC4356) {
         super(2, interfaceC4356);
-        this.$updateTouchMode = interfaceC6554;
+        this.$updateTouchMode = interfaceC6557;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -31,7 +31,7 @@ final class SelectionGesturesKt$updateSelectionTouchMode$1$1 extends RestrictedS
         return selectionGesturesKt$updateSelectionTouchMode$1$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((SelectionGesturesKt$updateSelectionTouchMode$1$1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -58,7 +58,7 @@ final class SelectionGesturesKt$updateSelectionTouchMode$1$1 extends RestrictedS
             goto L31
         L11:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             r5 = 0
             return r5
         L18:

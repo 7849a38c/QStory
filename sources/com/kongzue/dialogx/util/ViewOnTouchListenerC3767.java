@@ -1,11 +1,11 @@
 package com.kongzue.dialogx.util;
 
 import android.view.View;
-import p257.C8235;
-import p257.C8236;
+import p257.C8238;
+import p257.C8239;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.util.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnTouchListenerC3767 implements View.OnTouchListener {
 
@@ -13,18 +13,18 @@ public final class ViewOnTouchListenerC3767 implements View.OnTouchListener {
     public final /* synthetic */ C3766 f11724;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C8235 f11725;
+    public final /* synthetic */ C8238 f11725;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final /* synthetic */ View f11726;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ C8236 f11727;
+    public final /* synthetic */ C8239 f11727;
 
-    public ViewOnTouchListenerC3767(C3766 c3766, C8236 c8236, C8235 c8235, View view) {
+    public ViewOnTouchListenerC3767(C3766 c3766, C8239 c8239, C8238 c8238, View view) {
         this.f11724 = c3766;
-        this.f11727 = c8236;
-        this.f11725 = c8235;
+        this.f11727 = c8239;
+        this.f11725 = c8238;
         this.f11726 = view;
     }
 

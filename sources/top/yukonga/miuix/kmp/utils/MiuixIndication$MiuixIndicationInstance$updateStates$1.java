@@ -6,23 +6,23 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$FloatRef;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "top.yukonga.miuix.kmp.utils.MiuixIndication$MiuixIndicationInstance$updateStates$1", f = "MiuixIndication.kt", l = {75, 76}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.yukonga.miuix.kmp.utils.MiuixIndication$MiuixIndicationInstance$updateStates$1", f = "MiuixIndication.kt", l = {75, 76}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 3, 0})
-final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends SuspendLambda implements InterfaceC6550 {
+final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ Ref$FloatRef $targetAlpha;
     private /* synthetic */ Object L$0;
     int label;
-    final /* synthetic */ C6052 this$0;
+    final /* synthetic */ C6055 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public MiuixIndication$MiuixIndicationInstance$updateStates$1(C6052 c6052, Ref$FloatRef ref$FloatRef, InterfaceC4356<? super MiuixIndication$MiuixIndicationInstance$updateStates$1> interfaceC4356) {
+    public MiuixIndication$MiuixIndicationInstance$updateStates$1(C6055 c6055, Ref$FloatRef ref$FloatRef, InterfaceC4356<? super MiuixIndication$MiuixIndicationInstance$updateStates$1> interfaceC4356) {
         super(2, interfaceC4356);
-        this.this$0 = c6052;
+        this.this$0 = c6055;
         this.$targetAlpha = ref$FloatRef;
     }
 
@@ -33,7 +33,7 @@ final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends Suspe
         return miuixIndication$MiuixIndicationInstance$updateStates$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((MiuixIndication$MiuixIndicationInstance$updateStates$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -64,7 +64,7 @@ final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends Suspe
             goto L62
         L15:
             java.lang.String r13 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r13)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r13)
             return r4
         L1b:
             kotlin.AbstractC5184.m10206(r14)
@@ -75,7 +75,7 @@ final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends Suspe
             boolean r14 = kotlinx.coroutines.AbstractC5398.m10490(r14)
             if (r14 == 0) goto L62
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪世哲兰苏 r14 = r13.this$0
-            kotlinx.coroutines.飘花落叶言子哲楪世兰苏 r14 = r14.f16552
+            kotlinx.coroutines.飘花落叶言子哲楪世兰苏 r14 = r14.f16553
             if (r14 == 0) goto L3d
             r13.L$0 = r4
             r13.label = r3
@@ -84,7 +84,7 @@ final class MiuixIndication$MiuixIndicationInstance$updateStates$1 extends Suspe
             goto L61
         L3d:
             top.yukonga.miuix.kmp.utils.飘花落叶言子楪世哲兰苏 r14 = r13.this$0
-            androidx.compose.animation.core.飘花落叶言子楪世苏兰哲 r6 = r14.f16554
+            androidx.compose.animation.core.飘花落叶言子楪世苏兰哲 r6 = r14.f16555
             kotlin.jvm.internal.Ref$FloatRef r14 = r13.$targetAlpha
             float r14 = r14.element
             java.lang.Float r7 = new java.lang.Float

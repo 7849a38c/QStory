@@ -11,25 +11,25 @@ import java.util.RandomAccess;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4381;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6561;
-import p124.AbstractC7411;
-import p124.C7407;
-import p124.C7415;
+import p054.InterfaceC6564;
+import p124.AbstractC7414;
+import p124.C7410;
+import p124.C7418;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u001c\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010!\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0007\u0018\u0000*\u0004\b\u0000\u0010\u00012\u00020\u00022\u00020\u00032\b\u0012\u0004\u0012\u00028\u00000\u00042\u00060\u0005j\u0002`\u0006¨\u0006\u0007"}, d2 = {"Landroidx/compose/runtime/snapshots/SnapshotStateList;", "T", "Landroid/os/Parcelable;", "Landroidx/compose/runtime/snapshots/飘花落叶言子世楪哲兰苏;", "", "Ljava/util/RandomAccess;", "Lkotlin/collections/RandomAccess;", "runtime"}, k = 1, mv = {2, 1, 0}, xi = 48)
-public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, List<T>, RandomAccess, InterfaceC6561 {
+public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, List<T>, RandomAccess, InterfaceC6564 {
     public static final Parcelable.Creator<SnapshotStateList<Object>> CREATOR = new C1282(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public C1260 f3643;
 
-    public SnapshotStateList(AbstractC7411 abstractC7411) {
+    public SnapshotStateList(AbstractC7414 abstractC7414) {
         AbstractC1286 abstractC1286M2270 = AbstractC1280.m2270();
-        C1260 c1260 = new C1260(abstractC1286M2270.mo2200(), abstractC7411);
+        C1260 c1260 = new C1260(abstractC1286M2270.mo2200(), abstractC7414);
         if (!(abstractC1286M2270 instanceof C1272)) {
-            c1260.f3645 = new C1260(1L, abstractC7411);
+            c1260.f3645 = new C1260(1L, abstractC7414);
         }
         this.f3643 = c1260;
     }
@@ -37,7 +37,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List, java.util.Collection
     public final boolean add(Object obj) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -46,18 +46,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12605 = abstractC7411.mo12605(obj);
-            if (abstractC7411Mo12605.equals(abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12604 = abstractC7414.mo12604(obj);
+            if (abstractC7414Mo12604.equals(abstractC7414)) {
                 return false;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7411Mo12605, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7414Mo12604, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -67,7 +67,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List, java.util.Collection
     public final boolean addAll(Collection collection) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -76,18 +76,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12618 = abstractC7411.mo12618(collection);
-            if (AbstractC4394.m8917(abstractC7411Mo12618, abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12617 = abstractC7414.mo12617(collection);
+            if (AbstractC4394.m8917(abstractC7414Mo12617, abstractC7414)) {
                 return false;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7411Mo12618, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7414Mo12617, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -103,7 +103,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
             abstractC1286M2270 = AbstractC1280.m2270();
             C1260 c12602 = (C1260) AbstractC1280.m2256(c1260, this, abstractC1286M2270);
             synchronized (AbstractC1274.f3706) {
-                c12602.f3659 = C7415.f20114;
+                c12602.f3659 = C7418.f20115;
                 c12602.f3658++;
                 c12602.f3657++;
             }
@@ -159,7 +159,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List, java.util.Collection
     public final boolean remove(Object obj) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -168,19 +168,19 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            int iIndexOf = abstractC7411.indexOf(obj);
-            AbstractC7411 abstractC7411Mo12612 = iIndexOf != -1 ? abstractC7411.mo12612(iIndexOf) : abstractC7411;
-            if (abstractC7411Mo12612.equals(abstractC7411)) {
+            abstractC7414.getClass();
+            int iIndexOf = abstractC7414.indexOf(obj);
+            AbstractC7414 abstractC7414Mo12611 = iIndexOf != -1 ? abstractC7414.mo12611(iIndexOf) : abstractC7414;
+            if (abstractC7414Mo12611.equals(abstractC7414)) {
                 return false;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7411Mo12612, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7414Mo12611, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -190,7 +190,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List, java.util.Collection
     public final boolean removeAll(Collection collection) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -199,18 +199,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12613 = abstractC7411.mo12613(new C1284(collection, 1));
-            if (AbstractC4394.m8917(abstractC7411Mo12613, abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12612 = abstractC7414.mo12612(new C1284(collection, 1));
+            if (AbstractC4394.m8917(abstractC7414Mo12612, abstractC7414)) {
                 return false;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7411Mo12613, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i, abstractC7414Mo12612, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -225,7 +225,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List
     public final Object set(int i, Object obj) {
         int i2;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         Object obj2 = get(i);
@@ -235,18 +235,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i2 = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12615 = abstractC7411.mo12615(i, obj);
-            if (abstractC7411Mo12615.equals(abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12614 = abstractC7414.mo12614(i, obj);
+            if (abstractC7414Mo12614.equals(abstractC7414)) {
                 break;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7411Mo12615, false);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7414Mo12614, false);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -279,11 +279,11 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
 
     @Override // android.os.Parcelable
     public final void writeToParcel(Parcel parcel, int i) {
-        AbstractC7411 abstractC7411 = AbstractC1274.m2229(this).f3659;
-        int size = abstractC7411.size();
+        AbstractC7414 abstractC7414 = AbstractC1274.m2229(this).f3659;
+        int size = abstractC7414.size();
         parcel.writeInt(size);
         for (int i2 = 0; i2 < size; i2++) {
-            parcel.writeValue(abstractC7411.get(i2));
+            parcel.writeValue(abstractC7414.get(i2));
         }
     }
 
@@ -303,7 +303,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final void m2185(int i, int i2) {
         int i3;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -312,20 +312,20 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i3 = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            C7407 c7407Mo12604 = abstractC7411.mo12604();
-            c7407Mo12604.subList(i, i2).clear();
-            AbstractC7411 abstractC7411M12585 = c7407Mo12604.m12585();
-            if (AbstractC4394.m8917(abstractC7411M12585, abstractC7411)) {
+            abstractC7414.getClass();
+            C7410 c7410Mo12603 = abstractC7414.mo12603();
+            c7410Mo12603.subList(i, i2).clear();
+            AbstractC7414 abstractC7414M12584 = c7410Mo12603.m12584();
+            if (AbstractC4394.m8917(abstractC7414M12584, abstractC7414)) {
                 return;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i3, abstractC7411M12585, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i3, abstractC7414M12584, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -342,13 +342,13 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     }
 
     public SnapshotStateList() {
-        this(C7415.f20114);
+        this(C7418.f20115);
     }
 
     @Override // java.util.List
     public final void add(int i, Object obj) {
         int i2;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         do {
@@ -357,18 +357,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i2 = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12606 = abstractC7411.mo12606(i, obj);
-            if (abstractC7411Mo12606.equals(abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12605 = abstractC7414.mo12605(i, obj);
+            if (abstractC7414Mo12605.equals(abstractC7414)) {
                 return;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7411Mo12606, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7414Mo12605, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);
@@ -382,7 +382,7 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
     @Override // java.util.List
     public final Object remove(int i) {
         int i2;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         Object obj = get(i);
@@ -392,18 +392,18 @@ public final class SnapshotStateList<T> implements Parcelable, InterfaceC1257, L
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i2 = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            AbstractC7411 abstractC7411Mo12612 = abstractC7411.mo12612(i);
-            if (abstractC7411Mo12612.equals(abstractC7411)) {
+            abstractC7414.getClass();
+            AbstractC7414 abstractC7414Mo12611 = abstractC7414.mo12611(i);
+            if (abstractC7414Mo12611.equals(abstractC7414)) {
                 break;
             }
             C1260 c12603 = this.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7411Mo12612, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, this, abstractC1286M2270), i2, abstractC7414Mo12611, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2224);

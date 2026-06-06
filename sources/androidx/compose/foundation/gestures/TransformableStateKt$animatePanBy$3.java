@@ -13,16 +13,16 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$LongRef;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.TransformableStateKt$animatePanBy$3", f = "TransformableState.kt", l = {324}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.TransformableStateKt$animatePanBy$3", f = "TransformableState.kt", l = {324}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子兰楪苏哲世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子兰楪苏哲世;)V"}, k = 3, mv = {2, 1, 0})
-final class TransformableStateKt$animatePanBy$3 extends SuspendLambda implements InterfaceC6550 {
+final class TransformableStateKt$animatePanBy$3 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ InterfaceC0349 $animationSpec;
     final /* synthetic */ long $centroid;
     final /* synthetic */ long $offset;
@@ -41,7 +41,7 @@ final class TransformableStateKt$animatePanBy$3 extends SuspendLambda implements
 
     /* JADX INFO: Access modifiers changed from: private */
     public static final C5175 invokeSuspend$lambda$0(Ref$LongRef ref$LongRef, InterfaceC0493 interfaceC0493, long j, C0345 c0345) {
-        C7325.m12500(((C7325) ((AbstractC1347) c0345.f1183).getValue()).f19545, ref$LongRef.element);
+        C7328.m12499(((C7328) ((AbstractC1347) c0345.f1183).getValue()).f19546, ref$LongRef.element);
         throw null;
     }
 
@@ -52,7 +52,7 @@ final class TransformableStateKt$animatePanBy$3 extends SuspendLambda implements
         return transformableStateKt$animatePanBy$3;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* synthetic */ Object invoke(Object obj, Object obj2) {
         if (obj == null) {
             return invoke((InterfaceC0493) null, (InterfaceC4356<? super C5175>) obj2);
@@ -72,17 +72,17 @@ final class TransformableStateKt$animatePanBy$3 extends SuspendLambda implements
                 C2941.m6336();
                 return null;
             }
-            C0350 c0350 = new C0350(AbstractC0330.f1116, new C7325(this.$previous.element), null, 60);
-            C7325 c7325 = new C7325(this.$offset);
+            C0350 c0350 = new C0350(AbstractC0330.f1116, new C7328(this.$previous.element), null, 60);
+            C7328 c7328 = new C7328(this.$offset);
             InterfaceC0349 interfaceC0349 = this.$animationSpec;
             C0491 c0491 = new C0491(this.$previous, this.$centroid, i2);
             this.label = 1;
-            if (AbstractC0330.m1024(c0350, c7325, interfaceC0349, false, c0491, this, 4) == coroutineSingletons) {
+            if (AbstractC0330.m1024(c0350, c7328, interfaceC0349, false, c0491, this, 4) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

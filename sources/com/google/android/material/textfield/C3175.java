@@ -7,10 +7,10 @@ import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.EditText;
 import androidx.appcompat.widget.C0225;
 import androidx.core.view.C2246;
-import p155.C7602;
+import p155.C7606;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3175 extends C2246 {
 
@@ -30,10 +30,10 @@ public final class C3175 extends C2246 {
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
+    public final void mo3581(View view, C7606 c7606) {
         CharSequence charSequence;
         CharSequence charSequence2;
-        AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+        AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
         this.f6546.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
         TextInputLayout textInputLayout = this.f10664;
         EditText editText = textInputLayout.getEditText();
@@ -74,14 +74,14 @@ public final class C3175 extends C2246 {
             accessibilityNodeInfo.setTraversalAfter(c3185.f10718);
         }
         if (!zIsEmpty) {
-            c7602.m12794(text);
+            c7606.m12807(text);
         } else if (!TextUtils.isEmpty(string)) {
-            c7602.m12794(string);
+            c7606.m12807(string);
             if (!z && placeholderText != null) {
-                c7602.m12794(string + ", " + ((Object) placeholderText));
+                c7606.m12807(string + ", " + ((Object) placeholderText));
             }
         } else if (placeholderText != null) {
-            c7602.m12794(placeholderText);
+            c7606.m12807(placeholderText);
         }
         if (!TextUtils.isEmpty(string)) {
             accessibilityNodeInfo.setHintText(string);
@@ -94,6 +94,6 @@ public final class C3175 extends C2246 {
         if (z2) {
             accessibilityNodeInfo.setError(!zIsEmpty3 ? charSequence : charSequence2);
         }
-        textInputLayout.f10636.m7276().mo7267(c7602);
+        textInputLayout.f10636.m7276().mo7267(c7606);
     }
 }

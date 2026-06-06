@@ -11,15 +11,15 @@ import androidx.activity.result.IntentSenderRequest;
 import androidx.fragment.app.FragmentActivity;
 import java.util.Arrays;
 import java.util.HashSet;
-import p124.C7409;
-import p170.AbstractC7717;
-import p171.AbstractC7724;
-import top.suzhelan.qstory.hook.item.C5880;
+import p124.C7412;
+import p170.AbstractC7721;
+import p171.AbstractC7728;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0050 extends AbstractC7724 {
+public final class C0050 extends AbstractC7728 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final /* synthetic */ ComponentActivity f104;
@@ -28,18 +28,18 @@ public final class C0050 extends AbstractC7724 {
         this.f104 = componentActivity;
     }
 
-    @Override // p171.AbstractC7724
+    @Override // p171.AbstractC7728
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo135(int i, AbstractC7717 abstractC7717, Object obj) {
+    public final void mo135(int i, AbstractC7721 abstractC7721, Object obj) {
         Bundle bundleExtra;
         int i2;
         ComponentActivity componentActivity = this.f104;
-        C7409 c7409Mo4409 = abstractC7717.mo4409(componentActivity, obj);
-        if (c7409Mo4409 != null) {
-            new Handler(Looper.getMainLooper()).post(new RunnableC0052(i, 0, this, c7409Mo4409));
+        C7412 c7412Mo4409 = abstractC7721.mo4409(componentActivity, obj);
+        if (c7412Mo4409 != null) {
+            new Handler(Looper.getMainLooper()).post(new RunnableC0052(i, 0, this, c7412Mo4409));
             return;
         }
-        Intent intentMo4410 = abstractC7717.mo4410(componentActivity, obj);
+        Intent intentMo4410 = abstractC7721.mo4410(componentActivity, obj);
         if (intentMo4410.getExtras() != null) {
             Bundle extras = intentMo4410.getExtras();
             extras.getClass();
@@ -83,7 +83,7 @@ public final class C0050 extends AbstractC7724 {
         HashSet hashSet = new HashSet();
         for (int i3 = 0; i3 < stringArrayExtra.length; i3++) {
             if (TextUtils.isEmpty(stringArrayExtra[i3])) {
-                C5880.m11230(AbstractC0053.m146(new StringBuilder("Permission request for permissions "), Arrays.toString(stringArrayExtra), " must not contain null or empty values"));
+                C5919.m11249(AbstractC0053.m146(new StringBuilder("Permission request for permissions "), Arrays.toString(stringArrayExtra), " must not contain null or empty values"));
                 return;
             }
             if (Build.VERSION.SDK_INT < 33 && TextUtils.equals(stringArrayExtra[i3], "android.permission.POST_NOTIFICATIONS")) {

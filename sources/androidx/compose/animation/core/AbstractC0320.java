@@ -3,10 +3,10 @@ package androidx.compose.animation.core;
 import java.util.Map;
 import kotlin.Pair;
 import kotlin.collections.AbstractC4338;
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0320 {
 
@@ -15,7 +15,7 @@ public abstract class AbstractC0320 {
 
     static {
         Float fValueOf = Float.valueOf(1.0f);
-        new C7324(1.0f, 1.0f, 1.0f, 1.0f);
+        new C7327(1.0f, 1.0f, 1.0f, 1.0f);
         Pair pair = new Pair(AbstractC0330.f1120, fValueOf);
         Pair pair2 = new Pair(AbstractC0330.f1114, fValueOf);
         Pair pair3 = new Pair(AbstractC0330.f1117, fValueOf);

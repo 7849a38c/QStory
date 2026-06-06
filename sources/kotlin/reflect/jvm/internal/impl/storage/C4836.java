@@ -2,10 +2,10 @@ package kotlin.reflect.jvm.internal.impl.storage;
 
 import java.util.concurrent.ConcurrentHashMap;
 import net.bytebuddy.description.method.MethodDescription;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.storage.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4836 extends C4847 {
 
@@ -13,8 +13,8 @@ public final class C4836 extends C4847 {
     public final /* synthetic */ int f14108;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ C4836(C4844 c4844, ConcurrentHashMap concurrentHashMap, InterfaceC6554 interfaceC6554, int i) {
-        super(c4844, concurrentHashMap, interfaceC6554);
+    public /* synthetic */ C4836(C4844 c4844, ConcurrentHashMap concurrentHashMap, InterfaceC6557 interfaceC6557, int i) {
+        super(c4844, concurrentHashMap, interfaceC6557);
         this.f14108 = i;
     }
 
@@ -47,7 +47,7 @@ public final class C4836 extends C4847 {
         }
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.storage.C4847, p052.InterfaceC6554
+    @Override // kotlin.reflect.jvm.internal.impl.storage.C4847, p052.InterfaceC6557
     public Object invoke(Object obj) throws Throwable {
         switch (this.f14108) {
             case 1:

@@ -1,56 +1,80 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.content.Intent;
+import android.text.TextUtils;
+import androidx.appcompat.app.RunnableC0099;
+import androidx.fragment.app.RunnableC2346;
+import com.alibaba.fastjson2.InterfaceC2915;
+import com.alibaba.fastjson2.JSONObject;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
-import java.lang.reflect.Method;
-import kotlin.Metadata;
-import kotlin.jvm.internal.AbstractC4394;
-import net.bytebuddy.description.method.MethodDescription;
-import p026.AbstractC6289;
-import top.suzhelan.qstory.hook.api.C5811;
+import java.math.BigDecimal;
+import java.math.RoundingMode;
+import lin.xposed.hook.util.qq.QQEnvTool;
+import lin.xposed.hook.util.qq.QQNTSendMsgUtils;
+import lin.xposed.hook.util.qq.QQNTTroopTool;
+import lin.xposed.hook.util.qq.QQSessionUtils;
+import p007.AbstractC6136;
+import p010.AbstractC6154;
+import p028.C6302;
+import p337.C8809;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子楪苏哲世兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C5923 extends AbstractC6289 {
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        AbstractC3056.m6668(-3540495745442664115L);
-        classLoader.getClass();
-        try {
-            Class clsFindClassIfExists = XposedHelpers.findClassIfExists(AbstractC3056.m6668(-3540611829818740403L), classLoader);
-            if (clsFindClassIfExists != null) {
-                Method[] declaredMethods = clsFindClassIfExists.getDeclaredMethods();
-                AbstractC3056.m6668(-3540661110273494707L);
-                declaredMethods.getClass();
-                for (Method method : declaredMethods) {
-                    Class<?>[] parameterTypes = method.getParameterTypes();
-                    AbstractC3056.m6668(-3540611666609983155L);
-                    parameterTypes.getClass();
-                    int length = parameterTypes.length;
-                    int i = 0;
-                    while (true) {
-                        if (i >= length) {
-                            break;
-                        }
-                        if (AbstractC4394.m8917(parameterTypes[i], Intent.class)) {
-                            XposedBridge.hookMethod(method, new C5811(this, 1));
-                            break;
-                        }
-                        i++;
-                    }
-                }
-            }
-        } catch (Exception unused) {
-        }
+public final /* synthetic */ class C5923 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final /* synthetic */ C8809 f16108;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ C5922 f16109;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ int f16110;
+
+    public /* synthetic */ C5923(C5922 c5922, C8809 c8809, int i) {
+        this.f16110 = i;
+        this.f16109 = c5922;
+        this.f16108 = c8809;
     }
 
-    @Override // p026.AbstractC6289
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final String mo11177() {
-        return AbstractC3056.m6668(-3540611868473446067L);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final void m11258(String str) {
+        int i = this.f16110;
+        C8809 c8809 = this.f16108;
+        C5922 c5922 = this.f16109;
+        switch (i) {
+            case 0:
+                new Thread(new RunnableC2346(c5922, str, c8809, 4)).start();
+                break;
+            default:
+                JSONObject jSONObjectM6316 = InterfaceC2915.m6316(str);
+                if (jSONObjectM6316.getIntValue(AbstractC3056.m6668(-3937648213448983975L)) == 0) {
+                    String string = jSONObjectM6316.getJSONObject(AbstractC3056.m6668(-3937611727701804455L)).getString(AbstractC3056.m6668(-3937661463423092135L));
+                    String string2 = jSONObjectM6316.getJSONObject(AbstractC3056.m6668(-3937661368933811623L)).getString(AbstractC3056.m6668(-3937661386113680807L));
+                    String str2 = c8809.f24787;
+                    String strReplace = c8809.f24788.replace(AbstractC3056.m6668(-3937611487183635879L), AbstractC3056.m6668(-3937561979095614887L));
+                    String groupName = QQNTTroopTool.getGroupName(str2);
+                    String string3 = new BigDecimal(string2).divide(new BigDecimal(100)).setScale(2, RoundingMode.HALF_UP).toString();
+                    StringBuilder sb = new StringBuilder();
+                    AbstractC6136.m11544(-3937661278739498407L, sb, string3);
+                    AbstractC6136.m11544(-3937661201430087079L, sb, strReplace);
+                    AbstractC6136.m11544(-3937661265854596519L, sb, string);
+                    String strM11557 = AbstractC6136.m11557(-3937661154185446823L, sb, groupName);
+                    C6302 c6302 = c5922.f16107;
+                    String strM6668 = AbstractC3056.m6668(-3937662253697074599L);
+                    Boolean bool = Boolean.TRUE;
+                    if (((Boolean) c6302.m11812(bool, strM6668)).booleanValue()) {
+                        AbstractC6154.m11561(strM11557);
+                    }
+                    if (!TextUtils.isEmpty((CharSequence) c5922.f16107.m11812(null, AbstractC3056.m6668(-3937662485625308583L)))) {
+                        new Thread(new RunnableC0099(c5922, 6, str2)).start();
+                    }
+                    if (((Boolean) c5922.f16107.m11812(bool, AbstractC3056.m6668(-3937661184250217895L))).booleanValue()) {
+                        QQNTSendMsgUtils.sendText(QQSessionUtils.QQNT.getContact(1, QQEnvTool.getCurrentUin()), strM11557);
+                    }
+                    break;
+                }
+                break;
+        }
     }
 }

@@ -6,18 +6,18 @@ import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlin.reflect.InterfaceC5107;
 import kotlin.reflect.KParameter$Kind;
 import kotlin.reflect.jvm.AbstractC5080;
-import p052.InterfaceC6539;
-import p253.AbstractC8186;
+import p052.InterfaceC6542;
+import p253.AbstractC8189;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(k = 3, mv = {2, 3, 0}, xi = 48)
-final /* synthetic */ class ReflectKCallableImpl$_absentArguments$1 extends FunctionReferenceImpl implements InterfaceC6539 {
+final /* synthetic */ class ReflectKCallableImpl$_absentArguments$1 extends FunctionReferenceImpl implements InterfaceC6542 {
     public ReflectKCallableImpl$_absentArguments$1(Object obj) {
         super(0, obj, AbstractC5061.class, "computeAbsentArguments", "computeAbsentArguments(Lkotlin/reflect/jvm/internal/ReflectKCallable;)[Ljava/lang/Object;", 1);
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object[] invoke() {
         int i;
         InterfaceC5063 interfaceC5063 = (InterfaceC5063) this.receiver;
@@ -32,7 +32,7 @@ final /* synthetic */ class ReflectKCallableImpl$_absentArguments$1 extends Func
                 if (interfaceC5107.getKind() == KParameter$Kind.VALUE || interfaceC5107.getKind() == KParameter$Kind.CONTEXT) {
                     i++;
                     if (i < 0) {
-                        AbstractC8186.m13662();
+                        AbstractC8189.m13663();
                         throw null;
                     }
                 }

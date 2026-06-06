@@ -11,9 +11,9 @@ import com.android.dx.rop.type.StdTypeList;
 import com.android.dx.rop.type.Type;
 import com.android.dx.rop.type.TypeBearer;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class BaseMachine implements Machine {
     private int argCount;
@@ -59,13 +59,13 @@ public abstract class BaseMachine implements Machine {
 
     public final TypeBearer arg(int i) {
         if (i >= this.argCount) {
-            C5880.m11230("n >= argCount");
+            C5919.m11249("n >= argCount");
             return null;
         }
         try {
             return this.args[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5880.m11230("n < 0");
+            C5919.m11249("n < 0");
             return null;
         }
     }
@@ -235,13 +235,13 @@ public abstract class BaseMachine implements Machine {
 
     public final TypeBearer result(int i) {
         if (i >= this.resultCount) {
-            C5880.m11230("n >= resultCount");
+            C5919.m11249("n >= resultCount");
             return null;
         }
         try {
             return this.results[i];
         } catch (ArrayIndexOutOfBoundsException unused) {
-            C5880.m11230("n < 0");
+            C5919.m11249("n < 0");
             return null;
         }
     }

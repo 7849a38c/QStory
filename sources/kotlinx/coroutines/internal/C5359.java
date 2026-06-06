@@ -6,12 +6,12 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.AbstractC5428;
 import kotlinx.coroutines.DispatchException;
-import p063.InterfaceC6859;
+import p063.InterfaceC6862;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C5359 extends AbstractC5428 implements InterfaceC6859 {
+public class C5359 extends AbstractC5428 implements InterfaceC6862 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public final InterfaceC4356 f14942;
@@ -21,11 +21,11 @@ public class C5359 extends AbstractC5428 implements InterfaceC6859 {
         this.f14942 = interfaceC4356;
     }
 
-    @Override // p063.InterfaceC6859
-    public final InterfaceC6859 getCallerFrame() {
+    @Override // p063.InterfaceC6862
+    public final InterfaceC6862 getCallerFrame() {
         InterfaceC4356 interfaceC4356 = this.f14942;
-        if (interfaceC4356 instanceof InterfaceC6859) {
-            return (InterfaceC6859) interfaceC4356;
+        if (interfaceC4356 instanceof InterfaceC6862) {
+            return (InterfaceC6862) interfaceC4356;
         }
         return null;
     }

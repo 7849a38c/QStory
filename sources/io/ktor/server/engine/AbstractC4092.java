@@ -51,20 +51,20 @@ import kotlin.text.AbstractC5138;
 import kotlin.text.AbstractC5143;
 import kotlinx.coroutines.AbstractC5394;
 import net.bytebuddy.pool.TypePool;
-import p048.C6513;
-import p048.C6515;
-import p230.C8048;
-import p236.AbstractC8110;
-import p236.C8094;
-import p253.AbstractC8185;
-import p253.AbstractC8186;
-import p400.AbstractC9151;
-import p400.InterfaceC9153;
-import top.suzhelan.qstory.hook.item.C5880;
+import p048.C6516;
+import p048.C6518;
+import p230.C8052;
+import p236.AbstractC8114;
+import p236.C8098;
+import p253.AbstractC8188;
+import p253.AbstractC8189;
+import p400.AbstractC9154;
+import p400.InterfaceC9156;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.item.mcp.config.C5870;
 
 /* JADX INFO: renamed from: io.ktor.server.engine.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4092 {
     /* JADX WARN: Multi-variable type inference failed */
@@ -108,7 +108,7 @@ public abstract class AbstractC4092 {
             return r3
         L2d:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r6
         L33:
             java.lang.Object r7 = r0.L$1
@@ -144,22 +144,22 @@ public abstract class AbstractC4092 {
             r8.getClass()
             boolean r9 = r8 instanceof io.ktor.server.plugins.BadRequestException
             if (r9 == 0) goto L6e
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22353
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22355
             goto L90
         L6e:
             boolean r9 = r8 instanceof io.ktor.server.plugins.NotFoundException
             if (r9 == 0) goto L75
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22345
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22347
             goto L90
         L75:
             boolean r9 = r8 instanceof io.ktor.server.plugins.UnsupportedMediaTypeException
             if (r9 == 0) goto L7c
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22350
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22352
             goto L90
         L7c:
             boolean r9 = r8 instanceof io.ktor.server.plugins.PayloadTooLargeException
             if (r9 == 0) goto L83
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22340
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22342
             goto L90
         L83:
             boolean r9 = r8 instanceof java.util.concurrent.TimeoutException
@@ -171,10 +171,10 @@ public abstract class AbstractC4092 {
             r8 = r6
             goto L90
         L8e:
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22347
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22349
         L90:
             if (r8 != 0) goto L94
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8092.f22348
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r8 = p236.C8096.f22350
         L94:
             r0.L$0 = r6
             r0.L$1 = r6
@@ -220,7 +220,7 @@ public abstract class AbstractC4092 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public static C4101 m8502(int i, C5870 c5870) {
-        List listM13659 = AbstractC8186.m13659(AbstractC4094.f12435);
+        List listM13660 = AbstractC8189.m13660(AbstractC4094.f12435);
         EmptyCoroutineContext emptyCoroutineContext = EmptyCoroutineContext.INSTANCE;
         emptyCoroutineContext.getClass();
         C4100 c4100 = new C4100();
@@ -229,19 +229,19 @@ public abstract class AbstractC4092 {
         InterfaceC4104[] interfaceC4104Arr = (InterfaceC4104[]) Arrays.copyOf(new InterfaceC4104[]{c4100}, 1);
         ClassLoader classLoader = AbstractC4092.class.getClassLoader();
         classLoader.getClass();
-        AbstractC9151.m14709("io.ktor.server.Application").getClass();
-        C8048 c8048 = new C8048(5);
-        InterfaceC9153 interfaceC9153M14709 = AbstractC9151.m14709("io.ktor.server.Application");
-        interfaceC9153M14709.getClass();
-        C4091 c4091 = new C4091(classLoader, interfaceC9153M14709, c8048);
+        AbstractC9154.m14712("io.ktor.server.Application").getClass();
+        C8052 c8052 = new C8052(5);
+        InterfaceC9156 interfaceC9156M14712 = AbstractC9154.m14712("io.ktor.server.Application");
+        interfaceC9156M14712.getClass();
+        C4091 c4091 = new C4091(classLoader, interfaceC9156M14712, c8052);
         ArrayList arrayList = new ArrayList();
-        AbstractC8186.m13659(AbstractC4094.f12435);
+        AbstractC8189.m13660(AbstractC4094.f12435);
         boolean z = AbstractC4209.f12696;
         EmptyCoroutineContext emptyCoroutineContext2 = EmptyCoroutineContext.INSTANCE;
         InterfaceC4359 interfaceC4359Plus = EmptyCoroutineContext.INSTANCE.plus(emptyCoroutineContext);
         interfaceC4359Plus.getClass();
         arrayList.add(c5870);
-        return new C4101(new C4058(c4091, arrayList, listM13659, "", z, interfaceC4359Plus), new C1067(interfaceC4104Arr, 15));
+        return new C4101(new C4058(c4091, arrayList, listM13660, "", z, interfaceC4359Plus), new C1067(interfaceC4104Arr, 15));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -318,7 +318,7 @@ public abstract class AbstractC4092 {
             goto L76
         L2e:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             return r3
         L34:
             kotlin.AbstractC5184.m10206(r9)
@@ -326,7 +326,7 @@ public abstract class AbstractC4092 {
             io.ktor.server.application.飘花落叶言子楪哲苏世兰 r9 = (io.ktor.server.application.InterfaceC4064) r9
             io.ktor.server.request.飘花落叶言子楪世兰苏哲 r9 = r9.mo8469()
             飘花落叶言楪兰世哲子苏.飘花落叶言子楪兰世哲苏 r9 = r9.mo383()
-            java.lang.String[] r2 = p236.AbstractC8110.f22413
+            java.lang.String[] r2 = p236.AbstractC8114.f22415
             java.lang.String r2 = "Host"
             java.util.List r9 = r9.mo8364(r2)
             if (r9 != 0) goto L4e
@@ -336,9 +336,9 @@ public abstract class AbstractC4092 {
             if (r9 <= r5) goto L79
             java.lang.Object r9 = r8.f12660
             io.ktor.server.application.飘花落叶言子楪哲苏世兰 r9 = (io.ktor.server.application.InterfaceC4064) r9
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r2 = p236.C8092.f22353
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r2 = p236.C8096.f22355
             kotlin.jvm.internal.飘花落叶言子楪苏兰哲世 r6 = kotlin.jvm.internal.AbstractC4395.f12971
-            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r7 = p236.C8092.class
+            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r7 = p236.C8096.class
             kotlin.reflect.飘花落叶言子楪世哲兰苏 r6 = r6.mo8927(r7)
             kotlin.reflect.飘花落叶言子世楪苏兰哲 r3 = kotlin.jvm.internal.AbstractC4395.m8922(r7)     // Catch: java.lang.Throwable -> L66
         L66:
@@ -371,7 +371,7 @@ public abstract class AbstractC4092 {
                 try {
                     InterfaceC4128 interfaceC4128Mo8469 = interfaceC4056.mo8469();
                     interfaceC4128Mo8469.getClass();
-                    str = ((C8094) ((C1245) AbstractC8185.m13652(interfaceC4128Mo8469)).f3618).f22374 + " - " + AbstractC3054.m6606(interfaceC4128Mo8469);
+                    str = ((C8098) ((C1245) AbstractC8188.m13653(interfaceC4128Mo8469)).f3618).f22376 + " - " + AbstractC3054.m6606(interfaceC4128Mo8469);
                 } catch (OutOfMemoryError unused) {
                     System.err.print((Object) "OutOfMemoryError: ");
                     System.err.print((Object) th.getMessage());
@@ -388,14 +388,14 @@ public abstract class AbstractC4092 {
             }
             ((C4091) interfaceC4054).f12433.debug(str2, th);
         } catch (OutOfMemoryError unused2) {
-            InterfaceC9153 interfaceC9153 = ((C4091) interfaceC4054).f12433;
-            interfaceC9153.getClass();
+            InterfaceC9156 interfaceC9156 = ((C4091) interfaceC4054).f12433;
+            interfaceC9156.getClass();
             th.getClass();
             String message = th.getMessage();
             if (message == null) {
                 message = "Exception of type " + AbstractC4395.f12971.mo8927(th.getClass());
             }
-            interfaceC9153.error(message, th);
+            interfaceC9156.error(message, th);
         }
     }
 
@@ -405,9 +405,9 @@ public abstract class AbstractC4092 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8506(io.ktor.server.application.InterfaceC4056 r6, p236.C8092 r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
+    public static final java.lang.Object m8506(io.ktor.server.application.InterfaceC4056 r6, p236.C8096 r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
         /*
-            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r0 = p236.C8092.class
+            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r0 = p236.C8096.class
             boolean r1 = r8 instanceof io.ktor.server.engine.DefaultEnginePipelineKt$tryRespondError$1
             if (r1 == 0) goto L15
             r1 = r8
@@ -434,7 +434,7 @@ public abstract class AbstractC4092 {
             goto L4b
         L2a:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r4
         L30:
             kotlin.AbstractC5184.m10206(r8)
@@ -460,10 +460,10 @@ public abstract class AbstractC4092 {
         abstractC4193.getClass();
         InterfaceC4064 interfaceC4064 = (InterfaceC4064) abstractC4193.f12660;
         InterfaceC4126 interfaceC4126Mo8469 = interfaceC4064.mo8469();
-        String[] strArr = AbstractC8110.f22413;
+        String[] strArr = AbstractC8114.f22415;
         String strM6609 = AbstractC3054.m6609(interfaceC4126Mo8469, "Content-Type");
         if (strM6609 == null) {
-            C5880.m11233("Content-Type header is required for multipart processing");
+            C5919.m11250("Content-Type header is required for multipart processing");
             return null;
         }
         String strM66092 = AbstractC3054.m6609(interfaceC4064.mo8469(), "Content-Length");
@@ -487,13 +487,13 @@ public abstract class AbstractC4092 {
         HashSet hashSet = new HashSet();
         for (String str : arrayList) {
             List listM10147 = AbstractC5143.m10147(str, new char[]{'/'});
-            C6515 c6515 = new C6515(1, listM10147.size(), 1);
-            ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(c6515, 10));
-            Iterator it2 = c6515.iterator();
+            C6518 c6518 = new C6518(1, listM10147.size(), 1);
+            ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(c6518, 10));
+            Iterator it2 = c6518.iterator();
             while (true) {
-                C6513 c6513 = (C6513) it2;
-                if (c6513.f17826) {
-                    arrayList2.add(AbstractC4343.m8813(listM10147.subList(0, c6513.nextInt()), "/", null, null, null, 62));
+                C6516 c6516 = (C6516) it2;
+                if (c6516.f17827) {
+                    arrayList2.add(AbstractC4343.m8813(listM10147.subList(0, c6516.nextInt()), "/", null, null, null, 62));
                 }
             }
             AbstractC4343.m8794(AbstractC4343.m8821(arrayList2, str), hashSet);

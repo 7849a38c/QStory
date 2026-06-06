@@ -56,44 +56,44 @@ import lin.xposed.hook.util.qq.QQEnvTool;
 import lin.xposed.hook.util.qq.QQNTSendMsgUtils;
 import lin.xposed.hook.util.qq.QQSessionUtils;
 import lin.xposed.hook.view.main.itemview.Update;
-import p007.C6129;
-import p007.C6140;
-import p008.C6147;
-import p010.AbstractC6151;
+import p007.C6132;
+import p007.C6143;
+import p008.C6150;
 import p010.AbstractC6154;
-import p032.AbstractC6313;
-import p033.C6325;
-import p034.C6331;
-import p035.AbstractC6336;
-import p035.C6333;
-import p035.C6341;
-import p036.AbstractC6350;
-import p038.C6394;
-import p038.ViewOnClickListenerC6418;
-import p041.C6434;
-import p075.C6957;
-import p093.C7197;
-import p136.C7520;
-import p161.AbstractC7637;
-import p175.AbstractC7734;
-import p251.ExecutorC8174;
-import p251.SharedPreferencesC8171;
-import p253.AbstractC8186;
-import p320.C8705;
-import p320.C8707;
-import p320.C8709;
-import p330.C8789;
-import p330.C8791;
-import p330.C8793;
-import p331.C8795;
-import p346.C8845;
-import p391.C9111;
-import top.suzhelan.qstory.hook.item.C5876;
-import top.suzhelan.qstory.hook.item.C5880;
+import p010.AbstractC6157;
+import p032.AbstractC6317;
+import p033.C6329;
+import p034.C6335;
+import p035.AbstractC6340;
+import p035.C6338;
+import p035.C6344;
+import p036.AbstractC6353;
+import p038.C6397;
+import p038.ViewOnClickListenerC6421;
+import p041.C6437;
+import p075.C6960;
+import p093.C7200;
+import p136.C7523;
+import p161.AbstractC7641;
+import p175.AbstractC7738;
+import p251.ExecutorC8177;
+import p251.SharedPreferencesC8175;
+import p253.AbstractC8189;
+import p320.C8708;
+import p320.C8710;
+import p320.C8712;
+import p330.C8792;
+import p330.C8794;
+import p330.C8798;
+import p331.C8799;
+import p346.C8849;
+import p391.C9114;
+import top.suzhelan.qstory.hook.item.C5872;
 import top.suzhelan.qstory.hook.item.C5919;
+import top.suzhelan.qstory.hook.item.C5922;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class RunnableC0099 implements Runnable {
 
@@ -140,7 +140,7 @@ public final /* synthetic */ class RunnableC0099 implements Runnable {
                     executorC0091.m322();
                 }
             case 1:
-                AbstractC7734.m13046((ViewOnAttachStateChangeListenerC1421) obj2, (LongSparseArray) obj);
+                AbstractC7738.m13059((ViewOnAttachStateChangeListenerC1421) obj2, (LongSparseArray) obj);
                 return;
             case 2:
                 ArrayList arrayList = (ArrayList) obj2;
@@ -178,27 +178,27 @@ public final /* synthetic */ class RunnableC0099 implements Runnable {
                 ((InterfaceC5367) obj2).mo10408((C5372) obj, C5175.f14739);
                 return;
             case 6:
-                C5919 c5919 = (C5919) obj2;
+                C5922 c5922 = (C5922) obj2;
                 String str = (String) obj;
                 try {
-                    long j = Long.parseLong(String.valueOf(c5919.f16103.m11807(0, AbstractC3056.m6668(-3540398666296872627L))));
+                    long j = Long.parseLong(String.valueOf(c5922.f16107.m11812(0, AbstractC3056.m6668(-3937662425495766439L))));
                     if (j > 0) {
                         TimeUnit.MILLISECONDS.sleep(j);
                     }
-                    String strSubstring = (String) c5919.f16103.m11807(null, AbstractC3056.m6668(-3540398726426414771L));
-                    if (strSubstring.endsWith(AbstractC3056.m6668(-3540397725699034803L))) {
+                    String strSubstring = (String) c5922.f16107.m11812(null, AbstractC3056.m6668(-3937662485625308583L));
+                    if (strSubstring.endsWith(AbstractC3056.m6668(-3937661407588517287L))) {
                         strSubstring = strSubstring.substring(0, strSubstring.length() - 1);
                     }
-                    List listAsList = Arrays.asList(strSubstring.split(AbstractC3056.m6668(-3540397734288969395L)));
+                    List listAsList = Arrays.asList(strSubstring.split(AbstractC3056.m6668(-3937661416178451879L)));
                     QQNTSendMsgUtils.sendText(QQSessionUtils.QQNT.getContact(2, str), (String) listAsList.get(new Random().nextInt(listAsList.size())));
                     return;
                 } catch (Exception e) {
-                    c5919.getExceptionCollectionToolInstance().m11799(e);
+                    c5922.getExceptionCollectionToolInstance().m11804(e);
                     return;
                 }
             case 7:
                 try {
-                    ((C5876) obj2).m11221((LinearLayout) obj);
+                    ((C5872) obj2).m11222((LinearLayout) obj);
                     return;
                 } catch (Exception unused) {
                     return;
@@ -208,33 +208,33 @@ public final /* synthetic */ class RunnableC0099 implements Runnable {
                 C0763 c0763 = (C0763) obj;
                 try {
                     Update.detectUpdates();
-                    new Handler(Looper.getMainLooper()).post(new RunnableC0099(c0002, 9, C6957.m12247()));
+                    new Handler(Looper.getMainLooper()).post(new RunnableC0099(c0002, 9, C6960.m12246()));
                     return;
                 } catch (Exception unused2) {
                     new Handler(Looper.getMainLooper()).post(new RunnableC1107(c0763, 15));
                     return;
                 }
             case 9:
-                ((C0002) obj2).invoke((C8795) obj);
+                ((C0002) obj2).invoke((C8799) obj);
                 return;
             case 10:
-                C6129 c6129 = C6129.f16714;
-                int i2 = ((C6140) obj).f16739;
-                c6129.getClass();
-                C6129.m11526(i2, (C6147) obj2);
+                C6132 c6132 = C6132.f16715;
+                int i2 = ((C6143) obj).f16740;
+                c6132.getClass();
+                C6132.m11526(i2, (C6150) obj2);
                 return;
             case 11:
-                C6325 c6325 = (C6325) obj2;
+                C6329 c6329 = (C6329) obj2;
                 RunnableC0099 runnableC0099 = (RunnableC0099) obj;
                 try {
-                    String str2 = AbstractC3932.m8321(AbstractC3056.m6668(-3540471109510254259L)) + AbstractC3056.m6668(-3540499374690029235L) + c6325.f17440;
-                    if (c6325.f17440.equals(AbstractC8186.m13680(new File(str2)))) {
-                        c6325.f17442 = str2;
+                    String str2 = AbstractC3932.m8321(AbstractC3056.m6668(-3937590274340160935L)) + AbstractC3056.m6668(-3937561854541563303L) + c6329.f17442;
+                    if (c6329.f17442.equals(AbstractC8189.m13681(new File(str2)))) {
+                        c6329.f17444 = str2;
                         new Handler(Looper.getMainLooper()).post(runnableC0099);
                     } else {
                         new File(str2).delete();
-                        AbstractC6350.m11904(c6325.f17439, str2);
-                        c6325.f17442 = str2;
+                        AbstractC6353.m11903(c6329.f17441, str2);
+                        c6329.f17444 = str2;
                         new Handler(Looper.getMainLooper()).post(runnableC0099);
                     }
                     return;
@@ -243,102 +243,102 @@ public final /* synthetic */ class RunnableC0099 implements Runnable {
                     return;
                 }
             case 12:
-                ((C3061) ComponentCallbacks2C3057.m6720(AbstractC6336.f17458).m6754(new File(((C6325) obj2).f17442)).m6554()).m6744((ImageView) obj);
+                ((C3061) ComponentCallbacks2C3057.m6720(AbstractC6340.f17460).m6754(new File(((C6329) obj2).f17444)).m6554()).m6744((ImageView) obj);
                 return;
             case 13:
                 Throwable th = (Throwable) obj;
-                String str3 = ((C6333) obj2).f17454;
+                String str3 = ((C6338) obj2).f17457;
                 if (new File(str3).length() > 2097152) {
                     AbstractC0455.m1161(new File(str3));
                 }
-                AbstractC0455.m1145(str3, AbstractC6154.m11570(th), true);
-                AbstractC6154.m11572(AbstractC3056.m6668(-3540505495018426035L));
+                AbstractC0455.m1145(str3, AbstractC6157.m11570(th), true);
+                AbstractC6157.m11572(AbstractC3056.m6668(-3937553672628864423L));
                 return;
             case 14:
                 Throwable th2 = (Throwable) obj;
-                String str4 = ((C6341) obj2).f17469;
+                String str4 = ((C6344) obj2).f17471;
                 if (new File(str4).length() > 2097152) {
                     AbstractC0455.m1161(new File(str4));
                 }
-                AbstractC0455.m1145(str4, AbstractC6154.m11570(th2), true);
-                AbstractC6154.m11572(AbstractC3056.m6668(-3540507277429853875L));
+                AbstractC0455.m1145(str4, AbstractC6157.m11570(th2), true);
+                AbstractC6157.m11572(AbstractC3056.m6668(-3937569207525574055L));
                 return;
             case 15:
-                ViewOnClickListenerC6418 viewOnClickListenerC6418 = (ViewOnClickListenerC6418) obj2;
+                ViewOnClickListenerC6421 viewOnClickListenerC6421 = (ViewOnClickListenerC6421) obj2;
                 String str5 = (String) ((View) obj).getTag();
-                String string = viewOnClickListenerC6418.f17584.getText().toString();
+                String string = viewOnClickListenerC6421.f17585.getText().toString();
                 if (string.isEmpty()) {
-                    string = AbstractC3056.m6668(-3540530813850635955L);
+                    string = AbstractC3056.m6668(-3937580718037927335L);
                 }
                 try {
-                    viewOnClickListenerC6418.f17585.dismiss();
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540531148858085043L));
-                    String str6 = AbstractC3056.m6668(-3540531604124618419L) + URLEncoder.encode(str5) + AbstractC3056.m6668(-3540531475275599539L) + URLEncoder.encode(string);
-                    String strM11903 = AbstractC6350.m11903(str6);
-                    AbstractC6154.m11573(str6 + AbstractC3056.m6668(-3540531397966188211L) + strM11903, AbstractC3056.m6668(-3540531436620893875L));
-                    QQNTSendMsgUtils.sendCard(QQSessionUtils.getCurrentContact(), strM11903);
+                    viewOnClickListenerC6421.f17586.dismiss();
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937580503289562535L));
+                    String str6 = AbstractC3056.m6668(-3937580340080805287L) + URLEncoder.encode(str5) + AbstractC3056.m6668(-3937580211231786407L) + URLEncoder.encode(string);
+                    String strM11902 = AbstractC6353.m11902(str6);
+                    AbstractC6157.m11573(str6 + AbstractC3056.m6668(-3937580133922375079L) + strM11902, AbstractC3056.m6668(-3937580232706622887L));
+                    QQNTSendMsgUtils.sendCard(QQSessionUtils.getCurrentContact(), strM11902);
                     return;
                 } catch (Exception e2) {
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540531385081286323L) + e2);
-                    String strM6668 = AbstractC3056.m6668(-3540531436620893875L);
-                    String str7 = AbstractC6154.f16778;
-                    AbstractC6154.m11574(strM6668, e2.toString(), e2, true);
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937580112447538599L) + e2);
+                    String strM6668 = AbstractC3056.m6668(-3937580232706622887L);
+                    String str7 = AbstractC6157.f16779;
+                    AbstractC6157.m11574(strM6668, e2.toString(), e2, true);
                     return;
                 }
             case 16:
                 String str8 = (String) obj;
                 try {
-                    AbstractC0455.m1170((String) obj2, C6394.f17548 + str8);
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540491480540139187L) + str8);
+                    AbstractC0455.m1170((String) obj2, C6397.f17549 + str8);
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937620480845153703L) + str8);
                     return;
                 } catch (Exception e3) {
-                    C5880.m11235(e3);
+                    C5919.m11252(e3);
                     return;
                 }
             case 17:
-                C6434 c6434 = (C6434) obj2;
-                String str9 = c6434.f17642;
-                String str10 = c6434.f17641;
-                String str11 = c6434.f17640;
-                String str12 = c6434.f17639;
-                String str13 = c6434.f17638;
-                String str14 = c6434.f17637;
-                String str15 = c6434.f17643;
+                C6437 c6437 = (C6437) obj2;
+                String str9 = c6437.f17643;
+                String str10 = c6437.f17642;
+                String str11 = c6437.f17641;
+                String str12 = c6437.f17640;
+                String str13 = c6437.f17639;
+                String str14 = c6437.f17638;
+                String str15 = c6437.f17644;
                 try {
-                    String strM66682 = AbstractC3056.m6668(-3540482912080383667L);
+                    String strM66682 = AbstractC3056.m6668(-3937611422759126439L);
                     Class cls = Long.TYPE;
-                    long jLongValue = ((Long) AbstractC6313.m11826(cls, strM66682, obj)).longValue();
-                    long jLongValue2 = ((Long) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540482851950841523L), obj)).longValue();
+                    long jLongValue = ((Long) AbstractC6317.m11831(cls, strM66682, obj)).longValue();
+                    long jLongValue2 = ((Long) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937611362629584295L), obj)).longValue();
                     StringBuilder sb = new StringBuilder();
-                    sb.append(AbstractC3056.m6668(-3540481000819936947L));
+                    sb.append(AbstractC3056.m6668(-3937613368379311527L));
                     sb.append(str9);
-                    sb.append(AbstractC3056.m6668(-3540482826181037747L));
+                    sb.append(AbstractC3056.m6668(-3937611268140303783L));
                     sb.append(str10);
-                    sb.append(AbstractC3056.m6668(-3540481103899152051L));
+                    sb.append(AbstractC3056.m6668(-3937612852983236007L));
                     sb.append(str11);
-                    sb.append(AbstractC3056.m6668(-3540483616455020211L));
+                    sb.append(AbstractC3056.m6668(-3937612676889576871L));
                     sb.append(str12);
-                    sb.append(AbstractC3056.m6668(-3540473626361089715L));
-                    sb.append(str13.length() > 12 ? AbstractC3056.m6668(-3540499731172314803L) : AbstractC3056.m6668(-3540463245425135283L));
-                    sb.append(AbstractC3056.m6668(-3540483577800314547L));
+                    sb.append(AbstractC3056.m6668(-3937602686795646375L));
+                    sb.append(str13.length() > 12 ? AbstractC3056.m6668(-3937561652678100391L) : AbstractC3056.m6668(-3937595612984509863L));
+                    sb.append(AbstractC3056.m6668(-3937612578105329063L));
                     sb.append(1);
-                    sb.append(AbstractC3056.m6668(-3540482714511888051L));
+                    sb.append(AbstractC3056.m6668(-3937611225190630823L));
                     sb.append(URLEncoder.encode(str14));
-                    sb.append(AbstractC3056.m6668(-3540483526260706995L));
+                    sb.append(AbstractC3056.m6668(-3937612595285198247L));
                     sb.append(str10);
-                    sb.append(AbstractC3056.m6668(-3540483895627894451L));
+                    sb.append(AbstractC3056.m6668(-3937612346177095079L));
                     sb.append(URLEncoder.encode(Hook_cookie.getName(str15)));
-                    sb.append(AbstractC3056.m6668(-3540474090217557683L));
+                    sb.append(AbstractC3056.m6668(-3937602532176823719L));
                     sb.append(str13);
-                    sb.append(AbstractC3056.m6668(-3540483865563123379L));
+                    sb.append(AbstractC3056.m6668(-3937612376241866151L));
                     sb.append(str15);
-                    sb.append(AbstractC3056.m6668(-3540483225612996275L));
+                    sb.append(AbstractC3056.m6668(-3937611126406383015L));
                     sb.append(jLongValue);
-                    sb.append(AbstractC3056.m6668(-3540483204138159795L));
+                    sb.append(AbstractC3056.m6668(-3937611165061088679L));
                     byte[] bytes = str14.getBytes(StandardCharsets.UTF_8);
                     byte[] bArr = new byte[1024];
                     try {
-                        messageDigest = MessageDigest.getInstance(AbstractC3056.m6668(-3540497811321933491L));
+                        messageDigest = MessageDigest.getInstance(AbstractC3056.m6668(-3937560909648758183L));
                         byteArrayInputStream = new ByteArrayInputStream(bytes);
                     } catch (Exception e4) {
                         e4.printStackTrace();
@@ -352,99 +352,99 @@ public final /* synthetic */ class RunnableC0099 implements Runnable {
                             upperCase = new BigInteger(1, messageDigest.digest()).toString(16).toUpperCase();
                         }
                         sb.append(upperCase.toLowerCase(Locale.ROOT));
-                        sb.append(AbstractC3056.m6668(-3540483144008617651L));
+                        sb.append(AbstractC3056.m6668(-3937611036212069799L));
                         sb.append(jLongValue2);
-                        C6331.m11889(sb.toString(), str13);
+                        C6335.m11894(sb.toString(), str13);
                         return;
                     }
                 } catch (Exception e5) {
-                    Log.d(AbstractC3056.m6668(-3540483118238813875L), String.valueOf(e5));
+                    Log.d(AbstractC3056.m6668(-3937611079161742759L), String.valueOf(e5));
                     return;
                 }
             case 18:
-                ((C5443) obj2).m10533((C7197) obj);
+                ((C5443) obj2).m10533((C7200) obj);
                 return;
             case 19:
-                ((C7520) obj2).f20397.accept((C2597) obj);
+                ((C7523) obj2).f20398.accept((C2597) obj);
                 return;
             case 20:
                 Violation violation = (Violation) obj;
                 Log.e("FragmentStrictMode", "Policy violation with PENALTY_DEATH in ".concat((String) obj2), violation);
                 throw violation;
             case 21:
-                ((AbstractC7637) obj2).mo735((Typeface) obj);
+                ((AbstractC7641) obj2).mo735((Typeface) obj);
                 return;
             case 22:
-                SharedPreferencesC8171 sharedPreferencesC8171 = (SharedPreferencesC8171) obj2;
-                AbstractC3065.m6832(new File(sharedPreferencesC8171.f22520 + sharedPreferencesC8171.f22519, (String) obj));
+                SharedPreferencesC8175 sharedPreferencesC8175 = (SharedPreferencesC8175) obj2;
+                AbstractC3065.m6832(new File(sharedPreferencesC8175.f22522 + sharedPreferencesC8175.f22521, (String) obj));
                 return;
             case 23:
-                ExecutorC8174 executorC8174 = (ExecutorC8174) obj2;
+                ExecutorC8177 executorC8177 = (ExecutorC8177) obj2;
                 try {
                     ((Runnable) obj).run();
                     return;
                 } finally {
-                    executorC8174.m13647();
+                    executorC8177.m13648();
                 }
             case 24:
-                int i4 = C8709.f24571;
-                C9111 c9111 = ((C8709) obj2).f24573;
-                HashSet hashSet = new HashSet(c9111.m14641(String.class, AbstractC3056.m6668(-3540414652165148339L)));
+                int i4 = C8712.f24573;
+                C9114 c9114 = ((C8712) obj2).f24575;
+                HashSet hashSet = new HashSet(c9114.m14643(String.class, AbstractC3056.m6668(-3937679442156193191L)));
                 ArrayList arrayList2 = new ArrayList(hashSet);
                 for (String str16 : (List) obj) {
                     if (!hashSet.contains(str16)) {
-                        C8845.m14479(str16, QQEnvTool.getCurrentUin());
+                        C8849.m14483(str16, QQEnvTool.getCurrentUin());
                         arrayList2.add(str16);
                     }
                 }
-                c9111.m14638(arrayList2, AbstractC3056.m6668(-3540414652165148339L));
+                c9114.m14640(arrayList2, AbstractC3056.m6668(-3937679442156193191L));
                 return;
             case 25:
-                C9111 c91112 = ((C8707) obj2).f24567;
-                ArrayList arrayListM14641 = c91112.m14641(String.class, AbstractC3056.m6668(-3540414652165148339L));
+                C9114 c91142 = ((C8710) obj2).f24569;
+                ArrayList arrayListM14643 = c91142.m14643(String.class, AbstractC3056.m6668(-3937679442156193191L));
                 for (String str17 : (List) obj) {
-                    if (!arrayListM14641.contains(str17)) {
-                        C8845.m14479(str17, QQEnvTool.getCurrentUin());
-                        arrayListM14641.add(str17);
+                    if (!arrayListM14643.contains(str17)) {
+                        C8849.m14483(str17, QQEnvTool.getCurrentUin());
+                        arrayListM14643.add(str17);
                     }
                 }
-                c91112.m14638(arrayListM14641, AbstractC3056.m6668(-3540414652165148339L));
+                c91142.m14640(arrayListM14643, AbstractC3056.m6668(-3937679442156193191L));
                 return;
             case 26:
-                C9111 c91113 = ((C8705) obj2).f24563;
-                ArrayList arrayListM146412 = c91113.m14641(String.class, AbstractC3056.m6668(-3540414652165148339L));
+                C9114 c91143 = ((C8708) obj2).f24565;
+                ArrayList arrayListM146432 = c91143.m14643(String.class, AbstractC3056.m6668(-3937679442156193191L));
                 for (String str18 : (List) obj) {
-                    if (!arrayListM146412.contains(str18)) {
-                        C8845.m14479(str18, QQEnvTool.getCurrentUin());
-                        arrayListM146412.add(str18);
+                    if (!arrayListM146432.contains(str18)) {
+                        C8849.m14483(str18, QQEnvTool.getCurrentUin());
+                        arrayListM146432.add(str18);
                     }
                 }
-                c91113.m14638(arrayListM146412, AbstractC3056.m6668(-3540414652165148339L));
+                c91143.m14640(arrayListM146432, AbstractC3056.m6668(-3937679442156193191L));
                 return;
             case 27:
-                C8791 c8791 = (C8791) obj2;
+                C8794 c8794 = (C8794) obj2;
                 XC_MethodHook.MethodHookParam methodHookParam = (XC_MethodHook.MethodHookParam) obj;
-                HashMap map = C8791.f24745;
+                HashMap map = C8794.f24747;
                 if (((Boolean) methodHookParam.args[0]).booleanValue()) {
-                    c8791.m14445((Activity) methodHookParam.thisObject, true);
+                    c8794.m14447((Activity) methodHookParam.thisObject, true);
                     return;
                 }
                 return;
             case 28:
-                C8789 c8789 = (C8789) obj2;
+                C8792 c8792 = (C8792) obj2;
                 XC_MethodHook.MethodHookParam methodHookParam2 = (XC_MethodHook.MethodHookParam) obj;
-                HashMap map2 = C8789.f24741;
+                HashMap map2 = C8792.f24743;
                 if (((Boolean) methodHookParam2.args[0]).booleanValue()) {
-                    c8789.m14444((Activity) methodHookParam2.thisObject, true);
+                    c8792.m14446((Activity) methodHookParam2.thisObject, true);
                     return;
                 }
                 return;
             default:
-                C8793 c8793 = (C8793) obj2;
+                C8798 c8798 = (C8798) obj2;
                 XC_MethodHook.MethodHookParam methodHookParam3 = (XC_MethodHook.MethodHookParam) obj;
-                HashMap map3 = C8793.f24749;
+                HashMap map3 = C8798.f24754;
                 if (((Boolean) methodHookParam3.args[0]).booleanValue()) {
-                    c8793.m14446((Activity) methodHookParam3.thisObject, true);
+                    c8798.m14450((Activity) methodHookParam3.thisObject, true);
                     return;
                 }
                 return;

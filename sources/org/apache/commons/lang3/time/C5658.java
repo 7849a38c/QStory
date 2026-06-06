@@ -4,7 +4,7 @@ import java.io.IOException;
 import java.util.Calendar;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5658 implements InterfaceC5669 {
 
@@ -26,7 +26,7 @@ public final class C5658 implements InterfaceC5669 {
 
     @Override // org.apache.commons.lang3.time.InterfaceC5669
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo10986(Appendable appendable, int i) throws IOException {
+    public final void mo10987(Appendable appendable, int i) throws IOException {
         switch (this.f15564) {
             case 0:
                 FastDatePrinter.appendDigits(appendable, i);
@@ -46,23 +46,23 @@ public final class C5658 implements InterfaceC5669 {
 
     @Override // org.apache.commons.lang3.time.InterfaceC5652
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo10984(Calendar calendar, Appendable appendable) throws IOException {
+    public final void mo10985(Calendar calendar, Appendable appendable) throws IOException {
         switch (this.f15564) {
             case 0:
                 FastDatePrinter.appendDigits(appendable, calendar.get(2) + 1);
                 break;
             case 1:
-                mo10986(appendable, calendar.get(1) % 100);
+                mo10987(appendable, calendar.get(1) % 100);
                 break;
             default:
-                mo10986(appendable, calendar.get(2) + 1);
+                mo10987(appendable, calendar.get(2) + 1);
                 break;
         }
     }
 
     @Override // org.apache.commons.lang3.time.InterfaceC5652
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final int mo10985() {
+    public final int mo10986() {
         switch (this.f15564) {
         }
         return 2;

@@ -4,11 +4,11 @@ import androidx.collection.C0252;
 import androidx.compose.ui.AbstractC2128;
 import io.ktor.util.C4210;
 import kotlin.jvm.internal.AbstractC4394;
-import p210.AbstractC7931;
-import top.suzhelan.qstory.hook.item.C5880;
+import p210.AbstractC7935;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1788 extends AbstractC2128 {
 
@@ -46,12 +46,12 @@ public abstract class AbstractC1788 extends AbstractC2128 {
             AbstractC2128 abstractC21282 = interfaceC1787 instanceof AbstractC2128 ? (AbstractC2128) interfaceC1787 : null;
             AbstractC2128 abstractC21283 = abstractC21282 != null ? abstractC21282.f6283 : null;
             if (abstractC2128 != this.f6291 || !AbstractC4394.m8917(abstractC21283, this)) {
-                C5880.m11233("Cannot delegate to an already delegated node");
+                C5919.m11250("Cannot delegate to an already delegated node");
                 return null;
             }
         } else {
             if (abstractC2128.f6278) {
-                AbstractC7931.m13382("Cannot delegate to an already attached node");
+                AbstractC7935.m13395("Cannot delegate to an already attached node");
             }
             abstractC2128.mo3356(this.f6291);
             int i = this.f6290;
@@ -60,7 +60,7 @@ public abstract class AbstractC1788 extends AbstractC2128 {
             int i2 = this.f6290;
             int i3 = iM3362 & 2;
             if (i3 != 0 && (i2 & 2) != 0 && !(this instanceof InterfaceC1773)) {
-                AbstractC7931.m13382("Delegating to multiple LayoutModifierNodes without the delegating node implementing LayoutModifierNode itself is not allowed.\nDelegating Node: " + this + "\nDelegate Node: " + abstractC2128);
+                AbstractC7935.m13395("Delegating to multiple LayoutModifierNodes without the delegating node implementing LayoutModifierNode itself is not allowed.\nDelegating Node: " + this + "\nDelegate Node: " + abstractC2128);
             }
             abstractC2128.f6287 = this.f5225;
             this.f5225 = abstractC2128;
@@ -77,7 +77,7 @@ public abstract class AbstractC1788 extends AbstractC2128 {
                 abstractC2128.mo3352();
                 abstractC2128.mo3359();
                 if (!abstractC2128.f6278) {
-                    AbstractC7931.m13382("autoInvalidateInsertedNode called on unattached node");
+                    AbstractC7935.m13395("autoInvalidateInsertedNode called on unattached node");
                 }
                 AbstractC1793.m3367(abstractC2128, -1, 1);
             }
@@ -154,7 +154,7 @@ public abstract class AbstractC1788 extends AbstractC2128 {
                 if (z) {
                     C0252 c0252 = AbstractC1793.f5233;
                     if (!z) {
-                        AbstractC7931.m13382("autoInvalidateRemovedNode called on unattached node");
+                        AbstractC7935.m13395("autoInvalidateRemovedNode called on unattached node");
                     }
                     AbstractC1793.m3367(abstractC21282, -1, 2);
                     abstractC21282.mo3355();

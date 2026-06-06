@@ -15,12 +15,12 @@ import kotlin.reflect.jvm.internal.impl.types.checker.InterfaceC4850;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
 import kotlin.text.AbstractC5143;
 import net.bytebuddy.pool.TypePool;
-import p071.AbstractC6909;
-import p082.C7031;
-import p098.C7236;
+import p071.AbstractC6912;
+import p082.C7034;
+import p098.C7239;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.kotlin.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4651 implements InterfaceC4828 {
 
@@ -120,13 +120,13 @@ public final class C4651 implements InterfaceC4828 {
         abstractC4877.getClass();
         abstractC48772.getClass();
         if (!str.equals("kotlin.jvm.PlatformType")) {
-            return C7236.m12444(ErrorTypeKind.ERROR_FLEXIBLE_TYPE, str, abstractC4877.toString(), abstractC48772.toString());
+            return C7239.m12443(ErrorTypeKind.ERROR_FLEXIBLE_TYPE, str, abstractC4877.toString(), abstractC48772.toString());
         }
-        if (!protoBuf$Type.hasExtension(AbstractC6909.f18431)) {
+        if (!protoBuf$Type.hasExtension(AbstractC6912.f18432)) {
             return AbstractC4892.m9815(abstractC4877, abstractC48772);
         }
-        C7031 c7031 = new C7031(abstractC4877, abstractC48772);
+        C7034 c7034 = new C7034(abstractC4877, abstractC48772);
         InterfaceC4850.f14129.m9608(abstractC4877, abstractC48772);
-        return c7031;
+        return c7034;
     }
 }

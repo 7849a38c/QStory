@@ -9,11 +9,11 @@ import androidx.compose.ui.node.C1771;
 import androidx.compose.ui.unit.LayoutDirection;
 import io.ktor.util.C4210;
 import java.util.Map;
-import p052.InterfaceC6554;
-import p210.AbstractC7931;
+import p052.InterfaceC6557;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC1659 {
 
@@ -29,25 +29,25 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
         return this.f4942.f5258.f5099;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏 */
     public final float mo1322(float f) {
         return f / this.f4942.mo1246();
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪 */
     public final float mo1323(int i) {
         return this.f4942.mo1323(i);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪 */
     public final long mo1324(float f) {
         return this.f4942.mo1324(f);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰苏世 */
     public final float mo1325(long j) {
         return this.f4942.mo1325(j);
@@ -59,7 +59,7 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
         C1771 c1771;
         C1748 c1748 = this.f4942.f5258.f5119;
         if (c1748 == null) {
-            AbstractC7931.m13383("Error: Requesting LookaheadScopeCoordinates is not permitted from outside of a LookaheadScope.");
+            AbstractC7935.m13396("Error: Requesting LookaheadScopeCoordinates is not permitted from outside of a LookaheadScope.");
             C4210.m8612();
             return null;
         }
@@ -81,36 +81,36 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
             AbstractC1745 abstractC1745Mo3275 = ((AbstractC1794) interfaceC1695).mo3275();
             return (abstractC1745Mo3275 == null || (c1663 = abstractC1745Mo3275.f5059) == null) ? interfaceC1695 : c1663;
         }
-        AbstractC7931.m13383("Unsupported LayoutCoordinates");
+        AbstractC7935.m13396("Unsupported LayoutCoordinates");
         C4210.m8612();
         return null;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return this.f4942.mo1246();
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
     public final long mo1329(long j) {
         return this.f4942.mo1329(j);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲 */
     public final long mo1330(float f) {
         return this.f4942.mo1330(f);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
     public final float mo1331(long j) {
         return this.f4942.mo1331(j);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏兰哲世楪 */
     public final long mo1332(long j) {
         return this.f4942.mo1332(j);
@@ -118,11 +118,11 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
 
     @Override // androidx.compose.ui.layout.InterfaceC1653
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪 */
-    public final InterfaceC1657 mo1485(int i, int i2, Map map, InterfaceC6554 interfaceC6554) {
-        return this.f4942.mo1486(i, i2, map, null, interfaceC6554);
+    public final InterfaceC1657 mo1485(int i, int i2, Map map, InterfaceC6557 interfaceC6557) {
+        return this.f4942.mo1486(i, i2, map, null, interfaceC6557);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏哲兰楪世 */
     public final int mo1333(float f) {
         return this.f4942.mo1333(f);
@@ -130,14 +130,14 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
 
     @Override // androidx.compose.ui.layout.InterfaceC1653
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰 */
-    public final InterfaceC1657 mo1486(int i, int i2, Map map, InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542) {
+    public final InterfaceC1657 mo1486(int i, int i2, Map map, InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572) {
         if ((i & (-16777216)) != 0 || ((-16777216) & i2) != 0) {
-            AbstractC7931.m13382("Size(" + i + " x " + i2 + ") is out of range. Each dimension must be between 0 and 16777215.");
+            AbstractC7935.m13395("Size(" + i + " x " + i2 + ") is out of range. Each dimension must be between 0 and 16777215.");
         }
-        return new C1685(i, i2, map, interfaceC6554, interfaceC65542, this, 0);
+        return new C1685(i, i2, map, interfaceC6557, interfaceC65572, this, 0);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return this.f4942.mo1247();
@@ -149,7 +149,7 @@ public final class C1684 implements InterfaceC1686, InterfaceC1653, InterfaceC16
         return false;
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世 */
     public final float mo1334(float f) {
         return this.f4942.mo1246() * f;

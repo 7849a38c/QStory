@@ -1,10 +1,10 @@
 package androidx.compose.ui.text.input;
 
 import androidx.activity.AbstractC0053;
-import p195.AbstractC7829;
+import p195.AbstractC7833;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2007 implements InterfaceC2005 {
 
@@ -20,7 +20,7 @@ public final class C2007 implements InterfaceC2005 {
         if (i >= 0 && i2 >= 0) {
             return;
         }
-        AbstractC7829.m13157("Expected lengthBeforeCursor and lengthAfterCursor to be non-negative, were " + i + " and " + i2 + " respectively.");
+        AbstractC7833.m13170("Expected lengthBeforeCursor and lengthAfterCursor to be non-negative, were " + i + " and " + i2 + " respectively.");
     }
 
     public final boolean equals(Object obj) {

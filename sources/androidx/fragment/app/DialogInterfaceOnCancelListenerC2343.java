@@ -15,12 +15,12 @@ import androidx.lifecycle.AbstractC2375;
 import androidx.lifecycle.C2374;
 import androidx.lifecycle.C2376;
 import com.davemorrissey.labs.subscaleview.R;
-import p007.AbstractC6133;
-import p392.AbstractC9121;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p392.AbstractC9124;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class DialogInterfaceOnCancelListenerC2343 extends AbstractComponentCallbacksC2338 implements DialogInterface.OnCancelListener, DialogInterface.OnDismissListener {
 
@@ -133,7 +133,7 @@ public class DialogInterfaceOnCancelListenerC2343 extends AbstractComponentCallb
             AbstractC2313 abstractC2313M4449 = m4449();
             int i = this.f6930;
             if (i < 0) {
-                C5880.m11230(AbstractC6133.m11556(i, "Bad id: "));
+                C5919.m11249(AbstractC6136.m11556(i, "Bad id: "));
                 return;
             } else {
                 abstractC2313M4449.m4382(new C2314(abstractC2313M4449, i), z);
@@ -153,7 +153,7 @@ public class DialogInterfaceOnCancelListenerC2343 extends AbstractComponentCallb
 
     @Override // androidx.fragment.app.AbstractComponentCallbacksC2338
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC9121 mo4435() {
+    public final AbstractC9124 mo4435() {
         return new C2339(this, new C2341(this));
     }
 
@@ -167,7 +167,7 @@ public class DialogInterfaceOnCancelListenerC2343 extends AbstractComponentCallb
         C2374 c2374 = this.f6913;
         c2374.getClass();
         AbstractC2375.m4482("removeObserver");
-        C2376 c2376 = (C2376) c2374.f7002.mo13074(this.f6932);
+        C2376 c2376 = (C2376) c2374.f7002.mo13087(this.f6932);
         if (c2376 == null) {
             return;
         }

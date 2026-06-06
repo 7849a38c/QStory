@@ -1,277 +1,248 @@
 package p192;
 
-import android.app.Activity;
 import android.content.Context;
-import android.content.ContextWrapper;
 import android.content.res.ColorStateList;
-import android.content.res.TypedArray;
-import android.content.res.XmlResourceParser;
-import android.util.AttributeSet;
+import android.graphics.PorterDuff;
 import android.util.Log;
-import android.util.Xml;
 import android.view.InflateException;
 import android.view.Menu;
-import android.view.MenuInflater;
-import android.view.SubMenu;
-import androidx.appcompat.widget.AbstractC0216;
-import bsh.C2632;
-import java.io.IOException;
-import net.bytebuddy.jar.asm.Opcodes;
-import org.xmlpull.v1.XmlPullParser;
-import org.xmlpull.v1.XmlPullParserException;
-import p162.AbstractC7648;
-import p188.AbstractC7768;
-import p190.ActionProviderVisibilityListenerC7787;
-import p190.MenuC7797;
+import android.view.MenuItem;
+import android.view.View;
+import java.lang.reflect.Constructor;
+import p007.AbstractC6136;
+import p163.InterfaceMenuItemC7660;
+import p190.ActionProviderVisibilityListenerC7791;
+import p190.C7799;
+import p190.MenuItemC7792;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7812 extends MenuInflater {
+public final class C7812 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final Class[] f21327;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public CharSequence f21297;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final Class[] f21328;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public CharSequence f21298;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public Object f21329;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public ActionProviderVisibilityListenerC7791 f21299;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public String f21300;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final /* synthetic */ C7816 f21301;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Menu f21307;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public boolean f21308;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public boolean f21309;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public int f21310;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public String f21311;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public boolean f21312;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public int f21313;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public char f21314;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public int f21315;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public int f21316;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public int f21317;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+    public int f21318;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public char f21319;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public boolean f21320;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public CharSequence f21322;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public CharSequence f21323;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public int f21324;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public int f21325;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public ColorStateList f21296 = null;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public PorterDuff.Mode f21295 = null;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public int f21306 = 0;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final Context f21330;
+    public int f21305 = 0;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object[] f21331;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public int f21304 = 0;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object[] f21332;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public int f21303 = 0;
 
-    static {
-        Class[] clsArr = {Context.class};
-        f21328 = clsArr;
-        f21327 = clsArr;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public boolean f21302 = true;
 
-    public C7812(Context context) {
-        super(context);
-        this.f21330 = context;
-        Object[] objArr = {context};
-        this.f21332 = objArr;
-        this.f21331 = objArr;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public boolean f21321 = true;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static Object m13137(Object obj) {
-        return (!(obj instanceof Activity) && (obj instanceof ContextWrapper)) ? m13137(((ContextWrapper) obj).getBaseContext()) : obj;
-    }
-
-    @Override // android.view.MenuInflater
-    public final void inflate(int i, Menu menu) {
-        if (!(menu instanceof MenuC7797)) {
-            super.inflate(i, menu);
-            return;
-        }
-        XmlResourceParser layout = null;
-        boolean z = false;
-        try {
-            try {
-                layout = this.f21330.getResources().getLayout(i);
-                AttributeSet attributeSetAsAttributeSet = Xml.asAttributeSet(layout);
-                if (menu instanceof MenuC7797) {
-                    MenuC7797 menuC7797 = (MenuC7797) menu;
-                    if (!menuC7797.f21261) {
-                        menuC7797.m13118();
-                        z = true;
-                    }
-                }
-                m13138(layout, attributeSetAsAttributeSet, menu);
-                if (z) {
-                    ((MenuC7797) menu).m13120();
-                }
-                layout.close();
-            } catch (IOException e) {
-                throw new InflateException("Error inflating menu XML", e);
-            } catch (XmlPullParserException e2) {
-                throw new InflateException("Error inflating menu XML", e2);
-            }
-        } catch (Throwable th) {
-            if (z) {
-                ((MenuC7797) menu).m13120();
-            }
-            if (layout != null) {
-                layout.close();
-            }
-            throw th;
-        }
+    public C7812(C7816 c7816, Menu menu) {
+        this.f21301 = c7816;
+        this.f21307 = menu;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m13138(XmlPullParser xmlPullParser, AttributeSet attributeSet, Menu menu) throws XmlPullParserException, IOException {
-        int i;
-        XmlPullParser xmlPullParser2;
-        ColorStateList colorStateList;
-        int resourceId;
-        C7808 c7808 = new C7808(this, menu);
-        int eventType = xmlPullParser.getEventType();
-        while (true) {
-            i = 2;
-            if (eventType == 2) {
-                String name = xmlPullParser.getName();
-                if (!name.equals("menu")) {
-                    C2632.m5294("Expecting menu, got ".concat(name));
-                    return;
-                }
-                eventType = xmlPullParser.next();
-            } else {
-                eventType = xmlPullParser.next();
-                if (eventType == 1) {
-                    break;
-                }
-            }
-        }
+    public final void m13145(MenuItem menuItem) {
+        C7816 c7816 = this.f21301;
+        Context context = c7816.f21332;
         boolean z = false;
-        boolean z2 = false;
-        String str = null;
-        while (!z) {
-            if (eventType == 1) {
-                C2632.m5294("Unexpected end of document");
+        menuItem.setChecked(this.f21309).setVisible(this.f21308).setEnabled(this.f21312).setCheckable(this.f21317 >= 1).setTitleCondensed(this.f21323).setIcon(this.f21315);
+        int i = this.f21313;
+        if (i >= 0) {
+            menuItem.setShowAsAction(i);
+        }
+        if (this.f21300 != null) {
+            if (context.isRestricted()) {
+                C5919.m11250("The android:onClick attribute cannot be used within a restricted context");
                 return;
             }
-            Menu menu2 = c7808.f21305;
-            if (eventType != i) {
-                if (eventType != 3) {
-                    xmlPullParser2 = xmlPullParser;
-                    z = z;
-                } else {
-                    String name2 = xmlPullParser.getName();
-                    if (z2 && name2.equals(str)) {
-                        xmlPullParser2 = xmlPullParser;
-                        z2 = false;
-                        str = null;
-                    } else {
-                        if (name2.equals("group")) {
-                            c7808.f21304 = 0;
-                            c7808.f21303 = 0;
-                            c7808.f21302 = 0;
-                            c7808.f21301 = 0;
-                            c7808.f21300 = true;
-                            c7808.f21319 = true;
-                        } else if (name2.equals("item")) {
-                            if (!c7808.f21318) {
-                                ActionProviderVisibilityListenerC7787 actionProviderVisibilityListenerC7787 = c7808.f21297;
-                                if (actionProviderVisibilityListenerC7787 == null || !actionProviderVisibilityListenerC7787.f21199.hasSubMenu()) {
-                                    c7808.f21318 = true;
-                                    c7808.m13132(menu2.add(c7808.f21304, c7808.f21322, c7808.f21323, c7808.f21320));
-                                } else {
-                                    c7808.f21318 = true;
-                                    c7808.m13132(menu2.addSubMenu(c7808.f21304, c7808.f21322, c7808.f21323, c7808.f21320).getItem());
-                                }
-                            }
-                        } else if (name2.equals("menu")) {
-                            xmlPullParser2 = xmlPullParser;
-                            z = true;
-                        }
-                        xmlPullParser2 = xmlPullParser;
-                        z = z;
-                    }
-                }
-                eventType = xmlPullParser2.next();
-                i = 2;
-                z = z;
-                z2 = z2;
-            } else {
-                if (!z2) {
-                    String name3 = xmlPullParser.getName();
-                    boolean zEquals = name3.equals("group");
-                    Context context = this.f21330;
-                    if (zEquals) {
-                        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7768.f21102);
-                        c7808.f21304 = typedArrayObtainStyledAttributes.getResourceId(1, 0);
-                        c7808.f21303 = typedArrayObtainStyledAttributes.getInt(3, 0);
-                        c7808.f21302 = typedArrayObtainStyledAttributes.getInt(4, 0);
-                        c7808.f21301 = typedArrayObtainStyledAttributes.getInt(5, 0);
-                        c7808.f21300 = typedArrayObtainStyledAttributes.getBoolean(2, true);
-                        c7808.f21319 = typedArrayObtainStyledAttributes.getBoolean(0, true);
-                        typedArrayObtainStyledAttributes.recycle();
-                    } else {
-                        if (name3.equals("item")) {
-                            TypedArray typedArrayObtainStyledAttributes2 = context.obtainStyledAttributes(attributeSet, AbstractC7768.f21099);
-                            c7808.f21322 = typedArrayObtainStyledAttributes2.getResourceId(2, 0);
-                            c7808.f21323 = (typedArrayObtainStyledAttributes2.getInt(5, c7808.f21303) & Opcodes.V_PREVIEW) | (typedArrayObtainStyledAttributes2.getInt(6, c7808.f21302) & com.android.dx.io.Opcodes.MAX_VALUE);
-                            c7808.f21320 = typedArrayObtainStyledAttributes2.getText(7);
-                            c7808.f21321 = typedArrayObtainStyledAttributes2.getText(8);
-                            c7808.f21313 = typedArrayObtainStyledAttributes2.getResourceId(0, 0);
-                            String string = typedArrayObtainStyledAttributes2.getString(9);
-                            c7808.f21312 = string == null ? (char) 0 : string.charAt(0);
-                            c7808.f21316 = typedArrayObtainStyledAttributes2.getInt(16, 4096);
-                            String string2 = typedArrayObtainStyledAttributes2.getString(10);
-                            c7808.f21317 = string2 == null ? (char) 0 : string2.charAt(0);
-                            c7808.f21314 = typedArrayObtainStyledAttributes2.getInt(20, 4096);
-                            if (typedArrayObtainStyledAttributes2.hasValue(11)) {
-                                c7808.f21315 = typedArrayObtainStyledAttributes2.getBoolean(11, false) ? 1 : 0;
-                            } else {
-                                c7808.f21315 = c7808.f21301;
-                            }
-                            c7808.f21307 = typedArrayObtainStyledAttributes2.getBoolean(3, false);
-                            c7808.f21306 = typedArrayObtainStyledAttributes2.getBoolean(4, c7808.f21300);
-                            c7808.f21310 = typedArrayObtainStyledAttributes2.getBoolean(1, c7808.f21319);
-                            c7808.f21311 = typedArrayObtainStyledAttributes2.getInt(21, -1);
-                            c7808.f21298 = typedArrayObtainStyledAttributes2.getString(12);
-                            c7808.f21308 = typedArrayObtainStyledAttributes2.getResourceId(13, 0);
-                            c7808.f21309 = typedArrayObtainStyledAttributes2.getString(15);
-                            String string3 = typedArrayObtainStyledAttributes2.getString(14);
-                            boolean z3 = string3 != null;
-                            if (z3 && c7808.f21308 == 0 && c7808.f21309 == null) {
-                                c7808.f21297 = (ActionProviderVisibilityListenerC7787) c7808.m13133(string3, f21327, this.f21331);
-                            } else {
-                                if (z3) {
-                                    Log.w("SupportMenuInflater", "Ignoring attribute 'actionProviderClass'. Action view already specified.");
-                                }
-                                c7808.f21297 = null;
-                            }
-                            c7808.f21296 = typedArrayObtainStyledAttributes2.getText(17);
-                            c7808.f21295 = typedArrayObtainStyledAttributes2.getText(22);
-                            if (typedArrayObtainStyledAttributes2.hasValue(19)) {
-                                c7808.f21293 = AbstractC0216.m721(typedArrayObtainStyledAttributes2.getInt(19, -1), c7808.f21293);
-                            } else {
-                                c7808.f21293 = null;
-                            }
-                            if (typedArrayObtainStyledAttributes2.hasValue(18)) {
-                                if (!typedArrayObtainStyledAttributes2.hasValue(18) || (resourceId = typedArrayObtainStyledAttributes2.getResourceId(18, 0)) == 0 || (colorStateList = AbstractC7648.m12877(context, resourceId)) == null) {
-                                    colorStateList = typedArrayObtainStyledAttributes2.getColorStateList(18);
-                                }
-                                c7808.f21294 = colorStateList;
-                            } else {
-                                c7808.f21294 = null;
-                            }
-                            typedArrayObtainStyledAttributes2.recycle();
-                            c7808.f21318 = false;
-                            xmlPullParser2 = xmlPullParser;
-                        } else if (name3.equals("menu")) {
-                            c7808.f21318 = true;
-                            SubMenu subMenuAddSubMenu = menu2.addSubMenu(c7808.f21304, c7808.f21322, c7808.f21323, c7808.f21320);
-                            c7808.m13132(subMenuAddSubMenu.getItem());
-                            xmlPullParser2 = xmlPullParser;
-                            m13138(xmlPullParser2, attributeSet, subMenuAddSubMenu);
-                        } else {
-                            xmlPullParser2 = xmlPullParser;
-                            str = name3;
-                            z2 = true;
-                        }
-                        eventType = xmlPullParser2.next();
-                        i = 2;
-                        z = z;
-                        z2 = z2;
-                    }
-                }
-                xmlPullParser2 = xmlPullParser;
-                z = z;
+            if (c7816.f21331 == null) {
+                c7816.f21331 = C7816.m13150(context);
             }
-            eventType = xmlPullParser2.next();
-            i = 2;
-            z = z;
-            z2 = z2;
+            Object obj = c7816.f21331;
+            String str = this.f21300;
+            MenuItemOnMenuItemClickListenerC7813 menuItemOnMenuItemClickListenerC7813 = new MenuItemOnMenuItemClickListenerC7813();
+            menuItemOnMenuItemClickListenerC7813.f21328 = obj;
+            Class<?> cls = obj.getClass();
+            try {
+                menuItemOnMenuItemClickListenerC7813.f21327 = cls.getMethod(str, MenuItemOnMenuItemClickListenerC7813.f21326);
+                menuItem.setOnMenuItemClickListener(menuItemOnMenuItemClickListenerC7813);
+            } catch (Exception e) {
+                InflateException inflateException = new InflateException(AbstractC6136.m11549(cls, AbstractC6136.m11550("Couldn't resolve menu item onClick handler ", str, " in class ")));
+                inflateException.initCause(e);
+                throw inflateException;
+            }
+        }
+        if (this.f21317 >= 2) {
+            if (menuItem instanceof C7799) {
+                C7799 c7799 = (C7799) menuItem;
+                c7799.f21226 = (c7799.f21226 & (-5)) | 4;
+            } else if (menuItem instanceof MenuItemC7792) {
+                MenuItemC7792 menuItemC7792 = (MenuItemC7792) menuItem;
+                InterfaceMenuItemC7660 interfaceMenuItemC7660 = menuItemC7792.f21204;
+                try {
+                    if (menuItemC7792.f21203 == null) {
+                        menuItemC7792.f21203 = interfaceMenuItemC7660.getClass().getDeclaredMethod("setExclusiveCheckable", Boolean.TYPE);
+                    }
+                    menuItemC7792.f21203.invoke(interfaceMenuItemC7660, Boolean.TRUE);
+                } catch (Exception e2) {
+                    Log.w("MenuItemWrapper", "Error while calling setExclusiveCheckable", e2);
+                }
+            }
+        }
+        String str2 = this.f21311;
+        if (str2 != null) {
+            menuItem.setActionView((View) m13146(str2, C7816.f21330, c7816.f21334));
+            z = true;
+        }
+        int i2 = this.f21310;
+        if (i2 > 0) {
+            if (z) {
+                Log.w("SupportMenuInflater", "Ignoring attribute 'itemActionViewLayout'. Action view already specified.");
+            } else {
+                menuItem.setActionView(i2);
+            }
+        }
+        ActionProviderVisibilityListenerC7791 actionProviderVisibilityListenerC7791 = this.f21299;
+        if (actionProviderVisibilityListenerC7791 != null) {
+            if (menuItem instanceof InterfaceMenuItemC7660) {
+                ((InterfaceMenuItemC7660) menuItem).mo12895(actionProviderVisibilityListenerC7791);
+            } else {
+                Log.w("MenuItemCompat", "setActionProvider: item does not implement SupportMenuItem; ignoring");
+            }
+        }
+        CharSequence charSequence = this.f21298;
+        boolean z2 = menuItem instanceof InterfaceMenuItemC7660;
+        if (z2) {
+            ((InterfaceMenuItemC7660) menuItem).setContentDescription(charSequence);
+        } else {
+            menuItem.setContentDescription(charSequence);
+        }
+        CharSequence charSequence2 = this.f21297;
+        if (z2) {
+            ((InterfaceMenuItemC7660) menuItem).setTooltipText(charSequence2);
+        } else {
+            menuItem.setTooltipText(charSequence2);
+        }
+        char c = this.f21314;
+        int i3 = this.f21318;
+        if (z2) {
+            ((InterfaceMenuItemC7660) menuItem).setAlphabeticShortcut(c, i3);
+        } else {
+            menuItem.setAlphabeticShortcut(c, i3);
+        }
+        char c2 = this.f21319;
+        int i4 = this.f21316;
+        if (z2) {
+            ((InterfaceMenuItemC7660) menuItem).setNumericShortcut(c2, i4);
+        } else {
+            menuItem.setNumericShortcut(c2, i4);
+        }
+        PorterDuff.Mode mode = this.f21295;
+        if (mode != null) {
+            if (z2) {
+                ((InterfaceMenuItemC7660) menuItem).setIconTintMode(mode);
+            } else {
+                menuItem.setIconTintMode(mode);
+            }
+        }
+        ColorStateList colorStateList = this.f21296;
+        if (colorStateList != null) {
+            if (z2) {
+                ((InterfaceMenuItemC7660) menuItem).setIconTintList(colorStateList);
+            } else {
+                menuItem.setIconTintList(colorStateList);
+            }
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Object m13146(String str, Class[] clsArr, Object[] objArr) {
+        try {
+            Constructor<?> constructor = Class.forName(str, false, this.f21301.f21332.getClassLoader()).getConstructor(clsArr);
+            constructor.setAccessible(true);
+            return constructor.newInstance(objArr);
+        } catch (Exception e) {
+            Log.w("SupportMenuInflater", "Cannot instantiate class: " + str, e);
+            return null;
         }
     }
 }

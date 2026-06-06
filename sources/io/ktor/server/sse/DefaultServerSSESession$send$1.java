@@ -9,13 +9,13 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlinx.coroutines.sync.C5379;
 import kotlinx.coroutines.sync.InterfaceC5382;
-import p063.InterfaceC6858;
-import p245.C8148;
-import top.suzhelan.qstory.hook.item.C5880;
+import p063.InterfaceC6861;
+import p245.C8152;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.server.sse.DefaultServerSSESession", f = "DefaultServerSSESession.kt", l = {44, 22}, m = "send")
+@InterfaceC6861(c = "io.ktor.server.sse.DefaultServerSSESession", f = "DefaultServerSSESession.kt", l = {44, 22}, m = "send")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class DefaultServerSSESession$send$1 extends ContinuationImpl {
     Object L$0;
@@ -35,7 +35,7 @@ final class DefaultServerSSESession$send$1 extends ContinuationImpl {
     public final Object invokeSuspend(Object obj) throws Throwable {
         C4174 c4174;
         InterfaceC5382 interfaceC5382;
-        C8148 c8148;
+        C8152 c8152;
         Throwable th;
         InterfaceC5382 interfaceC53822;
         this.result = obj;
@@ -62,13 +62,13 @@ final class DefaultServerSSESession$send$1 extends ContinuationImpl {
                 if (c5379.m10423(this) != coroutineSingletons) {
                     c4174 = c41742;
                     interfaceC5382 = c5379;
-                    c8148 = null;
+                    c8152 = null;
                 }
                 return coroutineSingletons;
             }
             if (i2 != 1) {
                 if (i2 != 2) {
-                    C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                    C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                     return null;
                 }
                 interfaceC53822 = (InterfaceC5382) this.L$0;
@@ -83,7 +83,7 @@ final class DefaultServerSSESession$send$1 extends ContinuationImpl {
                 }
             }
             interfaceC5382 = (InterfaceC5382) this.L$2;
-            c8148 = (C8148) this.L$1;
+            c8152 = (C8152) this.L$1;
             c4174 = (C4174) this.L$0;
             AbstractC5184.m10206(obj2);
             InterfaceC4246 interfaceC4246 = c4174.f12633;
@@ -91,7 +91,7 @@ final class DefaultServerSSESession$send$1 extends ContinuationImpl {
             this.L$1 = null;
             this.L$2 = null;
             this.label = 2;
-            if (c4174.m8549(interfaceC4246, c8148, this) != coroutineSingletons) {
+            if (c4174.m8549(interfaceC4246, c8152, this) != coroutineSingletons) {
                 interfaceC53822 = interfaceC5382;
                 ((C5379) interfaceC53822).m10428(null);
                 return C5175.f14739;

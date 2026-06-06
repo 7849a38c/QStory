@@ -15,12 +15,12 @@ import kotlin.C5175;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.reflect.InterfaceC5087;
-import p052.InterfaceC6554;
-import p112.C7324;
-import p253.AbstractC8186;
+import p052.InterfaceC6557;
+import p112.C7327;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1953 {
 
@@ -268,12 +268,12 @@ public final class C1953 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C1953 m3647(C1954 c1954, InterfaceC6554 interfaceC6554) {
+    public final C1953 m3647(C1954 c1954, InterfaceC6557 interfaceC6557) {
         C1956 c1956 = new C1956();
         c1956.f5777 = false;
         c1956.f5775 = false;
-        interfaceC6554.invoke(c1956);
-        C1953 c1953 = new C1953(new C1952(interfaceC6554), false, new C1748(true, this.f5766 + (c1954 != null ? 1000000000 : 2000000000)), c1956);
+        interfaceC6557.invoke(c1956);
+        C1953 c1953 = new C1953(new C1952(interfaceC6557), false, new C1748(true, this.f5766 + (c1954 != null ? 1000000000 : 2000000000)), c1956);
         c1953.f5767 = this;
         return c1953;
     }
@@ -306,11 +306,11 @@ public final class C1953 {
     /* JADX WARN: Type inference failed for: r6v1 */
     /* JADX WARN: Type inference failed for: r6v7 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7324 m3648(AbstractC1794 abstractC1794) {
+    public final C7327 m3648(AbstractC1794 abstractC1794) {
         ?? M3329;
         C1953 c1953M3658 = m3658();
         if (c1953M3658 == null) {
-            return C7324.f19540;
+            return C7327.f19541;
         }
         AbstractC2128 abstractC2128 = c1953M3658.f5769.f5093.f5282;
         if ((abstractC2128.f6284 & 8) != 0) {
@@ -375,7 +375,7 @@ public final class C1953 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final C7324 m3650() {
+    public final C7327 m3650() {
         InterfaceC1787 interfaceC1787M3643 = m3643();
         if (interfaceC1787M3643 == null) {
             return this.f5769.f5093.f5285.m3375();
@@ -410,12 +410,12 @@ public final class C1953 {
             C1956 c1956 = this.f5768;
             final C1954 c1954 = (C1954) AbstractC1957.m3663(c1956, c1947);
             if (c1954 != null && c1956.f5777 && !arrayList.isEmpty()) {
-                arrayList.add(m3647(c1954, new InterfaceC6554() { // from class: androidx.compose.ui.semantics.SemanticsNode$emitFakeNodes$fakeNode$1
+                arrayList.add(m3647(c1954, new InterfaceC6557() { // from class: androidx.compose.ui.semantics.SemanticsNode$emitFakeNodes$fakeNode$1
                     {
                         super(1);
                     }
 
-                    @Override // p052.InterfaceC6554
+                    @Override // p052.InterfaceC6557
                     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                         invoke((InterfaceC1944) obj);
                         return C5175.f14739;
@@ -431,7 +431,7 @@ public final class C1953 {
                 List list = (List) AbstractC1957.m3663(c1956, c19472);
                 final String str = list != null ? (String) AbstractC4343.m8830(list) : null;
                 if (str != null) {
-                    arrayList.add(0, m3647(null, new InterfaceC6554() { // from class: androidx.compose.ui.semantics.SemanticsNode$emitFakeNodes$fakeNode$2
+                    arrayList.add(0, m3647(null, new InterfaceC6557() { // from class: androidx.compose.ui.semantics.SemanticsNode$emitFakeNodes$fakeNode$2
                         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                         {
                             super(1);
@@ -440,10 +440,10 @@ public final class C1953 {
                         public final void invoke(InterfaceC1944 interfaceC1944) {
                             String str2 = str;
                             InterfaceC5087[] interfaceC5087Arr = AbstractC1946.f5754;
-                            interfaceC1944.mo3580(AbstractC1943.f5733, AbstractC8186.m13659(str2));
+                            interfaceC1944.mo3580(AbstractC1943.f5733, AbstractC8189.m13660(str2));
                         }
 
-                        @Override // p052.InterfaceC6554
+                        @Override // p052.InterfaceC6557
                         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                             invoke((InterfaceC1944) obj);
                             return C5175.f14739;
@@ -481,7 +481,7 @@ public final class C1953 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C7324 m3655() {
+    public final C7327 m3655() {
         AbstractC1794 abstractC1794M3645 = m3645();
         if (abstractC1794M3645 != null) {
             if (!abstractC1794M3645.mo3272().f6278) {
@@ -491,11 +491,11 @@ public final class C1953 {
                 return AbstractC1670.m3089(abstractC1794M3645, true);
             }
         }
-        return C7324.f19540;
+        return C7327.f19541;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final C7324 m3656() {
+    public final C7327 m3656() {
         AbstractC1794 abstractC1794M3645 = m3645();
         if (abstractC1794M3645 != null) {
             if (!abstractC1794M3645.mo3272().f6278) {
@@ -505,7 +505,7 @@ public final class C1953 {
                 return AbstractC1670.m3103(abstractC1794M3645).mo3079(abstractC1794M3645, true);
             }
         }
-        return C7324.f19540;
+        return C7327.f19541;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */

@@ -10,13 +10,13 @@ import androidx.core.view.C2225;
 import androidx.core.view.InterfaceC2205;
 import com.bumptech.glide.AbstractC3055;
 import io.ktor.util.C4210;
-import p007.AbstractC6133;
-import p164.C7660;
-import p195.AbstractC7829;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p164.C7664;
+import p195.AbstractC7833;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2023 implements InterfaceC2205 {
 
@@ -62,7 +62,7 @@ public final class C2023 implements InterfaceC2205 {
         if (iM3747 <= iM3740) {
             return;
         }
-        C5880.m11230(AbstractC6133.m11559(iM3747, iM3740, "Do not set reversed range: ", " > "));
+        C5919.m11249(AbstractC6136.m11559(iM3747, iM3740, "Do not set reversed range: ", " > "));
         throw null;
     }
 
@@ -85,7 +85,7 @@ public final class C2023 implements InterfaceC2205 {
         if (i2 < 0 || i2 > c2019.m3710()) {
             C4210.m8624(AbstractC0053.m148(i2, "end (", ") offset is outside of text region "), c2019.m3710());
         } else if (i > i2) {
-            C5880.m11230(AbstractC6133.m11559(i, i2, "Do not set reversed range: ", " > "));
+            C5919.m11249(AbstractC6136.m11559(i, i2, "Do not set reversed range: ", " > "));
         } else {
             m3723(i);
             m3724(i2);
@@ -102,7 +102,7 @@ public final class C2023 implements InterfaceC2205 {
         if (i2 < 0 || i2 > c2019.m3710()) {
             C4210.m8624(AbstractC0053.m148(i2, "end (", ") offset is outside of text region "), c2019.m3710());
         } else if (i >= i2) {
-            C5880.m11230(AbstractC6133.m11559(i, i2, "Do not set reversed or empty range: ", " > "));
+            C5919.m11249(AbstractC6136.m11559(i, i2, "Do not set reversed or empty range: ", " > "));
         } else {
             this.f5961 = i;
             this.f5960 = i2;
@@ -121,7 +121,7 @@ public final class C2023 implements InterfaceC2205 {
             return;
         }
         if (i > i2) {
-            C5880.m11230(AbstractC6133.m11559(i, i2, "Do not set reversed range: ", " > "));
+            C5919.m11249(AbstractC6136.m11559(i, i2, "Do not set reversed range: ", " > "));
             return;
         }
         c2019.m3714(i, i2, str);
@@ -184,7 +184,7 @@ public final class C2023 implements InterfaceC2205 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public void m3723(int i) {
         if (!(i >= 0)) {
-            AbstractC7829.m13157("Cannot set selectionStart to a negative value: " + i);
+            AbstractC7833.m13170("Cannot set selectionStart to a negative value: " + i);
         }
         this.f5963 = i;
     }
@@ -192,7 +192,7 @@ public final class C2023 implements InterfaceC2205 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public void m3724(int i) {
         if (!(i >= 0)) {
-            AbstractC7829.m13157("Cannot set selectionEnd to a negative value: " + i);
+            AbstractC7833.m13170("Cannot set selectionEnd to a negative value: " + i);
         }
         this.f5964 = i;
     }
@@ -201,13 +201,13 @@ public final class C2023 implements InterfaceC2205 {
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世 */
     public C2225 mo302(View view, C2225 c2225) {
         View view2 = (View) this.f5962;
-        C7660 c7660Mo4042 = c2225.f6520.mo4042(519);
+        C7664 c7664Mo4042 = c2225.f6520.mo4042(519);
         int i = this.f5963;
         if (i >= 0) {
-            view2.getLayoutParams().height = i + c7660Mo4042.f20812;
+            view2.getLayoutParams().height = i + c7664Mo4042.f20814;
             view2.setLayoutParams(view2.getLayoutParams());
         }
-        view2.setPadding(this.f5964 + c7660Mo4042.f20813, this.f5961 + c7660Mo4042.f20812, this.f5960 + c7660Mo4042.f20811, view2.getPaddingBottom());
+        view2.setPadding(this.f5964 + c7664Mo4042.f20815, this.f5961 + c7664Mo4042.f20814, this.f5960 + c7664Mo4042.f20813, view2.getPaddingBottom());
         return c2225;
     }
 

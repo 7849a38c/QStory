@@ -25,12 +25,12 @@ import kotlinx.coroutines.channels.AbstractC5204;
 import kotlinx.coroutines.channels.C5189;
 import kotlinx.coroutines.channels.InterfaceC5198;
 import kotlinx.coroutines.channels.InterfaceC5199;
-import p291.AbstractC8498;
-import p316.C8672;
-import p400.InterfaceC9153;
+import p291.AbstractC8501;
+import p316.C8675;
+import p400.InterfaceC9156;
 
 /* JADX INFO: renamed from: io.ktor.websocket.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4260 implements InterfaceC4261, InterfaceC4257 {
 
@@ -73,7 +73,7 @@ public final class C4260 implements InterfaceC4261, InterfaceC4257 {
     static {
         new C4281(new byte[0], C4275.f12827);
         f12783 = AtomicReferenceFieldUpdater.newUpdater(C4260.class, Object.class, "pinger");
-        f12781 = AbstractC8498.f23598.objectFieldOffset(C4260.class.getDeclaredField("pinger"));
+        f12781 = AbstractC8501.f23600.objectFieldOffset(C4260.class.getDeclaredField("pinger"));
         f12784 = AtomicIntegerFieldUpdater.newUpdater(C4260.class, "closed");
         f12782 = AtomicIntegerFieldUpdater.newUpdater(C4260.class, "started");
     }
@@ -150,7 +150,7 @@ public final class C4260 implements InterfaceC4261, InterfaceC4257 {
             if (r3 == 0) goto L32
             if (r3 == r4) goto L2c
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             r7 = 0
             return r7
         L2c:
@@ -255,7 +255,7 @@ public final class C4260 implements InterfaceC4261, InterfaceC4257 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final void m8728() {
         f12783.getClass();
-        InterfaceC5199 interfaceC5199 = (InterfaceC5199) AbstractC8498.f23598.getAndSetObject(this, f12781, (Object) null);
+        InterfaceC5199 interfaceC5199 = (InterfaceC5199) AbstractC8501.f23600.getAndSetObject(this, f12781, (Object) null);
         if (interfaceC5199 != null) {
             interfaceC5199.mo8446(null);
         }
@@ -286,14 +286,14 @@ public final class C4260 implements InterfaceC4261, InterfaceC4257 {
             C4210.m8629(this, "WebSocket session ", " is already started.");
             return;
         }
-        InterfaceC9153 interfaceC9153 = AbstractC4259.f12780;
-        if (C8672.m14357(interfaceC9153)) {
+        InterfaceC9156 interfaceC9156 = AbstractC4259.f12780;
+        if (C8675.m14359(interfaceC9156)) {
             StringBuilder sb = new StringBuilder("Starting default WebSocketSession(");
             sb.append(this);
             sb.append(") with negotiated extensions: ");
             list2 = list;
             sb.append(AbstractC4343.m8813(list2, null, null, null, null, 63));
-            interfaceC9153.trace(sb.toString());
+            interfaceC9156.trace(sb.toString());
         } else {
             list2 = list;
         }

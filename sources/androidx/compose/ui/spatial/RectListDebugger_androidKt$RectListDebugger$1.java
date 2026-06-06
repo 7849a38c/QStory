@@ -13,13 +13,13 @@ import androidx.compose.ui.node.InterfaceC1784;
 import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Lambda;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final class RectListDebugger_androidKt$RectListDebugger$1 extends Lambda implements InterfaceC6550 {
+final class RectListDebugger_androidKt$RectListDebugger$1 extends Lambda implements InterfaceC6553 {
     final /* synthetic */ int $$changed;
     final /* synthetic */ int $$default;
     final /* synthetic */ InterfaceC2129 $modifier;
@@ -56,10 +56,10 @@ final class RectListDebugger_androidKt$RectListDebugger$1 extends Lambda impleme
             InterfaceC2129 interfaceC2129M3851 = AbstractC2120.m3851(c1324, interfaceC2129Mo3856);
             C1253 c1253M2371 = c1324.m2371();
             InterfaceC1784.f5221.getClass();
-            InterfaceC6539 interfaceC6539 = C1765.f5184;
+            InterfaceC6542 interfaceC6542 = C1765.f5184;
             c1324.m2386();
             if (c1324.f3837) {
-                c1324.m2370(interfaceC6539);
+                c1324.m2370(interfaceC6542);
             } else {
                 c1324.m2380();
             }
@@ -78,7 +78,7 @@ final class RectListDebugger_androidKt$RectListDebugger$1 extends Lambda impleme
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
         return C5175.f14739;

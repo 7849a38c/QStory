@@ -7,7 +7,7 @@ import java.util.function.Function;
 import lin.xposed.hook.javaplugin.C5553;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2882 extends AbstractC2879 {
 
@@ -69,7 +69,7 @@ public final class C2882 extends AbstractC2879 {
                     } else if (obj instanceof BigInteger) {
                         bigDecimalValueOf = new BigDecimal((BigInteger) obj);
                     } else {
-                        C5553.m10824();
+                        C5553.m10825();
                     }
                     int iCompareTo = bigDecimalValueOf.compareTo((BigDecimal) serializable);
                     int iOrdinal = jSONPathFilter$Operator.ordinal();
@@ -79,7 +79,7 @@ public final class C2882 extends AbstractC2879 {
                                 if (iOrdinal != 3) {
                                     if (iOrdinal != 4) {
                                         if (iOrdinal != 5) {
-                                            C5553.m10824();
+                                            C5553.m10825();
                                         } else if (iCompareTo <= 0) {
                                             return true;
                                         }
@@ -124,7 +124,7 @@ public final class C2882 extends AbstractC2879 {
                                 if (iOrdinal2 != 3) {
                                     if (iOrdinal2 != 4) {
                                         if (iOrdinal2 != 5) {
-                                            C5553.m10824();
+                                            C5553.m10825();
                                         } else if (iCompareTo2 <= 0) {
                                             return true;
                                         }

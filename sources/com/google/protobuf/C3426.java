@@ -4,10 +4,10 @@ import java.nio.charset.Charset;
 import java.util.ArrayDeque;
 import java.util.Arrays;
 import java.util.List;
-import p251.C8173;
+import p144.C7546;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世楪苏兰子哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3426 implements InterfaceC3434, InterfaceC3727, InterfaceC3647, InterfaceC3624 {
 
@@ -351,7 +351,7 @@ public final class C3426 implements InterfaceC3434, InterfaceC3727, InterfaceC36
         C3363 c3363;
         if (!byteString.isBalanced()) {
             if (!(byteString instanceof RopeByteString)) {
-                C8173.m13636(byteString.getClass(), "Has a new type of ByteString been created? Found ");
+                C7546.m12735(byteString.getClass(), "Has a new type of ByteString been created? Found ");
                 return;
             }
             RopeByteString ropeByteString = (RopeByteString) byteString;

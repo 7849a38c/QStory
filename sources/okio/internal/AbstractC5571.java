@@ -2,10 +2,10 @@ package okio.internal;
 
 import java.io.EOFException;
 import kotlin.text.AbstractC5131;
-import p005.C6098;
+import p005.C6101;
 
 /* JADX INFO: renamed from: okio.internal.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5571 {
 
@@ -39,11 +39,11 @@ public abstract class AbstractC5571 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final int m10881(p005.C6098 r16, p005.C6115 r17, boolean r18) {
+    public static final int m10882(p005.C6101 r16, p005.C6118 r17, boolean r18) {
         /*
             r17.getClass()
             r0 = r16
-            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r0 = r0.f16657
+            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r0 = r0.f16658
             r1 = -1
             if (r0 != 0) goto Le
             if (r18 == 0) goto Ld
@@ -51,11 +51,11 @@ public abstract class AbstractC5571 {
         Ld:
             return r1
         Le:
-            byte[] r2 = r0.f16678
-            int r3 = r0.f16677
-            int r4 = r0.f16676
+            byte[] r2 = r0.f16679
+            int r3 = r0.f16678
+            int r4 = r0.f16677
             r5 = r17
-            int[] r5 = r5.f16700
+            int[] r5 = r5.f16701
             r6 = 0
             r8 = r0
             r9 = r1
@@ -92,11 +92,11 @@ public abstract class AbstractC5571 {
         L43:
             if (r11 != r4) goto L62
             r8.getClass()
-            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r2 = r8.f16673
+            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r2 = r8.f16674
             r2.getClass()
-            int r4 = r2.f16677
-            byte[] r7 = r2.f16678
-            int r8 = r2.f16676
+            int r4 = r2.f16678
+            byte[] r7 = r2.f16679
+            int r8 = r2.f16677
             if (r2 != r0) goto L5e
             if (r3 == 0) goto L5a
             r2 = r7
@@ -144,11 +144,11 @@ public abstract class AbstractC5571 {
             int r7 = r7 + r11
             r3 = r5[r7]
             if (r12 != r4) goto L9c
-            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r8 = r8.f16673
+            飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏 r8 = r8.f16674
             r8.getClass()
-            int r2 = r8.f16677
-            byte[] r4 = r8.f16678
-            int r7 = r8.f16676
+            int r2 = r8.f16678
+            byte[] r4 = r8.f16679
+            int r7 = r8.f16677
             if (r8 != r0) goto L98
             r8 = r4
             r4 = r2
@@ -177,21 +177,21 @@ public abstract class AbstractC5571 {
             int r7 = r7 + 1
             goto L7a
         */
-        throw new UnsupportedOperationException("Method not decompiled: okio.internal.AbstractC5571.m10881(飘花落叶言世兰哲苏楪子.飘花落叶言子楪世兰哲苏, 飘花落叶言世兰哲苏楪子.飘花落叶言子楪哲苏兰世, boolean):int");
+        throw new UnsupportedOperationException("Method not decompiled: okio.internal.AbstractC5571.m10882(飘花落叶言世兰哲苏楪子.飘花落叶言子楪世兰哲苏, 飘花落叶言世兰哲苏楪子.飘花落叶言子楪哲苏兰世, boolean):int");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final String m10882(C6098 c6098, long j) throws EOFException {
+    public static final String m10883(C6101 c6101, long j) throws EOFException {
         if (j > 0) {
             long j2 = j - 1;
-            if (c6098.m11492(j2) == 13) {
-                String strM11485 = c6098.m11485(j2, AbstractC5131.f14688);
-                c6098.skip(2L);
+            if (c6101.m11492(j2) == 13) {
+                String strM11485 = c6101.m11485(j2, AbstractC5131.f14688);
+                c6101.skip(2L);
                 return strM11485;
             }
         }
-        String strM114852 = c6098.m11485(j, AbstractC5131.f14688);
-        c6098.skip(1L);
+        String strM114852 = c6101.m11485(j, AbstractC5131.f14688);
+        c6101.skip(1L);
         return strM114852;
     }
 }

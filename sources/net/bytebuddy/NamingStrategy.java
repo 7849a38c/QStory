@@ -5,17 +5,17 @@ import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface NamingStrategy {
     public static final String BYTE_BUDDY_RENAME_PACKAGE = "net.bytebuddy.renamed";
     public static final String NO_PREFIX = "";
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase implements NamingStrategy {
         public abstract String name(TypeDescription typeDescription);
 
@@ -35,7 +35,7 @@ public interface NamingStrategy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class PrefixingRandom extends AbstractBase {
         private final String prefix;
@@ -70,18 +70,18 @@ public interface NamingStrategy {
 
     String subclass(TypeDescription.Generic generic);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class SuffixingRandom extends Suffixing {
 
         @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.IGNORE)
         private final RandomString randomString;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Deprecated
         public interface BaseNameResolver extends Suffixing.BaseNameResolver {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             @Deprecated
             public static class ForFixedValue extends Suffixing.BaseNameResolver.ForFixedValue implements BaseNameResolver {
@@ -106,7 +106,7 @@ public interface NamingStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             @Deprecated
             public static class ForGivenType extends Suffixing.BaseNameResolver.ForGivenType implements BaseNameResolver {
@@ -131,7 +131,7 @@ public interface NamingStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @Deprecated
             public enum ForUnnamedType implements BaseNameResolver {
                 INSTANCE;
@@ -201,7 +201,7 @@ public interface NamingStrategy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Suffixing extends AbstractBase {
         private static final String JAVA_PACKAGE = "java.";
@@ -209,10 +209,10 @@ public interface NamingStrategy {
         private final String javaLangPackagePrefix;
         private final String suffix;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface BaseNameResolver {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForFixedValue implements BaseNameResolver {
                 private final String name;
@@ -238,7 +238,7 @@ public interface NamingStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForGivenType implements BaseNameResolver {
                 private final TypeDescription typeDescription;
@@ -264,7 +264,7 @@ public interface NamingStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForUnnamedType implements BaseNameResolver {
                 INSTANCE;
 
@@ -274,7 +274,7 @@ public interface NamingStrategy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class WithCallerSuffix implements BaseNameResolver {
                 private final BaseNameResolver delegate;
@@ -316,7 +316,7 @@ public interface NamingStrategy {
                         i++;
                     }
                     if (str == null) {
-                        C5880.m11233(AbstractC9029.m14588(ByteBuddy.class, "Base name resolver not invoked via "));
+                        C5919.m11250(AbstractC9032.m14590(ByteBuddy.class, "Base name resolver not invoked via "));
                         return null;
                     }
                     return this.delegate.resolve(typeDescription) + "$" + str.replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '$');
@@ -344,7 +344,7 @@ public interface NamingStrategy {
         }
 
         public int hashCode() {
-            return this.baseNameResolver.hashCode() + AbstractC6133.m11539(AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.suffix), 31, this.javaLangPackagePrefix);
+            return this.baseNameResolver.hashCode() + AbstractC6136.m11539(AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.suffix), 31, this.javaLangPackagePrefix);
         }
 
         @Override // net.bytebuddy.NamingStrategy.AbstractBase
@@ -353,7 +353,7 @@ public interface NamingStrategy {
             if (strResolve.startsWith(JAVA_PACKAGE) && !this.javaLangPackagePrefix.equals("")) {
                 strResolve = this.javaLangPackagePrefix + "." + strResolve;
             }
-            StringBuilder sbM11553 = AbstractC6133.m11553(strResolve, "$");
+            StringBuilder sbM11553 = AbstractC6136.m11553(strResolve, "$");
             sbM11553.append(this.suffix);
             return sbM11553.toString();
         }

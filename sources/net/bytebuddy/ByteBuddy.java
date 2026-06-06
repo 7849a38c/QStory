@@ -82,9 +82,9 @@ import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class ByteBuddy {
@@ -118,7 +118,7 @@ public class ByteBuddy {
     protected final TypeValidation typeValidation;
     protected final VisibilityBridgeStrategy visibilityBridgeStrategy;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class EnumerationImplementation implements Implementation {
         protected static final String CLONE_METHOD_NAME = "clone";
@@ -128,7 +128,7 @@ public class ByteBuddy {
         protected static final String ENUM_VALUE_OF_METHOD_NAME = "valueOf";
         private final List<String> values;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class InitializationAppender implements ByteCodeAppender {
             private final List<String> values;
@@ -173,7 +173,7 @@ public class ByteBuddy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ValuesMethodAppender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -230,12 +230,12 @@ public class ByteBuddy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public enum RecordConstructorStrategy implements ConstructorStrategy, Implementation {
         INSTANCE;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Appender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -359,7 +359,7 @@ public class ByteBuddy {
                 suffixing = suffixing3;
                 suffixing2 = suffixingRandom;
             } catch (Exception unused5) {
-                C5880.m11233("'net.bytebuddy.naming' is set to an unknown, non-numeric value: ".concat(str2));
+                C5919.m11250("'net.bytebuddy.naming' is set to an unknown, non-numeric value: ".concat(str2));
                 return;
             }
         }
@@ -390,7 +390,7 @@ public class ByteBuddy {
         if (!typeDescription.isArray() && !typeDescription.isPrimitive()) {
             return new DecoratingDynamicTypeBuilder(typeDescription, this.classFileVersion, this.auxiliaryTypeNamingStrategy, this.annotationValueFilterFactory, this.annotationRetention, this.implementationContextFactory, this.methodGraphCompiler, this.typeValidation, this.classReaderFactory, this.classWriterFactory, this.ignoredMethods, classFileLocator);
         }
-        C5880.m11230(AbstractC2442.m4566("Cannot decorate array or primitive type: ", typeDescription));
+        C5919.m11249(AbstractC2442.m4566("Cannot decorate array or primitive type: ", typeDescription));
         return null;
     }
 
@@ -419,7 +419,7 @@ public class ByteBuddy {
 
     public DynamicType.Builder<? extends Enum<?>> makeEnumeration(Collection<? extends String> collection) {
         if (collection.isEmpty()) {
-            C5880.m11230("Require at least one enumeration constant");
+            C5919.m11249("Require at least one enumeration constant");
             return null;
         }
         TypeDescription.Generic genericBuild = TypeDescription.Generic.Builder.parameterizedType((Class<?>) Enum.class, TargetType.class).build();
@@ -452,7 +452,7 @@ public class ByteBuddy {
         if (!typeDescription.isArray() && !typeDescription.isPrimitive()) {
             return new RebaseDynamicTypeBuilder(this.instrumentedTypeFactory.represent(typeDescription), this.classFileVersion, this.auxiliaryTypeNamingStrategy, this.annotationValueFilterFactory, this.annotationRetention, this.implementationContextFactory, this.methodGraphCompiler, this.typeValidation, this.visibilityBridgeStrategy, this.classReaderFactory, this.classWriterFactory, this.ignoredMethods, typeDescription, classFileLocator, methodNameTransformer);
         }
-        C5880.m11230(AbstractC2442.m4566("Cannot rebase array or primitive type: ", typeDescription));
+        C5919.m11249(AbstractC2442.m4566("Cannot rebase array or primitive type: ", typeDescription));
         return null;
     }
 
@@ -460,7 +460,7 @@ public class ByteBuddy {
         if (!typeDescription.isArray() && !typeDescription.isPrimitive()) {
             return new RedefinitionDynamicTypeBuilder(this.instrumentedTypeFactory.represent(typeDescription), this.classFileVersion, this.auxiliaryTypeNamingStrategy, this.annotationValueFilterFactory, this.annotationRetention, this.implementationContextFactory, this.methodGraphCompiler, this.typeValidation, this.visibilityBridgeStrategy, this.classReaderFactory, this.classWriterFactory, this.ignoredMethods, typeDescription, classFileLocator);
         }
-        C5880.m11230(AbstractC2442.m4566("Cannot redefine array or primitive type: ", typeDescription));
+        C5919.m11249(AbstractC2442.m4566("Cannot redefine array or primitive type: ", typeDescription));
         return null;
     }
 
@@ -501,7 +501,7 @@ public class ByteBuddy {
     	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
      */
     /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static final class RecordObjectMethod implements Implementation {
         private static final /* synthetic */ RecordObjectMethod[] $VALUES;

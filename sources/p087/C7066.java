@@ -1,99 +1,61 @@
 package p087;
 
 import java.util.Map;
-import kotlin.Pair;
-import kotlin.collections.AbstractC4346;
-import kotlin.reflect.jvm.internal.AbstractC5061;
-import kotlin.text.AbstractC5143;
-import p089.InterfaceC7180;
-import p091.C7186;
-import p091.C7191;
-import p091.C7194;
-import p091.InterfaceC7187;
-import top.suzhelan.qstory.hook.item.C5880;
+import kotlin.jvm.internal.AbstractC4394;
+import p054.InterfaceC6566;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7066 extends AbstractC7069 {
+public final class C7066 implements Map.Entry, InterfaceC6566 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C7186 f18976;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final Object f18971;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ int f18977;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final Object f18972;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C7066(InterfaceC7180 interfaceC7180, InterfaceC7180 interfaceC71802, int i) {
-        super(interfaceC7180, interfaceC71802);
-        this.f18977 = i;
-        int i2 = 0;
-        interfaceC7180.getClass();
-        interfaceC71802.getClass();
-        switch (i) {
-            case 1:
-                super(interfaceC7180, interfaceC71802);
-                InterfaceC7187[] interfaceC7187Arr = new InterfaceC7187[0];
-                if (AbstractC5143.m10164("kotlin.Pair")) {
-                    C5880.m11230("Blank serial names are prohibited");
-                    throw null;
-                }
-                C7191 c7191 = new C7191("kotlin.Pair");
-                C7191.m12411(c7191, "first", interfaceC7180.getDescriptor());
-                C7191.m12411(c7191, "second", interfaceC71802.getDescriptor());
-                this.f18976 = new C7186("kotlin.Pair", C7194.f19212, c7191.f19205.size(), AbstractC4346.m8850(interfaceC7187Arr), c7191);
-                return;
-            default:
-                this.f18976 = AbstractC5061.m10033("kotlin.collections.Map.Entry", C7194.f19214, new InterfaceC7187[0], new C7064(interfaceC7180, i2, interfaceC71802));
-                return;
-        }
+    public C7066(Object obj, Object obj2) {
+        this.f18972 = obj;
+        this.f18971 = obj2;
     }
 
-    @Override // p087.AbstractC7069, p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        switch (this.f18977) {
+    @Override // java.util.Map.Entry
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
-        return this.f18976;
+        if (!(obj instanceof C7066)) {
+            return false;
+        }
+        C7066 c7066 = (C7066) obj;
+        return AbstractC4394.m8917(this.f18972, c7066.f18972) && AbstractC4394.m8917(this.f18971, c7066.f18971);
     }
 
-    @Override // p087.AbstractC7069
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Object mo12360(Object obj, Object obj2) {
-        switch (this.f18977) {
-            case 0:
-                return new C7063(obj, obj2);
-            default:
-                return new Pair(obj, obj2);
-        }
+    @Override // java.util.Map.Entry
+    public final Object getKey() {
+        return this.f18972;
     }
 
-    @Override // p087.AbstractC7069
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Object mo12361(Object obj) {
-        switch (this.f18977) {
-            case 0:
-                Map.Entry entry = (Map.Entry) obj;
-                entry.getClass();
-                return entry.getValue();
-            default:
-                Pair pair = (Pair) obj;
-                pair.getClass();
-                return pair.getSecond();
-        }
+    @Override // java.util.Map.Entry
+    public final Object getValue() {
+        return this.f18971;
     }
 
-    @Override // p087.AbstractC7069
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object mo12362(Object obj) {
-        switch (this.f18977) {
-            case 0:
-                Map.Entry entry = (Map.Entry) obj;
-                entry.getClass();
-                return entry.getKey();
-            default:
-                Pair pair = (Pair) obj;
-                pair.getClass();
-                return pair.getFirst();
-        }
+    @Override // java.util.Map.Entry
+    public final int hashCode() {
+        Object obj = this.f18972;
+        int iHashCode = (obj == null ? 0 : obj.hashCode()) * 31;
+        Object obj2 = this.f18971;
+        return iHashCode + (obj2 != null ? obj2.hashCode() : 0);
+    }
+
+    @Override // java.util.Map.Entry
+    public final Object setValue(Object obj) {
+        throw new UnsupportedOperationException("Operation is not supported for read-only collection");
+    }
+
+    public final String toString() {
+        return "MapEntry(key=" + this.f18972 + ", value=" + this.f18971 + ')';
     }
 }

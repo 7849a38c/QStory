@@ -9,26 +9,26 @@ import java.util.List;
 import java.util.Objects;
 import java.util.stream.Stream;
 import org.apache.commons.io.IOCase;
-import p359.AbstractC8922;
-import p359.C8917;
-import p359.InterfaceC8918;
-import p361.AbstractC8927;
+import p359.AbstractC8925;
+import p359.C8920;
+import p359.InterfaceC8921;
+import p361.AbstractC8930;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class NameFileFilter extends AbstractC8922 implements Serializable {
+public class NameFileFilter extends AbstractC8925 implements Serializable {
     private static final long serialVersionUID = 176844364689077340L;
     private final IOCase ioCase;
     private final String[] names;
 
     public NameFileFilter(List<String> list, IOCase iOCase) {
         Objects.requireNonNull(list, "names");
-        this.names = (String[]) list.toArray(InterfaceC8918.f25112);
+        this.names = (String[]) list.toArray(InterfaceC8921.f25114);
         this.ioCase = toIOCase(iOCase);
     }
 
     private boolean acceptBaseName(String str) {
-        return Stream.of((Object[]) this.names).anyMatch(new C8917(this, str, 0));
+        return Stream.of((Object[]) this.names).anyMatch(new C8920(this, str, 0));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -40,31 +40,31 @@ public class NameFileFilter extends AbstractC8922 implements Serializable {
         return IOCase.value(iOCase, IOCase.SENSITIVE);
     }
 
-    @Override // p359.AbstractC8922, p359.InterfaceC8918, java.io.FileFilter
+    @Override // p359.AbstractC8925, p359.InterfaceC8921, java.io.FileFilter
     public boolean accept(File file) {
         return file != null && acceptBaseName(file.getName());
     }
 
-    @Override // p359.InterfaceC8918
-    public InterfaceC8918 and(InterfaceC8918 interfaceC8918) {
-        return new AndFileFilter(this, interfaceC8918);
+    @Override // p359.InterfaceC8921
+    public InterfaceC8921 and(InterfaceC8921 interfaceC8921) {
+        return new AndFileFilter(this, interfaceC8921);
     }
 
-    @Override // p359.InterfaceC8918, java.nio.file.PathMatcher
+    @Override // p359.InterfaceC8921, java.nio.file.PathMatcher
     public /* bridge */ /* synthetic */ boolean matches(Path path) {
         return super.matches(path);
     }
 
-    @Override // p359.InterfaceC8918
-    public InterfaceC8918 negate() {
+    @Override // p359.InterfaceC8921
+    public InterfaceC8921 negate() {
         return new NotFileFilter(this);
     }
 
-    public InterfaceC8918 or(InterfaceC8918 interfaceC8918) {
-        return new OrFileFilter(this, interfaceC8918);
+    public InterfaceC8921 or(InterfaceC8921 interfaceC8921) {
+        return new OrFileFilter(this, interfaceC8921);
     }
 
-    @Override // p359.AbstractC8922
+    @Override // p359.AbstractC8925
     public String toString() {
         StringBuilder sb = new StringBuilder();
         sb.append(super.toString());
@@ -74,14 +74,14 @@ public class NameFileFilter extends AbstractC8922 implements Serializable {
         return sb.toString();
     }
 
-    @Override // p359.AbstractC8922, p359.InterfaceC8918, java.io.FilenameFilter
+    @Override // p359.AbstractC8925, p359.InterfaceC8921, java.io.FilenameFilter
     public boolean accept(File file, String str) {
         return acceptBaseName(str);
     }
 
-    @Override // p359.InterfaceC8918
+    @Override // p359.InterfaceC8921
     public FileVisitResult accept(Path path, BasicFileAttributes basicFileAttributes) {
-        return toFileVisitResult(acceptBaseName(AbstractC8927.m14533(path)));
+        return toFileVisitResult(acceptBaseName(AbstractC8930.m14535(path)));
     }
 
     public NameFileFilter(List<String> list) {

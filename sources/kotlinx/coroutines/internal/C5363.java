@@ -4,12 +4,12 @@ import java.util.concurrent.atomic.AtomicLongFieldUpdater;
 import java.util.concurrent.atomic.AtomicReferenceArray;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.reflect.jvm.internal.impl.descriptors.C4484;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5363 {
     private volatile /* synthetic */ Object _next$volatile;
@@ -31,7 +31,7 @@ public final class C5363 {
     public static final /* synthetic */ AtomicReferenceFieldUpdater f14953 = AtomicReferenceFieldUpdater.newUpdater(C5363.class, Object.class, "_next$volatile");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final /* synthetic */ long f14954 = AbstractC8498.f23598.objectFieldOffset(C5363.class.getDeclaredField("_next$volatile"));
+    public static final /* synthetic */ long f14954 = AbstractC8501.f23600.objectFieldOffset(C5363.class.getDeclaredField("_next$volatile"));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public static final /* synthetic */ AtomicLongFieldUpdater f14952 = AtomicLongFieldUpdater.newUpdater(C5363.class, "_state$volatile");
@@ -46,13 +46,13 @@ public final class C5363 {
         this.f14957 = i2;
         this.f14956 = new AtomicReferenceArray(i);
         if (i2 > 1073741823) {
-            C5880.m11233("Check failed.");
+            C5919.m11250("Check failed.");
             throw null;
         }
         if ((i & i2) == 0) {
             return;
         }
-        C5880.m11233("Check failed.");
+        C5919.m11250("Check failed.");
         throw null;
     }
 
@@ -207,7 +207,7 @@ public final class C5363 {
         C5363 c5363;
         while (true) {
             f14953.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j2 = f14954;
             C5363 c53632 = (C5363) unsafe.getObjectVolatile(this, j2);
             if (c53632 != null) {
@@ -231,7 +231,7 @@ public final class C5363 {
             }
             f14952.set(c53633, (-1152921504606846977L) & j);
             while (true) {
-                Unsafe unsafe2 = AbstractC8498.f23598;
+                Unsafe unsafe2 = AbstractC8501.f23600;
                 c5363 = this;
                 if (!unsafe2.compareAndSwapObject(c5363, f14954, (Object) null, c53633) && unsafe2.getObjectVolatile(c5363, j2) == null) {
                     this = c5363;

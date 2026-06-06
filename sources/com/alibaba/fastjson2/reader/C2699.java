@@ -21,10 +21,10 @@ import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.loader.config.HookItemConfig;
 import org.apache.commons.compress.archivers.zip.ZipMethod;
 import org.apache.commons.lang3.tuple.Pair;
-import p250.C8159;
+import p250.C8163;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰世苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2699 implements Function {
 
@@ -60,7 +60,7 @@ public final /* synthetic */ class C2699 implements Function {
             case 9:
                 return new EnumMap((Map) obj);
             case 10:
-                return C8159.m13575((BigInteger) obj);
+                return C8163.m13587((BigInteger) obj);
             case 11:
                 return ((PluginInfo) obj).getDate();
             case 12:

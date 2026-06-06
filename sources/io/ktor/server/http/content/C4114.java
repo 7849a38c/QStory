@@ -4,12 +4,12 @@ import io.ktor.http.content.AbstractC3986;
 import io.ktor.http.content.AbstractC3996;
 import io.ktor.util.C4208;
 import java.util.ArrayList;
-import p236.C8092;
-import p236.C8120;
-import p236.InterfaceC8107;
+import p236.C8096;
+import p236.C8124;
+import p236.InterfaceC8111;
 
 /* JADX INFO: renamed from: io.ktor.server.http.content.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4114 extends AbstractC3996 {
 
@@ -27,7 +27,7 @@ public final class C4114 extends AbstractC3996 {
     public String toString() {
         switch (this.f12498) {
             case 0:
-                return "HttpStatusCodeContent(" + ((C8092) this.f12497) + ')';
+                return "HttpStatusCodeContent(" + ((C8096) this.f12497) + ')';
             default:
                 return super.toString();
         }
@@ -49,10 +49,10 @@ public final class C4114 extends AbstractC3996 {
 
     @Override // io.ktor.http.content.AbstractC3986
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final C8092 mo8290() {
+    public final C8096 mo8290() {
         switch (this.f12498) {
             case 0:
-                return (C8092) this.f12497;
+                return (C8096) this.f12497;
             default:
                 return ((AbstractC3986) this.f12497).mo8290();
         }
@@ -72,7 +72,7 @@ public final class C4114 extends AbstractC3996 {
 
     @Override // io.ktor.http.content.AbstractC3986
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public InterfaceC8107 mo8292() {
+    public InterfaceC8111 mo8292() {
         switch (this.f12498) {
             case 1:
                 return ((AbstractC3986) this.f12497).mo8292();
@@ -83,7 +83,7 @@ public final class C4114 extends AbstractC3996 {
 
     @Override // io.ktor.http.content.AbstractC3986
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public C8120 mo8293() {
+    public C8124 mo8293() {
         switch (this.f12498) {
             case 1:
                 return ((AbstractC3986) this.f12497).mo8293();
@@ -103,8 +103,8 @@ public final class C4114 extends AbstractC3996 {
         }
     }
 
-    public C4114(C8092 c8092) {
-        c8092.getClass();
-        this.f12497 = c8092;
+    public C4114(C8096 c8096) {
+        c8096.getClass();
+        this.f12497 = c8096;
     }
 }

@@ -17,27 +17,27 @@ import java.util.List;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p052.InterfaceC6554;
-import p193.C7816;
-import p194.AbstractC7826;
-import p194.C7827;
-import p195.AbstractC7829;
-import p205.C7894;
-import p205.C7896;
-import p205.InterfaceC7891;
-import p207.AbstractC7909;
-import p209.C7913;
+import p052.InterfaceC6557;
+import p193.C7820;
+import p194.AbstractC7830;
+import p194.C7831;
+import p195.AbstractC7833;
+import p205.C7898;
+import p205.C7900;
+import p205.InterfaceC7895;
+import p207.AbstractC7913;
 import p209.C7917;
-import p209.C7919;
 import p209.C7921;
-import p209.C7922;
 import p209.C7923;
+import p209.C7925;
 import p209.C7926;
-import p209.C7928;
-import p209.InterfaceC7918;
+import p209.C7927;
+import p209.C7930;
+import p209.C7932;
+import p209.InterfaceC7922;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2048 {
 
@@ -116,7 +116,7 @@ public abstract class AbstractC2048 {
         int i2;
         int i3 = ((C2065) AbstractC4343.m8811(list)).f6119;
         if (i > ((C2065) AbstractC4343.m8811(list)).f6119) {
-            AbstractC7829.m13157("Index " + i + " should be less or equal than last line's end " + i3);
+            AbstractC7833.m13170("Index " + i + " should be less or equal than last line's end " + i3);
         }
         int size = list.size() - 1;
         int i4 = 0;
@@ -145,9 +145,9 @@ public abstract class AbstractC2048 {
         sbM148.append(").\nDebug info: index=");
         sbM148.append(i);
         sbM148.append(", paragraphs=[");
-        sbM148.append(AbstractC7909.m13370(list, null, new C2057(2), 31));
+        sbM148.append(AbstractC7913.m13383(list, null, new C2057(2), 31));
         sbM148.append(']');
-        AbstractC7829.m13157(sbM148.toString());
+        AbstractC7833.m13170(sbM148.toString());
         return i2;
     }
 
@@ -170,7 +170,7 @@ public abstract class AbstractC2048 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static final long m3760(int i, int i2) {
         if (i < 0 || i2 < 0) {
-            AbstractC7829.m13157("start and end cannot be negative. [start: " + i + ", end: " + i2 + ']');
+            AbstractC7833.m13170("start and end cannot be negative. [start: " + i + ", end: " + i2 + ']');
         }
         long j = (((long) i2) & 4294967295L) | (((long) i) << 32);
         int i3 = C2035.f6001;
@@ -178,24 +178,24 @@ public abstract class AbstractC2048 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C2054 m3761(String str, C2031 c2031, long j, InterfaceC7891 interfaceC7891, InterfaceC1996 interfaceC1996, EmptyList emptyList, int i, int i2) {
+    public static C2054 m3761(String str, C2031 c2031, long j, InterfaceC7895 interfaceC7895, InterfaceC1996 interfaceC1996, EmptyList emptyList, int i, int i2) {
         if ((i2 & 32) != 0) {
             emptyList = EmptyList.INSTANCE;
         }
-        return new C2054(new C7816(str, c2031, emptyList, EmptyList.INSTANCE, interfaceC1996, interfaceC7891), i, 1, j);
+        return new C2054(new C7820(str, c2031, emptyList, EmptyList.INSTANCE, interfaceC1996, interfaceC7895), i, 1, j);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public static final C2031 m3762(C2031 c2031, LayoutDirection layoutDirection) {
         C2047 c2047 = c2031.f5983;
-        InterfaceC7918 interfaceC7918 = AbstractC2046.f6048;
-        InterfaceC7918 interfaceC79182 = c2047.f6057;
-        if (interfaceC79182.equals(C7919.f21946)) {
-            interfaceC79182 = AbstractC2046.f6048;
+        InterfaceC7922 interfaceC7922 = AbstractC2046.f6048;
+        InterfaceC7922 interfaceC79222 = c2047.f6057;
+        if (interfaceC79222.equals(C7923.f21948)) {
+            interfaceC79222 = AbstractC2046.f6048;
         }
-        InterfaceC7918 interfaceC79183 = interfaceC79182;
+        InterfaceC7922 interfaceC79223 = interfaceC79222;
         long j = c2047.f6056;
-        C7896[] c7896Arr = C7894.f21868;
+        C7900[] c7900Arr = C7898.f21870;
         if ((j & 1095216660480L) == 0) {
             j = AbstractC2046.f6051;
         }
@@ -224,30 +224,30 @@ public abstract class AbstractC2048 {
             j3 = AbstractC2046.f6050;
         }
         long j4 = j3;
-        C7917 c7917 = c2047.f6065;
-        float f = c7917 != null ? c7917.f21945 : 0.0f;
-        C7917 c79172 = new C7917(Float.isNaN(f) ? 0.0f : f);
-        C7922 c7922 = c2047.f6066;
-        if (c7922 == null) {
-            c7922 = C7922.f21952;
+        C7921 c7921 = c2047.f6065;
+        float f = c7921 != null ? c7921.f21947 : 0.0f;
+        C7921 c79212 = new C7921(Float.isNaN(f) ? 0.0f : f);
+        C7926 c7926 = c2047.f6066;
+        if (c7926 == null) {
+            c7926 = C7926.f21954;
         }
-        C7922 c79222 = c7922;
-        C7827 c7827M13151 = c2047.f6063;
-        if (c7827M13151 == null) {
-            C7827 c7827 = C7827.f21373;
-            c7827M13151 = AbstractC7826.f21372.m13151();
+        C7926 c79262 = c7926;
+        C7831 c7831M13164 = c2047.f6063;
+        if (c7831M13164 == null) {
+            C7831 c7831 = C7831.f21375;
+            c7831M13164 = AbstractC7830.f21374.m13164();
         }
-        C7827 c78272 = c7827M13151;
+        C7831 c78312 = c7831M13164;
         long j5 = c2047.f6064;
         if (j5 == 16) {
             j5 = AbstractC2046.f6049;
         }
         long j6 = j5;
-        C7926 c7926 = c2047.f6059;
-        if (c7926 == null) {
-            c7926 = C7926.f21962;
+        C7930 c7930 = c2047.f6059;
+        if (c7930 == null) {
+            c7930 = C7930.f21964;
         }
-        C7926 c79262 = c7926;
+        C7930 c79302 = c7930;
         C1570 c1570 = c2047.f6058;
         if (c1570 == null) {
             c1570 = C1570.f4615;
@@ -257,7 +257,7 @@ public abstract class AbstractC2048 {
         if (abstractC1505 == null) {
             abstractC1505 = C1510.f4294;
         }
-        C2047 c20472 = new C2047(interfaceC79183, j2, c19882, c19902, c19872, abstractC19932, str2, j4, c79172, c79222, c78272, j6, c79262, c15702, abstractC1505);
+        C2047 c20472 = new C2047(interfaceC79223, j2, c19882, c19902, c19872, abstractC19932, str2, j4, c79212, c79262, c78312, j6, c79302, c15702, abstractC1505);
         C2064 c2064 = c2031.f5982;
         int i = AbstractC2056.f6091;
         int i2 = c2064.f6112;
@@ -291,29 +291,29 @@ public abstract class AbstractC2048 {
         if ((j7 & 1095216660480L) == 0) {
             j7 = AbstractC2056.f6092;
         }
-        C7923 c7923 = c2064.f6109;
-        if (c7923 == null) {
-            c7923 = C7923.f21955;
+        C7927 c7927 = c2064.f6109;
+        if (c7927 == null) {
+            c7927 = C7927.f21957;
         }
         C2055 c2055 = c2064.f6108;
-        C7928 c7928 = c2064.f6107;
+        C7932 c7932 = c2064.f6107;
         int i7 = c2064.f6114;
         if (i7 == 0) {
-            i7 = C7913.f21939;
+            i7 = C7917.f21941;
         }
         int i8 = c2064.f6113;
         if (i8 == 0) {
             i8 = 1;
         }
-        C7921 c7921 = c2064.f6115;
-        if (c7921 == null) {
-            c7921 = C7921.f21949;
+        C7925 c7925 = c2064.f6115;
+        if (c7925 == null) {
+            c7925 = C7925.f21951;
         }
-        return new C2031(c20472, new C2064(i2, i4, j7, c7923, c2055, c7928, i7, i8, c7921), c2031.f5981);
+        return new C2031(c20472, new C2064(i2, i4, j7, c7927, c2055, c7932, i7, i8, c7925), c2031.f5981);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final void m3763(ArrayList arrayList, long j, InterfaceC6554 interfaceC6554) {
+    public static final void m3763(ArrayList arrayList, long j, InterfaceC6557 interfaceC6557) {
         int size = arrayList.size();
         for (int iM3758 = m3758(C2035.m3747(j), arrayList); iM3758 < size; iM3758++) {
             C2065 c2065 = (C2065) arrayList.get(iM3758);
@@ -321,7 +321,7 @@ public abstract class AbstractC2048 {
                 return;
             }
             if (c2065.f6120 != c2065.f6119) {
-                interfaceC6554.invoke(c2065);
+                interfaceC6557.invoke(c2065);
             }
         }
     }

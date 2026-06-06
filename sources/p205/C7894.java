@@ -1,67 +1,54 @@
 package p205;
 
-import p392.AbstractC9121;
+import androidx.activity.AbstractC0053;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7894 {
+public final class C7894 implements InterfaceC7895 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final long f21869;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final float f21866;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7896[] f21868 = {new C7896(0), new C7896(4294967296L), new C7896(8589934592L)};
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final float f21867;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final long f21867 = AbstractC9121.m14665(Float.NaN, 0);
-
-    public /* synthetic */ C7894(long j) {
-        this.f21869 = j;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static String m13301(long j) {
-        long jM13303 = m13303(j);
-        if (C7896.m13305(jM13303, 0L)) {
-            return "Unspecified";
-        }
-        if (C7896.m13305(jM13303, 4294967296L)) {
-            return m13302(j) + ".sp";
-        }
-        if (!C7896.m13305(jM13303, 8589934592L)) {
-            return "Invalid";
-        }
-        return m13302(j) + ".em";
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final float m13302(long j) {
-        return Float.intBitsToFloat((int) (j & 4294967295L));
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final long m13303(long j) {
-        return f21868[(int) ((j & 1095216660480L) >>> 32)].f21871;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final boolean m13304(long j, long j2) {
-        return j == j2;
+    public C7894(float f, float f2) {
+        this.f21867 = f;
+        this.f21866 = f2;
     }
 
     public final boolean equals(Object obj) {
-        if (obj instanceof C7894) {
-            return this.f21869 == ((C7894) obj).f21869;
+        if (this == obj) {
+            return true;
         }
-        return false;
+        if (!(obj instanceof C7894)) {
+            return false;
+        }
+        C7894 c7894 = (C7894) obj;
+        return Float.compare(this.f21867, c7894.f21867) == 0 && Float.compare(this.f21866, c7894.f21866) == 0;
     }
 
     public final int hashCode() {
-        return Long.hashCode(this.f21869);
+        return Float.hashCode(this.f21866) + (Float.hashCode(this.f21867) * 31);
     }
 
     public final String toString() {
-        return m13301(this.f21869);
+        StringBuilder sb = new StringBuilder("DensityImpl(density=");
+        sb.append(this.f21867);
+        sb.append(", fontScale=");
+        return AbstractC0053.m157(sb, this.f21866, ')');
+    }
+
+    @Override // p205.InterfaceC7895
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final float mo1246() {
+        return this.f21867;
+    }
+
+    @Override // p205.InterfaceC7895
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
+    public final float mo1247() {
+        return this.f21866;
     }
 }

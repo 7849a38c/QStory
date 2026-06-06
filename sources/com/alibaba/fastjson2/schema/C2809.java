@@ -18,15 +18,15 @@ import java.util.LinkedHashSet;
 import java.util.Map;
 import java.util.Set;
 import java.util.regex.Pattern;
-import p230.C8048;
-import p279.InterfaceC8363;
-import p289.C8418;
-import p291.AbstractC8499;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p230.C8052;
+import p279.InterfaceC8366;
+import p289.C8421;
+import p291.AbstractC8502;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.schema.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2809 extends JSONSchema {
 
@@ -85,7 +85,7 @@ public final class C2809 extends JSONSchema {
     public final long[] f8735;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final C8048[] f8736;
+    public final C8052[] f8736;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public final boolean f8737;
@@ -123,13 +123,13 @@ public final class C2809 extends JSONSchema {
             for (Map.Entry<String, Object> entry2 : jSONObject3.entrySet()) {
                 this.f8740.put(entry2.getKey(), JSONSchema.m5595((JSONObject) entry2.getValue(), jSONSchema == null ? this : jSONSchema));
             }
-            ArrayList<C8418> arrayList = this.f8720;
+            ArrayList<C8421> arrayList = this.f8720;
             if (arrayList != null) {
-                for (C8418 c8418 : arrayList) {
-                    c8418.getClass();
+                for (C8421 c8421 : arrayList) {
+                    c8421.getClass();
                     LinkedHashMap linkedHashMap = this.f8740;
-                    if (linkedHashMap != null && (jSONSchema2 = (JSONSchema) linkedHashMap.get(c8418.f23317)) != null) {
-                        c8418.f23319.put(c8418.f23318, jSONSchema2);
+                    if (linkedHashMap != null && (jSONSchema2 = (JSONSchema) linkedHashMap.get(c8421.f23319)) != null) {
+                        c8421.f23321.put(c8421.f23320, jSONSchema2);
                     }
                 }
             }
@@ -150,22 +150,22 @@ public final class C2809 extends JSONSchema {
                 }
                 this.f8734.put(key, jSONSchemaM5595);
                 if (jSONSchemaM5595 instanceof C2811) {
-                    (jSONSchema == null ? this : jSONSchema).mo5600(new C8418(this.f8734, key, ((C2811) jSONSchemaM5595).f8756));
+                    (jSONSchema == null ? this : jSONSchema).mo5600(new C8421(this.f8734, key, ((C2811) jSONSchemaM5595).f8756));
                 }
             }
         }
         JSONObject jSONObject5 = jSONObject.getJSONObject("patternProperties");
         if (jSONObject5 != null) {
-            this.f8736 = new C8048[jSONObject5.size()];
+            this.f8736 = new C8052[jSONObject5.size()];
             int i = 0;
             for (Map.Entry<String, Object> entry4 : jSONObject5.entrySet()) {
                 String key2 = entry4.getKey();
                 Object value2 = entry4.getValue();
-                this.f8736[i] = new C8048(Pattern.compile(key2), value2 instanceof Boolean ? ((Boolean) value2).booleanValue() ? c2805 : jSONSchema3 : JSONSchema.m5595((JSONObject) value2, jSONSchema == null ? this : jSONSchema));
+                this.f8736[i] = new C8052(Pattern.compile(key2), value2 instanceof Boolean ? ((Boolean) value2).booleanValue() ? c2805 : jSONSchema3 : JSONSchema.m5595((JSONObject) value2, jSONSchema == null ? this : jSONSchema));
                 i++;
             }
         } else {
-            this.f8736 = new C8048[0];
+            this.f8736 = new C8052[0];
         }
         JSONArray jSONArray = jSONObject.getJSONArray("required");
         if (jSONArray == null || jSONArray.isEmpty()) {
@@ -254,17 +254,17 @@ public final class C2809 extends JSONSchema {
 
     @Override // com.alibaba.fastjson2.schema.JSONSchema
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final void mo5600(C8418 c8418) {
+    public final void mo5600(C8421 c8421) {
         if (this.f8720 == null) {
             this.f8720 = new ArrayList();
         }
-        this.f8720.add(c8418);
+        this.f8720.add(c8421);
     }
 
     @Override // com.alibaba.fastjson2.schema.JSONSchema
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
     public final C0748 mo5603(Object obj) {
-        Object objMo13974;
+        Object objMo13976;
         Object objM6316 = obj;
         boolean z = this.f8741;
         C0748 c0748 = JSONSchema.f8681;
@@ -327,19 +327,19 @@ public final class C2809 extends JSONSchema {
                 }
                 JSONSchema jSONSchema5 = c2808;
                 JSONSchema jSONSchema6 = c2804;
-                C8048[] c8048Arr = this.f8736;
-                int length = c8048Arr.length;
+                C8052[] c8052Arr = this.f8736;
+                int length = c8052Arr.length;
                 int i3 = 0;
                 while (i3 < length) {
                     int i4 = length;
-                    C8048 c8048 = c8048Arr[i3];
+                    C8052 c8052 = c8052Arr[i3];
                     for (Map.Entry entry2 : map.entrySet()) {
                         int i5 = i3;
                         Object key = entry2.getKey();
                         C2806 c28062 = c2806;
                         if (key instanceof String) {
-                            if (((Pattern) c8048.f22225).matcher((String) key).find()) {
-                                C0748 c0748Mo56032 = ((JSONSchema) c8048.f22224).mo5603(entry2.getValue());
+                            if (((Pattern) c8052.f22227).matcher((String) key).find()) {
+                                C0748 c0748Mo56032 = ((JSONSchema) c8052.f22226).mo5603(entry2.getValue());
                                 if (!c0748Mo56032.f2155) {
                                     return c0748Mo56032;
                                 }
@@ -359,8 +359,8 @@ public final class C2809 extends JSONSchema {
                         Object key2 = entry3.getKey();
                         if (!linkedHashMap2.containsKey(key2)) {
                             LinkedHashMap linkedHashMap3 = linkedHashMap2;
-                            int length2 = c8048Arr.length;
-                            C8048[] c8048Arr2 = c8048Arr;
+                            int length2 = c8052Arr.length;
+                            C8052[] c8052Arr2 = c8052Arr;
                             int i6 = 0;
                             while (true) {
                                 if (i6 >= length2) {
@@ -374,10 +374,10 @@ public final class C2809 extends JSONSchema {
                                     }
                                 } else {
                                     int i7 = length2;
-                                    C8048 c80482 = c8048Arr2[i6];
+                                    C8052 c80522 = c8052Arr2[i6];
                                     int i8 = i6;
                                     if (key2 instanceof String) {
-                                        if (((Pattern) c80482.f22225).matcher((String) key2).find()) {
+                                        if (((Pattern) c80522.f22227).matcher((String) key2).find()) {
                                             break;
                                         }
                                     }
@@ -385,7 +385,7 @@ public final class C2809 extends JSONSchema {
                                     length2 = i7;
                                 }
                             }
-                            c8048Arr = c8048Arr2;
+                            c8052Arr = c8052Arr2;
                             linkedHashMap2 = linkedHashMap3;
                         }
                     }
@@ -464,8 +464,8 @@ public final class C2809 extends JSONSchema {
             } else {
                 C2808 c28083 = c2808;
                 Class<?> cls = objM6316.getClass();
-                InterfaceC8528 interfaceC8528M14085 = AbstractC2932.f9292.m14085(cls, cls, false);
-                if (!(interfaceC8528M14085 instanceof C8529)) {
+                InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(cls, cls, false);
+                if (!(interfaceC8531M14087 instanceof C8532)) {
                     return z ? new C0748("expect type %s, but %s", new Object[]{JSONSchema.Type.Object, cls}, false) : c0748;
                 }
                 int i9 = 0;
@@ -480,9 +480,9 @@ public final class C2809 extends JSONSchema {
                             long jM5729 = AbstractC2859.m5729((String) entry6.getKey());
                             Iterator it5 = it4;
                             JSONSchema jSONSchema10 = (JSONSchema) entry6.getValue();
-                            AbstractC8499 abstractC8499Mo14070 = interfaceC8528M14085.mo14070(jM5729);
-                            if (abstractC8499Mo14070 != null && (objMo13974 = abstractC8499Mo14070.mo13974(objM6316)) != null) {
-                                C0748 c0748Mo560310 = jSONSchema10.mo5603(objMo13974);
+                            AbstractC8502 abstractC8502Mo14072 = interfaceC8531M14087.mo14072(jM5729);
+                            if (abstractC8502Mo14072 != null && (objMo13976 = abstractC8502Mo14072.mo13976(objM6316)) != null) {
+                                C0748 c0748Mo560310 = jSONSchema10.mo5603(objMo13976);
                                 if (!c0748Mo560310.f2155) {
                                     return c0748Mo560310;
                                 }
@@ -490,10 +490,10 @@ public final class C2809 extends JSONSchema {
                             it4 = it5;
                         }
                         if (i >= 0 || i2 >= 0) {
-                            Iterator it6 = ((C8529) interfaceC8528M14085).f23720.iterator();
+                            Iterator it6 = ((C8532) interfaceC8531M14087).f23722.iterator();
                             int i10 = 0;
                             while (it6.hasNext()) {
-                                if (((AbstractC8499) it6.next()).mo13974(objM6316) != null) {
+                                if (((AbstractC8502) it6.next()).mo13976(objM6316) != null) {
                                     i10++;
                                 }
                             }
@@ -510,10 +510,10 @@ public final class C2809 extends JSONSchema {
                             for (Map.Entry entry7 : linkedHashMap5.entrySet()) {
                                 Long l = (Long) entry7.getKey();
                                 long[] jArr2 = (long[]) entry7.getValue();
-                                if (interfaceC8528M14085.mo14070(l.longValue()).mo13974(objM6316) != null) {
+                                if (interfaceC8531M14087.mo14072(l.longValue()).mo13976(objM6316) != null) {
                                     for (int i12 = 0; i12 < jArr2.length; i12++) {
-                                        AbstractC8499 abstractC8499Mo140702 = interfaceC8528M14085.mo14070(jArr2[i12]);
-                                        if (abstractC8499Mo140702 == null || abstractC8499Mo140702.mo13974(objM6316) == null) {
+                                        AbstractC8502 abstractC8502Mo140722 = interfaceC8531M14087.mo14072(jArr2[i12]);
+                                        if (abstractC8502Mo140722 == null || abstractC8502Mo140722.mo13976(objM6316) == null) {
                                             String str6 = null;
                                             String str7 = null;
                                             int i13 = 0;
@@ -535,8 +535,8 @@ public final class C2809 extends JSONSchema {
                         LinkedHashMap linkedHashMap6 = this.f8732;
                         if (linkedHashMap6 != null) {
                             for (Map.Entry entry9 : linkedHashMap6.entrySet()) {
-                                AbstractC8499 abstractC8499Mo140703 = interfaceC8528M14085.mo14070(((Long) entry9.getKey()).longValue());
-                                if (abstractC8499Mo140703 != null && abstractC8499Mo140703.mo13974(objM6316) != null) {
+                                AbstractC8502 abstractC8502Mo140723 = interfaceC8531M14087.mo14072(((Long) entry9.getKey()).longValue());
+                                if (abstractC8502Mo140723 != null && abstractC8502Mo140723.mo13976(objM6316) != null) {
                                     C0748 c0748Mo560311 = ((JSONSchema) entry9.getValue()).mo5603(objM6316);
                                     if (!c0748Mo560311.f2155) {
                                         return c0748Mo560311;
@@ -577,8 +577,8 @@ public final class C2809 extends JSONSchema {
                         C0748 c0748Mo560316 = c28084.mo5603(objM6316);
                         return !c0748Mo560316.f2155 ? c0748Mo560316 : c0748;
                     }
-                    AbstractC8499 abstractC8499Mo140704 = interfaceC8528M14085.mo14070(jArr[i9]);
-                    if ((abstractC8499Mo140704 != null ? abstractC8499Mo140704.mo13974(objM6316) : null) == null) {
+                    AbstractC8502 abstractC8502Mo140724 = interfaceC8531M14087.mo14072(jArr[i9]);
+                    if ((abstractC8502Mo140724 != null ? abstractC8502Mo140724.mo13976(objM6316) : null) == null) {
                         int i14 = 0;
                         for (String str9 : set) {
                             if (i14 == i9) {
@@ -599,7 +599,7 @@ public final class C2809 extends JSONSchema {
     }
 
     @Override // com.alibaba.fastjson2.schema.JSONSchema
-    @InterfaceC8363(true)
+    @InterfaceC8366(true)
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
     public JSONObject mo5608() {
         JSONObject jSONObject = new JSONObject();
@@ -637,9 +637,9 @@ public final class C2809 extends JSONSchema {
                 jSONObject.put("additionalProperties", Boolean.valueOf(z));
             }
         }
-        C8048[] c8048Arr = this.f8736;
-        if (c8048Arr != null && c8048Arr.length != 0) {
-            jSONObject.put("patternProperties", c8048Arr);
+        C8052[] c8052Arr = this.f8736;
+        if (c8052Arr != null && c8052Arr.length != 0) {
+            jSONObject.put("patternProperties", c8052Arr);
         }
         JSONSchema jSONSchema2 = this.f8726;
         if (jSONSchema2 != null) {

@@ -74,30 +74,30 @@ import kotlin.reflect.jvm.internal.types.AbstractC4925;
 import kotlin.text.AbstractC5138;
 import kotlin.text.AbstractC5143;
 import net.bytebuddy.pool.TypePool;
-import p015.C6227;
-import p045.C6458;
-import p045.C6468;
-import p046.InterfaceC6474;
-import p046.InterfaceC6475;
+import p015.C6230;
+import p045.C6461;
+import p045.C6471;
 import p046.InterfaceC6477;
-import p049.AbstractC6523;
+import p046.InterfaceC6478;
+import p046.InterfaceC6480;
 import p049.AbstractC6526;
-import p052.InterfaceC6550;
-import p053.AbstractC6557;
-import p070.AbstractC6899;
-import p070.C6902;
-import p070.InterfaceC6904;
-import p077.C6963;
-import p077.C6968;
-import p077.C6969;
-import p079.AbstractC6985;
-import p079.AbstractC6998;
-import p079.C7002;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p049.AbstractC6529;
+import p052.InterfaceC6553;
+import p053.AbstractC6560;
+import p070.AbstractC6902;
+import p070.C6905;
+import p070.InterfaceC6907;
+import p077.C6966;
+import p077.C6971;
+import p077.C6972;
+import p079.AbstractC6988;
+import p079.AbstractC7001;
+import p079.C7005;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5066 {
 
@@ -109,22 +109,22 @@ public abstract class AbstractC5066 {
 
     static {
         StringBuilder sb = new StringBuilder();
-        C6468 c6468 = C6468.f17757;
-        sb.append(c6468.f17760.f13692.f13689);
+        C6471 c6471 = C6471.f17758;
+        sb.append(c6471.f17761.f13692.f13689);
         sb.append(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
-        sb.append(c6468.f17759);
+        sb.append(c6471.f17760);
         f14607 = sb.toString();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final InterfaceC4480 m10056(Class cls, InterfaceC4801 interfaceC4801, GeneratedMessageLite.ExtendableMessage extendableMessage, InterfaceC6904 interfaceC6904, C6227 c6227, AbstractC6899 abstractC6899, InterfaceC6550 interfaceC6550) {
+    public static final InterfaceC4480 m10056(Class cls, InterfaceC4801 interfaceC4801, GeneratedMessageLite.ExtendableMessage extendableMessage, InterfaceC6907 interfaceC6907, C6230 c6230, AbstractC6902 abstractC6902, InterfaceC6553 interfaceC6553) {
         List<ProtoBuf$TypeParameter> typeParameterList;
         cls.getClass();
         extendableMessage.getClass();
-        interfaceC6904.getClass();
-        abstractC6899.getClass();
-        interfaceC6550.getClass();
-        C6963 c6963M10055 = AbstractC5064.m10055(cls);
+        interfaceC6907.getClass();
+        abstractC6902.getClass();
+        interfaceC6553.getClass();
+        C6966 c6966M10055 = AbstractC5064.m10055(cls);
         if (extendableMessage instanceof ProtoBuf$Function) {
             typeParameterList = ((ProtoBuf$Function) extendableMessage).getTypeParameterList();
         } else {
@@ -135,11 +135,11 @@ public abstract class AbstractC5066 {
             typeParameterList = ((ProtoBuf$Property) extendableMessage).getTypeParameterList();
         }
         List<ProtoBuf$TypeParameter> list = typeParameterList;
-        C4832 c4832 = c6963M10055.f18660;
+        C4832 c4832 = c6966M10055.f18661;
         InterfaceC4485 interfaceC4485 = c4832.f14087;
-        C6902 c6902 = C6902.f18425;
+        C6905 c6905 = C6905.f18426;
         list.getClass();
-        return (InterfaceC4480) interfaceC6550.invoke(new C4822(new C4823(c4832, interfaceC6904, interfaceC4485, c6227, c6902, abstractC6899, interfaceC4801, null, list)), extendableMessage);
+        return (InterfaceC4480) interfaceC6553.invoke(new C4822(new C4823(c4832, interfaceC6907, interfaceC4485, c6230, c6905, abstractC6902, interfaceC4801, null, list)), extendableMessage);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -172,7 +172,7 @@ public abstract class AbstractC5066 {
                     return Double.valueOf(0.0d);
                 }
                 if (cls.equals(Void.TYPE)) {
-                    C5880.m11233("Parameter with void type is illegal");
+                    C5919.m11250("Parameter with void type is illegal");
                     return null;
                 }
                 C4210.m8606(type, "Unknown primitive: ");
@@ -188,21 +188,21 @@ public abstract class AbstractC5066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final List m10059(InterfaceC6475 interfaceC6475) {
+    public static final List m10059(InterfaceC6478 interfaceC6478) {
         Annotation annotationM10067;
-        interfaceC6475.getClass();
-        InterfaceC6477<InterfaceC6474> annotations = interfaceC6475.getAnnotations();
+        interfaceC6478.getClass();
+        InterfaceC6480<InterfaceC6477> annotations = interfaceC6478.getAnnotations();
         ArrayList arrayList = new ArrayList();
-        for (InterfaceC6474 interfaceC6474 : annotations) {
-            InterfaceC4461 interfaceC4461Mo9187 = interfaceC6474.mo9187();
-            if (interfaceC4461Mo9187 instanceof C6968) {
-                annotationM10067 = ((C6968) interfaceC4461Mo9187).f18667;
-            } else if (interfaceC4461Mo9187 instanceof C6969) {
-                AbstractC4440 abstractC4440 = ((C6969) interfaceC4461Mo9187).f18668;
+        for (InterfaceC6477 interfaceC6477 : annotations) {
+            InterfaceC4461 interfaceC4461Mo9187 = interfaceC6477.mo9187();
+            if (interfaceC4461Mo9187 instanceof C6971) {
+                annotationM10067 = ((C6971) interfaceC4461Mo9187).f18668;
+            } else if (interfaceC4461Mo9187 instanceof C6972) {
+                AbstractC4440 abstractC4440 = ((C6972) interfaceC4461Mo9187).f18669;
                 C4429 c4429 = abstractC4440 instanceof C4429 ? (C4429) abstractC4440 : null;
                 annotationM10067 = c4429 != null ? c4429.f13047 : null;
             } else {
-                annotationM10067 = m10067(interfaceC6474);
+                annotationM10067 = m10067(interfaceC6477);
             }
             if (annotationM10067 != null) {
                 arrayList.add(annotationM10067);
@@ -253,27 +253,27 @@ public abstract class AbstractC5066 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public static final List m10062(List list) throws IllegalAccessException, InvocationTargetException {
-        List listM13659;
+        List listM13660;
         list.getClass();
         if (!list.isEmpty()) {
             Iterator it = list.iterator();
             while (it.hasNext()) {
-                if (AbstractC6557.m12030(AbstractC6557.m12034((Annotation) it.next())).getSimpleName().equals("Container")) {
+                if (AbstractC6560.m12029(AbstractC6560.m12033((Annotation) it.next())).getSimpleName().equals("Container")) {
                     ArrayList arrayList = new ArrayList();
                     Iterator it2 = list.iterator();
                     while (it2.hasNext()) {
                         Annotation annotation = (Annotation) it2.next();
-                        InterfaceC5092 interfaceC5092M12034 = AbstractC6557.m12034(annotation);
-                        Class clsM12030 = AbstractC6557.m12030(interfaceC5092M12034);
-                        if (!clsM12030.getSimpleName().equals("Container") || clsM12030.getAnnotation(InterfaceC4388.class) == null) {
-                            listM13659 = AbstractC8186.m13659(annotation);
+                        InterfaceC5092 interfaceC5092M12033 = AbstractC6560.m12033(annotation);
+                        Class clsM12029 = AbstractC6560.m12029(interfaceC5092M12033);
+                        if (!clsM12029.getSimpleName().equals("Container") || clsM12029.getAnnotation(InterfaceC4388.class) == null) {
+                            listM13660 = AbstractC8189.m13660(annotation);
                         } else {
-                            Object objInvoke = AbstractC6557.m12030(interfaceC5092M12034).getDeclaredMethod("value", null).invoke(annotation, null);
+                            Object objInvoke = AbstractC6560.m12029(interfaceC5092M12033).getDeclaredMethod("value", null).invoke(annotation, null);
                             objInvoke.getClass();
-                            listM13659 = Arrays.asList((Annotation[]) objInvoke);
-                            listM13659.getClass();
+                            listM13660 = Arrays.asList((Annotation[]) objInvoke);
+                            listM13660.getClass();
                         }
-                        AbstractC4343.m8794(listM13659, arrayList);
+                        AbstractC4343.m8794(listM13660, arrayList);
                     }
                     return arrayList;
                 }
@@ -359,7 +359,7 @@ public abstract class AbstractC5066 {
         AbstractC4881 abstractC4881;
         Class clsM10071;
         if (abstractC4767 instanceof C4753) {
-            return m10067((InterfaceC6474) ((C4753) abstractC4767).f13901);
+            return m10067((InterfaceC6477) ((C4753) abstractC4767).f13901);
         }
         int i = 0;
         if (abstractC4767 instanceof C4752) {
@@ -373,24 +373,24 @@ public abstract class AbstractC5066 {
                 while (it.hasNext()) {
                     arrayList.add(m10065((AbstractC4767) it.next(), classLoader));
                 }
-                C4690 c4690 = AbstractC6526.f17923;
+                C4690 c4690 = AbstractC6529.f17924;
                 InterfaceC4476 interfaceC4476Mo9221 = abstractC4881.mo9732().mo9221();
-                PrimitiveType primitiveTypeM11981 = interfaceC4476Mo9221 == null ? null : AbstractC6526.m11981(interfaceC4476Mo9221);
-                switch (primitiveTypeM11981 == null ? -1 : AbstractC5070.f14614[primitiveTypeM11981.ordinal()]) {
+                PrimitiveType primitiveTypeM11980 = interfaceC4476Mo9221 == null ? null : AbstractC6529.m11980(interfaceC4476Mo9221);
+                switch (primitiveTypeM11980 == null ? -1 : AbstractC5070.f14614[primitiveTypeM11980.ordinal()]) {
                     case -1:
-                        if (!AbstractC6526.m11971(abstractC4881)) {
+                        if (!AbstractC6529.m11970(abstractC4881)) {
                             C4210.m8625(abstractC4881, "Not an array type: ");
                             return null;
                         }
                         AbstractC4881 abstractC4881Mo9751 = ((AbstractC4869) AbstractC4343.m8818(abstractC4881.mo9736())).mo9751();
                         abstractC4881Mo9751.getClass();
                         InterfaceC4476 interfaceC4476Mo92212 = abstractC4881Mo9751.mo9732().mo9221();
-                        AbstractC6985 abstractC6985 = interfaceC4476Mo92212 instanceof AbstractC6985 ? (AbstractC6985) interfaceC4476Mo92212 : null;
-                        if (abstractC6985 == null) {
+                        AbstractC6988 abstractC6988 = interfaceC4476Mo92212 instanceof AbstractC6988 ? (AbstractC6988) interfaceC4476Mo92212 : null;
+                        if (abstractC6988 == null) {
                             C4210.m8602(abstractC4881Mo9751, "Not a class type: ");
                             return null;
                         }
-                        if (AbstractC6526.m11974(abstractC4881Mo9751)) {
+                        if (AbstractC6529.m11973(abstractC4881Mo9751)) {
                             int size = ((List) obj).size();
                             String[] strArr = new String[size];
                             while (i < size) {
@@ -401,7 +401,7 @@ public abstract class AbstractC5066 {
                             }
                             return strArr;
                         }
-                        if (AbstractC6526.m11977(abstractC6985, AbstractC6523.f17862)) {
+                        if (AbstractC6529.m11976(abstractC6988, AbstractC6526.f17863)) {
                             int size2 = ((List) obj).size();
                             Class[] clsArr = new Class[size2];
                             while (i < size2) {
@@ -412,7 +412,7 @@ public abstract class AbstractC5066 {
                             }
                             return clsArr;
                         }
-                        C4687 c4687M9508 = AbstractC4772.m9508(abstractC6985);
+                        C4687 c4687M9508 = AbstractC4772.m9508(abstractC6988);
                         if (c4687M9508 != null && (clsM10071 = m10071(classLoader, c4687M9508, 0)) != null) {
                             Object objNewInstance = Array.newInstance((Class<?>) clsM10071, ((List) obj).size());
                             objNewInstance.getClass();
@@ -536,9 +536,9 @@ public abstract class AbstractC5066 {
                 return null;
             }
             InterfaceC4476 interfaceC4476Mo92213 = ((C4763) abstractC4754).f13898.mo9732().mo9221();
-            AbstractC6985 abstractC69852 = interfaceC4476Mo92213 instanceof AbstractC6985 ? (AbstractC6985) interfaceC4476Mo92213 : null;
-            if (abstractC69852 != null) {
-                return m10068(abstractC69852);
+            AbstractC6988 abstractC69882 = interfaceC4476Mo92213 instanceof AbstractC6988 ? (AbstractC6988) interfaceC4476Mo92213 : null;
+            if (abstractC69882 != null) {
+                return m10068(abstractC69882);
             }
         }
         return null;
@@ -556,16 +556,16 @@ public abstract class AbstractC5066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public static final Annotation m10067(InterfaceC6474 interfaceC6474) {
-        AbstractC6985 abstractC6985M9510 = AbstractC4772.m9510(interfaceC6474);
-        Class clsM10068 = abstractC6985M9510 != null ? m10068(abstractC6985M9510) : null;
+    public static final Annotation m10067(InterfaceC6477 interfaceC6477) {
+        AbstractC6988 abstractC6988M9510 = AbstractC4772.m9510(interfaceC6477);
+        Class clsM10068 = abstractC6988M9510 != null ? m10068(abstractC6988M9510) : null;
         if (clsM10068 == null) {
             clsM10068 = null;
         }
         if (clsM10068 == null) {
             return null;
         }
-        Set<Map.Entry> setEntrySet = interfaceC6474.mo9186().entrySet();
+        Set<Map.Entry> setEntrySet = interfaceC6477.mo9186().entrySet();
         ArrayList arrayList = new ArrayList();
         for (Map.Entry entry : setEntrySet) {
             C4690 c4690 = (C4690) entry.getKey();
@@ -582,22 +582,22 @@ public abstract class AbstractC5066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public static final Class m10068(AbstractC6985 abstractC6985) {
-        InterfaceC4461 interfaceC4461Mo9036 = abstractC6985.mo9036();
+    public static final Class m10068(AbstractC6988 abstractC6988) {
+        InterfaceC4461 interfaceC4461Mo9036 = abstractC6988.mo9036();
         interfaceC4461Mo9036.getClass();
         if (interfaceC4461Mo9036 instanceof C4634) {
-            return ((C4634) interfaceC4461Mo9036).f13550.f18665;
+            return ((C4634) interfaceC4461Mo9036).f13550.f18666;
         }
-        if (interfaceC4461Mo9036 instanceof C6969) {
-            AbstractC4440 abstractC4440 = ((C6969) interfaceC4461Mo9036).f18668;
+        if (interfaceC4461Mo9036 instanceof C6972) {
+            AbstractC4440 abstractC4440 = ((C6972) interfaceC4461Mo9036).f18669;
             abstractC4440.getClass();
             return ((C4451) abstractC4440).f13079;
         }
-        C4687 c4687M9508 = AbstractC4772.m9508(abstractC6985);
+        C4687 c4687M9508 = AbstractC4772.m9508(abstractC6988);
         if (c4687M9508 == null) {
             return null;
         }
-        return m10071(AbstractC4430.m8984(abstractC6985.getClass()), c4687M9508, 0);
+        return m10071(AbstractC4430.m8984(abstractC6988.getClass()), c4687M9508, 0);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
@@ -609,22 +609,22 @@ public abstract class AbstractC5066 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C7002 m10070(AbstractC5023 abstractC5023) {
+    public static final C7005 m10070(AbstractC5023 abstractC5023) {
         abstractC5023.getClass();
-        C7002 c7002 = abstractC5023.f14487.f14579;
-        if (c7002 != null) {
-            return c7002;
+        C7005 c7005 = abstractC5023.f14487.f14579;
+        if (c7005 != null) {
+            return c7005;
         }
         InterfaceC4479 interfaceC4479Mo9945 = abstractC5023.mo9945();
         if (interfaceC4479Mo9945 instanceof InterfaceC4494) {
-            return ((AbstractC6998) ((InterfaceC4494) interfaceC4479Mo9945)).f18778;
+            return ((AbstractC7001) ((InterfaceC4494) interfaceC4479Mo9945)).f18779;
         }
         if (interfaceC4479Mo9945.mo9044() == null) {
             return null;
         }
         InterfaceC4498 interfaceC4498Mo9038 = interfaceC4479Mo9945.mo9038();
         interfaceC4498Mo9038.getClass();
-        return ((AbstractC6985) interfaceC4498Mo9038).mo12281();
+        return ((AbstractC6988) interfaceC4498Mo9038).mo12280();
     }
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */
@@ -636,8 +636,8 @@ public abstract class AbstractC5066 {
         Integer numM10136 = AbstractC5138.m10136(AbstractC5143.m10139(str, f14607, str));
         if (numM10136 != null) {
             int iIntValue = numM10136.intValue();
-            C6458 c6458 = C6458.f17737;
-            return m10071(classLoader, new C4687(c6458.f17760, c6458.m11950(iIntValue + 1)), i);
+            C6461 c6461 = C6461.f17738;
+            return m10071(classLoader, new C4687(c6461.f17761, c6461.m11949(iIntValue + 1)), i);
         }
         String str2 = C4409.f12983;
         C4687 c4687M8955 = C4409.m8955(c4685);
@@ -744,9 +744,9 @@ public abstract class AbstractC5066 {
         Class<?> componentType;
         Annotation annotation;
         Object objInvoke;
-        Class clsM12030 = AbstractC6557.m12030(interfaceC5092);
+        Class clsM12029 = AbstractC6560.m12029(interfaceC5092);
         try {
-            declaredMethod = clsM12030.getDeclaredMethod("value", (Class[]) Arrays.copyOf(new Class[0], 0));
+            declaredMethod = clsM12029.getDeclaredMethod("value", (Class[]) Arrays.copyOf(new Class[0], 0));
         } catch (NoSuchMethodException unused) {
             declaredMethod = null;
         }
@@ -761,13 +761,13 @@ public abstract class AbstractC5066 {
                     break;
                 }
                 annotation = annotations[i];
-                if (AbstractC6557.m12030(AbstractC6557.m12034(annotation)).getName().equals(AbstractC4614.f13490.f13692.f13689)) {
+                if (AbstractC6560.m12029(AbstractC6560.m12033(annotation)).getName().equals(AbstractC4614.f13490.f13692.f13689)) {
                     break;
                 }
                 i++;
             }
-            if (annotation != null && (objInvoke = AbstractC6557.m12030(AbstractC6557.m12034(annotation)).getMethod("value", null).invoke(annotation, null)) != null) {
-                return clsM12030.equals(objInvoke);
+            if (annotation != null && (objInvoke = AbstractC6560.m12029(AbstractC6560.m12033(annotation)).getMethod("value", null).invoke(annotation, null)) != null) {
+                return clsM12029.equals(objInvoke);
             }
         }
         return false;

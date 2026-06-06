@@ -9,9 +9,9 @@ import java.lang.reflect.Constructor;
 import java.lang.reflect.Method;
 import java.util.Arrays;
 import java.util.Comparator;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class RecordSerializer<T> extends ImmutableSerializer<T> {
     private static final ClassValue<Constructor<?>> CONSTRUCTOR;
@@ -22,7 +22,7 @@ public class RecordSerializer<T> extends ImmutableSerializer<T> {
     private static final ClassValue<RecordComponent[]> RECORD_COMPONENTS;
     private boolean fixedFieldTypes = false;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class RecordComponent {
         private final Method getter;
         private final int index;
@@ -195,14 +195,14 @@ public class RecordSerializer<T> extends ImmutableSerializer<T> {
                     objArr[recordComponent.index()] = kryo.readClassAndObject(input);
                 }
             } catch (KryoException e) {
-                StringBuilder sbM11553 = AbstractC6133.m11553(strName, " (");
+                StringBuilder sbM11553 = AbstractC6136.m11553(strName, " (");
                 sbM11553.append(cls.getName());
                 sbM11553.append(")");
                 e.addTrace(sbM11553.toString());
                 throw e;
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                StringBuilder sbM115532 = AbstractC6133.m11553(strName, " (");
+                StringBuilder sbM115532 = AbstractC6136.m11553(strName, " (");
                 sbM115532.append(cls.getName());
                 sbM115532.append(")");
                 kryoException.addTrace(sbM115532.toString());
@@ -233,14 +233,14 @@ public class RecordSerializer<T> extends ImmutableSerializer<T> {
                     kryo.writeClassAndObject(output, recordComponent.getValue(t));
                 }
             } catch (KryoException e) {
-                StringBuilder sbM11553 = AbstractC6133.m11553(strName, " (");
+                StringBuilder sbM11553 = AbstractC6136.m11553(strName, " (");
                 sbM11553.append(clsType.getName());
                 sbM11553.append(")");
                 e.addTrace(sbM11553.toString());
                 throw e;
             } catch (Throwable th) {
                 KryoException kryoException = new KryoException(th);
-                StringBuilder sbM115532 = AbstractC6133.m11553(strName, " (");
+                StringBuilder sbM115532 = AbstractC6136.m11553(strName, " (");
                 sbM115532.append(clsType.getName());
                 sbM115532.append(")");
                 kryoException.addTrace(sbM115532.toString());

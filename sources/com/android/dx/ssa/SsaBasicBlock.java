@@ -23,10 +23,10 @@ import java.util.BitSet;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.List;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class SsaBasicBlock {
     public static final Comparator<SsaBasicBlock> LABEL_COMPARATOR = new LabelComparator();
@@ -44,7 +44,7 @@ public final class SsaBasicBlock {
     private IntList successorList = new IntList();
     private final ArrayList<SsaBasicBlock> domChildren = new ArrayList<>();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class LabelComparator implements Comparator<SsaBasicBlock> {
         @Override // java.util.Comparator
         public int compare(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2) {
@@ -57,7 +57,7 @@ public final class SsaBasicBlock {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Visitor {
         void visitBlock(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2);
     }
@@ -198,13 +198,13 @@ public final class SsaBasicBlock {
 
     public void addMoveToEnd(RegisterSpec registerSpec, RegisterSpec registerSpec2) {
         if (this.successors.cardinality() > 1) {
-            C5880.m11233("Inserting a move to a block with multiple successors");
+            C5919.m11250("Inserting a move to a block with multiple successors");
             return;
         }
         if (registerSpec.getReg() == registerSpec2.getReg()) {
             return;
         }
-        NormalSsaInsn normalSsaInsn = (NormalSsaInsn) AbstractC6133.m11555(1, this.insns);
+        NormalSsaInsn normalSsaInsn = (NormalSsaInsn) AbstractC6136.m11555(1, this.insns);
         if (normalSsaInsn.getResult() != null || normalSsaInsn.getSources().size() > 0) {
             int iNextSetBit = this.successors.nextSetBit(0);
             while (iNextSetBit >= 0) {
@@ -401,10 +401,10 @@ public final class SsaBasicBlock {
 
     public void replaceLastInsn(Insn insn) {
         if (insn.getOpcode().getBranchingness() == 1) {
-            C5880.m11230("last insn must branch");
+            C5919.m11249("last insn must branch");
             return;
         }
-        SsaInsn ssaInsn = (SsaInsn) AbstractC6133.m11555(1, this.insns);
+        SsaInsn ssaInsn = (SsaInsn) AbstractC6136.m11555(1, this.insns);
         SsaInsn ssaInsnMakeFromRop = SsaInsn.makeFromRop(insn, this);
         ArrayList<SsaInsn> arrayList = this.insns;
         arrayList.set(arrayList.size() - 1, ssaInsnMakeFromRop);

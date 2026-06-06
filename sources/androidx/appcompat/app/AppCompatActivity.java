@@ -24,14 +24,14 @@ import androidx.collection.C0263;
 import androidx.core.os.C2178;
 import androidx.fragment.app.FragmentActivity;
 import java.util.ArrayList;
-import p162.AbstractC7648;
-import p162.C7653;
-import p192.AbstractC7805;
-import p192.C7812;
-import p192.InterfaceC7806;
-import top.suzhelan.qstory.hook.item.C5880;
+import p162.AbstractC7652;
+import p162.C7657;
+import p192.AbstractC7809;
+import p192.C7816;
+import p192.InterfaceC7810;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class AppCompatActivity extends FragmentActivity implements InterfaceC0096 {
     private static final String DELEGATE_TAG = "androidx:appcompat";
@@ -43,7 +43,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     }
 
     private void initDelegate() {
-        getSavedStateRegistry().m12733(DELEGATE_TAG, new C0105(this));
+        getSavedStateRegistry().m12732(DELEGATE_TAG, new C0105(this));
         addOnContextAvailableListener(new C0097(this));
     }
 
@@ -123,7 +123,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         if (layoutInflaterFactory2C0068.f176 == null) {
             layoutInflaterFactory2C0068.m216();
             AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
-            layoutInflaterFactory2C0068.f176 = new C7812(abstractC0088 != null ? abstractC0088.mo168() : layoutInflaterFactory2C0068.f169);
+            layoutInflaterFactory2C0068.f176 = new C7816(abstractC0088 != null ? abstractC0088.mo168() : layoutInflaterFactory2C0068.f169);
         }
         return layoutInflaterFactory2C0068.f176;
     }
@@ -144,7 +144,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     }
 
     public Intent getSupportParentActivityIntent() {
-        return AbstractC7648.m12876(this);
+        return AbstractC7652.m12889(this);
     }
 
     @Override // android.app.Activity
@@ -186,12 +186,12 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         onSupportContentChanged();
     }
 
-    public void onCreateSupportNavigateUpTaskStack(C7653 c7653) {
-        ArrayList arrayList = c7653.f20791;
-        AppCompatActivity appCompatActivity = c7653.f20790;
+    public void onCreateSupportNavigateUpTaskStack(C7657 c7657) {
+        ArrayList arrayList = c7657.f20793;
+        AppCompatActivity appCompatActivity = c7657.f20792;
         Intent supportParentActivityIntent = getSupportParentActivityIntent();
         if (supportParentActivityIntent == null) {
-            supportParentActivityIntent = AbstractC7648.m12876(this);
+            supportParentActivityIntent = AbstractC7652.m12889(this);
         }
         if (supportParentActivityIntent != null) {
             ComponentName component = supportParentActivityIntent.getComponent();
@@ -200,8 +200,8 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             }
             int size = arrayList.size();
             try {
-                for (Intent intentM12875 = AbstractC7648.m12875(appCompatActivity, component); intentM12875 != null; intentM12875 = AbstractC7648.m12875(appCompatActivity, intentM12875.getComponent())) {
-                    arrayList.add(size, intentM12875);
+                for (Intent intentM12888 = AbstractC7652.m12888(appCompatActivity, component); intentM12888 != null; intentM12888 = AbstractC7652.m12888(appCompatActivity, intentM12888.getComponent())) {
+                    arrayList.add(size, intentM12888);
                 }
                 arrayList.add(supportParentActivityIntent);
             } catch (PackageManager.NameNotFoundException e) {
@@ -290,17 +290,17 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             supportNavigateUpTo(supportParentActivityIntent);
             return true;
         }
-        C7653 c7653 = new C7653(this);
-        onCreateSupportNavigateUpTaskStack(c7653);
-        onPrepareSupportNavigateUpTaskStack(c7653);
-        ArrayList arrayList = c7653.f20791;
+        C7657 c7657 = new C7657(this);
+        onCreateSupportNavigateUpTaskStack(c7657);
+        onPrepareSupportNavigateUpTaskStack(c7657);
+        ArrayList arrayList = c7657.f20793;
         if (arrayList.isEmpty()) {
-            C5880.m11233("No intents added to TaskStackBuilder; cannot startActivities");
+            C5919.m11250("No intents added to TaskStackBuilder; cannot startActivities");
             return false;
         }
         Intent[] intentArr = (Intent[]) arrayList.toArray(new Intent[0]);
         intentArr[0] = new Intent(intentArr[0]).addFlags(268484608);
-        c7653.f20790.startActivities(intentArr, null);
+        c7657.f20792.startActivities(intentArr, null);
         try {
             finishAffinity();
             return true;
@@ -317,7 +317,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public AbstractC7805 onWindowStartingSupportActionMode(InterfaceC7806 interfaceC7806) {
+    public AbstractC7809 onWindowStartingSupportActionMode(InterfaceC7810 interfaceC7810) {
         return null;
     }
 
@@ -343,7 +343,7 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
             layoutInflaterFactory2C0068.m216();
             AbstractC0088 abstractC0088 = layoutInflaterFactory2C0068.f165;
             if (abstractC0088 instanceof C0111) {
-                C5880.m11233("This Activity already has an action bar supplied by the window decor. Do not request Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme to use a Toolbar instead.");
+                C5919.m11250("This Activity already has an action bar supplied by the window decor. Do not request Window.FEATURE_SUPPORT_ACTION_BAR and set windowActionBar to false in your theme to use a Toolbar instead.");
                 return;
             }
             layoutInflaterFactory2C0068.f176 = null;
@@ -370,8 +370,8 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
         ((LayoutInflaterFactory2C0068) getDelegate()).f195 = i;
     }
 
-    public AbstractC7805 startSupportActionMode(InterfaceC7806 interfaceC7806) {
-        return getDelegate().mo235(interfaceC7806);
+    public AbstractC7809 startSupportActionMode(InterfaceC7810 interfaceC7810) {
+        return getDelegate().mo235(interfaceC7810);
     }
 
     @Override // androidx.fragment.app.FragmentActivity
@@ -418,15 +418,15 @@ public class AppCompatActivity extends FragmentActivity implements InterfaceC009
     public void onNightModeChanged(int i) {
     }
 
-    public void onPrepareSupportNavigateUpTaskStack(C7653 c7653) {
+    public void onPrepareSupportNavigateUpTaskStack(C7657 c7657) {
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public void onSupportActionModeFinished(AbstractC7805 abstractC7805) {
+    public void onSupportActionModeFinished(AbstractC7809 abstractC7809) {
     }
 
     @Override // androidx.appcompat.app.InterfaceC0096
-    public void onSupportActionModeStarted(AbstractC7805 abstractC7805) {
+    public void onSupportActionModeStarted(AbstractC7809 abstractC7809) {
     }
 
     @Deprecated

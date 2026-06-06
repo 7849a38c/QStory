@@ -6,14 +6,14 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.sequences.AbstractC5124;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.runtime.snapshots.SnapshotIdSet$iterator$1", f = "SnapshotIdSet.kt", l = {Opcodes.INVOKE_CUSTOM, 256, 263}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.runtime.snapshots.SnapshotIdSet$iterator$1", f = "SnapshotIdSet.kt", l = {Opcodes.INVOKE_CUSTOM, 256, 263}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\u0014\n\u0002\u0018\u0002\n\u0002\u0010\t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\f\u0012\b\u0012\u00060\u0001j\u0002`\u00020\u0000H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lkotlin/sequences/飘花落叶言子楪苏兰世哲;", "", "Landroidx/compose/runtime/snapshots/SnapshotId;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlin/sequences/飘花落叶言子楪苏兰世哲;)V"}, k = 3, mv = {2, 1, 0})
-final class SnapshotIdSet$iterator$1 extends RestrictedSuspendLambda implements InterfaceC6550 {
+final class SnapshotIdSet$iterator$1 extends RestrictedSuspendLambda implements InterfaceC6553 {
     int I$0;
     int I$1;
     private /* synthetic */ Object L$0;
@@ -34,7 +34,7 @@ final class SnapshotIdSet$iterator$1 extends RestrictedSuspendLambda implements 
         return snapshotIdSet$iterator$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(AbstractC5124 abstractC5124, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((SnapshotIdSet$iterator$1) create(abstractC5124, interfaceC4356)).invokeSuspend(C5175.f14739);
     }

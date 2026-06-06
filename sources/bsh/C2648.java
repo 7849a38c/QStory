@@ -10,15 +10,15 @@ import java.util.UUID;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
-import p280.C8367;
-import p283.C8374;
-import p283.C8375;
+import p280.C8370;
 import p283.C8377;
 import p283.C8378;
-import p283.C8379;
+import p283.C8380;
+import p283.C8381;
+import p283.C8382;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2648 {
 
@@ -97,75 +97,75 @@ public final class C2648 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static void m5300(String str, C8374 c8374) {
+    public static void m5300(String str, C8377 c8377) {
         if (str.equals("V")) {
-            c8374.m13882(177);
+            c8377.m13884(177);
         } else if (str.length() == 1) {
-            c8374.m13882(str.equals("D") ? 175 : str.equals("F") ? 174 : str.equals("J") ? 173 : 172);
+            c8377.m13884(str.equals("D") ? 175 : str.equals("F") ? 174 : str.equals("J") ? 173 : 172);
         } else {
-            c8374.m13878(192, m5304(str));
-            c8374.m13882(176);
+            c8377.m13880(192, m5304(str));
+            c8377.m13884(176);
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static void m5301(String[] strArr, boolean z, C8374 c8374) {
-        c8374.m13881(17, strArr.length);
-        c8374.m13878(189, TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME);
+    public static void m5301(String[] strArr, boolean z, C8377 c8377) {
+        c8377.m13883(17, strArr.length);
+        c8377.m13880(189, TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME);
         int i = !z ? 1 : 0;
         for (int i2 = 0; i2 < strArr.length; i2++) {
             String str = strArr[i2];
-            c8374.m13882(89);
-            c8374.m13881(17, i2);
+            c8377.m13884(89);
+            c8377.m13883(17, i2);
             if (str.length() == 1) {
                 int i3 = str.equals("F") ? 23 : str.equals("D") ? 24 : str.equals("J") ? 22 : 21;
-                c8374.m13878(187, "bsh/Primitive");
-                c8374.m13882(89);
-                c8374.m13880(i3, i);
-                c8374.m13879(183, "bsh/Primitive", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, AbstractC0053.m146(new StringBuilder("("), str, ")V"));
-                c8374.m13882(83);
+                c8377.m13880(187, "bsh/Primitive");
+                c8377.m13884(89);
+                c8377.m13882(i3, i);
+                c8377.m13881(183, "bsh/Primitive", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, AbstractC0053.m146(new StringBuilder("("), str, ")V"));
+                c8377.m13884(83);
             } else {
-                c8374.m13880(25, i);
-                C8375 c8375 = new C8375();
-                c8374.m13885(199, c8375);
-                c8374.m13874(178, "bsh/Primitive", "NULL", "Lbsh/Primitive;");
-                c8374.m13882(83);
-                C8375 c83752 = new C8375();
-                c8374.m13885(167, c83752);
-                c8374.m13886(c8375);
-                c8374.m13880(25, i);
-                c8374.m13882(83);
-                c8374.m13886(c83752);
+                c8377.m13882(25, i);
+                C8378 c8378 = new C8378();
+                c8377.m13887(199, c8378);
+                c8377.m13876(178, "bsh/Primitive", "NULL", "Lbsh/Primitive;");
+                c8377.m13884(83);
+                C8378 c83782 = new C8378();
+                c8377.m13887(167, c83782);
+                c8377.m13888(c8378);
+                c8377.m13882(25, i);
+                c8377.m13884(83);
+                c8377.m13888(c83782);
             }
             i += (str.equals("D") || str.equals("J")) ? 2 : 1;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static void m5302(String str, String str2, int i, String str3, C8377 c8377) {
-        C0268 c0268 = new C0268(c8377.f23189, i, str, str2, str3);
-        if (c8377.f23192 == null) {
-            c8377.f23192 = c0268;
+    public static void m5302(String str, String str2, int i, String str3, C8380 c8380) {
+        C0268 c0268 = new C0268(c8380.f23191, i, str, str2, str3);
+        if (c8380.f23194 == null) {
+            c8380.f23194 = c0268;
         } else {
-            c8377.f23196.f963 = c0268;
+            c8380.f23198.f963 = c0268;
         }
-        c8377.f23196 = c0268;
+        c8380.f23198 = c0268;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static void m5303(int i, String str, String[] strArr, C8375 c8375, C8375[] c8375Arr, int i2, C8374 c8374) {
-        c8374.m13886(c8375Arr[i]);
-        c8374.m13880(25, 0);
+    public static void m5303(int i, String str, String[] strArr, C8378 c8378, C8378[] c8378Arr, int i2, C8377 c8377) {
+        c8377.m13888(c8378Arr[i]);
+        c8377.m13882(25, 0);
         for (String str2 : strArr) {
             String str3 = str2.equals("Z") ? "getBoolean" : str2.equals("B") ? "getByte" : str2.equals("C") ? "getChar" : str2.equals("S") ? "getShort" : str2.equals("I") ? "getInt" : str2.equals("J") ? "getLong" : str2.equals("D") ? "getDouble" : str2.equals("F") ? "getFloat" : "getObject";
-            c8374.m13880(25, i2);
-            c8374.m13879(182, "bsh/This$ConstructorArgs", str3, "()".concat(str3.equals("getObject") ? TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_DESCRIPTOR : str2));
+            c8377.m13882(25, i2);
+            c8377.m13881(182, "bsh/This$ConstructorArgs", str3, "()".concat(str3.equals("getObject") ? TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_DESCRIPTOR : str2));
             if (str3.equals("getObject")) {
-                c8374.m13878(192, m5304(str2));
+                c8377.m13880(192, m5304(str2));
             }
         }
-        c8374.m13879(183, str, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, m5305("V", strArr));
-        c8374.m13885(167, c8375);
+        c8377.m13881(183, str, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, m5305("V", strArr));
+        c8377.m13887(167, c8378);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -232,86 +232,86 @@ public final class C2648 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static void m5307(String str, String str2, C8374 c8374) {
-        c8374.m13874(178, str, This.Keys.BSHSTATIC + str2, "Lbsh/This;");
+    public static void m5307(String str, String str2, C8377 c8377) {
+        c8377.m13876(178, str, This.Keys.BSHSTATIC + str2, "Lbsh/This;");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m5308(int i, String[] strArr, int i2, C8377 c8377) {
+    public final void m5308(int i, String[] strArr, int i2, C8380 c8380) {
         int length = strArr.length + 1;
         int length2 = strArr.length + 2;
-        C8374 c8374M13911 = c8377.m13911(i2, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, m5305("V", strArr));
-        m5301(strArr, false, c8374M13911);
-        c8374M13911.m13880(58, length);
-        C8375 c8375 = new C8375();
-        C8375 c83752 = new C8375();
-        C8367 c8367 = C2659.f7958;
+        C8377 c8377M13913 = c8380.m13913(i2, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, m5305("V", strArr));
+        m5301(strArr, false, c8377M13913);
+        c8377M13913.m13882(58, length);
+        C8378 c8378 = new C8378();
+        C8378 c83782 = new C8378();
+        C8370 c8370 = C2659.f7958;
         Class cls = this.f7920;
-        List listM5316 = ((C2655) c8367.m13851(cls)).m5316(cls.getName());
+        List listM5316 = ((C2655) c8370.m13853(cls)).m5316(cls.getName());
         int size = listM5316.size();
         DelayedEvalBshMethod[] delayedEvalBshMethodArr = this.f7927;
         int length3 = size + delayedEvalBshMethodArr.length;
-        C8375[] c8375Arr = new C8375[length3];
+        C8378[] c8378Arr = new C8378[length3];
         for (int i3 = 0; i3 < length3; i3++) {
-            c8375Arr[i3] = new C8375();
+            c8378Arr[i3] = new C8378();
         }
         String typeDescriptor = BSHType.getTypeDescriptor(cls);
-        c8374M13911.m13883(C8379.m13922(0, typeDescriptor.length(), typeDescriptor));
+        c8377M13913.m13885(C8382.m13924(0, typeDescriptor.length(), typeDescriptor));
         String str = this.f7922;
         String str2 = this.f7924;
-        m5307(str, str2, c8374M13911);
-        c8374M13911.m13880(25, length);
-        c8374M13911.m13881(16, i);
-        c8374M13911.m13879(184, "bsh/This", "getConstructorArgs", "(Ljava/lang/Class;Lbsh/This;[Ljava/lang/Object;I)Lbsh/This$ConstructorArgs;");
-        c8374M13911.m13880(58, length2);
-        c8374M13911.m13880(25, length2);
-        c8374M13911.m13874(180, "bsh/This$ConstructorArgs", "selector", "I");
-        C8378 c8378 = c8374M13911.f23161;
-        c8374M13911.f23137 = c8378.f23198;
-        c8378.m13915(170);
-        c8378.m13914(null, (4 - (c8378.f23198 % 4)) % 4);
+        m5307(str, str2, c8377M13913);
+        c8377M13913.m13882(25, length);
+        c8377M13913.m13883(16, i);
+        c8377M13913.m13881(184, "bsh/This", "getConstructorArgs", "(Ljava/lang/Class;Lbsh/This;[Ljava/lang/Object;I)Lbsh/This$ConstructorArgs;");
+        c8377M13913.m13882(58, length2);
+        c8377M13913.m13882(25, length2);
+        c8377M13913.m13876(180, "bsh/This$ConstructorArgs", "selector", "I");
+        C8381 c8381 = c8377M13913.f23163;
+        c8377M13913.f23139 = c8381.f23200;
+        c8381.m13917(170);
+        c8381.m13916(null, (4 - (c8381.f23200 % 4)) % 4);
         boolean z = true;
-        c8375.m13888(c8378, c8374M13911.f23137, true);
-        c8378.m13921(0);
-        c8378.m13921(length3 - 1);
+        c8378.m13890(c8381, c8377M13913.f23139, true);
+        c8381.m13923(0);
+        c8381.m13923(length3 - 1);
         int i4 = 0;
         while (i4 < length3) {
-            c8375Arr[i4].m13888(c8378, c8374M13911.f23137, z);
+            c8378Arr[i4].m13890(c8381, c8377M13913.f23139, z);
             i4++;
             z = true;
         }
-        C8375 c83753 = c8374M13911.f23146;
-        if (c83753 != null) {
-            int i5 = c8374M13911.f23156;
+        C8378 c83783 = c8377M13913.f23148;
+        if (c83783 != null) {
+            int i5 = c8377M13913.f23158;
             if (i5 == 4) {
                 int i6 = 0;
-                c83753.f23170.m13897(171, 0, null, null);
-                c8374M13911.m13877(0, c8375);
-                C8375 c8375M13890 = c8375.m13890();
-                c8375M13890.f23169 = (short) (c8375M13890.f23169 | 2);
+                c83783.f23172.m13899(171, 0, null, null);
+                c8377M13913.m13879(0, c8378);
+                C8378 c8378M13892 = c8378.m13892();
+                c8378M13892.f23171 = (short) (c8378M13892.f23171 | 2);
                 int i7 = 0;
                 while (i7 < length3) {
-                    C8375 c83754 = c8375Arr[i7];
-                    c8374M13911.m13877(i6, c83754);
-                    C8375 c8375M138902 = c83754.m13890();
-                    c8375M138902.f23169 = (short) (c8375M138902.f23169 | 2);
+                    C8378 c83784 = c8378Arr[i7];
+                    c8377M13913.m13879(i6, c83784);
+                    C8378 c8378M138922 = c83784.m13892();
+                    c8378M138922.f23171 = (short) (c8378M138922.f23171 | 2);
                     i7++;
                     i6 = 0;
                 }
             } else if (i5 == 1) {
-                int i8 = c8374M13911.f23145 - 1;
-                c8374M13911.f23145 = i8;
-                c8374M13911.m13877(i8, c8375);
+                int i8 = c8377M13913.f23147 - 1;
+                c8377M13913.f23147 = i8;
+                c8377M13913.m13879(i8, c8378);
                 for (int i9 = 0; i9 < length3; i9++) {
-                    c8374M13911.m13877(c8374M13911.f23145, c8375Arr[i9]);
+                    c8377M13913.m13879(c8377M13913.f23147, c8378Arr[i9]);
                 }
             }
-            c8374M13911.m13876();
+            c8377M13913.m13878();
         }
         int i10 = 0;
         int i11 = 0;
         while (i10 < listM5316.size()) {
-            m5303(i11, this.f7919, ((AbstractC2624) listM5316.get(i10)).m5266(), c83752, c8375Arr, length2, c8374M13911);
+            m5303(i11, this.f7919, ((AbstractC2624) listM5316.get(i10)).m5266(), c83782, c8378Arr, length2, c8377M13913);
             i10++;
             i11++;
             str2 = str2;
@@ -319,19 +319,19 @@ public final class C2648 {
         String str3 = str2;
         int i12 = 0;
         while (i12 < delayedEvalBshMethodArr.length) {
-            m5303(i11, this.f7922, delayedEvalBshMethodArr[i12].getParamTypeDescriptors(), c83752, c8375Arr, length2, c8374M13911);
+            m5303(i11, this.f7922, delayedEvalBshMethodArr[i12].getParamTypeDescriptors(), c83782, c8378Arr, length2, c8377M13913);
             i12++;
             i11++;
         }
-        c8374M13911.m13886(c8375);
-        c8374M13911.m13880(25, 0);
-        c8374M13911.m13879(183, this.f7919, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V");
-        c8374M13911.m13886(c83752);
-        c8374M13911.m13880(25, 0);
-        c8374M13911.m13883(str3);
-        c8374M13911.m13880(25, length);
-        c8374M13911.m13879(184, "bsh/This", "initInstance", "(Lbsh/GeneratedClass;Ljava/lang/String;[Ljava/lang/Object;)V");
-        c8374M13911.m13882(177);
-        c8374M13911.m13884();
+        c8377M13913.m13888(c8378);
+        c8377M13913.m13882(25, 0);
+        c8377M13913.m13881(183, this.f7919, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V");
+        c8377M13913.m13888(c83782);
+        c8377M13913.m13882(25, 0);
+        c8377M13913.m13885(str3);
+        c8377M13913.m13882(25, length);
+        c8377M13913.m13881(184, "bsh/This", "initInstance", "(Lbsh/GeneratedClass;Ljava/lang/String;[Ljava/lang/Object;)V");
+        c8377M13913.m13884(177);
+        c8377M13913.m13886();
     }
 }

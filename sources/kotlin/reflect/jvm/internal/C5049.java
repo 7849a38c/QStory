@@ -3,11 +3,11 @@ package kotlin.reflect.jvm.internal;
 import java.util.HashSet;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Property;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4822;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲兰世楪, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5049 implements InterfaceC6550 {
+public final class C5049 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final C5049 f14570 = new C5049(0);
@@ -22,7 +22,7 @@ public final class C5049 implements InterfaceC6550 {
         this.f14572 = i;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         C4822 c4822 = (C4822) obj;
         ProtoBuf$Property protoBuf$Property = (ProtoBuf$Property) obj2;

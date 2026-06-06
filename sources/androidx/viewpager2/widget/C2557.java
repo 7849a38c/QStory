@@ -8,11 +8,11 @@ import androidx.recyclerview.widget.C2525;
 import androidx.recyclerview.widget.C2531;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import p124.C7409;
-import p155.C7602;
+import p124.C7412;
+import p155.C7606;
 
 /* JADX INFO: renamed from: androidx.viewpager2.widget.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2557 extends LinearLayoutManager {
 
@@ -54,7 +54,7 @@ public final class C2557 extends LinearLayoutManager {
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰 */
-    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7602 c7602) {
+    public final void mo4615(C2531 c2531, C2525 c2525, View view, C7606 c7606) {
         int iM4973;
         int iM49732;
         C2549 c2549 = (C2549) this.f7698.f7677.f1093;
@@ -70,13 +70,13 @@ public final class C2557 extends LinearLayoutManager {
         } else {
             iM49732 = 0;
         }
-        c7602.m12799(C7409.m12616(false, iM4973, 1, iM49732, 1));
+        c7606.m12812(C7412.m12615(false, iM4973, 1, iM49732, 1));
     }
 
     @Override // androidx.recyclerview.widget.LinearLayoutManager, androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰 */
-    public final void mo4618(C2531 c2531, C2525 c2525, C7602 c7602) {
-        super.mo4618(c2531, c2525, c7602);
+    public final void mo4618(C2531 c2531, C2525 c2525, C7606 c7606) {
+        super.mo4618(c2531, c2525, c7606);
         this.f7698.f7677.getClass();
     }
 }

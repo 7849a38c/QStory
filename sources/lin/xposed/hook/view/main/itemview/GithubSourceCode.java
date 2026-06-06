@@ -7,7 +7,7 @@ import android.view.View;
 import com.bumptech.glide.AbstractC3056;
 import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Deprecated(since = "Wait for open source before enabling it")
 public class GithubSourceCode extends OtherViewItemInfo {
@@ -17,7 +17,7 @@ public class GithubSourceCode extends OtherViewItemInfo {
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
     public String getLeftText() {
-        return AbstractC3056.m6668(-3540394895315586739L);
+        return AbstractC3056.m6668(-3937664152072619431L);
     }
 
     @Override // lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo
@@ -26,8 +26,8 @@ public class GithubSourceCode extends OtherViewItemInfo {
             @Override // android.view.View.OnClickListener
             public void onClick(View view) {
                 Intent intent = new Intent();
-                intent.setAction(AbstractC3056.m6668(-3540523744334466739L));
-                intent.setData(Uri.parse(AbstractC3056.m6668(-3540394491588660915L)));
+                intent.setAction(AbstractC3056.m6668(-3937572549010130343L));
+                intent.setData(Uri.parse(AbstractC3056.m6668(-3937664229382030759L)));
                 view.getContext().startActivity(intent);
             }
         };

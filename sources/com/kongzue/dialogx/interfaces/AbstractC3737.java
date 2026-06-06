@@ -33,19 +33,19 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.concurrent.CopyOnWriteArrayList;
-import p033.AbstractC6321;
-import p053.AbstractC6557;
-import p142.C7538;
-import p175.AbstractC7734;
-import p257.C8194;
-import p257.C8208;
-import p258.C8237;
-import p258.C8239;
-import p261.AbstractC8244;
-import p305.C8628;
+import p033.AbstractC6325;
+import p053.AbstractC6560;
+import p142.C7541;
+import p175.AbstractC7738;
+import p257.C8197;
+import p257.C8211;
+import p258.C8240;
+import p258.C8242;
+import p261.AbstractC8247;
+import p305.C8631;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.interfaces.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3737 implements InterfaceC2388 {
 
@@ -74,7 +74,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     public DialogX$THEME f11577;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public final AbstractC6321 f11578;
+    public final AbstractC6325 f11578;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public boolean f11579;
@@ -122,7 +122,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     public WeakReference f11595;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final DialogX$IMPL_MODE f11588 = AbstractC8244.f22820;
+    public final DialogX$IMPL_MODE f11588 = AbstractC8247.f22822;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public final C2386 f11591 = new C2386(this, true);
@@ -135,13 +135,13 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         this.f11575 = -1L;
         this.f11586 = -1L;
         this.f11583 = new int[4];
-        this.f11580 = AbstractC8244.f22818;
-        this.f11578 = AbstractC8244.f22822;
-        this.f11577 = AbstractC8244.f22821;
-        this.f11575 = AbstractC8244.f22817;
-        this.f11586 = AbstractC8244.f22829;
-        this.f11576 = AbstractC8244.f22819;
-        this.f11589 = AbstractC8244.f22825;
+        this.f11580 = AbstractC8247.f22820;
+        this.f11578 = AbstractC8247.f22824;
+        this.f11577 = AbstractC8247.f22823;
+        this.f11575 = AbstractC8247.f22819;
+        this.f11586 = AbstractC8247.f22831;
+        this.f11576 = AbstractC8247.f22821;
+        this.f11589 = AbstractC8247.f22827;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:10:0x000f  */
@@ -251,7 +251,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     public static void m8039(Activity activity) {
         WeakReference weakReference;
         WeakReference weakReference2;
-        int i = AbstractC3738.f11596[AbstractC8244.f22820.ordinal()];
+        int i = AbstractC3738.f11596[AbstractC8247.f22822.ordinal()];
         if (i != 1) {
             if (i != 2) {
                 if (i != 3 && f11574 != null) {
@@ -259,8 +259,8 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
                         if (abstractC3737.m8071() == activity) {
                             abstractC3737.mo8065();
                             f11574.remove(abstractC3737);
-                            if (abstractC3737 instanceof C8194) {
-                                ((C8194) abstractC3737).m13696();
+                            if (abstractC3737 instanceof C8197) {
+                                ((C8197) abstractC3737).m13697();
                             }
                         }
                     }
@@ -268,9 +268,9 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
             } else if (f11574 != null) {
                 for (AbstractC3737 abstractC37372 : new CopyOnWriteArrayList(f11574)) {
                     if (abstractC37372.m8071() == activity && (weakReference2 = abstractC37372.f11594) != null && weakReference2.get() != null) {
-                        ((C8237) abstractC37372.f11594.get()).m4456(true, false);
-                        if (abstractC37372 instanceof C8194) {
-                            ((C8194) abstractC37372).m13696();
+                        ((C8240) abstractC37372.f11594.get()).m4456(true, false);
+                        if (abstractC37372 instanceof C8197) {
+                            ((C8197) abstractC37372).m13697();
                         }
                         f11574.remove(abstractC37372);
                     }
@@ -279,9 +279,9 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         } else if (f11574 != null) {
             for (AbstractC3737 abstractC37373 : new CopyOnWriteArrayList(f11574)) {
                 if (abstractC37373.m8071() == activity && (weakReference = abstractC37373.f11593) != null) {
-                    AbstractC7734.m13045((View) weakReference.get());
-                    if (abstractC37373 instanceof C8194) {
-                        ((C8194) abstractC37373).m13696();
+                    AbstractC7738.m13058((View) weakReference.get());
+                    if (abstractC37373 instanceof C8197) {
+                        ((C8197) abstractC37373).m13697();
                     }
                     f11574.remove(abstractC37373);
                 }
@@ -293,7 +293,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
                 weakReference3.clear();
             }
             f11571 = null;
-            AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+            AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         }
     }
 
@@ -324,7 +324,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         sb.append(".show on ");
         sb.append(abstractC3737.m8058() ? abstractC3737.m8071() : "window");
         String string = sb.toString();
-        AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         Log.i(">>>", string.toString());
         if (f11574 == null) {
             f11574 = new CopyOnWriteArrayList();
@@ -333,10 +333,10 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         int i = AbstractC3738.f11596[abstractC3737.f11588.ordinal()];
         if (i == 1) {
             Activity activityM8071 = abstractC3737.m8071();
-            boolean z = !(abstractC3737 instanceof C8208);
+            boolean z = !(abstractC3737 instanceof C8211);
             try {
                 if (activityM8071.getWindow().getDecorView().isAttachedToWindow()) {
-                    AbstractC7734.m13007(activityM8071, view, z);
+                    AbstractC7738.m13020(activityM8071, view, z);
                     return;
                 } else {
                     activityM8071.getWindow().getDecorView().post(new RunnableC3771(activityM8071, view, z));
@@ -346,26 +346,26 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
                 if (activityM8071 == null || activityM8071.isDestroyed()) {
                     return;
                 }
-                AbstractC7734.m13007(activityM8071, view, z);
+                AbstractC7738.m13020(activityM8071, view, z);
                 return;
             }
         }
         if (i == 2) {
-            C8237 c8237 = new C8237();
-            c8237.f22775 = null;
-            c8237.f22776 = view;
-            c8237.f22777 = abstractC3737;
-            c8237.f22775 = new WeakReference(abstractC3737.m8071());
+            C8240 c8240 = new C8240();
+            c8240.f22777 = null;
+            c8240.f22778 = view;
+            c8240.f22779 = abstractC3737;
+            c8240.f22777 = new WeakReference(abstractC3737.m8071());
             Activity activityM80712 = abstractC3737.m8071();
             AbstractC2313 supportFragmentManager = activityM80712 instanceof AppCompatActivity ? ((AppCompatActivity) activityM80712).getSupportFragmentManager() : null;
             if (supportFragmentManager == null) {
                 Log.e(">>>", "DialogX.DialogFragment 模式无法支持非 AppCompatActivity 启动。");
             } else {
                 C2332 c2332 = new C2332(supportFragmentManager);
-                c2332.m4417(0, c8237, "DialogX", 1);
+                c2332.m4417(0, c8240, "DialogX", 1);
                 c2332.m4418(true);
             }
-            abstractC3737.f11594 = new WeakReference(c8237);
+            abstractC3737.f11594 = new WeakReference(c8240);
             return;
         }
         if (i != 3) {
@@ -402,7 +402,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         if (j < 0) {
             return;
         }
-        if (!AbstractC8244.f22828) {
+        if (!AbstractC8247.f22830) {
             runnable.run();
         }
         m8050().postDelayed(runnable, j);
@@ -419,7 +419,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     */
     public static void m8043(java.lang.Runnable r2) {
         /*
-            boolean r0 = p261.AbstractC8244.f22828
+            boolean r0 = p261.AbstractC8247.f22830
             if (r0 == 0) goto L35
             java.lang.Thread r0 = com.kongzue.dialogx.interfaces.AbstractC3737.f11572
             if (r0 != 0) goto L12
@@ -457,7 +457,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         }
         AbstractC3737 abstractC3737 = (AbstractC3737) view.getTag();
         String strConcat = abstractC3737.mo8063().concat(".dismiss");
-        AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         Log.i(">>>", strConcat.toString());
         CopyOnWriteArrayList copyOnWriteArrayList = f11574;
         if (copyOnWriteArrayList != null) {
@@ -469,7 +469,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         }
         int i = AbstractC3738.f11596[abstractC3737.f11588.ordinal()];
         if (i == 1) {
-            AbstractC7734.m13045(view);
+            AbstractC7738.m13058(view);
             return;
         }
         if (i == 2) {
@@ -477,7 +477,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
             if (weakReference2 == null || weakReference2.get() == null) {
                 return;
             }
-            ((C8237) abstractC3737.f11594.get()).m4456(true, false);
+            ((C8240) abstractC3737.f11594.get()).m4456(true, false);
             return;
         }
         if (i != 3) {
@@ -507,9 +507,9 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         if (weakReference2 != null && weakReference2.get() != null) {
             return (Activity) f11571.get();
         }
-        Activity activityM13747 = C8239.m13747();
-        m8047(activityM13747);
-        return activityM13747;
+        Activity activityM13749 = C8242.m13749();
+        m8047(activityM13749);
+        return activityM13749;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
@@ -520,12 +520,12 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public static void m8047(Context context) {
         if (context == null) {
-            context = C8239.m13747();
+            context = C8242.m13749();
         }
         if (context instanceof Activity) {
             m8048((Activity) context);
         }
-        C8239.m13746(context, new C8628(19));
+        C8242.m13748(context, new C8631(19));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
@@ -533,7 +533,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         if (activity == null) {
             return;
         }
-        for (String str : AbstractC8244.f22830) {
+        for (String str : AbstractC8247.f22832) {
             if (activity.getClass().getName().contains(str)) {
                 return;
             }
@@ -549,7 +549,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public static void m8049(View view) {
-        if (view == null || !AbstractC8244.f22832) {
+        if (view == null || !AbstractC8247.f22834) {
             return;
         }
         view.performHapticFeedback(3);
@@ -600,7 +600,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public static void m8053(String str) {
-        AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+        AbstractC6325 abstractC6325 = AbstractC8247.f22824;
         Log.e(">>>", str.toString());
     }
 
@@ -615,7 +615,7 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public static Application m8055() {
         Application application;
-        Application application2 = C8239.f22780;
+        Application application2 = C8242.f22782;
         if (application2 != null) {
             return application2;
         }
@@ -694,10 +694,10 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final View m8064(int i) {
         if (!m8058()) {
-            return AbstractC6557.m12029(m8055()).inflate(i, (ViewGroup) null);
+            return AbstractC6560.m12028(m8055()).inflate(i, (ViewGroup) null);
         }
         if (m8071() != null) {
-            return AbstractC6557.m12029(m8071()).inflate(i, (ViewGroup) null);
+            return AbstractC6560.m12028(m8071()).inflate(i, (ViewGroup) null);
         }
         m8053("DialogX 未初始化(E3)。\n请检查是否在启动对话框前进行初始化操作，使用以下代码进行初始化：\nDialogX.init(context);\n\n另外建议您前往查看 DialogX 的文档进行使用：https://github.com/kongzue/DialogX");
         return null;
@@ -728,9 +728,9 @@ public abstract class AbstractC3737 implements InterfaceC2388 {
         }
         int i = 2;
         if (this.f11588 != DialogX$IMPL_MODE.VIEW && (m8071() instanceof InterfaceC2388)) {
-            ((InterfaceC2388) m8071()).getLifecycle().mo4493(new C7538(this, i));
+            ((InterfaceC2388) m8071()).getLifecycle().mo4493(new C7541(this, i));
         }
-        if ((this instanceof C8208) || (currentFocus = m8071().getCurrentFocus()) == null) {
+        if ((this instanceof C8211) || (currentFocus = m8071().getCurrentFocus()) == null) {
             return;
         }
         ((InputMethodManager) m8071().getSystemService("input_method")).hideSoftInputFromWindow(currentFocus.getWindowToken(), 2);

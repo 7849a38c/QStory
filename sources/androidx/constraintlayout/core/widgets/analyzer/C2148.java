@@ -2,13 +2,13 @@ package androidx.constraintlayout.core.widgets.analyzer;
 
 import java.util.ArrayList;
 import java.util.Iterator;
-import p007.AbstractC6133;
-import p203.C7873;
-import p203.C7874;
-import p203.C7876;
+import p007.AbstractC6136;
+import p203.C7877;
+import p203.C7878;
+import p203.C7880;
 
 /* JADX INFO: renamed from: androidx.constraintlayout.core.widgets.analyzer.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2148 extends AbstractC2154 {
 
@@ -18,46 +18,46 @@ public final class C2148 extends AbstractC2154 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public int f6341;
 
-    public C2148(C7874 c7874, int i) {
-        C7874 c78742;
-        super(c7874);
+    public C2148(C7878 c7878, int i) {
+        C7878 c78782;
+        super(c7878);
         ArrayList<AbstractC2154> arrayList = new ArrayList();
         this.f6340 = arrayList;
         this.f6356 = i;
-        C7874 c78743 = this.f6360;
-        C7874 c7874M13233 = c78743.m13233(i);
+        C7878 c78783 = this.f6360;
+        C7878 c7878M13246 = c78783.m13246(i);
         while (true) {
-            c78742 = c78743;
-            c78743 = c7874M13233;
-            if (c78743 == null) {
+            c78782 = c78783;
+            c78783 = c7878M13246;
+            if (c78783 == null) {
                 break;
             } else {
-                c7874M13233 = c78743.m13233(this.f6356);
+                c7878M13246 = c78783.m13246(this.f6356);
             }
         }
-        this.f6360 = c78742;
+        this.f6360 = c78782;
         int i2 = this.f6356;
-        arrayList.add(i2 == 0 ? c78742.f21718 : i2 == 1 ? c78742.f21717 : null);
-        C7874 c7874M13239 = c78742.m13239(this.f6356);
-        while (c7874M13239 != null) {
+        arrayList.add(i2 == 0 ? c78782.f21720 : i2 == 1 ? c78782.f21719 : null);
+        C7878 c7878M13252 = c78782.m13252(this.f6356);
+        while (c7878M13252 != null) {
             int i3 = this.f6356;
-            arrayList.add(i3 == 0 ? c7874M13239.f21718 : i3 == 1 ? c7874M13239.f21717 : null);
-            c7874M13239 = c7874M13239.m13239(this.f6356);
+            arrayList.add(i3 == 0 ? c7878M13252.f21720 : i3 == 1 ? c7878M13252.f21719 : null);
+            c7878M13252 = c7878M13252.m13252(this.f6356);
         }
         for (AbstractC2154 abstractC2154 : arrayList) {
             int i4 = this.f6356;
             if (i4 == 0) {
-                abstractC2154.f6360.f21720 = this;
+                abstractC2154.f6360.f21722 = this;
             } else if (i4 == 1) {
-                abstractC2154.f6360.f21719 = this;
+                abstractC2154.f6360.f21721 = this;
             }
         }
-        if (this.f6356 == 0 && ((C7873) this.f6360.f21692).f21676 && arrayList.size() > 1) {
-            this.f6360 = ((AbstractC2154) AbstractC6133.m11555(1, arrayList)).f6360;
+        if (this.f6356 == 0 && ((C7877) this.f6360.f21694).f21678 && arrayList.size() > 1) {
+            this.f6360 = ((AbstractC2154) AbstractC6136.m11555(1, arrayList)).f6360;
         }
         int i5 = this.f6356;
-        C7874 c78744 = this.f6360;
-        this.f6341 = i5 == 0 ? c78744.f21753 : c78744.f21749;
+        C7878 c78784 = this.f6360;
+        this.f6341 = i5 == 0 ? c78784.f21755 : c78784.f21751;
     }
 
     public final String toString() {
@@ -107,52 +107,52 @@ public final class C2148 extends AbstractC2154 {
         if (size < 1) {
             return;
         }
-        C7874 c7874 = ((AbstractC2154) arrayList.get(0)).f6360;
-        C7874 c78742 = ((AbstractC2154) arrayList.get(size - 1)).f6360;
+        C7878 c7878 = ((AbstractC2154) arrayList.get(0)).f6360;
+        C7878 c78782 = ((AbstractC2154) arrayList.get(size - 1)).f6360;
         int i = this.f6356;
         C2145 c2145 = this.f6364;
         C2145 c21452 = this.f6362;
         if (i == 0) {
-            C7876 c7876 = c7874.f21711;
-            C7876 c78762 = c78742.f21701;
-            C2145 c2145M3890 = AbstractC2154.m3890(c7876, 0);
-            int iM13243 = c7876.m13243();
-            C7874 c7874M3883 = m3883();
-            if (c7874M3883 != null) {
-                iM13243 = c7874M3883.f21711.m13243();
+            C7880 c7880 = c7878.f21713;
+            C7880 c78802 = c78782.f21703;
+            C2145 c2145M3890 = AbstractC2154.m3890(c7880, 0);
+            int iM13256 = c7880.m13256();
+            C7878 c7878M3883 = m3883();
+            if (c7878M3883 != null) {
+                iM13256 = c7878M3883.f21713.m13256();
             }
             if (c2145M3890 != null) {
-                AbstractC2154.m3888(c21452, c2145M3890, iM13243);
+                AbstractC2154.m3888(c21452, c2145M3890, iM13256);
             }
-            C2145 c2145M38902 = AbstractC2154.m3890(c78762, 0);
-            int iM132432 = c78762.m13243();
-            C7874 c7874M3882 = m3882();
-            if (c7874M3882 != null) {
-                iM132432 = c7874M3882.f21701.m13243();
+            C2145 c2145M38902 = AbstractC2154.m3890(c78802, 0);
+            int iM132562 = c78802.m13256();
+            C7878 c7878M3882 = m3882();
+            if (c7878M3882 != null) {
+                iM132562 = c7878M3882.f21703.m13256();
             }
             if (c2145M38902 != null) {
-                AbstractC2154.m3888(c2145, c2145M38902, -iM132432);
+                AbstractC2154.m3888(c2145, c2145M38902, -iM132562);
             }
         } else {
-            C7876 c78763 = c7874.f21710;
-            C7876 c78764 = c78742.f21700;
-            C2145 c2145M38903 = AbstractC2154.m3890(c78763, 1);
-            int iM132433 = c78763.m13243();
-            C7874 c7874M38832 = m3883();
-            if (c7874M38832 != null) {
-                iM132433 = c7874M38832.f21710.m13243();
+            C7880 c78803 = c7878.f21712;
+            C7880 c78804 = c78782.f21702;
+            C2145 c2145M38903 = AbstractC2154.m3890(c78803, 1);
+            int iM132563 = c78803.m13256();
+            C7878 c7878M38832 = m3883();
+            if (c7878M38832 != null) {
+                iM132563 = c7878M38832.f21712.m13256();
             }
             if (c2145M38903 != null) {
-                AbstractC2154.m3888(c21452, c2145M38903, iM132433);
+                AbstractC2154.m3888(c21452, c2145M38903, iM132563);
             }
-            C2145 c2145M38904 = AbstractC2154.m3890(c78764, 1);
-            int iM132434 = c78764.m13243();
-            C7874 c7874M38822 = m3882();
-            if (c7874M38822 != null) {
-                iM132434 = c7874M38822.f21700.m13243();
+            C2145 c2145M38904 = AbstractC2154.m3890(c78804, 1);
+            int iM132564 = c78804.m13256();
+            C7878 c7878M38822 = m3882();
+            if (c7878M38822 != null) {
+                iM132564 = c7878M38822.f21702.m13256();
             }
             if (c2145M38904 != null) {
-                AbstractC2154.m3888(c2145, c2145M38904, -iM132434);
+                AbstractC2154.m3888(c2145, c2145M38904, -iM132564);
             }
         }
         c21452.f6325 = this;
@@ -176,28 +176,28 @@ public final class C2148 extends AbstractC2154 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public final C7874 m3882() {
+    public final C7878 m3882() {
         ArrayList arrayList = this.f6340;
         for (int size = arrayList.size() - 1; size >= 0; size--) {
-            C7874 c7874 = ((AbstractC2154) arrayList.get(size)).f6360;
-            if (c7874.f21740 != 8) {
-                return c7874;
+            C7878 c7878 = ((AbstractC2154) arrayList.get(size)).f6360;
+            if (c7878.f21742 != 8) {
+                return c7878;
             }
         }
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final C7874 m3883() {
+    public final C7878 m3883() {
         int i = 0;
         while (true) {
             ArrayList arrayList = this.f6340;
             if (i >= arrayList.size()) {
                 return null;
             }
-            C7874 c7874 = ((AbstractC2154) arrayList.get(i)).f6360;
-            if (c7874.f21740 != 8) {
-                return c7874;
+            C7878 c7878 = ((AbstractC2154) arrayList.get(i)).f6360;
+            if (c7878.f21742 != 8) {
+                return c7878;
             }
             i++;
         }

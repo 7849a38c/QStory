@@ -15,9 +15,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.Stack;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
     public static final NameSpace JAVACODE;
@@ -337,7 +337,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
         if (nameSpace != null) {
             return nameSpace.getClass(str);
         }
-        Iterator it = this.classManager.f7962.f19373.iterator();
+        Iterator it = this.classManager.f7962.f19374.iterator();
         while (true) {
             if (!it.hasNext()) {
                 System.err.println("[BeanShell] GetLoaderClass: " + str + " is null");
@@ -897,7 +897,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
             return;
         }
         if (variableImpl.getType() != cls) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("Typed variable: ", str, " was previously declared with type: ");
+            StringBuilder sbM11550 = AbstractC6136.m11550("Typed variable: ", str, " was previously declared with type: ");
             sbM11550.append(variableImpl.getType());
             throw new UtilEvalError(sbM11550.toString());
         }
@@ -943,7 +943,7 @@ public class NameSpace implements Serializable, InterfaceC2656, Cloneable {
                 variableImpl.setValue(obj, 1);
                 return;
             } catch (UtilEvalError e) {
-                StringBuilder sbM11550 = AbstractC6133.m11550("Variable assignment: ", str, ": ");
+                StringBuilder sbM11550 = AbstractC6136.m11550("Variable assignment: ", str, ": ");
                 sbM11550.append(e.getMessage());
                 throw new UtilEvalError(sbM11550.toString(), e);
             }

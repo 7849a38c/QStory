@@ -4,14 +4,14 @@ import java.util.Collection;
 import java.util.Map;
 import java.util.Set;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6559;
-import p123.C7395;
-import p123.C7397;
+import p054.InterfaceC6562;
+import p123.C7398;
+import p123.C7400;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
+public final class C1277 implements InterfaceC1257, Map, InterfaceC6562 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final C1279 f3722;
@@ -26,11 +26,11 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
     public C1273 f3725;
 
     public C1277() {
-        C7397 c7397 = C7397.f20072;
+        C7400 c7400 = C7400.f20073;
         AbstractC1286 abstractC1286M2270 = AbstractC1280.m2270();
-        C1273 c1273 = new C1273(abstractC1286M2270.mo2200(), c7397);
+        C1273 c1273 = new C1273(abstractC1286M2270.mo2200(), c7400);
         if (!(abstractC1286M2270 instanceof C1272)) {
-            c1273.f3645 = new C1273(1L, c7397);
+            c1273.f3645 = new C1273(1L, c7400);
         }
         this.f3725 = c1273;
         this.f3723 = new C1279(this, 0);
@@ -39,12 +39,12 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final boolean m2241(C1277 c1277, C1273 c1273, int i, C7397 c7397) {
+    public static final boolean m2241(C1277 c1277, C1273 c1273, int i, C7400 c7400) {
         boolean z;
         synchronized (AbstractC1274.f3705) {
             int i2 = c1273.f3702;
             if (i2 == i) {
-                c1273.f3703 = c7397;
+                c1273.f3703 = c7400;
                 z = true;
                 c1273.f3702 = i2 + 1;
             } else {
@@ -60,15 +60,15 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
         C1273 c1273 = this.f3725;
         c1273.getClass();
         C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-        C7397 c7397 = C7397.f20072;
-        if (c7397 != c12732.f3703) {
+        C7400 c7400 = C7400.f20073;
+        if (c7400 != c12732.f3703) {
             C1273 c12733 = this.f3725;
             c12733.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
                 C1273 c12734 = (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270);
                 synchronized (AbstractC1274.f3705) {
-                    c12734.f3703 = c7397;
+                    c12734.f3703 = c7400;
                     c12734.f3702++;
                 }
             }
@@ -108,7 +108,7 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
 
     @Override // java.util.Map
     public final Object put(Object obj, Object obj2) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         Object objPut;
         AbstractC1286 abstractC1286M2270;
@@ -118,21 +118,21 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
                 C1273 c1273 = this.f3725;
                 c1273.getClass();
                 C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                c7397 = c12732.f3703;
+                c7400 = c12732.f3703;
                 i = c12732.f3702;
             }
-            c7397.getClass();
-            C7395 c7395Mo2177 = c7397.mo2177();
-            objPut = c7395Mo2177.put(obj, obj2);
-            C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-            if (AbstractC4394.m8917(c7397Mo2163, c7397)) {
+            c7400.getClass();
+            C7398 c7398Mo2177 = c7400.mo2177();
+            objPut = c7398Mo2177.put(obj, obj2);
+            C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+            if (AbstractC4394.m8917(c7400Mo2163, c7400)) {
                 break;
             }
             C1273 c12733 = this.f3725;
             c12733.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7397Mo2163);
+                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7400Mo2163);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2241);
@@ -141,7 +141,7 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
 
     @Override // java.util.Map
     public final void putAll(Map map) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         AbstractC1286 abstractC1286M2270;
         boolean zM2241;
@@ -150,21 +150,21 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
                 C1273 c1273 = this.f3725;
                 c1273.getClass();
                 C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                c7397 = c12732.f3703;
+                c7400 = c12732.f3703;
                 i = c12732.f3702;
             }
-            c7397.getClass();
-            C7395 c7395Mo2177 = c7397.mo2177();
-            c7395Mo2177.putAll(map);
-            C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-            if (AbstractC4394.m8917(c7397Mo2163, c7397)) {
+            c7400.getClass();
+            C7398 c7398Mo2177 = c7400.mo2177();
+            c7398Mo2177.putAll(map);
+            C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+            if (AbstractC4394.m8917(c7400Mo2163, c7400)) {
                 return;
             }
             C1273 c12733 = this.f3725;
             c12733.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7397Mo2163);
+                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7400Mo2163);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2241);
@@ -172,7 +172,7 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
 
     @Override // java.util.Map
     public final Object remove(Object obj) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         V vRemove;
         AbstractC1286 abstractC1286M2270;
@@ -182,21 +182,21 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
                 C1273 c1273 = this.f3725;
                 c1273.getClass();
                 C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                c7397 = c12732.f3703;
+                c7400 = c12732.f3703;
                 i = c12732.f3702;
             }
-            c7397.getClass();
-            C7395 c7395Mo2177 = c7397.mo2177();
-            vRemove = c7395Mo2177.remove(obj);
-            C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-            if (AbstractC4394.m8917(c7397Mo2163, c7397)) {
+            c7400.getClass();
+            C7398 c7398Mo2177 = c7400.mo2177();
+            vRemove = c7398Mo2177.remove(obj);
+            C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+            if (AbstractC4394.m8917(c7400Mo2163, c7400)) {
                 break;
             }
             C1273 c12733 = this.f3725;
             c12733.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7397Mo2163);
+                zM2241 = m2241(this, (C1273) AbstractC1280.m2256(c12733, this, abstractC1286M2270), i, c7400Mo2163);
             }
             AbstractC1280.m2259(abstractC1286M2270, this);
         } while (!zM2241);
@@ -205,9 +205,9 @@ public final class C1277 implements InterfaceC1257, Map, InterfaceC6559 {
 
     @Override // java.util.Map
     public final int size() {
-        C7397 c7397 = m2242().f3703;
-        c7397.getClass();
-        return c7397.f20073;
+        C7400 c7400 = m2242().f3703;
+        c7400.getClass();
+        return c7400.f20074;
     }
 
     public final String toString() {

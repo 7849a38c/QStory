@@ -15,8 +15,8 @@ import net.bytebuddy.implementation.bytecode.StackSize;
 import net.bytebuddy.implementation.bytecode.assign.TypeCasting;
 import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX WARN: Enum visitor error
 jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'INTEGER' uses external variables
@@ -28,7 +28,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'INTEGER' us
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class MethodVariableAccess {
     private static final /* synthetic */ MethodVariableAccess[] $VALUES;
@@ -42,16 +42,16 @@ public final class MethodVariableAccess {
     private final StackSize size;
     private final int storeOpcode;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class MethodLoading extends StackManipulation.AbstractBase {
         private final MethodDescription methodDescription;
         private final TypeCastingHandler typeCastingHandler;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface TypeCastingHandler {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForBridgeTarget implements TypeCastingHandler {
                 private final MethodDescription bridgeTarget;
@@ -78,7 +78,7 @@ public final class MethodVariableAccess {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum NoOp implements TypeCastingHandler {
                 INSTANCE;
 
@@ -133,7 +133,7 @@ public final class MethodVariableAccess {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class OffsetIncrementing extends StackManipulation.AbstractBase {
         private final int offset;
@@ -166,7 +166,7 @@ public final class MethodVariableAccess {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class OffsetLoading extends StackManipulation.AbstractBase {
         private final int offset;
@@ -197,7 +197,7 @@ public final class MethodVariableAccess {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class OffsetWriting extends StackManipulation.AbstractBase {
         private final int offset;
@@ -284,7 +284,7 @@ public final class MethodVariableAccess {
         if (!typeDefinition.represents(Void.TYPE)) {
             return INTEGER;
         }
-        C5880.m11230("Variable type cannot be void");
+        C5919.m11249("Variable type cannot be void");
         return null;
     }
 
@@ -304,7 +304,7 @@ public final class MethodVariableAccess {
         if (this == INTEGER) {
             return new OffsetIncrementing(i, i2);
         }
-        C8173.m13643(this, "Cannot increment type: ");
+        C7546.m12745(this, "Cannot increment type: ");
         return null;
     }
 

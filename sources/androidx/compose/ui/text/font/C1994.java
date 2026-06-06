@@ -4,10 +4,10 @@ import androidx.appcompat.app.C0076;
 import androidx.appcompat.app.C0113;
 import androidx.compose.foundation.C1067;
 import com.google.protobuf.DescriptorProtos$Edition;
-import p000.AbstractC6084;
+import p000.AbstractC6087;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.font.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1994 implements InterfaceC1996 {
 
@@ -43,7 +43,7 @@ public final class C1994 implements InterfaceC1996 {
         C1977 c1977 = this.f5885;
         c1977.getClass();
         int i3 = c1977.f5861;
-        C1988 c19882 = (i3 == 0 || i3 == Integer.MAX_VALUE) ? c1988 : new C1988(AbstractC6084.m11420(c1988.f5876 + i3, 1, DescriptorProtos$Edition.EDITION_2023_VALUE));
+        C1988 c19882 = (i3 == 0 || i3 == Integer.MAX_VALUE) ? c1988 : new C1988(AbstractC6087.m11420(c1988.f5876 + i3, 1, DescriptorProtos$Edition.EDITION_2023_VALUE));
         this.f5886.getClass();
         return m3694(new C1970(abstractC1993, c19882, i, i2, null));
     }
@@ -60,7 +60,7 @@ public final class C1994 implements InterfaceC1996 {
             r6 = this;
             androidx.appcompat.app.飘花落叶言子世楪苏兰哲 r0 = r6.f5884
             java.lang.Object r1 = r0.f227
-            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏兰哲世 r1 = (p075.C6957) r1
+            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏兰哲世 r1 = (p075.C6960) r1
             monitor-enter(r1)
             java.lang.Object r2 = r0.f228     // Catch: java.lang.Throwable -> L3e
             androidx.collection.飘花落叶言子楪兰苏哲世 r2 = (androidx.collection.C0268) r2     // Catch: java.lang.Throwable -> L3e
@@ -75,12 +75,12 @@ public final class C1994 implements InterfaceC1996 {
             java.lang.Object r2 = r0.f228     // Catch: java.lang.Throwable -> L3e
             androidx.collection.飘花落叶言子楪兰苏哲世 r2 = (androidx.collection.C0268) r2     // Catch: java.lang.Throwable -> L3e
             java.lang.Object r3 = r2.f969     // Catch: java.lang.Throwable -> L3e
-            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏世兰哲 r3 = (p075.C6954) r3     // Catch: java.lang.Throwable -> L3e
+            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏世兰哲 r3 = (p075.C6957) r3     // Catch: java.lang.Throwable -> L3e
             monitor-enter(r3)     // Catch: java.lang.Throwable -> L3e
             java.lang.Object r4 = r2.f963     // Catch: java.lang.Throwable -> L38
-            飘花落叶言世楪哲子苏兰.飘花落叶言子楪哲苏世兰 r4 = (p073.C6933) r4     // Catch: java.lang.Throwable -> L38
+            飘花落叶言世楪哲子苏兰.飘花落叶言子楪哲苏世兰 r4 = (p073.C6936) r4     // Catch: java.lang.Throwable -> L38
             r4.getClass()     // Catch: java.lang.Throwable -> L38
-            java.util.LinkedHashMap r4 = r4.f18508     // Catch: java.lang.Throwable -> L38
+            java.util.LinkedHashMap r4 = r4.f18509     // Catch: java.lang.Throwable -> L38
             java.lang.Object r4 = r4.remove(r7)     // Catch: java.lang.Throwable -> L38
             if (r4 == 0) goto L3a
             int r5 = r2.f966     // Catch: java.lang.Throwable -> L38
@@ -137,7 +137,7 @@ public final class C1994 implements InterfaceC1996 {
         L79:
             if (r2 == 0) goto L9c
             java.lang.Object r6 = r0.f227
-            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏兰哲世 r6 = (p075.C6957) r6
+            飘花落叶言世楪哲苏子兰.飘花落叶言子楪苏兰哲世 r6 = (p075.C6960) r6
             monitor-enter(r6)
             java.lang.Object r1 = r0.f228     // Catch: java.lang.Throwable -> L96
             androidx.collection.飘花落叶言子楪兰苏哲世 r1 = (androidx.collection.C0268) r1     // Catch: java.lang.Throwable -> L96
@@ -166,7 +166,7 @@ public final class C1994 implements InterfaceC1996 {
         La4:
             r6 = move-exception
             java.lang.String r7 = "Could not load font"
-            p355.C8890.m14523(r7, r6)
+            p330.C8796.m14449(r7, r6)
             return r1
         Lab:
             monitor-exit(r1)

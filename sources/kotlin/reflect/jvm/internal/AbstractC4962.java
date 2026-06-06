@@ -11,12 +11,12 @@ import kotlin.reflect.InterfaceC5087;
 import kotlin.reflect.InterfaceC5105;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
 import kotlin.reflect.jvm.internal.types.C4937;
-import p047.InterfaceC6485;
-import p079.AbstractC6990;
-import p079.C6987;
+import p047.InterfaceC6488;
+import p079.AbstractC6993;
+import p079.C6990;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4962 extends AbstractC4952 implements InterfaceC5105 {
 
@@ -48,11 +48,11 @@ public abstract class AbstractC4962 extends AbstractC4952 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.AbstractC4952
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final AbstractC6990 mo9956() {
+    public final AbstractC6993 mo9956() {
         InterfaceC5087 interfaceC5087 = f14345[0];
         Object objInvoke = this.f14346.invoke();
         objInvoke.getClass();
-        return (C6987) objInvoke;
+        return (C6990) objInvoke;
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023
@@ -63,8 +63,8 @@ public abstract class AbstractC4962 extends AbstractC4952 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC6485 mo9944() {
-        return (InterfaceC6485) this.f14347.getValue();
+    public final InterfaceC6488 mo9944() {
+        return (InterfaceC6488) this.f14347.getValue();
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023
@@ -73,7 +73,7 @@ public abstract class AbstractC4962 extends AbstractC4952 implements InterfaceC5
         InterfaceC5087 interfaceC5087 = f14345[0];
         Object objInvoke = this.f14346.invoke();
         objInvoke.getClass();
-        return (C6987) objInvoke;
+        return (C6990) objInvoke;
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023

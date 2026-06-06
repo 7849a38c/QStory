@@ -3,7 +3,7 @@ package io.ktor.serialization;
 import kotlinx.coroutines.flow.InterfaceC5317;
 
 /* JADX INFO: renamed from: io.ktor.serialization.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4049 implements InterfaceC5317 {
 
@@ -51,7 +51,7 @@ public final class C4049 implements InterfaceC5317 {
             goto L43
         L2b:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L31:
             java.lang.Object r6 = r0.L$0

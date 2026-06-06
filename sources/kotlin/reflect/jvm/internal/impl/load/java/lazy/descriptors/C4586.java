@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors;
 
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4586 implements InterfaceC6554 {
+public final class C4586 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final AbstractC4574 f13371;
@@ -32,7 +32,7 @@ public final class C4586 implements InterfaceC6554 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

@@ -9,10 +9,10 @@ import androidx.compose.ui.node.AbstractC1794;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.C1811;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
-import p175.AbstractC7734;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: androidx.compose.ui.spatial.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1967 {
 
@@ -130,8 +130,8 @@ public final class C1967 {
                 long j6 = abstractC1794M3338.f4997;
                 AbstractC1794 abstractC1794 = c1811.f5284;
                 abstractC1794.getClass();
-                long jM13009 = AbstractC7734.m13009(abstractC1794.mo3075(abstractC1794M3338, jFloatToRawIntBits));
-                c1960 = new C1960(jM13009, (4294967295L & ((long) (((int) (jM13009 & 4294967295L)) + ((int) (j6 & 4294967295L))))) | (((long) (((int) (jM13009 >> 32)) + ((int) (j6 >> 32)))) << 32), j3, j4, j5, fArr, c0704);
+                long jM13022 = AbstractC7738.m13022(abstractC1794.mo3075(abstractC1794M3338, jFloatToRawIntBits));
+                c1960 = new C1960(jM13022, (4294967295L & ((long) (((int) (jM13022 & 4294967295L)) + ((int) (j6 & 4294967295L))))) | (((long) (((int) (jM13022 >> 32)) + ((int) (j6 >> 32)))) << 32), j3, j4, j5, fArr, c0704);
             } else {
                 c1960 = new C1960(j, j2, j3, j4, j5, fArr, c0704);
             }

@@ -20,11 +20,11 @@ import java.time.ZoneId;
 import java.time.ZoneOffset;
 import java.time.ZonedDateTime;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class TimeSerializers {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DurationSerializer extends ImmutableSerializer<Duration> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Duration read(Kryo kryo, Input input, Class cls) {
@@ -38,7 +38,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class InstantSerializer extends ImmutableSerializer<Instant> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Instant read(Kryo kryo, Input input, Class cls) {
@@ -52,7 +52,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class LocalDateTimeSerializer extends ImmutableSerializer<LocalDateTime> {
         @Override // com.esotericsoftware.kryo.Serializer
         public LocalDateTime read(Kryo kryo, Input input, Class cls) {
@@ -66,7 +66,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class MonthDaySerializer extends ImmutableSerializer<MonthDay> {
         @Override // com.esotericsoftware.kryo.Serializer
         public MonthDay read(Kryo kryo, Input input, Class cls) {
@@ -80,7 +80,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OffsetDateTimeSerializer extends ImmutableSerializer<OffsetDateTime> {
         @Override // com.esotericsoftware.kryo.Serializer
         public OffsetDateTime read(Kryo kryo, Input input, Class cls) {
@@ -95,7 +95,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OffsetTimeSerializer extends ImmutableSerializer<OffsetTime> {
         @Override // com.esotericsoftware.kryo.Serializer
         public OffsetTime read(Kryo kryo, Input input, Class cls) {
@@ -109,7 +109,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class PeriodSerializer extends ImmutableSerializer<Period> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Period read(Kryo kryo, Input input, Class cls) {
@@ -124,7 +124,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class YearMonthSerializer extends ImmutableSerializer<YearMonth> {
         @Override // com.esotericsoftware.kryo.Serializer
         public YearMonth read(Kryo kryo, Input input, Class cls) {
@@ -138,7 +138,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class YearSerializer extends ImmutableSerializer<Year> {
         @Override // com.esotericsoftware.kryo.Serializer
         public Year read(Kryo kryo, Input input, Class cls) {
@@ -151,7 +151,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ZonedDateTimeSerializer extends ImmutableSerializer<ZonedDateTime> {
         @Override // com.esotericsoftware.kryo.Serializer
         public ZonedDateTime read(Kryo kryo, Input input, Class cls) {
@@ -211,7 +211,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ZoneIdSerializer extends ImmutableSerializer<ZoneId> {
         public static ZoneId read(Input input) {
             return ZoneId.of(input.readString());
@@ -232,7 +232,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class LocalDateSerializer extends ImmutableSerializer<LocalDate> {
         public static LocalDate read(Input input) {
             return LocalDate.of(input.readInt(true), input.readByte(), input.readByte());
@@ -255,7 +255,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ZoneOffsetSerializer extends ImmutableSerializer<ZoneOffset> {
         public static ZoneOffset read(Input input) {
             byte b = input.readByte();
@@ -282,7 +282,7 @@ public final class TimeSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class LocalTimeSerializer extends ImmutableSerializer<LocalTime> {
         public static LocalTime read(Input input) {
             int i;

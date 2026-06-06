@@ -15,10 +15,10 @@ import java.util.concurrent.atomic.AtomicInteger;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.function.Function;
 import java.util.function.ToIntFunction;
-import p293.AbstractC8572;
+import p293.AbstractC8575;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2849 implements Function {
 
@@ -80,7 +80,7 @@ public final class C2849 implements Function {
                 if (list.isEmpty()) {
                     if (AbstractC2859.f8991 == null) {
                         try {
-                            AbstractC2859.f8991 = AbstractC8572.m14124(AbstractC2859.f8972.getMethod("of", null));
+                            AbstractC2859.f8991 = AbstractC8575.m14126(AbstractC2859.f8972.getMethod("of", null));
                         } catch (NoSuchMethodException e) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableList.of", e);
                             return null;
@@ -92,7 +92,7 @@ public final class C2849 implements Function {
                 if (list.size() == 1) {
                     if (AbstractC2859.f8992 == null) {
                         try {
-                            AbstractC2859.f8992 = AbstractC8572.m14118(AbstractC2859.f8972.getMethod("of", Object.class));
+                            AbstractC2859.f8992 = AbstractC8575.m14120(AbstractC2859.f8972.getMethod("of", Object.class));
                         } catch (NoSuchMethodException e2) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableList.of", e2);
                             return null;
@@ -103,7 +103,7 @@ public final class C2849 implements Function {
                 }
                 if (AbstractC2859.f8984 == null) {
                     try {
-                        AbstractC2859.f8984 = AbstractC8572.m14118(AbstractC2859.f8972.getMethod("copyOf", Collection.class));
+                        AbstractC2859.f8984 = AbstractC8575.m14120(AbstractC2859.f8972.getMethod("copyOf", Collection.class));
                     } catch (NoSuchMethodException e3) {
                         C0276.m842("method not found : com.google.common.collect.ImmutableList.copyOf", e3);
                         return null;
@@ -123,7 +123,7 @@ public final class C2849 implements Function {
                 if (list2.isEmpty()) {
                     if (AbstractC2859.f8983 == null) {
                         try {
-                            AbstractC2859.f8983 = AbstractC8572.m14124(AbstractC2859.f8971.getMethod("of", null));
+                            AbstractC2859.f8983 = AbstractC8575.m14126(AbstractC2859.f8971.getMethod("of", null));
                         } catch (NoSuchMethodException e4) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableSet.of", e4);
                             return null;
@@ -135,7 +135,7 @@ public final class C2849 implements Function {
                 if (list2.size() == 1) {
                     if (AbstractC2859.f8987 == null) {
                         try {
-                            AbstractC2859.f8987 = AbstractC8572.m14118(AbstractC2859.f8971.getMethod("of", Object.class));
+                            AbstractC2859.f8987 = AbstractC8575.m14120(AbstractC2859.f8971.getMethod("of", Object.class));
                         } catch (NoSuchMethodException e5) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableSet.of", e5);
                             return null;
@@ -146,7 +146,7 @@ public final class C2849 implements Function {
                 }
                 if (AbstractC2859.f8988 == null) {
                     try {
-                        AbstractC2859.f8988 = AbstractC8572.m14118(AbstractC2859.f8971.getMethod("copyOf", Collection.class));
+                        AbstractC2859.f8988 = AbstractC8575.m14120(AbstractC2859.f8971.getMethod("copyOf", Collection.class));
                     } catch (NoSuchMethodException e6) {
                         C0276.m842("method not found : com.google.common.collect.ImmutableSet.copyOf", e6);
                         return null;
@@ -166,7 +166,7 @@ public final class C2849 implements Function {
                 if (map.size() == 0) {
                     if (AbstractC2859.f8989 == null) {
                         try {
-                            AbstractC2859.f8989 = AbstractC8572.m14124(AbstractC2859.f8973.getMethod("of", null));
+                            AbstractC2859.f8989 = AbstractC8575.m14126(AbstractC2859.f8973.getMethod("of", null));
                         } catch (NoSuchMethodException e7) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableMap.of", e7);
                             return null;
@@ -178,7 +178,7 @@ public final class C2849 implements Function {
                 if (map.size() != 1) {
                     if (AbstractC2859.f8994 == null) {
                         try {
-                            AbstractC2859.f8994 = AbstractC8572.m14118(AbstractC2859.f8973.getMethod("copyOf", Map.class));
+                            AbstractC2859.f8994 = AbstractC8575.m14120(AbstractC2859.f8973.getMethod("copyOf", Map.class));
                         } catch (NoSuchMethodException e8) {
                             C0276.m842("method not found : com.google.common.collect.ImmutableBiMap.copyOf", e8);
                             return null;
@@ -191,7 +191,7 @@ public final class C2849 implements Function {
                     try {
                         Method method = AbstractC2859.f8973.getMethod("of", Object.class, Object.class);
                         method.setAccessible(true);
-                        AbstractC2859.f8993 = AbstractC8572.m14120(method);
+                        AbstractC2859.f8993 = AbstractC8575.m14122(method);
                     } catch (NoSuchMethodException e9) {
                         C0276.m842("method not found : com.google.common.collect.ImmutableBiMap.of", e9);
                         return null;
@@ -203,7 +203,7 @@ public final class C2849 implements Function {
             case 3:
                 if (AbstractC2859.f8977 == null) {
                     try {
-                        AbstractC2859.f8977 = AbstractC8572.m14121(AbstractC2866.m5884("com.google.common.collect.SingletonImmutableBiMap").getDeclaredConstructor(Object.class, Object.class));
+                        AbstractC2859.f8977 = AbstractC8575.m14123(AbstractC2866.m5884("com.google.common.collect.SingletonImmutableBiMap").getDeclaredConstructor(Object.class, Object.class));
                     } catch (NoSuchMethodException | SecurityException e10) {
                         C0276.m842("method not found : com.google.common.collect.SingletonImmutableBiMap(Object, Object)", e10);
                         return null;
@@ -218,31 +218,31 @@ public final class C2849 implements Function {
                         f8906 = Class.forName("org.joda.time.DateTime");
                     }
                     if (f8907 == null) {
-                        f8907 = AbstractC8572.m14123(f8906.getMethod("getYear", null));
+                        f8907 = AbstractC8575.m14125(f8906.getMethod("getYear", null));
                     }
                     if (f8901 == null) {
-                        f8901 = AbstractC8572.m14123(f8906.getMethod("getMonthOfYear", null));
+                        f8901 = AbstractC8575.m14125(f8906.getMethod("getMonthOfYear", null));
                     }
                     if (f8900 == null) {
-                        f8900 = AbstractC8572.m14123(f8906.getMethod("getDayOfMonth", null));
+                        f8900 = AbstractC8575.m14125(f8906.getMethod("getDayOfMonth", null));
                     }
                     if (f8904 == null) {
-                        f8904 = AbstractC8572.m14123(f8906.getMethod("getHourOfDay", null));
+                        f8904 = AbstractC8575.m14125(f8906.getMethod("getHourOfDay", null));
                     }
                     if (f8905 == null) {
-                        f8905 = AbstractC8572.m14123(f8906.getMethod("getMinuteOfHour", null));
+                        f8905 = AbstractC8575.m14125(f8906.getMethod("getMinuteOfHour", null));
                     }
                     if (f8902 == null) {
-                        f8902 = AbstractC8572.m14123(f8906.getMethod("getSecondOfMinute", null));
+                        f8902 = AbstractC8575.m14125(f8906.getMethod("getSecondOfMinute", null));
                     }
                     if (f8903 == null) {
-                        f8903 = AbstractC8572.m14123(f8906.getMethod("getMillisOfSecond", null));
+                        f8903 = AbstractC8575.m14125(f8906.getMethod("getMillisOfSecond", null));
                     }
                     if (f8899 == null) {
-                        f8899 = AbstractC8572.m14118(f8906.getMethod("getZone", null));
+                        f8899 = AbstractC8575.m14120(f8906.getMethod("getZone", null));
                     }
                     if (f8898 == null) {
-                        f8898 = AbstractC8572.m14118(Class.forName("org.joda.time.DateTimeZone").getMethod("getID", null));
+                        f8898 = AbstractC8575.m14120(Class.forName("org.joda.time.DateTimeZone").getMethod("getID", null));
                     }
                     return ZonedDateTime.of(f8907.applyAsInt(obj), f8901.applyAsInt(obj), f8900.applyAsInt(obj), f8904.applyAsInt(obj), f8905.applyAsInt(obj), f8902.applyAsInt(obj), f8903.applyAsInt(obj) * 1000000, ZoneId.of((String) f8898.apply(f8899.apply(obj))));
                 } catch (Exception e11) {

@@ -12,11 +12,11 @@ import kotlin.reflect.jvm.internal.impl.types.AbstractC4892;
 import kotlin.reflect.jvm.internal.impl.types.C4873;
 import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorScopeKind;
-import p049.AbstractC6526;
-import p098.C7236;
+import p049.AbstractC6529;
+import p098.C7239;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4765 implements InterfaceC4872 {
 
@@ -30,7 +30,7 @@ public final class C4765 implements InterfaceC4872 {
         C4873.f14171.getClass();
         C4873 c4873 = C4873.f14172;
         c4873.getClass();
-        AbstractC4892.m9825(EmptyList.INSTANCE, c4873, this, C7236.m12446(ErrorScopeKind.INTEGER_LITERAL_TYPE_SCOPE, true, "unknown integer literal type"), false);
+        AbstractC4892.m9825(EmptyList.INSTANCE, c4873, this, C7239.m12445(ErrorScopeKind.INTEGER_LITERAL_TYPE_SCOPE, true, "unknown integer literal type"), false);
         this.f13899 = AbstractC5186.m10210(new C4769());
         this.f13900 = set;
     }
@@ -46,7 +46,7 @@ public final class C4765 implements InterfaceC4872 {
 
     @Override // kotlin.reflect.jvm.internal.impl.types.InterfaceC4872
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final AbstractC6526 mo9503() {
+    public final AbstractC6529 mo9503() {
         throw null;
     }
 

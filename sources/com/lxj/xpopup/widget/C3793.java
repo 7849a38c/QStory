@@ -14,10 +14,10 @@ import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.LinkedHashSet;
-import p150.AbstractC7578;
+import p150.AbstractC7582;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.widget.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3793 extends AbstractC2904 {
 
@@ -60,7 +60,7 @@ public final class C3793 extends AbstractC2904 {
                 break;
             case 1:
                 PopupDrawerLayout popupDrawerLayout = (PopupDrawerLayout) obj;
-                if (popupDrawerLayout.f11923 && !popupDrawerLayout.f11918.m12975(true) && LayoutStatus.Close != null) {
+                if (popupDrawerLayout.f11923 && !popupDrawerLayout.f11918.m12988(true) && LayoutStatus.Close != null) {
                     break;
                 }
                 break;
@@ -109,9 +109,9 @@ public final class C3793 extends AbstractC2904 {
         switch (i5) {
             case 0:
                 PhotoViewContainer photoViewContainer = (PhotoViewContainer) obj;
-                AbstractC7578 abstractC7578 = photoViewContainer.f11911;
-                if (view != abstractC7578) {
-                    abstractC7578.offsetTopAndBottom(i4);
+                AbstractC7582 abstractC7582 = photoViewContainer.f11911;
+                if (view != abstractC7582) {
+                    abstractC7582.offsetTopAndBottom(i4);
                 }
                 float fAbs = 1.0f - (((Math.abs(i2) * 1.0f) / photoViewContainer.f11905) * 0.2f);
                 photoViewContainer.f11911.setScaleX(fAbs);

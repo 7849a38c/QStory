@@ -3,11 +3,11 @@ package kotlin.reflect.jvm.internal.impl.serialization.deserialization;
 import kotlin.collections.AbstractC4343;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$ValueParameter;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4821 implements InterfaceC6539 {
+public final class C4821 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final AnnotatedCallableKind f14044;
@@ -40,7 +40,7 @@ public final class C4821 implements InterfaceC6539 {
         this.f14047 = protoBuf$ValueParameter;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14050;
         C4822 c4822 = this.f14048;

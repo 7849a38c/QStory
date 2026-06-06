@@ -9,11 +9,11 @@ import com.esotericsoftware.kryo.util.Generics;
 import java.lang.reflect.Field;
 import sun.misc.Unsafe;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class UnsafeField extends ReflectField {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class BooleanUnsafeField extends FieldSerializer.CachedField {
         public BooleanUnsafeField(Field field) {
             super(field);
@@ -38,7 +38,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class ByteUnsafeField extends FieldSerializer.CachedField {
         public ByteUnsafeField(Field field) {
             super(field);
@@ -63,7 +63,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class CharUnsafeField extends FieldSerializer.CachedField {
         public CharUnsafeField(Field field) {
             super(field);
@@ -88,7 +88,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class DoubleUnsafeField extends FieldSerializer.CachedField {
         public DoubleUnsafeField(Field field) {
             super(field);
@@ -113,7 +113,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class FloatUnsafeField extends FieldSerializer.CachedField {
         public FloatUnsafeField(Field field) {
             super(field);
@@ -138,7 +138,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class IntUnsafeField extends FieldSerializer.CachedField {
         public IntUnsafeField(Field field) {
             super(field);
@@ -171,7 +171,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class LongUnsafeField extends FieldSerializer.CachedField {
         public LongUnsafeField(Field field) {
             super(field);
@@ -204,7 +204,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class ShortUnsafeField extends FieldSerializer.CachedField {
         public ShortUnsafeField(Field field) {
             super(field);
@@ -229,7 +229,7 @@ class UnsafeField extends ReflectField {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class StringUnsafeField extends FieldSerializer.CachedField {
         public StringUnsafeField(Field field) {
             super(field);

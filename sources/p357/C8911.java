@@ -1,24 +1,22 @@
 package p357;
 
-import p358.C8913;
-import p362.AbstractC8933;
+import java.io.InputStream;
 
-/* JADX INFO: renamed from: 飘花落叶言苏子世兰哲楪.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏子世兰哲楪.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C8911 extends AbstractC8933 {
+public final class C8911 extends InputStream {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public boolean f25104;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public static final C8911 f25100 = new C8911();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public C8913 f25105;
+    @Override // java.io.InputStream
+    public final int read() {
+        return -1;
+    }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public long f25106;
-
-    @Override // p358.InterfaceC8912
-    public final Object get() {
-        return new C8910(this);
+    @Override // java.io.InputStream
+    public final int read(byte[] bArr, int i, int i2) {
+        return -1;
     }
 }

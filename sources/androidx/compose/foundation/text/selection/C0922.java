@@ -16,12 +16,12 @@ import kotlin.coroutines.InterfaceC4359;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.sync.C5379;
-import p194.AbstractC7826;
-import p194.C7827;
-import p194.C7828;
+import p194.AbstractC7830;
+import p194.C7831;
+import p194.C7832;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0922 implements InterfaceC0917 {
 
@@ -29,7 +29,7 @@ public final class C0922 implements InterfaceC0917 {
     public TextClassifier f2614;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C7827 f2616;
+    public final C7831 f2616;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final SelectedTextType f2617;
@@ -49,11 +49,11 @@ public final class C0922 implements InterfaceC0917 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final Object f2620 = new Object();
 
-    public C0922(InterfaceC4359 interfaceC4359, Context context, SelectedTextType selectedTextType, C7827 c7827) {
+    public C0922(InterfaceC4359 interfaceC4359, Context context, SelectedTextType selectedTextType, C7831 c7831) {
         this.f2619 = interfaceC4359;
         this.f2618 = context;
         this.f2617 = selectedTextType;
-        this.f2616 = c7827;
+        this.f2616 = c7831;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:32:0x00a0 A[DONT_GENERATE] */
@@ -89,14 +89,14 @@ public final class C0922 implements InterfaceC0917 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final LocaleList m1852() {
-        C7827 c7827 = this.f2616;
-        if (c7827 == null) {
-            return new LocaleList(((C7828) AbstractC7826.f21372.m13151().f21375.get(0)).f21376);
+        C7831 c7831 = this.f2616;
+        if (c7831 == null) {
+            return new LocaleList(((C7832) AbstractC7830.f21374.m13164().f21377.get(0)).f21378);
         }
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c7827, 10));
-        Iterator it = c7827.f21375.iterator();
+        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(c7831, 10));
+        Iterator it = c7831.f21377.iterator();
         while (it.hasNext()) {
-            arrayList.add(((C7828) it.next()).f21376);
+            arrayList.add(((C7832) it.next()).f21378);
         }
         Locale[] localeArr = (Locale[]) arrayList.toArray(new Locale[0]);
         return new LocaleList((Locale[]) Arrays.copyOf(localeArr, localeArr.length));

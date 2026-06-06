@@ -4,25 +4,25 @@ import androidx.profileinstaller.AbstractC2442;
 import com.github.luben.zstd.ZstdInputStream;
 import java.util.Arrays;
 import org.apache.commons.compress.archivers.zip.C5582;
-import p357.C8910;
-import p357.C8911;
-import p362.C8936;
-import p377.AbstractC8982;
-import p378.AbstractC8985;
-import top.suzhelan.qstory.hook.item.C5880;
+import p357.C8913;
+import p357.C8914;
+import p362.C8939;
+import p377.AbstractC8985;
+import p378.AbstractC8988;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.compressors.zstandard.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5625 extends AbstractC8985 {
+public final class C5625 extends AbstractC8988 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final ZstdInputStream f15508;
 
     public C5625(C5582 c5582) {
-        C8911 c8911M14530 = C8910.m14530();
-        c8911M14530.f25142 = new C8936(c5582);
-        this.f15508 = new ZstdInputStream(new C8910(c8911M14530));
+        C8914 c8914M14532 = C8913.m14532();
+        c8914M14532.f25144 = new C8939(c5582);
+        this.f15508 = new ZstdInputStream(new C8913(c8914M14532));
     }
 
     @Override // java.io.InputStream
@@ -61,14 +61,14 @@ public final class C5625 extends AbstractC8985 {
     @Override // java.io.InputStream
     public final long skip(long j) {
         ZstdInputStream zstdInputStream = this.f15508;
-        byte[] bArr = AbstractC8982.f25234;
+        byte[] bArr = AbstractC8985.f25236;
         if (j < 0) {
-            C5880.m11230(AbstractC2442.m4572(j, "Skip count must be non-negative, actual: "));
+            C5919.m11249(AbstractC2442.m4572(j, "Skip count must be non-negative, actual: "));
             return 0L;
         }
         long j2 = j;
         while (j2 > 0) {
-            byte[] bArr2 = AbstractC8982.f25232;
+            byte[] bArr2 = AbstractC8985.f25234;
             Arrays.fill(bArr2, (byte) 0);
             long j3 = zstdInputStream.read(bArr2, 0, (int) Math.min(j2, bArr2.length));
             if (j3 < 0) {

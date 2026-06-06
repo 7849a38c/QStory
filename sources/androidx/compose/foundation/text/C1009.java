@@ -7,10 +7,10 @@ import androidx.compose.ui.text.C2068;
 import androidx.compose.ui.text.font.InterfaceC1996;
 import androidx.compose.ui.unit.LayoutDirection;
 import java.util.List;
-import p205.InterfaceC7891;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1009 {
 
@@ -27,7 +27,7 @@ public final class C1009 {
     public final InterfaceC1996 f2956;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final InterfaceC7891 f2957;
+    public final InterfaceC7895 f2957;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public LayoutDirection f2958;
@@ -47,11 +47,11 @@ public final class C1009 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final int f2950 = 1;
 
-    public C1009(C2068 c2068, C2031 c2031, boolean z, InterfaceC7891 interfaceC7891, InterfaceC1996 interfaceC1996, List list) {
+    public C1009(C2068 c2068, C2031 c2031, boolean z, InterfaceC7895 interfaceC7895, InterfaceC1996 interfaceC1996, List list) {
         this.f2955 = c2068;
         this.f2954 = c2031;
         this.f2951 = z;
-        this.f2957 = interfaceC7891;
+        this.f2957 = interfaceC7895;
         this.f2956 = interfaceC1996;
         this.f2959 = list;
     }

@@ -15,18 +15,18 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5451;
-import p052.InterfaceC6547;
-import p063.InterfaceC6858;
-import p236.C8086;
-import p241.C8135;
-import p400.InterfaceC9153;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6550;
+import p063.InterfaceC6861;
+import p236.C8090;
+import p241.C8139;
+import p400.InterfaceC9156;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "io.ktor.client.plugins.HttpTimeoutKt$HttpTimeout$2$1", f = "HttpTimeout.kt", l = {144, 175}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.client.plugins.HttpTimeoutKt$HttpTimeout$2$1", f = "HttpTimeout.kt", l = {144, 175}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lio/ktor/client/plugins/api/飘花落叶言子楪世兰苏哲;", "L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏兰哲;", "request", "Lio/ktor/client/call/飘花落叶言子楪世苏哲兰;", "<anonymous>", "(Lio/ktor/client/plugins/api/飘花落叶言子楪世兰苏哲;L飘花落叶言楪兰世苏子哲/飘花落叶言子楪世苏兰哲;)Lio/ktor/client/call/飘花落叶言子楪世苏哲兰;"}, k = 3, mv = {2, 0, 0})
-final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements InterfaceC6547 {
+final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements InterfaceC6550 {
     final /* synthetic */ Long $connectTimeoutMillis;
     final /* synthetic */ Long $requestTimeoutMillis;
     final /* synthetic */ Long $socketTimeoutMillis;
@@ -48,11 +48,11 @@ final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements Inter
         return C5175.f14739;
     }
 
-    @Override // p052.InterfaceC6547
-    public final Object invoke(AbstractC3882 abstractC3882, C8135 c8135, InterfaceC4356<? super C3867> interfaceC4356) {
+    @Override // p052.InterfaceC6550
+    public final Object invoke(AbstractC3882 abstractC3882, C8139 c8139, InterfaceC4356<? super C3867> interfaceC4356) {
         HttpTimeoutKt$HttpTimeout$2$1 httpTimeoutKt$HttpTimeout$2$1 = new HttpTimeoutKt$HttpTimeout$2$1(this.$requestTimeoutMillis, this.$connectTimeoutMillis, this.$socketTimeoutMillis, interfaceC4356);
         httpTimeoutKt$HttpTimeout$2$1.L$0 = abstractC3882;
-        httpTimeoutKt$HttpTimeout$2$1.L$1 = c8135;
+        httpTimeoutKt$HttpTimeout$2$1.L$1 = c8139;
         return httpTimeoutKt$HttpTimeout$2$1.invokeSuspend(C5175.f14739);
     }
 
@@ -69,7 +69,7 @@ final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements Inter
                 AbstractC5184.m10206(obj);
                 return obj;
             }
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         AbstractC5184.m10206(obj);
@@ -77,24 +77,24 @@ final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements Inter
             C2941.m6336();
             return null;
         }
-        C8135 c8135 = (C8135) this.L$1;
-        C8086 c8086M13531 = c8135.f22460.m13531();
-        c8086M13531.getClass();
-        String str = c8086M13531.f22322;
+        C8139 c8139 = (C8139) this.L$1;
+        C8090 c8090M13543 = c8139.f22462.m13543();
+        c8090M13543.getClass();
+        String str = c8090M13543.f22324;
         if (!str.equals("ws") && !str.equals("wss")) {
-            Object obj2 = c8135.f22457;
+            Object obj2 = c8139.f22459;
             if (!(obj2 instanceof C3909) && !(obj2 instanceof C3903)) {
-                Map map = (Map) c8135.f22455.m8597(AbstractC3878.f12088);
+                Map map = (Map) c8139.f22457.m8597(AbstractC3878.f12088);
                 C3925 c3925 = C3925.f12133;
                 C3926 c3926 = (C3926) (map != null ? map.get(c3925) : null);
                 if (c3926 == null) {
                     Long l = this.$requestTimeoutMillis;
                     Long l2 = this.$connectTimeoutMillis;
                     Long l3 = this.$socketTimeoutMillis;
-                    InterfaceC9153 interfaceC9153 = AbstractC3915.f12119;
+                    InterfaceC9156 interfaceC9156 = AbstractC3915.f12119;
                     if (l != null || l2 != null || l3 != null) {
                         c3926 = new C3926();
-                        c8135.m13553(c3925, c3926);
+                        c8139.m13565(c3925, c3926);
                     }
                 }
                 if (c3926 != null) {
@@ -120,7 +120,7 @@ final class HttpTimeoutKt$HttpTimeout$2$1 extends SuspendLambda implements Inter
                     C3926.m8298(l6);
                     c3926.f12136 = l6;
                     if (l6 != null && l6.longValue() != Long.MAX_VALUE) {
-                        c8135.f22456.mo10554(new C3916(AbstractC5398.m10473(null, null, null, new HttpTimeoutKt$HttpTimeout$2$1$1$killer$1(l6, c8135, c8135.f22456, null), 3), 0));
+                        c8139.f22458.mo10554(new C3916(AbstractC5398.m10473(null, null, null, new HttpTimeoutKt$HttpTimeout$2$1$1$killer$1(l6, c8139, c8139.f22458, null), 3), 0));
                     }
                 }
                 this.L$0 = null;

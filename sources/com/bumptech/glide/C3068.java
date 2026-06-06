@@ -9,13 +9,13 @@ import com.bumptech.glide.load.engine.C3007;
 import com.bumptech.glide.load.engine.bitmap_recycle.C2973;
 import com.bumptech.glide.request.C3048;
 import java.util.List;
-import p075.C6954;
-import p224.C7991;
-import p232.C8060;
-import p305.C8628;
+import p075.C6957;
+import p224.C7995;
+import p232.C8064;
+import p305.C8631;
 
 /* JADX INFO: renamed from: com.bumptech.glide.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3068 extends ContextWrapper {
 
@@ -29,10 +29,10 @@ public final class C3068 extends ContextWrapper {
     public final List f9812;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C8628 f9813;
+    public final C8631 f9813;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C6954 f9814;
+    public final C6957 f9814;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final C3003 f9815;
@@ -54,21 +54,21 @@ public final class C3068 extends ContextWrapper {
 
     static {
         C3059 c3059 = new C3059();
-        c3059.f9766 = C7991.f22088;
+        c3059.f9766 = C7995.f22090;
         f9810 = c3059;
     }
 
-    public C3068(Context context, C2973 c2973, C8060 c8060, C6954 c6954, C8628 c8628, C0257 c0257, List list, C3007 c3007, C2242 c2242) {
+    public C3068(Context context, C2973 c2973, C8064 c8064, C6957 c6957, C8631 c8631, C0257 c0257, List list, C3007 c3007, C2242 c2242) {
         super(context.getApplicationContext());
         this.f9816 = c2973;
-        this.f9814 = c6954;
-        this.f9813 = c8628;
+        this.f9814 = c6957;
+        this.f9813 = c8631;
         this.f9812 = list;
         this.f9811 = c0257;
         this.f9818 = c3007;
         this.f9817 = c2242;
         this.f9819 = 4;
-        this.f9815 = new C3003(c8060);
+        this.f9815 = new C3003(c8064);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */

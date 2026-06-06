@@ -1,18 +1,20 @@
 package p291;
 
-import java.util.function.ToIntFunction;
-import java.util.function.ToLongFunction;
+import com.alibaba.fastjson2.C2941;
+import java.lang.reflect.InvocationTargetException;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言楪子世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C8543 implements ToIntFunction {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ ToLongFunction f23784;
-
-    @Override // java.util.function.ToIntFunction
-    public final int applyAsInt(Object obj) {
-        return (int) this.f23784.applyAsLong(obj);
+public final class C8543 extends C8429 {
+    @Override // p291.AbstractC8502
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final Object mo13976(Object obj) {
+        try {
+            return this.f23612.invoke(obj, null);
+        } catch (IllegalAccessException | IllegalArgumentException | InvocationTargetException e) {
+            C2941.m6343("invoke getter method error, ", this.f23627, e);
+            return null;
+        }
     }
 }

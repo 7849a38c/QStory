@@ -23,9 +23,9 @@ import java.security.NoSuchAlgorithmException;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 import java.util.zip.Adler32;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DexFile {
     private final MixedItemSection byteData;
@@ -48,7 +48,7 @@ public final class DexFile {
     private final MixedItemSection typeLists;
     private final MixedItemSection wordData;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class Storage {
         byte[] storage;
 
@@ -131,10 +131,10 @@ public final class DexFile {
                 }
                 throw new RuntimeException("unexpected digest write: " + iDigest + " bytes");
             } catch (DigestException e) {
-                C5880.m11235(e);
+                C5919.m11252(e);
             }
         } catch (NoSuchAlgorithmException e2) {
-            C5880.m11235(e2);
+            C5919.m11252(e2);
         }
     }
 
@@ -314,7 +314,7 @@ public final class DexFile {
         if (i >= 40) {
             this.dumpWidth = i;
         } else {
-            C5880.m11230("dumpWidth < 40");
+            C5919.m11249("dumpWidth < 40");
         }
     }
 

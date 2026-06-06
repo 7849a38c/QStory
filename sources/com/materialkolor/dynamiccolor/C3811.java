@@ -8,17 +8,17 @@ import java.util.ArrayList;
 import kotlin.collections.AbstractC4343;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5138;
-import p000.AbstractC6084;
-import p033.AbstractC6321;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p263.AbstractC8252;
-import p263.C8251;
-import p265.C8256;
-import p266.C8259;
+import p000.AbstractC6087;
+import p033.AbstractC6325;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
+import p263.AbstractC8255;
+import p263.C8254;
+import p265.C8259;
+import p266.C8262;
 
 /* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3811 extends C3816 {
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
@@ -237,41 +237,41 @@ public final class C3811 extends C3816 {
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C8259 mo8164(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8164(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         int i = AbstractC3810.f11998[variant.ordinal()];
         if (i == 1) {
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 1.4d : 6.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 1.4d : 6.0d);
         }
         if (i != 2) {
-            return i != 3 ? i != 4 ? super.mo8164(variant, c8251, z, dynamicScheme$Platform) : AbstractC6557.m12033(C3885.m8282(c8251), C3885.m8278(c8251, dynamicScheme$Platform)) : AbstractC6557.m12033(C3885.m8274(c8251), C3885.m8279(c8251, z, dynamicScheme$Platform));
+            return i != 3 ? i != 4 ? super.mo8164(variant, c8254, z, dynamicScheme$Platform) : AbstractC6560.m12032(C3885.m8282(c8254), C3885.m8278(c8254, dynamicScheme$Platform)) : AbstractC6560.m12032(C3885.m8274(c8254), C3885.m8279(c8254, z, dynamicScheme$Platform));
         }
-        return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 5.0d : 10.0d);
+        return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 5.0d : 10.0d);
     }
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C8251 mo8165(C8256 c8256, C3805 c3805) {
+    public final C8254 mo8165(C8259 c8259, C3805 c3805) {
         Number number;
-        C8259 c8259 = (C8259) c3805.f11984.invoke(c8256);
-        double dMo8183 = mo8183(c8256, c3805);
-        double d = c8259.f22877;
-        InterfaceC6554 interfaceC6554 = c3805.f11981;
-        if (interfaceC6554 == null || (number = (Double) interfaceC6554.invoke(c8256)) == null) {
+        C8262 c8262 = (C8262) c3805.f11984.invoke(c8259);
+        double dMo8183 = mo8183(c8259, c3805);
+        double d = c8262.f22879;
+        InterfaceC6557 interfaceC6557 = c3805.f11981;
+        if (interfaceC6557 == null || (number = (Double) interfaceC6557.invoke(c8259)) == null) {
             number = 1;
         }
-        return AbstractC8252.m13804(d, number.doubleValue() * c8259.f22876, dMo8183);
+        return AbstractC8255.m13806(d, number.doubleValue() * c8262.f22878, dMo8183);
     }
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C8259 mo8166(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8166(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
         double[] dArr = {0.0d, 3.0d, 13.0d, 23.0d, 33.0d, 43.0d, 153.0d, 273.0d, 360.0d};
         double[] dArr2 = {12.0d, 22.0d, 32.0d, 12.0d, 22.0d, 32.0d, 22.0d, 12.0d};
         int iMin = Math.min(8, 8);
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         int i = 0;
         while (true) {
             if (i >= iMin) {
@@ -289,18 +289,18 @@ public final class C3811 extends C3816 {
         }
         int i2 = AbstractC3810.f11998[variant.ordinal()];
         if (i2 == 1) {
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 50.0d : 40.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 50.0d : 40.0d);
         }
         if (i2 == 2) {
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 60.0d : 48.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 60.0d : 48.0d);
         }
         if (i2 == 3) {
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 64.0d : 48.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 64.0d : 48.0d);
         }
         if (i2 == 4) {
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 80.0d : 60.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 80.0d : 60.0d);
         }
-        super.mo8166(variant, c8251, z, dynamicScheme$Platform);
+        super.mo8166(variant, c8254, z, dynamicScheme$Platform);
         return null;
     }
 
@@ -484,21 +484,21 @@ public final class C3811 extends C3816 {
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C8259 mo8181(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8181(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         int i = AbstractC3810.f11998[variant.ordinal()];
         if (i != 1) {
             if (i == 2) {
-                return AbstractC6557.m12033(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE && z) ? 26.0d : 32.0d);
+                return AbstractC6560.m12032(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE && z) ? 26.0d : 32.0d);
             }
             if (i == 3) {
-                return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? z ? 36.0d : 48.0d : 40.0d);
+                return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? z ? 36.0d : 48.0d : 40.0d);
             }
             if (i != 4) {
-                return super.mo8181(variant, c8251, z, dynamicScheme$Platform);
+                return super.mo8181(variant, c8254, z, dynamicScheme$Platform);
             }
-            return AbstractC6557.m12033(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 74.0d : 56.0d);
+            return AbstractC6560.m12032(d, dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 74.0d : 56.0d);
         }
         double d2 = 12.0d;
         if (dynamicScheme$Platform == DynamicScheme$Platform.PHONE) {
@@ -508,44 +508,44 @@ public final class C3811 extends C3816 {
         } else if (d >= 250.0d && d < 270.0d) {
             d2 = 16.0d;
         }
-        return AbstractC6557.m12033(d, d2);
+        return AbstractC6560.m12032(d, d2);
     }
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final C8259 mo8182(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8182(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         int i = AbstractC3810.f11998[variant.ordinal()];
         if (i == 1) {
-            return AbstractC6557.m12033(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 1.4d : 6.0d) * 2.2d);
+            return AbstractC6560.m12032(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 1.4d : 6.0d) * 2.2d);
         }
         if (i == 2) {
-            return AbstractC6557.m12033(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 5.0d : 10.0d) * 1.7d);
+            return AbstractC6560.m12032(d, (dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 5.0d : 10.0d) * 1.7d);
         }
         if (i != 3) {
-            return i != 4 ? super.mo8182(variant, c8251, z, dynamicScheme$Platform) : AbstractC6557.m12033(C3885.m8282(c8251), C3885.m8278(c8251, dynamicScheme$Platform) * 1.29d);
+            return i != 4 ? super.mo8182(variant, c8254, z, dynamicScheme$Platform) : AbstractC6560.m12032(C3885.m8282(c8254), C3885.m8278(c8254, dynamicScheme$Platform) * 1.29d);
         }
-        double dM8274 = C3885.m8274(c8251);
-        return AbstractC6557.m12033(dM8274, C3885.m8279(c8251, z, dynamicScheme$Platform) * ((dM8274 < 105.0d || dM8274 >= 125.0d) ? 2.3d : 1.6d));
+        double dM8274 = C3885.m8274(c8254);
+        return AbstractC6560.m12032(dM8274, C3885.m8279(c8254, z, dynamicScheme$Platform) * ((dM8274 < 105.0d || dM8274 >= 125.0d) ? 2.3d : 1.6d));
     }
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final double mo8183(C8256 c8256, C3805 c3805) {
+    public final double mo8183(C8259 c8259, C3805 c3805) {
         C3805 c38052;
         C3802 c3802;
         C3805 c38053;
         double dM11415;
-        c8256.getClass();
-        boolean z = c8256.f22865;
+        c8259.getClass();
+        boolean z = c8259.f22867;
         boolean z2 = c3805.f11982;
-        InterfaceC6554 interfaceC6554 = c3805.f11980;
-        InterfaceC6554 interfaceC65542 = c3805.f11986;
+        InterfaceC6557 interfaceC6557 = c3805.f11980;
+        InterfaceC6557 interfaceC65572 = c3805.f11986;
         String str = c3805.f11985;
-        InterfaceC6554 interfaceC65543 = c3805.f11989;
+        InterfaceC6557 interfaceC65573 = c3805.f11989;
         Double dValueOf = null;
-        C3794 c3794 = interfaceC65543 != null ? (C3794) interfaceC65543.invoke(c8256) : null;
+        C3794 c3794 = interfaceC65573 != null ? (C3794) interfaceC65573.invoke(c8259) : null;
         if (c3794 != null) {
             double d = c3794.f11954;
             C3805 c38054 = c3794.f11956;
@@ -560,59 +560,59 @@ public final class C3811 extends C3816 {
             if (zM8917) {
                 c38054 = c38055;
             }
-            double dDoubleValue = ((Number) c38056.f11983.invoke(c8256)).doubleValue();
-            double dM8149 = c38054.m8149(c8256);
+            double dDoubleValue = ((Number) c38056.f11983.invoke(c8259)).doubleValue();
+            double dM8149 = c38054.m8149(c8259);
             double d2 = d * ((double) (zM8917 ? 1 : -1));
             int i = AbstractC3810.f11999[toneDeltaPair$DeltaConstraint.ordinal()];
             if (i == 1) {
-                dM11415 = AbstractC6084.m11415(dM8149 + d2, 0.0d, 100.0d);
+                dM11415 = AbstractC6087.m11415(dM8149 + d2, 0.0d, 100.0d);
             } else if (i == 2) {
-                dM11415 = d2 > 0.0d ? AbstractC6084.m11415(AbstractC6084.m11415(dDoubleValue, dM8149, dM8149 + d2), 0.0d, 100.0d) : AbstractC6084.m11415(AbstractC6084.m11415(dDoubleValue, dM8149 + d2, dM8149), 0.0d, 100.0d);
+                dM11415 = d2 > 0.0d ? AbstractC6087.m11415(AbstractC6087.m11415(dDoubleValue, dM8149, dM8149 + d2), 0.0d, 100.0d) : AbstractC6087.m11415(AbstractC6087.m11415(dDoubleValue, dM8149 + d2, dM8149), 0.0d, 100.0d);
             } else {
                 if (i != 3) {
                     C4210.m8621();
                     return 0.0d;
                 }
-                dM11415 = d2 > 0.0d ? AbstractC6084.m11415(dDoubleValue, dM8149 + d2, 100.0d) : AbstractC6084.m11415(dDoubleValue, 0.0d, dM8149 + d2);
+                dM11415 = d2 > 0.0d ? AbstractC6087.m11415(dDoubleValue, dM8149 + d2, 100.0d) : AbstractC6087.m11415(dDoubleValue, 0.0d, dM8149 + d2);
             }
-            if (interfaceC6554 != null && interfaceC65542 != null) {
-                C3805 c38057 = (C3805) interfaceC6554.invoke(c8256);
-                C3802 c38022 = (C3802) interfaceC65542.invoke(c8256);
+            if (interfaceC6557 != null && interfaceC65572 != null) {
+                C3805 c38057 = (C3805) interfaceC6557.invoke(c8259);
+                C3802 c38022 = (C3802) interfaceC65572.invoke(c8259);
                 if (c38057 != null && c38022 != null) {
-                    double dM81492 = c38057.m8149(c8256);
+                    double dM81492 = c38057.m8149(c8259);
                     double dM8144 = c38022.m8144();
-                    if (AbstractC6084.m11387(dM81492, dM11415) < dM8144) {
+                    if (AbstractC6087.m11387(dM81492, dM11415) < dM8144) {
                         dM11415 = AbstractC3803.m8145(dM81492, dM8144);
                     }
                 }
             }
             double d3 = dM11415;
-            return (!z2 || AbstractC5138.m10133(str, "_fixed_dim")) ? d3 : d3 >= 57.0d ? AbstractC6084.m11415(d3, 65.0d, 100.0d) : AbstractC6084.m11415(d3, 0.0d, 49.0d);
+            return (!z2 || AbstractC5138.m10133(str, "_fixed_dim")) ? d3 : d3 >= 57.0d ? AbstractC6087.m11415(d3, 65.0d, 100.0d) : AbstractC6087.m11415(d3, 0.0d, 49.0d);
         }
-        double dDoubleValue2 = ((Number) c3805.f11983.invoke(c8256)).doubleValue();
-        Double dValueOf2 = (interfaceC6554 == null || (c38053 = (C3805) interfaceC6554.invoke(c8256)) == null) ? null : Double.valueOf(c38053.m8149(c8256));
-        if (interfaceC65542 != null && (c3802 = (C3802) interfaceC65542.invoke(c8256)) != null) {
+        double dDoubleValue2 = ((Number) c3805.f11983.invoke(c8259)).doubleValue();
+        Double dValueOf2 = (interfaceC6557 == null || (c38053 = (C3805) interfaceC6557.invoke(c8259)) == null) ? null : Double.valueOf(c38053.m8149(c8259));
+        if (interfaceC65572 != null && (c3802 = (C3802) interfaceC65572.invoke(c8259)) != null) {
             dValueOf = Double.valueOf(c3802.m8144());
         }
         if (dValueOf2 == null || dValueOf == null) {
             return dDoubleValue2;
         }
-        if (AbstractC6084.m11387(dValueOf2.doubleValue(), dDoubleValue2) < dValueOf.doubleValue()) {
+        if (AbstractC6087.m11387(dValueOf2.doubleValue(), dDoubleValue2) < dValueOf.doubleValue()) {
             dDoubleValue2 = AbstractC3803.m8145(dValueOf2.doubleValue(), dValueOf.doubleValue());
         }
         double dM114152 = dDoubleValue2;
         if (z2 && !AbstractC5138.m10133(str, "_fixed_dim")) {
-            dM114152 = dM114152 >= 57.0d ? AbstractC6084.m11415(dM114152, 65.0d, 100.0d) : AbstractC6084.m11415(dM114152, 0.0d, 49.0d);
+            dM114152 = dM114152 >= 57.0d ? AbstractC6087.m11415(dM114152, 65.0d, 100.0d) : AbstractC6087.m11415(dM114152, 0.0d, 49.0d);
         }
         double d4 = dM114152;
-        InterfaceC6554 interfaceC65544 = c3805.f11987;
-        if (interfaceC65544 != null && (c38052 = (C3805) interfaceC65544.invoke(c8256)) != null) {
-            double dM81493 = c38052.m8149(c8256);
+        InterfaceC6557 interfaceC65574 = c3805.f11987;
+        if (interfaceC65574 != null && (c38052 = (C3805) interfaceC65574.invoke(c8259)) != null) {
+            double dM81493 = c38052.m8149(c8259);
             double dMax = Math.max(dValueOf2.doubleValue(), dM81493);
             double dMin = Math.min(dValueOf2.doubleValue(), dM81493);
-            if (AbstractC6084.m11387(dMax, d4) < dValueOf.doubleValue() || AbstractC6084.m11387(dMin, d4) < dValueOf.doubleValue()) {
-                double dM11394 = AbstractC6084.m11394(dMax, dValueOf.doubleValue());
-                double dM11404 = AbstractC6084.m11404(dMin, dValueOf.doubleValue());
+            if (AbstractC6087.m11387(dMax, d4) < dValueOf.doubleValue() || AbstractC6087.m11387(dMin, d4) < dValueOf.doubleValue()) {
+                double dM11394 = AbstractC6087.m11394(dMax, dValueOf.doubleValue());
+                double dM11404 = AbstractC6087.m11404(dMin, dValueOf.doubleValue());
                 ArrayList arrayList = new ArrayList();
                 if (dM11394 != -1.0d) {
                     arrayList.add(Double.valueOf(dM11394));
@@ -640,21 +640,21 @@ public final class C3811 extends C3816 {
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final C8259 mo8184(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8184(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
-        double d = c8251.f22855;
+        double d = c8254.f22857;
         int i = AbstractC3810.f11998[variant.ordinal()];
         if (i != 1) {
             if (i == 2) {
-                return AbstractC6557.m12033(d, 16.0d);
+                return AbstractC6560.m12032(d, 16.0d);
             }
             if (i == 3) {
-                return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 105.0d, 140.0d, 204.0d, 253.0d, 278.0d, 300.0d, 333.0d, 360.0d}, new double[]{-160.0d, 155.0d, -100.0d, 96.0d, -96.0d, -156.0d, -165.0d, -160.0d}), (dynamicScheme$Platform == DynamicScheme$Platform.PHONE && z) ? 16.0d : 24.0d);
+                return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 105.0d, 140.0d, 204.0d, 253.0d, 278.0d, 300.0d, 333.0d, 360.0d}, new double[]{-160.0d, 155.0d, -100.0d, 96.0d, -96.0d, -156.0d, -165.0d, -160.0d}), (dynamicScheme$Platform == DynamicScheme$Platform.PHONE && z) ? 16.0d : 24.0d);
             }
             if (i != 4) {
-                return super.mo8184(variant, c8251, z, dynamicScheme$Platform);
+                return super.mo8184(variant, c8254, z, dynamicScheme$Platform);
             }
-            return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 38.0d, 105.0d, 140.0d, 333.0d, 360.0d}, new double[]{-14.0d, 10.0d, -14.0d, 10.0d, -14.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 56.0d : 36.0d);
+            return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 38.0d, 105.0d, 140.0d, 333.0d, 360.0d}, new double[]{-14.0d, 10.0d, -14.0d, 10.0d, -14.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 56.0d : 36.0d);
         }
         double d2 = 6.0d;
         if (dynamicScheme$Platform == DynamicScheme$Platform.PHONE) {
@@ -664,20 +664,20 @@ public final class C3811 extends C3816 {
         } else if (d >= 250.0d && d < 270.0d) {
             d2 = 10.0d;
         }
-        return AbstractC6557.m12033(d, d2);
+        return AbstractC6560.m12032(d, d2);
     }
 
     @Override // com.materialkolor.dynamiccolor.C3816
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final C8259 mo8185(Variant variant, C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+    public final C8262 mo8185(Variant variant, C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
         variant.getClass();
         int i = AbstractC3810.f11998[variant.ordinal()];
         if (i == 1) {
-            return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 38.0d, 105.0d, 161.0d, 204.0d, 278.0d, 333.0d, 360.0d}, new double[]{-32.0d, 26.0d, 10.0d, -39.0d, 24.0d, -15.0d, -32.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 20.0d : 36.0d);
+            return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 38.0d, 105.0d, 161.0d, 204.0d, 278.0d, 333.0d, 360.0d}, new double[]{-32.0d, 26.0d, 10.0d, -39.0d, 24.0d, -15.0d, -32.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 20.0d : 36.0d);
         }
         if (i != 2) {
-            return i != 3 ? i != 4 ? super.mo8185(variant, c8251, z, dynamicScheme$Platform) : AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 38.0d, 71.0d, 105.0d, 140.0d, 161.0d, 253.0d, 333.0d, 360.0d}, new double[]{-72.0d, 35.0d, 24.0d, -24.0d, 62.0d, 50.0d, 62.0d, -72.0d}), 56.0d) : AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 105.0d, 140.0d, 204.0d, 253.0d, 278.0d, 300.0d, 333.0d, 360.0d}, new double[]{-165.0d, 160.0d, -105.0d, 101.0d, -101.0d, -160.0d, -170.0d, -165.0d}), 48.0d);
+            return i != 3 ? i != 4 ? super.mo8185(variant, c8254, z, dynamicScheme$Platform) : AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 38.0d, 71.0d, 105.0d, 140.0d, 161.0d, 253.0d, 333.0d, 360.0d}, new double[]{-72.0d, 35.0d, 24.0d, -24.0d, 62.0d, 50.0d, 62.0d, -72.0d}), 56.0d) : AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 105.0d, 140.0d, 204.0d, 253.0d, 278.0d, 300.0d, 333.0d, 360.0d}, new double[]{-165.0d, 160.0d, -105.0d, 101.0d, -101.0d, -160.0d, -170.0d, -165.0d}), 48.0d);
         }
-        return AbstractC6557.m12033(AbstractC6321.m11862(c8251, new double[]{0.0d, 20.0d, 71.0d, 161.0d, 333.0d, 360.0d}, new double[]{-40.0d, 48.0d, -32.0d, 40.0d, -32.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 28.0d : 32.0d);
+        return AbstractC6560.m12032(AbstractC6325.m11867(c8254, new double[]{0.0d, 20.0d, 71.0d, 161.0d, 333.0d, 360.0d}, new double[]{-40.0d, 48.0d, -32.0d, 40.0d, -32.0d}), dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? 28.0d : 32.0d);
     }
 }

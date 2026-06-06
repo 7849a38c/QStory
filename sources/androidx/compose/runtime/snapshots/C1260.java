@@ -1,9 +1,9 @@
 package androidx.compose.runtime.snapshots;
 
-import p124.AbstractC7411;
+import p124.AbstractC7414;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1260 extends AbstractC1255 {
 
@@ -14,11 +14,11 @@ public final class C1260 extends AbstractC1255 {
     public int f3658;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public AbstractC7411 f3659;
+    public AbstractC7414 f3659;
 
-    public C1260(long j, AbstractC7411 abstractC7411) {
+    public C1260(long j, AbstractC7414 abstractC7414) {
         super(j);
-        this.f3659 = abstractC7411;
+        this.f3659 = abstractC7414;
     }
 
     @Override // androidx.compose.runtime.snapshots.AbstractC1255

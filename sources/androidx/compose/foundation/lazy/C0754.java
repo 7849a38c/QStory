@@ -7,11 +7,11 @@ import androidx.compose.ui.C2116;
 import androidx.compose.ui.layout.InterfaceC1655;
 import java.util.ArrayList;
 import java.util.List;
-import p205.AbstractC7892;
-import p205.C7893;
+import p205.AbstractC7896;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0754 {
 
@@ -64,7 +64,7 @@ public final class C0754 {
         this.f2184 = new C0246();
         this.f2183 = c0762;
         this.f2182 = c0691;
-        this.f2181 = AbstractC7892.m13283(0, C7893.m13296(j), 0, Integer.MAX_VALUE, 5);
+        this.f2181 = AbstractC7896.m13296(0, C7897.m13309(j), 0, Integer.MAX_VALUE, 5);
     }
 
     /* JADX WARN: Type inference fix 'apply assigned field type' failed

@@ -2,11 +2,11 @@ package androidx.compose.ui.adaptive;
 
 import android.hardware.input.InputManager;
 import android.view.InputDevice;
-import p053.AbstractC6557;
+import p053.AbstractC6560;
 import top.linl.dexparser.bean.DexMap;
 
 /* JADX INFO: renamed from: androidx.compose.ui.adaptive.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1402 implements InputManager.InputDeviceListener {
 
@@ -43,12 +43,12 @@ public final class C1402 implements InputManager.InputDeviceListener {
             for (int i : inputManager.getInputDeviceIds()) {
                 InputDevice inputDevice = inputManager.getInputDevice(i);
                 if (inputDevice != null) {
-                    if (AbstractC6557.m12013(inputDevice, DexMap.TYPE_STRING_DATA_ITEM) || AbstractC6557.m12013(inputDevice, 16386) || AbstractC6557.m12013(inputDevice, 1048584)) {
+                    if (AbstractC6560.m12012(inputDevice, DexMap.TYPE_STRING_DATA_ITEM) || AbstractC6560.m12012(inputDevice, 16386) || AbstractC6560.m12012(inputDevice, 1048584)) {
                         break;
                     }
-                    if (AbstractC6557.m12013(inputDevice, DexMap.TYPE_ANNOTATION_SET_REF_LIST)) {
+                    if (AbstractC6560.m12012(inputDevice, DexMap.TYPE_ANNOTATION_SET_REF_LIST)) {
                         str = "Coarse";
-                    } else if (str.equals("None") && (AbstractC6557.m12013(inputDevice, 16777232) || AbstractC6557.m12013(inputDevice, 1025))) {
+                    } else if (str.equals("None") && (AbstractC6560.m12012(inputDevice, 16777232) || AbstractC6560.m12012(inputDevice, 1025))) {
                         str = "Blunt";
                     }
                 }

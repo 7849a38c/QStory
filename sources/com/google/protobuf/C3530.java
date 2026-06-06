@@ -3,10 +3,10 @@ package com.google.protobuf;
 import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import p222.C7976;
+import p222.C7980;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3530 extends FilterInputStream {
 
@@ -17,8 +17,8 @@ public final class C3530 extends FilterInputStream {
     public final /* synthetic */ int f11171;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C3530(C7976 c7976) {
-        super(c7976);
+    public C3530(C7980 c7980) {
+        super(c7980);
         this.f11171 = 2;
         this.f11170 = Integer.MIN_VALUE;
     }

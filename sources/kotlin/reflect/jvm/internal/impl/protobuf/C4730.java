@@ -9,10 +9,10 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.protobuf.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4730 {
 
@@ -45,7 +45,7 @@ public final class C4730 {
         }
         Object value = entry.getValue();
         if (!(value instanceof InterfaceC4700)) {
-            C5880.m11230("Wrong object type used with protocol message reflection.");
+            C5919.m11249("Wrong object type used with protocol message reflection.");
             return false;
         }
         if (((InterfaceC4700) value).isInitialized()) {
@@ -207,13 +207,13 @@ public final class C4730 {
                 long jM9404 = c4708.m9404();
                 break;
             case 16:
-                C5880.m11230("readPrimitiveField() cannot handle nested groups.");
+                C5919.m11249("readPrimitiveField() cannot handle nested groups.");
                 break;
             case 17:
-                C5880.m11230("readPrimitiveField() cannot handle embedded messages.");
+                C5919.m11249("readPrimitiveField() cannot handle embedded messages.");
                 break;
             case 18:
-                C5880.m11230("readPrimitiveField() cannot handle enums.");
+                C5919.m11249("readPrimitiveField() cannot handle enums.");
                 break;
             default:
                 C2632.m5294("There is no way to get here, but the compiler thinks otherwise.");
@@ -380,7 +380,7 @@ public final class C4730 {
             return
         L41:
             java.lang.String r2 = "Wrong object type used with protocol message reflection."
-            top.suzhelan.qstory.hook.item.C5880.m11230(r2)
+            top.suzhelan.qstory.hook.item.C5919.m11249(r2)
             return
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlin.reflect.jvm.internal.impl.protobuf.C4730.m9430(kotlin.reflect.jvm.internal.impl.protobuf.WireFormat$FieldType, java.lang.Object):void");
@@ -436,7 +436,7 @@ public final class C4730 {
     public final void m9433(C4723 c4723, Object obj) {
         List arrayList;
         if (!c4723.f13790) {
-            C5880.m11230("addRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("addRepeatedField() can only be called on repeated fields.");
             return;
         }
         m9430(c4723.f13792, obj);
@@ -507,7 +507,7 @@ public final class C4730 {
             m9430(wireFormat$FieldType, obj);
         } else {
             if (!(obj instanceof List)) {
-                C5880.m11230("Wrong object type used with protocol message reflection.");
+                C5919.m11249("Wrong object type used with protocol message reflection.");
                 return;
             }
             ArrayList arrayList = new ArrayList();

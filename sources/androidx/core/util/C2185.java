@@ -1,10 +1,10 @@
 package androidx.core.util;
 
-import p206.C7907;
-import top.suzhelan.qstory.hook.item.C5880;
+import p206.C7911;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.core.util.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2185 implements InterfaceC2186 {
 
@@ -18,7 +18,7 @@ public class C2185 implements InterfaceC2186 {
         if (i > 0) {
             this.f6457 = new Object[i];
         } else {
-            C5880.m11230("The max pool size must be > 0");
+            C5919.m11249("The max pool size must be > 0");
             throw null;
         }
     }
@@ -39,11 +39,11 @@ public class C2185 implements InterfaceC2186 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public void m3980(C7907 c7907) {
+    public void m3980(C7911 c7911) {
         int i = this.f6456;
         Object[] objArr = this.f6457;
         if (i < objArr.length) {
-            objArr[i] = c7907;
+            objArr[i] = c7911;
             this.f6456 = i + 1;
         }
     }
@@ -66,7 +66,7 @@ public class C2185 implements InterfaceC2186 {
                 return true;
             }
             if (objArr[i2] == obj) {
-                C5880.m11233("Already in the pool!");
+                C5919.m11250("Already in the pool!");
                 return false;
             }
             i2++;

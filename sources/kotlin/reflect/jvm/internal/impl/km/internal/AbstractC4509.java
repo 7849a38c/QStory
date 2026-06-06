@@ -27,17 +27,17 @@ import kotlin.reflect.jvm.internal.impl.km.C4560;
 import kotlin.reflect.jvm.internal.impl.km.C4561;
 import kotlin.reflect.jvm.internal.impl.km.C4562;
 import kotlin.reflect.jvm.internal.impl.metadata.ProtoBuf$Annotation;
-import p070.AbstractC6895;
-import p070.InterfaceC6904;
+import p070.AbstractC6898;
+import p070.InterfaceC6907;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.internal.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4509 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final AbstractC4547 m9122(ProtoBuf$Annotation.Argument.Value value, InterfaceC6904 interfaceC6904) {
-        interfaceC6904.getClass();
-        if (AbstractC6895.f18364.mo12154(value.getFlags()).booleanValue()) {
+    public static final AbstractC4547 m9122(ProtoBuf$Annotation.Argument.Value value, InterfaceC6907 interfaceC6907) {
+        interfaceC6907.getClass();
+        if (AbstractC6898.f18365.mo12153(value.getFlags()).booleanValue()) {
             ProtoBuf$Annotation.Argument.Value.Type type = value.getType();
             int i = type != null ? AbstractC4510.f13150[type.ordinal()] : -1;
             if (i == 1) {
@@ -80,23 +80,23 @@ public abstract class AbstractC4509 {
             case 8:
                 return new C4558(value.getIntValue() != 0);
             case 9:
-                return new C4554(interfaceC6904.getString(value.getStringValue()));
+                return new C4554(interfaceC6907.getString(value.getStringValue()));
             case 10:
-                String strM9124 = m9124(interfaceC6904, value.getClassId());
+                String strM9124 = m9124(interfaceC6907, value.getClassId());
                 return value.getArrayDimensionCount() == 0 ? new C4551(strM9124) : new C4540(strM9124, value.getArrayDimensionCount());
             case 11:
-                return new C4559(m9124(interfaceC6904, value.getClassId()), interfaceC6904.getString(value.getEnumValueId()));
+                return new C4559(m9124(interfaceC6907, value.getClassId()), interfaceC6907.getString(value.getEnumValueId()));
             case 12:
                 ProtoBuf$Annotation annotation = value.getAnnotation();
                 annotation.getClass();
-                return new C4541(m9123(annotation, interfaceC6904));
+                return new C4541(m9123(annotation, interfaceC6907));
             case 13:
                 List<ProtoBuf$Annotation.Argument.Value> arrayElementList = value.getArrayElementList();
                 arrayElementList.getClass();
                 ArrayList arrayList = new ArrayList();
                 for (ProtoBuf$Annotation.Argument.Value value2 : arrayElementList) {
                     value2.getClass();
-                    AbstractC4547 abstractC4547M9122 = m9122(value2, interfaceC6904);
+                    AbstractC4547 abstractC4547M9122 = m9122(value2, interfaceC6907);
                     if (abstractC4547M9122 != null) {
                         arrayList.add(abstractC4547M9122);
                     }
@@ -106,17 +106,17 @@ public abstract class AbstractC4509 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C4542 m9123(ProtoBuf$Annotation protoBuf$Annotation, InterfaceC6904 interfaceC6904) {
-        interfaceC6904.getClass();
-        String strM9124 = m9124(interfaceC6904, protoBuf$Annotation.getId());
+    public static final C4542 m9123(ProtoBuf$Annotation protoBuf$Annotation, InterfaceC6907 interfaceC6907) {
+        interfaceC6907.getClass();
+        String strM9124 = m9124(interfaceC6907, protoBuf$Annotation.getId());
         List<ProtoBuf$Annotation.Argument> argumentList = protoBuf$Annotation.getArgumentList();
         argumentList.getClass();
         ArrayList arrayList = new ArrayList();
         for (ProtoBuf$Annotation.Argument argument : argumentList) {
             ProtoBuf$Annotation.Argument.Value value = argument.getValue();
             value.getClass();
-            AbstractC4547 abstractC4547M9122 = m9122(value, interfaceC6904);
-            Pair pair = abstractC4547M9122 != null ? new Pair(interfaceC6904.getString(argument.getNameId()), abstractC4547M9122) : null;
+            AbstractC4547 abstractC4547M9122 = m9122(value, interfaceC6907);
+            Pair pair = abstractC4547M9122 != null ? new Pair(interfaceC6907.getString(argument.getNameId()), abstractC4547M9122) : null;
             if (pair != null) {
                 arrayList.add(pair);
             }
@@ -125,9 +125,9 @@ public abstract class AbstractC4509 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final String m9124(InterfaceC6904 interfaceC6904, int i) {
-        interfaceC6904.getClass();
-        String strMo12138 = interfaceC6904.mo12138(i);
-        return interfaceC6904.mo12137(i) ? ".".concat(strMo12138) : strMo12138;
+    public static final String m9124(InterfaceC6907 interfaceC6907, int i) {
+        interfaceC6907.getClass();
+        String strMo12137 = interfaceC6907.mo12137(i);
+        return interfaceC6907.mo12136(i) ? ".".concat(strMo12137) : strMo12137;
     }
 }

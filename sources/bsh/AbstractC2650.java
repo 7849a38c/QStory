@@ -8,12 +8,12 @@ import java.util.Map;
 import java.util.WeakHashMap;
 import java.util.concurrent.ConcurrentHashMap;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
-import p138.AbstractC7526;
-import p283.C8377;
-import top.suzhelan.qstory.hook.item.C5880;
+import p138.AbstractC7529;
+import p283.C8380;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2650 {
 
@@ -45,15 +45,15 @@ public abstract class AbstractC2650 {
         f7930 = i + 1;
         sb.append(i);
         String string = sb.toString();
-        C8377 c8377 = new C8377();
-        c8377.m13912(1537, string.replace(".", "/"), null, TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME, null);
+        C8380 c8380 = new C8380();
+        c8380.m13914(1537, string.replace(".", "/"), null, TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME, null);
         C3762 c3762 = f7932;
-        byte[] bArrM13913 = c8377.m13913();
+        byte[] bArrM13915 = c8380.m13915();
         c3762.getClass();
-        ConcurrentHashMap concurrentHashMap = AbstractC7526.f20411;
-        Class clsM12726 = AbstractC7526.m12726(string, bArrM13913, AbstractC7526.class.getClassLoader());
-        this.f7933 = clsM12726;
-        f7931.put(this, clsM12726);
+        ConcurrentHashMap concurrentHashMap = AbstractC7529.f20412;
+        Class clsM12725 = AbstractC7529.m12725(string, bArrM13915, AbstractC7529.class.getClassLoader());
+        this.f7933 = clsM12725;
+        f7931.put(this, clsM12725);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -73,7 +73,7 @@ public abstract class AbstractC2650 {
                 }
             }
         }
-        C5880.m11230("This class isn't a valid Functional Interface: ".concat(cls2.getName()));
+        C5919.m11249("This class isn't a valid Functional Interface: ".concat(cls2.getName()));
         return false;
     }
 

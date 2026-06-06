@@ -1,10 +1,10 @@
 package androidx.compose.animation;
 
 import androidx.activity.AbstractC0053;
-import p000.AbstractC6084;
+import p000.AbstractC6087;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0403 {
 
@@ -82,7 +82,7 @@ public abstract class AbstractC0403 {
     public static C0404 m1115(float f) {
         float f2 = 0.0f;
         float f3 = 1.0f;
-        float fM11419 = AbstractC6084.m11419(f, 0.0f, 1.0f);
+        float fM11419 = AbstractC6087.m11419(f, 0.0f, 1.0f);
         int i = (int) (100.0f * fM11419);
         if (i < 100) {
             float f4 = i / 100.0f;

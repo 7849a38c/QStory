@@ -11,40 +11,40 @@ import androidx.compose.ui.InterfaceC2129;
 import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.Lambda;
-import p052.InterfaceC6547;
 import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final class CrossfadeKt$Crossfade$2 extends Lambda implements InterfaceC6550 {
+final class CrossfadeKt$Crossfade$2 extends Lambda implements InterfaceC6553 {
     final /* synthetic */ int $$changed;
     final /* synthetic */ int $$default;
     final /* synthetic */ InterfaceC0311 $animationSpec;
-    final /* synthetic */ InterfaceC6547 $content;
+    final /* synthetic */ InterfaceC6550 $content;
     final /* synthetic */ InterfaceC2129 $modifier;
     final /* synthetic */ Object $targetState;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public CrossfadeKt$Crossfade$2(Object obj, InterfaceC2129 interfaceC2129, InterfaceC0311 interfaceC0311, InterfaceC6547 interfaceC6547, int i, int i2) {
+    public CrossfadeKt$Crossfade$2(Object obj, InterfaceC2129 interfaceC2129, InterfaceC0311 interfaceC0311, InterfaceC6550 interfaceC6550, int i, int i2) {
         super(2);
         this.$targetState = obj;
         this.$modifier = interfaceC2129;
         this.$animationSpec = interfaceC0311;
-        this.$content = interfaceC6547;
+        this.$content = interfaceC6550;
         this.$$changed = i;
         this.$$default = i2;
     }
 
     public final void invoke(InterfaceC1373 interfaceC1373, int i) {
         int i2;
-        InterfaceC6547 interfaceC6547;
+        InterfaceC6550 interfaceC6550;
         InterfaceC2129 interfaceC2129;
         InterfaceC0311 interfaceC0311;
         Object obj = this.$targetState;
         InterfaceC2129 interfaceC21292 = this.$modifier;
         InterfaceC0311 interfaceC0311M1012 = this.$animationSpec;
-        InterfaceC6547 interfaceC65472 = this.$content;
+        InterfaceC6550 interfaceC65502 = this.$content;
         int iM2460 = AbstractC1367.m2460(this.$$changed | 1);
         int i3 = this.$$default;
         C1324 c1324 = (C1324) interfaceC1373;
@@ -67,7 +67,7 @@ final class CrossfadeKt$Crossfade$2 extends Lambda implements InterfaceC6550 {
             i2 |= c1324.m2368(interfaceC0311M1012) ? 256 : 128;
         }
         if ((iM2460 & 3072) == 0) {
-            i2 |= c1324.m2368(interfaceC65472) ? 2048 : 1024;
+            i2 |= c1324.m2368(interfaceC65502) ? 2048 : 1024;
         }
         if (c1324.m2333(i2 & 1, (i2 & 1171) != 1170)) {
             if (i4 != 0) {
@@ -77,24 +77,24 @@ final class CrossfadeKt$Crossfade$2 extends Lambda implements InterfaceC6550 {
             if (i5 != 0) {
                 interfaceC0311M1012 = AbstractC0330.m1012(0, 7, null);
             }
-            interfaceC6547 = interfaceC65472;
+            interfaceC6550 = interfaceC65502;
             InterfaceC0311 interfaceC03112 = interfaceC0311M1012;
-            AbstractC0401.m1109(AbstractC0330.m1015(obj, null, c1324, i2 & 14, 2), interfaceC21293, interfaceC03112, null, interfaceC6547, c1324, (i2 & 1008) | ((i2 << 3) & 57344), 4);
+            AbstractC0401.m1109(AbstractC0330.m1015(obj, null, c1324, i2 & 14, 2), interfaceC21293, interfaceC03112, null, interfaceC6550, c1324, (i2 & 1008) | ((i2 << 3) & 57344), 4);
             interfaceC2129 = interfaceC21293;
             interfaceC0311 = interfaceC03112;
         } else {
-            interfaceC6547 = interfaceC65472;
+            interfaceC6550 = interfaceC65502;
             c1324.m2329();
             interfaceC2129 = interfaceC21292;
             interfaceC0311 = interfaceC0311M1012;
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new CrossfadeKt$Crossfade$2(obj, interfaceC2129, interfaceC0311, interfaceC6547, iM2460, i3);
+            c1389M2365.f4033 = new CrossfadeKt$Crossfade$2(obj, interfaceC2129, interfaceC0311, interfaceC6550, iM2460, i3);
         }
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
         return C5175.f14739;

@@ -40,11 +40,11 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.function.BiFunction;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2903 extends AbstractC2898 {
 
@@ -183,7 +183,7 @@ public final class C2903 extends AbstractC2898 {
         if (i + 3 < i2) {
             return;
         }
-        C0276.m849(AbstractC6133.m11559(i, i2, "offset overflow, offset ", ", end "));
+        C0276.m849(AbstractC6136.m11559(i, i2, "offset overflow, offset ", ", end "));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言楪苏哲兰子世, reason: contains not printable characters */
@@ -191,7 +191,7 @@ public final class C2903 extends AbstractC2898 {
         if (i + 7 < i2) {
             return;
         }
-        C0276.m849(AbstractC6133.m11559(i, i2, "offset overflow, offset ", ", end "));
+        C0276.m849(AbstractC6136.m11559(i, i2, "offset overflow, offset ", ", end "));
     }
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
@@ -772,7 +772,7 @@ public final class C2903 extends AbstractC2898 {
                 case -82:
                     return Instant.ofEpochSecond(mo6164(), mo6167());
                 default:
-                    C5553.m10824();
+                    C5553.m10825();
                     return null;
             }
         }
@@ -925,7 +925,7 @@ public final class C2903 extends AbstractC2898 {
                     String strMo6055 = mo6055();
                     InterfaceC2787 interfaceC2787M6352 = c2942.m6352(null, strMo6055);
                     if (interfaceC2787M6352 == null) {
-                        StringBuilder sbM11550 = AbstractC6133.m11550("autoType not support : ", strMo6055, ", offset ");
+                        StringBuilder sbM11550 = AbstractC6136.m11550("autoType not support : ", strMo6055, ", offset ");
                         sbM11550.append(this.f9192);
                         sbM11550.append("/");
                         sbM11550.append(bArr.length);
@@ -956,7 +956,7 @@ public final class C2903 extends AbstractC2898 {
                                         String strMo60552 = mo6055();
                                         InterfaceC2787 interfaceC2787M63522 = c2942.m6352(null, strMo60552);
                                         if (interfaceC2787M63522 == null) {
-                                            StringBuilder sbM115502 = AbstractC6133.m11550("autoType not support : ", strMo60552, str6);
+                                            StringBuilder sbM115502 = AbstractC6136.m11550("autoType not support : ", strMo60552, str6);
                                             sbM115502.append(this.f9192);
                                             sbM115502.append(str5);
                                             sbM115502.append(bArr.length);
@@ -2006,7 +2006,7 @@ public final class C2903 extends AbstractC2898 {
         if (b >= 73 && b < 120) {
             return b - 73;
         }
-        C5553.m10824();
+        C5553.m10825();
         return 0;
     }
 
@@ -3151,7 +3151,7 @@ public final class C2903 extends AbstractC2898 {
             return null;
         }
         if (b < 73 || b > 120) {
-            C5553.m10824();
+            C5553.m10825();
             return null;
         }
         int iMo6136 = mo6136();
@@ -3176,7 +3176,7 @@ public final class C2903 extends AbstractC2898 {
             case 12:
                 return mo6156();
             default:
-                C0276.m849(AbstractC6133.m11556(iMo6136, "not support len : "));
+                C0276.m849(AbstractC6136.m11556(iMo6136, "not support len : "));
                 return null;
         }
     }
@@ -3806,7 +3806,7 @@ public final class C2903 extends AbstractC2898 {
             this.f9192 = i + 2;
             byte b2 = bArr[i2];
             if (b2 != 16 && i + 17 >= this.f9239) {
-                C0276.m849(AbstractC6133.m11556(b2, "uuid not support "));
+                C0276.m849(AbstractC6136.m11556(b2, "uuid not support "));
                 return null;
             }
             UUID uuid = new UUID(AbstractC2848.m5685(bArr, this.f9192), AbstractC2848.m5685(bArr, this.f9192 + 8));

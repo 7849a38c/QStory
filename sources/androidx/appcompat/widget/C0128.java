@@ -33,12 +33,12 @@ import androidx.core.widget.C2300;
 import androidx.fragment.app.C2358;
 import com.bumptech.glide.AbstractC3054;
 import com.davemorrissey.labs.subscaleview.R;
-import p154.C7601;
-import p251.AbstractC8170;
-import p316.C8672;
+import p154.C7605;
+import p251.AbstractC8174;
+import p316.C8675;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0128 extends EditText implements InterfaceC2204 {
 
@@ -172,10 +172,10 @@ public class C0128 extends EditText implements InterfaceC2204 {
         if (i < 30 && inputConnectionOnCreateInputConnection != null) {
             AbstractC3054.m6593(editorInfo, getText());
         }
-        C8672.m14346(editorInfo, inputConnectionOnCreateInputConnection, this);
+        C8675.m14348(editorInfo, inputConnectionOnCreateInputConnection, this);
         if (inputConnectionOnCreateInputConnection != null && i <= 30 && (strArrM4235 = AbstractC2270.m4235(this)) != null) {
             editorInfo.contentMimeTypes = strArrM4235;
-            inputConnectionOnCreateInputConnection = new C7601(inputConnectionOnCreateInputConnection, new C2358(this, 22));
+            inputConnectionOnCreateInputConnection = new C7605(inputConnectionOnCreateInputConnection, new C2358(this, 22));
         }
         return this.f563.m557(inputConnectionOnCreateInputConnection, editorInfo);
     }
@@ -281,7 +281,7 @@ public class C0128 extends EditText implements InterfaceC2204 {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(AbstractC8170.m13582(callback, this));
+        super.setCustomSelectionActionModeCallback(AbstractC8174.m13594(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {

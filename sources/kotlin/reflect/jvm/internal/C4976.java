@@ -4,12 +4,12 @@ import com.bumptech.glide.AbstractC3065;
 import java.util.ArrayList;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.reflect.jvm.internal.impl.km.C4533;
-import p033.AbstractC6321;
-import p052.InterfaceC6539;
+import p033.AbstractC6325;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪世苏哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4976 implements InterfaceC6539 {
+public final class C4976 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4975 f14363;
@@ -25,7 +25,7 @@ public final class C4976 implements InterfaceC6539 {
         this.f14363 = c4975;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14365;
         AbstractC5002 abstractC5002 = this.f14364;
@@ -47,7 +47,7 @@ public final class C4976 implements InterfaceC6539 {
                 }
                 ClassLoader classLoader2 = abstractC5002.mo8889().getClassLoader();
                 classLoader2.getClass();
-                return AbstractC6321.m11841(c4533, classLoader2, c4975.mo9968(), new C5011(c4975, 12));
+                return AbstractC6325.m11846(c4533, classLoader2, c4975.mo9968(), new C5011(c4975, 12));
         }
     }
 

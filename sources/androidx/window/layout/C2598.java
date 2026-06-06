@@ -3,10 +3,10 @@ package androidx.window.layout;
 import android.graphics.Rect;
 import androidx.activity.AbstractC0053;
 import kotlin.jvm.internal.AbstractC4394;
-import p147.C7562;
+import p147.C7566;
 
 /* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2598 {
 
@@ -14,10 +14,10 @@ public final class C2598 {
     public final float f7779;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7562 f7780;
+    public final C7566 f7780;
 
     public C2598(Rect rect, float f) {
-        this.f7780 = new C7562(rect);
+        this.f7780 = new C7566(rect);
         this.f7779 = f;
     }
 
@@ -46,13 +46,13 @@ public final class C2598 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final Rect m5068() {
-        C7562 c7562 = this.f7780;
-        c7562.getClass();
-        return new Rect(c7562.f20485, c7562.f20484, c7562.f20483, c7562.f20482);
+        C7566 c7566 = this.f7780;
+        c7566.getClass();
+        return new Rect(c7566.f20487, c7566.f20486, c7566.f20485, c7566.f20484);
     }
 
-    public C2598(C7562 c7562, float f) {
-        this.f7780 = c7562;
+    public C2598(C7566 c7566, float f) {
+        this.f7780 = c7566;
         this.f7779 = f;
     }
 }

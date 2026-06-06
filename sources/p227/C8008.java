@@ -1,57 +1,48 @@
 package p227;
 
-import com.bumptech.glide.load.data.C2969;
-import java.util.ArrayDeque;
-import p228.C8026;
-import p228.C8030;
-import p228.C8031;
-import p228.C8032;
-import p228.InterfaceC8028;
-import p286.C8393;
-import p286.C8394;
-import top.suzhelan.qstory.hook.item.chat.C5851;
+import android.content.Context;
+import android.net.Uri;
+import android.os.Build;
+import com.bumptech.glide.AbstractC3064;
+import p221.C7975;
+import p228.C8035;
+import p228.InterfaceC8032;
+import p286.C8396;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子兰苏哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪世子兰苏哲.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8008 implements InterfaceC8028 {
+public final class C8008 implements InterfaceC8032 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final Class f22118;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final InterfaceC8032 f22119;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C8394 f22133 = C8394.m13946(2500, "com.bumptech.glide.load.model.stream.HttpGlideUrlLoader.Timeout");
+    public final InterfaceC8032 f22120;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C5851 f22134;
+    public final Context f22121;
 
-    public C8008(C5851 c5851) {
-        this.f22134 = c5851;
+    public C8008(Context context, InterfaceC8032 interfaceC8032, InterfaceC8032 interfaceC80322, Class cls) {
+        this.f22121 = context.getApplicationContext();
+        this.f22120 = interfaceC8032;
+        this.f22119 = interfaceC80322;
+        this.f22118 = cls;
     }
 
-    @Override // p228.InterfaceC8028
+    @Override // p228.InterfaceC8032
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final /* bridge */ /* synthetic */ boolean mo13461(Object obj) {
-        return true;
+    public final boolean mo13473(Object obj) {
+        return Build.VERSION.SDK_INT >= 29 && AbstractC3064.m6779((Uri) obj);
     }
 
-    @Override // p228.InterfaceC8028
+    @Override // p228.InterfaceC8032
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C8031 mo13462(Object obj, int i, int i2, C8393 c8393) {
-        C8032 c8032 = (C8032) obj;
-        C5851 c5851 = this.f22134;
-        if (c5851 != null) {
-            C8026 c8026 = (C8026) c5851.f16007;
-            C8030 c8030M13479 = C8030.m13479(c8032);
-            Object objM6326 = c8026.m6326(c8030M13479);
-            ArrayDeque arrayDeque = C8030.f22185;
-            synchronized (arrayDeque) {
-                arrayDeque.offer(c8030M13479);
-            }
-            C8032 c80322 = (C8032) objM6326;
-            if (c80322 == null) {
-                c8026.m6323(C8030.m13479(c8032), c8032);
-            } else {
-                c8032 = c80322;
-            }
-        }
-        return new C8031(c8032, new C2969(c8032, ((Integer) c8393.m13945(f22133)).intValue()));
+    public final C8035 mo13474(Object obj, int i, int i2, C8396 c8396) {
+        Uri uri = (Uri) obj;
+        return new C8035(new C7975(uri), new C8009(this.f22121, this.f22120, this.f22119, uri, i, i2, c8396, this.f22118));
     }
 }

@@ -12,12 +12,12 @@ import kotlin.reflect.InterfaceC5108;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
 import kotlin.reflect.jvm.internal.impl.resolve.descriptorUtil.AbstractC4772;
 import kotlin.reflect.jvm.internal.types.C4937;
-import p047.InterfaceC6485;
-import p079.AbstractC6990;
-import p079.C6986;
+import p047.InterfaceC6488;
+import p079.AbstractC6993;
+import p079.C6989;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4959 extends AbstractC4952 implements InterfaceC5108 {
 
@@ -49,11 +49,11 @@ public abstract class AbstractC4959 extends AbstractC4952 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.AbstractC4952
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final AbstractC6990 mo9956() {
+    public final AbstractC6993 mo9956() {
         InterfaceC5087 interfaceC5087 = f14337[0];
         Object objInvoke = this.f14338.invoke();
         objInvoke.getClass();
-        return (C6986) objInvoke;
+        return (C6989) objInvoke;
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023
@@ -64,8 +64,8 @@ public abstract class AbstractC4959 extends AbstractC4952 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC6485 mo9944() {
-        return (InterfaceC6485) this.f14339.getValue();
+    public final InterfaceC6488 mo9944() {
+        return (InterfaceC6488) this.f14339.getValue();
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023
@@ -74,7 +74,7 @@ public abstract class AbstractC4959 extends AbstractC4952 implements InterfaceC5
         InterfaceC5087 interfaceC5087 = f14337[0];
         Object objInvoke = this.f14338.invoke();
         objInvoke.getClass();
-        return (C6986) objInvoke;
+        return (C6989) objInvoke;
     }
 
     @Override // kotlin.reflect.jvm.internal.AbstractC5023
@@ -83,6 +83,6 @@ public abstract class AbstractC4959 extends AbstractC4952 implements InterfaceC5
         InterfaceC5087 interfaceC5087 = f14337[0];
         Object objInvoke = this.f14338.invoke();
         objInvoke.getClass();
-        return new C4937(AbstractC4772.m9509((C6986) objInvoke).m11986(), C4960.f14340, false);
+        return new C4937(AbstractC4772.m9509((C6989) objInvoke).m11985(), C4960.f14340, false);
     }
 }

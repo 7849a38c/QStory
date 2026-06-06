@@ -6,12 +6,12 @@ import androidx.compose.foundation.text.C1012;
 import androidx.compose.runtime.C1322;
 import kotlin.reflect.jvm.internal.impl.types.C4889;
 import net.bytebuddy.description.method.MethodDescription;
-import p098.C7236;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p098.C7239;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.storage.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4837 extends C4842 implements InterfaceC4845 {
 
@@ -80,7 +80,7 @@ public final class C4837 extends C4842 implements InterfaceC4845 {
         }
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.storage.C4842, p052.InterfaceC6539
+    @Override // kotlin.reflect.jvm.internal.impl.storage.C4842, p052.InterfaceC6542
     public final Object invoke() throws Throwable {
         Object objInvoke;
         C0076 c0076 = this.f14110;
@@ -89,7 +89,7 @@ public final class C4837 extends C4842 implements InterfaceC4845 {
         } else if (((Thread) c0076.f228) == Thread.currentThread()) {
             objInvoke = c0076.f227;
         } else {
-            C5880.m11233("No value in this thread (hasValue should be checked before)");
+            C5919.m11250("No value in this thread (hasValue should be checked before)");
             objInvoke = null;
         }
         if (objInvoke != null) {
@@ -102,7 +102,7 @@ public final class C4837 extends C4842 implements InterfaceC4845 {
     @Override // kotlin.reflect.jvm.internal.impl.storage.C4842
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final C0064 mo9581(boolean z) {
-        return new C0064(new C4889(AbstractC8186.m13659(C7236.f19292)), 3, false);
+        return new C0064(new C4889(AbstractC8189.m13660(C7239.f19293)), 3, false);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.storage.C4842

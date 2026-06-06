@@ -9,10 +9,10 @@ import java.util.Collection;
 import java.util.List;
 import java.util.UUID;
 import java.util.function.Function;
-import p293.C8570;
+import p293.C8573;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2871 extends AbstractC2951 implements InterfaceC2939 {
 
@@ -23,7 +23,7 @@ public final class C2871 extends AbstractC2951 implements InterfaceC2939 {
     public static final C2871 f9079 = new C2871(new C2603(3));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C2871 f9078 = new C2871(new C8570(null, 3));
+    public static final C2871 f9078 = new C2871(new C8573(null, 3));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public static final C2871 f9077 = new C2871(new C2603(6));

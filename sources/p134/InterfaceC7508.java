@@ -1,16 +1,11 @@
 package p134;
 
-import android.app.Activity;
-import android.graphics.Rect;
+import android.content.Context;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰哲世楪苏.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子兰哲世楪苏.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC7508 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7509 f20389 = C7509.f20391;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    Rect mo12703(Activity activity);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    float mo12699(Context context);
 }

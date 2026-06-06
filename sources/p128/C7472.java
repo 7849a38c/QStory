@@ -1,55 +1,46 @@
 package p128;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+import android.graphics.Matrix;
+import android.view.View;
+import android.view.ViewGroup;
+
+/* JADX INFO: renamed from: 飘花落叶言子兰世哲楪苏.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7472 extends AbstractC7471 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public AbstractC7479 f20232;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f20233 = 1;
-
-    public C7472(AbstractC7479 abstractC7479) {
-        this.f20232 = abstractC7479;
+public final class C7472 extends C7471 {
+    @Override // p128.C7471
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏 */
+    public final void mo12663(View view, int i) {
+        view.setTransitionVisibility(i);
     }
 
-    @Override // p128.InterfaceC7481
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final void mo12640(AbstractC7479 abstractC7479) {
-        switch (this.f20233) {
-            case 0:
-                this.f20232.mo12647();
-                abstractC7479.mo12649(this);
-                break;
-            default:
-                C7463 c7463 = (C7463) this.f20232;
-                int i = c7463.f20205 - 1;
-                c7463.f20205 = i;
-                if (i == 0) {
-                    c7463.f20208 = false;
-                    c7463.m12686();
-                }
-                abstractC7479.mo12649(this);
-                break;
-        }
+    @Override // p128.C7471
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪 */
+    public final void mo12664(View view, Matrix matrix) {
+        view.transformMatrixToGlobal(matrix);
     }
 
-    @Override // p128.AbstractC7471, p128.InterfaceC7481
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public void mo12661(AbstractC7479 abstractC7479) {
-        switch (this.f20233) {
-            case 1:
-                C7463 c7463 = (C7463) this.f20232;
-                if (!c7463.f20208) {
-                    c7463.m12680();
-                    c7463.f20208 = true;
-                }
-                break;
-        }
+    @Override // p128.C7471
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪 */
+    public final void mo12665(View view, int i, int i2, int i3, int i4) {
+        view.setLeftTopRightBottom(i, i2, i3, i4);
     }
 
-    public /* synthetic */ C7472() {
+    @Override // kotlin.reflect.jvm.internal.types.AbstractC4921
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏 */
+    public final void mo9904(View view, float f) {
+        view.setTransitionAlpha(f);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.types.AbstractC4921
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
+    public final float mo9908(View view) {
+        return view.getTransitionAlpha();
+    }
+
+    @Override // p128.C7471
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰 */
+    public final void mo12666(ViewGroup viewGroup, Matrix matrix) {
+        viewGroup.transformMatrixToLocal(matrix);
     }
 }

@@ -7,10 +7,10 @@ import java.nio.file.Files;
 import java.nio.file.LinkOption;
 import java.nio.file.attribute.FileTime;
 import java.util.Objects;
-import p360.AbstractC8926;
-import p377.AbstractC8978;
+import p360.AbstractC8929;
+import p377.AbstractC8981;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FileEntry implements Serializable {
     static final FileEntry[] EMPTY_FILE_ENTRY_ARRAY = new FileEntry[0];
@@ -93,10 +93,10 @@ public class FileEntry implements Serializable {
         this.directory = zExists && file.isDirectory();
         try {
             if (this.exists) {
-                File[] fileArr = AbstractC8978.f25227;
+                File[] fileArr = AbstractC8981.f25229;
                 lastModifiedTime = Files.getLastModifiedTime(file.toPath(), new LinkOption[0]);
             } else {
-                lastModifiedTime = AbstractC8926.f25125;
+                lastModifiedTime = AbstractC8929.f25127;
             }
             setLastModified(lastModifiedTime);
         } catch (IOException unused) {

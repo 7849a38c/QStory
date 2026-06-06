@@ -1,95 +1,82 @@
 package p015;
 
-import java.security.cert.Certificate;
-import java.security.cert.X509Certificate;
+import java.io.EOFException;
 import java.util.ArrayList;
 import java.util.List;
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.collections.AbstractC4344;
-import kotlin.jvm.internal.AbstractC4394;
-import okhttp3.TlsVersion;
-import p052.InterfaceC6539;
-import top.suzhelan.qstory.ui.components.C5961;
+import kotlin.text.Regex;
+import p005.C6101;
+import p005.InterfaceC6120;
+import p017.AbstractC6238;
+import p253.AbstractC8189;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6220 {
+public final class C6220 extends AbstractC6206 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC5183 f17126;
+    public static final C6217 f17106;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final List f17127;
+    public final List f17107;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6223 f17128;
+    public final List f17108;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final TlsVersion f17129;
-
-    public C6220(TlsVersion tlsVersion, C6223 c6223, List list, InterfaceC6539 interfaceC6539) {
-        tlsVersion.getClass();
-        list.getClass();
-        this.f17129 = tlsVersion;
-        this.f17128 = c6223;
-        this.f17127 = list;
-        this.f17126 = AbstractC5186.m10210(new C5961(interfaceC6539, 1));
+    static {
+        Regex regex = C6217.f17098;
+        f17106 = AbstractC8189.m13679("application/x-www-form-urlencoded");
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof C6220)) {
-            return false;
+    public C6220(ArrayList arrayList, ArrayList arrayList2) {
+        arrayList.getClass();
+        arrayList2.getClass();
+        this.f17108 = AbstractC6238.m11711(arrayList);
+        this.f17107 = AbstractC6238.m11711(arrayList2);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final long m11659(InterfaceC6120 interfaceC6120, boolean z) throws EOFException {
+        C6101 c6101Mo11482;
+        if (z) {
+            c6101Mo11482 = new C6101();
+        } else {
+            interfaceC6120.getClass();
+            c6101Mo11482 = interfaceC6120.mo11482();
         }
-        C6220 c6220 = (C6220) obj;
-        return c6220.f17129 == this.f17129 && c6220.f17128 == this.f17128 && AbstractC4394.m8917(c6220.m11676(), m11676()) && AbstractC4394.m8917(c6220.f17127, this.f17127);
-    }
-
-    public final int hashCode() {
-        return this.f17127.hashCode() + ((m11676().hashCode() + ((this.f17128.hashCode() + ((this.f17129.hashCode() + 527) * 31)) * 31)) * 31);
-    }
-
-    public final String toString() {
-        String type;
-        String type2;
-        List<Certificate> listM11676 = m11676();
-        ArrayList arrayList = new ArrayList(AbstractC4344.m8832(listM11676, 10));
-        for (Certificate certificate : listM11676) {
-            if (certificate instanceof X509Certificate) {
-                type2 = ((X509Certificate) certificate).getSubjectDN().toString();
-            } else {
-                type2 = certificate.getType();
-                type2.getClass();
+        List list = this.f17108;
+        int size = list.size();
+        for (int i = 0; i < size; i++) {
+            if (i > 0) {
+                c6101Mo11482.m11474(38);
             }
-            arrayList.add(type2);
+            c6101Mo11482.m11498((String) list.get(i));
+            c6101Mo11482.m11474(61);
+            c6101Mo11482.m11498((String) this.f17107.get(i));
         }
-        String string = arrayList.toString();
-        StringBuilder sb = new StringBuilder("Handshake{tlsVersion=");
-        sb.append(this.f17129);
-        sb.append(" cipherSuite=");
-        sb.append(this.f17128);
-        sb.append(" peerCertificates=");
-        sb.append(string);
-        sb.append(" localCertificates=");
-        List<Certificate> list = this.f17127;
-        ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(list, 10));
-        for (Certificate certificate2 : list) {
-            if (certificate2 instanceof X509Certificate) {
-                type = ((X509Certificate) certificate2).getSubjectDN().toString();
-            } else {
-                type = certificate2.getType();
-                type.getClass();
-            }
-            arrayList2.add(type);
+        if (!z) {
+            return 0L;
         }
-        sb.append(arrayList2);
-        sb.append('}');
-        return sb.toString();
+        long j = c6101Mo11482.f16657;
+        c6101Mo11482.m11481();
+        return j;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List m11676() {
-        return (List) this.f17126.getValue();
+    @Override // p015.AbstractC6206
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final void mo11095(InterfaceC6120 interfaceC6120) throws EOFException {
+        m11659(interfaceC6120, false);
+    }
+
+    @Override // p015.AbstractC6206
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final C6217 mo11096() {
+        return f17106;
+    }
+
+    @Override // p015.AbstractC6206
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final long mo11097() {
+        return m11659(null, true);
     }
 }

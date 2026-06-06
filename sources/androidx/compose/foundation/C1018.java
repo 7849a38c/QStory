@@ -22,12 +22,12 @@ import androidx.compose.ui.node.AbstractC1788;
 import androidx.compose.ui.node.C1758;
 import androidx.compose.ui.node.InterfaceC1781;
 import androidx.compose.ui.unit.LayoutDirection;
-import p053.AbstractC6557;
-import p112.C7322;
-import p205.InterfaceC7891;
+import p053.AbstractC6560;
+import p112.C7325;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
 
@@ -100,7 +100,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                 C1758 c1758 = (C1758) interfaceC1506;
                 C1507 c1507 = c1758.f5175;
                 c1052.m1952(c1507.mo2695());
-                if (C7322.m12487(c1507.mo2695())) {
+                if (C7325.m12486(c1507.mo2695())) {
                     c1758.m3301();
                     return;
                 }
@@ -116,7 +116,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                     zM1913 = m1913(0.0f, (((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(c1758.mo1334(interfaceC0664.mo1451()))) & 4294967295L), c1034.m1929(), canvasM2905) || zM1913;
                 }
                 if (C1034.m1927(c1034.f3036)) {
-                    zM1913 = m1913(90.0f, (((long) Float.floatToRawIntBits(c1758.mo1334(interfaceC0664.mo1452(c1758.getLayoutDirection())) + (-((float) AbstractC6557.m12007(Float.intBitsToFloat((int) (c1507.mo2695() >> 32))))))) & 4294967295L) | (((long) Float.floatToRawIntBits(0.0f)) << 32), c1034.m1930(), canvasM2905) || zM1913;
+                    zM1913 = m1913(90.0f, (((long) Float.floatToRawIntBits(c1758.mo1334(interfaceC0664.mo1452(c1758.getLayoutDirection())) + (-((float) AbstractC6560.m12006(Float.intBitsToFloat((int) (c1507.mo2695() >> 32))))))) & 4294967295L) | (((long) Float.floatToRawIntBits(0.0f)) << 32), c1034.m1930(), canvasM2905) || zM1913;
                 }
                 if (C1034.m1927(c1034.f3030)) {
                     EdgeEffect edgeEffectM1932 = c1034.m1932();
@@ -133,7 +133,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                 c1052.m1952(c15072.mo2695());
                 Canvas canvasM29052 = AbstractC1594.m2905(c15072.f4283.m385());
                 ((AbstractC1347) c1052.f3103).getValue();
-                if (C7322.m12487(c15072.mo2695())) {
+                if (C7325.m12486(c15072.mo2695())) {
                     c17582.m3301();
                     return;
                 }
@@ -184,13 +184,13 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                     j = 4294967295L;
                     c = ' ';
                     if (z) {
-                        m1915().setPosition(0, 0, (AbstractC6557.m12007(fMo1334) * 2) + canvasM29052.getWidth(), canvasM29052.getHeight());
+                        m1915().setPosition(0, 0, (AbstractC6560.m12006(fMo1334) * 2) + canvasM29052.getWidth(), canvasM29052.getHeight());
                     } else {
                         if (!z2) {
                             c17582.m3301();
                             return;
                         }
-                        m1915().setPosition(0, 0, canvasM29052.getWidth(), (AbstractC6557.m12007(fMo1334) * 2) + canvasM29052.getHeight());
+                        m1915().setPosition(0, 0, canvasM29052.getWidth(), (AbstractC6560.m12006(fMo1334) * 2) + canvasM29052.getHeight());
                     }
                 }
                 RecordingCanvas recordingCanvasBeginRecording = m1915().beginRecording();
@@ -322,7 +322,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                 C1595 c1595 = new C1595();
                 c1595.f4689 = recordingCanvasBeginRecording;
                 long jMo2695 = c15072.mo2695();
-                InterfaceC7891 interfaceC7891M388 = c15072.f4283.m388();
+                InterfaceC7895 interfaceC7895M388 = c15072.f4283.m388();
                 LayoutDirection layoutDirectionM369 = c15072.f4283.m369();
                 InterfaceC1601 interfaceC1601M385 = c15072.f4283.m385();
                 long jM367 = c15072.f4283.m367();
@@ -343,7 +343,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                         ((C0113) ((C1758) interfaceC1506).f5175.f4283.f319).m430(f4, f5);
                         c1595.mo2679();
                         C0108 c01082 = c15072.f4283;
-                        c01082.m363(interfaceC7891M388);
+                        c01082.m363(interfaceC7895M388);
                         c01082.m359(layoutDirectionM369);
                         c01082.m364(interfaceC1601M385);
                         c01082.m360(jM367);
@@ -363,7 +363,7 @@ public final class C1018 extends AbstractC1788 implements InterfaceC1781 {
                             th = th2;
                             c1595.mo2679();
                             C0108 c01083 = c15072.f4283;
-                            c01083.m363(interfaceC7891M388);
+                            c01083.m363(interfaceC7895M388);
                             c01083.m359(layoutDirectionM369);
                             c01083.m364(interfaceC1601);
                             c01083.m360(jM367);

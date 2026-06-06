@@ -25,13 +25,13 @@ import androidx.compose.ui.node.C1765;
 import androidx.compose.ui.node.InterfaceC1784;
 import androidx.compose.ui.semantics.AbstractC1948;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p205.C7898;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p205.C7902;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0968 {
 
@@ -87,9 +87,9 @@ public abstract class AbstractC0968 {
                 objM2335 = new C0972(interfaceC0918, 0);
                 c1324.m2376(objM2335);
             }
-            final InterfaceC2129 interfaceC2129M3639 = AbstractC1948.m3639(interfaceC2129, false, (InterfaceC6554) objM2335);
-            AbstractC0895.m1796(interfaceC0918, C2119.f6269, AbstractC1254.m2179(-1653527038, new InterfaceC6550() { // from class: androidx.compose.foundation.text.飘花落叶言子楪世苏兰哲
-                @Override // p052.InterfaceC6550
+            final InterfaceC2129 interfaceC2129M3639 = AbstractC1948.m3639(interfaceC2129, false, (InterfaceC6557) objM2335);
+            AbstractC0895.m1796(interfaceC0918, C2119.f6269, AbstractC1254.m2179(-1653527038, new InterfaceC6553() { // from class: androidx.compose.foundation.text.飘花落叶言子楪世苏兰哲
+                @Override // p052.InterfaceC6553
                 public final Object invoke(Object obj, Object obj2) {
                     InterfaceC1373 interfaceC13732 = (InterfaceC1373) obj;
                     int iIntValue = ((Integer) obj2).intValue();
@@ -99,16 +99,16 @@ public abstract class AbstractC0968 {
                         InterfaceC2129 interfaceC21292 = interfaceC2129M3639;
                         if (j2 != 9205357640488583168L) {
                             c13242.m2382(-1244013944);
-                            InterfaceC2129 interfaceC2129M1370 = AbstractC0619.m1370(interfaceC21292, C7898.m13312(j2), C7898.m13313(j2), 0.0f, 0.0f, 12);
+                            InterfaceC2129 interfaceC2129M1370 = AbstractC0619.m1370(interfaceC21292, C7902.m13325(j2), C7902.m13326(j2), 0.0f, 0.0f, 12);
                             InterfaceC1658 interfaceC1658M1441 = AbstractC0643.m1441(C2119.f6269, false);
                             int iHashCode = Long.hashCode(c13242.f3836);
                             C1253 c1253M2371 = c13242.m2371();
                             InterfaceC2129 interfaceC2129M3851 = AbstractC2120.m3851(c13242, interfaceC2129M1370);
                             InterfaceC1784.f5221.getClass();
-                            InterfaceC6539 interfaceC6539 = C1765.f5184;
+                            InterfaceC6542 interfaceC6542 = C1765.f5184;
                             c13242.m2386();
                             if (c13242.f3837) {
-                                c13242.m2370(interfaceC6539);
+                                c13242.m2370(interfaceC6542);
                             } else {
                                 c13242.m2380();
                             }

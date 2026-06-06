@@ -1,80 +1,59 @@
 package p037;
 
-import android.os.Bundle;
 import android.view.View;
-import android.view.ViewGroup;
-import androidx.compose.runtime.internal.C1245;
-import com.alibaba.fastjson2.JSONObject;
 import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedBridge;
-import java.util.List;
-import p010.AbstractC6151;
-import p025.InterfaceC6288;
-import p026.AbstractC6294;
-import p028.C6297;
-import p032.AbstractC6314;
-import p032.C6312;
-import p035.AbstractC6336;
-import top.suzhelan.qstory.hook.api.C5811;
+import java.util.HashMap;
+import java.util.Map;
+import p026.AbstractC6293;
+import p032.AbstractC6317;
+import p032.AbstractC6318;
+import p032.C6316;
 
-/* JADX INFO: renamed from: 飘花落叶言世哲楪苏兰子.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世哲楪苏兰子.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@Deprecated
-public class C6363 extends AbstractC6294 implements InterfaceC6288 {
+public class C6363 extends XC_MethodHook {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public XC_MethodHook.Unhook f17498;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ C6367 f17495;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C6297 f17499 = new C6297(getClass().getSimpleName());
-
-    @Override // p026.AbstractC6292
-    public final void loadHook(ClassLoader classLoader) {
-        String strM6668 = AbstractC3056.m6668(-3540469073695755955L);
-        Boolean bool = Boolean.FALSE;
-        C6297 c6297 = this.f17499;
-        if (((Boolean) c6297.m11807(bool, strM6668)).booleanValue()) {
-            ((Integer) c6297.m11807(0, AbstractC3056.m6668(-3540469077990723251L))).getClass();
-            return;
-        }
-        C6312 c6312M11821 = C6312.m11821(AbstractC6314.m11833(AbstractC3056.m6668(-3540464967707020979L)));
-        Class[] clsArr = {Integer.TYPE, Object.class, List.class, Bundle.class};
-        C1245 c1245 = c6312M11821.f17407;
-        c1245.f3618 = clsArr;
-        c1245.f3616 = Void.TYPE;
-        this.f17498 = XposedBridge.hookMethod(c6312M11821.m11822(), new C5811(this, 21));
+    public C6363(C6367 c6367) {
+        this.f17495 = c6367;
     }
 
-    @Override // p025.InterfaceC6288
-    public final void run() {
-        C6297 c6297 = this.f17499;
-        c6297.getClass();
-        c6297.f17380 = new JSONObject();
-        c6297.mo11802();
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m11915(ViewGroup viewGroup) {
-        for (int i = 0; i < viewGroup.getChildCount(); i++) {
-            View childAt = viewGroup.getChildAt(i);
-            if (childAt.getClass().getName().equals(AbstractC3056.m6668(-3540469065105821363L))) {
-                int id = childAt.getId();
-                String strM6668 = AbstractC3056.m6668(-3540469073695755955L);
-                Boolean bool = Boolean.TRUE;
-                C6297 c6297 = this.f17499;
-                c6297.m11803(bool, strM6668);
-                c6297.m11803(Integer.valueOf(id), AbstractC3056.m6668(-3540469077990723251L));
-                c6297.m11803(AbstractC6336.f17460, AbstractC3056.m6668(-3540467042176224947L));
-                c6297.mo11802();
-                if (this.f17498 != null) {
-                    ((Integer) c6297.m11807(0, AbstractC3056.m6668(-3540469077990723251L))).getClass();
-                    this.f17498.unhook();
+    public final void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
+        HashMap map = C6367.f17501;
+        C6367 c6367 = this.f17495;
+        c6367.getClass();
+        try {
+            Object obj = methodHookParam.thisObject;
+            C6316 c6316M11826 = C6316.m11826(obj.getClass());
+            c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937593186327987623L);
+            View view = (View) c6316M11826.m11828(obj, new Object[0]);
+            Class clsM11838 = AbstractC6318.m11838(AbstractC3056.m6668(-3937564551781025191L));
+            HashMap map2 = AbstractC6317.f17410;
+            Object obj2 = AbstractC6317.m11833(obj.getClass(), clsM11838).get(obj);
+            if (obj2 != null && view != null) {
+                C6316 c6316M118262 = C6316.m11826(obj2.getClass());
+                c6316M118262.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                c6316M118262.m11828(obj2, new Object[0]);
+                for (Map.Entry entry : C6367.f17501.entrySet()) {
+                    AbstractC6293 abstractC6293 = (AbstractC6293) entry.getKey();
+                    if (abstractC6293.f17376.booleanValue()) {
+                        try {
+                            if (entry.getValue() != null) {
+                                throw new ClassCastException();
+                            }
+                            throw null;
+                        } catch (Throwable th) {
+                            abstractC6293.getExceptionCollectionToolInstance().m11804(th);
+                        }
+                    }
                 }
-                AbstractC6151.m11561(AbstractC3056.m6668(-3540467153845374643L));
-                return;
             }
+        } catch (Exception e) {
+            c6367.getExceptionCollectionToolInstance().m11804(e);
         }
     }
 }

@@ -19,11 +19,11 @@ import com.bumptech.glide.AbstractC3054;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.internal.AbstractC3159;
 import com.google.android.material.internal.CheckableImageButton;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3185 extends LinearLayout {
 
@@ -67,14 +67,14 @@ public final class C3185 extends LinearLayout {
         this.f10718 = checkableImageButton;
         C0225 c0225 = new C0225(getContext(), null);
         this.f10723 = c0225;
-        if (AbstractC8186.m13673(getContext())) {
+        if (AbstractC8189.m13674(getContext())) {
             ((ViewGroup.MarginLayoutParams) checkableImageButton.getLayoutParams()).setMarginEnd(0);
         }
         setStartIconOnClickListener(null);
         setStartIconOnLongClickListener(null);
         TypedArray typedArray = (TypedArray) c0108.f320;
         if (typedArray.hasValue(70)) {
-            this.f10717 = AbstractC8186.m13681(getContext(), c0108, 70);
+            this.f10717 = AbstractC8189.m13682(getContext(), c0108, 70);
         }
         if (typedArray.hasValue(71)) {
             this.f10721 = AbstractC3159.m7194(typedArray.getInt(71, -1), null);
@@ -88,7 +88,7 @@ public final class C3185 extends LinearLayout {
         }
         int dimensionPixelSize = typedArray.getDimensionPixelSize(68, getResources().getDimensionPixelSize(R.dimen.mtrl_min_touch_target_size));
         if (dimensionPixelSize < 0) {
-            C5880.m11230("startIconSize cannot be less than 0");
+            C5919.m11249("startIconSize cannot be less than 0");
             throw null;
         }
         if (dimensionPixelSize != this.f10722) {

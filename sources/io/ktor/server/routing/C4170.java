@@ -6,11 +6,11 @@ import java.util.List;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4344;
 import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6084;
-import top.suzhelan.qstory.hook.item.C5880;
+import p000.AbstractC6087;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4170 extends AbstractC3932 {
 
@@ -23,11 +23,11 @@ public final class C4170 extends AbstractC3932 {
     public C4170(String str) {
         str.getClass();
         C4157 c4157 = C4157.f12592;
-        List<C4158> list = AbstractC6084.m11390(str).f12593;
+        List<C4158> list = AbstractC6087.m11390(str).f12593;
         ArrayList arrayList = new ArrayList(AbstractC4344.m8832(list, 10));
         for (C4158 c4158 : list) {
             if (c4158.f12594 != RoutingPathSegmentKind.Constant) {
-                C5880.m11230("rootPath should be constant, no wildcards supported.");
+                C5919.m11249("rootPath should be constant, no wildcards supported.");
                 throw null;
             }
             arrayList.add(c4158.f12595);
@@ -44,7 +44,7 @@ public final class C4170 extends AbstractC3932 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final AbstractC4159 mo8329(C4141 c4141, int i) {
         if (i != 0) {
-            C5880.m11233("Root selector should be evaluated first.");
+            C5919.m11250("Root selector should be evaluated first.");
             return null;
         }
         ArrayList arrayList = this.f12626;

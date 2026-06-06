@@ -5,7 +5,7 @@ import net.bytebuddy.asm.Advice;
 import okio.SegmentedByteString;
 
 /* JADX INFO: renamed from: okio.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5570 {
 
@@ -13,7 +13,7 @@ public abstract class AbstractC5570 {
     public static final char[] f15352 = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9', 'a', 'b', 'c', Advice.OffsetMapping.ForOrigin.Renderer.ForDescriptor.SYMBOL, 'e', 'f'};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final int m10878(SegmentedByteString segmentedByteString, int i) {
+    public static final int m10879(SegmentedByteString segmentedByteString, int i) {
         int i2;
         int[] directory$okio = segmentedByteString.getDirectory();
         int i3 = i + 1;
@@ -51,16 +51,16 @@ public abstract class AbstractC5570 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m10879(kotlin.sequences.AbstractC5124 r8, kotlin.collections.C4350 r9, boolean r10, boolean r11, kotlin.coroutines.jvm.internal.BaseContinuationImpl r12) {
+    public static final java.lang.Object m10880(kotlin.sequences.AbstractC5124 r8, kotlin.collections.C4350 r9, boolean r10, boolean r11, kotlin.coroutines.jvm.internal.BaseContinuationImpl r12) {
         /*
             Method dump skipped, instruction units count: 285
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: okio.internal.AbstractC5570.m10879(kotlin.sequences.飘花落叶言子楪苏兰世哲, kotlin.collections.飘花落叶言子楪苏兰哲世, boolean, boolean, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
+        throw new UnsupportedOperationException("Method not decompiled: okio.internal.AbstractC5570.m10880(kotlin.sequences.飘花落叶言子楪苏兰世哲, kotlin.collections.飘花落叶言子楪苏兰哲世, boolean, boolean, kotlin.coroutines.jvm.internal.BaseContinuationImpl):java.lang.Object");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final int m10880(char c) {
+    public static final int m10881(char c) {
         if ('0' <= c && c < ':') {
             return c - '0';
         }
@@ -70,7 +70,7 @@ public abstract class AbstractC5570 {
         if ('A' <= c && c < 'G') {
             return c - '7';
         }
-        C5553.m10810(c, "Unexpected hex digit: ");
+        C5553.m10811(c, "Unexpected hex digit: ");
         return 0;
     }
 }

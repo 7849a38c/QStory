@@ -7,9 +7,9 @@ import com.android.dx.rop.cst.CstInteger;
 import com.android.dx.rop.cst.CstLong;
 import com.android.dx.rop.cst.CstString;
 import com.android.dx.rop.cst.TypedConstant;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class AttConstantValue extends BaseAttribute {
     public static final String ATTRIBUTE_NAME = "ConstantValue";
@@ -24,7 +24,7 @@ public final class AttConstantValue extends BaseAttribute {
                 C2632.m5298("constantValue == null");
                 throw null;
             }
-            C5880.m11230("bad type for constantValue");
+            C5919.m11249("bad type for constantValue");
             throw null;
         }
     }

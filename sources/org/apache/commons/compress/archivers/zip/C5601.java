@@ -3,15 +3,15 @@ package org.apache.commons.compress.archivers.zip;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.IOException;
 import java.nio.ByteOrder;
-import p007.AbstractC6133;
-import p376.C8975;
-import p378.AbstractC8985;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p376.C8978;
+import p378.AbstractC8988;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5601 extends AbstractC8985 {
+public final class C5601 extends AbstractC8988 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
     public final boolean[] f15435;
@@ -41,7 +41,7 @@ public final class C5601 extends AbstractC8985 {
     public int f15443;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C8975 f15444;
+    public final C8978 f15444;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final int f15445;
@@ -56,10 +56,10 @@ public final class C5601 extends AbstractC8985 {
         this.f15445 = -1;
         this.f15439 = 9;
         this.f15442 = -1;
-        this.f15444 = new C8975(c5582, byteOrder);
+        this.f15444 = new C8978(c5582, byteOrder);
         this.f15445 = 256;
         if (this.f15439 > 13) {
-            C5880.m11230("maxCodeSize 13 is out of bounds.");
+            C5919.m11249("maxCodeSize 13 is out of bounds.");
             throw null;
         }
         this.f15440 = new int[8192];
@@ -117,64 +117,64 @@ public final class C5601 extends AbstractC8985 {
             int i5 = this.f15439;
             if (i5 > 31) {
                 boolean z3 = z2;
-                C5880.m11230("Code size must not be bigger than 31");
+                C5919.m11249("Code size must not be bigger than 31");
                 return z3 ? 1 : 0;
             }
-            C8975 c8975 = this.f15444;
-            int iM14565 = (int) c8975.m14565(i5);
+            C8978 c8978 = this.f15444;
+            int iM14567 = (int) c8978.m14567(i5);
             int i6 = -1;
-            if (iM14565 < 0) {
+            if (iM14567 < 0) {
                 z = z2;
             } else {
                 int[] iArr = this.f15440;
                 int i7 = this.f15445;
                 boolean[] zArr = this.f15435;
                 z = z2;
-                if (iM14565 != i7) {
-                    if (zArr[iM14565]) {
+                if (iM14567 != i7) {
+                    if (zArr[iM14567]) {
                         objArr = z ? 1 : 0;
                     } else {
                         int i8 = this.f15442;
                         if (i8 == -1) {
-                            C5880.m11229("The first code can't be a reference to its preceding code");
+                            C5919.m11246("The first code can't be a reference to its preceding code");
                             return z ? 1 : 0;
                         }
-                        iM14565 = m10914(this.f15438, i8);
+                        iM14567 = m10915(this.f15438, i8);
                         objArr = 1;
                     }
-                    for (int i9 = iM14565; i9 >= 0; i9 = iArr[i9]) {
+                    for (int i9 = iM14567; i9 >= 0; i9 = iArr[i9]) {
                         int i10 = this.f15436 - 1;
                         this.f15436 = i10;
                         bArr2[i10] = this.f15441[i9];
                     }
                     int i11 = this.f15442;
                     if (i11 != -1 && objArr == 0) {
-                        m10914(bArr2[this.f15436], i11);
+                        m10915(bArr2[this.f15436], i11);
                     }
-                    this.f15442 = iM14565;
+                    this.f15442 = iM14567;
                     i6 = this.f15436;
                     this.f15438 = bArr2[i6];
                 } else {
                     int i12 = this.f15439;
                     if (i12 > 31) {
-                        C5880.m11230("Code size must not be bigger than 31");
+                        C5919.m11249("Code size must not be bigger than 31");
                         return z ? 1 : 0;
                     }
-                    int iM145652 = (int) c8975.m14565(i12);
-                    if (iM145652 < 0) {
-                        C5880.m11229("Unexpected EOF;");
+                    int iM145672 = (int) c8978.m14567(i12);
+                    if (iM145672 < 0) {
+                        C5919.m11246("Unexpected EOF;");
                         return z ? 1 : 0;
                     }
-                    if (iM145652 == 1) {
+                    if (iM145672 == 1) {
                         int i13 = this.f15439;
                         if (i13 >= 13) {
-                            C5880.m11229("Attempt to increase code size beyond maximum");
+                            C5919.m11246("Attempt to increase code size beyond maximum");
                             return z ? 1 : 0;
                         }
                         this.f15439 = i13 + 1;
                     } else {
-                        if (iM145652 != 2) {
-                            C5880.m11229(AbstractC6133.m11556(iM145652, "Invalid clear code subcode "));
+                        if (iM145672 != 2) {
+                            C5919.m11246(AbstractC6136.m11556(iM145672, "Invalid clear code subcode "));
                             return z ? 1 : 0;
                         }
                         boolean[] zArr2 = new boolean[8192];
@@ -216,7 +216,7 @@ public final class C5601 extends AbstractC8985 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final int m10914(byte b, int i) {
+    public final int m10915(byte b, int i) {
         boolean[] zArr;
         int i2 = this.f15443;
         while (true) {

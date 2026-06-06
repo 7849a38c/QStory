@@ -7,12 +7,12 @@ import android.view.MotionEvent;
 import android.widget.HeaderViewListAdapter;
 import android.widget.ListAdapter;
 import androidx.appcompat.view.menu.ListMenuItemView;
-import p190.C7793;
-import p190.C7795;
-import p190.MenuC7797;
+import p190.C7797;
+import p190.C7799;
+import p190.MenuC7801;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子哲兰世楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0167 extends C0177 {
 
@@ -26,7 +26,7 @@ public final class C0167 extends C0177 {
     public final int f675;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public C7795 f676;
+    public C7799 f676;
 
     public C0167(Context context, boolean z) {
         super(context, z);
@@ -41,7 +41,7 @@ public final class C0167 extends C0177 {
 
     @Override // androidx.appcompat.widget.C0177, android.view.View
     public final boolean onHoverEvent(MotionEvent motionEvent) {
-        C7793 c7793;
+        C7797 c7797;
         int headersCount;
         int iPointToPosition;
         int i;
@@ -50,21 +50,21 @@ public final class C0167 extends C0177 {
             if (adapter instanceof HeaderViewListAdapter) {
                 HeaderViewListAdapter headerViewListAdapter = (HeaderViewListAdapter) adapter;
                 headersCount = headerViewListAdapter.getHeadersCount();
-                c7793 = (C7793) headerViewListAdapter.getWrappedAdapter();
+                c7797 = (C7797) headerViewListAdapter.getWrappedAdapter();
             } else {
-                c7793 = (C7793) adapter;
+                c7797 = (C7797) adapter;
                 headersCount = 0;
             }
-            C7795 c7795M13107 = (motionEvent.getAction() == 10 || (iPointToPosition = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY())) == -1 || (i = iPointToPosition - headersCount) < 0 || i >= c7793.getCount()) ? null : c7793.getItem(i);
-            C7795 c7795 = this.f676;
-            if (c7795 != c7795M13107) {
-                MenuC7797 menuC7797 = c7793.f21213;
-                if (c7795 != null) {
-                    this.f673.mo625(menuC7797, c7795);
+            C7799 c7799M13120 = (motionEvent.getAction() == 10 || (iPointToPosition = pointToPosition((int) motionEvent.getX(), (int) motionEvent.getY())) == -1 || (i = iPointToPosition - headersCount) < 0 || i >= c7797.getCount()) ? null : c7797.getItem(i);
+            C7799 c7799 = this.f676;
+            if (c7799 != c7799M13120) {
+                MenuC7801 menuC7801 = c7797.f21215;
+                if (c7799 != null) {
+                    this.f673.mo625(menuC7801, c7799);
                 }
-                this.f676 = c7795M13107;
-                if (c7795M13107 != null) {
-                    this.f673.mo623(menuC7797, c7795M13107);
+                this.f676 = c7799M13120;
+                if (c7799M13120 != null) {
+                    this.f673.mo623(menuC7801, c7799M13120);
                 }
             }
         }
@@ -85,7 +85,7 @@ public final class C0167 extends C0177 {
         }
         setSelection(-1);
         ListAdapter adapter = getAdapter();
-        (adapter instanceof HeaderViewListAdapter ? (C7793) ((HeaderViewListAdapter) adapter).getWrappedAdapter() : (C7793) adapter).f21213.m13113(false);
+        (adapter instanceof HeaderViewListAdapter ? (C7797) ((HeaderViewListAdapter) adapter).getWrappedAdapter() : (C7797) adapter).f21215.m13126(false);
         return true;
     }
 

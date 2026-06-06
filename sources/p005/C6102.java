@@ -1,62 +1,39 @@
 package p005;
 
-import android.os.Process;
-import androidx.appcompat.app.C0107;
-import java.util.concurrent.locks.ReentrantLock;
-import p305.C8628;
+import java.io.OutputStream;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰哲苏楪子.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C6102 extends Thread {
+/* JADX INFO: renamed from: 飘花落叶言世兰哲苏楪子.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C6102 extends OutputStream {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f16670 = 1;
+    public final /* synthetic */ C6101 f16659;
 
-    public /* synthetic */ C6102(Runnable runnable) {
-        super(runnable);
+    public C6102(C6101 c6101) {
+        this.f16659 = c6101;
     }
 
-    @Override // java.lang.Thread, java.lang.Runnable
-    public final void run() {
-        ReentrantLock reentrantLock;
-        C6101 c6101M14291;
-        switch (this.f16670) {
-            case 0:
-                break;
-            default:
-                Process.setThreadPriority(9);
-                super.run();
-                return;
-        }
-        while (true) {
-            try {
-                C0107 c0107 = C6101.f16662;
-                reentrantLock = C6101.f16666;
-                reentrantLock.lock();
-                try {
-                    c6101M14291 = C8628.m14291();
-                } catch (Throwable th) {
-                    reentrantLock.unlock();
-                    throw th;
-                }
-            } catch (InterruptedException unused) {
-                continue;
-            }
-            if (c6101M14291 == C6101.f16665) {
-                C6101.f16665 = null;
-                reentrantLock.unlock();
-                return;
-            } else {
-                reentrantLock.unlock();
-                if (c6101M14291 != null) {
-                    c6101M14291.mo10872();
-                }
-            }
-        }
+    public final String toString() {
+        return this.f16659 + ".outputStream()";
     }
 
-    public /* synthetic */ C6102(String str) {
-        super(str);
+    @Override // java.io.OutputStream
+    public final void write(byte[] bArr, int i, int i2) {
+        bArr.getClass();
+        this.f16659.write(bArr, i, i2);
+    }
+
+    @Override // java.io.OutputStream
+    public final void write(int i) {
+        this.f16659.m11474(i);
+    }
+
+    @Override // java.io.OutputStream, java.io.Closeable, java.lang.AutoCloseable
+    public final void close() {
+    }
+
+    @Override // java.io.OutputStream, java.io.Flushable
+    public final void flush() {
     }
 }

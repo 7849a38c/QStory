@@ -19,17 +19,17 @@ import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.matcher.LatentMatcher;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ConstructorStrategy {
     List<MethodDescription.Token> extractConstructors(TypeDescription typeDescription);
 
     MethodRegistry inject(TypeDescription typeDescription, MethodRegistry methodRegistry);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForDefaultConstructor implements ConstructorStrategy {
         private final ElementMatcher<? super MethodDescription> elementMatcher;
@@ -54,13 +54,13 @@ public interface ConstructorStrategy {
         public List<MethodDescription.Token> extractConstructors(TypeDescription typeDescription) {
             TypeDescription.Generic superClass = typeDescription.getSuperClass();
             if (superClass == null) {
-                C5880.m11230(AbstractC2442.m4566("Cannot extract constructors for ", typeDescription));
+                C5919.m11249(AbstractC2442.m4566("Cannot extract constructors for ", typeDescription));
                 return null;
             }
             if (!superClass.getDeclaredMethods().filter(ElementMatchers.isConstructor()).isEmpty()) {
                 return Collections.singletonList(new MethodDescription.Token(1));
             }
-            C5880.m11233("Cannot define default constructor for class without super class constructor");
+            C5919.m11250("Cannot define default constructor for class without super class constructor");
             return null;
         }
 
@@ -72,18 +72,18 @@ public interface ConstructorStrategy {
         public MethodRegistry inject(TypeDescription typeDescription, MethodRegistry methodRegistry) {
             TypeDescription.Generic superClass = typeDescription.getSuperClass();
             if (superClass == null) {
-                C5880.m11230(AbstractC2442.m4566("Cannot inject constructors for ", typeDescription));
+                C5919.m11249(AbstractC2442.m4566("Cannot inject constructors for ", typeDescription));
                 return null;
             }
             MethodList methodListFilter = superClass.getDeclaredMethods().filter(ElementMatchers.isConstructor().and(this.elementMatcher));
             if (methodListFilter.isEmpty()) {
-                C8173.m13643(superClass, "No possible candidate for super constructor invocation in ");
+                C7546.m12745(superClass, "No possible candidate for super constructor invocation in ");
                 return null;
             }
             if (!methodListFilter.filter(ElementMatchers.takesArguments(0)).isEmpty()) {
                 methodListFilter = (MethodList) methodListFilter.filter(ElementMatchers.takesArguments(0));
             } else if (methodListFilter.size() > 1) {
-                C8173.m13643(methodListFilter, "More than one possible super constructor for constructor delegation: ");
+                C7546.m12745(methodListFilter, "More than one possible super constructor for constructor delegation: ");
                 return null;
             }
             MethodCall methodCallInvoke = MethodCall.invoke((MethodDescription) methodListFilter.getOnly());
@@ -108,7 +108,7 @@ public interface ConstructorStrategy {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Default implements ConstructorStrategy {
         NO_CONSTRUCTORS { // from class: net.bytebuddy.dynamic.scaffold.subclass.ConstructorStrategy.Default.1
             @Override // net.bytebuddy.dynamic.scaffold.subclass.ConstructorStrategy.Default
@@ -179,7 +179,7 @@ public interface ConstructorStrategy {
             }
         };
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class WithMethodAttributeAppenderFactory implements ConstructorStrategy {
             private final Default delegate;

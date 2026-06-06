@@ -6,7 +6,7 @@ import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XC_MethodHook;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5845 extends XC_MethodHook {
 
@@ -25,21 +25,21 @@ public final class C5845 extends XC_MethodHook {
         Intent intent;
         int i = this.f16004;
         C5844 c5844 = this.f16003;
-        AbstractC3056.m6668(-3540643140130328243L);
+        AbstractC3056.m6668(-3937697365054719399L);
         methodHookParam.getClass();
         switch (i) {
             case 0:
-                if (c5844.f17374.booleanValue()) {
+                if (c5844.f17376.booleanValue()) {
                     methodHookParam.setResult(Boolean.TRUE);
                     break;
                 }
                 break;
             default:
-                if (c5844.f17374.booleanValue()) {
+                if (c5844.f17376.booleanValue()) {
                     Object obj = methodHookParam.thisObject;
                     Activity activity = obj instanceof Activity ? (Activity) obj : null;
                     if (activity != null && (intent = activity.getIntent()) != null) {
-                        intent.putExtra(AbstractC3056.m6668(-3540584062855171763L), true);
+                        intent.putExtra(AbstractC3056.m6668(-3937790656039355815L), true);
                         break;
                     }
                 }

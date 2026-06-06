@@ -14,9 +14,10 @@ import java.io.InputStream;
 import java.io.OutputStreamWriter;
 import java.nio.charset.StandardCharsets;
 import java.text.DecimalFormat;
-import top.suzhelan.qstory.hook.item.C5880;
+import p022.C6267;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class FileUtils {
     public static void deleteFile(File file) {
@@ -131,14 +132,14 @@ public class FileUtils {
     public static Object readFileObject(File file) throws IOException {
         if (file == null || !file.exists()) {
             if (file != null) {
-                C5880.m11223(file.getAbsolutePath(), "path No exists(文件不存在) ");
+                C6267.m11760(file.getAbsolutePath(), "path No exists(文件不存在) ");
                 return null;
             }
-            C5880.m11229("Empty File object");
+            C5919.m11246("Empty File object");
             return null;
         }
         if (file.isDirectory()) {
-            C5880.m11223(file.getAbsolutePath(), "Non-file type(这个File是文件夹而不是文件) :");
+            C6267.m11760(file.getAbsolutePath(), "Non-file type(这个File是文件夹而不是文件) :");
             return null;
         }
         Kryo kryo = new Kryo();

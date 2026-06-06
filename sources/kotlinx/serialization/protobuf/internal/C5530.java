@@ -1,11 +1,11 @@
 package kotlinx.serialization.protobuf.internal;
 
 import kotlinx.serialization.SerializationException;
-import p090.InterfaceC7185;
-import p091.InterfaceC7187;
+import p090.InterfaceC7188;
+import p091.InterfaceC7190;
 
 /* JADX INFO: renamed from: kotlinx.serialization.protobuf.internal.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5530 extends C5520 {
 
@@ -20,22 +20,22 @@ public final class C5530 extends C5520 {
 
     @Override // kotlinx.serialization.protobuf.internal.C5520
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰世苏 */
-    public final long mo10704(InterfaceC7187 interfaceC7187, int i) {
-        interfaceC7187.getClass();
+    public final long mo10704(InterfaceC7190 interfaceC7190, int i) {
+        interfaceC7190.getClass();
         return 19500L;
     }
 
-    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7183
+    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7186
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC7185 mo6876(InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        throw new SerializationException("Packing only supports primitive number types. The input type however was a struct: " + interfaceC7187);
+    public final InterfaceC7188 mo6876(InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        throw new SerializationException("Packing only supports primitive number types. The input type however was a struct: " + interfaceC7190);
     }
 
-    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7185
+    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7188
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final int mo10672(InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
+    public final int mo10672(InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
         C5524 c5524 = this.f15258;
         if (!c5524.f15269) {
             C5516 c5516 = c5524.f15272;

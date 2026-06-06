@@ -6,10 +6,10 @@ import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import io.ktor.util.C4210;
 import java.io.EOFException;
 import kotlin.collections.AbstractC4346;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.io.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5476 implements InterfaceC5480, InterfaceC5483 {
 
@@ -305,7 +305,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final /* synthetic */ C5478 m10608(int i) {
         if (i < 1 || i > 8192) {
-            C5880.m11230("unexpected capacity");
+            C5919.m11249("unexpected capacity");
             return null;
         }
         C5478 c5478 = this.f15141;
@@ -364,7 +364,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
     public final void mo10602(long j) throws EOFException {
         if (j < 0) {
-            C5880.m11232(AbstractC2442.m4572(j, "byteCount: "));
+            C5919.m11253(AbstractC2442.m4572(j, "byteCount: "));
             return;
         }
         if (this.f15142 >= j) {
@@ -377,7 +377,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
     public final void m10612(C5476 c5476, long j) {
         C5478 c5478M10635;
         if (c5476 == this) {
-            C5880.m11230("source == this");
+            C5919.m11249("source == this");
             return;
         }
         AbstractC5477.m10616(c5476.f15142, 0L, j);
@@ -402,7 +402,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
                 c54783.getClass();
                 int i2 = (int) j;
                 if (i2 <= 0 || i2 > c54783.f15148 - c54783.f15149) {
-                    C5880.m11230("byteCount out of range");
+                    C5919.m11249("byteCount out of range");
                     return;
                 }
                 if (i2 >= 1024) {
@@ -442,7 +442,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
                 c54786.m10631(c54785);
                 C5478 c54787 = c54785.f15151;
                 if (c54787 == null) {
-                    C5880.m11233("cannot compact");
+                    C5919.m11250("cannot compact");
                     return;
                 }
                 if (c54787.f15146) {
@@ -460,7 +460,7 @@ public final class C5476 implements InterfaceC5480, InterfaceC5483 {
                         c54789.getClass();
                         c54785.m10629(c54789, i4);
                         if (c54785.m10632() != null) {
-                            C5880.m11233("Check failed.");
+                            C5919.m11250("Check failed.");
                             return;
                         } else {
                             AbstractC5482.m10636(c54785);

@@ -7,30 +7,30 @@ import androidx.window.extensions.core.util.function.Consumer;
 import androidx.window.extensions.layout.WindowLayoutComponent;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
-import p033.AbstractC6321;
-import p077.C6967;
-import p116.C7338;
-import p145.C7556;
-import p147.AbstractC7558;
+import p033.AbstractC6325;
+import p077.C6970;
+import p116.C7341;
+import p145.C7560;
+import p147.AbstractC7562;
 
 /* JADX INFO: renamed from: androidx.window.layout.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2586 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7556 f7756;
+    public final C7560 f7756;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6967 f7757;
+    public final C6970 f7757;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final ClassLoader f7758;
 
-    public C2586(ClassLoader classLoader, C6967 c6967) {
+    public C2586(ClassLoader classLoader, C6970 c6970) {
         this.f7758 = classLoader;
-        this.f7757 = c6967;
-        this.f7756 = new C7556(classLoader);
+        this.f7757 = c6970;
+        this.f7756 = new C7560(classLoader);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
@@ -55,19 +55,19 @@ public final class C2586 {
         StringBuilder sb = new StringBuilder("WindowLayoutComponent#addWindowLayoutInfoListener(");
         sb.append(Context.class.getName());
         sb.append(", androidx.window.extensions.core.util.function.Consumer) is not valid");
-        return AbstractC6321.m11835(sb.toString(), new C2587(this, 6));
+        return AbstractC6325.m11840(sb.toString(), new C2587(this, 6));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean m5066() {
-        return AbstractC6321.m11835("WindowLayoutComponent#addWindowLayoutInfoListener(" + Activity.class.getName() + ", java.util.function.Consumer) is not valid", new C2587(this, 5));
+        return AbstractC6325.m11840("WindowLayoutComponent#addWindowLayoutInfoListener(" + Activity.class.getName() + ", java.util.function.Consumer) is not valid", new C2587(this, 5));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final WindowLayoutComponent m5067() {
-        int iM12750;
-        C7556 c7556 = this.f7756;
-        c7556.getClass();
+        int iM12763;
+        C7560 c7560 = this.f7756;
+        c7560.getClass();
         boolean zM5065 = false;
         zM5065 = false;
         zM5065 = false;
@@ -78,13 +78,13 @@ public final class C2586 {
         zM5065 = false;
         zM5065 = false;
         try {
-            c7556.f20473.loadClass("androidx.window.extensions.WindowExtensionsProvider").getClass();
-            if (AbstractC6321.m11835("WindowExtensionsProvider#getWindowExtensions is not valid", new C7338(c7556, 5)) && AbstractC6321.m11835("WindowExtensions#getWindowLayoutComponent is not valid", new C2587(this, zM5065 ? 1 : 0)) && AbstractC6321.m11835("FoldingFeature class is not valid", new C2587(this, 1)) && (iM12750 = AbstractC7558.m12750()) >= 1) {
-                if (iM12750 == 1) {
+            c7560.f20475.loadClass("androidx.window.extensions.WindowExtensionsProvider").getClass();
+            if (AbstractC6325.m11840("WindowExtensionsProvider#getWindowExtensions is not valid", new C7341(c7560, 5)) && AbstractC6325.m11840("WindowExtensions#getWindowLayoutComponent is not valid", new C2587(this, zM5065 ? 1 : 0)) && AbstractC6325.m11840("FoldingFeature class is not valid", new C2587(this, 1)) && (iM12763 = AbstractC7562.m12763()) >= 1) {
+                if (iM12763 == 1) {
                     zM5065 = m5066();
-                } else if (iM12750 < 5) {
+                } else if (iM12763 < 5) {
                     zM5065 = m5065();
-                } else if (m5065() && AbstractC6321.m11835("DisplayFoldFeature is not valid", new C2587(this, 3)) && AbstractC6321.m11835("SupportedWindowFeatures is not valid", new C2587(this, 2)) && AbstractC6321.m11835("WindowLayoutComponent#getSupportedWindowFeatures is not valid", new C2587(this, 4))) {
+                } else if (m5065() && AbstractC6325.m11840("DisplayFoldFeature is not valid", new C2587(this, 3)) && AbstractC6325.m11840("SupportedWindowFeatures is not valid", new C2587(this, 2)) && AbstractC6325.m11840("WindowLayoutComponent#getSupportedWindowFeatures is not valid", new C2587(this, 4))) {
                     zM5065 = true;
                 }
             }

@@ -3,10 +3,10 @@ package kotlin.reflect.jvm.internal.impl.descriptors;
 import java.util.Collection;
 import java.util.List;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p079.C7002;
+import p079.C7005;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface InterfaceC4480 extends InterfaceC4499, InterfaceC4497, InterfaceC4463 {
     AbstractC4881 getReturnType();
@@ -14,13 +14,13 @@ public interface InterfaceC4480 extends InterfaceC4499, InterfaceC4497, Interfac
     List getTypeParameters();
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    C7002 mo9042();
+    C7005 mo9042();
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
     Object mo9043(InterfaceC4481 interfaceC4481);
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    C7002 mo9044();
+    C7005 mo9044();
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
     List mo9045();

@@ -3,10 +3,10 @@ package kotlinx.coroutines;
 import java.util.concurrent.CancellationException;
 import kotlin.coroutines.InterfaceC4353;
 import kotlin.coroutines.InterfaceC4356;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface InterfaceC5451 extends InterfaceC4353 {
     boolean isCancelled();
@@ -14,13 +14,13 @@ public interface InterfaceC5451 extends InterfaceC4353 {
     boolean start();
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    InterfaceC5397 mo10554(InterfaceC6554 interfaceC6554);
+    InterfaceC5397 mo10554(InterfaceC6557 interfaceC6557);
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
     InterfaceC5435 mo10555(C5459 c5459);
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    InterfaceC5397 mo10556(boolean z, boolean z2, InterfaceC6554 interfaceC6554);
+    InterfaceC5397 mo10556(boolean z, boolean z2, InterfaceC6557 interfaceC6557);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     boolean mo10557();

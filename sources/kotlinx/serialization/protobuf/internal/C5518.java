@@ -2,11 +2,11 @@ package kotlinx.serialization.protobuf.internal;
 
 import io.ktor.util.C4210;
 import kotlinx.serialization.protobuf.ProtoIntegerType;
-import p030.C6304;
-import p091.InterfaceC7187;
+import p030.C6308;
+import p091.InterfaceC7190;
 
 /* JADX INFO: renamed from: kotlinx.serialization.protobuf.internal.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5518 extends C5520 {
 
@@ -17,14 +17,14 @@ public final class C5518 extends C5520 {
     public int f15251;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5518(C6304 c6304, C5524 c5524, long j, InterfaceC7187 interfaceC7187) {
-        super(c6304, c5524, interfaceC7187);
-        interfaceC7187.getClass();
+    public C5518(C6308 c6308, C5524 c5524, long j, InterfaceC7190 interfaceC7190) {
+        super(c6308, c5524, interfaceC7190);
+        interfaceC7190.getClass();
         this.f15251 = -1;
         if (j == 19500) {
             int iM10733 = c5524.m10733(ProtoIntegerType.DEFAULT);
             if (iM10733 < 0) {
-                C4210.m8610(iM10733, interfaceC7187, ", but got ", "Expected positive length for ");
+                C4210.m8610(iM10733, interfaceC7190, ", but got ", "Expected positive length for ");
                 throw null;
             }
             j = -iM10733;
@@ -34,8 +34,8 @@ public final class C5518 extends C5520 {
 
     @Override // kotlinx.serialization.protobuf.internal.C5520
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰世苏 */
-    public final long mo10704(InterfaceC7187 interfaceC7187, int i) {
-        interfaceC7187.getClass();
+    public final long mo10704(InterfaceC7190 interfaceC7190, int i) {
+        interfaceC7190.getClass();
         long j = this.f15250;
         if (j > 0) {
             return j;
@@ -43,10 +43,10 @@ public final class C5518 extends C5520 {
         return 19500L;
     }
 
-    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7185
+    @Override // kotlinx.serialization.protobuf.internal.C5520, p090.InterfaceC7188
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public final int mo10672(InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
+    public final int mo10672(InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
         long j = this.f15250;
         int i = this.f15251;
         C5524 c5524 = this.f15258;

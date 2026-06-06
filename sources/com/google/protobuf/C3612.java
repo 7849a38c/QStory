@@ -8,11 +8,11 @@ import java.util.AbstractList;
 import java.util.Arrays;
 import java.util.Collection;
 import java.util.RandomAccess;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪兰哲苏子世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3612 extends AbstractC3547 implements InterfaceC3394, RandomAccess, InterfaceC3370 {
 
@@ -164,7 +164,7 @@ public final class C3612 extends AbstractC3547 implements InterfaceC3394, Random
     public final void removeRange(int i, int i2) {
         m7801();
         if (i2 < i) {
-            C8173.m13642("toIndex < fromIndex");
+            C7546.m12743("toIndex < fromIndex");
             return;
         }
         int[] iArr = this.f11246;
@@ -212,7 +212,7 @@ public final class C3612 extends AbstractC3547 implements InterfaceC3394, Random
         if (i >= this.f11247) {
             return new C3612(i == 0 ? f11245 : Arrays.copyOf(this.f11246, i), this.f11247, true);
         }
-        C5880.m11226();
+        C5919.m11245();
         return null;
     }
 

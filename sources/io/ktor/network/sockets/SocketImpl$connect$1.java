@@ -3,11 +3,11 @@ package io.ktor.network.sockets;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.network.sockets.SocketImpl", f = "SocketImpl.kt", l = {47, 65}, m = "connect$ktor_network")
+@InterfaceC6861(c = "io.ktor.network.sockets.SocketImpl", f = "SocketImpl.kt", l = {47, 65}, m = "connect$ktor_network")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 final class SocketImpl$connect$1 extends ContinuationImpl {
     Object L$0;
@@ -31,7 +31,7 @@ final class SocketImpl$connect$1 extends ContinuationImpl {
      */
     /* JADX WARN: Code restructure failed: missing block: B:78:0x010b, code lost:
     
-        top.suzhelan.qstory.hook.item.C5880.m11233("localAddress and remoteAddress should not be null.");
+        top.suzhelan.qstory.hook.item.C5919.m11250("localAddress and remoteAddress should not be null.");
      */
     /* JADX WARN: Code restructure failed: missing block: B:79:0x0110, code lost:
     

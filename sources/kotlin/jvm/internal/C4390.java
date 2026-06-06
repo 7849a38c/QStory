@@ -9,10 +9,10 @@ import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5091;
 import kotlin.reflect.InterfaceC5092;
 import net.bytebuddy.description.type.TypeDescription;
-import p053.AbstractC6557;
+import p053.AbstractC6560;
 
 /* JADX INFO: renamed from: kotlin.jvm.internal.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4390 implements InterfaceC5086 {
 
@@ -64,9 +64,9 @@ public final class C4390 implements InterfaceC5086 {
     public final String m8907(boolean z) {
         InterfaceC5091 interfaceC5091 = this.f12964;
         InterfaceC5092 interfaceC5092 = interfaceC5091 instanceof InterfaceC5092 ? (InterfaceC5092) interfaceC5091 : null;
-        Class clsM12030 = interfaceC5092 != null ? AbstractC6557.m12030(interfaceC5092) : null;
+        Class clsM12029 = interfaceC5092 != null ? AbstractC6560.m12029(interfaceC5092) : null;
         int i = 4;
-        return (clsM12030 == null ? interfaceC5091.toString() : (this.f12963 & 4) != 0 ? "kotlin.Nothing" : clsM12030.isArray() ? clsM12030.equals(boolean[].class) ? "kotlin.BooleanArray" : clsM12030.equals(char[].class) ? "kotlin.CharArray" : clsM12030.equals(byte[].class) ? "kotlin.ByteArray" : clsM12030.equals(short[].class) ? "kotlin.ShortArray" : clsM12030.equals(int[].class) ? "kotlin.IntArray" : clsM12030.equals(float[].class) ? "kotlin.FloatArray" : clsM12030.equals(long[].class) ? "kotlin.LongArray" : clsM12030.equals(double[].class) ? "kotlin.DoubleArray" : "kotlin.Array" : (z && clsM12030.isPrimitive()) ? AbstractC6557.m12027((InterfaceC5092) interfaceC5091).getName() : clsM12030.getName()) + (this.f12962.isEmpty() ? "" : AbstractC4343.m8813(this.f12962, ", ", "<", ">", new C4206(this, i), 24)) + (mo8906() ? TypeDescription.Generic.OfWildcardType.SYMBOL : "");
+        return (clsM12029 == null ? interfaceC5091.toString() : (this.f12963 & 4) != 0 ? "kotlin.Nothing" : clsM12029.isArray() ? clsM12029.equals(boolean[].class) ? "kotlin.BooleanArray" : clsM12029.equals(char[].class) ? "kotlin.CharArray" : clsM12029.equals(byte[].class) ? "kotlin.ByteArray" : clsM12029.equals(short[].class) ? "kotlin.ShortArray" : clsM12029.equals(int[].class) ? "kotlin.IntArray" : clsM12029.equals(float[].class) ? "kotlin.FloatArray" : clsM12029.equals(long[].class) ? "kotlin.LongArray" : clsM12029.equals(double[].class) ? "kotlin.DoubleArray" : "kotlin.Array" : (z && clsM12029.isPrimitive()) ? AbstractC6560.m12026((InterfaceC5092) interfaceC5091).getName() : clsM12029.getName()) + (this.f12962.isEmpty() ? "" : AbstractC4343.m8813(this.f12962, ", ", "<", ">", new C4206(this, i), 24)) + (mo8906() ? TypeDescription.Generic.OfWildcardType.SYMBOL : "");
     }
 
     @Override // kotlin.reflect.InterfaceC5086

@@ -10,10 +10,10 @@ import androidx.compose.ui.text.font.InterfaceC1996;
 import io.ktor.util.C4210;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
-import p176.AbstractC7736;
+import p176.AbstractC7740;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子苏兰哲楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0002\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/foundation/text/飘花落叶言子苏兰哲楪世;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/foundation/text/飘花落叶言子苏兰哲世楪;", "foundation"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final class C1000 extends AbstractC1736 {
@@ -51,7 +51,7 @@ final class C1000 extends AbstractC1736 {
             C0997.m1907(c0997, null, null, c2031M3762, 23);
             AbstractC1785.m3340(c0999);
         } else {
-            AbstractC7736.m13055("Min size state is not set.");
+            AbstractC7740.m13068("Min size state is not set.");
             C4210.m8612();
         }
     }

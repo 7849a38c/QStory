@@ -4,11 +4,11 @@ import java.util.List;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4818 implements InterfaceC6539 {
+public final class C4818 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final AnnotatedCallableKind f14034;
@@ -29,7 +29,7 @@ public final class C4818 implements InterfaceC6539 {
         this.f14034 = annotatedCallableKind;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         List listM8804;
         int i = this.f14037;

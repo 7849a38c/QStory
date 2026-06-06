@@ -8,10 +8,10 @@ import androidx.compose.runtime.C1389;
 import androidx.compose.runtime.InterfaceC1373;
 import androidx.compose.runtime.InterfaceC1395;
 import kotlin.C5175;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1905 extends AbstractC1881 {
 
@@ -36,9 +36,9 @@ public final class C1905 extends AbstractC1881 {
         return this.f5617;
     }
 
-    public final void setContent(InterfaceC6550 interfaceC6550) {
+    public final void setContent(InterfaceC6553 interfaceC6553) {
         this.f5617 = true;
-        ((AbstractC1347) this.f5618).setValue(interfaceC6550);
+        ((AbstractC1347) this.f5618).setValue(interfaceC6553);
         if (isAttachedToWindow() || getComposeViewContext$ui() != null) {
             m3486();
         }
@@ -56,12 +56,12 @@ public final class C1905 extends AbstractC1881 {
             i2 = i;
         }
         if (c1324.m2333(i2 & 1, (i2 & 3) != 2)) {
-            InterfaceC6550 interfaceC6550 = (InterfaceC6550) ((AbstractC1347) this.f5618).getValue();
-            if (interfaceC6550 == null) {
+            InterfaceC6553 interfaceC6553 = (InterfaceC6553) ((AbstractC1347) this.f5618).getValue();
+            if (interfaceC6553 == null) {
                 c1324.m2382(-1238823553);
             } else {
                 c1324.m2382(98585282);
-                interfaceC6550.invoke(c1324, 0);
+                interfaceC6553.invoke(c1324, 0);
             }
             c1324.m2367(false);
         } else {
@@ -69,13 +69,13 @@ public final class C1905 extends AbstractC1881 {
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new InterfaceC6550() { // from class: androidx.compose.ui.platform.ComposeView$Content$1
+            c1389M2365.f4033 = new InterfaceC6553() { // from class: androidx.compose.ui.platform.ComposeView$Content$1
                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                 {
                     super(2);
                 }
 
-                @Override // p052.InterfaceC6550
+                @Override // p052.InterfaceC6553
                 public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
                     invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
                     return C5175.f14739;

@@ -13,14 +13,14 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlin.jvm.internal.Ref$LongRef;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt", f = "DragGestureDetector.kt", l = {1159}, m = "drag-VnAYq1g", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt", f = "DragGestureDetector.kt", l = {1159}, m = "drag-VnAYq1g", v = 1)
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 176)
 final class DragGestureDetectorKt$drag$2 extends ContinuationImpl {
     Object L$0;
@@ -55,14 +55,14 @@ final class DragGestureDetectorKt$drag$2 extends ContinuationImpl {
             throw null;
         }
         if (i2 != 1) {
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         Ref$LongRef ref$LongRef = (Ref$LongRef) this.L$5;
         InterfaceC1633 interfaceC16332 = (InterfaceC1633) this.L$4;
-        InterfaceC6554 interfaceC6554 = (InterfaceC6554) this.L$3;
+        InterfaceC6557 interfaceC6557 = (InterfaceC6557) this.L$3;
         Orientation orientation = (Orientation) this.L$2;
-        InterfaceC6554 interfaceC65542 = (InterfaceC6554) this.L$1;
+        InterfaceC6557 interfaceC65572 = (InterfaceC6557) this.L$1;
         InterfaceC1633 interfaceC16333 = (InterfaceC1633) this.L$0;
         AbstractC5184.m10206(objM2989);
         do {
@@ -113,35 +113,35 @@ final class DragGestureDetectorKt$drag$2 extends ContinuationImpl {
                     }
                 } else {
                     long jM3021 = AbstractC1646.m3021(c16432, true);
-                    if ((orientation == null ? C7325.m12501(jM3021) : orientation == Orientation.Vertical ? Float.intBitsToFloat((int) (jM3021 & 4294967295L)) : Float.intBitsToFloat((int) (jM3021 >> 32))) == 0.0f) {
+                    if ((orientation == null ? C7328.m12500(jM3021) : orientation == Orientation.Vertical ? Float.intBitsToFloat((int) (jM3021 & 4294967295L)) : Float.intBitsToFloat((int) (jM3021 >> 32))) == 0.0f) {
                         interfaceC16332 = interfaceC1633;
                     }
                 }
                 this.L$0 = interfaceC16333;
-                this.L$1 = interfaceC65542;
+                this.L$1 = interfaceC65572;
                 this.L$2 = orientation;
-                this.L$3 = interfaceC6554;
+                this.L$3 = interfaceC6557;
                 this.L$4 = interfaceC16332;
                 this.L$5 = ref$LongRef;
                 this.label = 1;
                 objM2989 = ((C1621) interfaceC16332).m2989(PointerEventPass.Main, this);
             }
-            if (c16432 == null || ((Boolean) interfaceC6554.invoke(c16432)).booleanValue()) {
+            if (c16432 == null || ((Boolean) interfaceC6557.invoke(c16432)).booleanValue()) {
                 return c1643;
             }
             if (AbstractC1646.m3017(c16432)) {
                 return c16432;
             }
-            interfaceC65542.invoke(c16432);
+            interfaceC65572.invoke(c16432);
             long j = c16432.f4808;
             Ref$LongRef ref$LongRef2 = new Ref$LongRef();
             ref$LongRef2.element = j;
             ref$LongRef = ref$LongRef2;
             interfaceC16332 = interfaceC16333;
             this.L$0 = interfaceC16333;
-            this.L$1 = interfaceC65542;
+            this.L$1 = interfaceC65572;
             this.L$2 = orientation;
-            this.L$3 = interfaceC6554;
+            this.L$3 = interfaceC6557;
             this.L$4 = interfaceC16332;
             this.L$5 = ref$LongRef;
             this.label = 1;

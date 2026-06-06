@@ -3,10 +3,10 @@ package lin.xposed.hook.util.qq;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.Method;
 import java.util.concurrent.CompletableFuture;
-import p037.C6355;
+import p037.C6358;
 
 /* JADX INFO: renamed from: lin.xposed.hook.util.qq.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C5558 implements InvocationHandler {
 
@@ -29,9 +29,9 @@ public final /* synthetic */ class C5558 implements InvocationHandler {
             case 0:
                 return Hook_cookie.lambda$getPskey$0(completableFuture, obj, method, objArr);
             default:
-                int i2 = C6355.f17482;
+                int i2 = C6358.f17483;
                 String str = (String) objArr[0];
-                if (str == null || str.isEmpty() || !C6355.m11913(str)) {
+                if (str == null || str.isEmpty() || !C6358.m11912(str)) {
                     return null;
                 }
                 completableFuture.complete(str);

@@ -2,16 +2,16 @@ package kotlin.reflect.jvm.internal.impl.resolve;
 
 import kotlin.enums.AbstractC4363;
 import kotlin.enums.InterfaceC4364;
-import p066.C6874;
+import p066.C6877;
 
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
 /* JADX WARN: Unknown enum class pattern. Please report as an issue! */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ReturnValueStatus {
     private static final /* synthetic */ InterfaceC4364 $ENTRIES;
     private static final /* synthetic */ ReturnValueStatus[] $VALUES;
-    public static final C6874 Companion;
+    public static final C6877 Companion;
     public static final ReturnValueStatus MustUse = new ReturnValueStatus("MustUse", 0);
     public static final ReturnValueStatus ExplicitlyIgnorable = new ReturnValueStatus("ExplicitlyIgnorable", 1);
     public static final ReturnValueStatus Unspecified = new ReturnValueStatus("Unspecified", 2);
@@ -24,7 +24,7 @@ public final class ReturnValueStatus {
         ReturnValueStatus[] returnValueStatusArr$values = $values();
         $VALUES = returnValueStatusArr$values;
         $ENTRIES = AbstractC4363.m8876(returnValueStatusArr$values);
-        Companion = new C6874();
+        Companion = new C6877();
     }
 
     private ReturnValueStatus(String str, int i) {

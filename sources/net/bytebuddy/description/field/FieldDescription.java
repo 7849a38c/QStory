@@ -24,14 +24,14 @@ import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface FieldDescription extends ModifierReviewable.ForFieldDescription, DeclaredByType.WithMandatoryDeclaration, ByteCodeElement.Member, ByteCodeElement.TypeDependant<InDefinedShape, Token> {
 
     @AlwaysNull
     public static final Object NO_DEFAULT_VALUE = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedField extends InDefinedShape.AbstractBase {
         private transient /* synthetic */ AnnotationList declaredAnnotations;
         private final Field field;
@@ -80,14 +80,14 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface InGenericShape extends FieldDescription {
         @Override // net.bytebuddy.description.field.FieldDescription, net.bytebuddy.description.DeclaredByType.WithMandatoryDeclaration, net.bytebuddy.description.DeclaredByType
         @Nonnull
         TypeDescription.Generic getDeclaringType();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SignatureToken {
         private transient /* synthetic */ int hashCode;
         private final String name;
@@ -142,13 +142,13 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
 
     TypeDescription.Generic getType();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface InDefinedShape extends FieldDescription {
         @Override // net.bytebuddy.description.field.FieldDescription, net.bytebuddy.description.DeclaredByType.WithMandatoryDeclaration, net.bytebuddy.description.DeclaredByType
         @Nonnull
         TypeDescription getDeclaringType();
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class AbstractBase extends AbstractBase implements InDefinedShape {
             @Override // net.bytebuddy.description.ByteCodeElement.TypeDependant
             public InDefinedShape asDefined() {
@@ -157,7 +157,7 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Latent extends InDefinedShape.AbstractBase {
         private final List<? extends AnnotationDescription> declaredAnnotations;
         private final TypeDescription declaringType;
@@ -204,7 +204,7 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TypeSubstituting extends AbstractBase implements InGenericShape {
         private final TypeDescription.Generic declaringType;
         private final FieldDescription fieldDescription;
@@ -248,7 +248,7 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Token implements ByteCodeElement.Token<Token> {
         private final List<? extends AnnotationDescription> annotations;
         private transient /* synthetic */ int hashCode;
@@ -326,7 +326,7 @@ public interface FieldDescription extends ModifierReviewable.ForFieldDescription
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements FieldDescription {
         private transient /* synthetic */ int hashCode;
 

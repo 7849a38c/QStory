@@ -34,20 +34,20 @@ import java.util.LinkedHashMap;
 import java.util.UUID;
 import java.util.concurrent.atomic.AtomicInteger;
 import lin.xposed.hook.javaplugin.C5553;
-import p116.C7338;
-import p130.C7498;
-import p142.C7534;
-import p142.C7535;
-import p142.InterfaceC7533;
-import p160.AbstractC7631;
-import p160.C7630;
-import p392.AbstractC9121;
-import top.suzhelan.qstory.hook.item.C5880;
+import p116.C7341;
+import p130.C7501;
+import p142.C7537;
+import p142.C7538;
+import p142.InterfaceC7536;
+import p160.AbstractC7635;
+import p160.C7634;
+import p392.AbstractC9124;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public abstract class AbstractComponentCallbacksC2338 implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC2388, InterfaceC2421, InterfaceC2405, InterfaceC7533 {
+public abstract class AbstractComponentCallbacksC2338 implements ComponentCallbacks, View.OnCreateContextMenuListener, InterfaceC2388, InterfaceC2421, InterfaceC2405, InterfaceC7536 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
     public static final Object f6875 = new Object();
@@ -137,7 +137,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     public final ArrayList f6910;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
-    public C7534 f6911;
+    public C7537 f6911;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
     public C2428 f6912;
@@ -203,10 +203,10 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
             return;
         }
         AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = ((C2344) abstractC2333).f6941;
-        abstractComponentCallbacksC2338.f6911.m12731();
+        abstractComponentCallbacksC2338.f6911.m12730();
         AbstractC2435.m4520(abstractComponentCallbacksC2338);
         Bundle bundle = abstractComponentCallbacksC2338.f6906;
-        abstractComponentCallbacksC2338.f6911.m12730(bundle != null ? bundle.getBundle("registryState") : null);
+        abstractComponentCallbacksC2338.f6911.m12729(bundle != null ? bundle.getBundle("registryState") : null);
     }
 
     public final boolean equals(Object obj) {
@@ -214,7 +214,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
-    public final AbstractC7631 getDefaultViewModelCreationExtras() {
+    public final AbstractC7635 getDefaultViewModelCreationExtras() {
         Application application;
         Context applicationContext = m4425().getApplicationContext();
         while (true) {
@@ -231,8 +231,8 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (application == null && AbstractC2313.m4352(3)) {
             Log.d("FragmentManager", "Could not find Application instance from Context " + m4425().getApplicationContext() + ", you will not be able to use AndroidViewModel with the default ViewModelProvider.Factory");
         }
-        C7630 c7630 = new C7630(0);
-        LinkedHashMap linkedHashMap = c7630.f20727;
+        C7634 c7634 = new C7634(0);
+        LinkedHashMap linkedHashMap = c7634.f20729;
         if (application != null) {
             linkedHashMap.put(C2424.f7067, application);
         }
@@ -242,14 +242,14 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (bundle != null) {
             linkedHashMap.put(AbstractC2435.f7097, bundle);
         }
-        return c7630;
+        return c7634;
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
     public final InterfaceC2427 getDefaultViewModelProviderFactory() {
         Application application = null;
         if (this.f6897 == null) {
-            C5880.m11233("Can't access ViewModels from detached fragment");
+            C5919.m11250("Can't access ViewModels from detached fragment");
             return null;
         }
         if (this.f6912 == null) {
@@ -277,19 +277,19 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         return this.f6918;
     }
 
-    @Override // p142.InterfaceC7533
-    public final C7535 getSavedStateRegistry() {
-        return this.f6911.f20422;
+    @Override // p142.InterfaceC7536
+    public final C7538 getSavedStateRegistry() {
+        return this.f6911.f20423;
     }
 
     @Override // androidx.lifecycle.InterfaceC2421
     public final C2423 getViewModelStore() {
         if (this.f6897 == null) {
-            C5880.m11233("Can't access ViewModels from detached fragment");
+            C5919.m11250("Can't access ViewModels from detached fragment");
             return null;
         }
         if (m4430() == Lifecycle$State.INITIALIZED.ordinal()) {
-            C5880.m11233("Calling getViewModelStore() before a Fragment reaches onCreate() when using setMaxLifecycle(INITIALIZED) is not supported");
+            C5919.m11250("Calling getViewModelStore() before a Fragment reaches onCreate() when using setMaxLifecycle(INITIALIZED) is not supported");
             return null;
         }
         HashMap map = this.f6897.f6767.f6759;
@@ -353,7 +353,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (view != null) {
             return view;
         }
-        C5553.m10825(this, "Fragment ", " did not return a View from onCreateView() or this was called before onCreateView().");
+        C5553.m10826(this, "Fragment ", " did not return a View from onCreateView() or this was called before onCreateView().");
         return null;
     }
 
@@ -363,7 +363,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (contextM4431 != null) {
             return contextM4431;
         }
-        C5553.m10825(this, "Fragment ", " not attached to a context.");
+        C5553.m10826(this, "Fragment ", " not attached to a context.");
         return null;
     }
 
@@ -373,7 +373,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (fragmentActivityM4433 != null) {
             return fragmentActivityM4433;
         }
-        C5553.m10825(this, "Fragment ", " not attached to an activity.");
+        C5553.m10826(this, "Fragment ", " not attached to an activity.");
         return null;
     }
 
@@ -390,7 +390,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
                 this.f6914 = null;
                 return;
             } else {
-                C5880.m11233("Called getViewLifecycleOwner() but onCreateView() returned null");
+                C5919.m11250("Called getViewLifecycleOwner() but onCreateView() returned null");
                 return;
             }
         }
@@ -430,7 +430,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (abstractC2313 == null || !(abstractC2313.f6778 || abstractC2313.f6777)) {
             this.f6904 = bundle;
         } else {
-            C5880.m11233("Fragment already added and state has been saved");
+            C5919.m11250("Fragment already added and state has been saved");
         }
     }
 
@@ -454,7 +454,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (this.f6896 != null) {
             return this.f6895;
         }
-        C5553.m10825(this, "Fragment ", " has not been attached yet.");
+        C5553.m10826(this, "Fragment ", " has not been attached yet.");
         return null;
     }
 
@@ -483,7 +483,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public AbstractC9121 mo4435() {
+    public AbstractC9124 mo4435() {
         return new C2341(this);
     }
 
@@ -511,7 +511,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     public LayoutInflater mo4440(Bundle bundle) {
         C2319 c2319 = this.f6896;
         if (c2319 == null) {
-            C5880.m11233("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
+            C5919.m11250("onGetLayoutInflater() cannot be executed until the Fragment is attached to the FragmentManager.");
             return null;
         }
         FragmentActivity fragmentActivity = c2319.f6817;
@@ -585,7 +585,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
         if (abstractC2313 != null) {
             return abstractC2313;
         }
-        C5553.m10825(this, "Fragment ", " not associated with a fragment manager.");
+        C5553.m10826(this, "Fragment ", " not associated with a fragment manager.");
         return null;
     }
 
@@ -613,7 +613,7 @@ public abstract class AbstractComponentCallbacksC2338 implements ComponentCallba
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final void m4452() {
         this.f6918 = new C2386(this, true);
-        this.f6911 = new C7534(new C7498(this, new C7338(this, 4)));
+        this.f6911 = new C7537(new C7501(this, new C7341(this, 4)));
         this.f6912 = null;
         ArrayList arrayList = this.f6910;
         C2344 c2344 = this.f6909;

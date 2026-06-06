@@ -12,12 +12,12 @@ import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
-import p283.C8374;
 import p283.C8377;
-import p283.C8379;
+import p283.C8380;
+import p283.C8382;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2652 {
 
@@ -44,7 +44,7 @@ public final class C2652 {
         String str6;
         Method method;
         String str7;
-        C8377 c8377;
+        C8380 c8380;
         String str8;
         C2648 c26482;
         Variable[] variableArr2;
@@ -127,7 +127,7 @@ public final class C2652 {
         byte b = -1;
         if (callStack.top().getName().indexOf("$anon") > -1) {
             String strM5347 = AbstractC2661.m5347(callStack.top().getName());
-            arrayList3.add(new DelayedEvalBshMethod(strM5347, ((C2655) C2659.f7958.m13851(cls)).m5318(cls.getName(), AbstractC2661.m5351(This.CONTEXT_ARGS.get().get(strM5347))), callStack.top()));
+            arrayList3.add(new DelayedEvalBshMethod(strM5347, ((C2655) C2659.f7958.m13853(cls)).m5318(cls.getName(), AbstractC2661.m5351(This.CONTEXT_ARGS.get().get(strM5347))), callStack.top()));
         }
         int i10 = 0;
         while (i10 < bSHBlock2.jjtGetNumChildren()) {
@@ -232,19 +232,19 @@ public final class C2652 {
                     c = TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH;
                 }
                 strArr[clsArr2.length] = GeneratedClass.class.getName().replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/');
-                C8377 c83772 = new C8377();
+                C8380 c83802 = new C8380();
                 ClassGenerator$Type classGenerator$Type4 = ClassGenerator$Type.ENUM;
                 String str24 = c26483.f7923;
-                c83772.m13912(i12, c26483.f7922, classGenerator$Type3 == classGenerator$Type4 ? AbstractC0053.m156("Ljava/lang/Enum<", str24, ">;") : null, c26483.f7919, strArr);
-                C8377 c83773 = c83772;
+                c83802.m13914(i12, c26483.f7922, classGenerator$Type3 == classGenerator$Type4 ? AbstractC0053.m156("Ljava/lang/Enum<", str24, ">;") : null, c26483.f7919, strArr);
+                C8380 c83803 = c83802;
                 if (classGenerator$Type3 != ClassGenerator$Type.INTERFACE) {
                     str2 = null;
-                    C2648.m5302(This.Keys.BSHTHIS + str17, "Lbsh/This;", 1, null, c83773);
+                    C2648.m5302(This.Keys.BSHTHIS + str17, "Lbsh/This;", 1, null, c83803);
                 } else {
                     str2 = null;
                 }
-                C2648.m5302(This.Keys.BSHSTATIC + str17, "Lbsh/This;", 25, str2, c83773);
-                C2648.m5302("UUID", "Ljava/lang/String;", 25, str23, c83773);
+                C2648.m5302(This.Keys.BSHSTATIC + str17, "Lbsh/This;", 25, str2, c83803);
+                C2648.m5302("UUID", "Ljava/lang/String;", 25, str23, c83803);
                 Variable[] variableArr5 = c26483.f7925;
                 int length3 = variableArr5.length;
                 nameSpace = nameSpace7;
@@ -273,7 +273,7 @@ public final class C2652 {
                                 i6 = iM53062;
                                 str9 = typeDescriptor;
                             }
-                            C2648.m5302(variable.getName(), str9, i6, null, c83773);
+                            C2648.m5302(variable.getName(), str9, i6, null, c83803);
                         }
                     }
                     i15 = i16 + 1;
@@ -287,30 +287,30 @@ public final class C2652 {
                     c2648 = c26483;
                     delayedEvalBshMethodArr = delayedEvalBshMethodArr4;
                     str3 = "enum";
-                    C8374 c8374M13911 = c83773.m13911(9, "values", "()[" + str24);
-                    C2648.m5307(str26, str17, c8374M13911);
+                    C8377 c8377M13913 = c83803.m13913(9, "values", "()[" + str24);
+                    C2648.m5307(str26, str17, c8377M13913);
                     variableArr = variableArr5;
-                    c8374M13911.m13879(182, "bsh/This", "enumValues", "()[Ljava/lang/Object;");
-                    C2648.m5300("[" + str24, c8374M13911);
-                    c8374M13911.m13884();
-                    C8374 c8374M139112 = c83773.m13911(9, "valueOf", "(Ljava/lang/String;)" + str24);
-                    c8374M139112.m13883(C8379.m13922(0, str24.length(), str24));
-                    c8374M139112.m13880(25, 0);
+                    c8377M13913.m13881(182, "bsh/This", "enumValues", "()[Ljava/lang/Object;");
+                    C2648.m5300("[" + str24, c8377M13913);
+                    c8377M13913.m13886();
+                    C8377 c8377M139132 = c83803.m13913(9, "valueOf", "(Ljava/lang/String;)" + str24);
+                    c8377M139132.m13885(C8382.m13924(0, str24.length(), str24));
+                    c8377M139132.m13882(25, 0);
                     classGenerator$Type2 = classGenerator$Type5;
-                    c8374M139112.m13879(184, "java/lang/Enum", "valueOf", "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;");
-                    C2648.m5300(str24, c8374M139112);
-                    c8374M139112.m13884();
-                    C8374 c8374M139113 = c83773.m13911(2, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
-                    c8374M139113.m13880(25, 0);
-                    c8374M139113.m13880(25, 1);
-                    c8374M139113.m13880(21, 2);
-                    c8374M139113.m13879(183, "java/lang/Enum", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
-                    c8374M139113.m13880(25, 0);
-                    c8374M139113.m13883(str17);
-                    C2648.m5301(new String[0], false, c8374M139113);
-                    c8374M139113.m13879(184, "bsh/This", "initInstance", "(Lbsh/GeneratedClass;Ljava/lang/String;[Ljava/lang/Object;)V");
-                    c8374M139113.m13882(177);
-                    c8374M139113.m13884();
+                    c8377M139132.m13881(184, "java/lang/Enum", "valueOf", "(Ljava/lang/Class;Ljava/lang/String;)Ljava/lang/Enum;");
+                    C2648.m5300(str24, c8377M139132);
+                    c8377M139132.m13886();
+                    C8377 c8377M139133 = c83803.m13913(2, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
+                    c8377M139133.m13882(25, 0);
+                    c8377M139133.m13882(25, 1);
+                    c8377M139133.m13882(21, 2);
+                    c8377M139133.m13881(183, "java/lang/Enum", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
+                    c8377M139133.m13882(25, 0);
+                    c8377M139133.m13885(str17);
+                    C2648.m5301(new String[0], false, c8377M139133);
+                    c8377M139133.m13881(184, "bsh/This", "initInstance", "(Lbsh/GeneratedClass;Ljava/lang/String;[Ljava/lang/Object;)V");
+                    c8377M139133.m13884(177);
+                    c8377M139133.m13886();
                 } else {
                     delayedEvalBshMethodArr = delayedEvalBshMethodArr4;
                     c2648 = c26483;
@@ -318,10 +318,10 @@ public final class C2652 {
                     str3 = "enum";
                     variableArr = variableArr5;
                 }
-                C8374 c8374M139114 = c83773.m13911(8, MethodDescription.TYPE_INITIALIZER_INTERNAL_NAME, "()V");
-                c8374M139114.m13874(178, str26, "UUID", "Ljava/lang/String;");
-                c8374M139114.m13879(184, "bsh/This", "pullBshStatic", "(Ljava/lang/String;)Lbsh/This;");
-                c8374M139114.m13874(179, str26, This.Keys.BSHSTATIC + str17, "Lbsh/This;");
+                C8377 c8377M139134 = c83803.m13913(8, MethodDescription.TYPE_INITIALIZER_INTERNAL_NAME, "()V");
+                c8377M139134.m13876(178, str26, "UUID", "Ljava/lang/String;");
+                c8377M139134.m13881(184, "bsh/This", "pullBshStatic", "(Ljava/lang/String;)Lbsh/This;");
+                c8377M139134.m13876(179, str26, This.Keys.BSHSTATIC + str17, "Lbsh/This;");
                 if (classGenerator$Type3 == classGenerator$Type2) {
                     Variable[] variableArr6 = variableArr;
                     int length4 = variableArr6.length;
@@ -332,19 +332,19 @@ public final class C2652 {
                         String str27 = str3;
                         if (variable2.hasModifier(str27)) {
                             variableArr2 = variableArr6;
-                            c8374M139114.m13878(187, str26);
-                            c8374M139114.m13882(89);
-                            c8374M139114.m13883(variable2.getName());
+                            c8377M139134.m13880(187, str26);
+                            c8377M139134.m13884(89);
+                            c8377M139134.m13885(variable2.getName());
                             if (8 >= i17) {
                                 i4 = i17 + 1;
-                                c8374M139114.m13882(i17);
+                                c8377M139134.m13884(i17);
                             } else {
                                 i4 = i17 + 1;
-                                c8374M139114.m13881(16, i17 - 3);
+                                c8377M139134.m13883(16, i17 - 3);
                             }
                             i17 = i4;
-                            c8374M139114.m13879(183, str26, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
-                            c8374M139114.m13874(179, str26, variable2.getName(), str24);
+                            c8377M139134.m13881(183, str26, MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "(Ljava/lang/String;I)V");
+                            c8377M139134.m13876(179, str26, variable2.getName(), str24);
                         } else {
                             variableArr2 = variableArr6;
                         }
@@ -353,10 +353,10 @@ public final class C2652 {
                         str3 = str27;
                     }
                 }
-                c8374M139114.m13883(C8379.m13922(0, str24.length(), str24));
-                c8374M139114.m13879(184, "bsh/This", "initStatic", "(Ljava/lang/Class;)V");
-                c8374M139114.m13882(177);
-                c8374M139114.m13884();
+                c8377M139134.m13885(C8382.m13924(0, str24.length(), str24));
+                c8377M139134.m13881(184, "bsh/This", "initStatic", "(Ljava/lang/Class;)V");
+                c8377M139134.m13884(177);
+                c8377M139134.m13886();
                 DelayedEvalBshMethod[] delayedEvalBshMethodArr5 = delayedEvalBshMethodArr;
                 boolean z2 = false;
                 int i19 = 0;
@@ -370,7 +370,7 @@ public final class C2652 {
                             iM53063 |= 128;
                         }
                         c26482 = c2648;
-                        c26482.m5308(i19, delayedEvalBshMethodArr5[i19].getParamTypeDescriptors(), iM53063, c83773);
+                        c26482.m5308(i19, delayedEvalBshMethodArr5[i19].getParamTypeDescriptors(), iM53063, c83803);
                         z2 = true;
                     }
                     i19++;
@@ -380,7 +380,7 @@ public final class C2652 {
                 String str29 = str25;
                 C2648 c26484 = c2648;
                 if (classGenerator$Type3 == ClassGenerator$Type.CLASS && !z2) {
-                    c26484.m5308(-1, new String[0], 1, c83773);
+                    c26484.m5308(-1, new String[0], 1, c83803);
                 }
                 DelayedEvalBshMethod[] delayedEvalBshMethodArr6 = c26484.f7928;
                 int length5 = delayedEvalBshMethodArr6.length;
@@ -391,7 +391,7 @@ public final class C2652 {
                         delayedEvalBshMethodArr2 = delayedEvalBshMethodArr6;
                         i2 = length5;
                         str7 = str26;
-                        c8377 = c83773;
+                        c8380 = c83803;
                         i3 = i20;
                         str4 = str29;
                     } else {
@@ -413,22 +413,22 @@ public final class C2652 {
                         boolean z4 = i21 != 0;
                         String str30 = returnTypeDescriptor2 == null ? TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_DESCRIPTOR : returnTypeDescriptor2;
                         i3 = i20;
-                        C8374 c8374M139115 = c83773.m13911(iM53064, name, C2648.m5305(str30, paramTypeDescriptors));
+                        C8377 c8377M139135 = c83803.m13913(iM53064, name, C2648.m5305(str30, paramTypeDescriptors));
                         str4 = str29;
                         if ((iM53064 & 1024) == 0) {
                             if (z4 || classGenerator$Type3 == classGenerator$Type6) {
-                                C2648.m5307(str26, str17, c8374M139115);
+                                C2648.m5307(str26, str17, c8377M139135);
                             } else {
-                                c8374M139115.m13880(25, 0);
-                                c8374M139115.m13874(180, str26, This.Keys.BSHTHIS + str17, "Lbsh/This;");
+                                c8377M139135.m13882(25, 0);
+                                c8377M139135.m13876(180, str26, This.Keys.BSHTHIS + str17, "Lbsh/This;");
                             }
-                            c8374M139115.m13883(name);
-                            C2648.m5301(paramTypeDescriptors, z4, c8374M139115);
-                            c8374M139115.m13882(4);
-                            c8374M139115.m13879(182, "bsh/This", "invokeMethod", "(Ljava/lang/String;[Ljava/lang/Object;Z)Ljava/lang/Object;");
+                            c8377M139135.m13885(name);
+                            C2648.m5301(paramTypeDescriptors, z4, c8377M139135);
+                            c8377M139135.m13884(4);
+                            c8377M139135.m13881(182, "bsh/This", "invokeMethod", "(Ljava/lang/String;[Ljava/lang/Object;Z)Ljava/lang/Object;");
                             if (str30.equals("V")) {
-                                c8374M139115.m13882(87);
-                                c8374M139115.m13882(177);
+                                c8377M139135.m13884(87);
+                                c8377M139135.m13884(177);
                             } else if (str30.length() == 1) {
                                 int i22 = 172;
                                 if (str30.equals("Z")) {
@@ -459,14 +459,14 @@ public final class C2652 {
                                     str5 = "java/lang/Integer";
                                     str6 = "intValue";
                                 }
-                                c8374M139115.m13878(192, str5);
-                                c8374M139115.m13879(182, str5, str6, "()".concat(str30));
-                                c8374M139115.m13882(i22);
+                                c8377M139135.m13880(192, str5);
+                                c8377M139135.m13881(182, str5, str6, "()".concat(str30));
+                                c8377M139135.m13884(i22);
                             } else {
-                                c8374M139115.m13878(192, C2648.m5304(str30));
-                                c8374M139115.m13882(176);
+                                c8377M139135.m13880(192, C2648.m5304(str30));
+                                c8377M139135.m13884(176);
                             }
-                            c8374M139115.m13884();
+                            c8377M139135.m13886();
                         }
                         String name2 = delayedEvalBshMethod2.getName();
                         String[] paramTypeDescriptors2 = delayedEvalBshMethod2.getParamTypeDescriptors();
@@ -519,7 +519,7 @@ public final class C2652 {
                         }
                         if (method == null || z3) {
                             str7 = str26;
-                            c8377 = c83773;
+                            c8380 = c83803;
                         } else {
                             String name3 = delayedEvalBshMethod2.getName();
                             String returnTypeDescriptor3 = delayedEvalBshMethod2.getReturnTypeDescriptor();
@@ -528,8 +528,8 @@ public final class C2652 {
                                 returnTypeDescriptor3 = TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_DESCRIPTOR;
                             }
                             String strM5305 = C2648.m5305(returnTypeDescriptor3, paramTypeDescriptors3);
-                            C8374 c8374M139116 = c83773.m13911(1, "_bshSuper" + cls2.getSimpleName() + name3, strM5305);
-                            c8374M139116.m13880(25, 0);
+                            C8377 c8377M139136 = c83803.m13913(1, "_bshSuper" + cls2.getSimpleName() + name3, strM5305);
+                            c8377M139136.m13882(25, 0);
                             int length8 = paramTypeDescriptors3.length;
                             int i28 = 1;
                             int i29 = 0;
@@ -537,23 +537,23 @@ public final class C2652 {
                                 String str31 = str26;
                                 String str32 = paramTypeDescriptors3[i29];
                                 String[] strArr3 = paramTypeDescriptors3;
-                                C8377 c83774 = c83773;
+                                C8380 c83804 = c83803;
                                 if (str32.length() == 1) {
-                                    c8374M139116.m13880(21, i28);
+                                    c8377M139136.m13882(21, i28);
                                 } else {
-                                    c8374M139116.m13880(25, i28);
+                                    c8377M139136.m13882(25, i28);
                                 }
                                 i28 += (str32.equals("D") || str32.equals("J")) ? 2 : 1;
                                 i29++;
                                 str26 = str31;
                                 paramTypeDescriptors3 = strArr3;
-                                c83773 = c83774;
+                                c83803 = c83804;
                             }
                             str7 = str26;
-                            c8377 = c83773;
-                            c8374M139116.m13879(183, c26484.f7919, name3, strM5305);
-                            C2648.m5300(returnTypeDescriptor3, c8374M139116);
-                            c8374M139116.m13884();
+                            c8380 = c83803;
+                            c8377M139136.m13881(183, c26484.f7919, name3, strM5305);
+                            C2648.m5300(returnTypeDescriptor3, c8377M139136);
+                            c8377M139136.m13886();
                         }
                     }
                     i20 = i3 + 1;
@@ -562,14 +562,14 @@ public final class C2652 {
                     length5 = i2;
                     str26 = str7;
                     str29 = str4;
-                    c83773 = c8377;
+                    c83803 = c8380;
                 }
-                byte[] bArrM13913 = c83773.m13913();
+                byte[] bArrM13915 = c83803.m13915();
                 if (Interpreter.getSaveClasses() && (saveClassesDir = Interpreter.getSaveClassesDir()) != null) {
                     try {
                         FileOutputStream fileOutputStream = new FileOutputStream(saveClassesDir + "/" + str17 + ClassFileLocator.CLASS_FILE_EXTENSION);
                         try {
-                            fileOutputStream.write(bArrM13913);
+                            fileOutputStream.write(bArrM13915);
                             fileOutputStream.close();
                         } finally {
                         }
@@ -578,7 +578,7 @@ public final class C2652 {
                     }
                 }
                 str22 = str22;
-                clsMo5095 = c2659.mo5095(str22, bArrM13913);
+                clsMo5095 = c2659.mo5095(str22, bArrM13915);
                 Interpreter.debug("Define ", str22, " as ", clsMo5095);
             } else {
                 nameSpace = nameSpace7;

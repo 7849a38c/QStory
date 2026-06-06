@@ -20,10 +20,10 @@ import java.util.HashMap;
 import java.util.List;
 import java.util.function.Function;
 import java.util.function.Supplier;
-import p251.C8173;
+import p144.C7546;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2771 implements InterfaceC2787 {
 
@@ -215,15 +215,15 @@ public class C2771 implements InterfaceC2787 {
                     }
                 } catch (IllegalAccessException e2) {
                     e = e2;
-                    C8173.m13645("create instance error, ", cls, e);
+                    C7546.m12746("create instance error, ", cls, e);
                     objNewInstance = null;
                 } catch (InstantiationException e3) {
                     e = e3;
-                    C8173.m13645("create instance error, ", cls, e);
+                    C7546.m12746("create instance error, ", cls, e);
                     objNewInstance = null;
                 } catch (InvocationTargetException e4) {
                     e = e4;
-                    C8173.m13645("create instance error, ", cls, e);
+                    C7546.m12746("create instance error, ", cls, e);
                     objNewInstance = null;
                 }
             }

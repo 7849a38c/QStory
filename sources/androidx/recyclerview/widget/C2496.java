@@ -3,12 +3,12 @@ package androidx.recyclerview.widget;
 import androidx.compose.ui.graphics.vector.C1562;
 import com.bumptech.glide.AbstractC3065;
 import kotlin.text.AbstractC5143;
-import p005.C6105;
-import p005.InterfaceC6116;
-import p015.C6221;
+import p005.C6108;
+import p005.InterfaceC6119;
+import p015.C6224;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2496 {
 
@@ -21,10 +21,10 @@ public final class C2496 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final /* synthetic */ int f7475;
 
-    public C2496(C6105 c6105) {
+    public C2496(C6108 c6108) {
         this.f7475 = 2;
-        c6105.getClass();
-        this.f7473 = c6105;
+        c6108.getClass();
+        this.f7473 = c6108;
         this.f7474 = 262144L;
     }
 
@@ -41,10 +41,10 @@ public final class C2496 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C6221 m4940() {
+    public C6224 m4940() {
         C1562 c1562 = new C1562(6, false);
         while (true) {
-            String strMo11472 = ((InterfaceC6116) this.f7473).mo11472(this.f7474);
+            String strMo11472 = ((InterfaceC6119) this.f7473).mo11472(this.f7474);
             this.f7474 -= (long) strMo11472.length();
             if (strMo11472.length() == 0) {
                 return c1562.m2828();

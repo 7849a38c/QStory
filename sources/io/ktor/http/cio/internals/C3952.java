@@ -2,12 +2,12 @@ package io.ktor.http.cio.internals;
 
 import androidx.activity.AbstractC0053;
 import java.util.ArrayList;
-import p007.AbstractC6133;
-import p057.InterfaceC6847;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p057.InterfaceC6850;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.internals.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3952 implements CharSequence, Appendable {
 
@@ -30,12 +30,12 @@ public final class C3952 implements CharSequence, Appendable {
     public char[] f12166;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final InterfaceC6847 f12167;
+    public final InterfaceC6850 f12167;
 
     public C3952() {
-        InterfaceC6847 interfaceC6847 = AbstractC3950.f12160;
-        interfaceC6847.getClass();
-        this.f12167 = interfaceC6847;
+        InterfaceC6850 interfaceC6850 = AbstractC3950.f12160;
+        interfaceC6850.getClass();
+        this.f12167 = interfaceC6850;
     }
 
     @Override // java.lang.Appendable
@@ -64,13 +64,13 @@ public final class C3952 implements CharSequence, Appendable {
     @Override // java.lang.CharSequence
     public final char charAt(int i) {
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "index is negative: "));
+            C5919.m11253(AbstractC6136.m11556(i, "index is negative: "));
             return (char) 0;
         }
         if (i < this.f12164) {
             return m8349(i);
         }
-        C5880.m11232(AbstractC0053.m154(AbstractC0053.m148(i, "index ", " is not in range [0, "), this.f12164, ')'));
+        C5919.m11253(AbstractC0053.m154(AbstractC0053.m148(i, "index ", " is not in range [0, "), this.f12164, ')'));
         return (char) 0;
     }
 
@@ -114,13 +114,13 @@ public final class C3952 implements CharSequence, Appendable {
             throw new IllegalArgumentException(("startIndex (" + i + ") should be less or equal to endIndex (" + i2 + ')').toString());
         }
         if (i < 0) {
-            C5880.m11232(AbstractC6133.m11556(i, "startIndex is negative: "));
+            C5919.m11253(AbstractC6136.m11556(i, "startIndex is negative: "));
             return null;
         }
         if (i2 <= this.f12164) {
             return new C3953(this, i, i2);
         }
-        C5880.m11232(AbstractC0053.m154(AbstractC0053.m148(i2, "endIndex (", ") is greater than length ("), this.f12164, ')'));
+        C5919.m11253(AbstractC0053.m154(AbstractC0053.m148(i2, "endIndex (", ") is greater than length ("), this.f12164, ')'));
         return null;
     }
 
@@ -153,17 +153,17 @@ public final class C3952 implements CharSequence, Appendable {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final void m8347() {
         ArrayList arrayList = this.f12165;
-        InterfaceC6847 interfaceC6847 = this.f12167;
+        InterfaceC6850 interfaceC6850 = this.f12167;
         if (arrayList != null) {
             this.f12166 = null;
             int size = arrayList.size();
             for (int i = 0; i < size; i++) {
-                interfaceC6847.mo8344(arrayList.get(i));
+                interfaceC6850.mo8344(arrayList.get(i));
             }
         } else {
             char[] cArr = this.f12166;
             if (cArr != null) {
-                interfaceC6847.mo8344(cArr);
+                interfaceC6850.mo8344(cArr);
             }
             this.f12166 = null;
         }

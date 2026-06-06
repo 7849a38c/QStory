@@ -11,12 +11,12 @@ import java.io.InputStream;
 import java.nio.ByteOrder;
 import java.util.Arrays;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p007.AbstractC6133;
-import p376.C8975;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p376.C8978;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.compressors.deflate64.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5618 implements Closeable {
 
@@ -36,7 +36,7 @@ public final class C5618 implements Closeable {
     public AbstractC4921 f15491;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public C8975 f15492;
+    public C8978 f15492;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public boolean f15493;
@@ -66,15 +66,15 @@ public final class C5618 implements Closeable {
         C0190 c0190 = new C0190();
         c0190.f743 = new byte[65536];
         this.f15489 = c0190;
-        this.f15492 = new C8975(inputStream, ByteOrder.LITTLE_ENDIAN);
+        this.f15492 = new C8978(inputStream, ByteOrder.LITTLE_ENDIAN);
         this.f15490 = inputStream;
         this.f15491 = new C5620(8);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static int m10920(C8975 c8975, C2019 c2019) {
+    public static int m10921(C8978 c8978, C2019 c2019) {
         while (c2019 != null && c2019.f5957 == -1) {
-            c2019 = (C2019) (m10922(c8975, 1) == 0 ? c2019.f5956 : c2019.f5955);
+            c2019 = (C2019) (m10923(c8978, 1) == 0 ? c2019.f5956 : c2019.f5955);
         }
         if (c2019 != null) {
             return c2019.f5957;
@@ -83,12 +83,12 @@ public final class C5618 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static C2019 m10921(int[] iArr) {
+    public static C2019 m10922(int[] iArr) {
         int[] iArr2 = new int[65];
         int iMax = 0;
         for (int i : iArr) {
             if (i < 0 || i > 64) {
-                C5880.m11230(AbstractC0053.m161(i, "Invalid code ", " in literal table"));
+                C5919.m11249(AbstractC0053.m161(i, "Invalid code ", " in literal table"));
                 return null;
             }
             iMax = Math.max(iMax, i);
@@ -131,7 +131,7 @@ public final class C5618 implements Closeable {
                         c20192 = (C2019) c20192.f5955;
                     }
                     if (c20192 == null) {
-                        C5880.m11233("node doesn't exist in Huffman tree");
+                        C5919.m11250("node doesn't exist in Huffman tree");
                         return null;
                     }
                     i9--;
@@ -142,10 +142,10 @@ public final class C5618 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static long m10922(C8975 c8975, int i) throws IOException {
-        long jM14565 = c8975.m14565(i);
-        if (jM14565 != -1) {
-            return jM14565;
+    public static long m10923(C8978 c8978, int i) throws IOException {
+        long jM14567 = c8978.m14567(i);
+        if (jM14567 != -1) {
+            return jM14567;
         }
         throw new EOFException("Truncated Deflate64 Stream");
     }
@@ -157,52 +157,52 @@ public final class C5618 implements Closeable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int m10923(int i, byte[] bArr, int i2) {
-        C8975 c8975;
-        int iM10922;
-        long jM10922;
+    public final int m10924(int i, byte[] bArr, int i2) {
+        C8978 c8978;
+        int iM10923;
+        long jM10923;
         while (true) {
             if (this.f15493 && !this.f15491.mo9907()) {
                 return -1;
             }
             if (this.f15491.mo9905() == HuffmanState.INITIAL) {
                 boolean z = true;
-                this.f15493 = m10922(this.f15492, 1) == 1;
+                this.f15493 = m10923(this.f15492, 1) == 1;
                 int i3 = 2;
-                int iM109222 = (int) m10922(this.f15492, 2);
-                if (iM109222 == 0) {
-                    C8975 c89752 = this.f15492;
-                    int i4 = c89752.f25219 % 8;
+                int iM109232 = (int) m10923(this.f15492, 2);
+                if (iM109232 == 0) {
+                    C8978 c89782 = this.f15492;
+                    int i4 = c89782.f25221 % 8;
                     if (i4 > 0) {
-                        c89752.m14564(i4);
+                        c89782.m14566(i4);
                     }
-                    long jM109222 = m10922(this.f15492, 16);
-                    if ((65535 & (jM109222 ^ 65535)) != m10922(this.f15492, 16)) {
-                        C5880.m11233("Illegal LEN / NLEN values");
+                    long jM109232 = m10923(this.f15492, 16);
+                    if ((65535 & (jM109232 ^ 65535)) != m10923(this.f15492, 16)) {
+                        C5919.m11250("Illegal LEN / NLEN values");
                         return 0;
                     }
-                    this.f15491 = new C5619(this, jM109222);
-                } else if (iM109222 == 1) {
+                    this.f15491 = new C5619(this, jM109232);
+                } else if (iM109232 == 1) {
                     this.f15491 = new C5621(this, HuffmanState.FIXED_CODES, f15486, f15484);
                 } else {
-                    if (iM109222 != 2) {
-                        C5880.m11233(AbstractC6133.m11556(iM109222, "Unsupported compression: "));
+                    if (iM109232 != 2) {
+                        C5919.m11250(AbstractC6136.m11556(iM109232, "Unsupported compression: "));
                         return 0;
                     }
-                    int[][] iArr = {new int[(int) (m10922(this.f15492, 5) + 257)], new int[(int) (m10922(this.f15492, 5) + 1)]};
-                    C8975 c89753 = this.f15492;
+                    int[][] iArr = {new int[(int) (m10923(this.f15492, 5) + 257)], new int[(int) (m10923(this.f15492, 5) + 1)]};
+                    C8978 c89783 = this.f15492;
                     int[] iArr2 = iArr[0];
                     int[] iArr3 = iArr[1];
-                    int iM109223 = (int) (m10922(c89753, 4) + 4);
+                    int iM109233 = (int) (m10923(c89783, 4) + 4);
                     int[] iArr4 = new int[19];
                     int i5 = 0;
-                    while (i5 < iM109223) {
-                        iArr4[f15485[i5]] = (int) m10922(c89753, 3);
+                    while (i5 < iM109233) {
+                        iArr4[f15485[i5]] = (int) m10923(c89783, 3);
                         i5++;
                         z = z;
                     }
                     boolean z2 = z;
-                    C2019 c2019M10921 = m10921(iArr4);
+                    C2019 c2019M10922 = m10922(iArr4);
                     int length = iArr2.length + iArr3.length;
                     int[] iArr5 = new int[length];
                     int i6 = 0;
@@ -214,43 +214,43 @@ public final class C5618 implements Closeable {
                             i7--;
                             i6++;
                         } else {
-                            int iM10920 = m10920(c89753, c2019M10921);
-                            if (iM10920 >= 16) {
+                            int iM10921 = m10921(c89783, c2019M10922);
+                            if (iM10921 >= 16) {
                                 long j = 3;
-                                switch (iM10920) {
+                                switch (iM10921) {
                                     case 16:
-                                        c8975 = c89753;
-                                        iM10922 = (int) (m10922(c89753, i3) + 3);
+                                        c8978 = c89783;
+                                        iM10923 = (int) (m10923(c89783, i3) + 3);
                                         break;
                                     case 17:
-                                        jM10922 = m10922(c89753, 3);
-                                        i7 = (int) (jM10922 + j);
+                                        jM10923 = m10923(c89783, 3);
+                                        i7 = (int) (jM10923 + j);
                                         i8 = 0;
-                                        c8975 = c89753;
-                                        iM10922 = i7;
+                                        c8978 = c89783;
+                                        iM10923 = i7;
                                         break;
                                     case 18:
-                                        jM10922 = m10922(c89753, 7);
+                                        jM10923 = m10923(c89783, 7);
                                         j = 11;
-                                        i7 = (int) (jM10922 + j);
+                                        i7 = (int) (jM10923 + j);
                                         i8 = 0;
-                                        c8975 = c89753;
-                                        iM10922 = i7;
+                                        c8978 = c89783;
+                                        iM10923 = i7;
                                         break;
                                     default:
-                                        c8975 = c89753;
-                                        iM10922 = i7;
+                                        c8978 = c89783;
+                                        iM10923 = i7;
                                         break;
                                 }
                             } else {
-                                iArr5[i6] = iM10920;
-                                iM10922 = i7;
+                                iArr5[i6] = iM10921;
+                                iM10923 = i7;
                                 i6++;
-                                i8 = iM10920;
-                                c8975 = c89753;
+                                i8 = iM10921;
+                                c8978 = c89783;
                             }
-                            i7 = iM10922;
-                            c89753 = c8975;
+                            i7 = iM10923;
+                            c89783 = c8978;
                             i3 = 2;
                         }
                     }

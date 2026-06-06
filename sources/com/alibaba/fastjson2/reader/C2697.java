@@ -24,12 +24,12 @@ import java.util.Map;
 import java.util.Set;
 import java.util.TreeSet;
 import java.util.function.Function;
-import p251.C8173;
-import p355.C8890;
-import p383.AbstractC9029;
+import p144.C7546;
+import p330.C8796;
+import p383.AbstractC9032;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰世楪苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2697 implements InterfaceC2787 {
 
@@ -210,11 +210,11 @@ public final class C2697 implements InterfaceC2787 {
                 return set2;
             } catch (IllegalAccessException e) {
                 e = e;
-                C8890.m14523(AbstractC9029.m14588(cls, "Failed to get singleton of "), e);
+                C8796.m14449(AbstractC9032.m14590(cls, "Failed to get singleton of "), e);
                 return set;
             } catch (NoSuchFieldException e2) {
                 e = e2;
-                C8890.m14523(AbstractC9029.m14588(cls, "Failed to get singleton of "), e);
+                C8796.m14449(AbstractC9032.m14590(cls, "Failed to get singleton of "), e);
                 return set;
             }
         }
@@ -236,11 +236,11 @@ public final class C2697 implements InterfaceC2787 {
                 return list2;
             } catch (IllegalAccessException e) {
                 e = e;
-                C8890.m14523(AbstractC9029.m14588(cls, "Failed to get singleton of "), e);
+                C8796.m14449(AbstractC9032.m14590(cls, "Failed to get singleton of "), e);
                 return list;
             } catch (NoSuchFieldException e2) {
                 e = e2;
-                C8890.m14523(AbstractC9029.m14588(cls, "Failed to get singleton of "), e);
+                C8796.m14449(AbstractC9032.m14590(cls, "Failed to get singleton of "), e);
                 return list;
             }
         }
@@ -356,7 +356,7 @@ public final class C2697 implements InterfaceC2787 {
                         objMo5462 = this.f8195.mo5424((Collection) objMo5462, j);
                     } else if (!cls2.isInstance(objMo5462)) {
                         if (!Enum.class.isAssignableFrom(cls2)) {
-                            C8173.m13641("can not convert from ", cls, " to ", type);
+                            C7546.m12742("can not convert from ", cls, " to ", type);
                             return null;
                         }
                         if (this.f8195 == null) {
@@ -364,7 +364,7 @@ public final class C2697 implements InterfaceC2787 {
                         }
                         InterfaceC2787 interfaceC2787 = this.f8195;
                         if (!(interfaceC2787 instanceof C2736)) {
-                            C8173.m13641("can not convert from ", cls, " to ", type);
+                            C7546.m12742("can not convert from ", cls, " to ", type);
                             return null;
                         }
                         objMo5462 = ((C2736) interfaceC2787).m5490(AbstractC2859.m5729((String) objMo5462));

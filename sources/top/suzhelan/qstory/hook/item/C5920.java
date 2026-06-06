@@ -1,80 +1,64 @@
 package top.suzhelan.qstory.hook.item;
 
-import android.text.TextUtils;
-import androidx.appcompat.app.RunnableC0099;
-import androidx.fragment.app.RunnableC2346;
-import com.alibaba.fastjson2.InterfaceC2915;
-import com.alibaba.fastjson2.JSONObject;
+import android.content.Context;
 import com.bumptech.glide.AbstractC3056;
-import java.math.BigDecimal;
-import java.math.RoundingMode;
-import lin.xposed.hook.util.qq.QQEnvTool;
-import lin.xposed.hook.util.qq.QQNTSendMsgUtils;
-import lin.xposed.hook.util.qq.QQNTTroopTool;
-import lin.xposed.hook.util.qq.QQSessionUtils;
-import p007.AbstractC6133;
-import p010.AbstractC6151;
-import p028.C6298;
-import p337.C8805;
+import com.bumptech.glide.C3069;
+import de.robv.android.xposed.XposedBridge;
+import java.lang.reflect.Method;
+import kotlin.Metadata;
+import lin.xposed.hook.javaplugin.C5553;
+import net.bytebuddy.description.method.MethodDescription;
+import p009.InterfaceC6152;
+import p010.C6153;
+import p026.AbstractC6293;
+import p394.C9127;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C5920 {
+@Metadata(d1 = {"\u0000\u0010\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u00012\u00020\u0002B\u0007¢\u0006\u0004\b\u0003\u0010\u0004¨\u0006\u0005"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子楪哲苏世兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", "L飘花落叶言世兰子楪苏哲/飘花落叶言子楪世苏哲兰;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5920 extends AbstractC6293 implements InterfaceC6152 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ C8805 f16104;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public Method f16106;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C5919 f16105;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16106;
-
-    public /* synthetic */ C5920(C5919 c5919, C8805 c8805, int i) {
-        this.f16106 = i;
-        this.f16105 = c5919;
-        this.f16104 = c8805;
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC3056.m6668(-3937693744397288871L);
+        classLoader.getClass();
+        Method method = this.f16106;
+        if (method != null) {
+            XposedBridge.hookMethod(method, new C6153(new C5553(27)));
+        }
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m11258(String str) {
-        int i = this.f16106;
-        C8805 c8805 = this.f16104;
-        C5919 c5919 = this.f16105;
-        switch (i) {
-            case 0:
-                new Thread(new RunnableC2346(c5919, str, c8805, 4)).start();
-                break;
-            default:
-                JSONObject jSONObjectM6316 = InterfaceC2915.m6316(str);
-                if (jSONObjectM6316.getIntValue(AbstractC3056.m6668(-3540446104210656947L)) == 0) {
-                    String string = jSONObjectM6316.getJSONObject(AbstractC3056.m6668(-3540484376664231603L)).getString(AbstractC3056.m6668(-3540397704224198323L));
-                    String string2 = jSONObjectM6316.getJSONObject(AbstractC3056.m6668(-3540397678454394547L)).getString(AbstractC3056.m6668(-3540397626914786995L));
-                    String str2 = c8805.f24784;
-                    String strReplace = c8805.f24785.replace(AbstractC3056.m6668(-3540482418159144627L), AbstractC3056.m6668(-3540498958078201523L));
-                    String groupName = QQNTTroopTool.getGroupName(str2);
-                    String string3 = new BigDecimal(string2).divide(new BigDecimal(100)).setScale(2, RoundingMode.HALF_UP).toString();
-                    StringBuilder sb = new StringBuilder();
-                    AbstractC6133.m11544(-3540397596850015923L, sb, string3);
-                    AbstractC6133.m11544(-3540397519540604595L, sb, strReplace);
-                    AbstractC6133.m11544(-3540397506655702707L, sb, string);
-                    String strM11557 = AbstractC6133.m11557(-3540400212485099187L, sb, groupName);
-                    C6298 c6298 = c5919.f16103;
-                    String strM6668 = AbstractC3056.m6668(-3540396913950215859L);
-                    Boolean bool = Boolean.TRUE;
-                    if (((Boolean) c6298.m11807(bool, strM6668)).booleanValue()) {
-                        AbstractC6151.m11561(strM11557);
-                    }
-                    if (!TextUtils.isEmpty((CharSequence) c5919.f16103.m11807(null, AbstractC3056.m6668(-3540398726426414771L)))) {
-                        new Thread(new RunnableC0099(c5919, 6, str2)).start();
-                    }
-                    if (((Boolean) c5919.f16103.m11807(bool, AbstractC3056.m6668(-3540400182420328115L))).booleanValue()) {
-                        QQNTSendMsgUtils.sendText(QQSessionUtils.QQNT.getContact(1, QQEnvTool.getCurrentUin()), strM11557);
-                    }
-                    break;
-                }
-                break;
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937729551539635623L);
+    }
+
+    @Override // p009.InterfaceC6152
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final void mo11179(C3069 c3069) {
+        AbstractC3056.m6668(-3937729770582967719L);
+    }
+
+    @Override // p009.InterfaceC6152
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final void mo11180(C3069 c3069) {
+        AbstractC3056.m6668(-3937729770582967719L);
+        C9127 c9127 = new C9127();
+        c9127.m14689(AbstractC3056.m6668(-3937729663208785319L));
+        c9127.m14688(AbstractC3056.m6668(-3937729641733948839L));
+        Method methodM14693 = c9127.m14693();
+        Class<?> declaringClass = methodM14693 != null ? methodM14693.getDeclaringClass() : null;
+        if (declaringClass != null) {
+            C9127 c91272 = new C9127();
+            c91272.f25518 = declaringClass;
+            c91272.m14690(Context.class, String.class);
+            c91272.f25516 = String.class;
+            this.f16106 = c91272.m14693();
         }
     }
 }

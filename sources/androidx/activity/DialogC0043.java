@@ -15,25 +15,25 @@ import androidx.lifecycle.Lifecycle$Event;
 import com.davemorrissey.labs.subscaleview.R;
 import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
-import p116.C7338;
-import p130.C7498;
-import p142.C7534;
-import p142.C7535;
-import p142.InterfaceC7533;
-import p144.C7546;
-import p144.C7548;
-import p144.InterfaceC7545;
+import p116.C7341;
+import p130.C7501;
+import p142.C7537;
+import p142.C7538;
+import p142.InterfaceC7536;
+import p144.C7549;
+import p144.C7551;
+import p144.InterfaceC7548;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC0018, InterfaceC7545, InterfaceC7533 {
+public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC0018, InterfaceC7548, InterfaceC7536 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final InterfaceC5183 f90;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C7534 f91;
+    public final C7537 f91;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final InterfaceC5183 f92;
@@ -43,7 +43,7 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
 
     public DialogC0043(Context context, int i) {
         super(context, i);
-        this.f91 = new C7534(new C7498(this, new C7338(this, 4)));
+        this.f91 = new C7537(new C7501(this, new C7341(this, 4)));
         this.f92 = AbstractC5186.m10210(new C0051(this, 0));
         this.f90 = AbstractC5186.m10210(new C0051(this, 1));
     }
@@ -65,8 +65,8 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
         return m102();
     }
 
-    @Override // p144.InterfaceC7545
-    public final C7546 getNavigationEventDispatcher() {
+    @Override // p144.InterfaceC7548
+    public final C7549 getNavigationEventDispatcher() {
         return getOnBackPressedDispatcher().m27().f60;
     }
 
@@ -75,14 +75,14 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
         return (C0023) this.f90.getValue();
     }
 
-    @Override // p142.InterfaceC7533
-    public final C7535 getSavedStateRegistry() {
-        return this.f91.f20422;
+    @Override // p142.InterfaceC7536
+    public final C7538 getSavedStateRegistry() {
+        return this.f91.f20423;
     }
 
     @Override // android.app.Dialog
     public final void onBackPressed() {
-        ((C7548) this.f92.getValue()).m12748();
+        ((C7551) this.f92.getValue()).m12758();
     }
 
     @Override // android.app.Dialog
@@ -94,7 +94,7 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
             onBackInvokedDispatcher.getClass();
             onBackPressedDispatcher.m26(onBackInvokedDispatcher);
         }
-        this.f91.m12730(bundle);
+        this.f91.m12729(bundle);
         m102().m4489(Lifecycle$Event.ON_CREATE);
     }
 
@@ -102,7 +102,7 @@ public class DialogC0043 extends Dialog implements InterfaceC2388, InterfaceC001
     public final Bundle onSaveInstanceState() {
         Bundle bundleOnSaveInstanceState = super.onSaveInstanceState();
         bundleOnSaveInstanceState.getClass();
-        this.f91.m12729(bundleOnSaveInstanceState);
+        this.f91.m12728(bundleOnSaveInstanceState);
         return bundleOnSaveInstanceState;
     }
 

@@ -7,9 +7,9 @@ import com.android.dx.util.IntIterator;
 import java.util.ArrayList;
 import java.util.BitSet;
 import java.util.Iterator;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class SsaConverter {
     public static final boolean DEBUG = false;
@@ -68,7 +68,7 @@ public class SsaConverter {
     }
 
     private static boolean needsNewSuccessor(SsaBasicBlock ssaBasicBlock, SsaBasicBlock ssaBasicBlock2) {
-        SsaInsn ssaInsn = (SsaInsn) AbstractC6133.m11555(1, ssaBasicBlock.getInsns());
+        SsaInsn ssaInsn = (SsaInsn) AbstractC6136.m11555(1, ssaBasicBlock.getInsns());
         if (ssaBasicBlock.getSuccessors().cardinality() <= 1 || ssaBasicBlock2.getPredecessors().cardinality() <= 1) {
             return (ssaInsn.getResult() != null || ssaInsn.getSources().size() > 0) && ssaBasicBlock2.getPredecessors().cardinality() > 1;
         }

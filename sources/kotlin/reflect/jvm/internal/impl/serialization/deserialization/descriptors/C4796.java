@@ -27,15 +27,15 @@ import kotlin.reflect.jvm.internal.impl.storage.C4847;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.checker.AbstractC4860;
 import kotlin.reflect.jvm.internal.impl.types.checker.C4854;
-import p052.InterfaceC6554;
-import p070.InterfaceC6904;
-import p076.C6961;
-import p079.AbstractC6985;
-import p101.C7244;
-import p175.AbstractC7734;
+import p052.InterfaceC6557;
+import p070.InterfaceC6907;
+import p076.C6964;
+import p079.AbstractC6988;
+import p101.C7247;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4796 extends AbstractC4794 {
 
@@ -63,11 +63,11 @@ public final class C4796 extends AbstractC4794 {
         typeAliasList.getClass();
         List<Integer> nestedClassNameList = protoBuf$Class.getNestedClassNameList();
         nestedClassNameList.getClass();
-        InterfaceC6904 interfaceC6904 = c4800.f13990.f14057;
+        InterfaceC6907 interfaceC6907 = c4800.f13990.f14057;
         ArrayList arrayList = new ArrayList(AbstractC4344.m8832(nestedClassNameList, 10));
         Iterator<T> it = nestedClassNameList.iterator();
         while (it.hasNext()) {
-            arrayList.add(AbstractC7734.m13034(interfaceC6904, ((Number) it.next()).intValue()));
+            arrayList.add(AbstractC7738.m13047(interfaceC6907, ((Number) it.next()).intValue()));
         }
         int i = 0;
         super(c4823, functionList, propertyList, typeAliasList, new C4781(arrayList, i));
@@ -83,7 +83,7 @@ public final class C4796 extends AbstractC4794 {
         this.f13980 = new C4846(c48442, c47802);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7254, p101.InterfaceC7250
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7257, p101.InterfaceC7253
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final Collection mo9175(C4690 c4690, NoLookupLocation noLookupLocation) {
         c4690.getClass();
@@ -92,7 +92,7 @@ public final class C4796 extends AbstractC4794 {
         return super.mo9175(c4690, noLookupLocation);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7254, p101.InterfaceC7250
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7257, p101.InterfaceC7253
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final Collection mo9177(C4690 c4690, NoLookupLocation noLookupLocation) {
         c4690.getClass();
@@ -101,21 +101,21 @@ public final class C4796 extends AbstractC4794 {
         return super.mo9177(c4690, noLookupLocation);
     }
 
-    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7254, p101.InterfaceC7250
+    @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794, p101.AbstractC7257, p101.InterfaceC7253
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public final InterfaceC4476 mo9165(C4690 c4690, NoLookupLocation noLookupLocation) {
-        AbstractC6985 abstractC6985;
+        AbstractC6988 abstractC6988;
         c4690.getClass();
         noLookupLocation.getClass();
         m9545(c4690, noLookupLocation);
         C0325 c0325 = this.f13981.f13998;
-        return (c0325 == null || (abstractC6985 = (AbstractC6985) ((C4847) c0325.f1096).invoke(c4690)) == null) ? super.mo9165(c4690, noLookupLocation) : abstractC6985;
+        return (c0325 == null || (abstractC6988 = (AbstractC6988) ((C4847) c0325.f1096).invoke(c4690)) == null) ? super.mo9165(c4690, noLookupLocation) : abstractC6988;
     }
 
-    @Override // p101.AbstractC7254, p101.InterfaceC7250
+    @Override // p101.AbstractC7257, p101.InterfaceC7253
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Collection mo9179(C7244 c7244, InterfaceC6554 interfaceC6554) {
-        c7244.getClass();
+    public final Collection mo9179(C7247 c7247, InterfaceC6557 interfaceC6557) {
+        c7247.getClass();
         return (Collection) this.f13978.invoke();
     }
 
@@ -123,10 +123,10 @@ public final class C4796 extends AbstractC4794 {
     public final void m9545(C4690 c4690, NoLookupLocation noLookupLocation) {
         c4690.getClass();
         noLookupLocation.getClass();
-        C6961 c6961 = this.f13973.f14058.f14101;
-        c6961.getClass();
+        C6964 c6964 = this.f13973.f14058.f14101;
+        c6964.getClass();
         this.f13981.getClass();
-        if (c6961 == C6961.f18658) {
+        if (c6964 == C6964.f18659) {
             return;
         }
         noLookupLocation.getLocation();
@@ -188,7 +188,7 @@ public final class C4796 extends AbstractC4794 {
     /* JADX WARN: Type inference failed for: r0v4, types: [java.util.ArrayList] */
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
-    public final void mo9540(ArrayList arrayList, InterfaceC6554 interfaceC6554) {
+    public final void mo9540(ArrayList arrayList, InterfaceC6557 interfaceC6557) {
         ?? arrayList2;
         C0325 c0325 = this.f13981.f13998;
         if (c0325 != null) {
@@ -196,9 +196,9 @@ public final class C4796 extends AbstractC4794 {
             arrayList2 = new ArrayList();
             for (C4690 c4690 : setKeySet) {
                 c4690.getClass();
-                AbstractC6985 abstractC6985 = (AbstractC6985) ((C4847) c0325.f1096).invoke(c4690);
-                if (abstractC6985 != null) {
-                    arrayList2.add(abstractC6985);
+                AbstractC6988 abstractC6988 = (AbstractC6988) ((C4847) c0325.f1096).invoke(c4690);
+                if (abstractC6988 != null) {
+                    arrayList2.add(abstractC6988);
                 }
             }
         } else {
@@ -220,7 +220,7 @@ public final class C4796 extends AbstractC4794 {
             arrayList2.addAll(((AbstractC4881) it.next()).mo9734().mo9177(c4690, NoLookupLocation.FOR_ALREADY_TRACKED));
         }
         ArrayList arrayList3 = new ArrayList(arrayList);
-        ((C4854) this.f13973.f14058.f14093).f14132.m12126(c4690, arrayList2, arrayList3, this.f13981, new C4797(arrayList, 0));
+        ((C4854) this.f13973.f14058.f14093).f14132.m12125(c4690, arrayList2, arrayList3, this.f13981, new C4797(arrayList, 0));
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.AbstractC4794
@@ -242,6 +242,6 @@ public final class C4796 extends AbstractC4794 {
         C4823 c4823 = this.f13973;
         arrayList.addAll(c4823.f14058.f14091.mo8970(c4690, this.f13981));
         ArrayList arrayList3 = new ArrayList(arrayList);
-        ((C4854) c4823.f14058.f14093).f14132.m12126(c4690, arrayList2, arrayList3, this.f13981, new C4797(arrayList, 0));
+        ((C4854) c4823.f14058.f14093).f14132.m12125(c4690, arrayList2, arrayList3, this.f13981, new C4797(arrayList, 0));
     }
 }

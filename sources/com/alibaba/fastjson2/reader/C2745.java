@@ -16,13 +16,13 @@ import java.util.Set;
 import java.util.function.BiFunction;
 import java.util.function.Function;
 import net.bytebuddy.description.method.ParameterDescription;
-import p007.AbstractC6133;
-import p251.C8173;
-import p278.C8359;
-import p297.AbstractC8596;
+import p007.AbstractC6136;
+import p144.C7546;
+import p278.C8362;
+import p297.AbstractC8599;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2745 implements Function {
 
@@ -73,7 +73,7 @@ public final class C2745 implements Function {
             }
             String name = i < strArr.length ? strArr[i] : parameterArr[i].getName();
             if (name == null) {
-                name = AbstractC6133.m11556(i, ParameterDescription.NAME_PREFIX);
+                name = AbstractC6136.m11556(i, ParameterDescription.NAME_PREFIX);
             }
             this.f8392[i] = AbstractC2859.m5729(name);
             i++;
@@ -87,28 +87,28 @@ public final class C2745 implements Function {
             for (int i2 = 0; i2 < size; i2++) {
                 Constructor constructor3 = (Constructor) arrayList.get(i2);
                 constructor3.setAccessible(true);
-                String[] strArrM14196 = AbstractC8596.m14196(constructor3);
+                String[] strArrM14198 = AbstractC8599.m14198(constructor3);
                 Parameter[] parameters2 = constructor3.getParameters();
-                C8359 c8359 = new C8359();
+                C8362 c8362 = new C8362();
                 C2801 c2801M6329 = AbstractC2932.m6329();
-                for (int i3 = 0; i3 < parameters2.length && i3 < strArrM14196.length; i3++) {
-                    c8359.m13846();
-                    c2801M6329.m5578(c8359, constructor3.getDeclaringClass(), constructor3, i3, parameters2[i3]);
-                    String str = c8359.f23048;
+                for (int i3 = 0; i3 < parameters2.length && i3 < strArrM14198.length; i3++) {
+                    c8362.m13848();
+                    c2801M6329.m5578(c8362, constructor3.getDeclaringClass(), constructor3, i3, parameters2[i3]);
+                    String str = c8362.f23050;
                     if (str != null) {
-                        strArrM14196[i3] = str;
+                        strArrM14198[i3] = str;
                     }
                 }
-                long[] jArr = new long[strArrM14196.length];
+                long[] jArr = new long[strArrM14198.length];
                 Type[] genericParameterTypes = constructor3.getGenericParameterTypes();
-                HashSet hashSet = new HashSet(strArrM14196.length);
-                for (int i4 = 0; i4 < strArrM14196.length; i4++) {
-                    long jM5729 = AbstractC2859.m5729(strArrM14196[i4]);
+                HashSet hashSet = new HashSet(strArrM14198.length);
+                for (int i4 = 0; i4 < strArrM14198.length; i4++) {
+                    long jM5729 = AbstractC2859.m5729(strArrM14198[i4]);
                     jArr[i4] = jM5729;
                     hashSet.add(Long.valueOf(jM5729));
                 }
                 this.f8393.put(hashSet, constructor3);
-                this.f8390.put(hashSet, strArrM14196);
+                this.f8390.put(hashSet, strArrM14198);
                 this.f8391.put(hashSet, jArr);
                 this.f8387.put(hashSet, genericParameterTypes);
             }
@@ -149,7 +149,7 @@ public final class C2745 implements Function {
                         try {
                             return constructor.newInstance(objArr);
                         } catch (IllegalAccessException | IllegalArgumentException | InstantiationException | InvocationTargetException e) {
-                            C8173.m13645("invoke constructor error, ", constructor, e);
+                            C7546.m12746("invoke constructor error, ", constructor, e);
                             return null;
                         }
                     }
@@ -238,7 +238,7 @@ public final class C2745 implements Function {
         try {
             return constructor2.newInstance(objArr2);
         } catch (IllegalAccessException | IllegalArgumentException | InstantiationException | InvocationTargetException e2) {
-            C8173.m13645("invoke constructor error, ", constructor2, e2);
+            C7546.m12746("invoke constructor error, ", constructor2, e2);
             return null;
         }
     }

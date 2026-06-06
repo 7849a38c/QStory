@@ -5,11 +5,11 @@ import java.util.ArrayList;
 import java.util.Collection;
 import kotlin.collections.AbstractC4343;
 import kotlin.reflect.InterfaceC5087;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏兰世楪哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5042 implements InterfaceC6539 {
+public final class C5042 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C5044 f14531;
@@ -22,7 +22,7 @@ public final class C5042 implements InterfaceC6539 {
         this.f14531 = c5044;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14532;
         C5044 c5044 = this.f14531;

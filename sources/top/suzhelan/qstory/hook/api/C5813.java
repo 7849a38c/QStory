@@ -4,7 +4,7 @@ import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XC_MethodHook;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.api.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5813 extends XC_MethodHook {
 
@@ -31,14 +31,14 @@ public final class C5813 extends XC_MethodHook {
     public final void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
         int i = this.f15940;
         C5812 c5812 = this.f15939;
-        AbstractC3056.m6668(-3540643140130328243L);
+        AbstractC3056.m6668(-3937697365054719399L);
         methodHookParam.getClass();
         switch (i) {
             case 0:
-                C5812.m11172(c5812, methodHookParam);
+                C5812.m11173(c5812, methodHookParam);
                 break;
             default:
-                C5812.m11172(c5812, methodHookParam);
+                C5812.m11173(c5812, methodHookParam);
                 break;
         }
     }

@@ -10,7 +10,7 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5143;
 
 /* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5861 extends XC_MethodHook {
 
@@ -28,18 +28,18 @@ public final class C5861 extends XC_MethodHook {
     public void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) throws IllegalAccessException {
         switch (this.f16017) {
             case 1:
-                AbstractC3056.m6668(-3540643140130328243L);
+                AbstractC3056.m6668(-3937697365054719399L);
                 methodHookParam.getClass();
                 beforeHookedMethod(methodHookParam);
                 Object obj = methodHookParam.args[0];
-                AbstractC3056.m6668(-3540579772182843059L);
+                AbstractC3056.m6668(-3937776942208779687L);
                 obj.getClass();
                 String absolutePath = ((File) obj).getAbsolutePath();
-                AbstractC3056.m6668(-3540580090010422963L);
+                AbstractC3056.m6668(-3937776744640284071L);
                 absolutePath.getClass();
-                if (AbstractC5143.m10171(absolutePath, AbstractC3056.m6668(-3540599279924301491L), false)) {
+                if (AbstractC5143.m10171(absolutePath, AbstractC3056.m6668(-3937792704738756007L), false)) {
                     Field[] declaredFields = this.f16016.getDeclaredFields();
-                    AbstractC3056.m6668(-3540638097838722739L);
+                    AbstractC3056.m6668(-3937756103027459495L);
                     declaredFields.getClass();
                     for (Field field : declaredFields) {
                         field.setAccessible(true);
@@ -48,10 +48,10 @@ public final class C5861 extends XC_MethodHook {
                             ArrayList arrayList = obj2 instanceof ArrayList ? (ArrayList) obj2 : null;
                             if (arrayList != null) {
                                 Iterator it = arrayList.iterator();
-                                AbstractC3056.m6668(-3540419780356099763L);
+                                AbstractC3056.m6668(-3937693916195980711L);
                                 it.getClass();
                                 while (it.hasNext()) {
-                                    if (AbstractC5143.m10171(it.next().toString(), AbstractC3056.m6668(-3540518878136520371L), false)) {
+                                    if (AbstractC5143.m10171(it.next().toString(), AbstractC3056.m6668(-3937577501107422631L), false)) {
                                         it.remove();
                                     }
                                 }
@@ -69,7 +69,7 @@ public final class C5861 extends XC_MethodHook {
     public void beforeHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
         switch (this.f16017) {
             case 0:
-                AbstractC3056.m6668(-3540643140130328243L);
+                AbstractC3056.m6668(-3937697365054719399L);
                 methodHookParam.getClass();
                 int length = methodHookParam.args.length;
                 for (int i = 0; i < length; i++) {

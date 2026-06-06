@@ -1,13 +1,13 @@
 package kotlin.reflect.jvm.internal;
 
 import java.lang.ref.SoftReference;
-import p052.InterfaceC6539;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C5073 implements InterfaceC6539 {
+public final class C5073 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public static final C5068 f14623 = new C5068();
@@ -16,21 +16,21 @@ public final class C5073 implements InterfaceC6539 {
     public volatile SoftReference f14624;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final InterfaceC6539 f14625;
+    public final InterfaceC6542 f14625;
 
-    public C5073(InterfaceC6539 interfaceC6539, Object obj) {
-        if (interfaceC6539 == null) {
-            C5880.m11230("Argument for @NotNull parameter 'initializer' of kotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal.<init> must not be null");
+    public C5073(InterfaceC6542 interfaceC6542, Object obj) {
+        if (interfaceC6542 == null) {
+            C5919.m11249("Argument for @NotNull parameter 'initializer' of kotlin/reflect/jvm/internal/ReflectProperties$LazySoftVal.<init> must not be null");
             throw null;
         }
         this.f14624 = null;
-        this.f14625 = interfaceC6539;
+        this.f14625 = interfaceC6542;
         if (obj != null) {
             this.f14624 = new SoftReference(obj);
         }
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         Object obj;
         Object obj2 = f14623;

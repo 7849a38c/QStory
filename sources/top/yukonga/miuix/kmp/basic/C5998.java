@@ -1,43 +1,38 @@
 package top.yukonga.miuix.kmp.basic;
 
-import androidx.compose.foundation.layout.C0666;
-import androidx.compose.foundation.layout.InterfaceC0664;
-import androidx.compose.runtime.AbstractC1347;
-import androidx.compose.runtime.AbstractC1367;
-import androidx.compose.runtime.InterfaceC1395;
-import androidx.compose.ui.unit.LayoutDirection;
+import androidx.compose.runtime.C1358;
+import p052.InterfaceC6542;
 
-/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-public final class C5998 implements InterfaceC0664 {
+/* JADX INFO: renamed from: top.yukonga.miuix.kmp.basic.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final /* synthetic */ class C5998 implements InterfaceC6542 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC1395 f16381 = AbstractC1367.m2465(new C0666(0.0f, 0.0f, 0.0f, 0.0f));
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final /* synthetic */ int f16379;
 
-    @Override // androidx.compose.foundation.layout.InterfaceC0664
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final float mo1451() {
-        return ((InterfaceC0664) ((AbstractC1347) this.f16381).getValue()).mo1451();
+    public /* synthetic */ C5998(int i) {
+        this.f16379 = i;
     }
 
-    @Override // androidx.compose.foundation.layout.InterfaceC0664
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final float mo1452(LayoutDirection layoutDirection) {
-        layoutDirection.getClass();
-        return ((InterfaceC0664) ((AbstractC1347) this.f16381).getValue()).mo1452(layoutDirection);
-    }
-
-    @Override // androidx.compose.foundation.layout.InterfaceC0664
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final float mo1453(LayoutDirection layoutDirection) {
-        layoutDirection.getClass();
-        return ((InterfaceC0664) ((AbstractC1347) this.f16381).getValue()).mo1453(layoutDirection);
-    }
-
-    @Override // androidx.compose.foundation.layout.InterfaceC0664
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final float mo1454() {
-        return ((InterfaceC0664) ((AbstractC1347) this.f16381).getValue()).mo1454();
+    @Override // p052.InterfaceC6542
+    public final Object invoke() {
+        switch (this.f16379) {
+            case 0:
+                return Double.valueOf(null.m11320());
+            case 1:
+                return NavigationBarDisplayMode.IconAndText;
+            case 2:
+                return FloatingNavigationBarDisplayMode.IconOnly;
+            case 3:
+                return NavigationRailDisplayMode.IconAndText;
+            case 4:
+                C1358 c1358 = AbstractC6012.f16431;
+                return null;
+            case 5:
+                return Boolean.TRUE;
+            default:
+                return new C6028(-3.4028235E38f, 0.0f, 0.0f);
+        }
     }
 }

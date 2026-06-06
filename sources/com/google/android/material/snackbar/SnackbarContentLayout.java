@@ -7,10 +7,10 @@ import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.davemorrissey.labs.subscaleview.R;
-import p175.AbstractC7734;
-import p317.AbstractC8677;
+import p175.AbstractC7738;
+import p317.AbstractC8680;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class SnackbarContentLayout extends LinearLayout {
 
@@ -28,7 +28,7 @@ public class SnackbarContentLayout extends LinearLayout {
 
     public SnackbarContentLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
-        AbstractC7734.m13014(context, R.attr.motionEasingEmphasizedInterpolator, AbstractC8677.f24473);
+        AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24475);
     }
 
     public Button getActionView() {

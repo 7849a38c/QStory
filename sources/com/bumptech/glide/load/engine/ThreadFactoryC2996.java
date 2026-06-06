@@ -2,10 +2,10 @@ package com.bumptech.glide.load.engine;
 
 import androidx.appcompat.app.RunnableC0062;
 import java.util.concurrent.ThreadFactory;
-import p153.C7599;
+import p153.C7603;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ThreadFactoryC2996 implements ThreadFactory {
 
@@ -22,7 +22,7 @@ public final class ThreadFactoryC2996 implements ThreadFactory {
             case 0:
                 return new Thread(new RunnableC0062(runnable, 7), "glide-active-resources");
             default:
-                return new C7599(runnable);
+                return new C7603(runnable);
         }
     }
 }

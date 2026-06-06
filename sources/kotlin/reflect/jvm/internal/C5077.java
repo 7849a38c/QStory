@@ -58,14 +58,14 @@ import kotlin.reflect.jvm.internal.types.C4926;
 import kotlin.reflect.jvm.internal.types.C4937;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.AbstractC6133;
-import p066.AbstractC6866;
-import p079.AbstractC6985;
-import p251.AbstractC8170;
-import p316.C8672;
+import p007.AbstractC6136;
+import p066.AbstractC6869;
+import p079.AbstractC6988;
+import p251.AbstractC8174;
+import p316.C8675;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言楪子苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5077 extends C4396 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
@@ -106,35 +106,35 @@ public class C5077 extends C4396 {
             String str = C4409.f12983;
             C4686 c4686M8957 = C4409.m8957(new C4685(strMo8895));
             if (c4686M8957 != null) {
-                return new C4926(c4926.f14269, c4926.f14270, c4926.f14264, c4926.f14263, c4926.f14267, c4926.f14268, c4926.f14265, c4926.f14266, C8672.m14361((InterfaceC5092) interfaceC5091, c4686M8957), null);
+                return new C4926(c4926.f14269, c4926.f14270, c4926.f14264, c4926.f14263, c4926.f14267, c4926.f14268, c4926.f14265, c4926.f14266, C8675.m14363((InterfaceC5092) interfaceC5091, c4686M8957), null);
             }
             C4210.m8614(interfaceC5086, "Not a readonly collection: ");
             return null;
         }
         AbstractC4881 abstractC4881 = ((C4937) interfaceC5086).f14292;
         if (!(abstractC4881 instanceof AbstractC4877)) {
-            C5553.m10814(interfaceC5086, "Non-simple type cannot be a mutable collection type: ");
+            C5553.m10815(interfaceC5086, "Non-simple type cannot be a mutable collection type: ");
             return null;
         }
         InterfaceC4476 interfaceC4476Mo9221 = abstractC4881.mo9732().mo9221();
-        AbstractC6985 abstractC6985 = interfaceC4476Mo9221 instanceof AbstractC6985 ? (AbstractC6985) interfaceC4476Mo9221 : null;
-        if (abstractC6985 == null) {
+        AbstractC6988 abstractC6988 = interfaceC4476Mo9221 instanceof AbstractC6988 ? (AbstractC6988) interfaceC4476Mo9221 : null;
+        if (abstractC6988 == null) {
             C4210.m8614(interfaceC5086, "Non-class type cannot be a mutable collection type: ");
             return null;
         }
         AbstractC4877 abstractC4877 = (AbstractC4877) abstractC4881;
         String str2 = C4409.f12983;
         int i = AbstractC4772.f13905;
-        C4685 c4685M12074 = AbstractC6866.m12074(abstractC6985);
-        c4685M12074.getClass();
-        C4686 c4686M89572 = C4409.m8957(c4685M12074);
+        C4685 c4685M12073 = AbstractC6869.m12073(abstractC6988);
+        c4685M12073.getClass();
+        C4686 c4686M89572 = C4409.m8957(c4685M12073);
         if (c4686M89572 == null) {
-            C4210.m8614(abstractC6985, "Not a readonly collection: ");
+            C4210.m8614(abstractC6988, "Not a readonly collection: ");
             return null;
         }
-        AbstractC6985 abstractC6985M11997 = AbstractC4772.m9509(abstractC6985).m11997(c4686M89572);
-        abstractC6985M11997.getClass();
-        InterfaceC4872 interfaceC4872Mo9011 = abstractC6985M11997.mo9011();
+        AbstractC6988 abstractC6988M11996 = AbstractC4772.m9509(abstractC6988).m11996(c4686M89572);
+        abstractC6988M11996.getClass();
+        InterfaceC4872 interfaceC4872Mo9011 = abstractC6988M11996.mo9011();
         interfaceC4872Mo9011.getClass();
         C4873 c4873Mo9733 = abstractC4877.mo9733();
         List listMo9736 = abstractC4877.mo9736();
@@ -179,7 +179,7 @@ public class C5077 extends C4396 {
                         for (Object obj : iterable) {
                             C4529 c4529 = (C4529) obj;
                             c4529.getClass();
-                            if (String.valueOf(AbstractC8170.m13604(c4529).f18954).equals(signature)) {
+                            if (String.valueOf(AbstractC8174.m13616(c4529).f18955).equals(signature)) {
                                 arrayList.add(obj);
                             }
                         }
@@ -208,7 +208,7 @@ public class C5077 extends C4396 {
                 ArrayList arrayList2 = new ArrayList();
                 for (Object obj2 : arrayListM9974) {
                     C4537 c4537 = (C4537) obj2;
-                    if (AbstractC4394.m8917(c4537.f13232, name) && String.valueOf(AbstractC8170.m13605(c4537).f18952).equals(signature)) {
+                    if (AbstractC4394.m8917(c4537.f13232, name) && String.valueOf(AbstractC8174.m13617(c4537).f18953).equals(signature)) {
                         arrayList2.add(obj2);
                     }
                 }
@@ -216,7 +216,7 @@ public class C5077 extends C4396 {
                     return new C4975(abstractC5002M10087, signature, functionReference.getBoundReceiver(), (C4537) AbstractC4343.m8818(arrayList2));
                 }
                 String strM88132 = AbstractC4343.m8813(c4991.m9974(), "\n", null, null, C5015.f14463, 30);
-                StringBuilder sbM11551 = AbstractC6133.m11551("Function '", name, "' (JVM signature: ", signature, ") not resolved in ");
+                StringBuilder sbM11551 = AbstractC6136.m11551("Function '", name, "' (JVM signature: ", signature, ") not resolved in ");
                 sbM11551.append(abstractC5002M10087);
                 sbM11551.append(':');
                 sbM11551.append(strM88132.length() == 0 ? " no members found" : " several matching members found:\n".concat(strM88132));

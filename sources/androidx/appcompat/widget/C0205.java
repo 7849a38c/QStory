@@ -2,12 +2,12 @@ package androidx.appcompat.widget;
 
 import android.view.View;
 import androidx.appcompat.view.menu.ActionMenuItemView;
-import p190.AbstractC7778;
-import p190.InterfaceC7772;
-import p190.InterfaceC7796;
+import p190.AbstractC7782;
+import p190.InterfaceC7776;
+import p190.InterfaceC7800;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0205 extends AbstractViewOnTouchListenerC0164 {
 
@@ -42,7 +42,7 @@ public final class C0205 extends AbstractViewOnTouchListenerC0164 {
     @Override // androidx.appcompat.widget.AbstractViewOnTouchListenerC0164
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public final boolean mo525() {
-        InterfaceC7772 interfaceC7772Mo526;
+        InterfaceC7776 interfaceC7776Mo526;
         int i = this.f807;
         View view = this.f806;
         switch (i) {
@@ -51,8 +51,8 @@ public final class C0205 extends AbstractViewOnTouchListenerC0164 {
                 break;
             default:
                 ActionMenuItemView actionMenuItemView = (ActionMenuItemView) view;
-                InterfaceC7796 interfaceC7796 = actionMenuItemView.f363;
-                if (interfaceC7796 == null || !interfaceC7796.mo458(actionMenuItemView.f368) || (interfaceC7772Mo526 = mo526()) == null || !interfaceC7772Mo526.mo645()) {
+                InterfaceC7800 interfaceC7800 = actionMenuItemView.f363;
+                if (interfaceC7800 == null || !interfaceC7800.mo458(actionMenuItemView.f368) || (interfaceC7776Mo526 = mo526()) == null || !interfaceC7776Mo526.mo645()) {
                 }
                 break;
         }
@@ -61,7 +61,7 @@ public final class C0205 extends AbstractViewOnTouchListenerC0164 {
 
     @Override // androidx.appcompat.widget.AbstractViewOnTouchListenerC0164
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC7772 mo526() {
+    public final InterfaceC7776 mo526() {
         C0203 c0203;
         int i = this.f807;
         View view = this.f806;
@@ -71,13 +71,13 @@ public final class C0205 extends AbstractViewOnTouchListenerC0164 {
                 if (c02032 == null) {
                     return null;
                 }
-                return c02032.m13105();
+                return c02032.m13118();
             default:
-                AbstractC7778 abstractC7778 = ((ActionMenuItemView) view).f361;
-                if (abstractC7778 == null || (c0203 = ((C0207) abstractC7778).f809.f783) == null) {
+                AbstractC7782 abstractC7782 = ((ActionMenuItemView) view).f361;
+                if (abstractC7782 == null || (c0203 = ((C0207) abstractC7782).f809.f783) == null) {
                     return null;
                 }
-                return c0203.m13105();
+                return c0203.m13118();
         }
     }
 

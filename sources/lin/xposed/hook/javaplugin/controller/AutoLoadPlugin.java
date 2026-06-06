@@ -7,28 +7,28 @@ import java.io.File;
 import java.util.ArrayList;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p026.AbstractC6292;
-import p035.AbstractC6336;
-import p391.C9111;
+import p026.AbstractC6296;
+import p035.AbstractC6340;
+import p391.C9114;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class AutoLoadPlugin extends AbstractC6292 {
-    private static final String CONFIG_FILE_NAME = AbstractC3056.m6668(-3540496943738539699L);
-    private static final C9111 configUtils = new C9111(AbstractC3056.m6668(-3540496943738539699L), 0);
+public class AutoLoadPlugin extends AbstractC6296 {
+    private static final String CONFIG_FILE_NAME = AbstractC3056.m6668(-3937617216670008743L);
+    private static final C9114 configUtils = new C9114(AbstractC3056.m6668(-3937617216670008743L), 0);
 
     public static void addAutoLoadPlugin(PluginInfo pluginInfo) {
-        C9111 c9111 = configUtils;
-        ArrayList arrayListM14641 = c9111.m14641(String.class, AbstractC3056.m6668(-3540496943738539699L));
-        if (arrayListM14641.contains(pluginInfo.getPluginID())) {
+        C9114 c9114 = configUtils;
+        ArrayList arrayListM14643 = c9114.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
+        if (arrayListM14643.contains(pluginInfo.getPluginID())) {
             return;
         }
-        arrayListM14641.add(pluginInfo.getPluginID());
-        c9111.m14638(arrayListM14641, AbstractC3056.m6668(-3540496943738539699L));
+        arrayListM14643.add(pluginInfo.getPluginID());
+        c9114.m14640(arrayListM14643, AbstractC3056.m6668(-3937617216670008743L));
     }
 
     public static boolean isAutoLoading(PluginInfo pluginInfo) {
-        return configUtils.m14641(String.class, AbstractC3056.m6668(-3540496943738539699L)).contains(pluginInfo.getPluginID());
+        return configUtils.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L)).contains(pluginInfo.getPluginID());
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -43,15 +43,15 @@ public class AutoLoadPlugin extends AbstractC6292 {
         try {
             startAutoLoadPlugin();
         } catch (Exception e) {
-            getExceptionCollectionToolInstance().m11799(e);
+            getExceptionCollectionToolInstance().m11804(e);
         }
     }
 
     public static void removeAutoloadPlugin(PluginInfo pluginInfo) {
-        C9111 c9111 = configUtils;
-        ArrayList arrayListM14641 = c9111.m14641(String.class, AbstractC3056.m6668(-3540496943738539699L));
-        arrayListM14641.remove(pluginInfo.getPluginID());
-        c9111.m14638(arrayListM14641, AbstractC3056.m6668(-3540496943738539699L));
+        C9114 c9114 = configUtils;
+        ArrayList arrayListM14643 = c9114.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
+        arrayListM14643.remove(pluginInfo.getPluginID());
+        c9114.m14640(arrayListM14643, AbstractC3056.m6668(-3937617216670008743L));
     }
 
     private ArrayList<PluginInfo> scanAllJavaPluginInfo() {
@@ -69,31 +69,31 @@ public class AutoLoadPlugin extends AbstractC6292 {
     }
 
     private File[] scanScriptDirectory() {
-        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L))).listFiles(new C5531(0));
+        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L))).listFiles(new C5531(0));
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public boolean isLoadedByDefault() {
         return true;
     }
 
-    @Override // p026.AbstractC6292
+    @Override // p026.AbstractC6296
     public void loadHook(ClassLoader classLoader) {
-        if (AbstractC6336.m11896() || AbstractC6336.f17462.equals(AbstractC3056.m6668(-3540505971759795891L))) {
+        if (AbstractC6340.m11895() || AbstractC6340.f17464.equals(AbstractC3056.m6668(-3937555257471796647L))) {
             new Thread(new RunnableC1107(this, 8)).start();
         }
     }
 
     public void startAutoLoadPlugin() {
-        ArrayList arrayListM14641 = configUtils.m14641(String.class, AbstractC3056.m6668(-3540496943738539699L));
+        ArrayList arrayListM14643 = configUtils.m14643(String.class, AbstractC3056.m6668(-3937617216670008743L));
         ArrayList arrayList = new ArrayList();
         for (PluginInfo pluginInfo : scanAllJavaPluginInfo()) {
             String pluginID = pluginInfo.getPluginID();
-            if (arrayListM14641.contains(pluginID)) {
+            if (arrayListM14643.contains(pluginID)) {
                 arrayList.add(pluginID);
                 PluginManager.loadPlugin(null, pluginInfo);
             }
         }
-        configUtils.m14638(arrayList, AbstractC3056.m6668(-3540496943738539699L));
+        configUtils.m14640(arrayList, AbstractC3056.m6668(-3937617216670008743L));
     }
 }

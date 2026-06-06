@@ -7,14 +7,14 @@ import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.C5401;
 import kotlinx.coroutines.CoroutineStart;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.channels.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5204 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static C5203 m10273(InterfaceC5400 interfaceC5400, C5401 c5401, int i, InterfaceC6550 interfaceC6550, int i2) {
+    public static C5203 m10273(InterfaceC5400 interfaceC5400, C5401 c5401, int i, InterfaceC6553 interfaceC6553, int i2) {
         InterfaceC4359 interfaceC4359 = c5401;
         if ((i2 & 1) != 0) {
             interfaceC4359 = EmptyCoroutineContext.INSTANCE;
@@ -25,7 +25,7 @@ public abstract class AbstractC5204 {
         BufferOverflow bufferOverflow = BufferOverflow.SUSPEND;
         CoroutineStart coroutineStart = CoroutineStart.DEFAULT;
         C5203 c5203 = new C5203(AbstractC5398.m10472(interfaceC5400, interfaceC4359), m10278(i, 4, bufferOverflow), true, true);
-        coroutineStart.invoke(interfaceC6550, c5203, c5203);
+        coroutineStart.invoke(interfaceC6553, c5203, c5203);
         return c5203;
     }
 
@@ -45,7 +45,7 @@ public abstract class AbstractC5204 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m10275(kotlinx.coroutines.channels.InterfaceC5195 r5, p052.InterfaceC6539 r6, kotlin.coroutines.jvm.internal.ContinuationImpl r7) {
+    public static final java.lang.Object m10275(kotlinx.coroutines.channels.InterfaceC5195 r5, p052.InterfaceC6542 r6, kotlin.coroutines.jvm.internal.ContinuationImpl r7) {
         /*
             boolean r0 = r7 instanceof kotlinx.coroutines.channels.ProduceKt$awaitClose$1
             if (r0 == 0) goto L13
@@ -71,7 +71,7 @@ public abstract class AbstractC5204 {
             if (r2 != r4) goto L33
             java.lang.Object r5 = r0.L$1
             r6 = r5
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰 r6 = (p052.InterfaceC6539) r6
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰 r6 = (p052.InterfaceC6542) r6
             java.lang.Object r5 = r0.L$0
             kotlinx.coroutines.channels.飘花落叶言子楪兰世苏哲 r5 = (kotlinx.coroutines.channels.InterfaceC5195) r5
             kotlin.AbstractC5184.m10206(r7)     // Catch: java.lang.Throwable -> L31
@@ -81,7 +81,7 @@ public abstract class AbstractC5204 {
             goto L76
         L33:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L39:
             kotlin.AbstractC5184.m10206(r7)
@@ -115,7 +115,7 @@ public abstract class AbstractC5204 {
             throw r5
         L7a:
             java.lang.String r5 = "awaitClose() can only be invoked from the producer context"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         */
         throw new UnsupportedOperationException("Method not decompiled: kotlinx.coroutines.channels.AbstractC5204.m10275(kotlinx.coroutines.channels.飘花落叶言子楪兰世苏哲, 飘花落叶言世子哲楪兰苏.飘花落叶言子楪世苏哲兰, kotlin.coroutines.jvm.internal.ContinuationImpl):java.lang.Object");
@@ -191,7 +191,7 @@ public abstract class AbstractC5204 {
             goto L69
         L38:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             r8 = 0
             return r8
         L3f:
@@ -264,7 +264,7 @@ public abstract class AbstractC5204 {
         if (bufferOverflow == BufferOverflow.SUSPEND) {
             return new C5205(1, BufferOverflow.DROP_OLDEST);
         }
-        C5880.m11230("CONFLATED capacity cannot be used with non-default onBufferOverflow");
+        C5919.m11249("CONFLATED capacity cannot be used with non-default onBufferOverflow");
         return null;
     }
 

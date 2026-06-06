@@ -8,11 +8,11 @@ import android.widget.ProgressBar;
 import com.bumptech.glide.AbstractC3056;
 import java.lang.ref.WeakReference;
 import java.text.SimpleDateFormat;
-import p031.DialogC6308;
-import p031.DialogC6309;
+import p031.DialogC6312;
+import p031.DialogC6313;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class HandlerC0103 extends Handler {
 
@@ -23,10 +23,10 @@ public final class HandlerC0103 extends Handler {
     public final /* synthetic */ int f285 = 0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public HandlerC0103(DialogC6308 dialogC6308, Looper looper) {
+    public HandlerC0103(DialogC6312 dialogC6312, Looper looper) {
         super(looper);
-        this.f284 = dialogC6308;
-        new SimpleDateFormat(AbstractC3056.m6668(-3540499099812122291L));
+        this.f284 = dialogC6312;
+        new SimpleDateFormat(AbstractC3056.m6668(-3937562129419470247L));
     }
 
     @Override // android.os.Handler
@@ -43,26 +43,26 @@ public final class HandlerC0103 extends Handler {
                 }
                 break;
             case 1:
-                DialogC6309 dialogC6309 = (DialogC6309) this.f284;
+                DialogC6313 dialogC6313 = (DialogC6313) this.f284;
                 super.handleMessage(message);
                 Object obj = message.obj;
                 if (obj instanceof String) {
                     String str = (String) obj;
                     int iHashCode = str.hashCode();
                     if (iHashCode == 68795) {
-                        if (str.equals(AbstractC3056.m6668(-3540440520753172147L))) {
-                            dialogC6309.dismiss();
+                        if (str.equals(AbstractC3056.m6668(-3937638300664464807L))) {
+                            dialogC6313.dismiss();
                         }
-                    } else if (iHashCode == 79219778 && str.equals(AbstractC3056.m6668(-3540440503573302963L))) {
-                        dialogC6309.show();
+                    } else if (iHashCode == 79219778 && str.equals(AbstractC3056.m6668(-3937638283484595623L))) {
+                        dialogC6313.show();
                     }
-                    dialogC6309.f17404.setText(str);
+                    dialogC6313.f17406.setText(str);
                     break;
                 } else if (obj instanceof int[]) {
                     int[] iArr = (int[]) obj;
                     int i2 = iArr[0];
                     int i3 = iArr[1];
-                    ProgressBar progressBar = dialogC6309.f17403;
+                    ProgressBar progressBar = dialogC6313.f17405;
                     if (progressBar != null && i3 > 0) {
                         progressBar.setMax(i3);
                         progressBar.setProgress(i2);
@@ -73,10 +73,10 @@ public final class HandlerC0103 extends Handler {
             default:
                 super.handleMessage(message);
                 long jLongValue = ((Long) message.obj).longValue();
-                DialogC6308 dialogC6308 = (DialogC6308) this.f284;
-                long j = dialogC6308.f17398 - jLongValue;
+                DialogC6312 dialogC6312 = (DialogC6312) this.f284;
+                long j = dialogC6312.f17400 - jLongValue;
                 long j2 = j / 1000;
-                dialogC6308.f17401.setText(Math.abs(j2) + AbstractC3056.m6668(-3540499069747351219L) + Math.abs(j - (1000 * j2)) + AbstractC3056.m6668(-3540499078337285811L));
+                dialogC6312.f17403.setText(Math.abs(j2) + AbstractC3056.m6668(-3937562159484241319L) + Math.abs(j - (1000 * j2)) + AbstractC3056.m6668(-3937562168074175911L));
                 break;
         }
     }
@@ -85,8 +85,8 @@ public final class HandlerC0103 extends Handler {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public HandlerC0103(Looper looper, DialogC6309 dialogC6309) {
+    public HandlerC0103(Looper looper, DialogC6313 dialogC6313) {
         super(looper);
-        this.f284 = dialogC6309;
+        this.f284 = dialogC6313;
     }
 }

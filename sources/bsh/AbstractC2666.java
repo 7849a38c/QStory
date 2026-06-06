@@ -18,12 +18,12 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.regex.Pattern;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-import p007.AbstractC6133;
-import p280.C8367;
-import p383.AbstractC9029;
+import p007.AbstractC6136;
+import p280.C8370;
+import p383.AbstractC9032;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2666 {
 
@@ -82,15 +82,15 @@ public abstract class AbstractC2666 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public static AbstractC2624 m5384(Class cls, String str, boolean z) {
-        ConcurrentHashMap concurrentHashMap = ((C2655) C2659.f7958.m13851(cls)).f7946;
+        ConcurrentHashMap concurrentHashMap = ((C2655) C2659.f7958.m13853(cls)).f7946;
         AbstractC2624 abstractC2624 = !concurrentHashMap.containsKey(str) ? null : (AbstractC2624) concurrentHashMap.get(str);
         if (abstractC2624 == null) {
-            throw new ReflectError(AbstractC6133.m11549(cls, AbstractC6133.m11550("No such field: ", str, " for class: ")));
+            throw new ReflectError(AbstractC6136.m11549(cls, AbstractC6136.m11550("No such field: ", str, " for class: ")));
         }
         if (!z || abstractC2624.mo5268()) {
             return abstractC2624;
         }
-        throw new UtilEvalError(AbstractC6133.m11549(cls, AbstractC6133.m11550("Can't reach instance field: ", str, " from static context: ")));
+        throw new UtilEvalError(AbstractC6136.m11549(cls, AbstractC6136.m11550("Can't reach instance field: ", str, " from static context: ")));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
@@ -149,7 +149,7 @@ public abstract class AbstractC2666 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
     public static BshMethod m5390(Class cls, String str) {
-        C2655 c2655 = (C2655) C2659.f7958.m13851(cls);
+        C2655 c2655 = (C2655) C2659.f7958.m13853(cls);
         AbstractC2624 abstractC2624 = !c2655.f7947.containsKey(str) ? null : (AbstractC2624) c2655.m5316(str).stream().filter(new C2641(1)).findFirst().get();
         if (abstractC2624 != null) {
             return new BshMethod(abstractC2624, (Object) null);
@@ -182,7 +182,7 @@ public abstract class AbstractC2666 {
         if (obj instanceof Class) {
             cls = (Class) obj;
         }
-        AbstractC2624 abstractC2624M5317 = ((C2655) C2659.f7958.m13851(cls)).m5317(obj2.toString());
+        AbstractC2624 abstractC2624M5317 = ((C2655) C2659.f7958.m13853(cls)).m5317(obj2.toString());
         if (abstractC2624M5317 != null) {
             try {
                 return abstractC2624M5317.mo5272(obj, Primitive.unwrap(obj3));
@@ -204,7 +204,7 @@ public abstract class AbstractC2666 {
             C2632.m5297("null class");
             return null;
         }
-        AbstractC2624 abstractC2624M5318 = ((C2655) C2659.f7958.m13851(cls)).m5318(str, clsArr);
+        AbstractC2624 abstractC2624M5318 = ((C2655) C2659.f7958.m13853(cls)).m5318(str, clsArr);
         Interpreter.debug("resolved java method: ", abstractC2624M5318, " on class: ", cls);
         if (abstractC2624M5318 == null || !z || abstractC2624M5318.mo5268()) {
             return abstractC2624M5318;
@@ -356,17 +356,17 @@ public abstract class AbstractC2666 {
             return Primitive.NULL;
         }
         if (cls.isInterface()) {
-            throw new ReflectError(AbstractC9029.m14588(cls, "Can't create instance of an interface: "));
+            throw new ReflectError(AbstractC9032.m14590(cls, "Can't create instance of an interface: "));
         }
         Class[] clsArrM5351 = AbstractC2661.m5351(objArr);
         if (cls.isMemberClass() && !Modifier.isStatic(cls.getModifiers()) && obj != null) {
             clsArrM5351 = (Class[]) Stream.concat(Stream.of(obj.getClass()), Stream.of((Object[]) clsArrM5351)).toArray(new C2649(9));
         }
         Interpreter.debug("Looking for most specific constructor: ", cls);
-        AbstractC2624 abstractC2624M5318 = ((C2655) C2659.f7958.m13851(cls)).m5318(cls.getName(), clsArrM5351);
+        AbstractC2624 abstractC2624M5318 = ((C2655) C2659.f7958.m13853(cls)).m5318(cls.getName(), clsArrM5351);
         if (abstractC2624M5318 == null || !(objArr.length == abstractC2624M5318.mo5265() || abstractC2624M5318.mo5269() || abstractC2624M5318.mo5271())) {
             if (clsArrM5351.length == 0) {
-                throw new ReflectError(AbstractC9029.m14588(cls, "Can't find default constructor for: "));
+                throw new ReflectError(AbstractC9032.m14590(cls, "Can't find default constructor for: "));
             }
             throw new ReflectError("Can't find constructor: " + AbstractC2628.m5289(cls.getName(), clsArrM5351) + " in class: " + cls.getName());
         }
@@ -608,8 +608,8 @@ public abstract class AbstractC2666 {
         if (Map.class.isAssignableFrom(cls) || Map.Entry.class.isAssignableFrom(cls) || AbstractC2661.m5339(cls)) {
             return true;
         }
-        C8367 c8367 = C2659.f7958;
-        return ((C2655) c8367.m13851(cls)).f7947.containsKey(str) && ((C2655) c8367.m13851(cls)).m5317(str) != null;
+        C8370 c8370 = C2659.f7958;
+        return ((C2655) c8370.m13853(cls)).f7947.containsKey(str) && ((C2655) c8370.m13853(cls)).m5317(str) != null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
@@ -660,7 +660,7 @@ public abstract class AbstractC2666 {
         if (obj instanceof Class) {
             cls = (Class) obj;
         }
-        AbstractC2624 abstractC2624M5319 = ((C2655) C2659.f7958.m13851(cls)).m5319(obj2.toString());
+        AbstractC2624 abstractC2624M5319 = ((C2655) C2659.f7958.m13853(cls)).m5319(obj2.toString());
         if (abstractC2624M5319 == null) {
             Interpreter.debug("property getter not found");
             return Primitive.VOID;
@@ -717,8 +717,8 @@ public abstract class AbstractC2666 {
             Class<?> cls = obj.getClass();
             Map map = AbstractC2661.f7970;
             if (!Map.class.isAssignableFrom(cls) && !Map.Entry.class.isAssignableFrom(cls) && !AbstractC2661.m5339(cls)) {
-                C8367 c8367 = C2659.f7958;
-                if (!((C2655) c8367.m13851(cls)).f7947.containsKey(str) || ((C2655) c8367.m13851(cls)).m5319(str) == null) {
+                C8370 c8370 = C2659.f7958;
+                if (!((C2655) c8370.m13853(cls)).f7947.containsKey(str) || ((C2655) c8370.m13853(cls)).m5319(str) == null) {
                     throw e;
                 }
             }

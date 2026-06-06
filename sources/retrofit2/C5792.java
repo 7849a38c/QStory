@@ -2,10 +2,10 @@ package retrofit2;
 
 import java.util.concurrent.Executor;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p015.C6195;
+import p015.C6198;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5792 implements InterfaceC5777 {
 
@@ -37,19 +37,19 @@ public final class C5792 implements InterfaceC5777 {
 
     @Override // retrofit2.InterfaceC5777
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final C6195 mo11103() {
-        return this.f15890.mo11103();
-    }
-
-    @Override // retrofit2.InterfaceC5777
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final boolean mo11104() {
+    public final C6198 mo11104() {
         return this.f15890.mo11104();
     }
 
     @Override // retrofit2.InterfaceC5777
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final boolean mo11105() {
+        return this.f15890.mo11105();
+    }
+
+    @Override // retrofit2.InterfaceC5777
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final void mo11105(InterfaceC5794 interfaceC5794) {
-        this.f15890.mo11105(new C4870(2, this, interfaceC5794, false));
+    public final void mo11106(InterfaceC5794 interfaceC5794) {
+        this.f15890.mo11106(new C4870(2, this, interfaceC5794, false));
     }
 }

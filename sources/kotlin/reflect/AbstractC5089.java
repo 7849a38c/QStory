@@ -15,12 +15,12 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlin.sequences.AbstractC5121;
 import kotlin.sequences.InterfaceC5126;
 import kotlin.text.AbstractC5138;
-import p053.AbstractC6557;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p053.AbstractC6560;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5089 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -98,7 +98,7 @@ public abstract class AbstractC5089 {
             for (TypeVariable<?> typeVariable2 : typeParameters) {
                 if (AbstractC4394.m8917(typeVariable2.getName(), abstractC4393.mo8911())) {
                     if (z2) {
-                        C5880.m11230("Array contains more than one matching element.");
+                        C5919.m11249("Array contains more than one matching element.");
                         return null;
                     }
                     z2 = true;
@@ -117,16 +117,16 @@ public abstract class AbstractC5089 {
             return null;
         }
         InterfaceC5092 interfaceC5092 = (InterfaceC5092) interfaceC5091Mo8909;
-        Class clsM12027 = z ? AbstractC6557.m12027(interfaceC5092) : AbstractC6557.m12030(interfaceC5092);
+        Class clsM12026 = z ? AbstractC6560.m12026(interfaceC5092) : AbstractC6560.m12029(interfaceC5092);
         List listMo8908 = interfaceC5086.mo8908();
         if (listMo8908.isEmpty()) {
-            return clsM12027;
+            return clsM12026;
         }
-        if (!clsM12027.isArray()) {
-            return m10098(clsM12027, listMo8908);
+        if (!clsM12026.isArray()) {
+            return m10098(clsM12026, listMo8908);
         }
-        if (clsM12027.getComponentType().isPrimitive()) {
-            return clsM12027;
+        if (clsM12026.getComponentType().isPrimitive()) {
+            return clsM12026;
         }
         C5084 c5084 = (C5084) AbstractC4343.m8815(listMo8908);
         if (c5084 == null) {
@@ -137,7 +137,7 @@ public abstract class AbstractC5089 {
         InterfaceC5086 interfaceC50862 = c5084.f14637;
         int i = kVariance == null ? -1 : AbstractC5082.f14632[kVariance.ordinal()];
         if (i == -1 || i == 1) {
-            return clsM12027;
+            return clsM12026;
         }
         if (i != 2 && i != 3) {
             C4210.m8621();
@@ -145,7 +145,7 @@ public abstract class AbstractC5089 {
         }
         interfaceC50862.getClass();
         Type typeM10099 = m10099(interfaceC50862, false);
-        return typeM10099 instanceof Class ? clsM12027 : new C5095(typeM10099);
+        return typeM10099 instanceof Class ? clsM12026 : new C5095(typeM10099);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -166,7 +166,7 @@ public abstract class AbstractC5089 {
             it.next();
             i++;
             if (i < 0) {
-                AbstractC8186.m13662();
+                AbstractC8189.m13663();
                 throw null;
             }
         }

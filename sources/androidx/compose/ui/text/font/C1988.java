@@ -4,11 +4,11 @@ import androidx.activity.AbstractC0053;
 import com.google.protobuf.DescriptorProtos$Edition;
 import java.util.List;
 import kotlin.jvm.internal.AbstractC4394;
-import p195.AbstractC7829;
-import p253.AbstractC8186;
+import p195.AbstractC7833;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.font.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1988 implements Comparable {
 
@@ -48,7 +48,7 @@ public final class C1988 implements Comparable {
         f5871 = c19885;
         f5870 = c19886;
         f5872 = c19887;
-        f5873 = AbstractC8186.m13658(c1988, c19882, c19883, c19884, c19885, c19886, c19887, c19888, c19889);
+        f5873 = AbstractC8189.m13659(c1988, c19882, c19883, c19884, c19885, c19886, c19887, c19888, c19889);
     }
 
     public C1988(int i) {
@@ -60,7 +60,7 @@ public final class C1988 implements Comparable {
         if (z) {
             return;
         }
-        AbstractC7829.m13157("Font weight can be in range [1, 1000]. Current value: " + i);
+        AbstractC7833.m13170("Font weight can be in range [1, 1000]. Current value: " + i);
     }
 
     public final boolean equals(Object obj) {

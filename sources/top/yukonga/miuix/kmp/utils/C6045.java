@@ -1,42 +1,60 @@
 package top.yukonga.miuix.kmp.utils;
 
-import androidx.compose.foundation.AbstractC1092;
-import androidx.compose.foundation.InterfaceC1016;
-import androidx.compose.foundation.interaction.C0573;
-import androidx.compose.foundation.interaction.InterfaceC0580;
-import androidx.compose.runtime.C1324;
-import androidx.compose.runtime.C1369;
-import androidx.compose.runtime.InterfaceC1373;
-import androidx.compose.ui.C2125;
-import androidx.compose.ui.InterfaceC2129;
-import p052.InterfaceC6547;
+import androidx.compose.animation.core.AbstractC0330;
+import androidx.compose.animation.core.C0331;
+import androidx.compose.animation.core.InterfaceC0349;
+import androidx.compose.foundation.interaction.InterfaceC0579;
+import androidx.compose.ui.AbstractC2128;
+import androidx.compose.ui.layout.AbstractC1724;
+import androidx.compose.ui.layout.InterfaceC1653;
+import androidx.compose.ui.layout.InterfaceC1655;
+import androidx.compose.ui.layout.InterfaceC1657;
+import androidx.compose.ui.node.InterfaceC1773;
+import kotlin.collections.AbstractC4338;
+import kotlinx.coroutines.AbstractC5398;
 
-/* JADX INFO: renamed from: top.yukonga.miuix.kmp.utils.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.yukonga.miuix.kmp.utils.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6045 implements InterfaceC6547 {
+public final class C6045 extends AbstractC2128 implements InterfaceC1773 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC1016 f16532;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
+    public final InterfaceC0579 f16529;
 
-    public C6045(InterfaceC1016 interfaceC1016) {
-        this.f16532 = interfaceC1016;
+    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
+    public final C0331 f16530;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
+    public final InterfaceC0349 f16531;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
+    public final float f16532;
+
+    public C6045(InterfaceC0579 interfaceC0579, float f, InterfaceC0349 interfaceC0349) {
+        interfaceC0579.getClass();
+        interfaceC0349.getClass();
+        this.f16529 = interfaceC0579;
+        this.f16532 = f;
+        this.f16531 = interfaceC0349;
+        this.f16530 = AbstractC0330.m1011(1.0f);
     }
 
-    @Override // p052.InterfaceC6547
-    public final Object invoke(Object obj, Object obj2, Object obj3) {
-        ((Number) obj3).intValue();
-        ((InterfaceC2129) obj).getClass();
-        C1324 c1324 = (C1324) ((InterfaceC1373) obj2);
-        c1324.m2382(-1908103287);
-        Object objM2335 = c1324.m2335();
-        if (objM2335 == C1369.f3973) {
-            objM2335 = new C0573();
-            c1324.m2376(objM2335);
-        }
-        InterfaceC0580 interfaceC0580 = (InterfaceC0580) objM2335;
-        InterfaceC2129 interfaceC2129Mo3856 = AbstractC1092.m1994(C2125.f6275, interfaceC0580, this.f16532).mo3856(new C6059(interfaceC0580, null));
-        c1324.m2367(false);
-        return interfaceC2129Mo3856;
+    /* JADX INFO: renamed from: 飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
+    public static final void m11352(C6045 c6045, float f) {
+        AbstractC5398.m10473(c6045.m3857(), null, null, new SinkFeedback$SinkFeedbackNode$animateToSink$1(c6045, f, null), 3);
+    }
+
+    @Override // androidx.compose.ui.AbstractC2128
+    /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
+    public final void mo1100() {
+        AbstractC5398.m10473(m3857(), null, null, new SinkFeedback$SinkFeedbackNode$onAttach$1(this, null), 3);
+    }
+
+    @Override // androidx.compose.ui.node.InterfaceC1773
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
+        interfaceC1655.getClass();
+        AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(j);
+        return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new C6063(abstractC1724Mo3045, 4, this));
     }
 }

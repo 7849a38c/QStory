@@ -30,32 +30,32 @@ import kotlin.jvm.internal.AbstractC4387;
 import kotlinx.coroutines.AbstractC5394;
 import kotlinx.coroutines.AbstractC5398;
 import lin.xposed.hook.util.qq.QQMessageUtils;
-import p026.InterfaceC6290;
-import p032.AbstractC6313;
-import p032.AbstractC6314;
-import p032.C6312;
-import p037.C6357;
-import p038.CallableC6406;
-import p038.CallableC6417;
-import p053.AbstractC6557;
-import p095.C7203;
-import p095.ExecutorC7204;
-import p175.AbstractC7734;
-import p230.C8048;
-import p257.C8201;
+import p026.InterfaceC6294;
+import p032.AbstractC6317;
+import p032.AbstractC6318;
+import p032.C6316;
+import p037.C6360;
+import p038.CallableC6409;
+import p038.CallableC6420;
+import p053.AbstractC6560;
+import p095.C7206;
+import p095.ExecutorC7207;
+import p175.AbstractC7738;
+import p230.C8052;
 import p257.C8204;
-import p353.C8878;
+import p257.C8207;
+import p353.C8882;
 import top.suzhelan.qstory.entity.PayItem;
-import top.suzhelan.qstory.hook.item.C5919;
-import top.suzhelan.qstory.hook.item.C5946;
-import top.suzhelan.qstory.hook.item.CallableC5902;
+import top.suzhelan.qstory.hook.item.C5922;
+import top.suzhelan.qstory.hook.item.C5931;
+import top.suzhelan.qstory.hook.item.CallableC5905;
 import top.suzhelan.qstory.hook.item.chat.C5849;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: lin.xposed.hook.view.main.itemview.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC6290, InterfaceC3751 {
+public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC6294, InterfaceC3751 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final /* synthetic */ Object f15338;
@@ -82,37 +82,37 @@ public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC62
         Activity activity = (Activity) this.f15340;
         ArrayList arrayList = (ArrayList) this.f15338;
         List list = (List) this.f15339;
-        C8204 c8204 = (C8204) abstractC3737;
-        int i = C8878.f25030;
+        C8207 c8207 = (C8207) abstractC3737;
+        int i = C8882.f25033;
         activity.getClass();
-        final C8048 c8048 = new C8048(list, activity);
-        AbstractC3056.m6668(-3540495801277238963L);
-        AbstractC3056.m6668(-3540421790400794291L);
-        AbstractC3056.m6668(-3540715832451813043L);
-        View viewInflate = AbstractC6557.m12029(activity).inflate(R.layout.layout_listview, (ViewGroup) null);
-        AbstractC3056.m6668(-3540716296308281011L);
+        final C8052 c8052 = new C8052(list, activity);
+        AbstractC3056.m6668(-3937616005489231271L);
+        AbstractC3056.m6668(-3937689878926722471L);
+        AbstractC3056.m6668(-3937359406963099047L);
+        View viewInflate = AbstractC6560.m12028(activity).inflate(R.layout.layout_listview, (ViewGroup) null);
+        AbstractC3056.m6668(-3937359321063753127L);
         viewInflate.getClass();
         ListView listView = (ListView) viewInflate;
-        final C8878 c8878 = new C8878(arrayList);
-        listView.setAdapter((ListAdapter) c8878);
+        final C8882 c8882 = new C8882(arrayList);
+        listView.setAdapter((ListAdapter) c8882);
         listView.setOnItemClickListener(new AdapterView.OnItemClickListener() { // from class: 飘花落叶言苏哲楪兰世子.飘花落叶言子楪世苏兰哲
             @Override // android.widget.AdapterView.OnItemClickListener
             public final void onItemClick(AdapterView adapterView, View view, int i2, long j) {
                 view.getClass();
-                AbstractC3056.m6668(-3540562957385879219L);
-                AbstractC3056.m6668(-3540421184810405555L);
-                Intent intent = new Intent(AbstractC3056.m6668(-3540523744334466739L));
-                C8048 c80482 = c8048;
-                String payUrl = ((PayItem) ((List) c80482.f22225).get(i2)).getPayUrl();
-                AbstractC3056.m6668(-3540768029189361331L);
+                AbstractC3056.m6668(-3937831088861480359L);
+                AbstractC3056.m6668(-3937690364258026919L);
+                Intent intent = new Intent(AbstractC3056.m6668(-3937572549010130343L));
+                C8052 c80522 = c8052;
+                String payUrl = ((PayItem) ((List) c80522.f22227).get(i2)).getPayUrl();
+                AbstractC3056.m6668(-3937327001434850727L);
                 payUrl.getClass();
                 intent.setData(Uri.parse(payUrl));
-                ((Activity) c80482.f22224).startActivity(intent);
+                ((Activity) c80522.f22226).startActivity(intent);
             }
         });
-        c8204.mo13706().f22642.addView(listView);
-        ViewGroup viewGroup = c8204.mo13706().f22642;
-        AbstractC3056.m6668(-3540767054231785139L);
+        c8207.mo13707().f22643.addView(listView);
+        ViewGroup viewGroup = c8207.mo13707().f22643;
+        AbstractC3056.m6668(-3937326000707470759L);
         viewGroup.getClass();
         viewGroup.setVisibility(0);
     }
@@ -126,13 +126,13 @@ public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC62
         Object obj4 = this.f15340;
         switch (i2) {
             case 0:
-                return AddQQGroup.lambda$showDialog$1((String[]) obj4, (Map) obj2, (Context) obj3, (C8201) obj, charSequence, i);
+                return AddQQGroup.lambda$showDialog$1((String[]) obj4, (Map) obj2, (Context) obj3, (C8204) obj, charSequence, i);
             default:
-                return JumpDataCard.showTypeMenu$lambda$0((JumpDataCard) obj4, (Context) obj3, (String) obj2, (C8201) obj, charSequence, i);
+                return JumpDataCard.showTypeMenu$lambda$0((JumpDataCard) obj4, (Context) obj3, (String) obj2, (C8204) obj, charSequence, i);
         }
     }
 
-    @Override // p026.InterfaceC6290
+    @Override // p026.InterfaceC6294
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public void mo1469(XC_MethodHook.MethodHookParam methodHookParam) throws IllegalAccessException, InvocationTargetException {
         Object objM162;
@@ -146,20 +146,20 @@ public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC62
         switch (i) {
             case 2:
                 Object objInvoke = ((Method) obj2).invoke(methodHookParam.thisObject, null);
-                C6312 c6312M11821 = C6312.m11821((Class) obj);
-                c6312M11821.f17407.f3617 = AbstractC3056.m6668(-3540515309018697395L);
-                ((List) methodHookParam.getResult()).add(0, C6357.m11914(objInvoke, AbstractC3056.m6668(-3540400040686407347L), R.mipmap.ic_launcher_round, new CallableC5902((C5919) obj3, i2, c6312M11821.m11823(objInvoke, new Object[0]))));
+                C6316 c6316M11826 = C6316.m11826((Class) obj);
+                c6316M11826.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                ((List) methodHookParam.getResult()).add(0, C6360.m11913(objInvoke, AbstractC3056.m6668(-3937661051106231719L), R.mipmap.ic_launcher_round, new CallableC5905((C5922) obj3, i2, c6316M11826.m11828(objInvoke, new Object[0]))));
                 break;
             case 3:
-                C5946 c5946 = (C5946) obj;
-                Object obj4 = C5946.f16131;
+                C5931 c5931 = (C5931) obj;
+                Object obj4 = C5931.f16124;
                 Object objInvoke2 = ((Method) obj3).invoke(methodHookParam.thisObject, null);
-                C6312 c6312M118212 = C6312.m11821((Class) obj2);
-                c6312M118212.f17407.f3617 = AbstractC3056.m6668(-3540515309018697395L);
-                Object objM11823 = c6312M118212.m11823(objInvoke2, new Object[0]);
-                objM11823.getClass();
+                C6316 c6316M118262 = C6316.m11826((Class) obj2);
+                c6316M118262.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                Object objM11828 = c6316M118262.m11828(objInvoke2, new Object[0]);
+                objM11828.getClass();
                 try {
-                    Object objectField2 = XposedHelpers.getObjectField(objM11823, AbstractC3056.m6668(-3540515236004253363L));
+                    Object objectField2 = XposedHelpers.getObjectField(objM11828, AbstractC3056.m6668(-3937563413614691751L));
                     list = objectField2 instanceof List ? (List) objectField2 : null;
                 } catch (Throwable th) {
                     objM162 = AbstractC0053.m162(th);
@@ -167,69 +167,69 @@ public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC62
                 if (list != null) {
                     Iterator it = list.iterator();
                     while (it.hasNext()) {
-                        objectField = XposedHelpers.getObjectField(it.next(), AbstractC3056.m6668(-3540637127176113843L));
+                        objectField = XposedHelpers.getObjectField(it.next(), AbstractC3056.m6668(-3937772758910633383L));
                         if (objectField != null) {
-                            Object objM11914 = C6357.m11914(objInvoke2, AbstractC3056.m6668(-3540568210130882227L), android.R.drawable.ic_menu_share, new CallableC5902(objectField, methodHookParam, c5946));
+                            Object objM11913 = C6360.m11913(objInvoke2, AbstractC3056.m6668(-3937770877714957735L), android.R.drawable.ic_menu_share, new CallableC5905(objectField, methodHookParam, c5931));
                             Object result = methodHookParam.getResult();
-                            AbstractC3056.m6668(-3540568188656045747L);
+                            AbstractC3056.m6668(-3937770933549532583L);
                             result.getClass();
                             List listM8901 = AbstractC4387.m8901(result);
-                            objM11914.getClass();
-                            listM8901.add(0, objM11914);
+                            objM11913.getClass();
+                            listM8901.add(0, objM11913);
                             break;
                         }
                     }
                 }
                 objM162 = Result.m8755constructorimpl(null);
                 objectField = Result.m8761isFailureimpl(objM162) ? null : objM162;
-                Object objM119142 = C6357.m11914(objInvoke2, AbstractC3056.m6668(-3540568210130882227L), android.R.drawable.ic_menu_share, new CallableC5902(objectField, methodHookParam, c5946));
+                Object objM119132 = C6360.m11913(objInvoke2, AbstractC3056.m6668(-3937770877714957735L), android.R.drawable.ic_menu_share, new CallableC5905(objectField, methodHookParam, c5931));
                 Object result2 = methodHookParam.getResult();
-                AbstractC3056.m6668(-3540568188656045747L);
+                AbstractC3056.m6668(-3937770933549532583L);
                 result2.getClass();
                 List listM89012 = AbstractC4387.m8901(result2);
-                objM119142.getClass();
-                listM89012.add(0, objM119142);
+                objM119132.getClass();
+                listM89012.add(0, objM119132);
                 break;
             case 4:
                 final C5849 c5849 = (C5849) obj;
                 methodHookParam.getClass();
                 Object objInvoke3 = ((Method) obj3).invoke(methodHookParam.thisObject, null);
-                C6312 c6312M118213 = C6312.m11821((Class) obj2);
-                c6312M118213.f17407.f3617 = AbstractC3056.m6668(-3540515309018697395L);
-                Object objM118232 = c6312M118213.m11823(objInvoke3, new Object[0]);
-                Integer num = (Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540513157240082099L), objM118232);
-                Object objM11826 = AbstractC6313.m11826(ArrayList.class, AbstractC3056.m6668(-3540515236004253363L), objM118232);
-                AbstractC3056.m6668(-3540665310751510195L);
-                objM11826.getClass();
+                C6316 c6316M118263 = C6316.m11826((Class) obj2);
+                c6316M118263.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                Object objM118282 = c6316M118263.m11828(objInvoke3, new Object[0]);
+                Integer num = (Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937565801616508327L), objM118282);
+                Object objM11831 = AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), objM118282);
+                AbstractC3056.m6668(-3937727850732586407L);
+                objM11831.getClass();
                 final ArrayList arrayList = new ArrayList();
                 final ArrayList arrayList2 = new ArrayList();
-                Iterator it2 = ((ArrayList) objM11826).iterator();
-                AbstractC3056.m6668(-3540419780356099763L);
+                Iterator it2 = ((ArrayList) objM11831).iterator();
+                AbstractC3056.m6668(-3937693916195980711L);
                 it2.getClass();
                 while (it2.hasNext()) {
                     Object next = it2.next();
-                    AbstractC3056.m6668(-3540420287162240691L);
+                    AbstractC3056.m6668(-3937693873246307751L);
                     next.getClass();
-                    C6312 c6312M118214 = C6312.m11821(next.getClass());
-                    c6312M118214.f17407.f3617 = AbstractC3056.m6668(-3540516606098820787L);
-                    c6312M118214.f17407.f3616 = AbstractC6314.m11833(AbstractC3056.m6668(-3540518178056851123L));
-                    Object objM118233 = c6312M118214.m11823(next, new Object[0]);
-                    if (objM118233 != null) {
-                        String str = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540518508769332915L), objM118233);
+                    C6316 c6316M118264 = C6316.m11826(next.getClass());
+                    c6316M118264.f17409.f3617 = AbstractC3056.m6668(-3937579635706168743L);
+                    c6316M118264.f17409.f3616 = AbstractC6318.m11838(AbstractC3056.m6668(-3937575778825536935L));
+                    Object objM118283 = c6316M118264.m11828(next, new Object[0]);
+                    if (objM118283 != null) {
+                        String str = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937575551192270247L), objM118283);
                         if (str != null) {
                             Locale locale = Locale.getDefault();
-                            AbstractC3056.m6668(-3540422168357916339L);
+                            AbstractC3056.m6668(-3937691974870762919L);
                             locale.getClass();
                             String upperCase = str.toUpperCase(locale);
-                            AbstractC3056.m6668(-3540422099638439603L);
+                            AbstractC3056.m6668(-3937691906151286183L);
                             upperCase.getClass();
                             arrayList2.add(upperCase);
                         }
                         num.getClass();
-                        arrayList.add(QQMessageUtils.getPicElementUrl(num.intValue(), objM118233));
+                        arrayList.add(QQMessageUtils.getPicElementUrl(num.intValue(), objM118283));
                     }
                 }
-                Object objM119143 = C6357.m11914(objInvoke3, AbstractC3056.m6668(-3540471070855548595L), R.mipmap.ic_launcher_round, new Callable(c5849, arrayList, arrayList2) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪哲兰世苏
+                Object objM119133 = C6360.m11913(objInvoke3, AbstractC3056.m6668(-3937590175555913127L), R.mipmap.ic_launcher_round, new Callable(c5849, arrayList, arrayList2) { // from class: top.suzhelan.qstory.hook.item.chat.飘花落叶言子楪哲兰世苏
 
                     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
                     public final /* synthetic */ ArrayList f16014;
@@ -244,30 +244,30 @@ public final /* synthetic */ class C5564 implements InterfaceC3742, InterfaceC62
 
                     @Override // java.util.concurrent.Callable
                     public final Object call() {
-                        Activity activityM13018 = AbstractC7734.m13018();
-                        C7203 c7203 = AbstractC5394.f15030;
-                        AbstractC5398.m10473(AbstractC5398.m10485(ExecutorC7204.f19229), null, null, new DownloadEmotion$downloadEmotion$1(this.f16015, this.f16014, activityM13018, null), 3);
+                        Activity activityM13031 = AbstractC7738.m13031();
+                        C7206 c7206 = AbstractC5394.f15030;
+                        AbstractC5398.m10473(AbstractC5398.m10485(ExecutorC7207.f19230), null, null, new DownloadEmotion$downloadEmotion$1(this.f16015, this.f16014, activityM13031, null), 3);
                         return null;
                     }
                 });
                 Object result3 = methodHookParam.getResult();
-                AbstractC3056.m6668(-3540568188656045747L);
+                AbstractC3056.m6668(-3937770933549532583L);
                 result3.getClass();
                 List listM89013 = AbstractC4387.m8901(result3);
-                objM119143.getClass();
-                listM89013.add(0, objM119143);
+                objM119133.getClass();
+                listM89013.add(0, objM119133);
                 break;
             case 5:
                 Object objInvoke4 = ((Method) obj2).invoke(methodHookParam.thisObject, null);
-                C6312 c6312M118215 = C6312.m11821((Class) obj);
-                c6312M118215.f17407.f3617 = AbstractC3056.m6668(-3540515309018697395L);
-                ((List) methodHookParam.getResult()).add(0, C6357.m11914(objInvoke4, AbstractC3056.m6668(-3540518916791226035L), R.mipmap.ic_launcher_round, new CallableC6406((C5851) obj3, QQMessageUtils.getMsgRecordPicUrlList(c6312M118215.m11823(objInvoke4, new Object[0])), i2)));
+                C6316 c6316M118265 = C6316.m11826((Class) obj);
+                c6316M118265.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                ((List) methodHookParam.getResult()).add(0, C6360.m11913(objInvoke4, AbstractC3056.m6668(-3937577617071539623L), R.mipmap.ic_launcher_round, new CallableC6409((C5851) obj3, QQMessageUtils.getMsgRecordPicUrlList(c6316M118265.m11828(objInvoke4, new Object[0])), i2)));
                 break;
             default:
                 Object objInvoke5 = ((Method) obj2).invoke(methodHookParam.thisObject, null);
-                C6312 c6312M118216 = C6312.m11821((Class) obj);
-                c6312M118216.f17407.f3617 = AbstractC3056.m6668(-3540515309018697395L);
-                ((List) methodHookParam.getResult()).add(0, C6357.m11914(objInvoke5, AbstractC3056.m6668(-3540530813850635955L), R.mipmap.ic_launcher_round, new CallableC6417((C5851) obj3, QQMessageUtils.getMsgRecordPicUrlList(c6312M118216.m11823(objInvoke5, new Object[0])), i2)));
+                C6316 c6316M118266 = C6316.m11826((Class) obj);
+                c6316M118266.f17409.f3617 = AbstractC3056.m6668(-3937563495219070375L);
+                ((List) methodHookParam.getResult()).add(0, C6360.m11913(objInvoke5, AbstractC3056.m6668(-3937580718037927335L), R.mipmap.ic_launcher_round, new CallableC6420((C5851) obj3, QQMessageUtils.getMsgRecordPicUrlList(c6316M118266.m11828(objInvoke5, new Object[0])), i2)));
                 break;
         }
     }

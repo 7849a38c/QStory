@@ -11,13 +11,13 @@ import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.text.AbstractC2048;
 import androidx.compose.ui.text.C2035;
 import androidx.compose.ui.text.input.C2013;
-import p108.C7311;
-import p108.C7312;
-import p108.InterfaceC7313;
-import p112.C7325;
+import p108.C7314;
+import p108.C7315;
+import p108.InterfaceC7316;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0881 implements InterfaceC1013 {
 
@@ -108,9 +108,9 @@ public final class C0881 implements InterfaceC1013 {
                     c0882.f2488.mo1873(iM1868);
                     C2013 c2013M1742 = C0882.m1742(c0882.m1749().f5946, AbstractC2048.m3760(iM1868, iM1868));
                     c0882.m1764(false);
-                    InterfaceC7313 interfaceC7313 = c0882.f2504;
-                    if (interfaceC7313 != null) {
-                        ((C7311) interfaceC7313).m12483(0);
+                    InterfaceC7316 interfaceC7316 = c0882.f2504;
+                    if (interfaceC7316 != null) {
+                        ((C7314) interfaceC7316).m12482(0);
                     }
                     c0882.f2487.invoke(c2013M1742);
                     c0882.f2492 = new C2035(c2013M1742.f5945);
@@ -121,14 +121,14 @@ public final class C0881 implements InterfaceC1013 {
                     return;
                 }
                 c0882.m1764(false);
-                long jM1739 = C0882.m1739(c0882, C2013.m3705(c0882.m1749(), null, C2035.f6002, 5), j, true, false, this.f2477, true, new C7312(0));
+                long jM1739 = C0882.m1739(c0882, C2013.m3705(c0882.m1749(), null, C2035.f6002, 5), j, true, false, this.f2477, true, new C7315(0));
                 j2 = j;
                 c0882.f2501 = new C2035(jM1739);
                 this.f2478 = new C2035(jM1739);
             }
             c0882.m1752(HandleState.None);
             c0882.f2500 = j2;
-            ((AbstractC1347) c0882.f2491).setValue(new C7325(j2));
+            ((AbstractC1347) c0882.f2491).setValue(new C7328(j2));
             c0882.f2498 = 0L;
         }
     }

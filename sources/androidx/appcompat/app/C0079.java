@@ -4,10 +4,10 @@ import android.view.KeyEvent;
 import android.view.MotionEvent;
 import androidx.appcompat.widget.ContentFrameLayout;
 import com.bumptech.glide.AbstractC3054;
-import p192.C7803;
+import p192.C7807;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0079 extends ContentFrameLayout {
 
@@ -15,8 +15,8 @@ public final class C0079 extends ContentFrameLayout {
     public final /* synthetic */ LayoutInflaterFactory2C0068 f230;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C0079(LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068, C7803 c7803) {
-        super(c7803, null);
+    public C0079(LayoutInflaterFactory2C0068 layoutInflaterFactory2C0068, C7807 c7807) {
+        super(c7807, null);
         this.f230 = layoutInflaterFactory2C0068;
     }
 

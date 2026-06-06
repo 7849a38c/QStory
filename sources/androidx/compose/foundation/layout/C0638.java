@@ -12,13 +12,13 @@ import androidx.compose.ui.unit.LayoutDirection;
 import java.util.List;
 import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
-import p000.AbstractC6084;
-import p052.InterfaceC6554;
-import p205.AbstractC7892;
-import p205.C7893;
+import p000.AbstractC6087;
+import p052.InterfaceC6557;
+import p205.AbstractC7896;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0638 implements InterfaceC1658, InterfaceC0661 {
 
@@ -86,7 +86,7 @@ public final class C0638 implements InterfaceC1658, InterfaceC0661 {
     @Override // androidx.compose.foundation.layout.InterfaceC0661
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final long mo1352(int i, int i2, int i3, boolean z) {
-        return !z ? AbstractC7892.m13284(0, i3, i, i2) : AbstractC6084.m11407(0, i3, i, i2);
+        return !z ? AbstractC7896.m13297(0, i3, i, i2) : AbstractC6087.m11407(0, i3, i, i2);
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0661
@@ -132,14 +132,14 @@ public final class C0638 implements InterfaceC1658, InterfaceC0661 {
     @Override // androidx.compose.ui.layout.InterfaceC1658
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final InterfaceC1657 mo1105(InterfaceC1653 interfaceC1653, List list, long j) {
-        return AbstractC0628.m1433(this, C7893.m13299(j), C7893.m13300(j), C7893.m13297(j), C7893.m13296(j), interfaceC1653.mo1333(this.f1792.mo1445()), interfaceC1653, list, new AbstractC1724[list.size()], 0, list.size(), null, 0);
+        return AbstractC0628.m1433(this, C7897.m13312(j), C7897.m13313(j), C7897.m13310(j), C7897.m13309(j), interfaceC1653.mo1333(this.f1792.mo1445()), interfaceC1653, list, new AbstractC1724[list.size()], 0, list.size(), null, 0);
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0661
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final InterfaceC1657 mo1354(final AbstractC1724[] abstractC1724Arr, final InterfaceC1653 interfaceC1653, final int[] iArr, int i, final int i2, int[] iArr2, int i3, int i4, int i5) {
-        return interfaceC1653.mo1485(i2, i, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.foundation.layout.飘花落叶言子楪兰苏世哲
-            @Override // p052.InterfaceC6554
+        return interfaceC1653.mo1485(i2, i, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.foundation.layout.飘花落叶言子楪兰苏世哲
+            @Override // p052.InterfaceC6557
             public final Object invoke(Object obj) {
                 AbstractC1708 abstractC1708 = (AbstractC1708) obj;
                 AbstractC1724[] abstractC1724Arr2 = abstractC1724Arr;

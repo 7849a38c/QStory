@@ -1,39 +1,60 @@
 package p056;
 
-import kotlin.AbstractC5186;
-import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import p089.InterfaceC7177;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4394;
+import p007.AbstractC6136;
+import p087.AbstractC7143;
 import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世子哲苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6579 implements InterfaceC6578 {
-    public static final C6579 INSTANCE = new C6579();
+@InterfaceC7180
+public final class C6579 implements InterfaceC6782 {
+    public static final C6576 Companion = new C6576();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final String f17957;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f17958;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ InterfaceC5183 f17961 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6627(27));
+    public final String f17959;
 
-    public final boolean equals(Object obj) {
-        return this == obj || (obj instanceof C6579);
+    public /* synthetic */ C6579(int i, String str, String str2, String str3) {
+        if (7 != (i & 7)) {
+            AbstractC7143.m12393(i, 7, C6577.f17955.getDescriptor());
+            throw null;
+        }
+        this.f17959 = str;
+        this.f17958 = str2;
+        this.f17957 = str3;
     }
 
-    @Override // p056.InterfaceC6578
-    public final String getValue() {
-        return "stopSequence";
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6579)) {
+            return false;
+        }
+        C6579 c6579 = (C6579) obj;
+        return AbstractC4394.m8917(this.f17959, c6579.f17959) && AbstractC4394.m8917(this.f17958, c6579.f17958) && AbstractC4394.m8917(this.f17957, c6579.f17957);
     }
 
     public final int hashCode() {
-        return 811533554;
-    }
-
-    public final InterfaceC7180 serializer() {
-        return (InterfaceC7180) f17961.getValue();
+        int iM11539 = AbstractC6136.m11539(this.f17959.hashCode() * 31, 31, this.f17958);
+        String str = this.f17957;
+        return iM11539 + (str == null ? 0 : str.hashCode());
     }
 
     public final String toString() {
-        return "StopSequence";
+        StringBuilder sb = new StringBuilder("TextResourceContents(text=");
+        sb.append(this.f17959);
+        sb.append(", uri=");
+        sb.append(this.f17958);
+        sb.append(", mimeType=");
+        return AbstractC0053.m155(sb, this.f17957, ')');
     }
 }

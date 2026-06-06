@@ -2,9 +2,9 @@ package top.linl.dexparser.util;
 
 import java.io.IOException;
 import java.io.InputStream;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Reader {
     private final InputStream inputStream;
@@ -22,7 +22,7 @@ public class Reader {
         if (this.inputStream.read(bArr) != -1) {
             return bArr;
         }
-        C5880.m11229("read -1");
+        C5919.m11246("read -1");
         return null;
     }
 }

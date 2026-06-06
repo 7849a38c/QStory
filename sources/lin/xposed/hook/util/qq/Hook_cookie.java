@@ -10,11 +10,11 @@ import java.lang.reflect.Proxy;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
-import p010.AbstractC6154;
-import p032.AbstractC6314;
-import p032.C6312;
+import p010.AbstractC6157;
+import p032.AbstractC6318;
+import p032.C6316;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Hook_cookie {
     public static long getBkn(String str) {
@@ -36,12 +36,12 @@ public class Hook_cookie {
     }
 
     public static long getMyKey() {
-        String binaryString = Long.toBinaryString(Long.parseLong(String.valueOf(XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3540453440014798515L), new Object[0]))) * 2);
-        String strM6668 = AbstractC3056.m6668(-3540498958078201523L);
+        String binaryString = Long.toBinaryString(Long.parseLong(String.valueOf(XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3937642973588882855L), new Object[0]))) * 2);
+        String strM6668 = AbstractC3056.m6668(-3937561979095614887L);
         for (int i = 0; i < binaryString.length(); i++) {
             char cCharAt = binaryString.charAt(i);
             StringBuilder sbM149 = AbstractC0053.m149(strM6668);
-            sbM149.append((i != 0 && i % 2 == 0) ? AbstractC3056.m6668(cCharAt % 2 == 0 ? -3540463271194939059L : -3540499731172314803L) : Character.valueOf(cCharAt));
+            sbM149.append((i != 0 && i % 2 == 0) ? AbstractC3056.m6668(cCharAt % 2 == 0 ? -3937595638754313639L : -3937561652678100391L) : Character.valueOf(cCharAt));
             strM6668 = sbM149.toString();
         }
         return Long.parseLong(strM6668, 2);
@@ -49,9 +49,9 @@ public class Hook_cookie {
 
     public static String getMyuin() {
         try {
-            return (String) XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3540453440014798515L), new Object[0]);
+            return (String) XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3937642973588882855L), new Object[0]);
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3540453349820485299L), String.valueOf(e));
+            Log.d(AbstractC3056.m6668(-3937642891984504231L), String.valueOf(e));
             return null;
         }
     }
@@ -59,86 +59,86 @@ public class Hook_cookie {
     public static String getMyuinO2() {
         String myuin = getMyuin();
         while (myuin.length() < 10) {
-            myuin = AbstractC3056.m6668(-3540499731172314803L).concat(myuin);
+            myuin = AbstractC3056.m6668(-3937561652678100391L).concat(myuin);
         }
-        return AbstractC3056.m6668(-3540450012630896307L).concat(myuin);
+        return AbstractC3056.m6668(-3937643944251491751L).concat(myuin);
     }
 
     public static String getName(String str) {
         try {
-            return (String) XposedHelpers.callMethod(AbstractC6314.m11833(AbstractC3056.m6668(-3540453246741270195L)).newInstance(), AbstractC3056.m6668(-3540453031992905395L), new Class[]{String.class}, new Object[]{str});
+            return (String) XposedHelpers.callMethod(AbstractC6318.m11838(AbstractC3056.m6668(-3937643269941626279L)).newInstance(), AbstractC3056.m6668(-3937643123912738215L), new Class[]{String.class}, new Object[]{str});
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3540453487259438771L), String.valueOf(e));
+            Log.d(AbstractC3056.m6668(-3937643029423457703L), String.valueOf(e));
             return str;
         }
     }
 
     public static String getPskey(String str) {
         try {
-            Object runningService = QQEnvTool.getRunningService(AbstractC6314.m11833(AbstractC3056.m6668(-3540453654763163315L)), AbstractC3056.m6668(-3540451812222193331L));
+            Object runningService = QQEnvTool.getRunningService(AbstractC6318.m11838(AbstractC3056.m6668(-3937642638581433767L)), AbstractC3056.m6668(-3937642385178363303L));
             if (runningService == null) {
                 return null;
             }
-            C6312 c6312M11821 = C6312.m11821(runningService.getClass());
-            String strM6668 = AbstractC3056.m6668(-3540429040305589939L);
-            C1245 c1245 = c6312M11821.f17407;
+            C6316 c6316M11826 = C6316.m11826(runningService.getClass());
+            String strM6668 = AbstractC3056.m6668(-3937632326364956071L);
+            C1245 c1245 = c6316M11826.f17409;
             c1245.f3617 = strM6668;
             c1245.f3618 = new Class[]{String[].class, Object.class};
             c1245.f3616 = Void.TYPE;
-            Method methodM11822 = c6312M11821.m11822();
+            Method methodM11827 = c6316M11826.m11827();
             CompletableFuture completableFuture = new CompletableFuture();
-            methodM11822.invoke(runningService, new String[]{str}, Proxy.newProxyInstance(AbstractC6314.f17409, new Class[]{methodM11822.getParameterTypes()[1]}, new C5558(completableFuture, 0)));
+            methodM11827.invoke(runningService, new String[]{str}, Proxy.newProxyInstance(AbstractC6318.f17411, new Class[]{methodM11827.getParameterTypes()[1]}, new C5558(completableFuture, 0)));
             return (String) ((Map) completableFuture.get(5L, TimeUnit.SECONDS)).get(str);
         } catch (Exception e) {
-            AbstractC6154.m11573(e, AbstractC3056.m6668(-3540451795042324147L));
+            AbstractC6157.m11573(e, AbstractC3056.m6668(-3937642436717970855L));
             return null;
         }
     }
 
     public static String getPt4Token(String str) {
-        return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3540451717732912819L), new Class[]{String.class, String.class}, new Object[]{getMyuin(), str});
+        return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3937642359408559527L), new Class[]{String.class, String.class}, new Object[]{getMyuin(), str});
     }
 
     public static Object getQQAppInterface() {
         try {
-            return XposedHelpers.callStaticMethod(AbstractC6314.m11833(AbstractC3056.m6668(-3540452890258984627L)), AbstractC3056.m6668(-3540525526745894579L), new Object[0]);
+            return XposedHelpers.callStaticMethod(AbstractC6318.m11838(AbstractC3056.m6668(-3937643523344696743L)), AbstractC3056.m6668(-3937588616482784679L), new Object[0]);
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3540452787179769523L), String.valueOf(e));
+            Log.d(AbstractC3056.m6668(-3937643351546004903L), String.valueOf(e));
             return null;
         }
     }
 
     public static Object getRuntime() {
         try {
-            return XposedHelpers.callMethod(XposedHelpers.callStaticMethod(AbstractC6314.m11833(AbstractC3056.m6668(-3540504412686667443L)), AbstractC3056.m6668(-3540450339048410803L), new Object[0]), AbstractC3056.m6668(-3540450257444032179L), new Object[0]);
+            return XposedHelpers.callMethod(XposedHelpers.callStaticMethod(AbstractC6318.m11838(AbstractC3056.m6668(-3937554308284024231L)), AbstractC3056.m6668(-3937643720913192359L), new Object[0]), AbstractC3056.m6668(-3937643647898748327L), new Object[0]);
         } catch (Exception e) {
-            String strM6668 = AbstractC3056.m6668(-3540452958978461363L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
+            String strM6668 = AbstractC3056.m6668(-3937643592064173479L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
             return null;
         }
     }
 
     public static String getSkey() {
         try {
-            return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3540429074665328307L), new Class[]{String.class}, new Object[]{getMyuin()});
+            return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3937632292005217703L), new Class[]{String.class}, new Object[]{getMyuin()});
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3540453693417868979L), String.valueOf(e));
+            Log.d(AbstractC3056.m6668(-3937642685826074023L), String.valueOf(e));
             return null;
         }
     }
 
     public static String getStweb() {
         try {
-            return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3540453809381985971L), new Class[]{String.class}, new Object[]{getMyuin()});
+            return (String) XposedHelpers.callMethod(getTicketManager(2), AbstractC3056.m6668(-3937642724480779687L), new Class[]{String.class}, new Object[]{getMyuin()});
         } catch (Exception e) {
-            Log.d(AbstractC3056.m6668(-3540453770727280307L), String.valueOf(e));
+            Log.d(AbstractC3056.m6668(-3937642763135485351L), String.valueOf(e));
             return null;
         }
     }
 
     public static Object getTicketManager(int i) {
-        return XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3540453306870812339L), new Class[]{Integer.TYPE}, new Object[]{Integer.valueOf(i)});
+        return XposedHelpers.callMethod(getRuntime(), AbstractC3056.m6668(-3937642849034831271L), new Class[]{Integer.TYPE}, new Object[]{Integer.valueOf(i)});
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -147,7 +147,7 @@ public class Hook_cookie {
             completableFuture.complete((Map) objArr[0]);
             return null;
         }
-        AbstractC6154.m11573(objArr[0], AbstractC3056.m6668(-3540451666193305267L));
+        AbstractC6157.m11573(objArr[0], AbstractC3056.m6668(-3937642239149475239L));
         return null;
     }
 }

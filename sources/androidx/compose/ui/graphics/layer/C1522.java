@@ -20,13 +20,13 @@ import androidx.compose.ui.graphics.C1607;
 import androidx.compose.ui.graphics.InterfaceC1601;
 import androidx.compose.ui.graphics.drawscope.C1507;
 import androidx.compose.ui.unit.LayoutDirection;
-import p052.InterfaceC6554;
-import p113.AbstractC7328;
-import p205.C7901;
-import p205.InterfaceC7891;
+import p052.InterfaceC6557;
+import p113.AbstractC7331;
+import p205.C7905;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.layer.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1522 implements InterfaceC1514 {
 
@@ -55,7 +55,7 @@ public final class C1522 implements InterfaceC1514 {
     public final C1602 f4394;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final AbstractC7328 f4395;
+    public final AbstractC7331 f4395;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public float f4396;
@@ -111,16 +111,16 @@ public final class C1522 implements InterfaceC1514 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public long f4413;
 
-    public C1522(AbstractC7328 abstractC7328) {
+    public C1522(AbstractC7331 abstractC7331) {
         C1602 c1602 = new C1602();
         C1507 c1507 = new C1507();
-        this.f4395 = abstractC7328;
+        this.f4395 = abstractC7331;
         this.f4394 = c1602;
-        C1519 c1519 = new C1519(abstractC7328, c1602, c1507);
+        C1519 c1519 = new C1519(abstractC7331, c1602, c1507);
         this.f4393 = c1519;
-        this.f4392 = abstractC7328.getResources();
+        this.f4392 = abstractC7331.getResources();
         this.f4391 = new Rect();
-        abstractC7328.addView(c1519);
+        abstractC7331.addView(c1519);
         c1519.setClipBounds(null);
         this.f4413 = 0L;
         View.generateViewId();
@@ -163,7 +163,7 @@ public final class C1522 implements InterfaceC1514 {
             c1519.setClipBounds(rect);
         }
         if (AbstractC1594.m2905(interfaceC1601).isHardwareAccelerated()) {
-            this.f4395.m12510(interfaceC1601, c1519, c1519.getDrawingTime());
+            this.f4395.m12509(interfaceC1601, c1519, c1519.getDrawingTime());
         }
     }
 
@@ -203,16 +203,16 @@ public final class C1522 implements InterfaceC1514 {
      */
     @Override // androidx.compose.ui.graphics.layer.InterfaceC1514
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
-    public final void mo2710(InterfaceC7891 interfaceC7891, LayoutDirection layoutDirection, C1516 c1516, InterfaceC6554 interfaceC6554) {
+    public final void mo2710(InterfaceC7895 interfaceC7895, LayoutDirection layoutDirection, C1516 c1516, InterfaceC6557 interfaceC6557) {
         C1519 c1519 = this.f4393;
         ViewParent parent = c1519.getParent();
-        AbstractC7328 abstractC7328 = this.f4395;
+        AbstractC7331 abstractC7331 = this.f4395;
         if (parent == null) {
-            abstractC7328.addView(c1519);
+            abstractC7331.addView(c1519);
         }
-        c1519.f4382 = interfaceC7891;
+        c1519.f4382 = interfaceC7895;
         c1519.f4379 = layoutDirection;
-        c1519.f4380 = interfaceC6554;
+        c1519.f4380 = interfaceC6557;
         c1519.f4376 = c1516;
         if (c1519.isAttachedToWindow()) {
             c1519.setVisibility(4);
@@ -223,7 +223,7 @@ public final class C1522 implements InterfaceC1514 {
                 C1595 c1595 = c1602.f4702;
                 Canvas canvas = c1595.f4689;
                 c1595.f4689 = c1523;
-                abstractC7328.m12510(c1595, c1519, c1519.getDrawingTime());
+                abstractC7331.m12509(c1595, c1519, c1519.getDrawingTime());
                 c1602.f4702.f4689 = canvas;
             } catch (ClassCastException unused) {
             }
@@ -424,9 +424,9 @@ public final class C1522 implements InterfaceC1514 {
     @Override // androidx.compose.ui.graphics.layer.InterfaceC1514
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
     public final void mo2738(int i, int i2, long j) {
-        boolean zM13316 = C7901.m13316(this.f4413, j);
+        boolean zM13329 = C7905.m13329(this.f4413, j);
         C1519 c1519 = this.f4393;
-        if (zM13316) {
+        if (zM13329) {
             int i3 = this.f4408;
             if (i3 != i) {
                 c1519.offsetLeftAndRight(i - i3);

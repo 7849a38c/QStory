@@ -7,15 +7,15 @@ import androidx.lifecycle.InterfaceC2380;
 import androidx.lifecycle.InterfaceC2388;
 import androidx.lifecycle.Lifecycle$Event;
 import com.davemorrissey.labs.subscaleview.R;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子兰苏楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1851 implements InterfaceC1371, InterfaceC2380 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public InterfaceC6550 f5355 = AbstractC1906.f5619;
+    public InterfaceC6553 f5355 = AbstractC1906.f5619;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public AbstractC2402 f5356;
@@ -49,8 +49,8 @@ public final class C1851 implements InterfaceC1371, InterfaceC2380 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m3469(InterfaceC6550 interfaceC6550) {
-        this.f5359.setOnReadyForComposition(new WrappedComposition$setContent$1(this, interfaceC6550));
+    public final void m3469(InterfaceC6553 interfaceC6553) {
+        this.f5359.setOnReadyForComposition(new WrappedComposition$setContent$1(this, interfaceC6553));
     }
 
     @Override // androidx.lifecycle.InterfaceC2380

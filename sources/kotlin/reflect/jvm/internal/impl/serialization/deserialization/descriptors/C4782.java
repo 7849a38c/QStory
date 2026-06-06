@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors;
 
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4782 implements InterfaceC6539 {
+public final class C4782 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C4800 f13923;
@@ -18,7 +18,7 @@ public final class C4782 implements InterfaceC6539 {
     }
 
     /* JADX WARN: Removed duplicated region for block: B:118:0x02a9  */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

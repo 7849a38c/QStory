@@ -2,12 +2,12 @@ package androidx.recyclerview.widget;
 
 import android.graphics.Rect;
 import android.view.View;
-import p167.C7688;
-import p167.InterfaceC7704;
-import top.suzhelan.qstory.hook.item.C5880;
+import p167.C7692;
+import p167.InterfaceC7708;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2457 {
 
@@ -35,7 +35,7 @@ public abstract class AbstractC2457 {
         if (i == 1) {
             return new C2456(abstractC2519, i2);
         }
-        C5880.m11230("invalid orientation");
+        C5919.m11249("invalid orientation");
         return null;
     }
 
@@ -89,9 +89,9 @@ public abstract class AbstractC2457 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
     public abstract int mo4838();
 
-    public AbstractC2457(InterfaceC7704 interfaceC7704) {
+    public AbstractC2457(InterfaceC7708 interfaceC7708) {
         this.f7309 = 0;
-        this.f7307 = new C7688();
-        this.f7308 = interfaceC7704;
+        this.f7307 = new C7692();
+        this.f7308 = interfaceC7708;
     }
 }

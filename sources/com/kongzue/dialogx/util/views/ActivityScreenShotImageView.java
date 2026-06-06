@@ -10,12 +10,12 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ImageView;
 import com.kongzue.dialogx.util.DialogXFloatingWindowActivity;
-import p033.AbstractC6321;
-import p257.C8223;
-import p258.C8239;
-import p261.AbstractC8244;
+import p033.AbstractC6325;
+import p257.C8226;
+import p258.C8242;
+import p261.AbstractC8247;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActivityScreenShotImageView extends ImageView {
 
@@ -29,7 +29,7 @@ public class ActivityScreenShotImageView extends ImageView {
     public boolean f11608;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public C8223 f11609;
+    public C8226 f11609;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public int f11610;
@@ -53,13 +53,13 @@ public class ActivityScreenShotImageView extends ImageView {
     }
 
     private ViewGroup getDecorView() {
-        C8223 c8223 = this.f11609;
-        if (c8223 != null) {
-            return (ViewGroup) c8223.m8071().getWindow().getDecorView();
+        C8226 c8226 = this.f11609;
+        if (c8226 != null) {
+            return (ViewGroup) c8226.m8071().getWindow().getDecorView();
         }
-        Activity activityM13747 = C8239.m13747();
-        if (activityM13747 != null) {
-            return activityM13747 instanceof DialogXFloatingWindowActivity ? (ViewGroup) ((DialogXFloatingWindowActivity) activityM13747).getFromActivity().getWindow().getDecorView() : (ViewGroup) activityM13747.getWindow().getDecorView();
+        Activity activityM13749 = C8242.m13749();
+        if (activityM13749 != null) {
+            return activityM13749 instanceof DialogXFloatingWindowActivity ? (ViewGroup) ((DialogXFloatingWindowActivity) activityM13749).getFromActivity().getWindow().getDecorView() : (ViewGroup) activityM13749.getWindow().getDecorView();
         }
         return null;
     }
@@ -163,7 +163,7 @@ public class ActivityScreenShotImageView extends ImageView {
         try {
             viewGroup.draw(new Canvas(bitmapCreateBitmap));
         } catch (Exception e) {
-            AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+            AbstractC6325 abstractC6325 = AbstractC8247.f22824;
             e.printStackTrace();
             if (f11606) {
                 f11606 = false;

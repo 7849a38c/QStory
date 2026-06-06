@@ -11,15 +11,15 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p048.C6515;
-import p052.InterfaceC6547;
-import p063.InterfaceC6858;
+import p048.C6518;
+import p052.InterfaceC6550;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "top.yukonga.miuix.kmp.basic.NumberPickerKt$NumberPicker$9$1", f = "NumberPicker.kt", l = {193, Opcodes.SUB_DOUBLE_2ADDR, Opcodes.RSUB_INT, Opcodes.SHL_INT_LIT8}, m = "invokeSuspend", v = 2)
+@InterfaceC6861(c = "top.yukonga.miuix.kmp.basic.NumberPickerKt$NumberPicker$9$1", f = "NumberPicker.kt", l = {193, Opcodes.SUB_DOUBLE_2ADDR, Opcodes.RSUB_INT, Opcodes.SHL_INT_LIT8}, m = "invokeSuspend", v = 2)
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0002\u0010\u0007\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u00020\u0003*\u00020\u00002\u0006\u0010\u0002\u001a\u00020\u0001H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "", "velocity", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;F)V"}, k = 3, mv = {2, 3, 0})
-final class NumberPickerKt$NumberPicker$9$1 extends SuspendLambda implements InterfaceC6547 {
+final class NumberPickerKt$NumberPicker$9$1 extends SuspendLambda implements InterfaceC6550 {
     final /* synthetic */ int $coercedValue;
     final /* synthetic */ int $currentIndex;
     final /* synthetic */ InterfaceC1333 $currentOnValueChange$delegate;
@@ -29,7 +29,7 @@ final class NumberPickerKt$NumberPicker$9$1 extends SuspendLambda implements Int
     final /* synthetic */ InterfaceC1395 $isUserScrolling$delegate;
     final /* synthetic */ int $itemCount;
     final /* synthetic */ InterfaceC1398 $itemHeightPx$delegate;
-    final /* synthetic */ C6515 $range;
+    final /* synthetic */ C6518 $range;
     final /* synthetic */ boolean $wrapAround;
     /* synthetic */ float F$0;
     float F$1;
@@ -42,13 +42,13 @@ final class NumberPickerKt$NumberPicker$9$1 extends SuspendLambda implements Int
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public NumberPickerKt$NumberPicker$9$1(C0331 c0331, boolean z, int i, int i2, C6515 c6515, int i3, InterfaceC1395 interfaceC1395, InterfaceC1398 interfaceC1398, InterfaceC1397 interfaceC1397, InterfaceC1333 interfaceC1333, InterfaceC1395 interfaceC13952, InterfaceC4356<? super NumberPickerKt$NumberPicker$9$1> interfaceC4356) {
+    public NumberPickerKt$NumberPicker$9$1(C0331 c0331, boolean z, int i, int i2, C6518 c6518, int i3, InterfaceC1395 interfaceC1395, InterfaceC1398 interfaceC1398, InterfaceC1397 interfaceC1397, InterfaceC1333 interfaceC1333, InterfaceC1395 interfaceC13952, InterfaceC4356<? super NumberPickerKt$NumberPicker$9$1> interfaceC4356) {
         super(3, interfaceC4356);
         this.$flingAnimatable = c0331;
         this.$wrapAround = z;
         this.$currentIndex = i;
         this.$itemCount = i2;
-        this.$range = c6515;
+        this.$range = c6518;
         this.$coercedValue = i3;
         this.$isDragging$delegate = interfaceC1395;
         this.$itemHeightPx$delegate = interfaceC1398;
@@ -86,7 +86,7 @@ final class NumberPickerKt$NumberPicker$9$1 extends SuspendLambda implements Int
         throw new UnsupportedOperationException("Method not decompiled: top.yukonga.miuix.kmp.basic.NumberPickerKt$NumberPicker$9$1.invokeSuspend(java.lang.Object):java.lang.Object");
     }
 
-    @Override // p052.InterfaceC6547
+    @Override // p052.InterfaceC6550
     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2, Object obj3) {
         return invoke((InterfaceC5400) obj, ((Number) obj2).floatValue(), (InterfaceC4356<? super C5175>) obj3);
     }

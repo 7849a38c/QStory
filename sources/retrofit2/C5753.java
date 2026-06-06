@@ -4,7 +4,7 @@ import java.lang.reflect.GenericArrayType;
 import java.lang.reflect.Type;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5753 implements GenericArrayType {
 
@@ -16,7 +16,7 @@ public final class C5753 implements GenericArrayType {
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof GenericArrayType) && AbstractC5784.m11118(this, (GenericArrayType) obj);
+        return (obj instanceof GenericArrayType) && AbstractC5784.m11119(this, (GenericArrayType) obj);
     }
 
     @Override // java.lang.reflect.GenericArrayType
@@ -29,6 +29,6 @@ public final class C5753 implements GenericArrayType {
     }
 
     public final String toString() {
-        return AbstractC5784.m11122(this.f15755) + "[]";
+        return AbstractC5784.m11123(this.f15755) + "[]";
     }
 }

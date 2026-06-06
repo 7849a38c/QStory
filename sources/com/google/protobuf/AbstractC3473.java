@@ -4,11 +4,11 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.io.Serializable;
 import java.nio.ByteBuffer;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3473 {
 
@@ -178,22 +178,22 @@ public abstract class AbstractC3473 {
                 if (i != 1) {
                     if (i != 2) {
                         if (i != 3) {
-                            C8173.m13643(wireFormat$Utf8Validation, "Unknown UTF8 validation: ");
+                            C7546.m12745(wireFormat$Utf8Validation, "Unknown UTF8 validation: ");
                         }
                     }
                 }
                 break;
             case 16:
-                C5880.m11230("readPrimitiveField() cannot handle nested groups.");
+                C5919.m11249("readPrimitiveField() cannot handle nested groups.");
                 break;
             case 17:
-                C5880.m11230("readPrimitiveField() cannot handle embedded messages.");
+                C5919.m11249("readPrimitiveField() cannot handle embedded messages.");
                 break;
             case 18:
-                C5880.m11230("readPrimitiveField() cannot handle enums.");
+                C5919.m11249("readPrimitiveField() cannot handle enums.");
                 break;
             default:
-                C8173.m13643(wireFormat$FieldType, "Unknown field type: ");
+                C7546.m12745(wireFormat$FieldType, "Unknown field type: ");
                 break;
         }
         return null;

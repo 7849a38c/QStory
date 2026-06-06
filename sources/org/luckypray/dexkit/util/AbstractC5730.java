@@ -7,12 +7,12 @@ import kotlin.Pair;
 import kotlin.collections.AbstractC4338;
 import kotlin.collections.AbstractC4346;
 import net.bytebuddy.pool.TypePool;
-import p052.InterfaceC6554;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6557;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.luckypray.dexkit.util.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5730 {
 
@@ -23,10 +23,10 @@ public abstract class AbstractC5730 {
     public static final LinkedHashMap f15715 = AbstractC4338.m8786(new Pair("Z", "boolean"), new Pair("B", "byte"), new Pair("C", "char"), new Pair("S", "short"), new Pair("I", "int"), new Pair("F", "float"), new Pair("J", "long"), new Pair("D", "double"), new Pair("V", "void"));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final String m11071(String str) {
+    public static final String m11072(String str) {
         str.getClass();
         if (str.endsWith("[]")) {
-            return "[".concat(m11071(str.substring(0, str.length() - 2)));
+            return "[".concat(m11072(str.substring(0, str.length() - 2)));
         }
         String str2 = (String) f15716.get(str);
         if (str2 != null) {
@@ -38,12 +38,12 @@ public abstract class AbstractC5730 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final String m11072(Class cls) {
+    public static final String m11073(Class cls) {
         if (!cls.isPrimitive()) {
             if (cls.isArray()) {
                 Class<?> componentType = cls.getComponentType();
                 componentType.getClass();
-                return "[".concat(m11072(componentType));
+                return "[".concat(m11073(componentType));
             }
             String strReplace = cls.getName().replace(TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH, '/');
             strReplace.getClass();
@@ -76,26 +76,26 @@ public abstract class AbstractC5730 {
         if (cls.equals(Void.TYPE)) {
             return "V";
         }
-        C5880.m11233(AbstractC9029.m14588(cls, "Unknown primitive type: "));
+        C5919.m11250(AbstractC9032.m14590(cls, "Unknown primitive type: "));
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final String m11073(String str) {
+    public static final String m11074(String str) {
         str.getClass();
         if (str.charAt(0) == '[') {
-            return m11073(str.substring(1)).concat("[]");
+            return m11074(str.substring(1)).concat("[]");
         }
         if (str.length() == 1) {
             String str2 = (String) f15715.get(str);
             if (str2 != null) {
                 return str2;
             }
-            C5880.m11230("Unknown primitive typeSign: ".concat(str));
+            C5919.m11249("Unknown primitive typeSign: ".concat(str));
             return null;
         }
         if (str.charAt(0) != 'L' || str.charAt(str.length() - 1) != ';') {
-            C5880.m11233("Unknown class sign: ".concat(str));
+            C5919.m11250("Unknown class sign: ".concat(str));
             return null;
         }
         String strReplace = str.substring(1, str.length() - 1).replace('/', TypePool.Default.LazyTypeDescription.GenericTypeToken.INNER_CLASS_PATH);
@@ -104,12 +104,12 @@ public abstract class AbstractC5730 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final String m11074(Class cls) {
+    public static final String m11075(Class cls) {
         cls.getClass();
         if (cls.isArray()) {
             Class<?> componentType = cls.getComponentType();
             componentType.getClass();
-            return AbstractC0053.m136(m11074(componentType), "[]");
+            return AbstractC0053.m136(m11075(componentType), "[]");
         }
         if (!cls.isPrimitive()) {
             return cls.getName();
@@ -141,27 +141,27 @@ public abstract class AbstractC5730 {
         if (cls.equals(Void.TYPE)) {
             return "void";
         }
-        C5880.m11233(AbstractC9029.m14588(cls, "Unknown primitive type: "));
+        C5919.m11250(AbstractC9032.m14590(cls, "Unknown primitive type: "));
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final String m11075(Method method) {
+    public static final String m11076(Method method) {
         method.getClass();
         StringBuilder sb = new StringBuilder("(");
         Class<?>[] parameterTypes = method.getParameterTypes();
         parameterTypes.getClass();
-        sb.append(AbstractC4346.m8856(parameterTypes, null, null, new InterfaceC6554() { // from class: org.luckypray.dexkit.util.DexSignUtil$getMethodSign$1$1
-            @Override // p052.InterfaceC6554
+        sb.append(AbstractC4346.m8856(parameterTypes, null, null, new InterfaceC6557() { // from class: org.luckypray.dexkit.util.DexSignUtil$getMethodSign$1$1
+            @Override // p052.InterfaceC6557
             public final CharSequence invoke(Class<?> cls) {
                 cls.getClass();
-                return AbstractC5730.m11072(cls);
+                return AbstractC5730.m11073(cls);
             }
         }, 30));
         sb.append(")");
         Class<?> returnType = method.getReturnType();
         returnType.getClass();
-        sb.append(m11072(returnType));
+        sb.append(m11073(returnType));
         return sb.toString();
     }
 }

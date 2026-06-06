@@ -2,10 +2,10 @@ package androidx.compose.ui.layout;
 
 import java.util.ArrayList;
 import java.util.List;
-import p205.AbstractC7892;
+import p205.AbstractC7896;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC1658 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
@@ -15,7 +15,7 @@ public interface InterfaceC1658 {
         for (int i2 = 0; i2 < size; i2++) {
             arrayList.add(new C1654((InterfaceC1698) list.get(i2), IntrinsicMinMax.Min, IntrinsicWidthHeight.Height, 1));
         }
-        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7892.m13283(0, i, 0, 0, 13)).mo1464();
+        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7896.m13296(0, i, 0, 0, 13)).mo1464();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
@@ -25,7 +25,7 @@ public interface InterfaceC1658 {
         for (int i2 = 0; i2 < size; i2++) {
             arrayList.add(new C1654((InterfaceC1698) list.get(i2), IntrinsicMinMax.Max, IntrinsicWidthHeight.Width, 1));
         }
-        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7892.m13283(0, 0, 0, i, 7)).mo1463();
+        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7896.m13296(0, 0, 0, i, 7)).mo1463();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
@@ -38,7 +38,7 @@ public interface InterfaceC1658 {
         for (int i2 = 0; i2 < size; i2++) {
             arrayList.add(new C1654((InterfaceC1698) list.get(i2), IntrinsicMinMax.Min, IntrinsicWidthHeight.Width, 1));
         }
-        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7892.m13283(0, 0, 0, i, 7)).mo1463();
+        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7896.m13296(0, 0, 0, i, 7)).mo1463();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
@@ -48,6 +48,6 @@ public interface InterfaceC1658 {
         for (int i2 = 0; i2 < size; i2++) {
             arrayList.add(new C1654((InterfaceC1698) list.get(i2), IntrinsicMinMax.Max, IntrinsicWidthHeight.Height, 1));
         }
-        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7892.m13283(0, i, 0, 0, 13)).mo1464();
+        return mo1105(new C1690(interfaceC1699, interfaceC1699.getLayoutDirection()), arrayList, AbstractC7896.m13296(0, i, 0, 0, 13)).mo1464();
     }
 }

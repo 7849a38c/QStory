@@ -27,10 +27,10 @@ import com.android.dx.rop.type.TypeList;
 import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import net.bytebuddy.dynamic.ClassFileLocator;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class DirectClassFile implements ClassFile {
     private static final int CLASS_FILE_MAGIC = -889275714;
@@ -51,7 +51,7 @@ public class DirectClassFile implements ClassFile {
     private CstType superClass;
     private CstType thisClass;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DcfTypeList implements TypeList {
         private final ByteArray bytes;
         private final StdConstantPool pool;
@@ -59,7 +59,7 @@ public class DirectClassFile implements ClassFile {
 
         public DcfTypeList(ByteArray byteArray, int i, int i2, StdConstantPool stdConstantPool, ParseObserver parseObserver) {
             if (i2 < 0) {
-                C5880.m11230("size < 0");
+                C5919.m11249("size < 0");
                 throw null;
             }
             ByteArray byteArraySlice = byteArray.slice(i, (i2 * 2) + i);
@@ -193,7 +193,7 @@ public class DirectClassFile implements ClassFile {
         if (this.strictParse) {
             String className = this.thisClass.getClassType().getClassName();
             if (!this.filePath.endsWith(ClassFileLocator.CLASS_FILE_EXTENSION) || !this.filePath.startsWith(className) || this.filePath.length() != className.length() + 6) {
-                throw new ParseException(AbstractC0053.m146(AbstractC6133.m11550("class name (", className, ") does not match path ("), this.filePath, ")"));
+                throw new ParseException(AbstractC0053.m146(AbstractC6136.m11550("class name (", className, ") does not match path ("), this.filePath, ")"));
             }
         }
         this.accessFlags = unsignedShort;
@@ -343,7 +343,7 @@ public class DirectClassFile implements ClassFile {
         if (stdConstantPool != null) {
             return new DcfTypeList(this.bytes, i, i2, stdConstantPool, this.observer);
         }
-        C5880.m11233("pool not yet initialized");
+        C5919.m11250("pool not yet initialized");
         return null;
     }
 

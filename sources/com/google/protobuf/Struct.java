@@ -10,10 +10,10 @@ import java.nio.ByteBuffer;
 import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Struct extends GeneratedMessage implements InterfaceC3335 {
     private static final Struct DEFAULT_INSTANCE;
@@ -126,7 +126,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
         if (mapM7525.containsKey(str)) {
             return (Value) mapM7525.get(str);
         }
-        C5880.m11226();
+        C5919.m11245();
         return null;
     }
 
@@ -177,7 +177,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
         if (i == 1) {
             return internalGetFields();
         }
-        C2632.m5294(AbstractC6133.m11556(i, "Invalid map field number: "));
+        C2632.m5294(AbstractC6136.m11556(i, "Invalid map field number: "));
         return null;
     }
 
@@ -212,7 +212,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.Struct$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class C3318 extends GeneratedMessage.AbstractC3304 implements InterfaceC3335 {
         private static final C3353 fieldsConverter = new C3353();
         private int bitField0_;
@@ -355,7 +355,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
             }
             Map mapM7634 = internalGetMutableFields().m7634();
             if (!mapM7634.containsKey(str)) {
-                C5880.m11226();
+                C5919.m11245();
                 return null;
             }
             C3353 c3353 = fieldsConverter;
@@ -387,7 +387,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
             if (i == 1) {
                 return internalGetFields();
             }
-            C2632.m5294(AbstractC6133.m11556(i, "Invalid map field number: "));
+            C2632.m5294(AbstractC6136.m11556(i, "Invalid map field number: "));
             return null;
         }
 
@@ -396,7 +396,7 @@ public final class Struct extends GeneratedMessage implements InterfaceC3335 {
             if (i == 1) {
                 return internalGetMutableFields();
             }
-            C2632.m5294(AbstractC6133.m11556(i, "Invalid map field number: "));
+            C2632.m5294(AbstractC6136.m11556(i, "Invalid map field number: "));
             return null;
         }
 

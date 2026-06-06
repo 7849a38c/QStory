@@ -4,10 +4,10 @@ import androidx.collection.C0235;
 import java.util.Arrays;
 import java.util.HashMap;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1270 extends C1271 {
 
@@ -17,8 +17,8 @@ public final class C1270 extends C1271 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public boolean f3691;
 
-    public C1270(long j, C1287 c1287, InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542, C1271 c1271) {
-        super(j, c1287, interfaceC6554, interfaceC65542);
+    public C1270(long j, C1287 c1287, InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572, C1271 c1271) {
+        super(j, c1287, interfaceC6557, interfaceC65572);
         this.f3690 = c1271;
         c1271.mo2201();
     }

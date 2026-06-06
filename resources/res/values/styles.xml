@@ -2847,8 +2847,8 @@
         <item name="stiffness">@dimen/m3_sys_motion_standard_spring_slow_spatial_stiffness</item>
     </style>
     <style name="MyCheckBox" parent="@style/Theme.AppCompat.Light">
-        <item name="colorControlActivated">@color/____res_0x2406048a</item>
-        <item name="colorControlNormal">@color/____res_0x2406048a</item>
+        <item name="colorControlActivated">@color/____res_0x2406048d</item>
+        <item name="colorControlNormal">@color/____res_0x2406048d</item>
     </style>
     <style name="NoTitle" parent="@style/Theme.AppCompat.Light.NoActionBar">
         <item name="android:windowNoTitle">true</item>
@@ -4380,11 +4380,11 @@
         <item name="toolbarNavigationButtonBackground">@drawable/m3_focus_ring_control_background</item>
     </style>
     <style name="Theme.MyAppTheme" parent="@style/Theme.Material3.Light">
-        <item name="colorControlActivated">@color/____res_0x2406048a</item>
-        <item name="colorControlNormal">@color/____res_0x2406048a</item>
+        <item name="colorControlActivated">@color/____res_0x2406048d</item>
+        <item name="colorControlNormal">@color/____res_0x2406048d</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorPrimary">@color/____res_0x2406048a</item>
-        <item name="colorPrimaryVariant">@color/____res_0x2406048a</item>
+        <item name="colorPrimary">@color/____res_0x2406048d</item>
+        <item name="colorPrimaryVariant">@color/____res_0x2406048d</item>
     </style>
     <style name="ThemeOverlay.AppCompat" parent="@style/Base.ThemeOverlay.AppCompat">
     </style>

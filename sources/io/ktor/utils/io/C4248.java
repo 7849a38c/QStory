@@ -3,12 +3,12 @@ package io.ktor.utils.io;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlinx.io.C5476;
 import kotlinx.io.InterfaceC5480;
-import p291.AbstractC8498;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.utils.io.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4248 implements InterfaceC4251, InterfaceC4246 {
 
@@ -43,7 +43,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
     volatile /* synthetic */ Object _closedCause = null;
 
     static {
-        Unsafe unsafe = AbstractC8498.f23598;
+        Unsafe unsafe = AbstractC8501.f23600;
         f12756 = unsafe.objectFieldOffset(C4248.class.getDeclaredField("suspensionSlot"));
         f12753 = AtomicReferenceFieldUpdater.newUpdater(C4248.class, Object.class, "_closedCause");
         f12755 = unsafe.objectFieldOffset(C4248.class.getDeclaredField("_closedCause"));
@@ -63,7 +63,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
         C4236 c4236 = AbstractC4240.f12741;
         while (true) {
             f12753.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f12755;
             C4248 c4248 = this;
             if (unsafe.compareAndSwapObject(c4248, j, (Object) null, c4236)) {
@@ -165,7 +165,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12753;
         while (true) {
             atomicReferenceFieldUpdater.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f12755;
             c4248 = this;
             if (unsafe.compareAndSwapObject(c4248, j, (Object) null, c4236) || unsafe.getObjectVolatile(c4248, j) != null) {
@@ -191,7 +191,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
         C4233 c4233 = C4233.f12734;
         while (true) {
             atomicReferenceFieldUpdater.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f12756;
             C4248 c4248 = this;
             if (unsafe.compareAndSwapObject(c4248, j, interfaceC4249, c4233)) {
@@ -236,7 +236,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
             c4235 = C4234.f12736;
         }
         f12754.getClass();
-        InterfaceC4249 interfaceC4249 = (InterfaceC4249) AbstractC8498.f23598.getAndSetObject(this, f12756, c4235);
+        InterfaceC4249 interfaceC4249 = (InterfaceC4249) AbstractC8501.f23600.getAndSetObject(this, f12756, c4235);
         if (interfaceC4249 instanceof InterfaceC4231) {
             ((InterfaceC4231) interfaceC4249).mo8660(th);
         }
@@ -251,7 +251,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
         if (!m8713()) {
             return this.f12757;
         }
-        C5880.m11229("Channel is closed for write");
+        C5919.m11246("Channel is closed for write");
         return null;
     }
 
@@ -302,7 +302,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
             goto L4a
         L31:
             java.lang.String r12 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r12)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r12)
             return r3
         L37:
             kotlin.AbstractC5184.m10206(r13)
@@ -327,7 +327,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
             java.util.concurrent.atomic.AtomicReferenceFieldUpdater r12 = io.ktor.utils.io.C4248.f12753
             r12.getClass()
             if (r7 == 0) goto L78
-            sun.misc.Unsafe r6 = p291.AbstractC8498.f23598
+            sun.misc.Unsafe r6 = p291.AbstractC8501.f23600
             long r8 = io.ktor.utils.io.C4248.f12755
             r10 = 0
             boolean r12 = r6.compareAndSwapObject(r7, r8, r10, r11)
@@ -368,7 +368,7 @@ public final class C4248 implements InterfaceC4251, InterfaceC4246 {
         C4233 c4233 = C4233.f12734;
         while (true) {
             atomicReferenceFieldUpdater.getClass();
-            Unsafe unsafe = AbstractC8498.f23598;
+            Unsafe unsafe = AbstractC8501.f23600;
             long j = f12756;
             C4248 c4248 = this;
             if (unsafe.compareAndSwapObject(c4248, j, interfaceC4249, c4233)) {

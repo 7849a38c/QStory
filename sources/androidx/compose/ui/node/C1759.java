@@ -4,11 +4,11 @@ import androidx.compose.ui.graphics.C1587;
 import androidx.compose.ui.layout.AbstractC1689;
 import androidx.compose.ui.platform.C1911;
 import java.util.Map;
-import p112.C7325;
-import p175.AbstractC7734;
+import p112.C7328;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1759 extends AbstractC1770 {
 
@@ -60,12 +60,12 @@ public final class C1759 extends AbstractC1770 {
                         j = C1587.m2896(j, fArrM3601);
                     }
                 }
-                return AbstractC7734.m13022(j, abstractC1794.f5244);
+                return AbstractC7738.m13035(j, abstractC1794.f5244);
             default:
                 AbstractC1745 abstractC1745Mo3275 = abstractC1794.mo3275();
                 abstractC1745Mo3275.getClass();
                 long j2 = abstractC1745Mo3275.f5061;
-                return C7325.m12499((((long) Float.floatToRawIntBits((int) (j2 & 4294967295L))) & 4294967295L) | (Float.floatToRawIntBits((int) (j2 >> 32)) << 32), j);
+                return C7328.m12498((((long) Float.floatToRawIntBits((int) (j2 & 4294967295L))) & 4294967295L) | (Float.floatToRawIntBits((int) (j2 >> 32)) << 32), j);
         }
     }
 }

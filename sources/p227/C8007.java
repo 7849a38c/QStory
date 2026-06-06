@@ -1,80 +1,75 @@
 package p227;
 
-import android.content.Context;
 import android.net.Uri;
-import com.bumptech.glide.AbstractC3064;
-import com.bumptech.glide.load.resource.bitmap.C3021;
-import p221.C7971;
-import p228.C8027;
-import p228.C8031;
-import p228.C8033;
-import p228.InterfaceC8028;
-import p231.C8051;
-import p286.C8393;
+import android.text.TextUtils;
+import java.io.File;
+import java.net.URL;
+import p228.C8035;
+import p228.C8036;
+import p228.InterfaceC8032;
+import p286.C8396;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子兰苏哲.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪世子兰苏哲.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8007 implements InterfaceC8028 {
+public final class C8007 implements InterfaceC8032 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Context f22131;
+    public final InterfaceC8032 f22116;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f22132;
+    public final /* synthetic */ int f22117;
 
-    public C8007(Context context, int i) {
-        this.f22132 = i;
-        switch (i) {
-            case 1:
-                this.f22131 = context.getApplicationContext();
-                break;
-            case 2:
-                this.f22131 = context;
-                break;
-            default:
-                this.f22131 = context.getApplicationContext();
-                break;
-        }
+    public /* synthetic */ C8007(InterfaceC8032 interfaceC8032, int i) {
+        this.f22117 = i;
+        this.f22116 = interfaceC8032;
     }
 
-    @Override // p228.InterfaceC8028
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final boolean mo13461(Object obj) {
-        switch (this.f22132) {
+    @Override // p228.InterfaceC8032
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* bridge */ /* synthetic */ boolean mo13473(Object obj) {
+        switch (this.f22117) {
             case 0:
-                Uri uri = (Uri) obj;
-                return AbstractC3064.m6779(uri) && !uri.getPathSegments().contains("video");
-            case 1:
-                Uri uri2 = (Uri) obj;
-                return AbstractC3064.m6779(uri2) && uri2.getPathSegments().contains("video");
+                break;
             default:
-                return AbstractC3064.m6779((Uri) obj);
+                break;
         }
+        return true;
     }
 
-    @Override // p228.InterfaceC8028
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final C8031 mo13462(Object obj, int i, int i2, C8393 c8393) {
-        Long l;
-        int i3 = this.f22132;
-        Context context = this.f22131;
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:593)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
+    @Override // p228.InterfaceC8032
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final C8035 mo13474(Object obj, int i, int i2, C8396 c8396) {
+        Uri uriFromFile;
+        int i3 = this.f22117;
+        InterfaceC8032 interfaceC8032 = this.f22116;
         switch (i3) {
             case 0:
-                Uri uri = (Uri) obj;
-                if (i == Integer.MIN_VALUE || i2 == Integer.MIN_VALUE || i > 512 || i2 > 384) {
-                    return null;
-                }
-                return new C8031(new C7971(uri), C8033.m13483(context, uri, new C8051(context.getContentResolver(), 0)));
-            case 1:
-                Uri uri2 = (Uri) obj;
-                if (i == Integer.MIN_VALUE || i2 == Integer.MIN_VALUE || i > 512 || i2 > 384 || (l = (Long) c8393.m13945(C3021.f9629)) == null || l.longValue() != -1) {
-                    return null;
-                }
-                return new C8031(new C7971(uri2), C8033.m13483(context, uri2, new C8051(context.getContentResolver(), 1)));
+                return interfaceC8032.mo13474(new C8036((URL) obj), i, i2, c8396);
             default:
-                Uri uri3 = (Uri) obj;
-                return new C8031(new C7971(uri3), new C8027(context, 0, uri3));
+                String str = (String) obj;
+                if (TextUtils.isEmpty(str)) {
+                    uriFromFile = null;
+                } else if (str.charAt(0) == '/') {
+                    uriFromFile = Uri.fromFile(new File(str));
+                } else {
+                    Uri uri = Uri.parse(str);
+                    uriFromFile = uri.getScheme() == null ? Uri.fromFile(new File(str)) : uri;
+                }
+                if (uriFromFile == null || !interfaceC8032.mo13473(uriFromFile)) {
+                    return null;
+                }
+                return interfaceC8032.mo13474(uriFromFile, i, i2, c8396);
         }
     }
 }

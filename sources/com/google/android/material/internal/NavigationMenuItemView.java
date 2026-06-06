@@ -20,13 +20,13 @@ import androidx.appcompat.widget.AbstractC0147;
 import androidx.appcompat.widget.C0163;
 import androidx.core.view.AbstractC2270;
 import com.google.android.material.button.C3099;
-import p161.AbstractC7641;
-import p190.C7795;
-import p190.InterfaceC7782;
+import p161.AbstractC7645;
+import p190.C7799;
+import p190.InterfaceC7786;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7782 {
+public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7786 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
     public static final int[] f10414 = {R.attr.state_checked};
@@ -38,7 +38,7 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
     public ColorStateList f10416;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public C7795 f10417;
+    public C7799 f10417;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
     public Drawable f10418;
@@ -90,16 +90,16 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
         }
     }
 
-    @Override // p190.InterfaceC7782
-    public C7795 getItemData() {
+    @Override // p190.InterfaceC7786
+    public C7799 getItemData() {
         return this.f10417;
     }
 
     @Override // android.view.ViewGroup, android.view.View
     public final int[] onCreateDrawableState(int i) {
         int[] iArrOnCreateDrawableState = super.onCreateDrawableState(i + 1);
-        C7795 c7795 = this.f10417;
-        if (c7795 != null && c7795.isCheckable() && this.f10417.isChecked()) {
+        C7799 c7799 = this.f10417;
+        if (c7799 != null && c7799.isCheckable() && this.f10417.isChecked()) {
             View.mergeDrawableStates(iArrOnCreateDrawableState, f10414);
         }
         return iArrOnCreateDrawableState;
@@ -140,7 +140,7 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
             if (this.f10418 == null) {
                 Resources resources = getResources();
                 Resources.Theme theme = getContext().getTheme();
-                ThreadLocal threadLocal = AbstractC7641.f20759;
+                ThreadLocal threadLocal = AbstractC7645.f20761;
                 Drawable drawable2 = resources.getDrawable(com.davemorrissey.labs.subscaleview.R.drawable.navigation_empty_icon, theme);
                 this.f10418 = drawable2;
                 if (drawable2 != null) {
@@ -164,9 +164,9 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
     public void setIconTintList(ColorStateList colorStateList) {
         this.f10416 = colorStateList;
         this.f10419 = colorStateList != null;
-        C7795 c7795 = this.f10417;
-        if (c7795 != null) {
-            setIcon(c7795.getIcon());
+        C7799 c7799 = this.f10417;
+        if (c7799 != null) {
+            setIcon(c7799.getIcon());
         }
     }
 
@@ -190,16 +190,16 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
         this.f10420.setText(charSequence);
     }
 
-    @Override // p190.InterfaceC7782
+    @Override // p190.InterfaceC7786
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo453(C7795 c7795) {
+    public final void mo453(C7799 c7799) {
         StateListDrawable stateListDrawable;
-        this.f10417 = c7795;
-        int i = c7795.f21245;
+        this.f10417 = c7799;
+        int i = c7799.f21247;
         if (i > 0) {
             setId(i);
         }
-        setVisibility(c7795.isVisible() ? 0 : 8);
+        setVisibility(c7799.isVisible() ? 0 : 8);
         if (getBackground() == null) {
             TypedValue typedValue = new TypedValue();
             if (getContext().getTheme().resolveAttribute(com.davemorrissey.labs.subscaleview.R.attr.colorControlHighlight, typedValue, true)) {
@@ -211,18 +211,18 @@ public class NavigationMenuItemView extends AbstractC3160 implements InterfaceC7
             }
             setBackground(stateListDrawable);
         }
-        setCheckable(c7795.isCheckable());
-        setChecked(c7795.isChecked());
-        setEnabled(c7795.isEnabled());
-        setTitle(c7795.f21237);
-        setIcon(c7795.getIcon());
-        setActionView(c7795.getActionView());
-        setContentDescription(c7795.f21235);
-        AbstractC0147.m600(this, c7795.f21234);
-        C7795 c77952 = this.f10417;
-        CharSequence charSequence = c77952.f21237;
+        setCheckable(c7799.isCheckable());
+        setChecked(c7799.isChecked());
+        setEnabled(c7799.isEnabled());
+        setTitle(c7799.f21239);
+        setIcon(c7799.getIcon());
+        setActionView(c7799.getActionView());
+        setContentDescription(c7799.f21237);
+        AbstractC0147.m600(this, c7799.f21236);
+        C7799 c77992 = this.f10417;
+        CharSequence charSequence = c77992.f21239;
         CheckedTextView checkedTextView = this.f10420;
-        if (charSequence == null && c77952.getIcon() == null && this.f10417.getActionView() != null) {
+        if (charSequence == null && c77992.getIcon() == null && this.f10417.getActionView() != null) {
             checkedTextView.setVisibility(8);
             FrameLayout frameLayout = this.f10421;
             if (frameLayout != null) {

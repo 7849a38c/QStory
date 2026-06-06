@@ -7,10 +7,10 @@ import kotlin.reflect.AbstractC5089;
 import kotlin.reflect.C5084;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5092;
-import p059.C6853;
+import p059.C6856;
 
 /* JADX INFO: renamed from: io.ktor.http.content.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC3983 {
 
@@ -26,6 +26,6 @@ public abstract class AbstractC3983 {
         } catch (Throwable unused) {
             interfaceC5086M8921 = null;
         }
-        f12233 = new C4208("VersionList", new C6853(interfaceC5092Mo8927, interfaceC5086M8921));
+        f12233 = new C4208("VersionList", new C6856(interfaceC5092Mo8927, interfaceC5086M8921));
     }
 }

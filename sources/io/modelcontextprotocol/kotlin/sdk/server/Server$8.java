@@ -13,18 +13,18 @@ import kotlin.collections.AbstractC4344;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6547;
-import p056.C6632;
-import p056.C6636;
-import p056.InterfaceC6792;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6550;
+import p056.C6635;
+import p056.C6639;
+import p056.InterfaceC6795;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.server.Server$8", f = "Server.kt", l = {94}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.server.Server$8", f = "Server.kt", l = {94}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\u0012\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0004\u001a\u0004\u0018\u00010\u00032\u0006\u0010\u0001\u001a\u00020\u00002\u0006\u0010\u0001\u001a\u00020\u0002H\n¢\u0006\u0004\b\u0004\u0010\u0005"}, d2 = {"L飘花落叶言世子楪兰苏哲/飘花落叶言子兰世苏楪哲;", "<unused var>", "Lio/modelcontextprotocol/kotlin/sdk/shared/飘花落叶言子楪苏哲兰世;", "L飘花落叶言世子楪兰苏哲/飘花落叶言楪哲子苏兰世;", "<anonymous>", "(L飘花落叶言世子楪兰苏哲/飘花落叶言子兰世苏楪哲;Lio/modelcontextprotocol/kotlin/sdk/shared/飘花落叶言子楪苏哲兰世;)L飘花落叶言世子楪兰苏哲/飘花落叶言楪哲子苏兰世;"}, k = 3, mv = {2, 1, 0})
-final class Server$8 extends SuspendLambda implements InterfaceC6547 {
+final class Server$8 extends SuspendLambda implements InterfaceC6550 {
     int label;
     final /* synthetic */ C4295 this$0;
 
@@ -34,8 +34,8 @@ final class Server$8 extends SuspendLambda implements InterfaceC6547 {
         this.this$0 = c4295;
     }
 
-    @Override // p052.InterfaceC6547
-    public final Object invoke(C6636 c6636, C4311 c4311, InterfaceC4356<? super InterfaceC6792> interfaceC4356) {
+    @Override // p052.InterfaceC6550
+    public final Object invoke(C6639 c6639, C4311 c4311, InterfaceC4356<? super InterfaceC6795> interfaceC4356) {
         return new Server$8(this.this$0, interfaceC4356).invokeSuspend(C5175.f14739);
     }
 
@@ -48,7 +48,7 @@ final class Server$8 extends SuspendLambda implements InterfaceC6547 {
                 AbstractC5184.m10206(obj);
                 return obj;
             }
-            C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+            C5919.m11250("call to 'resume' before 'invoke' with coroutine");
             return null;
         }
         AbstractC5184.m10206(obj);
@@ -62,7 +62,7 @@ final class Server$8 extends SuspendLambda implements InterfaceC6547 {
         if (it.hasNext()) {
             throw AbstractC2442.m4568(it);
         }
-        C6632 c6632 = new C6632(arrayList);
-        return c6632 == coroutineSingletons ? coroutineSingletons : c6632;
+        C6635 c6635 = new C6635(arrayList);
+        return c6635 == coroutineSingletons ? coroutineSingletons : c6635;
     }
 }

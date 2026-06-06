@@ -3,15 +3,15 @@ package com.alibaba.fastjson2.reader;
 import androidx.core.view.C2242;
 import java.lang.annotation.Annotation;
 import java.util.function.Consumer;
-import p278.C8361;
+import p278.C8364;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2782 implements Consumer {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final /* synthetic */ C8361 f8513;
+    public final /* synthetic */ C8364 f8513;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ C2242 f8514;
@@ -22,11 +22,11 @@ public final /* synthetic */ class C2782 implements Consumer {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f8516;
 
-    public /* synthetic */ C2782(C2242 c2242, Annotation annotation, C8361 c8361, int i) {
+    public /* synthetic */ C2782(C2242 c2242, Annotation annotation, C8364 c8364, int i) {
         this.f8516 = i;
         this.f8514 = c2242;
         this.f8515 = annotation;
-        this.f8513 = c8361;
+        this.f8513 = c8364;
     }
 
     /* JADX WARN: Failed to restore switch over string. Please report as a decompilation issue */

@@ -48,10 +48,10 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
@@ -59,7 +59,7 @@ import top.suzhelan.qstory.hook.item.C5880;
 public @interface Pipe {
     boolean serializableProxy() default false;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Pipe> {
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Pipe.class).getDeclaredMethods().filter(ElementMatchers.named("serializableProxy")).getOnly();
@@ -75,20 +75,20 @@ public @interface Pipe {
 
         private static MethodDescription onlyMethod(TypeDescription typeDescription) {
             if (!typeDescription.isInterface()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not an interface"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface"));
                 return null;
             }
             if (!typeDescription.getInterfaces().isEmpty()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
                 return null;
             }
             if (!typeDescription.isPublic()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is mot public"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is mot public"));
                 return null;
             }
             MethodList methodListFilter = typeDescription.getDeclaredMethods().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() != 1) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
                 return null;
             }
             MethodDescription methodDescription = (MethodDescription) methodListFilter.getOnly();
@@ -110,7 +110,7 @@ public @interface Pipe {
             }
             StringBuilder sb = new StringBuilder("Illegal use of @Pipe for ");
             sb.append(parameterDescription);
-            C5553.m10823(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
+            C5553.m10824(sb, " which was installed for ", this.forwardingMethod.getDeclaringType());
             return null;
         }
 
@@ -134,7 +134,7 @@ public @interface Pipe {
             return install(TypeDescription.ForLoadedType.of(cls));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class RedirectionProxy extends StackManipulation.AbstractBase implements AuxiliaryType {
             private static final String FIELD_NAME_PREFIX = "argument";
@@ -163,7 +163,7 @@ public @interface Pipe {
             }
 
             private static String fieldName(int i) {
-                return AbstractC6133.m11556(i, FIELD_NAME_PREFIX);
+                return AbstractC6136.m11556(i, FIELD_NAME_PREFIX);
             }
 
             @Override // net.bytebuddy.implementation.bytecode.StackManipulation
@@ -206,13 +206,13 @@ public @interface Pipe {
                 return builderIntercept.make();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ConstructorCall implements Implementation {
                 INSTANCE;
 
                 private final transient MethodDescription.InDefinedShape objectTypeDefaultConstructor = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Object.class).getDeclaredMethods().filter(ElementMatchers.isConstructor()).getOnly();
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Appender implements ByteCodeAppender {
                     private final TypeDescription instrumentedType;
@@ -260,13 +260,13 @@ public @interface Pipe {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class MethodCall implements Implementation {
                 private final Assigner assigner;
                 private final MethodDescription redirectedMethod;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public class Appender implements ByteCodeAppender {
                     private final TypeDescription instrumentedType;

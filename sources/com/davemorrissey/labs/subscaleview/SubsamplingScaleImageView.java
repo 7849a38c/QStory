@@ -44,12 +44,12 @@ import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
 import net.bytebuddy.jar.asm.Opcodes;
-import p007.AbstractC6133;
-import p158.C7623;
+import p007.AbstractC6136;
 import p158.C7627;
-import top.suzhelan.qstory.hook.item.C5880;
+import p158.C7631;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class SubsamplingScaleImageView extends View {
     public static final int EASE_IN_OUT_QUAD = 2;
@@ -154,7 +154,7 @@ public class SubsamplingScaleImageView extends View {
     private static final List<Integer> VALID_PAN_LIMITS = Arrays.asList(1, 2, 3);
     private static final List<Integer> VALID_SCALE_TYPES = Arrays.asList(2, 1, 3, 4);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Anim {
         private long duration;
         private int easing;
@@ -179,7 +179,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class BitmapLoadTask extends AsyncTask<Void, Void, Integer> {
         private Bitmap bitmap;
         private final WeakReference<Context> contextRef;
@@ -247,7 +247,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OnAnimationEventListener {
         void onComplete();
 
@@ -256,7 +256,7 @@ public class SubsamplingScaleImageView extends View {
         void onInterruptedByUser();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OnImageEventListener {
         void onImageLoadError(Exception exc);
 
@@ -271,14 +271,14 @@ public class SubsamplingScaleImageView extends View {
         void onTileLoadError(Exception exc);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OnStateChangedListener {
         void onCenterChanged(PointF pointF, int i);
 
         void onScaleChanged(float f, int i);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ScaleAndTranslate {
         private float scale;
         private final PointF vTranslate;
@@ -289,7 +289,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Tile {
         private Bitmap bitmap;
         private Rect fileSRect;
@@ -303,7 +303,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TileLoadTask extends AsyncTask<Void, Void, Bitmap> {
         private final WeakReference<ImageRegionDecoder> decoderRef;
         private Exception exception;
@@ -380,7 +380,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TilesInitTask extends AsyncTask<Void, Void, int[]> {
         private final WeakReference<Context> contextRef;
         private ImageRegionDecoder decoder;
@@ -650,7 +650,7 @@ public class SubsamplingScaleImageView extends View {
         if (i == 2) {
             return easeInOutQuad(j, f, f2, j2);
         }
-        C5880.m11233(AbstractC6133.m11556(i, "Unexpected easing type: "));
+        C5919.m11250(AbstractC6136.m11556(i, "Unexpected easing type: "));
         return 0.0f;
     }
 
@@ -749,7 +749,7 @@ public class SubsamplingScaleImageView extends View {
 
     /* JADX INFO: Access modifiers changed from: private */
     public int getExifOrientation(Context context, String str) throws Throwable {
-        int iM12821;
+        int iM12834;
         int i = 0;
         if (str.startsWith("content")) {
             Cursor cursorQuery = null;
@@ -776,28 +776,28 @@ public class SubsamplingScaleImageView extends View {
             }
         } else if (str.startsWith("file:///") && !str.startsWith("file:///android_asset/")) {
             try {
-                C7627 c7627 = new C7627(str.substring(7));
-                C7623 c7623M12833 = c7627.m12833("Orientation");
-                if (c7623M12833 == null) {
-                    iM12821 = 1;
+                C7631 c7631 = new C7631(str.substring(7));
+                C7627 c7627M12846 = c7631.m12846("Orientation");
+                if (c7627M12846 == null) {
+                    iM12834 = 1;
                 } else {
                     try {
-                        iM12821 = c7623M12833.m12821(c7627.f20720);
+                        iM12834 = c7627M12846.m12834(c7631.f20722);
                     } catch (NumberFormatException unused2) {
-                        iM12821 = 1;
+                        iM12834 = 1;
                     }
                 }
-                if (iM12821 != 1 && iM12821 != 0) {
-                    if (iM12821 == 6) {
+                if (iM12834 != 1 && iM12834 != 0) {
+                    if (iM12834 == 6) {
                         return 90;
                     }
-                    if (iM12821 == 3) {
+                    if (iM12834 == 3) {
                         return 180;
                     }
-                    if (iM12821 == 8) {
+                    if (iM12834 == 8) {
                         return ORIENTATION_270;
                     }
-                    Log.w(TAG, "Unsupported EXIF orientation: " + iM12821);
+                    Log.w(TAG, "Unsupported EXIF orientation: " + iM12834);
                 }
                 return 0;
             } catch (Exception unused3) {
@@ -1824,7 +1824,7 @@ public class SubsamplingScaleImageView extends View {
         if (cls != null) {
             this.bitmapDecoderFactory = new CompatDecoderFactory(cls);
         } else {
-            C5880.m11230("Decoder class cannot be set to null");
+            C5919.m11249("Decoder class cannot be set to null");
         }
     }
 
@@ -1832,7 +1832,7 @@ public class SubsamplingScaleImageView extends View {
         if (decoderFactory != null) {
             this.bitmapDecoderFactory = decoderFactory;
         } else {
-            C5880.m11230("Decoder factory cannot be set to null");
+            C5919.m11249("Decoder factory cannot be set to null");
         }
     }
 
@@ -1857,7 +1857,7 @@ public class SubsamplingScaleImageView extends View {
         if (VALID_ZOOM_STYLES.contains(Integer.valueOf(i))) {
             this.doubleTapZoomStyle = i;
         } else {
-            C5880.m11230(AbstractC6133.m11556(i, "Invalid zoom style: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Invalid zoom style: "));
         }
     }
 
@@ -1884,11 +1884,11 @@ public class SubsamplingScaleImageView extends View {
         }
         if (imageSource2 != null) {
             if (imageSource.getBitmap() != null) {
-                C5880.m11230("Preview image cannot be used when a bitmap is provided for the main image");
+                C5919.m11249("Preview image cannot be used when a bitmap is provided for the main image");
                 return;
             }
             if (imageSource.getSWidth() <= 0 || imageSource.getSHeight() <= 0) {
-                C5880.m11230("Preview image cannot be used unless dimensions are provided for the main image");
+                C5919.m11249("Preview image cannot be used unless dimensions are provided for the main image");
                 return;
             }
             this.sWidth = imageSource.getSWidth();
@@ -1951,7 +1951,7 @@ public class SubsamplingScaleImageView extends View {
 
     public final void setMinimumScaleType(int i) {
         if (!VALID_SCALE_TYPES.contains(Integer.valueOf(i))) {
-            C5880.m11230(AbstractC6133.m11556(i, "Invalid scale type: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Invalid scale type: "));
             return;
         }
         this.minimumScaleType = i;
@@ -1985,7 +1985,7 @@ public class SubsamplingScaleImageView extends View {
 
     public final void setOrientation(int i) {
         if (!VALID_ORIENTATIONS.contains(Integer.valueOf(i))) {
-            C5880.m11230(AbstractC6133.m11556(i, "Invalid orientation: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Invalid orientation: "));
             return;
         }
         this.orientation = i;
@@ -2010,7 +2010,7 @@ public class SubsamplingScaleImageView extends View {
 
     public final void setPanLimit(int i) {
         if (!VALID_PAN_LIMITS.contains(Integer.valueOf(i))) {
-            C5880.m11230(AbstractC6133.m11556(i, "Invalid pan limit: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Invalid pan limit: "));
             return;
         }
         this.panLimit = i;
@@ -2028,7 +2028,7 @@ public class SubsamplingScaleImageView extends View {
         if (cls != null) {
             this.regionDecoderFactory = new CompatDecoderFactory(cls);
         } else {
-            C5880.m11230("Decoder class cannot be set to null");
+            C5919.m11249("Decoder class cannot be set to null");
         }
     }
 
@@ -2036,7 +2036,7 @@ public class SubsamplingScaleImageView extends View {
         if (decoderFactory != null) {
             this.regionDecoderFactory = decoderFactory;
         } else {
-            C5880.m11230("Decoder factory cannot be set to null");
+            C5919.m11249("Decoder factory cannot be set to null");
         }
     }
 
@@ -2114,7 +2114,7 @@ public class SubsamplingScaleImageView extends View {
         return viewToSourceCoord(f, f2, new PointF());
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DefaultOnAnimationEventListener implements OnAnimationEventListener {
         @Override // com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView.OnAnimationEventListener
         public void onComplete() {
@@ -2129,7 +2129,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DefaultOnImageEventListener implements OnImageEventListener {
         @Override // com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView.OnImageEventListener
         public void onImageLoaded() {
@@ -2175,7 +2175,7 @@ public class SubsamplingScaleImageView extends View {
         return viewToSourceCoord(pointF.x, pointF.y, new PointF());
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public final class AnimationBuilder {
         private long duration;
         private int easing;
@@ -2265,7 +2265,7 @@ public class SubsamplingScaleImageView extends View {
                 this.easing = i;
                 return this;
             }
-            C5880.m11230(AbstractC6133.m11556(i, "Unknown easing type: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Unknown easing type: "));
             return null;
         }
 
@@ -2313,7 +2313,7 @@ public class SubsamplingScaleImageView extends View {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class DefaultOnStateChangedListener implements OnStateChangedListener {
         @Override // com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView.OnStateChangedListener
         public void onCenterChanged(PointF pointF, int i) {

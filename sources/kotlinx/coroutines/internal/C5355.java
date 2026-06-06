@@ -1,10 +1,10 @@
 package kotlinx.coroutines.internal;
 
 import java.util.concurrent.atomic.AtomicReferenceArray;
-import p095.C7206;
+import p095.C7209;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5355 {
     private volatile AtomicReferenceArray<Object> array;
@@ -14,11 +14,11 @@ public final class C5355 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m10376(int i, C7206 c7206) {
+    public final void m10376(int i, C7209 c7209) {
         AtomicReferenceArray<Object> atomicReferenceArray = this.array;
         int length = atomicReferenceArray.length();
         if (i < length) {
-            atomicReferenceArray.set(i, c7206);
+            atomicReferenceArray.set(i, c7209);
             return;
         }
         int i2 = i + 1;
@@ -30,7 +30,7 @@ public final class C5355 {
         for (int i4 = 0; i4 < length; i4++) {
             atomicReferenceArray2.set(i4, atomicReferenceArray.get(i4));
         }
-        atomicReferenceArray2.set(i, c7206);
+        atomicReferenceArray2.set(i, c7209);
         this.array = atomicReferenceArray2;
     }
 

@@ -4,10 +4,10 @@ import android.os.Bundle;
 import android.view.View;
 import android.view.accessibility.AccessibilityEvent;
 import androidx.core.view.C2246;
-import p155.C7602;
+import p155.C7606;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子哲楪兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2482 extends C2246 {
 
@@ -29,15 +29,15 @@ public final class C2482 extends C2246 {
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
-        this.f6546.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
+    public final void mo3581(View view, C7606 c7606) {
+        this.f6546.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
         RecyclerView recyclerView = this.f7434;
         if (recyclerView.m4692() || recyclerView.getLayoutManager() == null) {
             return;
         }
         AbstractC2519 layoutManager = recyclerView.getLayoutManager();
         RecyclerView recyclerView2 = layoutManager.f7591;
-        layoutManager.mo4618(recyclerView2.f7230, recyclerView2.f7240, c7602);
+        layoutManager.mo4618(recyclerView2.f7230, recyclerView2.f7240, c7606);
     }
 
     @Override // androidx.core.view.C2246

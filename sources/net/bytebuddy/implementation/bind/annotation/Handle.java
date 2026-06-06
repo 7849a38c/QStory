@@ -22,14 +22,14 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.JavaType;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface Handle {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<Handle> {
         INSTANCE;
 
@@ -55,7 +55,7 @@ public @interface Handle {
             if (!typeDescriptionAsErasure.isAssignableFrom(javaType.getTypeStub())) {
                 StringBuilder sb = new StringBuilder("Cannot assign ");
                 sb.append(parameterDescription);
-                C5553.m10823(sb, " to ", javaType.getTypeStub());
+                C5553.m10824(sb, " to ", javaType.getTypeStub());
                 return null;
             }
             TypeDescription instrumentedType = (TypeDescription) loadable.getValue(HANDLE_OWNER).resolve(TypeDescription.class);

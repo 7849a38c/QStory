@@ -18,15 +18,15 @@ import kotlin.collections.AbstractC4343;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p110.C7317;
-import p110.C7318;
-import p112.C7325;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p110.C7320;
+import p110.C7321;
+import p112.C7328;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0521 {
 
@@ -67,8 +67,8 @@ public abstract class AbstractC0521 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C7325 m1289(C1652 c1652) {
-        long jM12499;
+    public static final C7328 m1289(C1652 c1652) {
+        long jM12498;
         long j;
         int i = c1652.f4846;
         List list = c1652.f4851;
@@ -79,34 +79,34 @@ public abstract class AbstractC0521 {
         if (c1643 != null) {
             long j2 = c1643.f4817 ^ (-9223372034707292160L);
             List listM3013 = c1643.m3013();
-            C7325 c7325 = new C7325(0L);
+            C7328 c7328 = new C7328(0L);
             int size = listM3013.size();
             int i2 = 0;
             while (true) {
-                j = c7325.f19545;
+                j = c7328.f19546;
                 if (i2 >= size) {
                     break;
                 }
-                c7325 = new C7325(C7325.m12500(j, ((C1632) listM3013.get(i2)).f4774));
+                c7328 = new C7328(C7328.m12499(j, ((C1632) listM3013.get(i2)).f4774));
                 i2++;
             }
-            jM12499 = C7325.m12499(j2, j);
+            jM12498 = C7328.m12498(j2, j);
         } else {
-            jM12499 = 0;
+            jM12498 = 0;
         }
-        if (C7325.m12502(jM12499, 0L)) {
+        if (C7328.m12501(jM12498, 0L)) {
             return null;
         }
         int size2 = list.size();
         for (int i3 = 0; i3 < size2; i3++) {
             ((C1643) list.get(i3)).m3014();
         }
-        return new C7325(jM12499);
+        return new C7328(jM12498);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C7325 m1290(InterfaceC1633 interfaceC1633, C1652 c1652, InterfaceC0548 interfaceC0548) {
-        long jM12499;
+    public static final C7328 m1290(InterfaceC1633 interfaceC1633, C1652 c1652, InterfaceC0548 interfaceC0548) {
+        long jM12498;
         long j;
         int i = c1652.f4847;
         List list = c1652.f4851;
@@ -123,54 +123,54 @@ public abstract class AbstractC0521 {
         if (c1643 != null) {
             long j2 = c1643.f4817 ^ (-9223372034707292160L);
             List listM3013 = c1643.m3013();
-            C7325 c7325 = new C7325(0L);
+            C7328 c7328 = new C7328(0L);
             int size = listM3013.size();
             int i3 = 0;
             while (true) {
-                j = c7325.f19545;
+                j = c7328.f19546;
                 if (i3 >= size) {
                     break;
                 }
-                c7325 = new C7325(C7325.m12500(j, ((C1632) listM3013.get(i3)).f4774));
+                c7328 = new C7328(C7328.m12499(j, ((C1632) listM3013.get(i3)).f4774));
                 i3++;
             }
-            jM12499 = C7325.m12499(j2, j);
+            jM12498 = C7328.m12498(j2, j);
         } else {
-            jM12499 = 0;
+            jM12498 = 0;
         }
-        long jM124992 = C7325.m12499(jM443, jM12499);
-        if (C7325.m12502(jM124992, 0L)) {
+        long jM124982 = C7328.m12498(jM443, jM12498);
+        if (C7328.m12501(jM124982, 0L)) {
             return null;
         }
         int size2 = list.size();
         for (int i4 = 0; i4 < size2; i4++) {
             ((C1643) list.get(i4)).m3014();
         }
-        return new C7325(jM124992);
+        return new C7328(jM124982);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final boolean m1291(C7317 c7317) {
-        return c7317.f19525 && !c7317.f19521;
+    public static final boolean m1291(C7320 c7320) {
+        return c7320.f19526 && !c7320.f19522;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final void m1292(C5851 c5851, C7317 c7317, Orientation orientation, C7318 c7318, C0107 c0107, long j) {
+    public static final void m1292(C5851 c5851, C7320 c7320, Orientation orientation, C7321 c7321, C0107 c0107, long j) {
         float fIntBitsToFloat;
         C0244 c0244 = (C0244) c0107.f315;
-        float fIntBitsToFloat2 = Float.intBitsToFloat((int) (c7317.f19522 >> 32));
-        float fIntBitsToFloat3 = Float.intBitsToFloat((int) (c7317.f19522 & 4294967295L));
-        if (m1297(c7317)) {
+        float fIntBitsToFloat2 = Float.intBitsToFloat((int) (c7320.f19523 >> 32));
+        float fIntBitsToFloat3 = Float.intBitsToFloat((int) (c7320.f19523 & 4294967295L));
+        if (m1297(c7320)) {
             c0107.f314 = 0;
             c0244.m778();
         }
-        if (!m1291(c7317) && !m1297(c7317)) {
+        if (!m1291(c7320) && !m1297(c7320)) {
             if (c0244.f1004 == 3) {
                 int i = c0107.f314;
                 c0107.f314 = i + 1;
-                c0244.m771(i, c7317);
+                c0244.m771(i, c7320);
             } else {
-                c0244.m774(c7317);
+                c0244.m774(c7320);
             }
             if (c0107.f314 == 3) {
                 c0107.f314 = 0;
@@ -179,20 +179,20 @@ public abstract class AbstractC0521 {
             int i2 = c0244.f1004;
             float fIntBitsToFloat4 = 0.0f;
             for (int i3 = 0; i3 < i2; i3++) {
-                fIntBitsToFloat4 += Float.intBitsToFloat((int) (((C7317) objArr[i3]).f19522 >> 32));
+                fIntBitsToFloat4 += Float.intBitsToFloat((int) (((C7320) objArr[i3]).f19523 >> 32));
             }
             int i4 = c0244.f1004;
             fIntBitsToFloat2 = fIntBitsToFloat4 / i4;
             Object[] objArr2 = c0244.f1005;
             float fIntBitsToFloat5 = 0.0f;
             for (int i5 = 0; i5 < i4; i5++) {
-                fIntBitsToFloat5 += Float.intBitsToFloat((int) (((C7317) objArr2[i5]).f19522 & 4294967295L));
+                fIntBitsToFloat5 += Float.intBitsToFloat((int) (((C7320) objArr2[i5]).f19523 & 4294967295L));
             }
             fIntBitsToFloat3 = fIntBitsToFloat5 / c0244.f1004;
         }
         long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(fIntBitsToFloat2)) << 32) | (((long) Float.floatToRawIntBits(fIntBitsToFloat3)) & 4294967295L);
         if (orientation != null) {
-            int i6 = c7318.f19528;
+            int i6 = c7321.f19529;
             if (i6 == 1) {
                 fIntBitsToFloat = Float.intBitsToFloat((int) (jFloatToRawIntBits >> 32));
             } else if (i6 == 2) {
@@ -200,7 +200,7 @@ public abstract class AbstractC0521 {
             }
             jFloatToRawIntBits = orientation == Orientation.Horizontal ? (((long) Float.floatToRawIntBits(fIntBitsToFloat)) << 32) | (((long) Float.floatToRawIntBits(0.0f)) & 4294967295L) : (((long) Float.floatToRawIntBits(0.0f)) << 32) | (((long) Float.floatToRawIntBits(fIntBitsToFloat)) & 4294967295L);
         }
-        ((C2942) c5851.f16007).m6355(c7317.f19523, C7325.m12499(jFloatToRawIntBits, j));
+        ((C2942) c5851.f16007).m6355(c7320.f19524, C7328.m12498(jFloatToRawIntBits, j));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
@@ -231,17 +231,17 @@ public abstract class AbstractC0521 {
                 C1643 c16432 = (C1643) list.get(i4);
                 if (c16432.f4805 && c16432.f4814) {
                     long j = c16432.f4806;
-                    long jM12500 = C7325.m12500(c16432.f4815, jM13022);
-                    long jM125002 = C7325.m12500(j, jM1302);
-                    float fM1303 = m1303(jM125002) - m1303(jM12500);
-                    float fM12501 = C7325.m12501(C7325.m12499(jM125002, jM12500)) / 2.0f;
+                    long jM12499 = C7328.m12499(c16432.f4815, jM13022);
+                    long jM124992 = C7328.m12499(j, jM1302);
+                    float fM1303 = m1303(jM124992) - m1303(jM12499);
+                    float fM12500 = C7328.m12500(C7328.m12498(jM124992, jM12499)) / 2.0f;
                     if (fM1303 > 180.0f) {
                         fM1303 -= 360.0f;
                     } else if (fM1303 < -180.0f) {
                         fM1303 += 360.0f;
                     }
-                    f2 += fM1303 * fM12501;
-                    f += fM12501;
+                    f2 += fM1303 * fM12500;
+                    f += fM12500;
                 }
             }
             if (f != 0.0f) {
@@ -254,8 +254,8 @@ public abstract class AbstractC0521 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public static final float m1294(C1652 c1652, boolean z) {
         long jM1302 = m1302(c1652, z, new C0520(8));
-        float fM12501 = 0.0f;
-        if (C7325.m12502(jM1302, 9205357640488583168L)) {
+        float fM12500 = 0.0f;
+        if (C7328.m12501(jM1302, 9205357640488583168L)) {
             return 0.0f;
         }
         List list = c1652.f4851;
@@ -265,28 +265,28 @@ public abstract class AbstractC0521 {
             C1643 c1643 = (C1643) list.get(i2);
             if (c1643.f4805 && c1643.f4814) {
                 i++;
-                fM12501 = C7325.m12501(C7325.m12500(z ? c1643.f4806 : c1643.f4815, jM1302)) + fM12501;
+                fM12500 = C7328.m12500(C7328.m12499(z ? c1643.f4806 : c1643.f4815, jM1302)) + fM12500;
             }
         }
-        return fM12501 / i;
+        return fM12500 / i;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public static final long m1295(C7317 c7317, Orientation orientation, C7318 c7318) {
+    public static final long m1295(C7320 c7320, Orientation orientation, C7321 c7321) {
         float fIntBitsToFloat;
         long jFloatToRawIntBits;
         long j;
         if (orientation == null) {
-            return c7317.f19522;
+            return c7320.f19523;
         }
-        int i = c7318.f19528;
+        int i = c7321.f19529;
         if (i == 1) {
-            fIntBitsToFloat = Float.intBitsToFloat((int) (c7317.f19522 >> 32));
+            fIntBitsToFloat = Float.intBitsToFloat((int) (c7320.f19523 >> 32));
         } else {
             if (i != 2) {
-                return c7317.f19522;
+                return c7320.f19523;
             }
-            fIntBitsToFloat = Float.intBitsToFloat((int) (c7317.f19522 & 4294967295L));
+            fIntBitsToFloat = Float.intBitsToFloat((int) (c7320.f19523 & 4294967295L));
         }
         if (orientation == Orientation.Horizontal) {
             long jFloatToRawIntBits2 = Float.floatToRawIntBits(fIntBitsToFloat);
@@ -307,18 +307,18 @@ public abstract class AbstractC0521 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public static final boolean m1297(C7317 c7317) {
-        return !c7317.f19525 && c7317.f19521;
+    public static final boolean m1297(C7320 c7320) {
+        return !c7320.f19526 && c7320.f19522;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public static final long m1298(C7317 c7317, Orientation orientation, C7318 c7318, boolean z) {
+    public static final long m1298(C7320 c7320, Orientation orientation, C7321 c7321, boolean z) {
         float fIntBitsToFloat;
         long jFloatToRawIntBits;
         long j;
-        long j2 = c7317.f19526;
+        long j2 = c7320.f19527;
         if (orientation != null) {
-            int i = c7318.f19528;
+            int i = c7321.f19529;
             if (i == 1) {
                 fIntBitsToFloat = Float.intBitsToFloat((int) (j2 >> 32));
             } else if (i == 2) {
@@ -335,9 +335,9 @@ public abstract class AbstractC0521 {
             }
             j2 = j | (jFloatToRawIntBits & 4294967295L);
         }
-        long jM12500 = C7325.m12500(m1295(c7317, orientation, c7318), j2);
-        if (z || !c7317.f19527) {
-            return jM12500;
+        long jM12499 = C7328.m12499(m1295(c7320, orientation, c7321), j2);
+        if (z || !c7320.f19528) {
+            return jM12499;
         }
         return 0L;
     }
@@ -367,7 +367,7 @@ public abstract class AbstractC0521 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m1300(androidx.compose.foundation.gestures.C0518 r5, p052.InterfaceC6550 r6, kotlin.coroutines.jvm.internal.ContinuationImpl r7) {
+    public static final java.lang.Object m1300(androidx.compose.foundation.gestures.C0518 r5, p052.InterfaceC6553 r6, kotlin.coroutines.jvm.internal.ContinuationImpl r7) {
         /*
             boolean r0 = r7 instanceof androidx.compose.foundation.gestures.AnchoredDraggableKt$restartable$1
             if (r0 == 0) goto L13
@@ -395,7 +395,7 @@ public abstract class AbstractC0521 {
             goto L3f
         L28:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L2e:
             kotlin.AbstractC5184.m10206(r7)
@@ -413,28 +413,28 @@ public abstract class AbstractC0521 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final Object m1301(InterfaceC1635 interfaceC1635, InterfaceC6550 interfaceC6550, InterfaceC4356 interfaceC4356) {
-        Object objM2995 = ((C1627) interfaceC1635).m2995(new ForEachGestureKt$awaitEachGesture$2(interfaceC4356.getContext(), interfaceC6550, null), interfaceC4356);
+    public static final Object m1301(InterfaceC1635 interfaceC1635, InterfaceC6553 interfaceC6553, InterfaceC4356 interfaceC4356) {
+        Object objM2995 = ((C1627) interfaceC1635).m2995(new ForEachGestureKt$awaitEachGesture$2(interfaceC4356.getContext(), interfaceC6553, null), interfaceC4356);
         return objM2995 == CoroutineSingletons.COROUTINE_SUSPENDED ? objM2995 : C5175.f14739;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static final long m1302(C1652 c1652, boolean z, InterfaceC6554 interfaceC6554) {
+    public static final long m1302(C1652 c1652, boolean z, InterfaceC6557 interfaceC6557) {
         List list = c1652.f4851;
         int size = list.size();
-        long jM12499 = 0;
+        long jM12498 = 0;
         int i = 0;
         for (int i2 = 0; i2 < size; i2++) {
             C1643 c1643 = (C1643) list.get(i2);
-            if (((Boolean) interfaceC6554.invoke(c1643)).booleanValue()) {
-                jM12499 = C7325.m12499(jM12499, z ? c1643.f4806 : c1643.f4815);
+            if (((Boolean) interfaceC6557.invoke(c1643)).booleanValue()) {
+                jM12498 = C7328.m12498(jM12498, z ? c1643.f4806 : c1643.f4815);
                 i++;
             }
         }
         if (i == 0) {
             return 9205357640488583168L;
         }
-        return C7325.m12503(i, jM12499);
+        return C7328.m12502(i, jM12498);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
@@ -491,7 +491,7 @@ public abstract class AbstractC0521 {
             goto L51
         L32:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             r7 = 0
             return r7
         L39:

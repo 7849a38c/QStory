@@ -21,13 +21,13 @@ import androidx.compose.ui.graphics.drawscope.C1507;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import androidx.compose.ui.unit.LayoutDirection;
 import java.util.concurrent.atomic.AtomicBoolean;
-import p052.InterfaceC6554;
-import p205.C7901;
-import p205.InterfaceC7891;
-import p253.AbstractC8186;
+import p052.InterfaceC6557;
+import p205.C7905;
+import p205.InterfaceC7895;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.layer.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1513 implements InterfaceC1514 {
 
@@ -221,7 +221,7 @@ public final class C1513 implements InterfaceC1514 {
 
     @Override // androidx.compose.ui.graphics.layer.InterfaceC1514
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
-    public final void mo2710(InterfaceC7891 interfaceC7891, LayoutDirection layoutDirection, C1516 c1516, InterfaceC6554 interfaceC6554) {
+    public final void mo2710(InterfaceC7895 interfaceC7895, LayoutDirection layoutDirection, C1516 c1516, InterfaceC6557 interfaceC6557) {
         Canvas canvasStart = this.f4325.start(Math.max((int) (this.f4324 >> 32), (int) (this.f4344 >> 32)), Math.max((int) (this.f4324 & 4294967295L), (int) (this.f4344 & 4294967295L)));
         try {
             C1595 c1595 = this.f4327.f4702;
@@ -229,22 +229,22 @@ public final class C1513 implements InterfaceC1514 {
             c1595.f4689 = canvasStart;
             C1507 c1507 = this.f4326;
             C0108 c0108 = c1507.f4283;
-            long jM13653 = AbstractC8186.m13653(this.f4324);
-            InterfaceC7891 interfaceC7891M388 = c0108.m388();
+            long jM13654 = AbstractC8189.m13654(this.f4324);
+            InterfaceC7895 interfaceC7895M388 = c0108.m388();
             LayoutDirection layoutDirectionM369 = c0108.m369();
             InterfaceC1601 interfaceC1601M385 = c0108.m385();
             long jM367 = c0108.m367();
             C1516 c15162 = (C1516) c0108.f320;
-            c0108.m363(interfaceC7891);
+            c0108.m363(interfaceC7895);
             c0108.m359(layoutDirection);
             c0108.m364(c1595);
-            c0108.m360(jM13653);
+            c0108.m360(jM13654);
             c0108.f320 = c1516;
             c1595.mo2667();
             try {
-                interfaceC6554.invoke(c1507);
+                interfaceC6557.invoke(c1507);
                 c1595.mo2679();
-                c0108.m363(interfaceC7891M388);
+                c0108.m363(interfaceC7895M388);
                 c0108.m359(layoutDirectionM369);
                 c0108.m364(interfaceC1601M385);
                 c0108.m360(jM367);
@@ -253,7 +253,7 @@ public final class C1513 implements InterfaceC1514 {
             } catch (Throwable th) {
                 c1595.mo2679();
                 C0108 c01082 = c1507.f4283;
-                c01082.m363(interfaceC7891M388);
+                c01082.m363(interfaceC7895M388);
                 c01082.m359(layoutDirectionM369);
                 c01082.m364(interfaceC1601M385);
                 c01082.m360(jM367);
@@ -455,7 +455,7 @@ public final class C1513 implements InterfaceC1514 {
         int i3 = (int) (j >> 32);
         int i4 = (int) (4294967295L & j);
         this.f4325.setLeftTopRightBottom(i, i2, i + i3, i2 + i4);
-        if (C7901.m13316(this.f4324, j)) {
+        if (C7905.m13329(this.f4324, j)) {
             return;
         }
         if (this.f4335) {

@@ -16,18 +16,18 @@ import androidx.lifecycle.InterfaceC2421;
 import androidx.lifecycle.InterfaceC2427;
 import androidx.lifecycle.Lifecycle$Event;
 import java.util.LinkedHashMap;
-import p116.C7338;
-import p130.C7498;
-import p142.C7534;
-import p142.C7535;
-import p142.InterfaceC7533;
-import p160.AbstractC7631;
-import p160.C7630;
+import p116.C7341;
+import p130.C7501;
+import p142.C7537;
+import p142.C7538;
+import p142.InterfaceC7536;
+import p160.AbstractC7635;
+import p160.C7634;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC2421 {
+public final class C2355 implements InterfaceC2405, InterfaceC7536, InterfaceC2421 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public InterfaceC2427 f6963;
@@ -45,7 +45,7 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
     public C2386 f6962 = null;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public C7534 f6964 = null;
+    public C7537 f6964 = null;
 
     public C2355(AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338, C2423 c2423, RunnableC1107 runnableC1107) {
         this.f6967 = abstractComponentCallbacksC2338;
@@ -54,7 +54,7 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
-    public final AbstractC7631 getDefaultViewModelCreationExtras() {
+    public final AbstractC7635 getDefaultViewModelCreationExtras() {
         Application application;
         AbstractComponentCallbacksC2338 abstractComponentCallbacksC2338 = this.f6967;
         Context applicationContext = abstractComponentCallbacksC2338.m4425().getApplicationContext();
@@ -69,8 +69,8 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
             }
             applicationContext = ((ContextWrapper) applicationContext).getBaseContext();
         }
-        C7630 c7630 = new C7630(0);
-        LinkedHashMap linkedHashMap = c7630.f20727;
+        C7634 c7634 = new C7634(0);
+        LinkedHashMap linkedHashMap = c7634.f20729;
         if (application != null) {
             linkedHashMap.put(C2424.f7067, application);
         }
@@ -80,7 +80,7 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
         if (bundle != null) {
             linkedHashMap.put(AbstractC2435.f7097, bundle);
         }
-        return c7630;
+        return c7634;
     }
 
     @Override // androidx.lifecycle.InterfaceC2405
@@ -116,10 +116,10 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
         return this.f6962;
     }
 
-    @Override // p142.InterfaceC7533
-    public final C7535 getSavedStateRegistry() {
+    @Override // p142.InterfaceC7536
+    public final C7538 getSavedStateRegistry() {
         m4466();
-        return this.f6964.f20422;
+        return this.f6964.f20423;
     }
 
     @Override // androidx.lifecycle.InterfaceC2421
@@ -132,9 +132,9 @@ public final class C2355 implements InterfaceC2405, InterfaceC7533, InterfaceC24
     public final void m4466() {
         if (this.f6962 == null) {
             this.f6962 = new C2386(this, true);
-            C7534 c7534 = new C7534(new C7498(this, new C7338(this, 4)));
-            this.f6964 = c7534;
-            c7534.m12731();
+            C7537 c7537 = new C7537(new C7501(this, new C7341(this, 4)));
+            this.f6964 = c7537;
+            c7537.m12730();
             this.f6966.run();
         }
     }

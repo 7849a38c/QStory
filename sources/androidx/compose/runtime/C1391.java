@@ -12,10 +12,10 @@ import java.util.concurrent.atomic.AtomicReference;
 import kotlin.KotlinNothingValueException;
 import kotlin.NoWhenBranchMatchedException;
 import net.bytebuddy.pool.TypePool;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1391 {
 
@@ -26,7 +26,7 @@ public final class C1391 {
     public final boolean f4040;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final InterfaceC6550 f4041;
+    public final InterfaceC6553 f4041;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final C1324 f4042;
@@ -55,11 +55,11 @@ public final class C1391 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public long f4049 = AbstractC1254.m2181();
 
-    public C1391(C1363 c1363, AbstractC1372 abstractC1372, C1324 c1324, C0237 c0237, InterfaceC6550 interfaceC6550, boolean z, C1778 c1778, Object obj) {
+    public C1391(C1363 c1363, AbstractC1372 abstractC1372, C1324 c1324, C0237 c0237, InterfaceC6553 interfaceC6553, boolean z, C1778 c1778, Object obj) {
         this.f4044 = c1363;
         this.f4043 = abstractC1372;
         this.f4042 = c1324;
-        this.f4041 = interfaceC6550;
+        this.f4041 = interfaceC6553;
         this.f4040 = z;
         this.f4039 = c1778;
         this.f4046 = obj;

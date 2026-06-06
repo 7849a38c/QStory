@@ -1,43 +1,89 @@
 package p147;
 
-import androidx.window.core.VerificationMode;
-import com.alibaba.fastjson2.AbstractC2904;
-import p052.InterfaceC6554;
+import android.graphics.Rect;
+import androidx.activity.AbstractC0053;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰苏哲世楪.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子兰苏哲世楪.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7566 extends AbstractC2904 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C7563 f20492;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final VerificationMode f20493;
+public final class C7566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final Object f20494;
+    public final int f20484;
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C7566(Object obj, VerificationMode verificationMode, C7563 c7563) {
-        super(16);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final int f20485;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f20486;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final int f20487;
+
+    static {
+        new C7566(0, 0, 0, 0);
+    }
+
+    public C7566(int i, int i2, int i3, int i4) {
+        this.f20487 = i;
+        this.f20486 = i2;
+        this.f20485 = i3;
+        this.f20484 = i4;
+        if (i > i3) {
+            C5919.m11253(AbstractC6136.m11559(i, i3, "Left must be less than or equal to right, left: ", ", right: "));
+            throw null;
+        }
+        if (i2 <= i4) {
+            return;
+        }
+        C5919.m11253(AbstractC6136.m11559(i2, i4, "top must be less than or equal to bottom, top: ", ", bottom: "));
+        throw null;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!C7566.class.equals(obj != null ? obj.getClass() : null)) {
+            return false;
+        }
         obj.getClass();
-        verificationMode.getClass();
-        this.f20494 = obj;
-        this.f20493 = verificationMode;
-        this.f20492 = c7563;
+        C7566 c7566 = (C7566) obj;
+        return this.f20487 == c7566.f20487 && this.f20486 == c7566.f20486 && this.f20485 == c7566.f20485 && this.f20484 == c7566.f20484;
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2904
-    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲 */
-    public final AbstractC2904 mo6273(String str, InterfaceC6554 interfaceC6554) {
-        Object obj = this.f20494;
-        return ((Boolean) interfaceC6554.invoke(obj)).booleanValue() ? this : new C7564(obj, str, this.f20492, this.f20493);
+    public final int hashCode() {
+        return (((((this.f20487 * 31) + this.f20486) * 31) + this.f20485) * 31) + this.f20484;
     }
 
-    @Override // com.alibaba.fastjson2.AbstractC2904
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final Object mo6283() {
-        return this.f20494;
+    public final String toString() {
+        StringBuilder sb = new StringBuilder();
+        sb.append(C7566.class.getSimpleName());
+        sb.append(" { [");
+        sb.append(this.f20487);
+        sb.append(',');
+        sb.append(this.f20486);
+        sb.append(',');
+        sb.append(this.f20485);
+        sb.append(',');
+        return AbstractC0053.m147(sb, "] }", this.f20484);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int m12764() {
+        return this.f20485 - this.f20487;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final int m12765() {
+        return this.f20484 - this.f20486;
+    }
+
+    /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
+    public C7566(Rect rect) {
+        this(rect.left, rect.top, rect.right, rect.bottom);
+        rect.getClass();
     }
 }

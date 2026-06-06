@@ -7,7 +7,7 @@ import java.util.HashMap;
 import kotlin.jvm.internal.AbstractC4395;
 
 /* JADX INFO: renamed from: androidx.window.area.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2567 extends AbstractC2566 {
 
@@ -69,7 +69,7 @@ public final class C2567 extends AbstractC2566 {
         /*
             r9 = this;
             int r0 = r10.getWindowAreaStatus()
-            int r1 = p147.AbstractC7558.m12750()
+            int r1 = p147.AbstractC7562.m12763()
             androidx.window.area.飘花落叶言子楪世哲兰苏 r2 = androidx.window.area.C2560.f7707
             androidx.window.area.飘花落叶言子楪世哲兰苏 r3 = androidx.window.area.C2560.f7706
             androidx.window.area.飘花落叶言子楪世哲兰苏 r4 = androidx.window.area.C2560.f7702
@@ -142,7 +142,7 @@ public final class C2567 extends AbstractC2566 {
             r2.<init>(r5, r5, r3, r4)
             float r1 = r1.density
             r0.<init>(r2, r1)
-            int r1 = p147.AbstractC7558.m12750()
+            int r1 = p147.AbstractC7562.m12763()
             androidx.window.area.飘花落叶言子楪世哲兰苏 r2 = androidx.window.area.C2560.f7707
             androidx.window.area.飘花落叶言子楪世哲兰苏 r3 = androidx.window.area.C2560.f7706
             androidx.window.area.飘花落叶言子楪世哲兰苏 r4 = androidx.window.area.C2560.f7702

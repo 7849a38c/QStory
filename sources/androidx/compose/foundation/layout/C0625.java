@@ -18,10 +18,10 @@ import androidx.core.view.C2238;
 import androidx.core.view.C2254;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子哲苏楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0625 {
 
@@ -161,7 +161,7 @@ public final class C0625 {
         c0625.f1753.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(519)));
         c0625.f1754.m1367(AbstractC0628.m1417(c2225.f6520.mo4043(64)));
         C2254 c2254Mo4012 = c2225.f6520.mo4012();
-        c0625.f1760.m1367(AbstractC0628.m1417(c2254Mo4012 != null ? c2254Mo4012.m4202() : C7660.f20809));
+        c0625.f1760.m1367(AbstractC0628.m1417(c2254Mo4012 != null ? c2254Mo4012.m4202() : C7664.f20811));
         C1614 c1614 = null;
         if (c2254Mo4012 != null) {
             Path pathM4203 = Build.VERSION.SDK_INT >= 31 ? AbstractC2255.m4203(c2254Mo4012.f6560) : null;

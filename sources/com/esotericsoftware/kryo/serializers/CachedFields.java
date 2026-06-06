@@ -18,10 +18,10 @@ import java.util.Arrays;
 import java.util.Collection;
 import java.util.Comparator;
 import java.util.Map;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class CachedFields implements Comparator<FieldSerializer.CachedField> {
     static final FieldSerializer.CachedField[] emptyCachedFields = new FieldSerializer.CachedField[0];
@@ -314,7 +314,7 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         if (z) {
             return;
         }
-        C5880.m11230(AbstractC6133.m11549(this.serializer.type, AbstractC6133.m11550("Field \"", str, "\" not found on class: ")));
+        C5919.m11249(AbstractC6136.m11549(this.serializer.type, AbstractC6136.m11550("Field \"", str, "\" not found on class: ")));
     }
 
     @Override // java.util.Comparator
@@ -371,6 +371,6 @@ class CachedFields implements Comparator<FieldSerializer.CachedField> {
         StringBuilder sb = new StringBuilder("Field \"");
         sb.append(cachedField);
         sb.append("\" not found on class: ");
-        C5880.m11230(AbstractC6133.m11549(this.serializer.type, sb));
+        C5919.m11249(AbstractC6136.m11549(this.serializer.type, sb));
     }
 }

@@ -10,14 +10,14 @@ import kotlin.C5177;
 import kotlin.C5178;
 import kotlin.C5180;
 import kotlin.collections.AbstractC4329;
-import p054.InterfaceC6563;
-import p087.C7104;
-import p091.InterfaceC7187;
+import p054.InterfaceC6566;
+import p087.C7107;
+import p091.InterfaceC7190;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C2268 implements Iterator, InterfaceC6563 {
+public class C2268 implements Iterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public int f6584;
@@ -28,10 +28,10 @@ public class C2268 implements Iterator, InterfaceC6563 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f6586;
 
-    public C2268(InterfaceC7187 interfaceC7187) {
+    public C2268(InterfaceC7190 interfaceC7190) {
         this.f6586 = 7;
-        this.f6585 = interfaceC7187;
-        this.f6584 = interfaceC7187.mo12354();
+        this.f6585 = interfaceC7190;
+        this.f6584 = interfaceC7190.mo12353();
     }
 
     @Override // java.util.Iterator
@@ -147,17 +147,17 @@ public class C2268 implements Iterator, InterfaceC6563 {
                     return null;
                 }
             case 7:
-                InterfaceC7187 interfaceC7187 = (InterfaceC7187) obj;
-                int iMo12354 = interfaceC7187.mo12354();
+                InterfaceC7190 interfaceC7190 = (InterfaceC7190) obj;
+                int iMo12353 = interfaceC7190.mo12353();
                 int i9 = this.f6584;
                 this.f6584 = i9 - 1;
-                return interfaceC7187.mo12357(iMo12354 - i9);
+                return interfaceC7190.mo12356(iMo12353 - i9);
             default:
-                C7104 c7104 = (C7104) obj;
-                int i10 = c7104.f19073;
+                C7107 c7107 = (C7107) obj;
+                int i10 = c7107.f19074;
                 int i11 = this.f6584;
                 this.f6584 = i11 - 1;
-                return c7104.f19071[i10 - i11];
+                return c7107.f19072[i10 - i11];
         }
     }
 
@@ -200,9 +200,9 @@ public class C2268 implements Iterator, InterfaceC6563 {
         this.f6585 = obj;
     }
 
-    public C2268(C7104 c7104) {
+    public C2268(C7107 c7107) {
         this.f6586 = 8;
-        this.f6585 = c7104;
-        this.f6584 = c7104.f19073;
+        this.f6585 = c7107;
+        this.f6584 = c7107.f19074;
     }
 }

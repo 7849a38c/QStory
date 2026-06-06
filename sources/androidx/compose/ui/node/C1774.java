@@ -2,10 +2,10 @@ package androidx.compose.ui.node;
 
 import androidx.compose.ui.layout.AbstractC1689;
 import androidx.compose.ui.layout.AbstractC1724;
-import p205.C7893;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1774 extends AbstractC1745 {
 
@@ -34,7 +34,7 @@ public final class C1774 extends AbstractC1745 {
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
     public final AbstractC1724 mo3045(long j) {
         m3130(j);
-        new C7893(j);
+        new C7897(j);
         C1753 c1753 = this.f5203;
         InterfaceC1773 interfaceC1773 = c1753.f5140;
         AbstractC1794 abstractC1794 = c1753.f5256;

@@ -1,55 +1,49 @@
 package p091;
 
-import java.util.ArrayList;
-import java.util.HashSet;
-import java.util.List;
-import kotlin.collections.EmptyList;
-import p007.AbstractC6133;
+import kotlin.reflect.jvm.internal.types.AbstractC4921;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰楪子哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰楪子哲.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7191 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f19207;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public List f19206 = EmptyList.INSTANCE;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final ArrayList f19205 = new ArrayList();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final HashSet f19204 = new HashSet();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final ArrayList f19203 = new ArrayList();
+public final class C7191 extends AbstractC4921 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final ArrayList f19202 = new ArrayList();
+    public static final C7191 f19189;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C7191 f19190;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public static final C7191 f19191;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final C7191 f19192;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final ArrayList f19208 = new ArrayList();
+    public static final C7191 f19193;
 
-    public C7191(String str) {
-        this.f19207 = str;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static final C7191 f19194;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static void m12411(C7191 c7191, String str, InterfaceC7187 interfaceC7187) {
-        EmptyList emptyList = EmptyList.INSTANCE;
-        c7191.getClass();
-        interfaceC7187.getClass();
-        emptyList.getClass();
-        if (!c7191.f19204.add(str)) {
-            StringBuilder sbM11550 = AbstractC6133.m11550("Element with name '", str, "' is already registered in ");
-            sbM11550.append(c7191.f19207);
-            throw new IllegalArgumentException(sbM11550.toString().toString());
-        }
-        c7191.f19205.add(str);
-        c7191.f19203.add(interfaceC7187);
-        c7191.f19202.add(emptyList);
-        c7191.f19208.add(false);
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public static final C7191 f19195;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public static final C7191 f19196;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public static final C7191 f19197;
+
+    static {
+        int i = 13;
+        f19190 = new C7191(i);
+        f19189 = new C7191(i);
+        f19193 = new C7191(i);
+        f19192 = new C7191(i);
+        f19196 = new C7191(i);
+        f19197 = new C7191(i);
+        f19194 = new C7191(i);
+        f19195 = new C7191(i);
+        f19191 = new C7191(i);
     }
 }

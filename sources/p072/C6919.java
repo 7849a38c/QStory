@@ -1,46 +1,46 @@
 package p072;
 
-import kotlin.reflect.jvm.internal.impl.load.kotlin.header.KotlinClassHeader$Kind;
-import p070.C6894;
+import androidx.compose.runtime.tooling.AbstractC1295;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪哲子兰苏.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世楪哲子兰苏.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6919 {
+public final class C6919 extends AbstractC1295 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final String f18472;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final /* synthetic */ int f18467;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final String[] f18473;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final /* synthetic */ C6920 f18468;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final String[] f18474;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final String[] f18475;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6894 f18476;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final KotlinClassHeader$Kind f18477;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int f18478;
-
-    public C6919(KotlinClassHeader$Kind kotlinClassHeader$Kind, C6894 c6894, String[] strArr, String[] strArr2, String[] strArr3, String str, int i) {
-        kotlinClassHeader$Kind.getClass();
-        this.f18477 = kotlinClassHeader$Kind;
-        this.f18476 = c6894;
-        this.f18475 = strArr;
-        this.f18474 = strArr2;
-        this.f18473 = strArr3;
-        this.f18472 = str;
-        this.f18478 = i;
+    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
+    public /* synthetic */ C6919(C6920 c6920, int i) {
+        super(1);
+        this.f18467 = i;
+        this.f18468 = c6920;
     }
 
-    public final String toString() {
-        return this.f18477 + " version=" + this.f18476;
+    @Override // androidx.compose.runtime.tooling.AbstractC1295
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final void mo2291(String[] strArr) {
+        int i = this.f18467;
+        C6920 c6920 = this.f18468;
+        switch (i) {
+            case 0:
+                if (strArr == null) {
+                    C5919.m11249("Argument for @NotNull parameter 'data' of kotlin/reflect/jvm/internal/impl/load/kotlin/header/ReadKotlinClassHeaderAnnotationVisitor$OldDeprecatedAnnotationArgumentVisitor$1.visitEnd must not be null");
+                } else {
+                    c6920.f18469.f18460 = strArr;
+                }
+                break;
+            default:
+                if (strArr == null) {
+                    C5919.m11249("Argument for @NotNull parameter 'data' of kotlin/reflect/jvm/internal/impl/load/kotlin/header/ReadKotlinClassHeaderAnnotationVisitor$OldDeprecatedAnnotationArgumentVisitor$2.visitEnd must not be null");
+                } else {
+                    c6920.f18469.f18459 = strArr;
+                }
+                break;
+        }
     }
 }

@@ -2,9 +2,9 @@ package retrofit2;
 
 import java.util.Objects;
 import javax.annotation.Nullable;
-import p015.C6201;
+import p015.C6204;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class HttpException extends RuntimeException {
     private final int code;
@@ -13,19 +13,19 @@ public class HttpException extends RuntimeException {
 
     public HttpException(C5754<?> c5754) {
         super(getMessage(c5754));
-        C6201 c6201 = c5754.f15757;
-        this.code = c6201.f17004;
-        this.message = c6201.f17010;
+        C6204 c6204 = c5754.f15757;
+        this.code = c6204.f17005;
+        this.message = c6204.f17011;
         this.response = c5754;
     }
 
     private static String getMessage(C5754<?> c5754) {
         Objects.requireNonNull(c5754, "response == null");
         StringBuilder sb = new StringBuilder("HTTP ");
-        C6201 c6201 = c5754.f15757;
-        sb.append(c6201.f17004);
+        C6204 c6204 = c5754.f15757;
+        sb.append(c6204.f17005);
         sb.append(" ");
-        sb.append(c6201.f17010);
+        sb.append(c6204.f17011);
         return sb.toString();
     }
 

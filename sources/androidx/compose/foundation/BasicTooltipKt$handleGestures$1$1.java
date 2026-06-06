@@ -12,25 +12,25 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1", f = "BasicTooltip.kt", l = {195}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1", f = "BasicTooltip.kt", l = {195}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements InterfaceC6550 {
+final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ InterfaceC1071 $state;
     final /* synthetic */ InterfaceC1635 $this_pointerInput;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX INFO: renamed from: androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-    @InterfaceC6858(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1", f = "BasicTooltip.kt", l = {199, Opcodes.REM_FLOAT_2ADDR, Opcodes.ADD_INT_LIT16}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends RestrictedSuspendLambda implements InterfaceC6550 {
+    @InterfaceC6861(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1", f = "BasicTooltip.kt", l = {199, Opcodes.REM_FLOAT_2ADDR, Opcodes.ADD_INT_LIT16}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends RestrictedSuspendLambda implements InterfaceC6553 {
         final /* synthetic */ InterfaceC5400 $$this$coroutineScope;
         final /* synthetic */ InterfaceC1071 $state;
         private /* synthetic */ Object L$0;
@@ -38,10 +38,10 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
         int label;
 
         /* JADX INFO: renamed from: androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1$1, reason: invalid class name and collision with other inner class name */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-        @InterfaceC6858(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1$1", f = "BasicTooltip.kt", l = {Opcodes.MUL_DOUBLE_2ADDR}, m = "invokeSuspend", v = 1)
-        public static final class C04471 extends SuspendLambda implements InterfaceC6550 {
+        @InterfaceC6861(c = "androidx.compose.foundation.BasicTooltipKt$handleGestures$1$1$1$1", f = "BasicTooltip.kt", l = {Opcodes.MUL_DOUBLE_2ADDR}, m = "invokeSuspend", v = 1)
+        public static final class C04471 extends SuspendLambda implements InterfaceC6553 {
             final /* synthetic */ InterfaceC1071 $state;
             int label;
 
@@ -54,7 +54,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
                 return new C04471(null, interfaceC4356);
             }
 
-            @Override // p052.InterfaceC6550
+            @Override // p052.InterfaceC6553
             public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
                 return ((C04471) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
             }
@@ -73,7 +73,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
                     AbstractC5184.m10206(obj);
                     return C5175.f14739;
                 }
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
         }
@@ -91,7 +91,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
             return anonymousClass1;
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -123,7 +123,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
                 goto L82
             L15:
                 java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-                top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+                top.suzhelan.qstory.hook.item.C5919.m11250(r8)
                 return r4
             L1b:
                 java.lang.Object r1 = r8.L$1
@@ -219,7 +219,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
         return basicTooltipKt$handleGestures$1$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((BasicTooltipKt$handleGestures$1$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -239,7 +239,7 @@ final class BasicTooltipKt$handleGestures$1$1 extends SuspendLambda implements I
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

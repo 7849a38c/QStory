@@ -7,11 +7,11 @@ import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5092;
 import kotlin.text.AbstractC5143;
-import p059.C6853;
-import top.suzhelan.qstory.hook.item.C5880;
+import p059.C6856;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.server.http.content.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4121 {
 
@@ -26,14 +26,14 @@ public abstract class AbstractC4121 {
         } catch (Throwable unused) {
             interfaceC5086M8922 = null;
         }
-        f12509 = new C4208("StaticFileLocation", new C6853(interfaceC5092Mo8927, interfaceC5086M8922));
+        f12509 = new C4208("StaticFileLocation", new C6856(interfaceC5092Mo8927, interfaceC5086M8922));
         AbstractC4395.f12971.mo8927(File.class);
         try {
             AbstractC4395.m8922(File.class);
         } catch (Throwable unused2) {
         }
         if (AbstractC5143.m10164("BaseFolder")) {
-            C5880.m11230("Name can't be blank");
+            C5919.m11249("Name can't be blank");
             return;
         }
         AbstractC4395.f12971.mo8927(AbstractC4059.class);
@@ -42,7 +42,7 @@ public abstract class AbstractC4121 {
         } catch (Throwable unused3) {
         }
         if (AbstractC5143.m10164("StaticContentAutoHead")) {
-            C5880.m11230("Name can't be blank");
+            C5919.m11249("Name can't be blank");
             return;
         }
         AbstractC4395.f12971.mo8927(String.class);
@@ -51,7 +51,7 @@ public abstract class AbstractC4121 {
         } catch (Throwable unused4) {
         }
         if (AbstractC5143.m10164("BasePackage")) {
-            C5880.m11230("Name can't be blank");
+            C5919.m11249("Name can't be blank");
         }
     }
 
@@ -61,7 +61,7 @@ public abstract class AbstractC4121 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8525(p052.InterfaceC6554 r5, io.ktor.server.application.InterfaceC4056 r6, java.nio.file.Path r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
+    public static final java.lang.Object m8525(p052.InterfaceC6557 r5, io.ktor.server.application.InterfaceC4056 r6, java.nio.file.Path r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
         /*
             boolean r0 = r8 instanceof io.ktor.server.http.content.StaticContentKt$respondStaticPath$checkExclude$1
             if (r0 == 0) goto L13
@@ -89,7 +89,7 @@ public abstract class AbstractC4121 {
             goto L5c
         L28:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L2e:
             kotlin.AbstractC5184.m10206(r8)
@@ -100,9 +100,9 @@ public abstract class AbstractC4121 {
             java.lang.Boolean r5 = java.lang.Boolean.FALSE
             return r5
         L40:
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r5 = p236.C8092.f22354
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r5 = p236.C8096.f22356
             kotlin.jvm.internal.飘花落叶言子楪苏兰哲世 r7 = kotlin.jvm.internal.AbstractC4395.f12971
-            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r8 = p236.C8092.class
+            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r8 = p236.C8096.class
             kotlin.reflect.飘花落叶言子楪世哲兰苏 r7 = r7.mo8927(r8)
             kotlin.reflect.飘花落叶言子世楪苏兰哲 r3 = kotlin.jvm.internal.AbstractC4395.m8922(r8)     // Catch: java.lang.Throwable -> L4e
         L4e:
@@ -125,7 +125,7 @@ public abstract class AbstractC4121 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8526(p052.InterfaceC6554 r5, io.ktor.server.application.InterfaceC4056 r6, java.io.File r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
+    public static final java.lang.Object m8526(p052.InterfaceC6557 r5, io.ktor.server.application.InterfaceC4056 r6, java.io.File r7, kotlin.coroutines.jvm.internal.ContinuationImpl r8) {
         /*
             boolean r0 = r8 instanceof io.ktor.server.http.content.StaticContentKt$respondStaticFile$checkExclude$1
             if (r0 == 0) goto L13
@@ -153,7 +153,7 @@ public abstract class AbstractC4121 {
             goto L5c
         L28:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L2e:
             kotlin.AbstractC5184.m10206(r8)
@@ -164,9 +164,9 @@ public abstract class AbstractC4121 {
             java.lang.Boolean r5 = java.lang.Boolean.FALSE
             return r5
         L40:
-            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r5 = p236.C8092.f22354
+            飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰 r5 = p236.C8096.f22356
             kotlin.jvm.internal.飘花落叶言子楪苏兰哲世 r7 = kotlin.jvm.internal.AbstractC4395.f12971
-            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r8 = p236.C8092.class
+            java.lang.Class<飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰> r8 = p236.C8096.class
             kotlin.reflect.飘花落叶言子楪世哲兰苏 r7 = r7.mo8927(r8)
             kotlin.reflect.飘花落叶言子世楪苏兰哲 r3 = kotlin.jvm.internal.AbstractC4395.m8922(r8)     // Catch: java.lang.Throwable -> L4e
         L4e:
@@ -199,7 +199,7 @@ public abstract class AbstractC4121 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8527(io.ktor.server.application.InterfaceC4056 r16, java.lang.String r17, java.lang.String r18, java.util.List r19, p052.InterfaceC6554 r20, p052.InterfaceC6554 r21, p052.InterfaceC6547 r22, p052.InterfaceC6554 r23, java.util.List r24, java.lang.String r25, kotlin.coroutines.jvm.internal.ContinuationImpl r26) throws java.io.IOException {
+    public static final java.lang.Object m8527(io.ktor.server.application.InterfaceC4056 r16, java.lang.String r17, java.lang.String r18, java.util.List r19, p052.InterfaceC6557 r20, p052.InterfaceC6557 r21, p052.InterfaceC6550 r22, p052.InterfaceC6557 r23, java.util.List r24, java.lang.String r25, kotlin.coroutines.jvm.internal.ContinuationImpl r26) throws java.io.IOException {
         /*
             Method dump skipped, instruction units count: 536
             To view this dump add '--comments-level debug' option
@@ -229,7 +229,7 @@ public abstract class AbstractC4121 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8528(io.ktor.server.application.InterfaceC4056 r17, java.lang.String r18, java.lang.String r19, java.util.List r20, p052.InterfaceC6554 r21, p052.InterfaceC6554 r22, p052.InterfaceC6547 r23, p052.InterfaceC6554 r24, java.util.List r25, java.lang.String r26, kotlin.coroutines.jvm.internal.ContinuationImpl r27) throws java.io.IOException {
+    public static final java.lang.Object m8528(io.ktor.server.application.InterfaceC4056 r17, java.lang.String r18, java.lang.String r19, java.util.List r20, p052.InterfaceC6557 r21, p052.InterfaceC6557 r22, p052.InterfaceC6550 r23, p052.InterfaceC6557 r24, java.util.List r25, java.lang.String r26, kotlin.coroutines.jvm.internal.ContinuationImpl r27) throws java.io.IOException {
         /*
             Method dump skipped, instruction units count: 662
             To view this dump add '--comments-level debug' option
@@ -255,7 +255,7 @@ public abstract class AbstractC4121 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8529(io.ktor.server.application.InterfaceC4056 r22, java.lang.String r23, java.io.File r24, java.util.List r25, p052.InterfaceC6554 r26, p052.InterfaceC6554 r27, p052.InterfaceC6547 r28, p052.InterfaceC6554 r29, java.util.List r30, java.lang.String r31, kotlin.coroutines.jvm.internal.ContinuationImpl r32) {
+    public static final java.lang.Object m8529(io.ktor.server.application.InterfaceC4056 r22, java.lang.String r23, java.io.File r24, java.util.List r25, p052.InterfaceC6557 r26, p052.InterfaceC6557 r27, p052.InterfaceC6550 r28, p052.InterfaceC6557 r29, java.util.List r30, java.lang.String r31, kotlin.coroutines.jvm.internal.ContinuationImpl r32) {
         /*
             Method dump skipped, instruction units count: 778
             To view this dump add '--comments-level debug' option

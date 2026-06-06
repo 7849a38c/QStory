@@ -16,9 +16,9 @@ import org.apache.commons.lang3.AbstractC5693;
 import org.apache.commons.lang3.AbstractC5694;
 import org.apache.commons.lang3.AbstractC5700;
 import org.apache.commons.lang3.ObjectUtils$Null;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ToStringStyle implements Serializable {
     private static final long serialVersionUID = -2587890625525655916L;
@@ -51,7 +51,7 @@ public abstract class ToStringStyle implements Serializable {
     private String summaryObjectStartText = "<";
     private String summaryObjectEndText = ">";
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class DefaultToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -60,7 +60,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class MultiLineToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -76,7 +76,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class NoClassNameToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -90,7 +90,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class NoFieldNameToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -103,7 +103,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class ShortPrefixToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -117,7 +117,7 @@ public abstract class ToStringStyle implements Serializable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class SimpleToStringStyle extends ToStringStyle {
         private static final long serialVersionUID = 1;
 
@@ -416,7 +416,7 @@ public abstract class ToStringStyle implements Serializable {
             return "";
         }
         String name = cls.getName();
-        if (AbstractC5694.m11001(name)) {
+        if (AbstractC5694.m11002(name)) {
             return "";
         }
         StringBuilder sb = new StringBuilder();
@@ -684,7 +684,7 @@ public abstract class ToStringStyle implements Serializable {
         this.useShortClassName = z;
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class JsonToStringStyle extends ToStringStyle {
         private static final String FIELD_NAME_QUOTE = "\"";
         private static final long serialVersionUID = 1;
@@ -707,7 +707,7 @@ public abstract class ToStringStyle implements Serializable {
 
         private void appendValueAsString(StringBuffer stringBuffer, String str) {
             stringBuffer.append('\"');
-            stringBuffer.append(AbstractC5693.m10999(str));
+            stringBuffer.append(AbstractC5693.m11000(str));
             stringBuffer.append('\"');
         }
 
@@ -720,14 +720,14 @@ public abstract class ToStringStyle implements Serializable {
             if (str != null) {
                 return;
             }
-            C5880.m11227("Field names are mandatory when using JsonToStringStyle");
+            C5919.m11247("Field names are mandatory when using JsonToStringStyle");
         }
 
         private void checkIsFullDetail(Boolean bool) {
             if (isFullDetail(bool)) {
                 return;
             }
-            C5880.m11227("FullDetail must be true when using JsonToStringStyle");
+            C5919.m11247("FullDetail must be true when using JsonToStringStyle");
         }
 
         private boolean isJsonArray(String str) {
@@ -779,7 +779,7 @@ public abstract class ToStringStyle implements Serializable {
         @Override // org.apache.commons.lang3.builder.ToStringStyle
         public void appendFieldStart(StringBuffer stringBuffer, String str) {
             checkFieldName(str);
-            super.appendFieldStart(stringBuffer, FIELD_NAME_QUOTE + AbstractC5693.m10999(str) + FIELD_NAME_QUOTE);
+            super.appendFieldStart(stringBuffer, FIELD_NAME_QUOTE + AbstractC5693.m11000(str) + FIELD_NAME_QUOTE);
         }
 
         @Override // org.apache.commons.lang3.builder.ToStringStyle

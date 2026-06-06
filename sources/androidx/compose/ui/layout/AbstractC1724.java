@@ -1,12 +1,12 @@
 package androidx.compose.ui.layout;
 
-import p000.AbstractC6084;
-import p052.InterfaceC6554;
-import p205.C7893;
-import p205.C7901;
+import p000.AbstractC6087;
+import p052.InterfaceC6557;
+import p205.C7897;
+import p205.C7905;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1724 {
 
@@ -27,8 +27,8 @@ public abstract class AbstractC1724 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public final void m3127() {
-        this.f4998 = AbstractC6084.m11420((int) (this.f4997 >> 32), C7893.m13300(this.f4995), C7893.m13296(this.f4995));
-        int iM11420 = AbstractC6084.m11420((int) (this.f4997 & 4294967295L), C7893.m13299(this.f4995), C7893.m13297(this.f4995));
+        this.f4998 = AbstractC6087.m11420((int) (this.f4997 >> 32), C7897.m13313(this.f4995), C7897.m13309(this.f4995));
+        int iM11420 = AbstractC6087.m11420((int) (this.f4997 & 4294967295L), C7897.m13312(this.f4995), C7897.m13310(this.f4995));
         this.f4996 = iM11420;
         int i = this.f4998;
         long j = this.f4997;
@@ -52,7 +52,7 @@ public abstract class AbstractC1724 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
     public final void m3130(long j) {
-        if (C7893.m13294(this.f4995, j)) {
+        if (C7897.m13307(this.f4995, j)) {
             return;
         }
         this.f4995 = j;
@@ -61,7 +61,7 @@ public abstract class AbstractC1724 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
     public final void m3131(long j) {
-        if (C7901.m13316(this.f4997, j)) {
+        if (C7905.m13329(this.f4997, j)) {
             return;
         }
         this.f4997 = j;
@@ -69,5 +69,5 @@ public abstract class AbstractC1724 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
-    public abstract void mo3118(long j, float f, InterfaceC6554 interfaceC6554);
+    public abstract void mo3118(long j, float f, InterfaceC6557 interfaceC6557);
 }

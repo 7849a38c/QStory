@@ -22,16 +22,16 @@ import net.bytebuddy.implementation.bytecode.constant.NullConstant;
 import net.bytebuddy.implementation.bytecode.member.MethodVariableAccess;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.CompoundList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface AllArguments {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Assignment {
         STRICT(true),
         SLACK(false);
@@ -47,7 +47,7 @@ public @interface AllArguments {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<AllArguments> {
         INSTANCE;
 
@@ -69,7 +69,7 @@ public @interface AllArguments {
                 componentType = TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class);
             } else {
                 if (!parameterDescription.getType().isArray()) {
-                    C5880.m11233(AbstractC2442.m4562("Expected an array type for all argument annotation on ", methodDescription));
+                    C5919.m11250(AbstractC2442.m4562("Expected an array type for all argument annotation on ", methodDescription));
                     return null;
                 }
                 componentType = parameterDescription.getType().getComponentType();

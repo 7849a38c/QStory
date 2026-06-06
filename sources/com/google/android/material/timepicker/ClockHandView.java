@@ -14,11 +14,11 @@ import android.view.ViewConfiguration;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p175.AbstractC7734;
-import p314.AbstractC8666;
-import p317.AbstractC8677;
+import p175.AbstractC7738;
+import p314.AbstractC8669;
+import p317.AbstractC8680;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class ClockHandView extends View {
 
@@ -73,9 +73,9 @@ class ClockHandView extends View {
         this.f10825 = paint;
         this.f10826 = new RectF();
         this.f10817 = 1;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24430, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
-        AbstractC7734.m13011(context, R.attr.motionDurationLong2, 200);
-        AbstractC7734.m13014(context, R.attr.motionEasingEmphasizedInterpolator, AbstractC8677.f24473);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24432, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
+        AbstractC7738.m13024(context, R.attr.motionDurationLong2, 200);
+        AbstractC7738.m13027(context, R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24475);
         this.f10818 = typedArrayObtainStyledAttributes.getDimensionPixelSize(1, 0);
         this.f10822 = typedArrayObtainStyledAttributes.getDimensionPixelSize(2, 0);
         this.f10823 = getResources().getDimensionPixelSize(R.dimen.material_clock_hand_stroke_width);

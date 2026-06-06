@@ -4,12 +4,12 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Map;
 import java.util.function.Function;
-import p291.AbstractC8499;
-import p291.C8529;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.C8532;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2879 extends AbstractC2877 {
 
@@ -51,8 +51,8 @@ public abstract class AbstractC2879 extends AbstractC2877 {
     @Override // com.alibaba.fastjson2.AbstractC2877
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public boolean mo5910(C2925 c2925, Object obj) {
-        AbstractC8499 abstractC8499Mo14070;
-        AbstractC8499 abstractC8499Mo140702;
+        AbstractC8502 abstractC8502Mo14072;
+        AbstractC8502 abstractC8502Mo140722;
         if (obj != null) {
             C2894 c2894M6321 = c2925.f9272.m6321();
             boolean z = obj instanceof Map;
@@ -73,9 +73,9 @@ public abstract class AbstractC2879 extends AbstractC2877 {
                         if (obj instanceof Map) {
                             obj = ((Map) obj).get(str2);
                         } else {
-                            InterfaceC8528 interfaceC8528M5982 = c2894M6321.m5982(obj.getClass());
-                            if ((interfaceC8528M5982 instanceof C8529) && (abstractC8499Mo140702 = interfaceC8528M5982.mo14070(jArr[i])) != null) {
-                                obj = abstractC8499Mo140702.mo13974(obj);
+                            InterfaceC8531 interfaceC8531M5982 = c2894M6321.m5982(obj.getClass());
+                            if ((interfaceC8531M5982 instanceof C8532) && (abstractC8502Mo140722 = interfaceC8531M5982.mo14072(jArr[i])) != null) {
+                                obj = abstractC8502Mo140722.mo13976(obj);
                             }
                         }
                         if (obj == null) {
@@ -88,29 +88,29 @@ public abstract class AbstractC2879 extends AbstractC2877 {
                 }
                 return mo5912(obj);
             }
-            InterfaceC8528 interfaceC8528M59822 = c2894M6321.m5982(obj.getClass());
-            if (interfaceC8528M59822 instanceof C8529) {
-                Object objMo13974 = interfaceC8528M59822.mo14070(this.f9106).mo13974(obj);
-                if (objMo13974 != null) {
+            InterfaceC8531 interfaceC8531M59822 = c2894M6321.m5982(obj.getClass());
+            if (interfaceC8531M59822 instanceof C8532) {
+                Object objMo13976 = interfaceC8531M59822.mo14072(this.f9106).mo13976(obj);
+                if (objMo13976 != null) {
                     if (strArr != null) {
                         for (int i2 = 0; i2 < strArr.length; i2++) {
                             String str3 = strArr[i2];
-                            if (objMo13974 instanceof Map) {
-                                objMo13974 = ((Map) objMo13974).get(str3);
+                            if (objMo13976 instanceof Map) {
+                                objMo13976 = ((Map) objMo13976).get(str3);
                             } else {
-                                InterfaceC8528 interfaceC8528M59823 = c2894M6321.m5982(objMo13974.getClass());
-                                if ((interfaceC8528M59823 instanceof C8529) && (abstractC8499Mo14070 = interfaceC8528M59823.mo14070(jArr[i2])) != null) {
-                                    objMo13974 = abstractC8499Mo14070.mo13974(objMo13974);
+                                InterfaceC8531 interfaceC8531M59823 = c2894M6321.m5982(objMo13976.getClass());
+                                if ((interfaceC8531M59823 instanceof C8532) && (abstractC8502Mo14072 = interfaceC8531M59823.mo14072(jArr[i2])) != null) {
+                                    objMo13976 = abstractC8502Mo14072.mo13976(objMo13976);
                                 }
                             }
-                            if (objMo13974 != null) {
+                            if (objMo13976 != null) {
                             }
                         }
                     }
                     if (function != null) {
-                        objMo13974 = function.apply(objMo13974);
+                        objMo13976 = function.apply(objMo13976);
                     }
-                    return mo5912(objMo13974);
+                    return mo5912(objMo13976);
                 }
             } else {
                 if (function != null) {

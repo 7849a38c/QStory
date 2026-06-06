@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import androidx.appcompat.app.C0108;
 import androidx.collection.C0252;
 import androidx.compose.runtime.collection.C1224;
-import p176.AbstractC7736;
+import p176.AbstractC7740;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0678 {
 
@@ -26,7 +26,7 @@ public final class C0678 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public C0678(p048.C6515 r13, androidx.compose.foundation.lazy.C0760 r14) {
+    public C0678(p048.C6518 r13, androidx.compose.foundation.lazy.C0760 r14) {
         /*
             Method dump skipped, instruction units count: 233
             To view this dump add '--comments-level debug' option
@@ -49,7 +49,7 @@ public final class C0678 {
         if (i < 0 || i >= this.f1893) {
             StringBuilder sbM148 = AbstractC0053.m148(i, "Index ", ", size ");
             sbM148.append(this.f1893);
-            AbstractC7736.m13052(sbM148.toString());
+            AbstractC7740.m13065(sbM148.toString());
         }
         C0720 c0720 = (C0720) this.f1891;
         if (c0720 != null) {
@@ -67,7 +67,7 @@ public final class C0678 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public void m1467(int i, C0108 c0108) {
         if (i < 0) {
-            AbstractC7736.m13056("size should be >=0");
+            AbstractC7740.m13069("size should be >=0");
         }
         if (i == 0) {
             return;

@@ -1,13 +1,13 @@
 package kotlin.reflect.jvm.internal.impl.types;
 
 import java.util.ArrayDeque;
-import p097.InterfaceC7216;
-import p097.InterfaceC7225;
-import p103.AbstractC7271;
-import p103.C7269;
+import p097.InterfaceC7219;
+import p097.InterfaceC7228;
+import p103.AbstractC7274;
+import p103.C7272;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C4871 {
 
@@ -21,7 +21,7 @@ public class C4871 {
     public final AbstractC4892 f14165;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC7225 f14166;
+    public final InterfaceC7228 f14166;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean f14167;
@@ -30,18 +30,18 @@ public class C4871 {
     public final boolean f14168;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public C7269 f14169;
+    public C7272 f14169;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public ArrayDeque f14170;
 
-    public C4871(boolean z, boolean z2, boolean z3, InterfaceC7225 interfaceC7225, AbstractC4892 abstractC4892, AbstractC4892 abstractC48922) {
-        interfaceC7225.getClass();
+    public C4871(boolean z, boolean z2, boolean z3, InterfaceC7228 interfaceC7228, AbstractC4892 abstractC4892, AbstractC4892 abstractC48922) {
+        interfaceC7228.getClass();
         abstractC4892.getClass();
         abstractC48922.getClass();
         this.f14168 = z;
         this.f14167 = z2;
-        this.f14166 = interfaceC7225;
+        this.f14166 = interfaceC7228;
         this.f14165 = abstractC4892;
         this.f14164 = abstractC48922;
     }
@@ -52,14 +52,14 @@ public class C4871 {
             this.f14170 = new ArrayDeque(4);
         }
         if (this.f14169 == null) {
-            int i = C7269.f19374;
-            this.f14169 = AbstractC7271.m12463();
+            int i = C7272.f19375;
+            this.f14169 = AbstractC7274.m12462();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public boolean m9770(InterfaceC7216 interfaceC7216, InterfaceC7216 interfaceC72162) {
-        interfaceC7216.getClass();
+    public boolean m9770(InterfaceC7219 interfaceC7219, InterfaceC7219 interfaceC72192) {
+        interfaceC7219.getClass();
         return true;
     }
 
@@ -68,8 +68,8 @@ public class C4871 {
         ArrayDeque arrayDeque = this.f14170;
         arrayDeque.getClass();
         arrayDeque.clear();
-        C7269 c7269 = this.f14169;
-        c7269.getClass();
-        c7269.clear();
+        C7272 c7272 = this.f14169;
+        c7272.getClass();
+        c7272.clear();
     }
 }

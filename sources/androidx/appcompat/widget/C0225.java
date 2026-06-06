@@ -25,16 +25,16 @@ import com.bumptech.glide.AbstractC3054;
 import java.util.concurrent.ExecutionException;
 import java.util.concurrent.Future;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p053.AbstractC6557;
-import p152.AbstractC7587;
-import p152.C7588;
-import p164.AbstractC7658;
-import p251.AbstractC8170;
-import p316.C8672;
-import top.suzhelan.qstory.hook.item.C5880;
+import p053.AbstractC6560;
+import p152.AbstractC7591;
+import p152.C7592;
+import p164.AbstractC7662;
+import p251.AbstractC8174;
+import p316.C8675;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0225 extends TextView {
 
@@ -190,7 +190,7 @@ public class C0225 extends TextView {
                 if (Build.VERSION.SDK_INT >= 29) {
                     throw null;
                 }
-                AbstractC8170.m13597(this);
+                AbstractC8174.m13609(this);
                 throw null;
             } catch (InterruptedException | ExecutionException unused) {
             }
@@ -208,8 +208,8 @@ public class C0225 extends TextView {
         return textClassifier == null ? AbstractC0231.m733((TextView) c0133.f585) : textClassifier;
     }
 
-    public C7588 getTextMetricsParamsCompat() {
-        return AbstractC8170.m13597(this);
+    public C7592 getTextMetricsParamsCompat() {
+        return AbstractC8174.m13609(this);
     }
 
     @Override // android.widget.TextView, android.view.View
@@ -219,7 +219,7 @@ public class C0225 extends TextView {
         if (Build.VERSION.SDK_INT < 30 && inputConnectionOnCreateInputConnection != null) {
             AbstractC3054.m6593(editorInfo, getText());
         }
-        C8672.m14346(editorInfo, inputConnectionOnCreateInputConnection, this);
+        C8675.m14348(editorInfo, inputConnectionOnCreateInputConnection, this);
         return inputConnectionOnCreateInputConnection;
     }
 
@@ -254,7 +254,7 @@ public class C0225 extends TextView {
                 if (Build.VERSION.SDK_INT >= 29) {
                     throw null;
                 }
-                AbstractC8170.m13597(this);
+                AbstractC8174.m13609(this);
                 throw null;
             } catch (InterruptedException | ExecutionException unused) {
             }
@@ -346,7 +346,7 @@ public class C0225 extends TextView {
 
     @Override // android.widget.TextView
     public void setCustomSelectionActionModeCallback(ActionMode.Callback callback) {
-        super.setCustomSelectionActionModeCallback(AbstractC8170.m13582(callback, this));
+        super.setCustomSelectionActionModeCallback(AbstractC8174.m13594(callback, this));
     }
 
     public void setEmojiCompatEnabled(boolean z) {
@@ -355,7 +355,7 @@ public class C0225 extends TextView {
 
     @Override // android.widget.TextView
     public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(((AbstractC6557) getEmojiTextViewHelper().f561.f16007).mo12046(inputFilterArr));
+        super.setFilters(((AbstractC6560) getEmojiTextViewHelper().f561.f16007).mo12045(inputFilterArr));
     }
 
     @Override // android.widget.TextView
@@ -363,7 +363,7 @@ public class C0225 extends TextView {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().mo447(i);
         } else {
-            AbstractC8170.m13589(this, i);
+            AbstractC8174.m13601(this, i);
         }
     }
 
@@ -372,7 +372,7 @@ public class C0225 extends TextView {
         if (Build.VERSION.SDK_INT >= 28) {
             getSuperCaller().mo452(i);
         } else {
-            AbstractC8170.m13588(this, i);
+            AbstractC8174.m13600(this, i);
         }
     }
 
@@ -384,15 +384,15 @@ public class C0225 extends TextView {
         } else if (i2 >= 34) {
             AbstractC2296.m4311(this, i, f);
         } else {
-            AbstractC8170.m13587(this, Math.round(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics())));
+            AbstractC8174.m13599(this, Math.round(TypedValue.applyDimension(i, f, getResources().getDisplayMetrics())));
         }
     }
 
-    public void setPrecomputedText(AbstractC7587 abstractC7587) {
+    public void setPrecomputedText(AbstractC7591 abstractC7591) {
         if (Build.VERSION.SDK_INT >= 29) {
             throw null;
         }
-        AbstractC8170.m13597(this);
+        AbstractC8174.m13609(this);
         throw null;
     }
 
@@ -441,16 +441,16 @@ public class C0225 extends TextView {
         }
     }
 
-    public void setTextFuture(Future<AbstractC7587> future) {
+    public void setTextFuture(Future<AbstractC7591> future) {
         this.f847 = future;
         if (future != null) {
             requestLayout();
         }
     }
 
-    public void setTextMetricsParamsCompat(C7588 c7588) {
+    public void setTextMetricsParamsCompat(C7592 c7592) {
         TextDirectionHeuristic textDirectionHeuristic;
-        TextDirectionHeuristic textDirectionHeuristic2 = c7588.f20583;
+        TextDirectionHeuristic textDirectionHeuristic2 = c7592.f20585;
         TextDirectionHeuristic textDirectionHeuristic3 = TextDirectionHeuristics.FIRSTSTRONG_RTL;
         int i = 1;
         if (textDirectionHeuristic2 != textDirectionHeuristic3 && textDirectionHeuristic2 != (textDirectionHeuristic = TextDirectionHeuristics.FIRSTSTRONG_LTR)) {
@@ -469,9 +469,9 @@ public class C0225 extends TextView {
             }
         }
         setTextDirection(i);
-        getPaint().set(c7588.f20584);
-        setBreakStrategy(c7588.f20582);
-        setHyphenationFrequency(c7588.f20581);
+        getPaint().set(c7592.f20586);
+        setBreakStrategy(c7592.f20584);
+        setHyphenationFrequency(c7592.f20583);
     }
 
     @Override // android.widget.TextView
@@ -484,9 +484,9 @@ public class C0225 extends TextView {
             typefaceCreate = null;
         } else {
             Context context = getContext();
-            AbstractC4921 abstractC4921 = AbstractC7658.f20806;
+            AbstractC4921 abstractC4921 = AbstractC7662.f20808;
             if (context == null) {
-                C5880.m11230("Context cannot be null");
+                C5919.m11249("Context cannot be null");
                 return;
             }
             typefaceCreate = Typeface.create(typeface, i);
@@ -504,7 +504,7 @@ public class C0225 extends TextView {
 
     @Override // android.widget.TextView
     public void setLineHeight(int i) {
-        AbstractC8170.m13587(this, i);
+        AbstractC8174.m13599(this, i);
     }
 
     @Override // android.widget.TextView

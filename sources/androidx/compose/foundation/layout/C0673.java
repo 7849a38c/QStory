@@ -9,15 +9,15 @@ import androidx.compose.ui.layout.AbstractC1724;
 import androidx.compose.ui.text.C2054;
 import androidx.compose.ui.text.C2065;
 import kotlin.C5175;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p195.AbstractC7829;
-import p212.C7946;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
+import p195.AbstractC7833;
+import p212.C7950;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0673 implements InterfaceC6554 {
+public final /* synthetic */ class C0673 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final /* synthetic */ int f1869;
@@ -38,7 +38,7 @@ public final /* synthetic */ class C0673 implements InterfaceC6554 {
         this.f1869 = i2;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f1872;
         C5175 c5175 = C5175.f14739;
@@ -53,7 +53,7 @@ public final /* synthetic */ class C0673 implements InterfaceC6554 {
                 ((AbstractC1708) obj).m3125((AbstractC1724) obj2, i3, i2, 0.0f);
                 break;
             case 2:
-                ((AbstractC1708) obj).m3125((AbstractC1724) obj2, AbstractC6557.m12007((i3 - r9.f4998) / 2.0f), AbstractC6557.m12007((i2 - r9.f4996) / 2.0f), 0.0f);
+                ((AbstractC1708) obj).m3125((AbstractC1724) obj2, AbstractC6560.m12006((i3 - r9.f4998) / 2.0f), AbstractC6560.m12006((i2 - r9.f4996) / 2.0f), 0.0f);
                 break;
             default:
                 C1614 c1614 = (C1614) obj2;
@@ -66,12 +66,12 @@ public final /* synthetic */ class C0673 implements InterfaceC6554 {
                     StringBuilder sbM151 = AbstractC0053.m151(iM3788, iM37882, "start(", ") or end(", ") is out of range [0..");
                     sbM151.append(charSequence.length());
                     sbM151.append("], or start > end!");
-                    AbstractC7829.m13157(sbM151.toString());
+                    AbstractC7833.m13170(sbM151.toString());
                 }
                 Path path = new Path();
-                C7946 c7946 = c2054.f6085;
-                c7946.f22002.getSelectionPath(iM3788, iM37882, path);
-                int i4 = c7946.f22013;
+                C7950 c7950 = c2054.f6085;
+                c7950.f22004.getSelectionPath(iM3788, iM37882, path);
+                int i4 = c7950.f22015;
                 if (i4 != 0 && !path.isEmpty()) {
                     path.offset(0.0f, i4);
                 }

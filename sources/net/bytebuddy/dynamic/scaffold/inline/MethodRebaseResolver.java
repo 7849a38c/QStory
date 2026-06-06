@@ -24,14 +24,14 @@ import net.bytebuddy.implementation.auxiliary.TrivialType;
 import net.bytebuddy.utility.CompoundList;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 import top.linl.dexparser.bean.DexMap;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface MethodRebaseResolver {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Default implements MethodRebaseResolver {
         private final List<DynamicType> dynamicTypes;
@@ -89,7 +89,7 @@ public interface MethodRebaseResolver {
         }
 
         public int hashCode() {
-            return this.dynamicTypes.hashCode() + AbstractC6133.m11538(this.resolutions, getClass().hashCode() * 31, 31);
+            return this.dynamicTypes.hashCode() + AbstractC6136.m11538(this.resolutions, getClass().hashCode() * 31, 31);
         }
 
         @Override // net.bytebuddy.dynamic.scaffold.inline.MethodRebaseResolver
@@ -99,7 +99,7 @@ public interface MethodRebaseResolver {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Disabled implements MethodRebaseResolver {
         INSTANCE;
 
@@ -119,16 +119,16 @@ public interface MethodRebaseResolver {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Resolution {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForRebasedConstructor implements Resolution {
             private final MethodDescription.InDefinedShape methodDescription;
             private final TypeDescription placeholderType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class RebasedConstructor extends MethodDescription.InDefinedShape.AbstractBase {
                 private final MethodDescription.InDefinedShape methodDescription;
                 private final TypeDescription placeholderType;
@@ -226,12 +226,12 @@ public interface MethodRebaseResolver {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForRebasedMethod implements Resolution {
             private final MethodDescription.InDefinedShape methodDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class RebasedMethod extends MethodDescription.InDefinedShape.AbstractBase {
                 private final TypeDescription instrumentedType;
                 private final MethodDescription.InDefinedShape methodDescription;
@@ -326,7 +326,7 @@ public interface MethodRebaseResolver {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Preserved implements Resolution {
             private final MethodDescription.InDefinedShape methodDescription;

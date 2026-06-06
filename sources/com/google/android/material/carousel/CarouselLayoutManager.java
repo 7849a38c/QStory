@@ -16,11 +16,11 @@ import androidx.recyclerview.widget.C2531;
 import androidx.recyclerview.widget.InterfaceC2522;
 import androidx.recyclerview.widget.RecyclerView;
 import com.davemorrissey.labs.subscaleview.R;
-import p007.AbstractC6133;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class CarouselLayoutManager extends AbstractC2519 implements InterfaceC2522 {
 
@@ -47,7 +47,7 @@ public class CarouselLayoutManager extends AbstractC2519 implements InterfaceC25
         this.f10172 = new C0386(2);
         m4991();
         if (attributeSet != null) {
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24434);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24436);
             typedArrayObtainStyledAttributes.getInt(0, 0);
             m4991();
             m7094(typedArrayObtainStyledAttributes.getInt(0, 0));
@@ -110,7 +110,7 @@ public class CarouselLayoutManager extends AbstractC2519 implements InterfaceC25
     public final void m7094(int i) {
         C3102 c3102;
         if (i != 0 && i != 1) {
-            C5880.m11230(AbstractC6133.m11556(i, "invalid orientation:"));
+            C5919.m11249(AbstractC6136.m11556(i, "invalid orientation:"));
             return;
         }
         mo4664(null);
@@ -120,7 +120,7 @@ public class CarouselLayoutManager extends AbstractC2519 implements InterfaceC25
                 c3102 = new C3102(this, 1);
             } else {
                 if (i != 1) {
-                    C5880.m11230("invalid orientation");
+                    C5919.m11249("invalid orientation");
                     return;
                 }
                 c3102 = new C3102(this, 0);

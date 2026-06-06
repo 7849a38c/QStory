@@ -18,13 +18,13 @@ import androidx.core.view.AbstractC2193;
 import androidx.core.view.AbstractC2270;
 import java.util.WeakHashMap;
 import kotlin.collections.AbstractC4343;
-import p173.C7729;
-import p173.C7730;
-import top.suzhelan.qstory.hook.item.C5880;
-import top.yukonga.miuix.kmp.utils.C6071;
+import p173.C7733;
+import p173.C7734;
+import top.suzhelan.qstory.hook.item.C5919;
+import top.yukonga.miuix.kmp.utils.C6074;
 
 /* JADX INFO: renamed from: androidx.activity.compose.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0008 implements InterfaceC1360 {
 
@@ -50,12 +50,12 @@ public final class C0008 implements InterfaceC1360 {
         Object obj2 = this.f18;
         switch (i) {
             case 0:
-                C7729 c7729 = (C7729) obj2;
+                C7733 c7733 = (C7733) obj2;
                 C0012 c0012 = (C0012) obj;
-                if (c7729.f20996 != null) {
-                    ((C7730) c0012.f232).m12738();
-                } else if (c7729.f20995 == null) {
-                    C5880.m11233("Unreachable");
+                if (c7733.f20998 != null) {
+                    ((C7734) c0012.f232).m12751();
+                } else if (c7733.f20997 == null) {
+                    C5919.m11250("Unreachable");
                 } else {
                     ((C0022) c0012.f231).m65();
                 }
@@ -96,8 +96,8 @@ public final class C0008 implements InterfaceC1360 {
                 ((View) obj2).getViewTreeObserver().removeOnGlobalLayoutListener((ViewTreeObserverOnGlobalLayoutListenerC1401) obj);
                 break;
             default:
-                AbstractC4343.m8820((SnapshotStateList) obj2, C6071.f16618);
-                AbstractC4343.m8820((SnapshotStateList) obj, C6071.f16619);
+                AbstractC4343.m8820((SnapshotStateList) obj2, C6074.f16619);
+                AbstractC4343.m8820((SnapshotStateList) obj, C6074.f16620);
                 break;
         }
     }

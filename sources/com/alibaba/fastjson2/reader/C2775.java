@@ -34,17 +34,17 @@ import java.util.function.ObjLongConsumer;
 import java.util.function.Supplier;
 import java.util.stream.Collectors;
 import net.bytebuddy.description.method.ParameterDescription;
-import p007.AbstractC6133;
-import p278.C8359;
-import p278.C8361;
-import p295.InterfaceC8577;
-import p295.InterfaceC8578;
-import p295.InterfaceC8579;
+import p007.AbstractC6136;
+import p278.C8362;
+import p278.C8364;
 import p295.InterfaceC8580;
 import p295.InterfaceC8581;
+import p295.InterfaceC8582;
+import p295.InterfaceC8583;
+import p295.InterfaceC8584;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏兰哲楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2775 {
 
@@ -66,19 +66,19 @@ public class C2775 {
         HashMap map = new HashMap();
         f8473 = map;
         Class cls = Boolean.TYPE;
-        map.put(cls, new C2772(cls, InterfaceC8581.class));
+        map.put(cls, new C2772(cls, InterfaceC8584.class));
         Class cls2 = Byte.TYPE;
-        map.put(cls2, new C2772(cls2, InterfaceC8580.class));
+        map.put(cls2, new C2772(cls2, InterfaceC8583.class));
         Class cls3 = Short.TYPE;
-        map.put(cls3, new C2772(cls3, InterfaceC8577.class));
+        map.put(cls3, new C2772(cls3, InterfaceC8580.class));
         Class cls4 = Integer.TYPE;
         map.put(cls4, new C2772(cls4, ObjIntConsumer.class));
         Class cls5 = Long.TYPE;
         map.put(cls5, new C2772(cls5, ObjLongConsumer.class));
         Class cls6 = Character.TYPE;
-        map.put(cls6, new C2772(cls6, InterfaceC8579.class));
+        map.put(cls6, new C2772(cls6, InterfaceC8582.class));
         Class cls7 = Float.TYPE;
-        map.put(cls7, new C2772(cls7, InterfaceC8578.class));
+        map.put(cls7, new C2772(cls7, InterfaceC8581.class));
         Class cls8 = Double.TYPE;
         map.put(cls8, new C2772(cls8, ObjDoubleConsumer.class));
     }
@@ -244,19 +244,19 @@ public class C2775 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static com.alibaba.fastjson2.reader.InterfaceC2787 m5546(com.alibaba.fastjson2.reader.C2801 r6, java.lang.reflect.Type r7, java.lang.Class r8, p278.C8359 r9) {
+    public static com.alibaba.fastjson2.reader.InterfaceC2787 m5546(com.alibaba.fastjson2.reader.C2801 r6, java.lang.reflect.Type r7, java.lang.Class r8, p278.C8362 r9) {
         /*
-            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r0 = r9.m13847()
+            com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r0 = r9.m13849()
             if (r0 != 0) goto L56
-            java.lang.Class r1 = r9.f23063
+            java.lang.Class r1 = r9.f23065
             if (r1 != 0) goto Le
-            java.lang.Class r1 = r9.f23064
+            java.lang.Class r1 = r9.f23066
             if (r1 == 0) goto L56
         Le:
             java.lang.Class<java.util.Map> r1 = java.util.Map.class
             boolean r1 = r1.isAssignableFrom(r8)
             if (r1 == 0) goto L56
-            java.lang.Class r1 = r9.f23063
+            java.lang.Class r1 = r9.f23065
             r2 = 1
             r3 = 0
             if (r1 == 0) goto L2a
@@ -268,7 +268,7 @@ public class C2775 {
         L2a:
             r1 = r3
         L2b:
-            java.lang.Class r4 = r9.f23064
+            java.lang.Class r4 = r9.f23066
             if (r4 == 0) goto L3d
             java.lang.reflect.Constructor r4 = r4.getDeclaredConstructor(r3)     // Catch: java.lang.Exception -> L3d
             r4.setAccessible(r2)     // Catch: java.lang.Exception -> L3d
@@ -279,7 +279,7 @@ public class C2775 {
             if (r1 != 0) goto L41
             if (r3 == 0) goto L56
         L41:
-            long r4 = r9.f23044
+            long r4 = r9.f23046
             com.alibaba.fastjson2.reader.飘花落叶言子苏楪兰哲世 r7 = com.alibaba.fastjson2.reader.C2713.m5463(r7, r8, r4)
             boolean r9 = r7 instanceof com.alibaba.fastjson2.reader.C2714
             if (r9 == 0) goto L56
@@ -334,48 +334,48 @@ public class C2775 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static void m5547(Class cls, Type type, String str, String[] strArr, C8359 c8359, Field field, LinkedHashMap linkedHashMap, C2801 c2801) {
+    public static void m5547(Class cls, Type type, String str, String[] strArr, C8362 c8362, Field field, LinkedHashMap linkedHashMap, C2801 c2801) {
         String strM5781;
         String[] strArr2;
         int i;
         int i2;
         String str2;
-        c2801.m5577(c8359, cls, field);
-        if (!c8359.f23043 || ((c8359.f23044 & 562949953421312L) != 0 && Map.class.isAssignableFrom(field.getType()))) {
-            String str3 = c8359.f23048;
+        c2801.m5577(c8362, cls, field);
+        if (!c8362.f23045 || ((c8362.f23046 & 562949953421312L) != 0 && Map.class.isAssignableFrom(field.getType()))) {
+            String str3 = c8362.f23050;
             if (str3 == null || str3.isEmpty()) {
                 String name = field.getName();
                 strM5781 = str != null ? AbstractC2864.m5781(name, str) : name;
             } else {
-                strM5781 = c8359.f23048;
+                strM5781 = c8362.f23050;
             }
             if (strArr != null && strArr.length > 0) {
                 int i3 = 0;
                 while (true) {
                     if (i3 < strArr.length) {
                         if (strM5781.equals(strArr[i3])) {
-                            c8359.f23045 = i3;
+                            c8362.f23047 = i3;
                             break;
                         }
                         i3++;
-                    } else if (c8359.f23045 == 0) {
-                        c8359.f23045 = strArr.length;
+                    } else if (c8362.f23047 == 0) {
+                        c8362.f23047 = strArr.length;
                     }
                 }
             }
             Type genericType = field.getGenericType();
             Class<?> type2 = field.getType();
-            InterfaceC2787 interfaceC2787M5546 = m5546(c2801, genericType, type2, c8359);
-            String str4 = c8359.f23056;
-            if (c8359.f23050 && str4 == null) {
+            InterfaceC2787 interfaceC2787M5546 = m5546(c2801, genericType, type2, c8362);
+            String str4 = c8362.f23058;
+            if (c8362.f23052 && str4 == null) {
                 str4 = "{\"required\":true}";
             }
             String str5 = str4;
             String str6 = strM5781;
             String str7 = str6;
-            m5544(linkedHashMap, str7, m5549(cls, type, str6, c8359.f23045, c8359.f23044, c8359.f23047, c8359.f23055, c8359.f23058, str5, genericType, type2, field, interfaceC2787M5546, c8359.f23049, c8359.m13848()), cls);
-            C8359 c83592 = c8359;
-            String[] strArr3 = c83592.f23060;
+            m5544(linkedHashMap, str7, m5549(cls, type, str6, c8362.f23047, c8362.f23046, c8362.f23049, c8362.f23057, c8362.f23060, str5, genericType, type2, field, interfaceC2787M5546, c8362.f23051, c8362.m13850()), cls);
+            C8362 c83622 = c8362;
+            String[] strArr3 = c83622.f23062;
             if (strArr3 != null) {
                 int length = strArr3.length;
                 int i4 = 0;
@@ -391,10 +391,10 @@ public class C2775 {
                         i = length;
                         i2 = i4;
                         str2 = str7;
-                        m5544(linkedHashMap, str8, m5549(cls, type, str8, 0, c83592.f23044, null, c83592.f23055, c83592.f23058, str5, genericType, field.getType(), field, null, null, null), cls);
+                        m5544(linkedHashMap, str8, m5549(cls, type, str8, 0, c83622.f23046, null, c83622.f23057, c83622.f23060, str5, genericType, field.getType(), field, null, null, null), cls);
                     }
                     i4 = i2 + 1;
-                    c83592 = c8359;
+                    c83622 = c8362;
                     str7 = str2;
                     strArr3 = strArr2;
                     length = i;
@@ -435,7 +435,7 @@ public class C2775 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static C2736 m5550(Class cls, Method method, C2801 c2801) throws NoSuchMethodException {
         Class clsMo5581;
-        C8359 c8359 = new C8359();
+        C8362 c8362 = new C8362();
         Enum[] enumArr = (Enum[]) cls.getEnumConstants();
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         for (int i = 0; enumArr != null && i < enumArr.length; i++) {
@@ -443,13 +443,13 @@ public class C2775 {
             String strName = r4.name();
             linkedHashMap.put(Long.valueOf(AbstractC2859.m5729(strName)), r4);
             try {
-                c8359.m13846();
-                c2801.m5577(c8359, cls, cls.getField(strName));
-                String str = c8359.f23048;
+                c8362.m13848();
+                c2801.m5577(c8362, cls, cls.getField(strName));
+                String str = c8362.f23050;
                 if (str != null && !str.isEmpty() && !str.equals(strName)) {
                     linkedHashMap.putIfAbsent(Long.valueOf(AbstractC2859.m5729(str)), r4);
                 }
-                String[] strArr = c8359.f23060;
+                String[] strArr = c8362.f23062;
                 if (strArr != null) {
                     for (String str2 : strArr) {
                         if (str2 != null && !str2.isEmpty()) {
@@ -578,28 +578,28 @@ public class C2775 {
         int i3 = 0;
         int i4 = 0;
         while (i4 < parameterArr.length) {
-            C8359 c8359 = new C8359();
+            C8362 c8362 = new C8362();
             Parameter parameter = parameterArr[i4];
             String name = i4 < strArr.length ? strArr[i4] : parameter.getName();
             if (constructor != null) {
                 cls2 = declaringClass;
-                c2801.m5578(c8359, cls2, constructor, i4, parameter);
+                c2801.m5578(c8362, cls2, constructor, i4, parameter);
             } else {
                 cls2 = declaringClass;
             }
             if (constructor != null && (fieldM5768 = AbstractC2864.m5768(cls2, name)) != null) {
-                c2801.m5577(c8359, cls2, fieldM5768);
+                c2801.m5577(c8362, cls2, fieldM5768);
             }
-            String str2 = c8359.f23048;
-            String strM11556 = (str2 == null || str2.isEmpty()) ? name : c8359.f23048;
+            String str2 = c8362.f23050;
+            String strM11556 = (str2 == null || str2.isEmpty()) ? name : c8362.f23050;
             if (strM11556 == null) {
-                strM11556 = AbstractC6133.m11556(i4, ParameterDescription.NAME_PREFIX);
+                strM11556 = AbstractC6136.m11556(i4, ParameterDescription.NAME_PREFIX);
             }
             if (name == null) {
-                name = AbstractC6133.m11556(i4, ParameterDescription.NAME_PREFIX);
+                name = AbstractC6136.m11556(i4, ParameterDescription.NAME_PREFIX);
             }
             String str3 = name;
-            InterfaceC2787 interfaceC2787M5546 = m5546(c2801, parameter.getParameterizedType(), parameter.getType(), c8359);
+            InterfaceC2787 interfaceC2787M5546 = m5546(c2801, parameter.getParameterizedType(), parameter.getType(), c8362);
             Type parameterizedType = parameter.getParameterizedType();
             Type[] typeArr = AbstractC2864.f9015;
             Type typeM5739 = AbstractC2864.m5739(type, cls, parameterizedType, new HashMap());
@@ -609,8 +609,8 @@ public class C2775 {
             String str4 = strM11556;
             declaringClass = cls2;
             String str5 = str4;
-            arrayList2.add(m5555(null, null, str4, i4, c8359.f23044, c8359.f23047, c8359.f23055, c8359.f23058, type2, parameter.getType(), str3, declaringClass, interfaceC2787M5546));
-            String[] strArr2 = c8359.f23060;
+            arrayList2.add(m5555(null, null, str4, i4, c8362.f23046, c8362.f23049, c8362.f23057, c8362.f23060, type2, parameter.getType(), str3, declaringClass, interfaceC2787M5546));
+            String[] strArr2 = c8362.f23062;
             if (strArr2 != null) {
                 int length = strArr2.length;
                 int i6 = i5;
@@ -625,7 +625,7 @@ public class C2775 {
                         str = str5;
                         i = length;
                         i2 = i7;
-                        arrayList2.add(m5555(null, null, str6, i4, c8359.f23044, c8359.f23047, c8359.f23055, c8359.f23058, type2, parameter.getType(), str3, declaringClass, interfaceC2787M5546));
+                        arrayList2.add(m5555(null, null, str6, i4, c8362.f23046, c8362.f23049, c8362.f23057, c8362.f23060, type2, parameter.getType(), str3, declaringClass, interfaceC2787M5546));
                     }
                     i6 = i2 + 1;
                     str5 = str;
@@ -661,7 +661,7 @@ public class C2775 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m5558(java.lang.Class r22, java.lang.reflect.Type r23, java.lang.String r24, java.lang.String[] r25, p278.C8361 r26, p278.C8359 r27, java.lang.reflect.Method r28, java.util.LinkedHashMap r29, com.alibaba.fastjson2.reader.C2801 r30) {
+    public final void m5558(java.lang.Class r22, java.lang.reflect.Type r23, java.lang.String r24, java.lang.String[] r25, p278.C8364 r26, p278.C8362 r27, java.lang.reflect.Method r28, java.util.LinkedHashMap r29, com.alibaba.fastjson2.reader.C2801 r30) {
         /*
             Method dump skipped, instruction units count: 558
             To view this dump add '--comments-level debug' option
@@ -695,7 +695,7 @@ public class C2775 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final com.alibaba.fastjson2.reader.InterfaceC2787 m5560(java.lang.Class r28, java.lang.reflect.Type r29, com.alibaba.fastjson2.reader.C2801 r30, p278.C8361 r31) {
+    public final com.alibaba.fastjson2.reader.InterfaceC2787 m5560(java.lang.Class r28, java.lang.reflect.Type r29, com.alibaba.fastjson2.reader.C2801 r30, p278.C8364 r31) {
         /*
             Method dump skipped, instruction units count: 887
             To view this dump add '--comments-level debug' option
@@ -765,8 +765,8 @@ public class C2775 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public C2797 mo5483(Class cls, C8361 c8361, Function function, ArrayList arrayList, String[] strArr, AbstractC2761[] abstractC2761Arr, AbstractC2761[] abstractC2761Arr2) {
-        return new C2797(cls, c8361.f23091, c8361.f23090, c8361.f23099, function, abstractC2761Arr, abstractC2761Arr2, c8361.f23086, c8361.f23105);
+    public C2797 mo5483(Class cls, C8364 c8364, Function function, ArrayList arrayList, String[] strArr, AbstractC2761[] abstractC2761Arr, AbstractC2761[] abstractC2761Arr2) {
+        return new C2797(cls, c8364.f23093, c8364.f23092, c8364.f23101, function, abstractC2761Arr, abstractC2761Arr2, c8364.f23088, c8364.f23107);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
@@ -788,11 +788,11 @@ public class C2775 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final com.alibaba.fastjson2.reader.InterfaceC2787 m5566(final java.lang.Class r14, final java.lang.reflect.Type r15, final com.alibaba.fastjson2.reader.C2801 r16, final p278.C8361 r17) {
+    public final com.alibaba.fastjson2.reader.InterfaceC2787 m5566(final java.lang.Class r14, final java.lang.reflect.Type r15, final com.alibaba.fastjson2.reader.C2801 r16, final p278.C8364 r17) {
         /*
             r13 = this;
             r7 = r17
-            java.lang.reflect.Method r0 = r7.f23088
+            java.lang.reflect.Method r0 = r7.f23090
             r11 = 1
             if (r0 == 0) goto L1d
             java.util.function.Function r0 = m5551(r0)     // Catch: java.lang.Throwable -> Lc
@@ -812,8 +812,8 @@ public class C2775 {
             r0 = 0
             goto L1b
         L1f:
-            java.lang.Class r2 = r7.f23089
-            java.lang.String r0 = r7.f23087
+            java.lang.Class r2 = r7.f23091
+            java.lang.String r0 = r7.f23089
             if (r0 == 0) goto L2e
             boolean r1 = r0.isEmpty()
             if (r1 == 0) goto L2c
@@ -977,7 +977,7 @@ public class C2775 {
 
     /* JADX WARN: Code restructure failed: missing block: B:55:0x0104, code lost:
     
-        if (r5.f23092 != false) goto L56;
+        if (r5.f23094 != false) goto L56;
      */
     /* JADX WARN: Removed duplicated region for block: B:118:0x024a  */
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
@@ -985,7 +985,7 @@ public class C2775 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final com.alibaba.fastjson2.reader.AbstractC2761[] m5567(java.lang.Class r34, final java.lang.reflect.Type r35, p278.C8361 r36, boolean r37, final com.alibaba.fastjson2.reader.C2801 r38) {
+    public final com.alibaba.fastjson2.reader.AbstractC2761[] m5567(java.lang.Class r34, final java.lang.reflect.Type r35, p278.C8364 r36, boolean r37, final com.alibaba.fastjson2.reader.C2801 r38) {
         /*
             Method dump skipped, instruction units count: 862
             To view this dump add '--comments-level debug' option

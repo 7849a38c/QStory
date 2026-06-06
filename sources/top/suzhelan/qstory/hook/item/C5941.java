@@ -1,85 +1,36 @@
 package top.suzhelan.qstory.hook.item;
 
+import androidx.compose.runtime.internal.C1245;
 import com.bumptech.glide.AbstractC3056;
-import de.robv.android.xposed.XC_MethodHook;
-import de.robv.android.xposed.XposedBridge;
-import de.robv.android.xposed.XposedHelpers;
-import java.lang.reflect.Method;
-import kotlin.jvm.internal.AbstractC4394;
+import kotlin.Metadata;
+import net.bytebuddy.description.method.MethodDescription;
+import p026.AbstractC6293;
+import p032.AbstractC6318;
+import p032.C6316;
 
-/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: top.suzhelan.qstory.hook.item.飘花落叶言子苏哲世楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5941 extends XC_MethodHook {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final /* synthetic */ C5942 f16128;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final /* synthetic */ int f16129;
-
-    public /* synthetic */ C5941(C5942 c5942, int i) {
-        this.f16129 = i;
-        this.f16128 = c5942;
+@Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0003\b\u0007\u0018\u00002\u00020\u0001B\u0007¢\u0006\u0004\b\u0002\u0010\u0003¨\u0006\u0004"}, d2 = {"Ltop/suzhelan/qstory/hook/item/飘花落叶言子苏哲世楪兰;", "L飘花落叶言世哲兰苏楪子/飘花落叶言子楪世兰哲苏;", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "()V", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
+public final class C5941 extends AbstractC6293 {
+    @Override // p026.AbstractC6296
+    public final void loadHook(ClassLoader classLoader) {
+        AbstractC3056.m6668(-3937693744397288871L);
+        classLoader.getClass();
+        try {
+            C6316 c6316M11826 = C6316.m11826(AbstractC6318.m11838(AbstractC3056.m6668(-3937767622129747367L)));
+            String strM6668 = AbstractC3056.m6668(-3937767261352494503L);
+            C1245 c1245 = c6316M11826.f17409;
+            c1245.f3617 = strM6668;
+            c1245.f3616 = Void.TYPE;
+            m11803(c6316M11826.m11827(), new C5919(12));
+        } catch (Exception unused) {
+        }
     }
 
-    public final void afterHookedMethod(XC_MethodHook.MethodHookParam methodHookParam) {
-        Object result;
-        int i = this.f16129;
-        int i2 = 0;
-        AbstractC3056.m6668(-3540643140130328243L);
-        methodHookParam.getClass();
-        switch (i) {
-            case 0:
-                if (this.f16128.f17374.booleanValue() && (result = methodHookParam.getResult()) != null) {
-                    try {
-                        try {
-                            XposedHelpers.setIntField(result, AbstractC3056.m6668(-3540574369113984691L), 0);
-                        } catch (NoSuchFieldError unused) {
-                            XposedHelpers.setLongField(result, AbstractC3056.m6668(-3540574369113984691L), 0L);
-                        }
-                    } catch (Exception unused2) {
-                        return;
-                    }
-                }
-                break;
-            default:
-                if (this.f16128.f17374.booleanValue()) {
-                    Object obj = methodHookParam.args[1];
-                    String str = obj instanceof String ? (String) obj : null;
-                    Object result2 = methodHookParam.getResult();
-                    ClassLoader classLoader = result2 instanceof ClassLoader ? (ClassLoader) result2 : null;
-                    if (AbstractC4394.m8917(str, AbstractC3056.m6668(-3540627180031856307L)) && classLoader != null && !this.f16128.f16130) {
-                        this.f16128.f16130 = true;
-                        C5942 c5942 = this.f16128;
-                        try {
-                            Class clsFindClassIfExists = XposedHelpers.findClassIfExists(AbstractC3056.m6668(-3540574570977447603L), classLoader);
-                            if (clsFindClassIfExists != null) {
-                                Method[] declaredMethods = clsFindClassIfExists.getDeclaredMethods();
-                                AbstractC3056.m6668(-3540661110273494707L);
-                                declaredMethods.getClass();
-                                for (Method method : declaredMethods) {
-                                    Class<?>[] parameterTypes = method.getParameterTypes();
-                                    if (method.getReturnType().getName().equals(AbstractC3056.m6668(-3540572827220725427L)) && parameterTypes.length == 2) {
-                                        Class<?> cls = parameterTypes[0];
-                                        Class cls2 = Long.TYPE;
-                                        if (AbstractC4394.m8917(cls, cls2) || AbstractC4394.m8917(parameterTypes[0], cls2)) {
-                                            Class<?> cls3 = parameterTypes[1];
-                                            Class cls4 = Boolean.TYPE;
-                                            if (AbstractC4394.m8917(cls3, cls4) || AbstractC4394.m8917(parameterTypes[1], cls4)) {
-                                                XposedBridge.hookMethod(method, new C5941(c5942, i2));
-                                            }
-                                        }
-                                    }
-                                }
-                            }
-                        } catch (Exception unused3) {
-                            return;
-                        }
-                        break;
-                    }
-                }
-                break;
-        }
+    @Override // p026.AbstractC6293
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo11178() {
+        return AbstractC3056.m6668(-3937767695144191399L);
     }
 }

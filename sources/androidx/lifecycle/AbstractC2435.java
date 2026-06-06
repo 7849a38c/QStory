@@ -20,18 +20,18 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlinx.coroutines.AbstractC5398;
-import p000.AbstractC6084;
-import p052.InterfaceC6550;
-import p139.C7528;
-import p142.C7535;
-import p142.InterfaceC7533;
+import p000.AbstractC6087;
+import p052.InterfaceC6553;
+import p139.C7531;
+import p142.C7538;
 import p142.InterfaceC7536;
-import p160.C7630;
-import p305.C8628;
-import top.suzhelan.qstory.hook.item.C5880;
+import p142.InterfaceC7539;
+import p160.C7634;
+import p305.C8631;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2435 {
 
@@ -39,7 +39,7 @@ public abstract class AbstractC2435 {
     public static final C3885 f7097 = new C3885(9);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C8628 f7098;
+    public static final C8631 f7098;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static final C3885 f7099;
@@ -47,7 +47,7 @@ public abstract class AbstractC2435 {
     static {
         int i = 8;
         f7099 = new C3885(i);
-        f7098 = new C8628(i);
+        f7098 = new C8631(i);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -81,42 +81,42 @@ public abstract class AbstractC2435 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final void m4520(InterfaceC7533 interfaceC7533) {
-        Lifecycle$State lifecycle$State = ((C2386) interfaceC7533.getLifecycle()).f7018;
+    public static final void m4520(InterfaceC7536 interfaceC7536) {
+        Lifecycle$State lifecycle$State = ((C2386) interfaceC7536.getLifecycle()).f7018;
         if (lifecycle$State != Lifecycle$State.INITIALIZED && lifecycle$State != Lifecycle$State.CREATED) {
-            C5880.m11230("Failed requirement.");
-        } else if (interfaceC7533.getSavedStateRegistry().m12734("androidx.lifecycle.internal.SavedStateHandlesProvider") == null) {
-            C2416 c2416 = new C2416(interfaceC7533.getSavedStateRegistry(), (InterfaceC2421) interfaceC7533);
-            interfaceC7533.getSavedStateRegistry().m12733("androidx.lifecycle.internal.SavedStateHandlesProvider", c2416);
-            interfaceC7533.getLifecycle().mo4493(new C2391(c2416, 1));
+            C5919.m11249("Failed requirement.");
+        } else if (interfaceC7536.getSavedStateRegistry().m12733("androidx.lifecycle.internal.SavedStateHandlesProvider") == null) {
+            C2416 c2416 = new C2416(interfaceC7536.getSavedStateRegistry(), (InterfaceC2421) interfaceC7536);
+            interfaceC7536.getSavedStateRegistry().m12732("androidx.lifecycle.internal.SavedStateHandlesProvider", c2416);
+            interfaceC7536.getLifecycle().mo4493(new C2391(c2416, 1));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C2420 m4521(C7630 c7630) {
+    public static final C2420 m4521(C7634 c7634) {
         Pair[] pairArr;
-        LinkedHashMap linkedHashMap = c7630.f20727;
-        InterfaceC7533 interfaceC7533 = (InterfaceC7533) linkedHashMap.get(f7099);
+        LinkedHashMap linkedHashMap = c7634.f20729;
+        InterfaceC7536 interfaceC7536 = (InterfaceC7536) linkedHashMap.get(f7099);
         Bundle bundle = null;
-        if (interfaceC7533 == null) {
-            C5880.m11230("CreationExtras must have a value by `SAVED_STATE_REGISTRY_OWNER_KEY`");
+        if (interfaceC7536 == null) {
+            C5919.m11249("CreationExtras must have a value by `SAVED_STATE_REGISTRY_OWNER_KEY`");
             return null;
         }
         InterfaceC2421 interfaceC2421 = (InterfaceC2421) linkedHashMap.get(f7098);
         if (interfaceC2421 == null) {
-            C5880.m11230("CreationExtras must have a value by `VIEW_MODEL_STORE_OWNER_KEY`");
+            C5919.m11249("CreationExtras must have a value by `VIEW_MODEL_STORE_OWNER_KEY`");
             return null;
         }
         Bundle bundle2 = (Bundle) linkedHashMap.get(f7097);
         String str = (String) linkedHashMap.get(C2422.f7064);
         if (str == null) {
-            C5880.m11230("CreationExtras must have a value by `VIEW_MODEL_KEY`");
+            C5919.m11249("CreationExtras must have a value by `VIEW_MODEL_KEY`");
             return null;
         }
-        InterfaceC7536 interfaceC7536M12734 = interfaceC7533.getSavedStateRegistry().m12734("androidx.lifecycle.internal.SavedStateHandlesProvider");
-        C2416 c2416 = interfaceC7536M12734 instanceof C2416 ? (C2416) interfaceC7536M12734 : null;
+        InterfaceC7539 interfaceC7539M12733 = interfaceC7536.getSavedStateRegistry().m12733("androidx.lifecycle.internal.SavedStateHandlesProvider");
+        C2416 c2416 = interfaceC7539M12733 instanceof C2416 ? (C2416) interfaceC7539M12733 : null;
         if (c2416 == null) {
-            C5880.m11233("enableSavedStateHandles() wasn't called prior to createSavedStateHandle() call");
+            C5919.m11250("enableSavedStateHandles() wasn't called prior to createSavedStateHandle() call");
             return null;
         }
         LinkedHashMap linkedHashMap2 = m4525(interfaceC2421).f7054;
@@ -139,7 +139,7 @@ public abstract class AbstractC2435 {
                     }
                     pairArr = (Pair[]) arrayList.toArray(new Pair[0]);
                 }
-                bundle4 = AbstractC6084.m11400((Pair[]) Arrays.copyOf(pairArr, pairArr.length));
+                bundle4 = AbstractC6087.m11400((Pair[]) Arrays.copyOf(pairArr, pairArr.length));
             }
             bundle3.remove(str);
             if (bundle3.isEmpty()) {
@@ -180,14 +180,14 @@ public abstract class AbstractC2435 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final void m4523(AbstractC2425 abstractC2425, C7535 c7535, AbstractC2402 abstractC2402) {
+    public static final void m4523(AbstractC2425 abstractC2425, C7538 c7538, AbstractC2402 abstractC2402) {
         AutoCloseable autoCloseable;
-        c7535.getClass();
+        c7538.getClass();
         abstractC2402.getClass();
-        C7528 c7528 = abstractC2425.f7070;
-        if (c7528 != null) {
-            synchronized (c7528.f20418) {
-                autoCloseable = (AutoCloseable) c7528.f20417.get("androidx.lifecycle.savedstate.vm.tag");
+        C7531 c7531 = abstractC2425.f7070;
+        if (c7531 != null) {
+            synchronized (c7531.f20419) {
+                autoCloseable = (AutoCloseable) c7531.f20418.get("androidx.lifecycle.savedstate.vm.tag");
             }
         } else {
             autoCloseable = null;
@@ -196,22 +196,22 @@ public abstract class AbstractC2435 {
         if (c2419 == null || c2419.f7061) {
             return;
         }
-        c2419.m4508(abstractC2402, c7535);
+        c2419.m4508(abstractC2402, c7538);
         Lifecycle$State lifecycle$State = ((C2386) abstractC2402).f7018;
         if (lifecycle$State == Lifecycle$State.INITIALIZED || lifecycle$State.isAtLeast(Lifecycle$State.STARTED)) {
-            c7535.m12732();
+            c7538.m12731();
         } else {
-            abstractC2402.mo4493(new C0020(abstractC2402, c7535));
+            abstractC2402.mo4493(new C0020(abstractC2402, c7538));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final Object m4524(AbstractC2402 abstractC2402, Lifecycle$State lifecycle$State, InterfaceC6550 interfaceC6550, SuspendLambda suspendLambda) {
+    public static final Object m4524(AbstractC2402 abstractC2402, Lifecycle$State lifecycle$State, InterfaceC6553 interfaceC6553, SuspendLambda suspendLambda) {
         Object objM10503;
         if (lifecycle$State != Lifecycle$State.INITIALIZED) {
-            return (((C2386) abstractC2402).f7018 != Lifecycle$State.DESTROYED && (objM10503 = AbstractC5398.m10503(new RepeatOnLifecycleKt$repeatOnLifecycle$3(abstractC2402, lifecycle$State, interfaceC6550, null), suspendLambda)) == CoroutineSingletons.COROUTINE_SUSPENDED) ? objM10503 : C5175.f14739;
+            return (((C2386) abstractC2402).f7018 != Lifecycle$State.DESTROYED && (objM10503 = AbstractC5398.m10503(new RepeatOnLifecycleKt$repeatOnLifecycle$3(abstractC2402, lifecycle$State, interfaceC6553, null), suspendLambda)) == CoroutineSingletons.COROUTINE_SUSPENDED) ? objM10503 : C5175.f14739;
         }
-        C5880.m11230("repeatOnLifecycle cannot start work with the INITIALIZED lifecycle state.");
+        C5919.m11249("repeatOnLifecycle cannot start work with the INITIALIZED lifecycle state.");
         return null;
     }
 

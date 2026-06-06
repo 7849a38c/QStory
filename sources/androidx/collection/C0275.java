@@ -6,23 +6,23 @@ import java.util.Iterator;
 import java.util.Set;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4346;
-import p054.InterfaceC6558;
-import p054.InterfaceC6562;
-import p187.AbstractC7767;
+import p054.InterfaceC6561;
+import p054.InterfaceC6565;
+import p187.AbstractC7771;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C0275 implements Collection, Set, InterfaceC6562, InterfaceC6558 {
+public final class C0275 implements Collection, Set, InterfaceC6565, InterfaceC6561 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public int f981;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public int[] f982 = AbstractC7767.f21082;
+    public int[] f982 = AbstractC7771.f21084;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public Object[] f980 = AbstractC7767.f21080;
+    public Object[] f980 = AbstractC7771.f21082;
 
     public C0275(int i) {
     }
@@ -117,8 +117,8 @@ public final class C0275 implements Collection, Set, InterfaceC6562, InterfaceC6
     @Override // java.util.Collection, java.util.Set
     public final void clear() {
         if (this.f981 != 0) {
-            this.f982 = AbstractC7767.f21082;
-            this.f980 = AbstractC7767.f21080;
+            this.f982 = AbstractC7771.f21084;
+            this.f980 = AbstractC7771.f21082;
             this.f981 = 0;
         }
         if (this.f981 == 0) {

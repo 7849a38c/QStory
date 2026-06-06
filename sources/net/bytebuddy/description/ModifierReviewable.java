@@ -16,15 +16,15 @@ import net.bytebuddy.description.modifier.SyntheticState;
 import net.bytebuddy.description.modifier.Transitivity;
 import net.bytebuddy.description.modifier.TypeManifestation;
 import net.bytebuddy.description.modifier.Visibility;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ModifierReviewable {
     public static final int EMPTY_MASK = 0;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase implements ForTypeDefinition, ForFieldDescription, ForMethodDescription, ForParameterDescription, ForModuleDescription, ForModuleRequirement {
         private boolean matchesMask(int i) {
             return (getModifiers() & i) == i;
@@ -48,7 +48,7 @@ public interface ModifierReviewable {
             if (i == 64) {
                 return FieldManifestation.VOLATILE;
             }
-            C5880.m11233(AbstractC6133.m11556(modifiers, "Unexpected modifiers: "));
+            C5919.m11250(AbstractC6136.m11556(modifiers, "Unexpected modifiers: "));
             return null;
         }
 
@@ -62,7 +62,7 @@ public interface ModifierReviewable {
             if (i == 128) {
                 return FieldPersistence.TRANSIENT;
             }
-            C5880.m11233(AbstractC6133.m11556(modifiers, "Unexpected modifiers: "));
+            C5919.m11250(AbstractC6136.m11556(modifiers, "Unexpected modifiers: "));
             return null;
         }
 
@@ -96,7 +96,7 @@ public interface ModifierReviewable {
             if (i == 1024) {
                 return MethodManifestation.ABSTRACT;
             }
-            C5880.m11233(AbstractC6133.m11556(modifiers, "Unexpected modifiers: "));
+            C5919.m11250(AbstractC6136.m11556(modifiers, "Unexpected modifiers: "));
             return null;
         }
 
@@ -164,7 +164,7 @@ public interface ModifierReviewable {
             if (i == 9728) {
                 return TypeManifestation.ANNOTATION;
             }
-            C5880.m11233(AbstractC6133.m11556(modifiers, "Unexpected modifiers: "));
+            C5919.m11250(AbstractC6136.m11556(modifiers, "Unexpected modifiers: "));
             return null;
         }
 
@@ -184,7 +184,7 @@ public interface ModifierReviewable {
             if (i == 4) {
                 return Visibility.PROTECTED;
             }
-            C5880.m11233(AbstractC6133.m11556(modifiers, "Unexpected modifiers: "));
+            C5919.m11250(AbstractC6136.m11556(modifiers, "Unexpected modifiers: "));
             return null;
         }
 
@@ -304,7 +304,7 @@ public interface ModifierReviewable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForFieldDescription extends OfEnumeration {
         FieldManifestation getFieldManifestation();
 
@@ -315,7 +315,7 @@ public interface ModifierReviewable {
         boolean isVolatile();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForMethodDescription extends OfAbstraction {
         MethodManifestation getMethodManifestation();
 
@@ -334,14 +334,14 @@ public interface ModifierReviewable {
         boolean isVarArgs();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForModuleDescription extends ModifierReviewable {
         Openness getOpenness();
 
         boolean isOpen();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForModuleRequirement extends OfMandatable {
         RequiredPhase getRequiredPhase();
 
@@ -352,14 +352,14 @@ public interface ModifierReviewable {
         boolean isTransitive();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForParameterDescription extends OfMandatable {
         ParameterManifestation getParameterManifestation();
 
         ProvisioningState getProvisioningState();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ForTypeDefinition extends OfAbstraction, OfEnumeration {
         TypeManifestation getTypeManifestation();
 
@@ -368,12 +368,12 @@ public interface ModifierReviewable {
         boolean isInterface();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OfAbstraction extends OfByteCodeElement {
         boolean isAbstract();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OfByteCodeElement extends ModifierReviewable {
         Ownership getOwnership();
 
@@ -392,14 +392,14 @@ public interface ModifierReviewable {
         boolean isStatic();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OfEnumeration extends OfByteCodeElement {
         EnumerationState getEnumerationState();
 
         boolean isEnum();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface OfMandatable extends ModifierReviewable {
         Mandate getMandate();
 

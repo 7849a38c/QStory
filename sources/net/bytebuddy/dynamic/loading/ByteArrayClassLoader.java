@@ -40,10 +40,10 @@ import net.bytebuddy.utility.JavaModule;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p355.C8890;
+import p007.AbstractC6136;
+import p330.C8796;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ByteArrayClassLoader extends InjectionClassLoader {
     private static final boolean ACCESS_CONTROLLER;
@@ -65,7 +65,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
     protected final ProtectionDomain protectionDomain;
     protected final ConcurrentMap<String, byte[]> typeDefinitions;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class ClassDefinitionAction implements PrivilegedAction<Class<?>> {
         private final byte[] binaryRepresentation;
@@ -88,7 +88,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         }
 
         public int hashCode() {
-            return ByteArrayClassLoader.this.hashCode() + ((Arrays.hashCode(this.binaryRepresentation) + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name)) * 31);
+            return ByteArrayClassLoader.this.hashCode() + ((Arrays.hashCode(this.binaryRepresentation) + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name)) * 31);
         }
 
         /* JADX WARN: Can't rename method to resolve collision */
@@ -115,7 +115,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EmptyEnumeration implements Enumeration<URL> {
         INSTANCE;
 
@@ -130,10 +130,10 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface PackageLookupStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum CreationAction implements PrivilegedAction<PackageLookupStrategy> {
             INSTANCE;
 
@@ -150,7 +150,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForJava9CapableVm implements PackageLookupStrategy {
             private final Method getDefinedPackage;
@@ -185,7 +185,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForLegacyVm implements PackageLookupStrategy {
             INSTANCE;
 
@@ -200,7 +200,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         Package apply(ByteArrayClassLoader byteArrayClassLoader, String str);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum PersistenceHandler {
         MANIFEST(true) { // from class: net.bytebuddy.dynamic.loading.ByteArrayClassLoader.PersistenceHandler.1
             @Override // net.bytebuddy.dynamic.loading.ByteArrayClassLoader.PersistenceHandler
@@ -244,7 +244,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         private static final String CLASS_FILE_SUFFIX = ".class";
         private final boolean manifest;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class UrlDefinitionAction implements PrivilegedAction<URL> {
             private static final boolean ACCESS_CONTROLLER;
@@ -255,12 +255,12 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             private final byte[] binaryRepresentation;
             private final String typeName;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ByteArrayUrlStreamHandler extends URLStreamHandler {
                 private final byte[] binaryRepresentation;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ByteArrayUrlConnection extends URLConnection {
                     private final InputStream inputStream;
 
@@ -302,7 +302,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @JavaDispatcher.Proxied("java.net.URL")
             public interface Dispatcher {
                 @JavaDispatcher.IsConstructor
@@ -352,7 +352,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
 
             public int hashCode() {
-                return Arrays.hashCode(this.binaryRepresentation) + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.typeName);
+                return Arrays.hashCode(this.binaryRepresentation) + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.typeName);
             }
 
             @Override // java.security.PrivilegedAction
@@ -364,10 +364,10 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
                     URL urlOf = dispatcher.of(URI.create("bytebuddy://" + strEncode), byteArrayUrlStreamHandler);
                     return urlOf == null ? dispatcher.make(ByteArrayClassLoader.URL_SCHEMA, strEncode, -1, "", byteArrayUrlStreamHandler) : urlOf;
                 } catch (UnsupportedEncodingException e) {
-                    C8890.m14523("Could not find encoding: UTF-8", e);
+                    C8796.m14449("Could not find encoding: UTF-8", e);
                     return null;
                 } catch (MalformedURLException e2) {
-                    C5553.m10827("Cannot create URL for ", this.typeName, e2);
+                    C5553.m10828("Cannot create URL for ", this.typeName, e2);
                     return null;
                 }
             }
@@ -390,7 +390,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         public abstract URL url(String str, ConcurrentMap<String, byte[]> concurrentMap);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SingletonEnumeration implements Enumeration<URL> {
 
         @MaybeNull
@@ -490,7 +490,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
                     }
                     linkedHashMap.put(typeDescription, cls);
                 } catch (ClassNotFoundException e) {
-                    C8890.m14523(AbstractC2442.m4566("Cannot load class ", typeDescription), e);
+                    C8796.m14449(AbstractC2442.m4566("Cannot load class ", typeDescription), e);
                     return null;
                 }
             }
@@ -549,11 +549,11 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         return url == null ? EmptyEnumeration.INSTANCE : new SingletonEnumeration(url);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ChildFirst extends ByteArrayClassLoader {
         private static final String CLASS_FILE_SUFFIX = ".class";
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class PrependingEnumeration implements Enumeration<URL> {
             private final Enumeration<URL> enumeration;
 
@@ -640,7 +640,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
                         }
                         linkedHashMap.put(typeDescription, cls);
                     } catch (ClassNotFoundException e) {
-                        C8890.m14523(AbstractC2442.m4566("Cannot load class ", typeDescription), e);
+                        C8796.m14449(AbstractC2442.m4566("Cannot load class ", typeDescription), e);
                         return null;
                     }
                 }
@@ -722,10 +722,10 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
         return ACCESS_CONTROLLER ? (T) AccessController.doPrivileged(privilegedAction) : privilegedAction.run();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface SynchronizationStrategy {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum CreationAction implements PrivilegedAction<Initializable> {
             INSTANCE;
 
@@ -745,7 +745,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForJava7CapableVm implements SynchronizationStrategy, Initializable {
             private final Method method;
@@ -789,14 +789,14 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Initializable {
             SynchronizationStrategy initialize();
         }
 
         Object getClassLoadingLock(ByteArrayClassLoader byteArrayClassLoader, String str);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForJava8CapableVm implements SynchronizationStrategy, Initializable {
             private final Method bindTo;
@@ -843,7 +843,7 @@ public class ByteArrayClassLoader extends InjectionClassLoader {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForLegacyVm implements SynchronizationStrategy, Initializable {
             INSTANCE;
 

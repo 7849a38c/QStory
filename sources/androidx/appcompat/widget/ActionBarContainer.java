@@ -10,9 +10,9 @@ import android.view.View;
 import android.widget.FrameLayout;
 import com.davemorrissey.labs.subscaleview.R;
 import net.bytebuddy.jar.asm.Opcodes;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActionBarContainer extends FrameLayout {
 
@@ -46,7 +46,7 @@ public class ActionBarContainer extends FrameLayout {
     public ActionBarContainer(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         setBackground(new C0189(this));
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7768.f21090);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7772.f21092);
         boolean z = false;
         this.f390 = typedArrayObtainStyledAttributes.getDrawable(0);
         this.f389 = typedArrayObtainStyledAttributes.getDrawable(2);

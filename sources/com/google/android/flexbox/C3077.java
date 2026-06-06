@@ -8,11 +8,11 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.android.flexbox.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3077 {
 
@@ -254,7 +254,7 @@ public final class C3077 {
                         m6982(viewMo69342, c3080.f9912, num.intValue());
                     } else {
                         if (flexDirection != 2 && flexDirection != 3) {
-                            C5880.m11230(AbstractC6133.m11556(flexDirection, "Invalid flex direction: "));
+                            C5919.m11249(AbstractC6136.m11556(flexDirection, "Invalid flex direction: "));
                             return;
                         }
                         m6983(viewMo69342, c3080.f9912, num.intValue());
@@ -278,7 +278,7 @@ public final class C3077 {
                             m6982(viewMo6934, c30802.f9912, i5);
                         } else {
                             if (flexDirection != 2 && flexDirection != 3) {
-                                C5880.m11230(AbstractC6133.m11556(flexDirection, "Invalid flex direction: "));
+                                C5919.m11249(AbstractC6136.m11556(flexDirection, "Invalid flex direction: "));
                                 return;
                             }
                             m6983(viewMo6934, c30802.f9912, i5);
@@ -597,7 +597,7 @@ public final class C3077 {
             paddingRight = interfaceC3081.getPaddingRight();
         } else {
             if (flexDirection2 != 2 && flexDirection2 != 3) {
-                C5880.m11230(AbstractC6133.m11556(flexDirection, "Invalid flex direction: "));
+                C5919.m11249(AbstractC6136.m11556(flexDirection, "Invalid flex direction: "));
                 return;
             }
             int mode2 = View.MeasureSpec.getMode(i2);
@@ -649,7 +649,7 @@ public final class C3077 {
             mode = mode2;
             size = size2;
         } else if (flexDirection != 2 && flexDirection != 3) {
-            C5880.m11230(AbstractC6133.m11556(flexDirection, "Invalid flex direction: "));
+            C5919.m11249(AbstractC6136.m11556(flexDirection, "Invalid flex direction: "));
             return;
         } else {
             mode = View.MeasureSpec.getMode(i);

@@ -29,26 +29,26 @@ import net.bytebuddy.implementation.bytecode.member.MethodVariableAccess;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.JavaType;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p251.C8173;
+import p144.C7546;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
 @Retention(RetentionPolicy.RUNTIME)
 public @interface DefaultCallHandle {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Binder implements TargetMethodAnnotationDrivenBinder.ParameterBinder<DefaultCallHandle> {
         INSTANCE;
 
         private static final MethodDescription.InDefinedShape NULL_IF_IMPOSSIBLE;
         private static final MethodDescription.InDefinedShape TARGET_TYPE;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface DefaultMethodLocator {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements DefaultMethodLocator {
                 private final TypeDescription typeDescription;
@@ -73,12 +73,12 @@ public @interface DefaultCallHandle {
                     if (this.typeDescription.isInterface()) {
                         return target.invokeDefault(methodDescription.asSignatureToken(), this.typeDescription);
                     }
-                    C5553.m10821(methodDescription, " method carries default method call parameter on non-interface type");
+                    C5553.m10822(methodDescription, " method carries default method call parameter on non-interface type");
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Implicit implements DefaultMethodLocator {
                 INSTANCE;
 
@@ -103,7 +103,7 @@ public @interface DefaultCallHandle {
             TypeDescription typeDescriptionAsErasure = parameterDescription.getType().asErasure();
             JavaType javaType = JavaType.METHOD_HANDLE;
             if (!typeDescriptionAsErasure.isAssignableFrom(javaType.getTypeStub())) {
-                C8173.m13643(parameterDescription, "Cannot assign MethodHandle type to ");
+                C7546.m12745(parameterDescription, "Cannot assign MethodHandle type to ");
                 return null;
             }
             if (methodDescription.isConstructor()) {

@@ -14,13 +14,13 @@ import kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4698;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
-import p075.C6952;
+import p071.C6916;
+import p075.C6955;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$TypeTable extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(21);
+    public static InterfaceC4698 PARSER = new C6916(21);
     private static final ProtoBuf$TypeTable defaultInstance;
     private int bitField0_;
     private int firstNullable_;
@@ -105,11 +105,11 @@ public final class ProtoBuf$TypeTable extends GeneratedMessageLite implements In
         this.firstNullable_ = -1;
     }
 
-    public static C6952 newBuilder() {
-        C6952 c6952 = new C6952();
-        c6952.f18597 = Collections.EMPTY_LIST;
-        c6952.f18595 = -1;
-        return c6952;
+    public static C6955 newBuilder() {
+        C6955 c6955 = new C6955();
+        c6955.f18598 = Collections.EMPTY_LIST;
+        c6955.f18596 = -1;
+        return c6955;
     }
 
     public int getFirstNullable() {
@@ -192,19 +192,19 @@ public final class ProtoBuf$TypeTable extends GeneratedMessageLite implements In
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6952 newBuilderForType() {
+    public C6955 newBuilderForType() {
         return newBuilder();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.protobuf.GeneratedMessageLite, kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4700
-    public C6952 toBuilder() {
+    public C6955 toBuilder() {
         return newBuilder(this);
     }
 
-    public static C6952 newBuilder(ProtoBuf$TypeTable protoBuf$TypeTable) {
-        C6952 c6952NewBuilder = newBuilder();
-        c6952NewBuilder.m12227(protoBuf$TypeTable);
-        return c6952NewBuilder;
+    public static C6955 newBuilder(ProtoBuf$TypeTable protoBuf$TypeTable) {
+        C6955 c6955NewBuilder = newBuilder();
+        c6955NewBuilder.m12226(protoBuf$TypeTable);
+        return c6955NewBuilder;
     }
 
     private ProtoBuf$TypeTable(AbstractC4728 abstractC4728) {

@@ -10,13 +10,13 @@ import java.io.InputStream;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.charset.Charset;
-import p222.AbstractC7984;
-import p286.InterfaceC8390;
+import p222.AbstractC7988;
+import p286.InterfaceC8393;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3044 implements InterfaceC8390 {
+public final class C3044 implements InterfaceC8393 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static final byte[] f9691 = "Exif\u0000\u0000".getBytes(Charset.forName("UTF-8"));
@@ -318,49 +318,49 @@ public final class C3044 implements InterfaceC8390 {
         return z;
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     public final int mo6478(InputStream inputStream, C2973 c2973) {
         C2242 c2242 = new C2242(inputStream, 10);
-        AbstractC7984.m13429(c2973, "Argument must not be null");
+        AbstractC7988.m13441(c2973, "Argument must not be null");
         return m6526(c2242, c2973);
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
     public final ImageHeaderParser$ImageType mo6479(InputStream inputStream) {
         return m6525(new C2242(inputStream, 10));
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final boolean mo6480(InputStream inputStream, C2973 c2973) {
-        AbstractC7984.m13429(inputStream, "Argument must not be null");
+        AbstractC7988.m13441(inputStream, "Argument must not be null");
         C2242 c2242 = new C2242(inputStream, 10);
-        AbstractC7984.m13429(c2973, "Argument must not be null");
+        AbstractC7988.m13441(c2973, "Argument must not be null");
         return m6529(c2242, c2973);
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public final boolean mo6481(ByteBuffer byteBuffer, C2973 c2973) {
         C3046 c3046 = new C3046(byteBuffer, 0);
-        AbstractC7984.m13429(c2973, "Argument must not be null");
+        AbstractC7988.m13441(c2973, "Argument must not be null");
         return m6529(c3046, c2973);
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final int mo6482(ByteBuffer byteBuffer, C2973 c2973) {
         C3046 c3046 = new C3046(byteBuffer, 0);
-        AbstractC7984.m13429(c2973, "Argument must not be null");
+        AbstractC7988.m13441(c2973, "Argument must not be null");
         return m6526(c3046, c2973);
     }
 
-    @Override // p286.InterfaceC8390
+    @Override // p286.InterfaceC8393
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final ImageHeaderParser$ImageType mo6483(ByteBuffer byteBuffer) {
-        AbstractC7984.m13429(byteBuffer, "Argument must not be null");
+        AbstractC7988.m13441(byteBuffer, "Argument must not be null");
         return m6525(new C3046(byteBuffer, 0));
     }
 }

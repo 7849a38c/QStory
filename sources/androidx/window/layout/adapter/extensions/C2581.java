@@ -6,10 +6,10 @@ import androidx.window.extensions.layout.WindowLayoutComponent;
 import java.util.LinkedHashMap;
 import java.util.concurrent.Executor;
 import java.util.concurrent.locks.ReentrantLock;
-import p077.C6967;
+import p077.C6970;
 
 /* JADX INFO: renamed from: androidx.window.layout.adapter.extensions.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2581 extends C2582 {
 
@@ -22,14 +22,14 @@ public class C2581 extends C2582 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final LinkedHashMap f7736;
 
-    public C2581(WindowLayoutComponent windowLayoutComponent, C6967 c6967) {
-        super(windowLayoutComponent, c6967);
+    public C2581(WindowLayoutComponent windowLayoutComponent, C6970 c6970) {
+        super(windowLayoutComponent, c6970);
         this.f7735 = new ReentrantLock();
         this.f7734 = new LinkedHashMap();
         this.f7736 = new LinkedHashMap();
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2582, androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7511
+    @Override // androidx.window.layout.adapter.extensions.C2582, androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final void mo5061(Context context, Executor executor, InterfaceC2188 interfaceC2188) {
         LinkedHashMap linkedHashMap = this.f7734;
@@ -56,7 +56,7 @@ public class C2581 extends C2582 {
         }
     }
 
-    @Override // androidx.window.layout.adapter.extensions.C2582, androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7511
+    @Override // androidx.window.layout.adapter.extensions.C2582, androidx.window.layout.adapter.extensions.C2583, p135.InterfaceC7514
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void mo5062(InterfaceC2188 interfaceC2188) {
         LinkedHashMap linkedHashMap = this.f7734;

@@ -8,10 +8,10 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪苏兰世哲子, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3679 {
 
@@ -271,7 +271,7 @@ public final class C3679 {
                 if (value instanceof C3382) {
                     return true;
                 }
-                C5880.m11230("Wrong object type used with protocol message reflection.");
+                C5919.m11249("Wrong object type used with protocol message reflection.");
                 return false;
             }
             List list = (List) entry.getValue();
@@ -282,7 +282,7 @@ public final class C3679 {
                     zIsInitialized = ((InterfaceC3439) obj).isInitialized();
                 } else {
                     if (!(obj instanceof C3382)) {
-                        C5880.m11230("Wrong object type used with protocol message reflection.");
+                        C5919.m11249("Wrong object type used with protocol message reflection.");
                         return false;
                     }
                     zIsInitialized = true;
@@ -453,7 +453,7 @@ public final class C3679 {
     public final void m7923(InterfaceC3680 interfaceC3680, Object obj) {
         List arrayList;
         if (!interfaceC3680.mo7819()) {
-            C5880.m11230("addRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("addRepeatedField() can only be called on repeated fields.");
             return;
         }
         m7912(interfaceC3680, obj);
@@ -492,7 +492,7 @@ public final class C3679 {
         C3349 c3349 = this.f11475;
         if (zMo7819) {
             if (z) {
-                C5880.m11233("Lazy fields can not be repeated");
+                C5919.m11250("Lazy fields can not be repeated");
                 return;
             }
             Object objM7936 = m7936(interfaceC3680);
@@ -510,7 +510,7 @@ public final class C3679 {
         }
         if (interfaceC3680.mo7817() != WireFormat$JavaType.MESSAGE) {
             if (z) {
-                C5880.m11233("Lazy fields must be message-valued");
+                C5919.m11250("Lazy fields must be message-valued");
                 return;
             } else {
                 c3349.put(interfaceC3680, m7914(value));
@@ -544,7 +544,7 @@ public final class C3679 {
             m7912(interfaceC3680, obj);
         } else {
             if (!(obj instanceof List)) {
-                C5880.m11230("Wrong object type used with protocol message reflection.");
+                C5919.m11249("Wrong object type used with protocol message reflection.");
                 return;
             }
             List list = (List) obj;
@@ -609,7 +609,7 @@ public final class C3679 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
     public final int m7929(InterfaceC3680 interfaceC3680) {
         if (!interfaceC3680.mo7819()) {
-            C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
             return 0;
         }
         Object objM7936 = m7936(interfaceC3680);
@@ -622,7 +622,7 @@ public final class C3679 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final Object m7930(InterfaceC3680 interfaceC3680, int i) {
         if (!interfaceC3680.mo7819()) {
-            C5880.m11230("getRepeatedField() can only be called on repeated fields.");
+            C5919.m11249("getRepeatedField() can only be called on repeated fields.");
             return null;
         }
         Object objM7936 = m7936(interfaceC3680);
@@ -674,7 +674,7 @@ public final class C3679 {
         if (!interfaceC3680.mo7819()) {
             return this.f11475.get(interfaceC3680) != null;
         }
-        C5880.m11230("hasField() can only be called on non-repeated fields.");
+        C5919.m11249("hasField() can only be called on non-repeated fields.");
         return false;
     }
 

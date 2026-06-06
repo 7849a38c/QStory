@@ -10,12 +10,12 @@ import androidx.compose.ui.graphics.InterfaceC1601;
 import androidx.compose.ui.graphics.drawscope.AbstractC1505;
 import androidx.compose.ui.graphics.drawscope.C1507;
 import androidx.compose.ui.unit.LayoutDirection;
-import p052.InterfaceC6554;
-import p113.AbstractC7328;
-import p205.InterfaceC7891;
+import p052.InterfaceC6557;
+import p113.AbstractC7331;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.layer.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1519 extends View {
 
@@ -35,13 +35,13 @@ public final class C1519 extends View {
     public LayoutDirection f4379;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public InterfaceC6554 f4380;
+    public InterfaceC6557 f4380;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public boolean f4381;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public InterfaceC7891 f4382;
+    public InterfaceC7895 f4382;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C1602 f4383;
@@ -50,11 +50,11 @@ public final class C1519 extends View {
     public final C1507 f4384;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final AbstractC7328 f4385;
+    public final AbstractC7331 f4385;
 
-    public C1519(AbstractC7328 abstractC7328, C1602 c1602, C1507 c1507) {
-        super(abstractC7328.getContext());
-        this.f4385 = abstractC7328;
+    public C1519(AbstractC7331 abstractC7331, C1602 c1602, C1507 c1507) {
+        super(abstractC7331.getContext());
+        this.f4385 = abstractC7331;
         this.f4383 = c1602;
         this.f4384 = c1507;
         setOutlineProvider(f4375);
@@ -73,30 +73,30 @@ public final class C1519 extends View {
         C1595 c1595 = c1602.f4702;
         Canvas canvas2 = c1595.f4689;
         c1595.f4689 = canvas;
-        InterfaceC7891 interfaceC7891 = this.f4382;
+        InterfaceC7895 interfaceC7895 = this.f4382;
         LayoutDirection layoutDirection = this.f4379;
         float width = getWidth();
         long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(getHeight())) & 4294967295L) | (Float.floatToRawIntBits(width) << 32);
         C1516 c1516 = this.f4376;
-        InterfaceC6554 interfaceC6554 = this.f4380;
+        InterfaceC6557 interfaceC6557 = this.f4380;
         C1507 c1507 = this.f4384;
-        InterfaceC7891 interfaceC7891M388 = c1507.mo2696().m388();
+        InterfaceC7895 interfaceC7895M388 = c1507.mo2696().m388();
         LayoutDirection layoutDirectionM369 = c1507.mo2696().m369();
         InterfaceC1601 interfaceC1601M385 = c1507.mo2696().m385();
         long jM367 = c1507.mo2696().m367();
         C1516 c15162 = (C1516) c1507.mo2696().f320;
         C0108 c0108Mo2696 = c1507.mo2696();
-        c0108Mo2696.m363(interfaceC7891);
+        c0108Mo2696.m363(interfaceC7895);
         c0108Mo2696.m359(layoutDirection);
         c0108Mo2696.m364(c1595);
         c0108Mo2696.m360(jFloatToRawIntBits);
         c0108Mo2696.f320 = c1516;
         c1595.mo2667();
         try {
-            interfaceC6554.invoke(c1507);
+            interfaceC6557.invoke(c1507);
             c1595.mo2679();
             C0108 c0108Mo26962 = c1507.mo2696();
-            c0108Mo26962.m363(interfaceC7891M388);
+            c0108Mo26962.m363(interfaceC7895M388);
             c0108Mo26962.m359(layoutDirectionM369);
             c0108Mo26962.m364(interfaceC1601M385);
             c0108Mo26962.m360(jM367);
@@ -106,7 +106,7 @@ public final class C1519 extends View {
         } catch (Throwable th) {
             c1595.mo2679();
             C0108 c0108Mo26963 = c1507.mo2696();
-            c0108Mo26963.m363(interfaceC7891M388);
+            c0108Mo26963.m363(interfaceC7895M388);
             c0108Mo26963.m359(layoutDirectionM369);
             c0108Mo26963.m364(interfaceC1601M385);
             c0108Mo26963.m360(jM367);

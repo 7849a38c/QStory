@@ -1,24 +1,24 @@
 package p271;
 
 import com.google.gson.AbstractC3250;
-import java.io.IOException;
-import java.util.concurrent.atomic.AtomicBoolean;
-import p259.C8240;
-import p259.C8241;
+import com.google.gson.C3252;
+import com.google.gson.InterfaceC3248;
+import p260.C8245;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class C8324 extends AbstractC3250 {
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final void mo7335(C8240 c8240, Object obj) throws IOException {
-        c8240.m13751(((AtomicBoolean) obj).get());
-    }
-
-    @Override // com.google.gson.AbstractC3250
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final Object mo7336(C8241 c8241) {
-        return new AtomicBoolean(c8241.m13781());
+public class C8324 implements InterfaceC3248 {
+    @Override // com.google.gson.InterfaceC3248
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final AbstractC3250 mo7334(C3252 c3252, C8245 c8245) {
+        Class superclass = c8245.f22816;
+        if (!Enum.class.isAssignableFrom(superclass) || superclass == Enum.class) {
+            return null;
+        }
+        if (!superclass.isEnum()) {
+            superclass = superclass.getSuperclass();
+        }
+        return new C8325(superclass);
     }
 }

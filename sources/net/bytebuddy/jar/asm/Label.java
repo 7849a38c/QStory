@@ -1,10 +1,10 @@
 package net.bytebuddy.jar.asm;
 
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class Label {
     static final Label EMPTY_LIST = new Label();
@@ -70,7 +70,7 @@ public class Label {
     }
 
     private static /* synthetic */ String stringConcat$0(int i) {
-        return AbstractC6133.m11556(i, "L");
+        return AbstractC6136.m11556(i, "L");
     }
 
     public final void accept(MethodVisitor methodVisitor, boolean z) {
@@ -142,7 +142,7 @@ public class Label {
         if ((this.flags & 4) != 0) {
             return this.bytecodeOffset;
         }
-        C5880.m11233("Label offset position has not been resolved yet");
+        C5919.m11250("Label offset position has not been resolved yet");
         return 0;
     }
 

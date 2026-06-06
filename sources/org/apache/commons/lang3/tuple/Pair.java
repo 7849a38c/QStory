@@ -4,10 +4,10 @@ import java.io.Serializable;
 import java.util.Map;
 import java.util.Objects;
 import org.apache.commons.lang3.builder.C5638;
-import p370.InterfaceC8959;
-import p370.InterfaceC8960;
+import p370.InterfaceC8962;
+import p370.InterfaceC8963;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class Pair<L, R> implements Map.Entry<L, R>, Comparable<Pair<L, R>>, Serializable {
     public static final Pair<?, ?>[] EMPTY_ARRAY = new Pair[0];
@@ -26,21 +26,21 @@ public abstract class Pair<L, R> implements Map.Entry<L, R>, Comparable<Pair<L, 
         return ImmutablePair.ofNonNull((Object) l, (Object) r);
     }
 
-    public <E extends Throwable> void accept(InterfaceC8960 interfaceC8960) {
-        interfaceC8960.accept(getKey(), getValue());
+    public <E extends Throwable> void accept(InterfaceC8963 interfaceC8963) {
+        interfaceC8963.accept(getKey(), getValue());
     }
 
-    public <V, E extends Throwable> V apply(InterfaceC8959 interfaceC8959) {
+    public <V, E extends Throwable> V apply(InterfaceC8962 interfaceC8962) {
         getKey();
         getValue();
-        return (V) interfaceC8959.apply();
+        return (V) interfaceC8962.apply();
     }
 
     @Override // java.lang.Comparable
     public int compareTo(Pair<L, R> pair) {
         C5638 c5638 = new C5638();
-        c5638.m10969(getLeft(), pair.getLeft());
-        c5638.m10969(getRight(), pair.getRight());
+        c5638.m10970(getLeft(), pair.getLeft());
+        c5638.m10970(getRight(), pair.getRight());
         return c5638.f15521;
     }
 

@@ -6,10 +6,10 @@ import androidx.window.sidecar.SidecarInterface;
 import androidx.window.sidecar.SidecarWindowLayoutInfo;
 import java.util.WeakHashMap;
 import kotlin.jvm.internal.AbstractC4394;
-import p136.AbstractC7512;
-import p136.C7519;
+import p136.AbstractC7515;
+import p136.C7522;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class DistinctElementSidecarCallback implements SidecarInterface.SidecarCallback {
 
@@ -17,7 +17,7 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
     public final SidecarInterface.SidecarCallback f7747;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C7519 f7748;
+    public final C7522 f7748;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public SidecarDeviceState f7750;
@@ -28,14 +28,14 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final WeakHashMap f7749 = new WeakHashMap();
 
-    public DistinctElementSidecarCallback(C7519 c7519, SidecarInterface.SidecarCallback sidecarCallback) {
-        this.f7748 = c7519;
+    public DistinctElementSidecarCallback(C7522 c7522, SidecarInterface.SidecarCallback sidecarCallback) {
+        this.f7748 = c7522;
         this.f7747 = sidecarCallback;
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:12:0x001f, code lost:
     
-        if (p136.AbstractC7512.m12707(r2) == p136.AbstractC7512.m12707(r4)) goto L13;
+        if (p136.AbstractC7515.m12706(r2) == p136.AbstractC7515.m12706(r4)) goto L13;
      */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -59,8 +59,8 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
             if (r2 != 0) goto L17
             goto L25
         L17:
-            int r1 = p136.AbstractC7512.m12707(r2)     // Catch: java.lang.Throwable -> L23
-            int r2 = p136.AbstractC7512.m12707(r4)     // Catch: java.lang.Throwable -> L23
+            int r1 = p136.AbstractC7515.m12706(r2)     // Catch: java.lang.Throwable -> L23
+            int r2 = p136.AbstractC7515.m12706(r4)     // Catch: java.lang.Throwable -> L23
             if (r1 != r2) goto L25
         L21:
             monitor-exit(r0)     // Catch: java.lang.Throwable -> L23
@@ -86,7 +86,7 @@ public class DistinctElementSidecarCallback implements SidecarInterface.SidecarC
             try {
                 SidecarWindowLayoutInfo sidecarWindowLayoutInfo2 = (SidecarWindowLayoutInfo) this.f7749.get(iBinder);
                 this.f7748.getClass();
-                if (AbstractC4394.m8917(sidecarWindowLayoutInfo2, sidecarWindowLayoutInfo) ? true : (sidecarWindowLayoutInfo2 == null || sidecarWindowLayoutInfo == null) ? false : C7519.m12711(AbstractC7512.m12706(sidecarWindowLayoutInfo2), AbstractC7512.m12706(sidecarWindowLayoutInfo))) {
+                if (AbstractC4394.m8917(sidecarWindowLayoutInfo2, sidecarWindowLayoutInfo) ? true : (sidecarWindowLayoutInfo2 == null || sidecarWindowLayoutInfo == null) ? false : C7522.m12710(AbstractC7515.m12705(sidecarWindowLayoutInfo2), AbstractC7515.m12705(sidecarWindowLayoutInfo))) {
                     return;
                 }
                 this.f7749.put(iBinder, sidecarWindowLayoutInfo);

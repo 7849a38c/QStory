@@ -1,9 +1,9 @@
 package com.bumptech.glide.load.resource.bitmap;
 
-import p286.C8394;
+import p286.C8397;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3036 {
 
@@ -20,7 +20,7 @@ public final class C3036 {
     public static final boolean f9668;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C8394 f9669;
+    public static final C8397 f9669;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final /* synthetic */ int f9670;
@@ -36,7 +36,7 @@ public final class C3036 {
         f9665 = c3036;
         f9664 = new C3036(3);
         f9663 = c3036;
-        f9669 = C8394.m13946(c3036, "com.bumptech.glide.load.resource.bitmap.Downsampler.DownsampleStrategy");
+        f9669 = C8397.m13948(c3036, "com.bumptech.glide.load.resource.bitmap.Downsampler.DownsampleStrategy");
         f9668 = true;
     }
 

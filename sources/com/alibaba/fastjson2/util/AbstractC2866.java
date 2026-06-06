@@ -80,10 +80,10 @@ import java.util.function.ObjIntConsumer;
 import java.util.function.Supplier;
 import java.util.function.ToIntFunction;
 import java.util.function.ToLongFunction;
-import p383.AbstractC9029;
+import p383.AbstractC9032;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2866 {
 
@@ -1176,7 +1176,7 @@ public abstract class AbstractC2866 {
         try {
             return (Object) methodHandleFindStatic.invokeExact(cls.getClassLoader(), new Class[]{cls}, jSONObject);
         } catch (Throwable th) {
-            C0276.m842(AbstractC9029.m14588(cls, "create proxy error : "), th);
+            C0276.m842(AbstractC9032.m14590(cls, "create proxy error : "), th);
             return null;
         }
     }

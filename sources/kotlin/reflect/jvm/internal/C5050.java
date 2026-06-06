@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.reflect.jvm.internal.impl.descriptors.Modality;
 import kotlin.reflect.jvm.internal.types.C4936;
-import p079.C7002;
+import p079.C7005;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5050 {
 
@@ -30,7 +30,7 @@ public final class C5050 {
     public final C4936 f14578;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C7002 f14579;
+    public final C7005 f14579;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public final boolean f14580;
@@ -38,9 +38,9 @@ public final class C5050 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final boolean f14581;
 
-    public C5050(C7002 c7002, C4936 c4936, Modality modality, boolean z, boolean z2, boolean z3, boolean z4, boolean z5) {
+    public C5050(C7005 c7005, C4936 c4936, Modality modality, boolean z, boolean z2, boolean z3, boolean z4, boolean z5) {
         c4936.getClass();
-        this.f14579 = c7002;
+        this.f14579 = c7005;
         this.f14578 = c4936;
         this.f14577 = modality;
         this.f14576 = z;
@@ -51,11 +51,11 @@ public final class C5050 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C5050 m10005(C5050 c5050, C7002 c7002, C4936 c4936, Modality modality, boolean z, boolean z2, boolean z3, boolean z4, int i) {
+    public static C5050 m10005(C5050 c5050, C7005 c7005, C4936 c4936, Modality modality, boolean z, boolean z2, boolean z3, boolean z4, int i) {
         if ((i & 1) != 0) {
-            c7002 = c5050.f14579;
+            c7005 = c5050.f14579;
         }
-        C7002 c70022 = c7002;
+        C7005 c70052 = c7005;
         if ((i & 2) != 0) {
             c4936 = c5050.f14578;
         }
@@ -80,7 +80,7 @@ public final class C5050 {
         boolean z9 = (i & 128) != 0 ? c5050.f14580 : z4;
         c5050.getClass();
         c49362.getClass();
-        return new C5050(c70022, c49362, modality2, z5, z6, z7, z8, z9);
+        return new C5050(c70052, c49362, modality2, z5, z6, z7, z8, z9);
     }
 
     public final boolean equals(Object obj) {
@@ -95,8 +95,8 @@ public final class C5050 {
     }
 
     public final int hashCode() {
-        C7002 c7002 = this.f14579;
-        int iHashCode = (this.f14578.hashCode() + ((c7002 == null ? 0 : c7002.hashCode()) * 31)) * 31;
+        C7005 c7005 = this.f14579;
+        int iHashCode = (this.f14578.hashCode() + ((c7005 == null ? 0 : c7005.hashCode()) * 31)) * 31;
         Modality modality = this.f14577;
         return Boolean.hashCode(this.f14580) + AbstractC0053.m140(AbstractC0053.m140(AbstractC0053.m140(AbstractC0053.m140((iHashCode + (modality != null ? modality.hashCode() : 0)) * 31, 31, this.f14576), 31, this.f14575), 31, this.f14574), 31, this.f14581);
     }

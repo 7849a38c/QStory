@@ -20,12 +20,12 @@ import androidx.recyclerview.widget.AbstractC2536;
 import bsh.C2632;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
-import p124.C7409;
-import p146.AbstractC7557;
-import top.suzhelan.qstory.hook.item.C5880;
+import p124.C7412;
+import p146.AbstractC7561;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.viewpager2.widget.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2549 extends ViewGroup {
 
@@ -114,7 +114,7 @@ public final class C2549 extends ViewGroup {
         this.f7687 = c2557;
         this.f7676.setLayoutManager(c2557);
         this.f7676.setScrollingTouchSlop(1);
-        int[] iArr = AbstractC7557.f20474;
+        int[] iArr = AbstractC7561.f20476;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes((AttributeSet) null, iArr);
         AbstractC2270.m4233(this, context, iArr, null, typedArrayObtainStyledAttributes, 0);
         try {
@@ -242,7 +242,7 @@ public final class C2549 extends ViewGroup {
             iMo47842 = c2549.getAdapter().mo4784();
             iMo4784 = 1;
         }
-        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7409.m12617(iMo4784, iMo47842, 0).f20103);
+        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7412.m12616(iMo4784, iMo47842, 0).f20104);
         AbstractC2450 adapter = c2549.getAdapter();
         if (adapter == null || (iMo47843 = adapter.mo4784()) == 0 || !c2549.f7679) {
             return;
@@ -380,7 +380,7 @@ public final class C2549 extends ViewGroup {
 
     public void setOffscreenPageLimit(int i) {
         if (i < 1 && i != -1) {
-            C5880.m11230("Offscreen page limit must be OFFSCREEN_PAGE_LIMIT_DEFAULT or a number > 0");
+            C5919.m11249("Offscreen page limit must be OFFSCREEN_PAGE_LIMIT_DEFAULT or a number > 0");
         } else {
             this.f7678 = i;
             this.f7676.requestLayout();
@@ -422,7 +422,7 @@ public final class C2549 extends ViewGroup {
     public final void m5043() {
         C2546 c2546 = this.f7675;
         if (c2546 == null) {
-            C5880.m11233("Design assumption violated.");
+            C5919.m11250("Design assumption violated.");
             return;
         }
         C2557 c2557 = this.f7687;

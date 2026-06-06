@@ -1,7 +1,7 @@
 package com.materialkolor.dynamiccolor;
 
 /* JADX INFO: renamed from: com.materialkolor.dynamiccolor.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3803 {
 
@@ -20,16 +20,16 @@ public abstract class AbstractC3803 {
     */
     public static double m8145(double r10, double r12) {
         /*
-            double r0 = p000.AbstractC6084.m11394(r10, r12)
+            double r0 = p000.AbstractC6087.m11394(r10, r12)
             r2 = 0
             int r4 = (r0 > r2 ? 1 : (r0 == r2 ? 0 : -1))
             if (r4 >= 0) goto Lc
             r0 = 4636737291354636288(0x4059000000000000, double:100.0)
         Lc:
-            double r4 = p000.AbstractC6084.m11404(r10, r12)
+            double r4 = p000.AbstractC6087.m11404(r10, r12)
             double r2 = java.lang.Math.max(r2, r4)
-            double r4 = p000.AbstractC6084.m11387(r0, r10)
-            double r6 = p000.AbstractC6084.m11387(r2, r10)
+            double r4 = p000.AbstractC6087.m11387(r0, r10)
+            double r6 = p000.AbstractC6087.m11387(r2, r10)
             double r10 = java.lang.Math.rint(r10)
             r8 = 4633641066610819072(0x404e000000000000, double:60.0)
             int r10 = (r10 > r8 ? 1 : (r10 == r8 ? 0 : -1))

@@ -36,9 +36,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p251.C8173;
+import p144.C7546;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plugin.Factory {
@@ -49,7 +49,7 @@ public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plug
     @HashCodeAndEqualsPlugin.ValueHandling(HashCodeAndEqualsPlugin.ValueHandling.Sort.IGNORE)
     private final RandomString randomString;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum AdviceResolver {
         BOOLEAN(Boolean.TYPE, 21, 54, 0, 154),
         BYTE(Byte.TYPE, 21, 54, 0, 154),
@@ -63,7 +63,7 @@ public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plug
 
         private final DynamicType dynamicType;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ExitAdviceByteCodeAppender implements ByteCodeAppender {
             private final int branch;
@@ -162,13 +162,13 @@ public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plug
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.PARAMETER})
     @Retention(RetentionPolicy.RUNTIME)
     public @interface CacheField {
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class CacheFieldOffsetMapping implements Advice.OffsetMapping {
         private final String name;
@@ -194,7 +194,7 @@ public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plug
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.METHOD})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -212,15 +212,15 @@ public class CachedReturnPlugin extends Plugin.ForElementMatcher implements Plug
     public DynamicType.Builder<?> apply(DynamicType.Builder<?> builder, TypeDescription typeDescription, ClassFileLocator classFileLocator) {
         for (MethodDescription.InDefinedShape inDefinedShape : typeDescription.getDeclaredMethods().filter(ElementMatchers.not(ElementMatchers.isBridge()).and(ElementMatchers.isAnnotatedWith((Class<? extends Annotation>) Enhance.class)))) {
             if (inDefinedShape.isAbstract()) {
-                C8173.m13643(inDefinedShape, "Cannot cache the value of an abstract method: ");
+                C7546.m12745(inDefinedShape, "Cannot cache the value of an abstract method: ");
                 return null;
             }
             if (!inDefinedShape.getParameters().isEmpty()) {
-                C8173.m13643(inDefinedShape, "Cannot cache the value of a method with parameters: ");
+                C7546.m12745(inDefinedShape, "Cannot cache the value of a method with parameters: ");
                 return null;
             }
             if (inDefinedShape.getReturnType().represents(Void.TYPE)) {
-                C8173.m13643(inDefinedShape, "Cannot cache void result for ");
+                C7546.m12745(inDefinedShape, "Cannot cache void result for ");
                 return null;
             }
             String str = (String) inDefinedShape.getDeclaredAnnotations().ofType(Enhance.class).getValue(ENHANCE_VALUE).resolve(String.class);

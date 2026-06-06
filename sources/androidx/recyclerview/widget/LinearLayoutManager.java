@@ -11,14 +11,14 @@ import android.view.ViewGroup;
 import android.view.accessibility.AccessibilityEvent;
 import androidx.compose.foundation.text.selection.C0920;
 import java.util.List;
-import p007.AbstractC6133;
-import p155.C7602;
-import p155.C7605;
-import p316.C8672;
+import p007.AbstractC6136;
+import p155.C7606;
+import p155.C7609;
+import p316.C8675;
 import top.linl.dexparser.bean.DexMap;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462, InterfaceC2522 {
 
@@ -67,7 +67,7 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
     public int f7166;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState implements Parcelable {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2468();
 
@@ -448,7 +448,7 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
         m4639();
         AbstractC2457 abstractC2457 = this.f7164;
         boolean z = !this.f7157;
-        return C8672.m14367(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157);
+        return C8675.m14369(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世, reason: contains not printable characters */
@@ -464,7 +464,7 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
         m4639();
         AbstractC2457 abstractC2457 = this.f7164;
         boolean z = !this.f7157;
-        return C8672.m14369(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157);
+        return C8675.m14371(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪苏哲世, reason: contains not printable characters */
@@ -475,7 +475,7 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
         m4639();
         AbstractC2457 abstractC2457 = this.f7164;
         boolean z = !this.f7157;
-        return C8672.m14366(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157, this.f7161);
+        return C8675.m14368(c2525, abstractC2457, m4640(z), m4641(z), this, this.f7157, this.f7161);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏世哲楪, reason: contains not printable characters */
@@ -929,13 +929,13 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
 
     @Override // androidx.recyclerview.widget.AbstractC2519
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰 */
-    public void mo4618(C2531 c2531, C2525 c2525, C7602 c7602) {
-        super.mo4618(c2531, c2525, c7602);
+    public void mo4618(C2531 c2531, C2525 c2525, C7606 c7606) {
+        super.mo4618(c2531, c2525, c7606);
         AbstractC2450 abstractC2450 = this.f7591.f7193;
         if (abstractC2450 == null || abstractC2450.mo4784() <= 0) {
             return;
         }
-        c7602.m12792(C7605.f20644);
+        c7606.m12805(C7609.f20646);
     }
 
     @Override // androidx.recyclerview.widget.AbstractC2519
@@ -1012,7 +1012,7 @@ public class LinearLayoutManager extends AbstractC2519 implements InterfaceC2462
     /* JADX INFO: renamed from: 飘花落叶言楪子世哲兰苏, reason: contains not printable characters */
     public final void m4673(int i) {
         if (i != 0 && i != 1) {
-            C5880.m11230(AbstractC6133.m11556(i, "invalid orientation:"));
+            C5919.m11249(AbstractC6136.m11556(i, "invalid orientation:"));
             return;
         }
         mo4664(null);

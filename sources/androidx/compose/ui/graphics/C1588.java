@@ -5,11 +5,11 @@ import android.graphics.Shader;
 import androidx.activity.AbstractC0053;
 import java.util.List;
 import kotlin.jvm.internal.AbstractC4394;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1588 extends AbstractC1574 {
 
@@ -36,7 +36,7 @@ public final class C1588 extends AbstractC1574 {
             return false;
         }
         C1588 c1588 = (C1588) obj;
-        return AbstractC4394.m8917(this.f4676, c1588.f4676) && C7325.m12502(this.f4675, c1588.f4675) && C7325.m12502(this.f4674, c1588.f4674);
+        return AbstractC4394.m8917(this.f4676, c1588.f4676) && C7328.m12501(this.f4675, c1588.f4675) && C7328.m12501(this.f4674, c1588.f4674);
     }
 
     public final int hashCode() {
@@ -48,13 +48,13 @@ public final class C1588 extends AbstractC1574 {
         long j = this.f4675;
         String str2 = "";
         if (((((j & 9187343241974906880L) ^ 9187343241974906880L) - 4294967297L) & (-9223372034707292160L)) == 0) {
-            str = "start=" + ((Object) C7325.m12505(j)) + ", ";
+            str = "start=" + ((Object) C7328.m12504(j)) + ", ";
         } else {
             str = "";
         }
         long j2 = this.f4674;
         if (((((j2 & 9187343241974906880L) ^ 9187343241974906880L) - 4294967297L) & (-9223372034707292160L)) == 0) {
-            str2 = "end=" + ((Object) C7325.m12505(j2)) + ", ";
+            str2 = "end=" + ((Object) C7328.m12504(j2)) + ", ";
         }
         return "LinearGradient(colors=" + this.f4676 + ", stops=null, " + str + str2 + "tileMode=" + ((Object) AbstractC1581.m2867(0)) + ')';
     }
@@ -88,7 +88,7 @@ public final class C1588 extends AbstractC1574 {
         long jFloatToRawIntBits2 = (((long) Float.floatToRawIntBits(fIntBitsToFloat3)) << 32) | (((long) Float.floatToRawIntBits(fIntBitsToFloat4)) & 4294967295L);
         List list = this.f4676;
         if (list.size() < 2) {
-            C5880.m11230("colors must have length of at least 2 if colorStops is omitted.");
+            C5919.m11249("colors must have length of at least 2 if colorStops is omitted.");
         }
         float fIntBitsToFloat5 = Float.intBitsToFloat((int) (jFloatToRawIntBits >> 32));
         float fIntBitsToFloat6 = Float.intBitsToFloat((int) (jFloatToRawIntBits & 4294967295L));

@@ -8,12 +8,12 @@ import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.datepicker.MaterialCalendar;
 import com.google.android.material.internal.CheckableImageButton;
 import com.google.android.material.internal.NavigationMenuItemView;
-import p124.C7409;
-import p155.C7602;
-import p155.C7605;
+import p124.C7412;
+import p155.C7606;
+import p155.C7609;
 
 /* JADX INFO: renamed from: com.google.android.material.button.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3099 extends C2246 {
 
@@ -30,13 +30,13 @@ public final class C3099 extends C2246 {
 
     @Override // androidx.core.view.C2246
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo3581(View view, C7602 c7602) {
+    public final void mo3581(View view, C7606 c7606) {
         int i = this.f10169;
         Object obj = this.f10168;
         View.AccessibilityDelegate accessibilityDelegate = this.f6546;
         switch (i) {
             case 0:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
                 MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) obj;
                 int i2 = MaterialButtonToggleGroup.f10124;
                 int i3 = -1;
@@ -56,22 +56,22 @@ public final class C3099 extends C2246 {
                         }
                     }
                 }
-                c7602.m12799(C7409.m12616(((MaterialButton) view).f10105, 0, 1, i3, 1));
+                c7606.m12812(C7412.m12615(((MaterialButton) view).f10105, 0, 1, i3, 1));
                 break;
             case 1:
-                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7602.f20633);
+                accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, c7606.f20635);
                 MaterialCalendar materialCalendar = (MaterialCalendar) obj;
-                c7602.m12792(new C7605(16, materialCalendar.f10247.getVisibility() == 0 ? materialCalendar.m4448(R.string.mtrl_picker_toggle_to_year_selection) : materialCalendar.m4448(R.string.mtrl_picker_toggle_to_day_selection)));
+                c7606.m12805(new C7609(16, materialCalendar.f10247.getVisibility() == 0 ? materialCalendar.m4448(R.string.mtrl_picker_toggle_to_year_selection) : materialCalendar.m4448(R.string.mtrl_picker_toggle_to_day_selection)));
                 break;
             case 2:
-                AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+                AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo);
                 CheckableImageButton checkableImageButton = (CheckableImageButton) obj;
                 accessibilityNodeInfo.setCheckable(checkableImageButton.f10408);
                 accessibilityNodeInfo.setChecked(checkableImageButton.f10409);
                 break;
             default:
-                AccessibilityNodeInfo accessibilityNodeInfo2 = c7602.f20633;
+                AccessibilityNodeInfo accessibilityNodeInfo2 = c7606.f20635;
                 accessibilityDelegate.onInitializeAccessibilityNodeInfo(view, accessibilityNodeInfo2);
                 NavigationMenuItemView navigationMenuItemView = (NavigationMenuItemView) obj;
                 accessibilityNodeInfo2.setCheckable(navigationMenuItemView.f10425);

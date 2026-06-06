@@ -25,9 +25,9 @@ import com.android.dx.util.ByteArray;
 import com.android.dx.util.Hex;
 import com.android.dx.util.IntList;
 import java.io.PrintStream;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class BlockDumper extends BaseDumper {
     protected DirectClassFile classFile;
@@ -213,7 +213,7 @@ public class BlockDumper extends BaseDumper {
             } else {
                 parsed(byteArray, i, 0, "\n");
             }
-            parsed(byteArray, i, 0, AbstractC6133.m11548("method ", str, " ", str2));
+            parsed(byteArray, i, 0, AbstractC6136.m11548("method ", str, " ", str2));
             this.suppressDump = true;
         }
     }

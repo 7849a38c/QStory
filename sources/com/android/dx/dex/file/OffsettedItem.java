@@ -3,9 +3,9 @@ package com.android.dx.dex.file;
 import bsh.C2632;
 import com.android.dex.util.ExceptionWithContext;
 import com.android.dx.util.AnnotatedOutput;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class OffsettedItem extends Item implements Comparable<OffsettedItem> {
     private Section addedTo;
@@ -16,7 +16,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
     public OffsettedItem(int i, int i2) {
         Section.validateAlignment(i);
         if (i2 < -1) {
-            C5880.m11230("writeSize < -1");
+            C5919.m11249("writeSize < -1");
             throw null;
         }
         this.alignment = i;
@@ -86,7 +86,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
             return 0;
         }
         if (i < 0) {
-            C5880.m11230("offset < 0");
+            C5919.m11249("offset < 0");
             return 0;
         }
         if (this.addedTo != null) {
@@ -103,11 +103,11 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
 
     public final void setWriteSize(int i) {
         if (i < 0) {
-            C5880.m11230("writeSize < 0");
+            C5919.m11249("writeSize < 0");
         } else if (this.writeSize < 0) {
             this.writeSize = i;
         } else {
-            C5880.m11227("writeSize already set");
+            C5919.m11247("writeSize already set");
         }
     }
 
@@ -119,7 +119,7 @@ public abstract class OffsettedItem extends Item implements Comparable<Offsetted
         if (i >= 0) {
             return i;
         }
-        C5880.m11227("writeSize is unknown");
+        C5919.m11247("writeSize is unknown");
         return 0;
     }
 

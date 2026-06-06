@@ -10,13 +10,13 @@ import kotlin.reflect.jvm.internal.impl.km.C4533;
 import kotlin.reflect.jvm.internal.impl.km.C4535;
 import kotlin.reflect.jvm.internal.impl.km.jvm.C4517;
 import lin.xposed.hook.javaplugin.C5553;
-import p033.AbstractC6321;
-import p052.InterfaceC6539;
-import p251.AbstractC8170;
+import p033.AbstractC6325;
+import p052.InterfaceC6542;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪苏哲世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4980 implements InterfaceC6539 {
+public final class C4980 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final AbstractC4981 f14373;
@@ -29,7 +29,7 @@ public final class C4980 implements InterfaceC6539 {
         this.f14373 = abstractC4981;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14374;
         AbstractC4981 abstractC4981 = this.f14373;
@@ -53,7 +53,7 @@ public final class C4980 implements InterfaceC6539 {
                 }
                 ClassLoader classLoader = abstractC4981.f14382.mo8889().getClassLoader();
                 classLoader.getClass();
-                return AbstractC6321.m11841(c4533, classLoader, (C5069) abstractC4981.f14379.getValue(), AbstractC3056.m6675(abstractC4981) ? null : new C4980(abstractC4981, 5));
+                return AbstractC6325.m11846(c4533, classLoader, (C5069) abstractC4981.f14379.getValue(), AbstractC3056.m6675(abstractC4981) ? null : new C4980(abstractC4981, 5));
             case 3:
                 AbstractC5002 abstractC5002 = abstractC4981.f14382;
                 C5003 c5003 = abstractC5002 instanceof C5003 ? (C5003) abstractC5002 : null;
@@ -69,7 +69,7 @@ public final class C4980 implements InterfaceC6539 {
                 }
                 C4535 c45353 = abstractC4981.f14376;
                 c45353.getClass();
-                C4517 c4517 = AbstractC8170.m13598(c45353).f18947;
+                C4517 c4517 = AbstractC8174.m13610(c45353).f18948;
                 if (c4517 == null) {
                     return null;
                 }
@@ -81,7 +81,7 @@ public final class C4980 implements InterfaceC6539 {
                         return null;
                     }
                 }
-                C5553.m10814(abstractC4981, "javaField is only supported for top-level properties for now: ");
+                C5553.m10815(abstractC4981, "javaField is only supported for top-level properties for now: ");
                 return null;
             default:
                 return abstractC4981.mo9944().getReturnType();

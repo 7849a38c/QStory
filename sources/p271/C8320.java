@@ -1,70 +1,149 @@
 package p271;
 
 import com.google.gson.AbstractC3250;
-import com.google.gson.C3252;
-import com.google.gson.InterfaceC3248;
-import com.google.gson.internal.AbstractC3220;
-import java.util.concurrent.ConcurrentHashMap;
-import p035.C6335;
-import p232.C8060;
-import p260.C8242;
-import p267.InterfaceC8262;
+import com.google.gson.JsonSyntaxException;
+import com.google.gson.internal.AbstractC3235;
+import com.google.gson.stream.JsonToken;
+import java.io.IOException;
+import java.text.DateFormat;
+import java.text.ParseException;
+import java.text.ParsePosition;
+import java.text.SimpleDateFormat;
+import java.util.ArrayList;
+import java.util.Date;
+import java.util.Iterator;
+import java.util.Locale;
+import java.util.Objects;
+import java.util.TimeZone;
+import p007.AbstractC6136;
+import p259.C8243;
+import p259.C8244;
+import p272.AbstractC8336;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8320 implements InterfaceC3248 {
+public final class C8320 extends AbstractC3250 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final C8319 f22955;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final ConcurrentHashMap f22956 = new ConcurrentHashMap();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C8060 f22957;
-
-    static {
-        int i = 0;
-        f22955 = new C8319(i);
-        new C8319(i);
-    }
-
-    public C8320(C8060 c8060) {
-        this.f22957 = c8060;
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C8303 f22952 = new C8303();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final AbstractC3250 m13832(C8060 c8060, C3252 c3252, C8242 c8242, InterfaceC8262 interfaceC8262, boolean z) {
-        AbstractC3250 abstractC3250Mo7334;
-        Object objMo4472 = c8060.m13508(new C8242(interfaceC8262.value()), true).mo4472();
-        boolean zNullSafe = interfaceC8262.nullSafe();
-        if (objMo4472 instanceof AbstractC3250) {
-            abstractC3250Mo7334 = (AbstractC3250) objMo4472;
-        } else {
-            if (!(objMo4472 instanceof InterfaceC3248)) {
-                C6335.m11890("Invalid attempt to bind an instance of ", objMo4472.getClass().getName(), " as a @JsonAdapter for ", AbstractC3220.m7329(c8242.f22813), ". @JsonAdapter value must be a TypeAdapter, TypeAdapterFactory, JsonSerializer or JsonDeserializer.");
-                return null;
-            }
-            InterfaceC3248 interfaceC3248 = (InterfaceC3248) objMo4472;
-            if (z) {
-                InterfaceC3248 interfaceC32482 = (InterfaceC3248) this.f22956.putIfAbsent(c8242.f22814, interfaceC3248);
-                if (interfaceC32482 != null) {
-                    interfaceC3248 = interfaceC32482;
-                }
-            }
-            abstractC3250Mo7334 = interfaceC3248.mo7334(c3252, c8242);
+    public final ArrayList f22953;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final AbstractC8321 f22954;
+
+    public C8320(AbstractC8321 abstractC8321, int i, int i2) {
+        String str;
+        String str2;
+        ArrayList arrayList = new ArrayList();
+        this.f22953 = arrayList;
+        Objects.requireNonNull(abstractC8321);
+        this.f22954 = abstractC8321;
+        Locale locale = Locale.US;
+        arrayList.add(DateFormat.getDateTimeInstance(i, i2, locale));
+        if (!Locale.getDefault().equals(locale)) {
+            arrayList.add(DateFormat.getDateTimeInstance(i, i2));
         }
-        return (abstractC3250Mo7334 == null || !zNullSafe) ? abstractC3250Mo7334 : abstractC3250Mo7334.m7346();
+        if (AbstractC3235.f10894 >= 9) {
+            StringBuilder sb = new StringBuilder();
+            if (i == 0) {
+                str = "EEEE, MMMM d, yyyy";
+            } else if (i == 1) {
+                str = "MMMM d, yyyy";
+            } else if (i == 2) {
+                str = "MMM d, yyyy";
+            } else {
+                if (i != 3) {
+                    C5919.m11249(AbstractC6136.m11556(i, "Unknown DateFormat style: "));
+                    throw null;
+                }
+                str = "M/d/yy";
+            }
+            sb.append(str);
+            sb.append(" ");
+            if (i2 == 0 || i2 == 1) {
+                str2 = "h:mm:ss a z";
+            } else if (i2 == 2) {
+                str2 = "h:mm:ss a";
+            } else {
+                if (i2 != 3) {
+                    C5919.m11249(AbstractC6136.m11556(i2, "Unknown DateFormat style: "));
+                    throw null;
+                }
+                str2 = "h:mm a";
+            }
+            sb.append(str2);
+            arrayList.add(new SimpleDateFormat(sb.toString(), locale));
+        }
     }
 
-    @Override // com.google.gson.InterfaceC3248
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final AbstractC3250 mo7334(C3252 c3252, C8242 c8242) {
-        InterfaceC8262 interfaceC8262 = (InterfaceC8262) c8242.f22814.getAnnotation(InterfaceC8262.class);
-        if (interfaceC8262 == null) {
+    public final String toString() {
+        DateFormat dateFormat = (DateFormat) this.f22953.get(0);
+        if (dateFormat instanceof SimpleDateFormat) {
+            return "DefaultDateTypeAdapter(" + ((SimpleDateFormat) dateFormat).toPattern() + ')';
+        }
+        return "DefaultDateTypeAdapter(" + dateFormat.getClass().getSimpleName() + ')';
+    }
+
+    @Override // com.google.gson.AbstractC3250
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo7335(C8243 c8243, Object obj) throws IOException {
+        String str;
+        Date date = (Date) obj;
+        if (date == null) {
+            c8243.m13762();
+            return;
+        }
+        DateFormat dateFormat = (DateFormat) this.f22953.get(0);
+        synchronized (this.f22953) {
+            str = dateFormat.format(date);
+        }
+        c8243.m13754(str);
+    }
+
+    @Override // com.google.gson.AbstractC3250
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final Object mo7336(C8244 c8244) throws IOException {
+        Date dateM13836;
+        if (c8244.m13770() == JsonToken.NULL) {
+            c8244.m13775();
             return null;
         }
-        return m13832(this.f22957, c3252, c8242, interfaceC8262, true);
+        String strM13771 = c8244.m13771();
+        synchronized (this.f22953) {
+            try {
+                Iterator it = this.f22953.iterator();
+                while (true) {
+                    if (!it.hasNext()) {
+                        try {
+                            dateM13836 = AbstractC8336.m13836(strM13771, new ParsePosition(0));
+                            break;
+                        } catch (ParseException e) {
+                            StringBuilder sbM11550 = AbstractC6136.m11550("Failed parsing '", strM13771, "' as Date; at path ");
+                            sbM11550.append(c8244.m13789(true));
+                            throw new JsonSyntaxException(sbM11550.toString(), e);
+                        }
+                    }
+                    DateFormat dateFormat = (DateFormat) it.next();
+                    TimeZone timeZone = dateFormat.getTimeZone();
+                    try {
+                        try {
+                            dateM13836 = dateFormat.parse(strM13771);
+                            break;
+                        } finally {
+                            dateFormat.setTimeZone(timeZone);
+                        }
+                    } catch (ParseException unused) {
+                        dateFormat.setTimeZone(timeZone);
+                    }
+                }
+            } catch (Throwable th) {
+                throw th;
+            }
+        }
+        return this.f22954.mo13820(dateM13836);
     }
 }

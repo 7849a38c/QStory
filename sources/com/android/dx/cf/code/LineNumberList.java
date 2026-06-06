@@ -2,25 +2,25 @@ package com.android.dx.cf.code;
 
 import bsh.C2632;
 import com.android.dx.util.FixedSizeList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class LineNumberList extends FixedSizeList {
     public static final LineNumberList EMPTY = new LineNumberList(0);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Item {
         private final int lineNumber;
         private final int startPc;
 
         public Item(int i, int i2) {
             if (i < 0) {
-                C5880.m11230("startPc < 0");
+                C5919.m11249("startPc < 0");
                 throw null;
             }
             if (i2 < 0) {
-                C5880.m11230("lineNumber < 0");
+                C5919.m11249("lineNumber < 0");
                 throw null;
             }
             this.startPc = i;

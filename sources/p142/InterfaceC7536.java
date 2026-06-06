@@ -1,11 +1,10 @@
 package p142;
 
-import android.os.Bundle;
+import androidx.lifecycle.InterfaceC2388;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC7536 {
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    Bundle mo164();
+public interface InterfaceC7536 extends InterfaceC2388 {
+    C7538 getSavedStateRegistry();
 }

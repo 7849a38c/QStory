@@ -6,11 +6,11 @@ import androidx.compose.foundation.C1060;
 import androidx.compose.foundation.lazy.C0762;
 import androidx.compose.runtime.internal.C1242;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6550;
-import p116.InterfaceC7336;
+import p052.InterfaceC6553;
+import p116.InterfaceC7339;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0711 {
 
@@ -21,10 +21,10 @@ public final class C0711 {
     public final C0685 f2004;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC7336 f2005;
+    public final InterfaceC7339 f2005;
 
-    public C0711(InterfaceC7336 interfaceC7336, C0685 c0685) {
-        this.f2005 = interfaceC7336;
+    public C0711(InterfaceC7339 interfaceC7339, C0685 c0685) {
+        this.f2005 = interfaceC7339;
         this.f2004 = c0685;
         long[] jArr = AbstractC0290.f1007;
         this.f2003 = new C0236();
@@ -48,7 +48,7 @@ public final class C0711 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6550 m1497(Object obj, int i, Object obj2) {
+    public final InterfaceC6553 m1497(Object obj, int i, Object obj2) {
         C0236 c0236 = this.f2003;
         C0710 c0710 = (C0710) c0236.m756(obj);
         int i2 = 1;

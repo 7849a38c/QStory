@@ -51,15 +51,15 @@ import java.util.Iterator;
 import java.util.WeakHashMap;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import p141.AbstractC7532;
-import p168.InterfaceC7711;
-import p175.AbstractC7734;
-import p251.C8173;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p141.AbstractC7535;
+import p144.C7546;
+import p168.InterfaceC7715;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class RecyclerView extends ViewGroup {
 
@@ -321,7 +321,7 @@ public class RecyclerView extends ViewGroup {
     /* JADX INFO: renamed from: 飘花落叶言子兰楪世哲苏, reason: contains not printable characters */
     public static final boolean f7170 = true;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2527();
 
@@ -454,7 +454,7 @@ public class RecyclerView extends ViewGroup {
         }
         this.f7182 = (AccessibilityManager) getContext().getSystemService("accessibility");
         setAccessibilityDelegateCompat(new C2482(this));
-        int[] iArr = AbstractC7532.f20421;
+        int[] iArr = AbstractC7535.f20422;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, i, 0);
         AbstractC2270.m4233(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, i);
         String string = typedArrayObtainStyledAttributes.getString(8);
@@ -468,7 +468,7 @@ public class RecyclerView extends ViewGroup {
             StateListDrawable stateListDrawable2 = (StateListDrawable) typedArrayObtainStyledAttributes.getDrawable(4);
             Drawable drawable2 = typedArrayObtainStyledAttributes.getDrawable(5);
             if (stateListDrawable == null || drawable == null || stateListDrawable2 == null || drawable2 == null) {
-                C5880.m11230("Trying to set fast scroller without both required drawables.".concat(m4700()));
+                C5919.m11249("Trying to set fast scroller without both required drawables.".concat(m4700()));
                 throw null;
             }
             Resources resources = getContext().getResources();
@@ -611,18 +611,18 @@ public class RecyclerView extends ViewGroup {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public static int m4686(int i, EdgeEffect edgeEffect, EdgeEffect edgeEffect2, int i2) {
-        if (i > 0 && edgeEffect != null && AbstractC7734.m13033(edgeEffect) != 0.0f) {
-            int iRound = Math.round(AbstractC7734.m13023(edgeEffect, ((-i) * 4.0f) / i2, 0.5f) * ((-i2) / 4.0f));
+        if (i > 0 && edgeEffect != null && AbstractC7738.m13046(edgeEffect) != 0.0f) {
+            int iRound = Math.round(AbstractC7738.m13036(edgeEffect, ((-i) * 4.0f) / i2, 0.5f) * ((-i2) / 4.0f));
             if (iRound != i) {
                 edgeEffect.finish();
             }
             return i - iRound;
         }
-        if (i >= 0 || edgeEffect2 == null || AbstractC7734.m13033(edgeEffect2) == 0.0f) {
+        if (i >= 0 || edgeEffect2 == null || AbstractC7738.m13046(edgeEffect2) == 0.0f) {
             return i;
         }
         float f = i2;
-        int iRound2 = Math.round(AbstractC7734.m13023(edgeEffect2, (i * 4.0f) / f, 0.5f) * (f / 4.0f));
+        int iRound2 = Math.round(AbstractC7738.m13036(edgeEffect2, (i * 4.0f) / f, 0.5f) * (f / 4.0f));
         if (iRound2 != i) {
             edgeEffect2.finish();
         }
@@ -937,7 +937,7 @@ public class RecyclerView extends ViewGroup {
         if (abstractC2519 != null) {
             return abstractC2519.mo4591();
         }
-        C5880.m11233("RecyclerView has no LayoutManager".concat(m4700()));
+        C5919.m11250("RecyclerView has no LayoutManager".concat(m4700()));
         return null;
     }
 
@@ -947,7 +947,7 @@ public class RecyclerView extends ViewGroup {
         if (abstractC2519 != null) {
             return abstractC2519.mo4596(getContext(), attributeSet);
         }
-        C5880.m11233("RecyclerView has no LayoutManager".concat(m4700()));
+        C5919.m11250("RecyclerView has no LayoutManager".concat(m4700()));
         return null;
     }
 
@@ -1122,7 +1122,7 @@ public class RecyclerView extends ViewGroup {
             goto L7b
         L75:
             java.lang.String r5 = "RecyclerView already present in worker list!"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return
         L7b:
             r0.add(r5)
@@ -1165,9 +1165,9 @@ public class RecyclerView extends ViewGroup {
             if (childAt == null) {
                 throw new IndexOutOfBoundsException();
             }
-            ArrayList arrayList2 = AbstractC0455.m1163(childAt).f20932;
-            for (int iM13672 = AbstractC8186.m13672(arrayList2); -1 < iM13672; iM13672--) {
-                ((C1862) ((InterfaceC7711) arrayList2.get(iM13672))).f5364.m3485();
+            ArrayList arrayList2 = AbstractC0455.m1163(childAt).f20934;
+            for (int iM13673 = AbstractC8189.m13673(arrayList2); -1 < iM13673; iM13673--) {
+                ((C1862) ((InterfaceC7715) arrayList2.get(iM13673))).f5364.m3485();
             }
             i = i3;
         }
@@ -1178,7 +1178,7 @@ public class RecyclerView extends ViewGroup {
         if (!f7175 || zRemove) {
             this.f7238 = null;
         } else {
-            C5880.m11233("RecyclerView removal failed!");
+            C5919.m11250("RecyclerView removal failed!");
         }
     }
 
@@ -1298,25 +1298,25 @@ public class RecyclerView extends ViewGroup {
                     this.f7248 = y;
                     this.f7233 = y;
                     EdgeEffect edgeEffect = this.f7250;
-                    if (edgeEffect == null || AbstractC7734.m13033(edgeEffect) == 0.0f || canScrollHorizontally(-1)) {
+                    if (edgeEffect == null || AbstractC7738.m13046(edgeEffect) == 0.0f || canScrollHorizontally(-1)) {
                         z = false;
                     } else {
-                        AbstractC7734.m13023(this.f7250, 0.0f, 1.0f - (motionEvent.getY() / getHeight()));
+                        AbstractC7738.m13036(this.f7250, 0.0f, 1.0f - (motionEvent.getY() / getHeight()));
                         z = true;
                     }
                     EdgeEffect edgeEffect2 = this.f7255;
-                    if (edgeEffect2 != null && AbstractC7734.m13033(edgeEffect2) != 0.0f && !canScrollHorizontally(1)) {
-                        AbstractC7734.m13023(this.f7255, 0.0f, motionEvent.getY() / getHeight());
+                    if (edgeEffect2 != null && AbstractC7738.m13046(edgeEffect2) != 0.0f && !canScrollHorizontally(1)) {
+                        AbstractC7738.m13036(this.f7255, 0.0f, motionEvent.getY() / getHeight());
                         z = true;
                     }
                     EdgeEffect edgeEffect3 = this.f7254;
-                    if (edgeEffect3 != null && AbstractC7734.m13033(edgeEffect3) != 0.0f && !canScrollVertically(-1)) {
-                        AbstractC7734.m13023(this.f7254, 0.0f, motionEvent.getX() / getWidth());
+                    if (edgeEffect3 != null && AbstractC7738.m13046(edgeEffect3) != 0.0f && !canScrollVertically(-1)) {
+                        AbstractC7738.m13036(this.f7254, 0.0f, motionEvent.getX() / getWidth());
                         z = true;
                     }
                     EdgeEffect edgeEffect4 = this.f7252;
-                    if (edgeEffect4 != null && AbstractC7734.m13033(edgeEffect4) != 0.0f && !canScrollVertically(1)) {
-                        AbstractC7734.m13023(this.f7252, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
+                    if (edgeEffect4 != null && AbstractC7738.m13046(edgeEffect4) != 0.0f && !canScrollVertically(1)) {
+                        AbstractC7738.m13036(this.f7252, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
                         z = true;
                     }
                     if (z || this.f7237 == 2) {
@@ -1823,7 +1823,7 @@ public class RecyclerView extends ViewGroup {
             if (abstractC2519.f7591 != null) {
                 StringBuilder sb = new StringBuilder("LayoutManager ");
                 sb.append(abstractC2519);
-                C5553.m10818(sb, " is already attached to a RecyclerView:", abstractC2519.f7591.m4700());
+                C5553.m10819(sb, " is already attached to a RecyclerView:", abstractC2519.f7591.m4700());
                 return;
             } else {
                 abstractC2519.m5000(this);
@@ -1844,7 +1844,7 @@ public class RecyclerView extends ViewGroup {
         if (layoutTransition == null) {
             super.setLayoutTransition(null);
         } else {
-            C5880.m11230("Providing a LayoutTransition into RecyclerView is not supported. Please use setItemAnimator() instead for animating changes to the items in this RecyclerView");
+            C5919.m11249("Providing a LayoutTransition into RecyclerView is not supported. Please use setItemAnimator() instead for animating changes to the items in this RecyclerView");
         }
     }
 
@@ -2149,7 +2149,7 @@ public class RecyclerView extends ViewGroup {
         if (parent == null || parent == this) {
             return m4679(view);
         }
-        C5553.m10816("View ", view, " is not a direct child of ", this);
+        C5553.m10817("View ", view, " is not a direct child of ", this);
         return null;
     }
 
@@ -2449,7 +2449,7 @@ public class RecyclerView extends ViewGroup {
             for (int i2 = 0; i2 < iM4938; i2++) {
                 AbstractC2484 abstractC2484M46792 = m4679(c2495.m4934(i2));
                 if (f7175 && abstractC2484M46792.mPosition == -1 && !abstractC2484M46792.isRemoved()) {
-                    C5880.m11233("view holder cannot have position -1 unless it is removed".concat(m4700()));
+                    C5919.m11250("view holder cannot have position -1 unless it is removed".concat(m4700()));
                     return;
                 } else {
                     if (!abstractC2484M46792.shouldIgnore()) {
@@ -2659,9 +2659,9 @@ public class RecyclerView extends ViewGroup {
                 Log.w("RecyclerView", "Cannot call this method in a scroll callback. Scroll callbacks mightbe run during a measure & layout pass where you cannot change theRecyclerView data. Any method call that might change the structureof the RecyclerView or the adapter contents should be postponed tothe next frame.", new IllegalStateException(m4700()));
             }
         } else if (str == null) {
-            C5880.m11233("Cannot call this method while RecyclerView is computing a layout or scrolling".concat(m4700()));
+            C5919.m11250("Cannot call this method while RecyclerView is computing a layout or scrolling".concat(m4700()));
         } else {
-            C5880.m11233(str);
+            C5919.m11250(str);
         }
     }
 
@@ -2693,14 +2693,14 @@ public class RecyclerView extends ViewGroup {
     public final void m4724() {
         int itemDecorationCount = getItemDecorationCount();
         if (itemDecorationCount <= 0) {
-            C8173.m13642(AbstractC6133.m11556(itemDecorationCount, "0 is an invalid index for size "));
+            C7546.m12743(AbstractC6136.m11556(itemDecorationCount, "0 is an invalid index for size "));
             return;
         }
         int itemDecorationCount2 = getItemDecorationCount();
         if (itemDecorationCount2 > 0) {
             m4725((AbstractC2537) this.f7202.get(0));
         } else {
-            C8173.m13642(AbstractC6133.m11556(itemDecorationCount2, "0 is an invalid index for size "));
+            C7546.m12743(AbstractC6136.m11556(itemDecorationCount2, "0 is an invalid index for size "));
         }
     }
 
@@ -2725,19 +2725,19 @@ public class RecyclerView extends ViewGroup {
         float height = i / getHeight();
         EdgeEffect edgeEffect = this.f7254;
         float f2 = 0.0f;
-        if (edgeEffect == null || AbstractC7734.m13033(edgeEffect) == 0.0f) {
+        if (edgeEffect == null || AbstractC7738.m13046(edgeEffect) == 0.0f) {
             EdgeEffect edgeEffect2 = this.f7252;
-            if (edgeEffect2 != null && AbstractC7734.m13033(edgeEffect2) != 0.0f) {
+            if (edgeEffect2 != null && AbstractC7738.m13046(edgeEffect2) != 0.0f) {
                 boolean zCanScrollVertically = canScrollVertically(1);
                 EdgeEffect edgeEffect3 = this.f7252;
                 if (zCanScrollVertically) {
                     edgeEffect3.onRelease();
                 } else {
-                    float fM13023 = AbstractC7734.m13023(edgeEffect3, height, 1.0f - width);
-                    if (AbstractC7734.m13033(this.f7252) == 0.0f) {
+                    float fM13036 = AbstractC7738.m13036(edgeEffect3, height, 1.0f - width);
+                    if (AbstractC7738.m13046(this.f7252) == 0.0f) {
                         this.f7252.onRelease();
                     }
-                    f2 = fM13023;
+                    f2 = fM13036;
                 }
                 invalidate();
             }
@@ -2747,8 +2747,8 @@ public class RecyclerView extends ViewGroup {
             if (zCanScrollVertically2) {
                 edgeEffect4.onRelease();
             } else {
-                float f3 = -AbstractC7734.m13023(edgeEffect4, -height, width);
-                if (AbstractC7734.m13033(this.f7254) == 0.0f) {
+                float f3 = -AbstractC7738.m13036(edgeEffect4, -height, width);
+                if (AbstractC7738.m13046(this.f7254) == 0.0f) {
                     this.f7254.onRelease();
                 }
                 f2 = f3;
@@ -2764,19 +2764,19 @@ public class RecyclerView extends ViewGroup {
         float width = i / getWidth();
         EdgeEffect edgeEffect = this.f7250;
         float f2 = 0.0f;
-        if (edgeEffect == null || AbstractC7734.m13033(edgeEffect) == 0.0f) {
+        if (edgeEffect == null || AbstractC7738.m13046(edgeEffect) == 0.0f) {
             EdgeEffect edgeEffect2 = this.f7255;
-            if (edgeEffect2 != null && AbstractC7734.m13033(edgeEffect2) != 0.0f) {
+            if (edgeEffect2 != null && AbstractC7738.m13046(edgeEffect2) != 0.0f) {
                 boolean zCanScrollHorizontally = canScrollHorizontally(1);
                 EdgeEffect edgeEffect3 = this.f7255;
                 if (zCanScrollHorizontally) {
                     edgeEffect3.onRelease();
                 } else {
-                    float fM13023 = AbstractC7734.m13023(edgeEffect3, width, height);
-                    if (AbstractC7734.m13033(this.f7255) == 0.0f) {
+                    float fM13036 = AbstractC7738.m13036(edgeEffect3, width, height);
+                    if (AbstractC7738.m13046(this.f7255) == 0.0f) {
                         this.f7255.onRelease();
                     }
-                    f2 = fM13023;
+                    f2 = fM13036;
                 }
                 invalidate();
             }
@@ -2786,8 +2786,8 @@ public class RecyclerView extends ViewGroup {
             if (zCanScrollHorizontally2) {
                 edgeEffect4.onRelease();
             } else {
-                float f3 = -AbstractC7734.m13023(edgeEffect4, -width, 1.0f - height);
-                if (AbstractC7734.m13033(this.f7250) == 0.0f) {
+                float f3 = -AbstractC7738.m13036(edgeEffect4, -width, 1.0f - height);
+                if (AbstractC7738.m13046(this.f7250) == 0.0f) {
                     this.f7250.onRelease();
                 }
                 f2 = f3;
@@ -2849,7 +2849,7 @@ public class RecyclerView extends ViewGroup {
     public final void m4730(boolean z) {
         if (this.f7188 < 1) {
             if (f7175) {
-                C5880.m11233("stopInterceptRequestLayout was called more times than startInterceptRequestLayout.".concat(m4700()));
+                C5919.m11250("stopInterceptRequestLayout was called more times than startInterceptRequestLayout.".concat(m4700()));
                 return;
             }
             this.f7188 = 1;
@@ -3004,12 +3004,12 @@ public class RecyclerView extends ViewGroup {
         if (i > 0) {
             return true;
         }
-        float fM13033 = AbstractC7734.m13033(edgeEffect) * i2;
+        float fM13046 = AbstractC7738.m13046(edgeEffect) * i2;
         float fAbs = Math.abs(-i) * 0.35f;
         float f = this.f7231 * 0.015f;
         double dLog = Math.log(fAbs / f);
         double d = f7177;
-        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM13033;
+        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM13046;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪世兰, reason: contains not printable characters */
@@ -3062,7 +3062,7 @@ public class RecyclerView extends ViewGroup {
         this.f7179 = i2;
         if (i2 < 1) {
             if (f7175 && i2 < 0) {
-                C5880.m11233("layout or scroll counter cannot go below zero.Some calls are not matching".concat(m4700()));
+                C5919.m11250("layout or scroll counter cannot go below zero.Some calls are not matching".concat(m4700()));
                 return;
             }
             this.f7179 = 0;
@@ -3186,7 +3186,7 @@ public class RecyclerView extends ViewGroup {
         if (abstractC2519 != null) {
             return abstractC2519.mo4595(layoutParams);
         }
-        C5880.m11233("RecyclerView has no LayoutManager".concat(m4700()));
+        C5919.m11250("RecyclerView has no LayoutManager".concat(m4700()));
         return null;
     }
 

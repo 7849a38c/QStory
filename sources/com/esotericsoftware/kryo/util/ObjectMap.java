@@ -6,10 +6,10 @@ import java.util.Arrays;
 import java.util.Iterator;
 import java.util.List;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
     static final Object dummy = new Object();
@@ -21,7 +21,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
     int threshold;
     V[] valueTable;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entry<K, V> {
         public K key;
         public V value;
@@ -31,7 +31,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class MapIterator<K, V, I> implements Iterable<I>, Iterator<I> {
         int currentIndex;
         public boolean hasNext;
@@ -62,7 +62,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         public void remove() {
             int i = this.currentIndex;
             if (i < 0) {
-                C5880.m11233("next must be called before remove.");
+                C5919.m11250("next must be called before remove.");
                 return;
             }
             ObjectMap<K, V> objectMap = this.map;
@@ -140,14 +140,14 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public static int tableSize(int i, float f) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "capacity must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "capacity must be >= 0: "));
             return 0;
         }
         int iNextPowerOfTwo = nextPowerOfTwo(Math.max(2, (int) Math.ceil(i / f)));
         if (iNextPowerOfTwo <= 1073741824) {
             return iNextPowerOfTwo;
         }
-        C5880.m11230(AbstractC6133.m11556(i, "The required capacity is too large: "));
+        C5919.m11249(AbstractC6136.m11556(i, "The required capacity is too large: "));
         return 0;
     }
 
@@ -387,7 +387,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public int locateKey(K k) {
         if (k == null) {
-            C5880.m11230("key cannot be null.");
+            C5919.m11249("key cannot be null.");
             return 0;
         }
         K[] kArr = this.keyTable;
@@ -497,7 +497,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
 
     public void shrink(int i) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "maximumCapacity must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "maximumCapacity must be >= 0: "));
             return;
         }
         int iTableSize = tableSize(i, this.loadFactor);
@@ -510,7 +510,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         return new Values<>(this);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entries<K, V> extends MapIterator<K, V, Entry<K, V>> {
         Entry<K, V> entry;
 
@@ -557,7 +557,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Keys<K> extends MapIterator<K, Object, K> {
         public Keys(ObjectMap<K, ?> objectMap) {
             super(objectMap);
@@ -609,7 +609,7 @@ public class ObjectMap<K, V> implements Iterable<Entry<K, V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Values<V> extends MapIterator<Object, V, V> {
         public Values(ObjectMap<?, V> objectMap) {
             super(objectMap);

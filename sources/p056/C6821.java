@@ -1,81 +1,94 @@
 package p056;
 
-import p035.C6335;
-import p087.AbstractC7140;
-import p087.C7125;
-import p087.C7131;
-import p087.InterfaceC7075;
+import io.modelcontextprotocol.kotlin.sdk.LoggingLevel;
+import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
+import kotlin.AbstractC5186;
+import kotlin.InterfaceC5183;
+import kotlin.LazyThreadSafetyMode;
+import kotlin.jvm.internal.AbstractC4394;
+import p007.AbstractC6136;
+import p087.AbstractC7143;
+import p088.C7151;
 import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p090.InterfaceC7184;
-import p090.InterfaceC7185;
-import p091.InterfaceC7187;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪子苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪子苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C6821 implements InterfaceC7075 {
-    private static final InterfaceC7187 descriptor;
+@InterfaceC7180
+public final class C6821 implements InterfaceC6812 {
+    public static final C6805 Companion = new C6805();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final InterfaceC5183[] f18264 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6630(15)), null, null, null, null};
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final InterfaceC6815 f18265;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final C7151 f18266;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final C7151 f18267;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f18268;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6821 f18270;
+    public final LoggingLevel f18269;
 
-    static {
-        C6821 c6821 = new C6821();
-        f18270 = c6821;
-        C7125 c7125 = new C7125("io.modelcontextprotocol.kotlin.sdk.Method.Custom", c6821, 1);
-        c7125.m12383("value", false);
-        descriptor = c7125;
-    }
-
-    @Override // p087.InterfaceC7075
-    public final InterfaceC7180[] childSerializers() {
-        return new InterfaceC7180[]{C7131.f19093};
-    }
-
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7185 interfaceC7185Mo6876 = interfaceC7183.mo6876(interfaceC7187);
-        interfaceC7185Mo6876.getClass();
-        boolean z = true;
-        int i = 0;
-        String strMo6878 = null;
-        while (z) {
-            int iMo10672 = interfaceC7185Mo6876.mo10672(interfaceC7187);
-            if (iMo10672 == -1) {
-                z = false;
-            } else {
-                if (iMo10672 != 0) {
-                    C6335.m11893(iMo10672);
-                    return null;
-                }
-                strMo6878 = interfaceC7185Mo6876.mo6878(interfaceC7187, 0);
-                i = 1;
-            }
+    public C6821(int i, LoggingLevel loggingLevel, String str, C7151 c7151, C7151 c71512, InterfaceC6815 interfaceC6815) {
+        if (1 != (i & 1)) {
+            AbstractC7143.m12393(i, 1, C6806.f18251.getDescriptor());
+            throw null;
         }
-        interfaceC7185Mo6876.mo6877(interfaceC7187);
-        return new C6819(i, strMo6878);
+        this.f18269 = loggingLevel;
+        if ((i & 2) == 0) {
+            this.f18268 = null;
+        } else {
+            this.f18268 = str;
+        }
+        if ((i & 4) == 0) {
+            this.f18267 = AbstractC6601.f17981;
+        } else {
+            this.f18267 = c7151;
+        }
+        if ((i & 8) == 0) {
+            this.f18266 = AbstractC6601.f17981;
+        } else {
+            this.f18266 = c71512;
+        }
+        if ((i & 16) == 0) {
+            this.f18265 = Method$Defined.NotificationsMessage;
+        } else {
+            this.f18265 = interfaceC6815;
+        }
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return descriptor;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6821)) {
+            return false;
+        }
+        C6821 c6821 = (C6821) obj;
+        return this.f18269 == c6821.f18269 && AbstractC4394.m8917(this.f18268, c6821.f18268) && AbstractC4394.m8917(this.f18267, c6821.f18267) && AbstractC4394.m8917(this.f18266, c6821.f18266);
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        C6819 c6819 = (C6819) obj;
-        c6819.getClass();
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7184 interfaceC7184Mo6800 = interfaceC7182.mo6800(interfaceC7187);
-        interfaceC7184Mo6800.mo6814(interfaceC7187, 0, c6819.f18269);
-        interfaceC7184Mo6800.mo6801(interfaceC7187);
+    public final int hashCode() {
+        int iHashCode = this.f18269.hashCode() * 31;
+        String str = this.f18268;
+        return this.f18266.f19121.hashCode() + AbstractC6136.m11538(this.f18267.f19121, (iHashCode + (str == null ? 0 : str.hashCode())) * 31, 31);
     }
 
-    @Override // p087.InterfaceC7075
-    public final InterfaceC7180[] typeParametersSerializers() {
-        return AbstractC7140.f19107;
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("LoggingMessageNotification(level=");
+        sb.append(this.f18269);
+        sb.append(", logger=");
+        sb.append(this.f18268);
+        sb.append(", data=");
+        sb.append(this.f18267);
+        sb.append(", _meta=");
+        return AbstractC6136.m11552(sb, this.f18266, ')');
     }
 }

@@ -32,11 +32,11 @@ import androidx.core.view.C2264;
 import androidx.core.view.InterfaceC2206;
 import com.android.dx.io.Opcodes;
 import java.util.WeakHashMap;
-import p175.AbstractC7734;
+import p175.AbstractC7738;
 import top.linl.dexparser.bean.DexMap;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
 
@@ -133,7 +133,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
     public static final int[] f6632 = {R.attr.fillViewport};
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends View.BaseSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2297();
 
@@ -208,7 +208,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view);
         } else {
-            C5880.m11233("ScrollView can host only one direct child");
+            C5919.m11250("ScrollView can host only one direct child");
         }
     }
 
@@ -398,7 +398,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
             TypedValue typedValue = new TypedValue();
             Context context = getContext();
             if (!context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true)) {
-                C5880.m11233("Expected theme to define listPreferredItemHeight.");
+                C5919.m11250("Expected theme to define listPreferredItemHeight.");
                 return 0.0f;
             }
             this.f6636 = typedValue.getDimension(context.getResources().getDisplayMetrics());
@@ -866,12 +866,12 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (i > 0) {
             return true;
         }
-        float fM13033 = AbstractC7734.m13033(edgeEffect) * getHeight();
+        float fM13046 = AbstractC7738.m13046(edgeEffect) * getHeight();
         float fAbs = Math.abs(-i) * 0.35f;
         float f = this.f6661 * 0.015f;
         double dLog = Math.log(fAbs / f);
         double d = f6631;
-        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM13033;
+        return ((float) (Math.exp((d / (d - 1.0d)) * dLog) * ((double) f))) < fM13046;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:52:0x0118  */
@@ -929,17 +929,17 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
     public final boolean m4284(MotionEvent motionEvent) {
         boolean z;
         EdgeEffect edgeEffect = this.f6653;
-        if (AbstractC7734.m13033(edgeEffect) != 0.0f) {
-            AbstractC7734.m13023(edgeEffect, 0.0f, motionEvent.getX() / getWidth());
+        if (AbstractC7738.m13046(edgeEffect) != 0.0f) {
+            AbstractC7738.m13036(edgeEffect, 0.0f, motionEvent.getX() / getWidth());
             z = true;
         } else {
             z = false;
         }
         EdgeEffect edgeEffect2 = this.f6657;
-        if (AbstractC7734.m13033(edgeEffect2) == 0.0f) {
+        if (AbstractC7738.m13046(edgeEffect2) == 0.0f) {
             return z;
         }
-        AbstractC7734.m13023(edgeEffect2, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
+        AbstractC7738.m13036(edgeEffect2, 0.0f, 1.0f - (motionEvent.getX() / getWidth()));
         return true;
     }
 
@@ -1322,7 +1322,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, i);
         } else {
-            C5880.m11233("ScrollView can host only one direct child");
+            C5919.m11250("ScrollView can host only one direct child");
         }
     }
 
@@ -1331,7 +1331,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, layoutParams);
         } else {
-            C5880.m11233("ScrollView can host only one direct child");
+            C5919.m11250("ScrollView can host only one direct child");
         }
     }
 
@@ -1340,7 +1340,7 @@ public class NestedScrollView extends FrameLayout implements InterfaceC2206 {
         if (getChildCount() <= 0) {
             super.addView(view, i, layoutParams);
         } else {
-            C5880.m11233("ScrollView can host only one direct child");
+            C5919.m11250("ScrollView can host only one direct child");
         }
     }
 

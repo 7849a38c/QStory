@@ -2,9 +2,9 @@ package kotlin.reflect.jvm.internal.impl.metadata;
 
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
-import p305.C8628;
+import p305.C8631;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public enum ProtoBuf$MemberKind implements InterfaceC4721 {
     DECLARATION(0, 0),
@@ -12,7 +12,7 @@ public enum ProtoBuf$MemberKind implements InterfaceC4721 {
     DELEGATION(2, 2),
     SYNTHESIZED(3, 3);
 
-    private static InterfaceC4722 internalValueMap = new C8628(29);
+    private static InterfaceC4722 internalValueMap = new C8631(29);
     private final int value;
 
     ProtoBuf$MemberKind(int i, int i2) {

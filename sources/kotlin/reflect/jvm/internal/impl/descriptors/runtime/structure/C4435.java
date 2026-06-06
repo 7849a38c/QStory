@@ -9,12 +9,12 @@ import java.lang.reflect.TypeVariable;
 import java.lang.reflect.WildcardType;
 import java.util.ArrayList;
 import java.util.List;
-import p081.InterfaceC7021;
+import p081.InterfaceC7024;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4435 extends AbstractC4443 implements InterfaceC7021 {
+public final class C4435 extends AbstractC4443 implements InterfaceC7024 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final Method f13062;
@@ -23,7 +23,7 @@ public final class C4435 extends AbstractC4443 implements InterfaceC7021 {
         this.f13062 = method;
     }
 
-    @Override // p081.InterfaceC7021
+    @Override // p081.InterfaceC7024
     public final ArrayList getTypeParameters() {
         TypeVariable<Method>[] typeParameters = this.f13062.getTypeParameters();
         typeParameters.getClass();

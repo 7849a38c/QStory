@@ -9,16 +9,16 @@ import java.util.ListIterator;
 import kotlin.jvm.internal.AbstractC4381;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$IntRef;
-import p000.AbstractC6084;
-import p048.C6513;
-import p054.InterfaceC6561;
-import p124.AbstractC7411;
-import p124.C7407;
+import p000.AbstractC6087;
+import p048.C6516;
+import p054.InterfaceC6564;
+import p124.AbstractC7414;
+import p124.C7410;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1263 implements List, InterfaceC6561 {
+public final class C1263 implements List, InterfaceC6564 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public int f3671;
@@ -109,13 +109,13 @@ public final class C1263 implements List, InterfaceC6561 {
         m2214();
         int i = this.f3671;
         int i2 = this.f3672;
-        Iterator it = AbstractC6084.m11422(i2, i + i2).iterator();
+        Iterator it = AbstractC6087.m11422(i2, i + i2).iterator();
         do {
-            C6513 c6513 = (C6513) it;
-            if (!c6513.f17826) {
+            C6516 c6516 = (C6516) it;
+            if (!c6516.f17827) {
                 return -1;
             }
-            iNextInt = c6513.nextInt();
+            iNextInt = c6516.nextInt();
         } while (!AbstractC4394.m8917(obj, this.f3674.get(iNextInt)));
         return iNextInt - i2;
     }
@@ -179,7 +179,7 @@ public final class C1263 implements List, InterfaceC6561 {
     @Override // java.util.List, java.util.Collection
     public final boolean retainAll(Collection collection) {
         int i;
-        AbstractC7411 abstractC7411;
+        AbstractC7414 abstractC7414;
         AbstractC1286 abstractC1286M2270;
         boolean zM2224;
         m2214();
@@ -193,20 +193,20 @@ public final class C1263 implements List, InterfaceC6561 {
                 c1260.getClass();
                 C1260 c12602 = (C1260) AbstractC1280.m2265(c1260);
                 i = c12602.f3658;
-                abstractC7411 = c12602.f3659;
+                abstractC7414 = c12602.f3659;
             }
-            abstractC7411.getClass();
-            C7407 c7407Mo12604 = abstractC7411.mo12604();
-            c7407Mo12604.subList(i2, i3).retainAll(collection);
-            AbstractC7411 abstractC7411M12585 = c7407Mo12604.m12585();
-            if (AbstractC4394.m8917(abstractC7411M12585, abstractC7411)) {
+            abstractC7414.getClass();
+            C7410 c7410Mo12603 = abstractC7414.mo12603();
+            c7410Mo12603.subList(i2, i3).retainAll(collection);
+            AbstractC7414 abstractC7414M12584 = c7410Mo12603.m12584();
+            if (AbstractC4394.m8917(abstractC7414M12584, abstractC7414)) {
                 break;
             }
             C1260 c12603 = snapshotStateList.f3643;
             c12603.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, snapshotStateList, abstractC1286M2270), i, abstractC7411M12585, true);
+                zM2224 = AbstractC1274.m2224((C1260) AbstractC1280.m2256(c12603, snapshotStateList, abstractC1286M2270), i, abstractC7414M12584, true);
             }
             AbstractC1280.m2259(abstractC1286M2270, snapshotStateList);
         } while (!zM2224);

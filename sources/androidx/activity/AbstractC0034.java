@@ -9,10 +9,10 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ForkJoinPool;
 import java.util.concurrent.TimeUnit;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0034 {
 
@@ -33,7 +33,7 @@ public abstract class AbstractC0034 {
     public final void m64(boolean z) {
         this.f67 = z;
         for (C0035 c0035 : this.f68) {
-            c0035.m12740(c0035.f69 && z);
+            c0035.m12753(c0035.f69 && z);
         }
     }
 
@@ -72,7 +72,7 @@ public abstract class AbstractC0034 {
                 ((MediaMetadataRetriever) autoCloseable).release();
             } else {
                 if (!(autoCloseable instanceof MediaDrm)) {
-                    C5880.m11226();
+                    C5919.m11245();
                     return;
                 }
                 ((MediaDrm) autoCloseable).release();
@@ -82,7 +82,7 @@ public abstract class AbstractC0034 {
         ArrayList arrayList = this.f68;
         Iterator it2 = arrayList.iterator();
         while (it2.hasNext()) {
-            ((C0035) it2.next()).m12738();
+            ((C0035) it2.next()).m12751();
         }
         arrayList.clear();
     }

@@ -10,11 +10,11 @@ import kotlin.reflect.jvm.internal.impl.name.C4687;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.storage.C4836;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.descriptors.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4468 implements InterfaceC6554 {
+public final class C4468 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C0325 f13095;
@@ -27,7 +27,7 @@ public final class C4468 implements InterfaceC6554 {
         this.f13095 = c0325;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f13096;
         C0325 c0325 = this.f13095;

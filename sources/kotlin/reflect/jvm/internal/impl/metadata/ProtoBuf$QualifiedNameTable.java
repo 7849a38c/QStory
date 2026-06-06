@@ -16,12 +16,12 @@ import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
+import p071.C6916;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(16);
+    public static InterfaceC4698 PARSER = new C6916(16);
     private static final ProtoBuf$QualifiedNameTable defaultInstance;
     private byte memoizedIsInitialized;
     private int memoizedSerializedSize;
@@ -162,7 +162,7 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         c4707.m9385(this.unknownFields);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class QualifiedName extends GeneratedMessageLite implements InterfaceC4699 {
         public static InterfaceC4698 PARSER = new C4675();
         private static final QualifiedName defaultInstance;
@@ -174,7 +174,7 @@ public final class ProtoBuf$QualifiedNameTable extends GeneratedMessageLite impl
         private int shortName_;
         private final AbstractC4709 unknownFields;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Kind implements InterfaceC4721 {
             CLASS(0, 0),
             PACKAGE(1, 1),

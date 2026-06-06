@@ -23,11 +23,11 @@ import java.util.Map;
 import java.util.function.BiConsumer;
 import java.util.function.Consumer;
 import java.util.function.Function;
-import p291.AbstractC8499;
-import p291.InterfaceC8528;
+import p291.AbstractC8502;
+import p291.InterfaceC8531;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2691 extends AbstractC2761 {
 
@@ -47,32 +47,32 @@ public class C2691 extends AbstractC2761 {
         collection.forEach(new Consumer() { // from class: com.alibaba.fastjson2.reader.飘花落叶言子世苏楪兰哲
             @Override // java.util.function.Consumer
             public final void accept(Object obj) {
-                Object objMo13974;
+                Object objMo13976;
                 boolean z = obj instanceof Map;
                 String str2 = str;
                 if (z) {
-                    objMo13974 = ((Map) obj).get(str2);
+                    objMo13976 = ((Map) obj).get(str2);
                 } else {
                     if (obj == null) {
                         C0276.m849(AbstractC0053.m152("key not found ", str2));
                         return;
                     }
                     Class<?> cls = obj.getClass();
-                    InterfaceC8528 interfaceC8528M14085 = AbstractC2932.f9292.m14085(cls, AbstractC2866.m5899(cls), JSONWriter$Feature.FieldBased.isEnabled(0L));
-                    interfaceC8528M14085.getClass();
+                    InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(cls, AbstractC2866.m5899(cls), JSONWriter$Feature.FieldBased.isEnabled(0L));
+                    interfaceC8531M14087.getClass();
                     long jM5729 = AbstractC2859.m5729(str2);
-                    AbstractC8499 abstractC8499Mo14070 = interfaceC8528M14085.mo14070(jM5729);
-                    if (abstractC8499Mo14070 == null) {
+                    AbstractC8502 abstractC8502Mo14072 = interfaceC8531M14087.mo14072(jM5729);
+                    if (abstractC8502Mo14072 == null) {
                         long jM5728 = AbstractC2859.m5728(str2);
                         if (jM5728 != jM5729) {
-                            abstractC8499Mo14070 = interfaceC8528M14085.mo14070(jM5728);
+                            abstractC8502Mo14072 = interfaceC8531M14087.mo14072(jM5728);
                         }
                     }
-                    objMo13974 = abstractC8499Mo14070 == null ? null : abstractC8499Mo14070.mo13974(obj);
+                    objMo13976 = abstractC8502Mo14072 == null ? null : abstractC8502Mo14072.mo13976(obj);
                 }
                 PropertyNamingStrategy propertyNamingStrategy2 = propertyNamingStrategy;
-                if (propertyNamingStrategy2 != null && (objMo13974 instanceof String)) {
-                    objMo13974 = propertyNamingStrategy2.fieldName((String) objMo13974);
+                if (propertyNamingStrategy2 != null && (objMo13976 instanceof String)) {
+                    objMo13976 = propertyNamingStrategy2.fieldName((String) objMo13976);
                 }
                 InterfaceC2787 interfaceC27872 = interfaceC2787;
                 if (!interfaceC27872.mo5453().isInstance(obj)) {
@@ -82,7 +82,7 @@ public class C2691 extends AbstractC2761 {
                     }
                     obj = interfaceC27872.m5574((Map) obj, new JSONReader$Feature[0]);
                 }
-                Object objPutIfAbsent = map.putIfAbsent(objMo13974, obj);
+                Object objPutIfAbsent = map.putIfAbsent(objMo13976, obj);
                 boolean z2 = objPutIfAbsent != null;
                 BiConsumer biConsumer2 = biConsumer;
                 if (z2 && (biConsumer2 != null)) {

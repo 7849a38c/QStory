@@ -19,15 +19,15 @@ import kotlin.C5175;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.sync.C5379;
-import p052.InterfaceC6550;
-import p121.C7387;
-import p178.AbstractC7747;
-import p179.C7748;
+import p052.InterfaceC6553;
+import p121.C7390;
+import p178.AbstractC7751;
+import p179.C7752;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0889 implements InterfaceC6550 {
+public final /* synthetic */ class C0889 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f2526;
@@ -43,7 +43,7 @@ public final /* synthetic */ class C0889 implements InterfaceC6550 {
         this.f2527 = interfaceC5400;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         C2035 c2035;
         int i = this.f2528;
@@ -58,7 +58,7 @@ public final /* synthetic */ class C0889 implements InterfaceC6550 {
             default:
                 C0882 c0882 = (C0882) obj4;
                 InterfaceC5400 interfaceC5400 = (InterfaceC5400) obj3;
-                C7748 c7748 = (C7748) obj;
+                C7752 c7752 = (C7752) obj;
                 Context context = (Context) obj2;
                 boolean zM1760 = c0882.m1760();
                 C2068 c2068M1750 = c0882.m1750();
@@ -81,9 +81,9 @@ public final /* synthetic */ class C0889 implements InterfaceC6550 {
                 C0935 c0935 = new C0935(c0882, interfaceC5400, context, i4);
                 C1334 c1334 = AbstractC0919.f2608;
                 if (Build.VERSION.SDK_INT < 28 || str == null || c2035 == null || interfaceC0917 == null || !(interfaceC0917 instanceof C0922)) {
-                    c0935.invoke(c7748);
+                    c0935.invoke(c7752);
                     if (str != null && c2035 != null) {
-                        AbstractC7747.m13068(c7748, context, zM1760, str, c2035.f6003);
+                        AbstractC7751.m13081(c7752, context, zM1760, str, c2035.f6003);
                     }
                 } else {
                     C0922 c0922 = (C0922) interfaceC0917;
@@ -97,24 +97,24 @@ public final /* synthetic */ class C0889 implements InterfaceC6550 {
                         textClassification = textClassification2;
                     }
                     if (textClassification == null) {
-                        c0935.invoke(c7748);
+                        c0935.invoke(c7752);
                     } else {
                         if (!textClassification.getActions().isEmpty()) {
-                            c7748.f21043.m774(new C7387(obj5, textClassification, 0));
+                            c7752.f21045.m774(new C7390(obj5, textClassification, 0));
                         } else if ((textClassification.getIcon() != null || !TextUtils.isEmpty(textClassification.getLabel())) && (textClassification.getIntent() != null || textClassification.getOnClickListener() != null)) {
-                            c7748.f21043.m774(new C7387(obj5, textClassification, -1));
+                            c7752.f21045.m774(new C7390(obj5, textClassification, -1));
                         }
-                        c0935.invoke(c7748);
+                        c0935.invoke(c7752);
                         List actions = textClassification.getActions();
                         int size = actions.size();
                         while (i4 < size) {
                             if (i4 > 0) {
-                                c7748.f21043.m774(new C7387(obj5, textClassification, i4));
+                                c7752.f21045.m774(new C7390(obj5, textClassification, i4));
                             }
                             i4++;
                         }
                     }
-                    AbstractC7747.m13068(c7748, context, zM1760, str, c2035.f6003);
+                    AbstractC7751.m13081(c7752, context, zM1760, str, c2035.f6003);
                 }
                 break;
         }

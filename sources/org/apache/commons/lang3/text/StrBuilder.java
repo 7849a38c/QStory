@@ -15,9 +15,9 @@ import org.apache.commons.lang3.AbstractC5691;
 import org.apache.commons.lang3.AbstractC5694;
 import org.apache.commons.lang3.C5690;
 import org.apache.commons.lang3.ObjectUtils$Null;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Deprecated
 public class StrBuilder implements CharSequence, Appendable, Serializable {
@@ -63,16 +63,16 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
         StrBuilder strBuilder;
         String str2;
         if (abstractC5647 != null && this.size != 0) {
-            int iM11000 = AbstractC5694.m11000(str);
+            int iM11001 = AbstractC5694.m11001(str);
             int i4 = i;
             while (i4 < i2 && i3 != 0) {
-                int iMo10974 = abstractC5647.mo10974(i4, this.buffer);
-                if (iMo10974 > 0) {
+                int iMo10975 = abstractC5647.mo10975(i4, this.buffer);
+                if (iMo10975 > 0) {
                     strBuilder = this;
                     str2 = str;
-                    strBuilder.replaceImpl(i4, i4 + iMo10974, iMo10974, str2, iM11000);
-                    i2 = (i2 - iMo10974) + iM11000;
-                    i4 = (i4 + iM11000) - 1;
+                    strBuilder.replaceImpl(i4, i4 + iMo10975, iMo10975, str2, iM11001);
+                    i2 = (i2 - iMo10975) + iM11001;
+                    i4 = (i4 + iM11001) - 1;
                     if (i3 > 0) {
                         i3--;
                     }
@@ -126,7 +126,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
     }
 
     public <T> StrBuilder appendAll(T... tArr) {
-        if (!AbstractC5685.m10994(tArr)) {
+        if (!AbstractC5685.m10995(tArr)) {
             for (T t : tArr) {
                 append(t);
             }
@@ -448,7 +448,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
         }
         char[] cArr = this.buffer;
         while (iMax < i2) {
-            if (abstractC5647.mo10974(iMax, cArr) > 0) {
+            if (abstractC5647.mo10975(iMax, cArr) > 0) {
                 return iMax;
             }
             iMax++;
@@ -610,18 +610,18 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
 
     public StrBuilder replace(int i, int i2, String str) {
         int iValidateRange = validateRange(i, i2);
-        replaceImpl(i, iValidateRange, iValidateRange - i, str, AbstractC5694.m11000(str));
+        replaceImpl(i, iValidateRange, iValidateRange - i, str, AbstractC5694.m11001(str));
         return this;
     }
 
     public StrBuilder replaceAll(String str, String str2) {
-        int iM11000 = AbstractC5694.m11000(str);
-        if (iM11000 > 0) {
-            int iM110002 = AbstractC5694.m11000(str2);
+        int iM11001 = AbstractC5694.m11001(str);
+        if (iM11001 > 0) {
+            int iM110012 = AbstractC5694.m11001(str2);
             int iIndexOf = indexOf(str, 0);
             while (iIndexOf >= 0) {
-                replaceImpl(iIndexOf, iIndexOf + iM11000, iM11000, str2, iM110002);
-                iIndexOf = indexOf(str, iIndexOf + iM110002);
+                replaceImpl(iIndexOf, iIndexOf + iM11001, iM11001, str2, iM110012);
+                iIndexOf = indexOf(str, iIndexOf + iM110012);
             }
         }
         return this;
@@ -629,11 +629,11 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
 
     public StrBuilder replaceFirst(String str, String str2) {
         int iIndexOf;
-        int iM11000 = AbstractC5694.m11000(str);
-        if (iM11000 <= 0 || (iIndexOf = indexOf(str, 0)) < 0) {
+        int iM11001 = AbstractC5694.m11001(str);
+        if (iM11001 <= 0 || (iIndexOf = indexOf(str, 0)) < 0) {
             return this;
         }
-        replaceImpl(iIndexOf, iIndexOf + iM11000, iM11000, str2, AbstractC5694.m11000(str2));
+        replaceImpl(iIndexOf, iIndexOf + iM11001, iM11001, str2, AbstractC5694.m11001(str2));
         return this;
     }
 
@@ -695,7 +695,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
     }
 
     public StrBuilder setNullText(String str) {
-        if (AbstractC5694.m11001(str)) {
+        if (AbstractC5694.m11002(str)) {
             str = null;
         }
         this.nullText = str;
@@ -951,9 +951,9 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
 
     public StrBuilder deleteFirst(String str) {
         int iIndexOf;
-        int iM11000 = AbstractC5694.m11000(str);
-        if (iM11000 > 0 && (iIndexOf = indexOf(str, 0)) >= 0) {
-            deleteImpl(iIndexOf, iIndexOf + iM11000, iM11000);
+        int iM11001 = AbstractC5694.m11001(str);
+        if (iM11001 > 0 && (iIndexOf = indexOf(str, 0)) >= 0) {
+            deleteImpl(iIndexOf, iIndexOf + iM11001, iM11001);
         }
         return this;
     }
@@ -1035,15 +1035,15 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
     }
 
     public int indexOf(String str, int i) {
-        return C5690.f15623.m10998(i, this, str);
+        return C5690.f15623.m10999(i, this, str);
     }
 
     public StrBuilder deleteAll(String str) {
-        int iM11000 = AbstractC5694.m11000(str);
-        if (iM11000 > 0) {
+        int iM11001 = AbstractC5694.m11001(str);
+        if (iM11001 > 0) {
             int iIndexOf = indexOf(str, 0);
             while (iIndexOf >= 0) {
-                deleteImpl(iIndexOf, iIndexOf + iM11000, iM11000);
+                deleteImpl(iIndexOf, iIndexOf + iM11001, iM11001);
                 iIndexOf = indexOf(str, iIndexOf);
             }
         }
@@ -1160,7 +1160,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
         }
         char[] cArr = this.buffer;
         while (i >= 0) {
-            if (abstractC5647.mo10974(i, cArr) > 0) {
+            if (abstractC5647.mo10975(i, cArr) > 0) {
                 return i;
             }
             i--;
@@ -1208,7 +1208,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
         }
         if (i >= 0 && i <= cArr.length) {
             if (i2 < 0 || i + i2 > cArr.length) {
-                throw new StringIndexOutOfBoundsException(AbstractC6133.m11556(i2, "Invalid length: "));
+                throw new StringIndexOutOfBoundsException(AbstractC6136.m11556(i2, "Invalid length: "));
             }
             if (i2 > 0) {
                 int length = length();
@@ -1218,7 +1218,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
             }
             return this;
         }
-        throw new StringIndexOutOfBoundsException(AbstractC6133.m11556(i2, "Invalid startIndex: "));
+        throw new StringIndexOutOfBoundsException(AbstractC6136.m11556(i2, "Invalid startIndex: "));
     }
 
     public StrBuilder insert(int i, char[] cArr) {
@@ -1244,7 +1244,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
         }
         if (i2 >= 0 && i2 <= cArr.length) {
             if (i3 < 0 || i2 + i3 > cArr.length) {
-                throw new StringIndexOutOfBoundsException(AbstractC6133.m11556(i3, "Invalid length: "));
+                throw new StringIndexOutOfBoundsException(AbstractC6136.m11556(i3, "Invalid length: "));
             }
             if (i3 > 0) {
                 ensureCapacity(this.size + i3);
@@ -1255,7 +1255,7 @@ public class StrBuilder implements CharSequence, Appendable, Serializable {
             }
             return this;
         }
-        throw new StringIndexOutOfBoundsException(AbstractC6133.m11556(i2, "Invalid offset: "));
+        throw new StringIndexOutOfBoundsException(AbstractC6136.m11556(i2, "Invalid offset: "));
     }
 
     public StrBuilder append(CharBuffer charBuffer) {

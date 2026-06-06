@@ -1,41 +1,37 @@
 package p087;
 
-import java.util.Arrays;
-import kotlin.C5181;
+import kotlin.C5175;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7091 extends AbstractC7124 {
+public final class C7091 implements InterfaceC7183 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f19019;
+    public static final C7091 f19015 = new C7091();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public int[] f19020;
+    public final /* synthetic */ C7145 f19016 = new C7145("kotlin.Unit", C5175.f14739);
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo12368() {
-        return this.f19019;
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        this.f19016.deserialize(interfaceC7186);
+        return C5175.f14739;
     }
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final void mo12369(int i) {
-        int[] iArr = this.f19020;
-        if (iArr.length < i) {
-            int length = iArr.length * 2;
-            if (i < length) {
-                i = length;
-            }
-            this.f19020 = Arrays.copyOf(iArr, i);
-        }
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return this.f19016.getDescriptor();
     }
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo12370() {
-        return new C5181(Arrays.copyOf(this.f19020, this.f19019));
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        C5175 c5175 = (C5175) obj;
+        c5175.getClass();
+        this.f19016.serialize(interfaceC7185, c5175);
     }
 }

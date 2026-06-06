@@ -5,12 +5,12 @@ import java.util.Map;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6133;
-import p187.AbstractC7767;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p187.AbstractC7771;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏世哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0283 {
 
@@ -24,14 +24,14 @@ public class C0283 {
     public int[] f995;
 
     public C0283(int i) {
-        this.f995 = i == 0 ? AbstractC7767.f21082 : new int[i];
-        this.f993 = i == 0 ? AbstractC7767.f21080 : new Object[i << 1];
+        this.f995 = i == 0 ? AbstractC7771.f21084 : new int[i];
+        this.f993 = i == 0 ? AbstractC7771.f21082 : new Object[i << 1];
     }
 
     public void clear() {
         if (this.f994 > 0) {
-            this.f995 = AbstractC7767.f21082;
-            this.f993 = AbstractC7767.f21080;
+            this.f995 = AbstractC7771.f21084;
+            this.f993 = AbstractC7771.f21082;
             this.f994 = 0;
         }
         if (this.f994 <= 0) {
@@ -244,7 +244,7 @@ public class C0283 {
         if (z) {
             return this.f993[i << 1];
         }
-        C5880.m11230(AbstractC6133.m11556(i, "Expected index to be within 0..size()-1, but was "));
+        C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
         return null;
     }
 
@@ -254,18 +254,18 @@ public class C0283 {
         if (i == 0) {
             return -1;
         }
-        int iM13083 = AbstractC7767.m13083(this.f995, i, 0);
-        if (iM13083 < 0 || this.f993[iM13083 << 1] == null) {
-            return iM13083;
+        int iM13096 = AbstractC7771.m13096(this.f995, i, 0);
+        if (iM13096 < 0 || this.f993[iM13096 << 1] == null) {
+            return iM13096;
         }
-        int i2 = iM13083 + 1;
+        int i2 = iM13096 + 1;
         while (i2 < i && this.f995[i2] == 0) {
             if (this.f993[i2 << 1] == null) {
                 return i2;
             }
             i2++;
         }
-        for (int i3 = iM13083 - 1; i3 >= 0 && this.f995[i3] == 0; i3--) {
+        for (int i3 = iM13096 - 1; i3 >= 0 && this.f995[i3] == 0; i3--) {
             if (this.f993[i3 << 1] == null) {
                 return i3;
             }
@@ -284,18 +284,18 @@ public class C0283 {
         if (i2 == 0) {
             return -1;
         }
-        int iM13083 = AbstractC7767.m13083(this.f995, i2, i);
-        if (iM13083 < 0 || AbstractC4394.m8917(obj, this.f993[iM13083 << 1])) {
-            return iM13083;
+        int iM13096 = AbstractC7771.m13096(this.f995, i2, i);
+        if (iM13096 < 0 || AbstractC4394.m8917(obj, this.f993[iM13096 << 1])) {
+            return iM13096;
         }
-        int i3 = iM13083 + 1;
+        int i3 = iM13096 + 1;
         while (i3 < i2 && this.f995[i3] == i) {
             if (AbstractC4394.m8917(obj, this.f993[i3 << 1])) {
                 return i3;
             }
             i3++;
         }
-        for (int i4 = iM13083 - 1; i4 >= 0 && this.f995[i4] == i; i4--) {
+        for (int i4 = iM13096 - 1; i4 >= 0 && this.f995[i4] == i; i4--) {
             if (AbstractC4394.m8917(obj, this.f993[i4 << 1])) {
                 return i4;
             }
@@ -341,7 +341,7 @@ public class C0283 {
     public Object mo867(int i) {
         int i2;
         if (i < 0 || i >= (i2 = this.f994)) {
-            C5880.m11230(AbstractC6133.m11556(i, "Expected index to be within 0..size()-1, but was "));
+            C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
             return null;
         }
         Object[] objArr = this.f993;
@@ -412,7 +412,7 @@ public class C0283 {
             z = true;
         }
         if (!z) {
-            C5880.m11230(AbstractC6133.m11556(i, "Expected index to be within 0..size()-1, but was "));
+            C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
             return null;
         }
         int i2 = (i << 1) + 1;
@@ -431,7 +431,7 @@ public class C0283 {
         if (z) {
             return this.f993[(i << 1) + 1];
         }
-        C5880.m11230(AbstractC6133.m11556(i, "Expected index to be within 0..size()-1, but was "));
+        C5919.m11249(AbstractC6136.m11556(i, "Expected index to be within 0..size()-1, but was "));
         return null;
     }
 

@@ -18,11 +18,11 @@ import kotlin.reflect.jvm.internal.impl.types.C4874;
 import kotlin.reflect.jvm.internal.impl.types.C4882;
 import kotlin.reflect.jvm.internal.impl.types.C4890;
 import kotlin.reflect.jvm.internal.impl.types.C4912;
-import p052.InterfaceC6550;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.types.checker.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4856 {
 
@@ -30,7 +30,7 @@ public final class C4856 {
     public static final C4856 f14135 = new C4856();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static ArrayList m9610(AbstractCollection abstractCollection, InterfaceC6550 interfaceC6550) {
+    public static ArrayList m9610(AbstractCollection abstractCollection, InterfaceC6553 interfaceC6553) {
         ArrayList arrayList = new ArrayList(abstractCollection);
         Iterator it = arrayList.iterator();
         it.getClass();
@@ -46,7 +46,7 @@ public final class C4856 {
                     if (abstractC48772 != abstractC4877) {
                         abstractC48772.getClass();
                         abstractC4877.getClass();
-                        if (((Boolean) interfaceC6550.invoke(abstractC48772, abstractC4877)).booleanValue()) {
+                        if (((Boolean) interfaceC6553.invoke(abstractC48772, abstractC4877)).booleanValue()) {
                             it.remove();
                             break;
                         }
@@ -110,7 +110,7 @@ public final class C4856 {
         }
         Iterator it4 = arrayList4.iterator();
         if (!it4.hasNext()) {
-            C5880.m11227("Empty collection can't be reduced.");
+            C5919.m11247("Empty collection can't be reduced.");
             return null;
         }
         Object next = it4.next();

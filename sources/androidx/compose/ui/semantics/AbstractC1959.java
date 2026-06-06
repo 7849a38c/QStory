@@ -4,10 +4,10 @@ import java.util.List;
 import kotlin.InterfaceC5167;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.EmptyList;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1959 {
 
@@ -99,8 +99,8 @@ public abstract class AbstractC1959 {
     public static final C1947 f5810;
 
     static {
-        SemanticsPropertiesKt$ActionPropertyKey$1 semanticsPropertiesKt$ActionPropertyKey$1 = new InterfaceC6550() { // from class: androidx.compose.ui.semantics.SemanticsPropertiesKt$ActionPropertyKey$1
-            @Override // p052.InterfaceC6550
+        SemanticsPropertiesKt$ActionPropertyKey$1 semanticsPropertiesKt$ActionPropertyKey$1 = new InterfaceC6553() { // from class: androidx.compose.ui.semantics.SemanticsPropertiesKt$ActionPropertyKey$1
+            @Override // p052.InterfaceC6553
             public final C1941 invoke(C1941 c1941, C1941 c19412) {
                 String str;
                 InterfaceC5167 interfaceC5167;
@@ -136,8 +136,8 @@ public abstract class AbstractC1959 {
         f5797 = new C1947("Collapse", true, semanticsPropertiesKt$ActionPropertyKey$1);
         f5798 = new C1947("Dismiss", true, semanticsPropertiesKt$ActionPropertyKey$1);
         f5795 = new C1947("RequestFocus", true, semanticsPropertiesKt$ActionPropertyKey$1);
-        f5796 = new C1947("CustomActions", true, new InterfaceC6550() { // from class: androidx.compose.ui.semantics.SemanticsActions$CustomActions$1
-            @Override // p052.InterfaceC6550
+        f5796 = new C1947("CustomActions", true, new InterfaceC6553() { // from class: androidx.compose.ui.semantics.SemanticsActions$CustomActions$1
+            @Override // p052.InterfaceC6553
             public final List<Object> invoke(List<Object> list, List<Object> list2) {
                 if (list == null) {
                     list = EmptyList.INSTANCE;

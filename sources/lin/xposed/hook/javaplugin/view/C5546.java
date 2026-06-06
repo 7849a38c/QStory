@@ -7,19 +7,19 @@ import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.InterfaceC3749;
 import java.io.File;
 import java.util.List;
-import p010.AbstractC6151;
-import p035.C6337;
-import p193.C7823;
-import p251.C8173;
-import p257.C8194;
-import p257.C8204;
-import p324.C8741;
-import p342.RunnableC8816;
-import p352.C8869;
+import p010.AbstractC6154;
+import p035.C6341;
+import p144.C7546;
+import p193.C7827;
+import p257.C8197;
+import p257.C8207;
+import p324.C8744;
+import p342.RunnableC8820;
+import p352.C8873;
 import top.suzhelan.qstory.entity.Notice;
 
 /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.view.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C5546 implements InterfaceC3749 {
 
@@ -41,48 +41,48 @@ public final /* synthetic */ class C5546 implements InterfaceC3749 {
     @Override // com.kongzue.dialogx.interfaces.InterfaceC3749
     public final boolean onClick(AbstractC3737 abstractC3737, View view) {
         int i = this.f15309;
-        int i2 = 12;
+        int i2 = 14;
         Object obj = this.f15307;
         Object obj2 = this.f15308;
         switch (i) {
             case 0:
                 break;
             case 1:
-                ((C6337) obj2).f17464.m14638(Integer.valueOf(((Notice) obj).getVersion()), AbstractC3056.m6668(-3540417400944217779L));
+                ((C6341) obj2).f17466.m14640(Integer.valueOf(((Notice) obj).getVersion()), AbstractC3056.m6668(-3937676693377123751L));
                 break;
             case 2:
                 C0916 c0916 = (C0916) obj;
-                File file = new File(((C8741) obj2).f24647);
+                File file = new File(((C8744) obj2).f24649);
                 if (file.exists() && file.delete()) {
-                    AbstractC6151.m11561(AbstractC3056.m6668(-3540561853579284147L));
+                    AbstractC6154.m11561(AbstractC3056.m6668(-3937830560580502951L));
                     c0916.invoke();
                 }
                 break;
             case 3:
-                C8869 c8869 = (C8869) obj2;
+                C8873 c8873 = (C8873) obj2;
                 List list = (List) obj;
-                ((C8204) abstractC3737).m13712();
-                C8204 c8204 = c8869.f25007;
-                if (c8204 != null) {
-                    c8204.m13712();
+                ((C8207) abstractC3737).m13713();
+                C8207 c8207 = c8873.f25010;
+                if (c8207 != null) {
+                    c8207.m13713();
                 }
-                C8194 c8194M13690 = C8194.m13690(AbstractC3056.m6668(-3540767346289561267L) + list.size() + AbstractC3056.m6668(-3540767299044921011L), 0.0f);
-                c8194M13690.f22575 = new C8173(i2);
-                c8194M13690.m13693();
-                new Thread(new RunnableC8816(list, 4, c8869)).start();
+                C8197 c8197M13691 = C8197.m13691(AbstractC3056.m6668(-3937327942032688551L) + list.size() + AbstractC3056.m6668(-3937327954917590439L), 0.0f);
+                c8197M13691.f22576 = new C7546(i2);
+                c8197M13691.m13694();
+                new Thread(new RunnableC8820(list, 4, c8873)).start();
                 break;
             default:
-                C7823 c7823 = (C7823) obj2;
+                C7827 c7827 = (C7827) obj2;
                 List list2 = (List) obj;
-                ((C8204) abstractC3737).m13712();
-                C8204 c82042 = (C8204) c7823.f21367;
-                if (c82042 != null) {
-                    c82042.m13712();
+                ((C8207) abstractC3737).m13713();
+                C8207 c82072 = (C8207) c7827.f21369;
+                if (c82072 != null) {
+                    c82072.m13713();
                 }
-                C8194 c8194M136902 = C8194.m13690(AbstractC3056.m6668(-3540767835915833011L) + list2.size() + AbstractC3056.m6668(-3540767299044921011L), 0.0f);
-                c8194M136902.f22575 = new C8173(i2);
-                c8194M136902.m13693();
-                new Thread(new RunnableC8816(list2, 6, c7823)).start();
+                C8197 c8197M136912 = C8197.m13691(AbstractC3056.m6668(-3937327297787594151L) + list2.size() + AbstractC3056.m6668(-3937327954917590439L), 0.0f);
+                c8197M136912.f22576 = new C7546(i2);
+                c8197M136912.m13694();
+                new Thread(new RunnableC8820(list2, 6, c7827)).start();
                 break;
         }
         return false;

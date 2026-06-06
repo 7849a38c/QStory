@@ -26,15 +26,15 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
-import p124.C7409;
-import p162.AbstractC7648;
-import p199.C7858;
+import p124.C7412;
+import p162.AbstractC7652;
 import p199.C7862;
-import p199.C7865;
-import p253.AbstractC8186;
-import p314.AbstractC8666;
+import p199.C7866;
+import p199.C7869;
+import p253.AbstractC8189;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
 
@@ -94,21 +94,21 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
         SparseArray sparseArray = new SparseArray();
         this.f10811 = sparseArray;
         this.f10807 = new float[]{0.0f, 0.9f, 1.0f};
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24431, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24433, R.attr.materialClockStyle, R.style.Widget_MaterialComponents_TimePicker_Clock);
         Resources resources = getResources();
         int i = 1;
-        ColorStateList colorStateListM13677 = AbstractC8186.m13677(context, typedArrayObtainStyledAttributes, 1);
-        this.f10815 = colorStateListM13677;
+        ColorStateList colorStateListM13678 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 1);
+        this.f10815 = colorStateListM13678;
         LayoutInflater.from(context).inflate(R.layout.material_clockface_view, (ViewGroup) this, true);
         ClockHandView clockHandView = (ClockHandView) findViewById(R.id.material_clock_hand);
         this.f10813 = clockHandView;
         this.f10803 = resources.getDimensionPixelSize(R.dimen.material_clock_hand_padding);
-        int colorForState = colorStateListM13677.getColorForState(new int[]{android.R.attr.state_selected}, colorStateListM13677.getDefaultColor());
-        this.f10806 = new int[]{colorForState, colorForState, colorStateListM13677.getDefaultColor()};
+        int colorForState = colorStateListM13678.getColorForState(new int[]{android.R.attr.state_selected}, colorStateListM13678.getDefaultColor());
+        this.f10806 = new int[]{colorForState, colorForState, colorStateListM13678.getDefaultColor()};
         clockHandView.addOnRotateListener(this);
-        int defaultColor = AbstractC7648.m12877(context, R.color.material_timepicker_clockface).getDefaultColor();
-        ColorStateList colorStateListM136772 = AbstractC8186.m13677(context, typedArrayObtainStyledAttributes, 0);
-        setBackgroundColor(colorStateListM136772 != null ? colorStateListM136772.getDefaultColor() : defaultColor);
+        int defaultColor = AbstractC7652.m12890(context, R.color.material_timepicker_clockface).getDefaultColor();
+        ColorStateList colorStateListM136782 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 0);
+        setBackgroundColor(colorStateListM136782 != null ? colorStateListM136782.getDefaultColor() : defaultColor);
         typedArrayObtainStyledAttributes.recycle();
         setOutlineProvider(new C1521(4));
         setFocusable(true);
@@ -154,7 +154,7 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7409.m12617(1, this.f10800.length, 1).f20103);
+        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7412.m12616(1, this.f10800.length, 1).f20104);
     }
 
     @Override // android.view.View, android.view.KeyEvent.Callback
@@ -294,8 +294,8 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
     @Override // com.google.android.material.timepicker.AbstractC3215
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
     public final void mo7294() {
-        C7858 c7858 = new C7858();
-        c7858.m13180(this);
+        C7862 c7862 = new C7862();
+        c7862.m13193(this);
         HashMap map = new HashMap();
         for (int i = 0; i < getChildCount(); i++) {
             View childAt = getChildAt(i);
@@ -322,18 +322,18 @@ class ClockFaceView extends AbstractC3215 implements InterfaceC3212 {
             while (it.hasNext()) {
                 int id = ((View) it.next()).getId();
                 Integer numValueOf = Integer.valueOf(id);
-                HashMap map2 = c7858.f21533;
+                HashMap map2 = c7862.f21535;
                 if (!map2.containsKey(numValueOf)) {
-                    map2.put(Integer.valueOf(id), new C7865());
+                    map2.put(Integer.valueOf(id), new C7869());
                 }
-                C7862 c7862 = ((C7865) map2.get(Integer.valueOf(id))).f21641;
-                c7862.f21566 = R.id.circle_center;
-                c7862.f21565 = iRound;
-                c7862.f21564 = size;
+                C7866 c7866 = ((C7869) map2.get(Integer.valueOf(id))).f21643;
+                c7866.f21568 = R.id.circle_center;
+                c7866.f21567 = iRound;
+                c7866.f21566 = size;
                 size += 360.0f / list.size();
             }
         }
-        c7858.m13181(this);
+        c7862.m13194(this);
         setConstraintSet(null);
         requestLayout();
         int i3 = 0;

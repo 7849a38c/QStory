@@ -14,12 +14,12 @@ import java.net.MalformedURLException;
 import java.net.URISyntaxException;
 import java.net.URL;
 import java.util.Map;
-import p222.AbstractC7981;
-import p222.C7977;
-import p228.C8032;
+import p222.AbstractC7985;
+import p222.C7981;
+import p228.C8036;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2969 implements InterfaceC2961 {
 
@@ -36,10 +36,10 @@ public final class C2969 implements InterfaceC2961 {
     public HttpURLConnection f9389;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C8032 f9390;
+    public final C8036 f9390;
 
-    public C2969(C8032 c8032, int i) {
-        this.f9390 = c8032;
+    public C2969(C8036 c8036, int i) {
+        this.f9390 = c8036;
         this.f9388 = i;
     }
 
@@ -98,7 +98,7 @@ public final class C2969 implements InterfaceC2961 {
                     HttpURLConnection httpURLConnection2 = this.f9389;
                     try {
                         if (TextUtils.isEmpty(httpURLConnection2.getContentEncoding())) {
-                            this.f9387 = new C7977(httpURLConnection2.getInputStream(), httpURLConnection2.getContentLength());
+                            this.f9387 = new C7981(httpURLConnection2.getInputStream(), httpURLConnection2.getContentLength());
                         } else {
                             if (Log.isLoggable("HttpUrlFetcher", 3)) {
                                 Log.d("HttpUrlFetcher", "Got non empty content encoding: " + httpURLConnection2.getContentEncoding());
@@ -142,14 +142,14 @@ public final class C2969 implements InterfaceC2961 {
     @Override // com.bumptech.glide.load.data.InterfaceC2961
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
     public final void mo6372(Priority priority, InterfaceC2962 interfaceC2962) {
-        C8032 c8032 = this.f9390;
-        int i = AbstractC7981.f22065;
+        C8036 c8036 = this.f9390;
+        int i = AbstractC7985.f22067;
         long jElapsedRealtimeNanos = SystemClock.elapsedRealtimeNanos();
         try {
             try {
-                interfaceC2962.mo6376(m6384(c8032.m13480(), 0, null, c8032.f22194.mo13487()));
+                interfaceC2962.mo6376(m6384(c8036.m13492(), 0, null, c8036.f22196.mo13499()));
                 if (Log.isLoggable("HttpUrlFetcher", 2)) {
-                    Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7981.m13427(jElapsedRealtimeNanos));
+                    Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7985.m13439(jElapsedRealtimeNanos));
                 }
             } catch (IOException e) {
                 if (Log.isLoggable("HttpUrlFetcher", 3)) {
@@ -157,12 +157,12 @@ public final class C2969 implements InterfaceC2961 {
                 }
                 interfaceC2962.mo6377(e);
                 if (Log.isLoggable("HttpUrlFetcher", 2)) {
-                    Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7981.m13427(jElapsedRealtimeNanos));
+                    Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7985.m13439(jElapsedRealtimeNanos));
                 }
             }
         } catch (Throwable th) {
             if (Log.isLoggable("HttpUrlFetcher", 2)) {
-                Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7981.m13427(jElapsedRealtimeNanos));
+                Log.v("HttpUrlFetcher", "Finished http url fetcher fetch in " + AbstractC7985.m13439(jElapsedRealtimeNanos));
             }
             throw th;
         }

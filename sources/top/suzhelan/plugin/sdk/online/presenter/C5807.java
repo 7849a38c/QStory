@@ -8,11 +8,11 @@ import kotlin.coroutines.AbstractC4358;
 import kotlin.coroutines.InterfaceC4359;
 import kotlinx.coroutines.C5432;
 import kotlinx.coroutines.InterfaceC5403;
-import top.suzhelan.qstory.hook.item.C5944;
-import top.suzhelan.sticker.sdk.presenter.C5976;
+import top.suzhelan.qstory.hook.item.C5951;
+import top.suzhelan.sticker.sdk.presenter.C5979;
 
 /* JADX INFO: renamed from: top.suzhelan.plugin.sdk.online.presenter.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5807 extends AbstractC4358 implements InterfaceC5403 {
 
@@ -56,12 +56,12 @@ public final class C5807 extends AbstractC4358 implements InterfaceC5403 {
                 }
                 break;
             case 3:
-                ((C5944) obj).getExceptionCollectionToolInstance().m11799(th);
+                ((C5951) obj).getExceptionCollectionToolInstance().m11804(th);
                 break;
             default:
-                C5976 c5976 = (C5976) obj;
-                if (!c5976.f16294) {
-                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(8, c5976, th, false));
+                C5979 c5979 = (C5979) obj;
+                if (!c5979.f16295) {
+                    new Handler(Looper.getMainLooper()).post(new RunnableC3741(8, c5979, th, false));
                     Log.e("StickerPresenter", "exceptionHandler", th);
                 }
                 break;
@@ -81,14 +81,14 @@ public final class C5807 extends AbstractC4358 implements InterfaceC5403 {
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5976 c5976) {
+    public C5807(C5979 c5979) {
         super(C5432.f15082);
-        this.f15928 = c5976;
+        this.f15928 = c5979;
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C5807(C5944 c5944) {
+    public C5807(C5951 c5951) {
         super(C5432.f15082);
-        this.f15928 = c5944;
+        this.f15928 = c5951;
     }
 }

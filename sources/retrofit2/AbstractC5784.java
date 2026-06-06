@@ -19,11 +19,11 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlinx.coroutines.C5443;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: retrofit2.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5784 {
 
@@ -37,7 +37,7 @@ public abstract class AbstractC5784 {
     public static final Type[] f15880 = new Type[0];
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static Type m11117(Class cls, Class cls2, Type type) {
+    public static Type m11118(Class cls, Class cls2, Type type) {
         if (cls2 == cls) {
             return type;
         }
@@ -50,7 +50,7 @@ public abstract class AbstractC5784 {
                     return cls.getGenericInterfaces()[i];
                 }
                 if (cls2.isAssignableFrom(cls3)) {
-                    return m11117(interfaces[i], cls2, cls.getGenericInterfaces()[i]);
+                    return m11118(interfaces[i], cls2, cls.getGenericInterfaces()[i]);
                 }
             }
         }
@@ -61,7 +61,7 @@ public abstract class AbstractC5784 {
                     return cls.getGenericSuperclass();
                 }
                 if (cls2.isAssignableFrom(superclass)) {
-                    return m11117(superclass, cls2, cls.getGenericSuperclass());
+                    return m11118(superclass, cls2, cls.getGenericSuperclass());
                 }
                 cls = superclass;
             }
@@ -70,7 +70,7 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static boolean m11118(Type type, Type type2) {
+    public static boolean m11119(Type type, Type type2) {
         if (type == type2) {
             return true;
         }
@@ -89,7 +89,7 @@ public abstract class AbstractC5784 {
         }
         if (type instanceof GenericArrayType) {
             if (type2 instanceof GenericArrayType) {
-                return m11118(((GenericArrayType) type).getGenericComponentType(), ((GenericArrayType) type2).getGenericComponentType());
+                return m11119(((GenericArrayType) type).getGenericComponentType(), ((GenericArrayType) type2).getGenericComponentType());
             }
             return false;
         }
@@ -110,47 +110,47 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static void m11119(Type type) {
+    public static void m11120(Type type) {
         if ((type instanceof Class) && ((Class) type).isPrimitive()) {
-            C5880.m11226();
+            C5919.m11245();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final Object m11120(InterfaceC5777 interfaceC5777, InterfaceC4356 interfaceC4356) {
+    public static final Object m11121(InterfaceC5777 interfaceC5777, InterfaceC4356 interfaceC4356) {
         C5443 c5443 = new C5443(1, AbstractC3054.m6602(interfaceC4356));
         c5443.m10539();
         c5443.m10537(new C5786(interfaceC5777, 1));
-        interfaceC5777.mo11105(new C5787(c5443, 1));
+        interfaceC5777.mo11106(new C5787(c5443, 1));
         Object objM10536 = c5443.m10536();
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         return objM10536;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Object m11121(InterfaceC5777 interfaceC5777, InterfaceC4356 interfaceC4356) {
+    public static final Object m11122(InterfaceC5777 interfaceC5777, InterfaceC4356 interfaceC4356) {
         C5443 c5443 = new C5443(1, AbstractC3054.m6602(interfaceC4356));
         c5443.m10539();
         c5443.m10537(new C5786(interfaceC5777, 0));
-        interfaceC5777.mo11105(new C5787(c5443, 0));
+        interfaceC5777.mo11106(new C5787(c5443, 0));
         Object objM10536 = c5443.m10536();
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         return objM10536;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public static String m11122(Type type) {
+    public static String m11123(Type type) {
         return type instanceof Class ? ((Class) type).getName() : type.toString();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static IllegalArgumentException m11123(Method method, int i, String str, Object... objArr) {
-        return m11124(method, null, str + " (" + AbstractC5760.f15813.mo11099(method, i) + ")", objArr);
+    public static IllegalArgumentException m11124(Method method, int i, String str, Object... objArr) {
+        return m11125(method, null, str + " (" + AbstractC5760.f15813.mo11100(method, i) + ")", objArr);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static IllegalArgumentException m11124(Method method, Exception exc, String str, Object... objArr) {
-        StringBuilder sbM11553 = AbstractC6133.m11553(String.format(str, objArr), "\n    for method ");
+    public static IllegalArgumentException m11125(Method method, Exception exc, String str, Object... objArr) {
+        StringBuilder sbM11553 = AbstractC6136.m11553(String.format(str, objArr), "\n    for method ");
         sbM11553.append(method.getDeclaringClass().getSimpleName());
         sbM11553.append(".");
         sbM11553.append(method.getName());
@@ -163,7 +163,7 @@ public abstract class AbstractC5784 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final kotlin.coroutines.intrinsics.CoroutineSingletons m11125(java.lang.Throwable r6, kotlin.coroutines.InterfaceC4356 r7) {
+    public static final kotlin.coroutines.intrinsics.CoroutineSingletons m11126(java.lang.Throwable r6, kotlin.coroutines.InterfaceC4356 r7) {
         /*
             boolean r0 = r7 instanceof retrofit2.KotlinExtensions$suspendAndThrow$1
             if (r0 == 0) goto L13
@@ -188,7 +188,7 @@ public abstract class AbstractC5784 {
             r6 = 0
             if (r2 == r3) goto L2a
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r6
         L2a:
             java.lang.Object r0 = r0.L$0
@@ -209,11 +209,11 @@ public abstract class AbstractC5784 {
             r7.mo3448(r2, r3)
             return r1
         */
-        throw new UnsupportedOperationException("Method not decompiled: retrofit2.AbstractC5784.m11125(java.lang.Throwable, kotlin.coroutines.飘花落叶言子楪世哲苏兰):kotlin.coroutines.intrinsics.CoroutineSingletons");
+        throw new UnsupportedOperationException("Method not decompiled: retrofit2.AbstractC5784.m11126(java.lang.Throwable, kotlin.coroutines.飘花落叶言子楪世哲苏兰):kotlin.coroutines.intrinsics.CoroutineSingletons");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static void m11126(Throwable th) {
+    public static void m11127(Throwable th) {
         if (th instanceof VirtualMachineError) {
             throw ((VirtualMachineError) th);
         }
@@ -226,8 +226,8 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public static IllegalArgumentException m11127(Method method, Exception exc, int i, String str, Object... objArr) {
-        return m11124(method, exc, str + " (" + AbstractC5760.f15813.mo11099(method, i) + ")", objArr);
+    public static IllegalArgumentException m11128(Method method, Exception exc, int i, String str, Object... objArr) {
+        return m11125(method, exc, str + " (" + AbstractC5760.f15813.mo11100(method, i) + ")", objArr);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:21:0x003e  */
@@ -236,16 +236,16 @@ public abstract class AbstractC5784 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static java.lang.reflect.Type m11128(java.lang.Class r8, java.lang.reflect.Type r9, java.lang.reflect.Type r10) {
+    public static java.lang.reflect.Type m11129(java.lang.Class r8, java.lang.reflect.Type r9, java.lang.reflect.Type r10) {
         /*
             Method dump skipped, instruction units count: 255
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: retrofit2.AbstractC5784.m11128(java.lang.Class, java.lang.reflect.Type, java.lang.reflect.Type):java.lang.reflect.Type");
+        throw new UnsupportedOperationException("Method not decompiled: retrofit2.AbstractC5784.m11129(java.lang.Class, java.lang.reflect.Type, java.lang.reflect.Type):java.lang.reflect.Type");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static Class m11129(Type type) {
+    public static Class m11130(Type type) {
         Objects.requireNonNull(type, "type == null");
         if (type instanceof Class) {
             return (Class) type;
@@ -255,26 +255,26 @@ public abstract class AbstractC5784 {
             if (rawType instanceof Class) {
                 return (Class) rawType;
             }
-            C5880.m11226();
+            C5919.m11245();
             return null;
         }
         if (type instanceof GenericArrayType) {
-            return Array.newInstance((Class<?>) m11129(((GenericArrayType) type).getGenericComponentType()), 0).getClass();
+            return Array.newInstance((Class<?>) m11130(((GenericArrayType) type).getGenericComponentType()), 0).getClass();
         }
         if (type instanceof TypeVariable) {
             return Object.class;
         }
         if (type instanceof WildcardType) {
-            return m11129(((WildcardType) type).getUpperBounds()[0]);
+            return m11130(((WildcardType) type).getUpperBounds()[0]);
         }
         StringBuilder sb = new StringBuilder("Expected a Class, ParameterizedType, or GenericArrayType, but <");
         sb.append(type);
-        C5553.m10818(sb, "> is of type ", type.getClass().getName());
+        C5553.m10819(sb, "> is of type ", type.getClass().getName());
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static Type m11130(int i, ParameterizedType parameterizedType) {
+    public static Type m11131(int i, ParameterizedType parameterizedType) {
         Type[] actualTypeArguments = parameterizedType.getActualTypeArguments();
         if (i >= 0 && i < actualTypeArguments.length) {
             Type type = actualTypeArguments[i];
@@ -288,7 +288,7 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static Object m11131(Method method, Class cls, Object obj, Object[] objArr) throws NoSuchMethodException {
+    public static Object m11132(Method method, Class cls, Object obj, Object[] objArr) throws NoSuchMethodException {
         Constructor declaredConstructor = f15878;
         if (declaredConstructor == null) {
             declaredConstructor = MethodHandles.Lookup.class.getDeclaredConstructor(Class.class, Integer.TYPE);
@@ -299,7 +299,7 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static boolean m11132(Annotation[] annotationArr, Class cls) {
+    public static boolean m11133(Annotation[] annotationArr, Class cls) {
         for (Annotation annotation : annotationArr) {
             if (cls.isInstance(annotation)) {
                 return true;
@@ -309,31 +309,31 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static Type m11133(Class cls, Type type) {
+    public static Type m11134(Class cls, Type type) {
         if (Map.class.isAssignableFrom(cls)) {
-            return m11128(cls, type, m11117(cls, Map.class, type));
+            return m11129(cls, type, m11118(cls, Map.class, type));
         }
-        C5880.m11226();
+        C5919.m11245();
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static boolean m11134(Type type) {
+    public static boolean m11135(Type type) {
         if (type instanceof Class) {
             return false;
         }
         if (!(type instanceof ParameterizedType)) {
             if (type instanceof GenericArrayType) {
-                return m11134(((GenericArrayType) type).getGenericComponentType());
+                return m11135(((GenericArrayType) type).getGenericComponentType());
             }
             if ((type instanceof TypeVariable) || (type instanceof WildcardType)) {
                 return true;
             }
-            C5553.m10816("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
+            C5553.m10817("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
             return false;
         }
         for (Type type2 : ((ParameterizedType) type).getActualTypeArguments()) {
-            if (m11134(type2)) {
+            if (m11135(type2)) {
                 return true;
             }
         }
@@ -341,5 +341,5 @@ public abstract class AbstractC5784 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public abstract void mo11093(C5758 c5758, Object obj);
+    public abstract void mo11094(C5758 c5758, Object obj);
 }

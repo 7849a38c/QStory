@@ -1,11 +1,11 @@
 package androidx.compose.animation.core;
 
 import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6084;
-import p052.InterfaceC6554;
+import p000.AbstractC6087;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.animation.core.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0342 implements InterfaceC0327 {
 
@@ -41,7 +41,7 @@ public final class C0342 implements InterfaceC0327 {
         AbstractC0343 abstractC03432 = (AbstractC0343) interfaceC0358.mo1061().invoke(obj);
         this.f1158 = abstractC03432;
         this.f1157 = AbstractC0330.m1025(abstractC0343);
-        InterfaceC6554 interfaceC6554Mo1060 = interfaceC0358.mo1060();
+        InterfaceC6557 interfaceC6557Mo1060 = interfaceC0358.mo1060();
         if (c0326.f1099 == null) {
             c0326.f1099 = abstractC03432.mo1038();
         }
@@ -60,7 +60,7 @@ public final class C0342 implements InterfaceC0327 {
                     AbstractC4394.m8918("targetVector");
                     throw null;
                 }
-                this.f1163 = interfaceC6554Mo1060.invoke(abstractC03434);
+                this.f1163 = interfaceC6557Mo1060.invoke(abstractC03434);
                 if (c0326.f1100 == null) {
                     c0326.f1100 = abstractC03432.mo1038();
                 }
@@ -83,7 +83,7 @@ public final class C0342 implements InterfaceC0327 {
                     AbstractC0343 abstractC03436 = this.f1156;
                     float fMo1040 = abstractC03436.mo1040(i3);
                     float f = this.f1161.f1098;
-                    abstractC03436.mo1036(AbstractC6084.m11419(fMo1040, -f, f), i3);
+                    abstractC03436.mo1036(AbstractC6087.m11419(fMo1040, -f, f), i3);
                 }
                 return;
             }
@@ -102,7 +102,7 @@ public final class C0342 implements InterfaceC0327 {
         if (m999(j)) {
             return this.f1163;
         }
-        InterfaceC6554 interfaceC6554Mo1060 = this.f1160.mo1060();
+        InterfaceC6557 interfaceC6557Mo1060 = this.f1160.mo1060();
         C0326 c0326 = this.f1161;
         AbstractC0343 abstractC0343 = c0326.f1101;
         AbstractC0343 abstractC03432 = this.f1158;
@@ -120,7 +120,7 @@ public final class C0342 implements InterfaceC0327 {
             AbstractC0343 abstractC03434 = c0326.f1101;
             if (i >= iMo1039) {
                 if (abstractC03434 != null) {
-                    return interfaceC6554Mo1060.invoke(abstractC03434);
+                    return interfaceC6557Mo1060.invoke(abstractC03434);
                 }
                 AbstractC4394.m8918("valueVector");
                 throw null;

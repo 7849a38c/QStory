@@ -9,10 +9,10 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.jar.asm.Opcodes;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\u0082\b\u0018\u00002\b\u0012\u0004\u0012\u00020\u00020\u0001¨\u0006\u0003"}, d2 = {"Landroidx/compose/ui/graphics/飘花落叶言子世楪哲苏兰;", "Landroidx/compose/ui/node/飘花落叶言子世兰哲楪苏;", "Landroidx/compose/ui/graphics/飘花落叶言子世兰苏楪哲;", "ui"}, k = 1, mv = {2, 1, 0}, xi = 48)
 final /* data */ class C1582 extends AbstractC1736 {
@@ -103,9 +103,9 @@ final /* data */ class C1582 extends AbstractC1736 {
         c1572.f4621 = this.f4665;
         c1572.f4624 = this.f4666;
         c1572.f4623 = 3;
-        InterfaceC6554 interfaceC6554 = c1572.f4620;
+        InterfaceC6557 interfaceC6557 = c1572.f4620;
         if (c1572.f6291.f6278 && (abstractC1794 = AbstractC1785.m3338(c1572, 2).f5256) != null) {
-            abstractC1794.m3401(interfaceC6554, true);
+            abstractC1794.m3401(interfaceC6557, true);
         }
     }
 
@@ -124,7 +124,7 @@ final /* data */ class C1582 extends AbstractC1736 {
         c1572.f4621 = this.f4665;
         c1572.f4624 = this.f4666;
         c1572.f4623 = 3;
-        c1572.f4620 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$layerBlock$1
+        c1572.f4620 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$layerBlock$1
             {
                 super(1);
             }
@@ -162,7 +162,7 @@ final /* data */ class C1582 extends AbstractC1736 {
                 c15722.getClass();
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1580) obj);
                 return C5175.f14739;

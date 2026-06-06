@@ -9,12 +9,12 @@ import android.widget.RelativeLayout;
 import androidx.fragment.app.AbstractC2313;
 import androidx.fragment.app.AbstractComponentCallbacksC2338;
 import com.kongzue.dialogx.DialogX$IMPL_MODE;
-import p033.AbstractC6321;
-import p053.AbstractC6557;
-import p261.AbstractC8244;
+import p033.AbstractC6325;
+import p053.AbstractC6560;
+import p261.AbstractC8247;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.interfaces.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3748 {
     View customView;
@@ -29,11 +29,11 @@ public abstract class AbstractC3748 {
 
     public AbstractC3748(int i) {
         if (AbstractC3737.m8045() == null) {
-            AbstractC6321 abstractC6321 = AbstractC8244.f22822;
+            AbstractC6325 abstractC6325 = AbstractC8247.f22824;
             Log.e(">>>", "DialogX.init: 初始化异常，context 为 null 或未初始化，详情请查看 https://github.com/kongzue/DialogX/wiki");
         } else {
             this.layoutResId = i;
-            this.customView = AbstractC6557.m12029(AbstractC3737.m8045()).inflate(i, (ViewGroup) new RelativeLayout(AbstractC3737.m8045()), false);
+            this.customView = AbstractC6560.m12028(AbstractC3737.m8045()).inflate(i, (ViewGroup) new RelativeLayout(AbstractC3737.m8045()), false);
         }
     }
 
@@ -84,7 +84,7 @@ public abstract class AbstractC3748 {
 
     public View getCustomView() {
         if (this.customView == null) {
-            this.customView = AbstractC6557.m12029(AbstractC3737.m8045()).inflate(this.layoutResId, (ViewGroup) new RelativeLayout(AbstractC3737.m8045()), false);
+            this.customView = AbstractC6560.m12028(AbstractC3737.m8045()).inflate(this.layoutResId, (ViewGroup) new RelativeLayout(AbstractC3737.m8045()), false);
         }
         return this.customView;
     }

@@ -7,9 +7,9 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.Arrays;
 import java.util.stream.IntStream;
-import p281.C8368;
+import p281.C8371;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class BshMethod implements Serializable, Cloneable, InterfaceC2656 {
     private static final long serialVersionUID = 1;
@@ -275,11 +275,11 @@ public class BshMethod implements Serializable, Cloneable, InterfaceC2656 {
         try {
             Object[] objArr2 = AbstractC2666.f8000;
             if (Modifier.isStatic(abstractC2624.getModifiers())) {
-                C8368 c8368 = Interpreter.mainSecurityGuard;
+                C8371 c8371 = Interpreter.mainSecurityGuard;
                 AbstractC2624 abstractC26242 = this.javaMethod;
-                c8368.m13853(abstractC26242.f7883, abstractC26242.f7878, objArr);
+                c8371.m13855(abstractC26242.f7883, abstractC26242.f7878, objArr);
             } else {
-                Interpreter.mainSecurityGuard.m13854(this.javaObject, this.javaMethod.f7878, objArr);
+                Interpreter.mainSecurityGuard.m13856(this.javaObject, this.javaMethod.f7878, objArr);
             }
             return this.javaMethod.mo5272(this.javaObject, objArr);
         } catch (ReflectError e) {

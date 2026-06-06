@@ -2,10 +2,10 @@ package androidx.core.view;
 
 import android.view.View;
 import android.view.WindowInsets;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲苏世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2236 extends C2237 {
 
@@ -24,14 +24,14 @@ public class C2236 extends C2237 {
 
     @Override // androidx.core.view.C2241, androidx.core.view.C2222, androidx.core.view.C2238
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public C7660 mo4042(int i) {
-        return C7660.m12896(this.f6507.getInsets(AbstractC2224.m4051(i)));
+    public C7664 mo4042(int i) {
+        return C7664.m12909(this.f6507.getInsets(AbstractC2224.m4051(i)));
     }
 
     @Override // androidx.core.view.C2241, androidx.core.view.C2222, androidx.core.view.C2238
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public C7660 mo4043(int i) {
-        return C7660.m12896(this.f6507.getInsetsIgnoringVisibility(AbstractC2224.m4051(i)));
+    public C7664 mo4043(int i) {
+        return C7664.m12909(this.f6507.getInsetsIgnoringVisibility(AbstractC2224.m4051(i)));
     }
 
     public C2236(C2225 c2225, C2236 c2236) {

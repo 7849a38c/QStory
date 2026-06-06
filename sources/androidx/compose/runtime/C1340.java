@@ -9,10 +9,10 @@ import androidx.compose.runtime.internal.C1245;
 import androidx.compose.runtime.internal.C1251;
 import androidx.compose.ui.node.C1778;
 import kotlin.jvm.internal.AbstractC4387;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1340 implements InterfaceC1356 {
 
@@ -139,7 +139,7 @@ public final class C1340 implements InterfaceC1356 {
                             objM880.getClass();
                             AbstractC4387.m8898(2, objM880);
                             i4 += 2;
-                            c1778.mo948(c0244.m880(i11), (InterfaceC6550) objM880);
+                            c1778.mo948(c0244.m880(i11), (InterfaceC6553) objM880);
                             i3 = i5;
                             break;
                         case 8:
@@ -200,10 +200,10 @@ public final class C1340 implements InterfaceC1356 {
 
     @Override // androidx.compose.runtime.InterfaceC1356
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public void mo948(Object obj, InterfaceC6550 interfaceC6550) {
+    public void mo948(Object obj, InterfaceC6553 interfaceC6553) {
         ((C0247) this.f3902).m794(7);
         C0244 c0244 = (C0244) this.f3900;
-        c0244.m774(interfaceC6550);
+        c0244.m774(interfaceC6553);
         c0244.m774(obj);
     }
 

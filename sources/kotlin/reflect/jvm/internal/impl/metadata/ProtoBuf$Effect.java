@@ -16,12 +16,12 @@ import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4699;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4721;
 import kotlin.reflect.jvm.internal.impl.protobuf.InterfaceC4722;
 import kotlin.reflect.jvm.internal.impl.protobuf.InvalidProtocolBufferException;
-import p071.C6913;
+import p071.C6916;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ProtoBuf$Effect extends GeneratedMessageLite implements InterfaceC4699 {
-    public static InterfaceC4698 PARSER = new C6913(9);
+    public static InterfaceC4698 PARSER = new C6916(9);
     private static final ProtoBuf$Effect defaultInstance;
     private int bitField0_;
     private ProtoBuf$Expression conclusionOfConditionalEffect_;
@@ -33,7 +33,7 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
     private int memoizedSerializedSize;
     private final AbstractC4709 unknownFields;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EffectConditionKind implements InterfaceC4721 {
         CONCLUSION_CONDITION(0, 0),
         RETURNS_CONDITION(1, 1),
@@ -65,7 +65,7 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EffectType implements InterfaceC4721 {
         RETURNS_CONSTANT(0, 0),
         CALLS(1, 1),
@@ -97,7 +97,7 @@ public final class ProtoBuf$Effect extends GeneratedMessageLite implements Inter
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum InvocationKind implements InterfaceC4721 {
         AT_MOST_ONCE(0, 0),
         EXACTLY_ONCE(1, 1),

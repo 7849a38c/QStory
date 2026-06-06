@@ -1,10 +1,10 @@
 package androidx.lifecycle;
 
 import kotlinx.coroutines.InterfaceC5451;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2400 {
 
@@ -49,7 +49,7 @@ public final class C2400 {
                 }
                 if (c24112.f7050) {
                     if (c24112.f7048) {
-                        C5880.m11233("Cannot resume a finished dispatcher");
+                        C5919.m11250("Cannot resume a finished dispatcher");
                     } else {
                         c24112.f7050 = false;
                         c24112.m4505();

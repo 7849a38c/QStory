@@ -2,13 +2,13 @@ package kotlin.time;
 
 import com.google.protobuf.DescriptorProtos$Edition;
 import io.ktor.util.C4210;
-import p000.AbstractC6084;
-import p007.AbstractC6133;
-import p052.InterfaceC6554;
-import p305.C8628;
+import p000.AbstractC6087;
+import p007.AbstractC6136;
+import p052.InterfaceC6557;
+import p305.C8631;
 
 /* JADX INFO: renamed from: kotlin.time.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5159 {
 
@@ -25,9 +25,9 @@ public abstract class AbstractC5159 {
     public static final int[] f14719 = {1, 2, 4, 5, 7, 8};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C5158 m10193(String str, String str2, int i, InterfaceC6554 interfaceC6554) {
+    public static final C5158 m10193(String str, String str2, int i, InterfaceC6557 interfaceC6557) {
         char cCharAt = str.charAt(i);
-        if (((Boolean) interfaceC6554.invoke(Character.valueOf(cCharAt))).booleanValue()) {
+        if (((Boolean) interfaceC6557.invoke(Character.valueOf(cCharAt))).booleanValue()) {
             return null;
         }
         return m10200(str, "Expected " + str2 + ", but got '" + cCharAt + "' at position " + i);
@@ -35,7 +35,7 @@ public abstract class AbstractC5159 {
 
     /* JADX WARN: Code restructure failed: missing block: B:170:0x029e, code lost:
     
-        top.suzhelan.qstory.hook.item.C5880.m11230("");
+        top.suzhelan.qstory.hook.item.C5919.m11249("");
      */
     /* JADX WARN: Code restructure failed: missing block: B:171:0x02a1, code lost:
     
@@ -155,7 +155,7 @@ public abstract class AbstractC5159 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static final long m10198(long j, long j2) {
         if (j != 4611686018427387903L && j != -4611686018427387903L) {
-            return (j2 == 4611686018427387903L || j2 == -4611686018427387903L) ? j2 : AbstractC6084.m11417(j + j2);
+            return (j2 == 4611686018427387903L || j2 == -4611686018427387903L) ? j2 : AbstractC6087.m11417(j + j2);
         }
         if ((-4611686018427387903L >= j2 || j2 >= 4611686018427387903L) && (j2 ^ j) < 0) {
             return 9223372036854759646L;
@@ -170,7 +170,7 @@ public abstract class AbstractC5159 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public static final C5158 m10200(String str, String str2) {
-        StringBuilder sbM11553 = AbstractC6133.m11553(str2, " when parsing an Instant from \"");
+        StringBuilder sbM11553 = AbstractC6136.m11553(str2, " when parsing an Instant from \"");
         sbM11553.append(m10201(64, str));
         sbM11553.append('\"');
         return new C5158(sbM11553.toString(), str);
@@ -194,7 +194,7 @@ public abstract class AbstractC5159 {
         DurationUnit durationUnit2 = DurationUnit.NANOSECONDS;
         durationUnit2.getClass();
         long jConvert = durationUnit2.getTimeUnit().convert(j, durationUnit.getTimeUnit());
-        C8628 c8628 = C5156.f14712;
+        C8631 c8631 = C5156.f14712;
         long j2 = jConvert << 1;
         int i2 = AbstractC5155.f14709;
         return j2;
@@ -208,7 +208,7 @@ public abstract class AbstractC5159 {
         long jConvert = durationUnit.getTimeUnit().convert(4611686018426999999L, durationUnit2.getTimeUnit());
         if ((-jConvert) <= j && j <= jConvert) {
             long jConvert2 = durationUnit2.getTimeUnit().convert(j, durationUnit.getTimeUnit());
-            C8628 c8628 = C5156.f14712;
+            C8631 c8631 = C5156.f14712;
             long j2 = jConvert2 << 1;
             int i = AbstractC5155.f14709;
             return j2;
@@ -216,7 +216,7 @@ public abstract class AbstractC5159 {
         DurationUnit durationUnit3 = DurationUnit.MILLISECONDS;
         if (durationUnit.compareTo(durationUnit3) < 0) {
             durationUnit3.getClass();
-            return m10196(AbstractC6084.m11417(durationUnit3.getTimeUnit().convert(j, durationUnit.getTimeUnit())));
+            return m10196(AbstractC6087.m11417(durationUnit3.getTimeUnit().convert(j, durationUnit.getTimeUnit())));
         }
         long jSignum = Long.signum(j);
         if (j < -9223372036854775807L) {

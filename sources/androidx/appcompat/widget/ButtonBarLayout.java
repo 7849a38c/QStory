@@ -8,9 +8,9 @@ import android.widget.LinearLayout;
 import androidx.core.view.AbstractC2270;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ButtonBarLayout extends LinearLayout {
 
@@ -26,7 +26,7 @@ public class ButtonBarLayout extends LinearLayout {
     public ButtonBarLayout(Context context, AttributeSet attributeSet) {
         super(context, attributeSet);
         this.f465 = -1;
-        int[] iArr = AbstractC7768.f21105;
+        int[] iArr = AbstractC7772.f21107;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr);
         AbstractC2270.m4233(this, context, iArr, attributeSet, typedArrayObtainStyledAttributes, 0);
         this.f466 = typedArrayObtainStyledAttributes.getBoolean(0, true);

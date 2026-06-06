@@ -30,16 +30,16 @@ import java.util.BitSet;
 import java.util.HashSet;
 import java.util.Iterator;
 import net.bytebuddy.description.method.MethodDescription;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class EscapeAnalysis {
     private final ArrayList<EscapeSet> latticeValues = new ArrayList<>();
     private final int regCount;
     private final SsaMethod ssaMeth;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class EscapeSet {
         ArrayList<EscapeSet> childSets;
         EscapeState escape;
@@ -58,7 +58,7 @@ public class EscapeAnalysis {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum EscapeState {
         TOP,
         NONE,
@@ -91,7 +91,7 @@ public class EscapeAnalysis {
     }
 
     private SsaInsn getInsnForMove(SsaInsn ssaInsn) {
-        return (SsaInsn) AbstractC6133.m11555(1, this.ssaMeth.getBlocks().get(ssaInsn.getBlock().getPredecessors().nextSetBit(0)).getInsns());
+        return (SsaInsn) AbstractC6136.m11555(1, this.ssaMeth.getBlocks().get(ssaInsn.getBlock().getPredecessors().nextSetBit(0)).getInsns());
     }
 
     private SsaInsn getMoveForInsn(SsaInsn ssaInsn) {

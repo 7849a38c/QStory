@@ -7,11 +7,11 @@ import android.view.View;
 import android.widget.FrameLayout;
 import androidx.core.view.AbstractC2270;
 import java.util.WeakHashMap;
-import p150.AbstractC7578;
-import p169.C7712;
-import p264.InterfaceC8253;
+import p150.AbstractC7582;
+import p169.C7716;
+import p264.InterfaceC8256;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class PhotoViewContainer extends FrameLayout {
 
@@ -31,10 +31,10 @@ public class PhotoViewContainer extends FrameLayout {
     public boolean f11909;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C7712 f11910;
+    public final C7716 f11910;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public AbstractC7578 f11911;
+    public AbstractC7582 f11911;
 
     public PhotoViewContainer(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, 0);
@@ -42,13 +42,13 @@ public class PhotoViewContainer extends FrameLayout {
         this.f11906 = 80;
         C3793 c3793 = new C3793(this, 0);
         this.f11906 = (int) ((80.0f * getContext().getResources().getDisplayMetrics().density) + 0.5f);
-        this.f11910 = new C7712(getContext(), this, c3793);
+        this.f11910 = new C7716(getContext(), this, c3793);
         setBackgroundColor(0);
     }
 
     private View getCurrentImageView() {
-        AbstractC7578 abstractC7578 = this.f11911;
-        FrameLayout frameLayout = (FrameLayout) abstractC7578.getChildAt(abstractC7578.getCurrentItem());
+        AbstractC7582 abstractC7582 = this.f11911;
+        FrameLayout frameLayout = (FrameLayout) abstractC7582.getChildAt(abstractC7582.getCurrentItem());
         if (frameLayout == null) {
             return null;
         }
@@ -58,7 +58,7 @@ public class PhotoViewContainer extends FrameLayout {
     @Override // android.view.View
     public final void computeScroll() {
         super.computeScroll();
-        if (this.f11910.m12975(false)) {
+        if (this.f11910.m12988(false)) {
             WeakHashMap weakHashMap = AbstractC2270.f6593;
             postInvalidateOnAnimation();
         }
@@ -137,17 +137,17 @@ public class PhotoViewContainer extends FrameLayout {
     @Override // android.view.View
     public final void onFinishInflate() {
         super.onFinishInflate();
-        this.f11911 = (AbstractC7578) getChildAt(0);
+        this.f11911 = (AbstractC7582) getChildAt(0);
     }
 
     @Override // android.view.ViewGroup
     public final boolean onInterceptTouchEvent(MotionEvent motionEvent) {
-        boolean zM12984 = this.f11910.m12984(motionEvent);
+        boolean zM12997 = this.f11910.m12997(motionEvent);
         if (motionEvent.getPointerCount() > 1 && motionEvent.getAction() == 2) {
             return false;
         }
         getCurrentImageView();
-        return zM12984 && this.f11909;
+        return zM12997 && this.f11909;
     }
 
     @Override // android.view.View
@@ -162,12 +162,12 @@ public class PhotoViewContainer extends FrameLayout {
             return false;
         }
         try {
-            this.f11910.m12990(motionEvent);
+            this.f11910.m13003(motionEvent);
         } catch (Exception unused) {
         }
         return true;
     }
 
-    public void setOnDragChangeListener(InterfaceC8253 interfaceC8253) {
+    public void setOnDragChangeListener(InterfaceC8256 interfaceC8256) {
     }
 }

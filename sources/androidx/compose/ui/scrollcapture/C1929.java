@@ -1,9 +1,9 @@
 package androidx.compose.ui.scrollcapture;
 
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.ui.scrollcapture.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1929 {
 
@@ -11,14 +11,14 @@ public final class C1929 {
     public float f5678;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final InterfaceC6550 f5679;
+    public final InterfaceC6553 f5679;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final int f5680;
 
-    public C1929(int i, InterfaceC6550 interfaceC6550) {
+    public C1929(int i, InterfaceC6553 interfaceC6553) {
         this.f5680 = i;
-        this.f5679 = interfaceC6550;
+        this.f5679 = interfaceC6553;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -55,7 +55,7 @@ public final class C1929 {
             goto L41
         L27:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             r4 = 0
             return r4
         L2e:

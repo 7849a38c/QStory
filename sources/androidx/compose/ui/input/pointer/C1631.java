@@ -7,10 +7,10 @@ import androidx.compose.runtime.collection.C1224;
 import androidx.compose.ui.AbstractC2128;
 import androidx.compose.ui.layout.InterfaceC1695;
 import kotlin.jvm.internal.AbstractC4394;
-import p232.C8060;
+import p232.C8064;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1631 {
 
@@ -103,11 +103,11 @@ public final class C1631 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final boolean m3004(C8060 c8060, boolean z) {
-        C0263 c0263 = (C0263) c8060.f22246;
+    public final boolean m3004(C8064 c8064, boolean z) {
+        C0263 c0263 = (C0263) c8064.f22248;
         InterfaceC1695 interfaceC1695 = this.f4770;
         C1651 c1651 = this.f4772;
-        boolean zMo3030 = c1651.mo3030(c0263, interfaceC1695, c8060, z);
+        boolean zMo3030 = c1651.mo3030(c0263, interfaceC1695, c8064, z);
         C1224 c1224 = c1651.f4845;
         if (!zMo3030) {
             return false;
@@ -118,15 +118,15 @@ public final class C1631 {
         int i = c1224.f3519;
         boolean z3 = false;
         for (int i2 = 0; i2 < i; i2++) {
-            z3 = ((C1647) objArr[i2]).m3026(c8060, z) || z3;
+            z3 = ((C1647) objArr[i2]).m3026(c8064, z) || z3;
         }
         Object[] objArr2 = c1224.f3520;
         int i3 = c1224.f3519;
         boolean z4 = false;
         for (int i4 = 0; i4 < i3; i4++) {
-            z4 = ((C1647) objArr2[i4]).m3027(c8060) || z4;
+            z4 = ((C1647) objArr2[i4]).m3027(c8064) || z4;
         }
-        c1651.mo3029(c8060);
+        c1651.mo3029(c8064);
         if (!z4 && !z3) {
             z2 = false;
         }

@@ -16,13 +16,13 @@ import android.util.Log;
 import android.view.Gravity;
 import androidx.compose.foundation.draganddrop.AbstractC0455;
 import com.google.android.material.textfield.TextInputLayout;
-import p152.AbstractC7585;
-import p157.InterpolatorC7619;
-import p310.C8662;
-import p317.AbstractC8677;
+import p152.AbstractC7589;
+import p157.InterpolatorC7623;
+import p310.C8665;
+import p317.AbstractC8680;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3149 {
 
@@ -72,7 +72,7 @@ public final class C3149 {
     public CharSequence f10443;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public C8662 f10445;
+    public C8665 f10445;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
     public Typeface f10446;
@@ -237,7 +237,7 @@ public final class C3149 {
         if (timeInterpolator != null) {
             f3 = timeInterpolator.getInterpolation(f3);
         }
-        return AbstractC8677.m14376(f, f2, f3);
+        return AbstractC8680.m14378(f, f2, f3);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -356,7 +356,7 @@ public final class C3149 {
     public final boolean m7175(CharSequence charSequence) {
         boolean z = this.f10458.getLayoutDirection() == 1;
         if (this.f10452) {
-            return (z ? AbstractC7585.f20576 : AbstractC7585.f20577).m185(charSequence.length(), charSequence);
+            return (z ? AbstractC7589.f20578 : AbstractC7589.f20579).m185(charSequence.length(), charSequence);
         }
         return z;
     }
@@ -381,14 +381,14 @@ public final class C3149 {
         float f4 = this.f10486;
         TextPaint textPaint = this.f10435;
         if (f3 != f4) {
-            textPaint.setLetterSpacing(m7171(f4, f3, f, AbstractC8677.f24473));
+            textPaint.setLetterSpacing(m7171(f4, f3, f, AbstractC8680.f24475));
         } else {
             textPaint.setLetterSpacing(f3);
         }
-        InterpolatorC7619 interpolatorC7619 = AbstractC8677.f24473;
-        this.f10489 = 1.0f - m7171(0.0f, 1.0f, 1.0f - f, interpolatorC7619);
+        InterpolatorC7623 interpolatorC7623 = AbstractC8680.f24475;
+        this.f10489 = 1.0f - m7171(0.0f, 1.0f, 1.0f - f, interpolatorC7623);
         textInputLayout.postInvalidateOnAnimation();
-        this.f10482 = m7171(1.0f, 0.0f, f, interpolatorC7619);
+        this.f10482 = m7171(1.0f, 0.0f, f, interpolatorC7623);
         textInputLayout.postInvalidateOnAnimation();
         ColorStateList colorStateList = this.f10473;
         ColorStateList colorStateList2 = this.f10476;
@@ -397,9 +397,9 @@ public final class C3149 {
         } else {
             textPaint.setColor(m7180(colorStateList));
         }
-        this.f10449 = AbstractC8677.m14376(0.0f, this.f10434, f);
-        this.f10448 = AbstractC8677.m14376(0.0f, this.f10433, f);
-        this.f10447 = AbstractC8677.m14376(0.0f, this.f10429, f);
+        this.f10449 = AbstractC8680.m14378(0.0f, this.f10434, f);
+        this.f10448 = AbstractC8680.m14378(0.0f, this.f10433, f);
+        this.f10447 = AbstractC8680.m14378(0.0f, this.f10429, f);
         int iM7170 = m7170(0, f, m7180(this.f10430));
         this.f10438 = iM7170;
         textPaint.setShadowLayer(this.f10449, this.f10448, this.f10447, iM7170);
@@ -486,9 +486,9 @@ public final class C3149 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
     public final boolean m7182(Typeface typeface) {
-        C8662 c8662 = this.f10445;
-        if (c8662 != null) {
-            c8662.f24406 = true;
+        C8665 c8665 = this.f10445;
+        if (c8665 != null) {
+            c8665.f24408 = true;
         }
         if (this.f10463 == typeface) {
             return false;

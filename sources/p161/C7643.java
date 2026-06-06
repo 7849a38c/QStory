@@ -1,38 +1,26 @@
 package p161;
 
+import android.content.res.ColorStateList;
+import android.content.res.Configuration;
 import android.content.res.Resources;
-import java.util.Objects;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7643 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final int f20752;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Resources.Theme f20771;
+    public final Configuration f20753;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Resources f20772;
+    public final ColorStateList f20754;
 
-    public C7643(Resources resources, Resources.Theme theme) {
-        this.f20772 = resources;
-        this.f20771 = theme;
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (obj != null && C7643.class == obj.getClass()) {
-            C7643 c7643 = (C7643) obj;
-            if (this.f20772.equals(c7643.f20772) && Objects.equals(this.f20771, c7643.f20771)) {
-                return true;
-            }
-        }
-        return false;
-    }
-
-    public final int hashCode() {
-        return Objects.hash(this.f20772, this.f20771);
+    public C7643(ColorStateList colorStateList, Configuration configuration, Resources.Theme theme) {
+        this.f20754 = colorStateList;
+        this.f20753 = configuration;
+        this.f20752 = theme == null ? 0 : theme.hashCode();
     }
 }

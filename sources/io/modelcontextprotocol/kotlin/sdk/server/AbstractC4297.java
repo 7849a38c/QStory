@@ -1,7 +1,7 @@
 package io.modelcontextprotocol.kotlin.sdk.server;
 
 /* JADX INFO: renamed from: io.modelcontextprotocol.kotlin.sdk.server.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4297 {
     /* JADX WARN: Removed duplicated region for block: B:37:0x00b2 A[RETURN] */
@@ -11,7 +11,7 @@ public abstract class AbstractC4297 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final java.lang.Object m8742(io.ktor.server.websocket.InterfaceC4176 r16, io.modelcontextprotocol.kotlin.sdk.server.C4298 r17, p052.InterfaceC6550 r18, kotlin.coroutines.jvm.internal.ContinuationImpl r19) {
+    public static final java.lang.Object m8742(io.ktor.server.websocket.InterfaceC4176 r16, io.modelcontextprotocol.kotlin.sdk.server.C4298 r17, p052.InterfaceC6553 r18, kotlin.coroutines.jvm.internal.ContinuationImpl r19) {
         /*
             r0 = r19
             boolean r1 = r0 instanceof io.modelcontextprotocol.kotlin.sdk.server.WebSocketMcpKtorServerExtensionsKt$createMcpServer$1
@@ -45,7 +45,7 @@ public abstract class AbstractC4297 {
             goto Lb2
         L33:
             java.lang.String r0 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r0)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r0)
             return r8
         L39:
             java.lang.Object r3 = r1.L$0
@@ -56,7 +56,7 @@ public abstract class AbstractC4297 {
             java.lang.Object r3 = r1.L$1
             io.modelcontextprotocol.kotlin.sdk.server.飘花落叶言子楪苏世哲兰 r3 = (io.modelcontextprotocol.kotlin.sdk.server.C4295) r3
             java.lang.Object r6 = r1.L$0
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r6 = (p052.InterfaceC6550) r6
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r6 = (p052.InterfaceC6553) r6
             kotlin.AbstractC5184.m10206(r0)
             goto L90
         L4d:

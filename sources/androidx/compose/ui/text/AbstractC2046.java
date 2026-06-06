@@ -1,31 +1,31 @@
 package androidx.compose.ui.text;
 
 import androidx.compose.ui.graphics.C1599;
-import p209.C7915;
 import p209.C7919;
-import p209.InterfaceC7918;
-import p392.AbstractC9121;
+import p209.C7923;
+import p209.InterfaceC7922;
+import p392.AbstractC9124;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2046 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final InterfaceC7918 f6048;
+    public static final InterfaceC7922 f6048;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final long f6051 = AbstractC9121.m14668(14);
+    public static final long f6051 = AbstractC9124.m14670(14);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final long f6050 = AbstractC9121.m14668(0);
+    public static final long f6050 = AbstractC9124.m14670(0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public static final long f6049 = C1599.f4697;
 
     static {
         long j = C1599.f4695;
-        f6048 = j != 16 ? new C7915(j) : C7919.f21946;
+        f6048 = j != 16 ? new C7919(j) : C7923.f21948;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:109:0x017b  */
@@ -58,7 +58,7 @@ public abstract class AbstractC2046 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public static final androidx.compose.ui.text.C2047 m3752(androidx.compose.ui.text.C2047 r24, long r25, androidx.compose.ui.graphics.AbstractC1598 r27, float r28, long r29, androidx.compose.ui.text.font.C1988 r31, androidx.compose.ui.text.font.C1990 r32, androidx.compose.ui.text.font.C1987 r33, androidx.compose.ui.text.font.AbstractC1993 r34, java.lang.String r35, long r36, p209.C7917 r38, p209.C7922 r39, p194.C7827 r40, long r41, p209.C7926 r43, androidx.compose.ui.graphics.C1570 r44, androidx.compose.ui.graphics.drawscope.AbstractC1505 r45) {
+    public static final androidx.compose.ui.text.C2047 m3752(androidx.compose.ui.text.C2047 r24, long r25, androidx.compose.ui.graphics.AbstractC1598 r27, float r28, long r29, androidx.compose.ui.text.font.C1988 r31, androidx.compose.ui.text.font.C1990 r32, androidx.compose.ui.text.font.C1987 r33, androidx.compose.ui.text.font.AbstractC1993 r34, java.lang.String r35, long r36, p209.C7921 r38, p209.C7926 r39, p194.C7831 r40, long r41, p209.C7930 r43, androidx.compose.ui.graphics.C1570 r44, androidx.compose.ui.graphics.drawscope.AbstractC1505 r45) {
         /*
             Method dump skipped, instruction units count: 498
             To view this dump add '--comments-level debug' option

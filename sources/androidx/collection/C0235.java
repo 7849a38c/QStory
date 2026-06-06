@@ -3,11 +3,11 @@ package androidx.collection;
 import java.util.Arrays;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
-import p187.AbstractC7767;
-import top.suzhelan.qstory.hook.item.C5880;
+import p187.AbstractC7771;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0235 extends AbstractC0286 {
 
@@ -16,11 +16,11 @@ public final class C0235 extends AbstractC0286 {
 
     public C0235(int i) {
         this.f1001 = AbstractC0290.f1007;
-        this.f1000 = AbstractC7767.f21080;
+        this.f1000 = AbstractC7771.f21082;
         if (i >= 0) {
             m742(AbstractC0290.m882(i));
         } else {
-            C5880.m11230("Capacity must be a positive value.");
+            C5919.m11249("Capacity must be a positive value.");
             throw null;
         }
     }
@@ -264,7 +264,7 @@ public final class C0235 extends AbstractC0286 {
         long j = 255 << ((iMax & 7) << 3);
         jArr[i3] = (jArr[i3] & (~j)) | j;
         this.f875 = AbstractC0290.m885(this.f999) - this.f998;
-        this.f1000 = iMax == 0 ? AbstractC7767.f21080 : new Object[iMax];
+        this.f1000 = iMax == 0 ? AbstractC7771.f21082 : new Object[iMax];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */

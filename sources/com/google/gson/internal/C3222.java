@@ -2,10 +2,10 @@ package com.google.gson.internal;
 
 import com.google.gson.AbstractC3250;
 import com.google.gson.C3252;
-import p260.C8242;
+import p260.C8245;
 
 /* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3222 extends AbstractC3250 {
 
@@ -13,7 +13,7 @@ public final class C3222 extends AbstractC3250 {
     public final /* synthetic */ C3221 f10870;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final /* synthetic */ C8242 f10871;
+    public final /* synthetic */ C8245 f10871;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final /* synthetic */ C3252 f10872;
@@ -27,12 +27,12 @@ public final class C3222 extends AbstractC3250 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public volatile AbstractC3250 f10875;
 
-    public C3222(C3221 c3221, boolean z, boolean z2, C3252 c3252, C8242 c8242) {
+    public C3222(C3221 c3221, boolean z, boolean z2, C3252 c3252, C8245 c8245) {
         this.f10870 = c3221;
         this.f10874 = z;
         this.f10873 = z2;
         this.f10872 = c3252;
-        this.f10871 = c8242;
+        this.f10871 = c8245;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:25:0x0060  */
@@ -44,12 +44,12 @@ public final class C3222 extends AbstractC3250 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void mo7335(p259.C8240 r11, java.lang.Object r12) {
+    public final void mo7335(p259.C8243 r11, java.lang.Object r12) {
         /*
             r10 = this;
             boolean r0 = r10.f10873
             if (r0 == 0) goto L8
-            r11.m13760()
+            r11.m13762()
             return
         L8:
             com.google.gson.飘花落叶言子楪哲苏兰世 r0 = r10.f10875
@@ -59,22 +59,22 @@ public final class C3222 extends AbstractC3250 {
             飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰 r2 = r10.f10871
             飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰哲世 r3 = r0.f10937
             r3.getClass()
-            java.util.concurrent.ConcurrentHashMap r4 = r3.f22956
-            飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰世哲 r5 = p271.C8320.f22955
+            java.util.concurrent.ConcurrentHashMap r4 = r3.f22958
+            飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰世哲 r5 = p271.C8323.f22957
             r6 = 1
             if (r1 != r5) goto L1f
             goto L60
         L1f:
-            java.lang.Class r5 = r2.f22814
+            java.lang.Class r5 = r2.f22816
             java.lang.Object r7 = r4.get(r5)
             com.google.gson.飘花落叶言子楪哲兰世苏 r7 = (com.google.gson.InterfaceC3248) r7
             if (r7 == 0) goto L2c
             if (r7 != r1) goto L61
             goto L60
         L2c:
-            java.lang.Class<飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰> r7 = p267.InterfaceC8262.class
+            java.lang.Class<飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰> r7 = p267.InterfaceC8265.class
             java.lang.annotation.Annotation r7 = r5.getAnnotation(r7)
-            飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰 r7 = (p267.InterfaceC8262) r7
+            飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰 r7 = (p267.InterfaceC8265) r7
             if (r7 != 0) goto L37
             goto L61
         L37:
@@ -84,10 +84,10 @@ public final class C3222 extends AbstractC3250 {
             if (r8 != 0) goto L44
             goto L61
         L44:
-            飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏 r8 = r3.f22957
+            飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏 r8 = r3.f22959
             飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰 r9 = new 飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰
             r9.<init>(r7)
-            com.google.gson.internal.飘花落叶言子楪苏兰哲世 r7 = r8.m13508(r9, r6)
+            com.google.gson.internal.飘花落叶言子楪苏兰哲世 r7 = r8.m13520(r9, r6)
             java.lang.Object r7 = r7.mo4472()
             com.google.gson.飘花落叶言子楪哲兰世苏 r7 = (com.google.gson.InterfaceC3248) r7
             java.lang.Object r4 = r4.putIfAbsent(r5, r7)
@@ -142,13 +142,13 @@ public final class C3222 extends AbstractC3250 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo7336(p259.C8241 r12) throws java.io.IOException {
+    public final java.lang.Object mo7336(p259.C8244 r12) throws java.io.IOException {
         /*
             r11 = this;
             boolean r0 = r11.f10874
             r1 = 0
             if (r0 == 0) goto L9
-            r12.m13791()
+            r12.m13793()
             return r1
         L9:
             com.google.gson.飘花落叶言子楪哲苏兰世 r0 = r11.f10875
@@ -158,22 +158,22 @@ public final class C3222 extends AbstractC3250 {
             飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰 r3 = r11.f10871
             飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰哲世 r4 = r0.f10937
             r4.getClass()
-            java.util.concurrent.ConcurrentHashMap r5 = r4.f22956
-            飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰世哲 r6 = p271.C8320.f22955
+            java.util.concurrent.ConcurrentHashMap r5 = r4.f22958
+            飘花落叶言楪哲子苏世兰.飘花落叶言子楪苏兰世哲 r6 = p271.C8323.f22957
             r7 = 1
             if (r2 != r6) goto L20
             goto L61
         L20:
-            java.lang.Class r6 = r3.f22814
+            java.lang.Class r6 = r3.f22816
             java.lang.Object r8 = r5.get(r6)
             com.google.gson.飘花落叶言子楪哲兰世苏 r8 = (com.google.gson.InterfaceC3248) r8
             if (r8 == 0) goto L2d
             if (r8 != r2) goto L62
             goto L61
         L2d:
-            java.lang.Class<飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰> r8 = p267.InterfaceC8262.class
+            java.lang.Class<飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰> r8 = p267.InterfaceC8265.class
             java.lang.annotation.Annotation r8 = r6.getAnnotation(r8)
-            飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰 r8 = (p267.InterfaceC8262) r8
+            飘花落叶言楪哲子世兰苏.飘花落叶言子楪世苏哲兰 r8 = (p267.InterfaceC8265) r8
             if (r8 != 0) goto L38
             goto L62
         L38:
@@ -183,10 +183,10 @@ public final class C3222 extends AbstractC3250 {
             if (r9 != 0) goto L45
             goto L62
         L45:
-            飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏 r9 = r4.f22957
+            飘花落叶言楪世苏兰哲子.飘花落叶言子楪哲兰世苏 r9 = r4.f22959
             飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰 r10 = new 飘花落叶言楪哲世子苏兰.飘花落叶言子楪世苏哲兰
             r10.<init>(r8)
-            com.google.gson.internal.飘花落叶言子楪苏兰哲世 r8 = r9.m13508(r10, r7)
+            com.google.gson.internal.飘花落叶言子楪苏兰哲世 r8 = r9.m13520(r10, r7)
             java.lang.Object r8 = r8.mo4472()
             com.google.gson.飘花落叶言子楪哲兰世苏 r8 = (com.google.gson.InterfaceC3248) r8
             java.lang.Object r5 = r5.putIfAbsent(r6, r8)

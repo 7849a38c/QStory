@@ -17,7 +17,7 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'BEST_EFFORT
 	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
  */
 /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ZipArchiveEntry$ExtraFieldParsingMode implements InterfaceC5595 {
     private static final /* synthetic */ ZipArchiveEntry$ExtraFieldParsingMode[] $VALUES;
@@ -68,15 +68,15 @@ public class ZipArchiveEntry$ExtraFieldParsingMode implements InterfaceC5595 {
     /* JADX INFO: Access modifiers changed from: private */
     public static InterfaceC5588 fillAndMakeUnrecognizedOnError(InterfaceC5588 interfaceC5588, byte[] bArr, int i, int i2, boolean z) {
         try {
-            AbstractC5612.m10917(interfaceC5588, bArr, i, i2, z);
+            AbstractC5612.m10918(interfaceC5588, bArr, i, i2, z);
             return interfaceC5588;
         } catch (ZipException unused) {
             C5609 c5609 = new C5609();
             c5609.f15462 = interfaceC5588.getHeaderId();
             if (z) {
-                c5609.f15460 = AbstractC5580.m10888(Arrays.copyOfRange(bArr, i, i2 + i));
+                c5609.f15460 = AbstractC5580.m10889(Arrays.copyOfRange(bArr, i, i2 + i));
             } else {
-                c5609.f15461 = AbstractC5580.m10888(Arrays.copyOfRange(bArr, i, i2 + i));
+                c5609.f15461 = AbstractC5580.m10889(Arrays.copyOfRange(bArr, i, i2 + i));
             }
             return c5609;
         }
@@ -104,7 +104,7 @@ public class ZipArchiveEntry$ExtraFieldParsingMode implements InterfaceC5595 {
 
     @Override // org.apache.commons.compress.archivers.zip.InterfaceC5595
     public InterfaceC5588 fill(InterfaceC5588 interfaceC5588, byte[] bArr, int i, int i2, boolean z) {
-        AbstractC5612.m10917(interfaceC5588, bArr, i, i2, z);
+        AbstractC5612.m10918(interfaceC5588, bArr, i, i2, z);
         return interfaceC5588;
     }
 

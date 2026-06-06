@@ -11,10 +11,10 @@ import androidx.compose.ui.node.AbstractC1794;
 import androidx.compose.ui.node.C1748;
 import androidx.compose.ui.node.InterfaceC1796;
 import java.util.List;
-import p232.C8060;
+import p232.C8064;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1647 extends C1651 {
 
@@ -119,7 +119,7 @@ public final class C1647 extends C1651 {
     /* JADX WARN: Type inference failed for: r7v7, types: [androidx.compose.runtime.collection.飘花落叶言子楪世苏兰哲] */
     /* JADX WARN: Type inference failed for: r7v9 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean m3026(C8060 c8060, boolean z) {
+    public final boolean m3026(C8064 c8064, boolean z) {
         C1748 c1748;
         if (this.f4827.m827() == 0) {
             return false;
@@ -176,7 +176,7 @@ public final class C1647 extends C1651 {
                     for (int i3 = 0; i3 < i2; i3++) {
                         C1647 c1647 = (C1647) objArr[i3];
                         this.f4826.getClass();
-                        c1647.m3026(c8060, z);
+                        c1647.m3026(c8064, z);
                     }
                 }
                 if (M3329.f6278) {
@@ -247,7 +247,7 @@ public final class C1647 extends C1651 {
     /* JADX WARN: Type inference failed for: r8v8 */
     /* JADX WARN: Type inference failed for: r8v9 */
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final boolean m3027(C8060 c8060) {
+    public final boolean m3027(C8064 c8064) {
         C1748 c1748;
         C0263 c0263 = this.f4827;
         boolean z = false;
@@ -304,14 +304,14 @@ public final class C1647 extends C1651 {
                         Object[] objArr = c12242.f3520;
                         int i2 = c12242.f3519;
                         for (int i3 = 0; i3 < i2; i3++) {
-                            ((C1647) objArr[i3]).m3027(c8060);
+                            ((C1647) objArr[i3]).m3027(c8064);
                         }
                     }
                     z = true;
                 }
             }
         }
-        mo3029(c8060);
+        mo3029(c8064);
         c0263.m826();
         this.f4826 = null;
         return z;
@@ -389,8 +389,8 @@ public final class C1647 extends C1651 {
 
     @Override // androidx.compose.ui.input.pointer.C1651
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo3029(C8060 c8060) {
-        super.mo3029(c8060);
+    public final void mo3029(C8064 c8064) {
+        super.mo3029(c8064);
         C1652 c1652 = this.f4831;
         if (c1652 == null) {
             return;
@@ -402,9 +402,9 @@ public final class C1647 extends C1651 {
             C1643 c1643 = (C1643) list.get(i);
             boolean z = c1643.f4805;
             long j = c1643.f4808;
-            boolean zM13510 = c8060.m13510(j);
+            boolean zM13522 = c8064.m13522(j);
             boolean z2 = this.f4832;
-            if ((!z && !zM13510) || (!z && !z2)) {
+            if ((!z && !zM13522) || (!z && !z2)) {
                 this.f4828.m348(j);
             }
         }
@@ -448,7 +448,7 @@ public final class C1647 extends C1651 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean mo3030(androidx.collection.C0263 r56, androidx.compose.ui.layout.InterfaceC1695 r57, p232.C8060 r58, boolean r59) {
+    public final boolean mo3030(androidx.collection.C0263 r56, androidx.compose.ui.layout.InterfaceC1695 r57, p232.C8064 r58, boolean r59) {
         /*
             Method dump skipped, instruction units count: 754
             To view this dump add '--comments-level debug' option

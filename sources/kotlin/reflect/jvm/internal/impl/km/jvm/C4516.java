@@ -2,11 +2,11 @@ package kotlin.reflect.jvm.internal.impl.km.jvm;
 
 import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.pool.TypePool;
-import p070.C6894;
-import top.suzhelan.qstory.hook.item.C5880;
+import p070.C6897;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.jvm.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4516 implements Comparable {
 
@@ -20,8 +20,8 @@ public final class C4516 implements Comparable {
     public final int f13160;
 
     static {
-        new C4516(C6894.f18360.f18415);
-        new C4516(C6894.f18359.f18415);
+        new C4516(C6897.f18361.f18416);
+        new C4516(C6897.f18360.f18416);
     }
 
     public C4516(int i, int i2, int i3) {
@@ -29,17 +29,17 @@ public final class C4516 implements Comparable {
         this.f13158 = i2;
         this.f13159 = i3;
         if (i < 0) {
-            C5880.m11230("Major version should be not less than 0");
+            C5919.m11249("Major version should be not less than 0");
             throw null;
         }
         if (i2 < 0) {
-            C5880.m11230("Minor version should be not less than 0");
+            C5919.m11249("Minor version should be not less than 0");
             throw null;
         }
         if (i3 >= 0) {
             return;
         }
-        C5880.m11230("Patch version should be not less than 0");
+        C5919.m11249("Patch version should be not less than 0");
         throw null;
     }
 

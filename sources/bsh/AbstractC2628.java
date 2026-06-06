@@ -20,10 +20,10 @@ import java.util.function.IntUnaryOperator;
 import java.util.stream.Collectors;
 import java.util.stream.IntStream;
 import java.util.stream.Stream;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2628 {
 
@@ -46,7 +46,7 @@ public abstract class AbstractC2628 {
         try {
             return obj instanceof List ? ((List) obj).get(i) : Primitive.wrap(Array.get(obj, i), (Class<?>) AbstractC2661.m5331(obj.getClass()));
         } catch (IndexOutOfBoundsException e) {
-            throw new UtilTargetError(AbstractC6133.m11559(i, obj instanceof List ? ((List) obj).size() : Array.getLength(obj), "Index ", " out-of-bounds for length "), e);
+            throw new UtilTargetError(AbstractC6136.m11559(i, obj instanceof List ? ((List) obj).size() : Array.getLength(obj), "Index ", " out-of-bounds for length "), e);
         }
     }
 
@@ -310,7 +310,7 @@ public abstract class AbstractC2628 {
         } catch (IllegalArgumentException e) {
             throw new UtilTargetError(new ArrayStoreException(e.getMessage()));
         } catch (IndexOutOfBoundsException e2) {
-            throw new UtilTargetError(AbstractC6133.m11559(i, obj instanceof List ? ((List) obj).size() : Array.getLength(obj), "Index ", " out-of-bounds for length "), e2);
+            throw new UtilTargetError(AbstractC6136.m11559(i, obj instanceof List ? ((List) obj).size() : Array.getLength(obj), "Index ", " out-of-bounds for length "), e2);
         }
     }
 
@@ -423,7 +423,7 @@ public abstract class AbstractC2628 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
     public static String m5285(BshMethod bshMethod) {
         String strSubstring = bshMethod.getModifiers().toString().substring(11);
-        StringBuilder sbM11553 = AbstractC6133.m11553(strSubstring, " ");
+        StringBuilder sbM11553 = AbstractC6136.m11553(strSubstring, " ");
         sbM11553.append(m5286(bshMethod.getReturnType()));
         sbM11553.append(" ");
         sbM11553.append(m5290(bshMethod.getName(), (String[]) Stream.of((Object[]) bshMethod.getParameterTypes()).map(new C2640(15)).map(new C2668(Stream.of((Object[]) bshMethod.getParameterNames()).iterator(), 1)).toArray(new C2649(12))));

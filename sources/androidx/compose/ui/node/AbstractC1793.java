@@ -23,13 +23,13 @@ import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import androidx.compose.ui.relocation.InterfaceC1926;
 import androidx.compose.ui.semantics.C1940;
 import net.bytebuddy.jar.asm.Opcodes;
-import p106.InterfaceC7303;
-import p110.InterfaceC7316;
-import p205.C7903;
-import p210.AbstractC7931;
+import p106.InterfaceC7306;
+import p110.InterfaceC7319;
+import p205.C7907;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1793 {
 
@@ -102,7 +102,7 @@ public abstract class AbstractC1793 {
         if (abstractC2128 instanceof InterfaceC1462) {
             i2 |= 4096;
         }
-        if (abstractC2128 instanceof InterfaceC7303) {
+        if (abstractC2128 instanceof InterfaceC7306) {
             i2 |= 8192;
         }
         if (abstractC2128 instanceof C1890) {
@@ -117,7 +117,7 @@ public abstract class AbstractC1793 {
         if (abstractC2128 instanceof InterfaceC1926) {
             i2 |= Opcodes.ASM8;
         }
-        if (abstractC2128 instanceof InterfaceC7316) {
+        if (abstractC2128 instanceof InterfaceC7319) {
             i2 |= 2097152;
         }
         if (abstractC2128 instanceof C0719) {
@@ -148,7 +148,7 @@ public abstract class AbstractC1793 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public static final void m3365(AbstractC2128 abstractC2128) {
         if (!abstractC2128.f6278) {
-            AbstractC7931.m13382("autoInvalidateUpdatedNode called on unattached node");
+            AbstractC7935.m13395("autoInvalidateUpdatedNode called on unattached node");
         }
         m3367(abstractC2128, -1, 0);
     }
@@ -164,7 +164,7 @@ public abstract class AbstractC1793 {
                     abstractC1794M3338.f5254 = true;
                     abstractC1794M3338.f5262.invoke();
                     abstractC1794M3338.m3386();
-                    if (!C7903.m13323(abstractC1794M3338.f5244, 0L)) {
+                    if (!C7907.m13336(abstractC1794M3338.f5244, 0L)) {
                         abstractC1794M3338.f5258.m3223(abstractC1794M3338);
                     }
                 }
@@ -219,7 +219,7 @@ public abstract class AbstractC1793 {
                 if (C1766.f5188 != null) {
                     AbstractC2128 abstractC21282 = (AbstractC2128) interfaceC1469;
                     if (!abstractC21282.f6291.f6278) {
-                        AbstractC7931.m13382("visitChildren called on an unattached node");
+                        AbstractC7935.m13395("visitChildren called on an unattached node");
                     }
                     C1224 c1224 = new C1224(0, new AbstractC2128[16]);
                     AbstractC2128 abstractC21283 = abstractC21282.f6291;
@@ -290,8 +290,8 @@ public abstract class AbstractC1793 {
                     c14802.m2639();
                 }
             }
-            if ((i & 2097152) != 0 && (abstractC2128 instanceof InterfaceC7316) && i2 == 2) {
-                ((InterfaceC7316) abstractC2128).mo1224();
+            if ((i & 2097152) != 0 && (abstractC2128 instanceof InterfaceC7319) && i2 == 2) {
+                ((InterfaceC7319) abstractC2128).mo1224();
             }
         }
     }

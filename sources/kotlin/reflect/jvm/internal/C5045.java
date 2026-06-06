@@ -1,10 +1,10 @@
 package kotlin.reflect.jvm.internal;
 
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5045 implements InterfaceC6539 {
+public final class C5045 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C5003 f14557;
@@ -28,7 +28,7 @@ public final class C5045 implements InterfaceC6539 {
     /* JADX WARN: Type inference failed for: r0v48 */
     /* JADX WARN: Type inference failed for: r0v49, types: [kotlin.collections.EmptyList] */
     /* JADX WARN: Type inference failed for: r0v53, types: [java.util.ArrayList] */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument

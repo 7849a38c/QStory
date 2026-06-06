@@ -1,12 +1,12 @@
 package androidx.compose.foundation.gestures;
 
 import kotlin.C5175;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲苏楪世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0516 implements InterfaceC6554 {
+public final /* synthetic */ class C0516 implements InterfaceC6557 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ Object f1514;
@@ -23,7 +23,7 @@ public final /* synthetic */ class C0516 implements InterfaceC6554 {
         this.f1515 = obj2;
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(Object obj) {
         int i = this.f1516;
         C5175 c5175 = C5175.f14739;
@@ -40,7 +40,7 @@ public final /* synthetic */ class C0516 implements InterfaceC6554 {
                 ((Long) obj).getClass();
                 float f = c0487.f1462;
                 c0487.f1462 = 0.0f;
-                ((InterfaceC6554) obj2).invoke(Float.valueOf(f));
+                ((InterfaceC6557) obj2).invoke(Float.valueOf(f));
                 break;
         }
         return c5175;

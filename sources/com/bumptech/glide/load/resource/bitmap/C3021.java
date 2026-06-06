@@ -12,19 +12,19 @@ import java.util.List;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.ForkJoinPool;
 import java.util.concurrent.TimeUnit;
-import p286.C8393;
-import p286.C8394;
-import p286.InterfaceC8396;
-import p305.C8628;
-import top.suzhelan.qstory.hook.item.C5880;
+import p286.C8396;
+import p286.C8397;
+import p286.InterfaceC8399;
+import p305.C8631;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3021 implements InterfaceC8396 {
+public final class C3021 implements InterfaceC8399 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8628 f9631 = f9627;
+    public final C8631 f9631 = f9627;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final InterfaceC2978 f9632;
@@ -33,13 +33,13 @@ public final class C3021 implements InterfaceC8396 {
     public final InterfaceC3022 f9633;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C8394 f9629 = new C8394("com.bumptech.glide.load.resource.bitmap.VideoBitmapDecode.TargetFrame", -1L, new C3046(1));
+    public static final C8397 f9629 = new C8397("com.bumptech.glide.load.resource.bitmap.VideoBitmapDecode.TargetFrame", -1L, new C3046(1));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final C8394 f9628 = new C8394("com.bumptech.glide.load.resource.bitmap.VideoBitmapDecode.FrameOption", 2, new C3046(2));
+    public static final C8397 f9628 = new C8397("com.bumptech.glide.load.resource.bitmap.VideoBitmapDecode.FrameOption", 2, new C3046(2));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C8628 f9627 = new C8628(18);
+    public static final C8631 f9627 = new C8631(18);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public static final List f9630 = Collections.unmodifiableList(Arrays.asList("TP1A", "TD1A.220804.031"));
@@ -82,22 +82,22 @@ public final class C3021 implements InterfaceC8396 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p286.InterfaceC8396
+    @Override // p286.InterfaceC8399
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC2988 mo6464(Object obj, int i, int i2, C8393 c8393) throws Exception {
+    public final InterfaceC2988 mo6464(Object obj, int i, int i2, C8396 c8396) throws Exception {
         boolean zIsTerminated;
         boolean zIsTerminated2;
         TimeUnit timeUnit = TimeUnit.DAYS;
-        long jLongValue = ((Long) c8393.m13945(f9629)).longValue();
+        long jLongValue = ((Long) c8396.m13947(f9629)).longValue();
         if (jLongValue < 0 && jLongValue != -1) {
-            C5880.m11230(AbstractC2442.m4572(jLongValue, "Requested frame must be non-negative, or DEFAULT_FRAME, given: "));
+            C5919.m11249(AbstractC2442.m4572(jLongValue, "Requested frame must be non-negative, or DEFAULT_FRAME, given: "));
             return null;
         }
-        int i3 = (Integer) c8393.m13945(f9628);
+        int i3 = (Integer) c8396.m13947(f9628);
         if (i3 == null) {
             i3 = 2;
         }
-        C3036 c3036 = (C3036) c8393.m13945(C3036.f9669);
+        C3036 c3036 = (C3036) c8396.m13947(C3036.f9669);
         if (c3036 == null) {
             c3036 = C3036.f9663;
         }
@@ -165,9 +165,9 @@ public final class C3021 implements InterfaceC8396 {
         }
     }
 
-    @Override // p286.InterfaceC8396
+    @Override // p286.InterfaceC8399
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final boolean mo6465(Object obj, C8393 c8393) {
+    public final boolean mo6465(Object obj, C8396 c8396) {
         return true;
     }
 }

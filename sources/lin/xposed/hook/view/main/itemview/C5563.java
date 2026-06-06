@@ -4,10 +4,10 @@ import android.view.View;
 import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.InterfaceC3743;
 import lin.xposed.hook.view.main.itemview.base.OtherViewItemInfo;
-import p257.C8224;
+import p257.C8227;
 
 /* JADX INFO: renamed from: lin.xposed.hook.view.main.itemview.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C5563 implements InterfaceC3743 {
 
@@ -31,9 +31,9 @@ public final /* synthetic */ class C5563 implements InterfaceC3743 {
     public final boolean mo8075(AbstractC3737 abstractC3737, View view, String str) {
         switch (this.f15337) {
             case 0:
-                return CheckCommonGroup.getOnClick$lambda$0$0((CheckCommonGroup) this.f15335, this.f15336, (C8224) abstractC3737, view, str);
+                return CheckCommonGroup.getOnClick$lambda$0$0((CheckCommonGroup) this.f15335, this.f15336, (C8227) abstractC3737, view, str);
             default:
-                return JumpDataCard.getOnClick$lambda$0$0((JumpDataCard) this.f15335, this.f15336, (C8224) abstractC3737, view, str);
+                return JumpDataCard.getOnClick$lambda$0$0((JumpDataCard) this.f15335, this.f15336, (C8227) abstractC3737, view, str);
         }
     }
 }

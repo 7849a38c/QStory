@@ -4,9 +4,9 @@ import android.os.Parcel;
 import android.os.Parcelable;
 import android.text.TextUtils;
 import java.util.ArrayList;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 final class BackStackRecordState implements Parcelable {
     public static final Parcelable.Creator<BackStackRecordState> CREATOR = new C2331(0);
@@ -57,7 +57,7 @@ final class BackStackRecordState implements Parcelable {
         int size = c2332.f6846.size();
         this.f6717 = new int[size * 6];
         if (!c2332.f6855) {
-            C5880.m11233("Not on back stack");
+            C5919.m11250("Not on back stack");
             throw null;
         }
         this.f6715 = new ArrayList(size);

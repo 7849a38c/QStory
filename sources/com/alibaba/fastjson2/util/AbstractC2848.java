@@ -7,11 +7,11 @@ import java.io.Closeable;
 import java.lang.invoke.MethodHandle;
 import java.time.LocalTime;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 import sun.misc.Unsafe;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2848 {
 
@@ -1224,7 +1224,7 @@ public abstract class AbstractC2848 {
     public static void m5713(byte[] bArr, int i, int i2, char c, byte[] bArr2, int i3) {
         char c2;
         if (c > 56319 || i2 - i < 1 || (c2 = AbstractC2853.f8919.getChar(bArr, AbstractC2853.f8918 + ((long) i))) < 56320 || c2 > 57343) {
-            C0276.m849(AbstractC6133.m11556(i, "malformed input off : "));
+            C0276.m849(AbstractC6136.m11556(i, "malformed input off : "));
             return;
         }
         int i4 = ((c << '\n') + c2) - 56613888;

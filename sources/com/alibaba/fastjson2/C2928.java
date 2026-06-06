@@ -4,10 +4,10 @@ import androidx.compose.ui.graphics.vector.C1562;
 import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import p222.C7985;
+import p222.C7989;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2928 {
 
@@ -31,11 +31,11 @@ public class C2928 {
         while (this.f9275 > j) {
             Iterator it = ((LinkedHashMap) this.f9274).entrySet().iterator();
             Map.Entry entry = (Map.Entry) it.next();
-            C7985 c7985 = (C7985) entry.getValue();
-            this.f9275 -= (long) c7985.f22073;
+            C7989 c7989 = (C7989) entry.getValue();
+            this.f9275 -= (long) c7989.f22075;
             Object key = entry.getKey();
             it.remove();
-            mo6324(key, c7985.f22074);
+            mo6324(key, c7989.f22076);
         }
     }
 
@@ -50,15 +50,15 @@ public class C2928 {
         if (obj2 != null) {
             this.f9275 += j;
         }
-        C7985 c7985 = (C7985) ((LinkedHashMap) this.f9274).put(obj, obj2 == null ? null : new C7985(obj2, iMo6325));
-        if (c7985 != null) {
-            this.f9275 -= (long) c7985.f22073;
-            if (!c7985.f22074.equals(obj2)) {
-                mo6324(obj, c7985.f22074);
+        C7989 c7989 = (C7989) ((LinkedHashMap) this.f9274).put(obj, obj2 == null ? null : new C7989(obj2, iMo6325));
+        if (c7989 != null) {
+            this.f9275 -= (long) c7989.f22075;
+            if (!c7989.f22076.equals(obj2)) {
+                mo6324(obj, c7989.f22076);
             }
         }
         m6322(this.f9276);
-        return c7985 != null ? c7985.f22074 : null;
+        return c7989 != null ? c7989.f22076 : null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -68,9 +68,9 @@ public class C2928 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public synchronized Object m6326(Object obj) {
-        C7985 c7985;
-        c7985 = (C7985) ((LinkedHashMap) this.f9274).get(obj);
-        return c7985 != null ? c7985.f22074 : null;
+        C7989 c7989;
+        c7989 = (C7989) ((LinkedHashMap) this.f9274).get(obj);
+        return c7989 != null ? c7989.f22076 : null;
     }
 
     public C2928(long j) {

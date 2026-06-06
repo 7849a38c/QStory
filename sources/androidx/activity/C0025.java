@@ -8,10 +8,10 @@ import androidx.core.view.AbstractC2267;
 import androidx.core.view.C2215;
 import java.util.Iterator;
 import java.util.List;
-import p151.AbstractC7584;
+import p151.AbstractC7588;
 
 /* JADX INFO: renamed from: androidx.activity.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0025 extends C0026 {
     @Override // androidx.activity.C0027, androidx.activity.C0044
@@ -39,7 +39,7 @@ public final class C0025 extends C0026 {
                 Object tag = childAt.getTag();
                 if (tag instanceof List) {
                     List list = (List) tag;
-                    if (list.size() == 4 && (list.get(0) instanceof AbstractC7584)) {
+                    if (list.size() == 4 && (list.get(0) instanceof AbstractC7588)) {
                         Iterator it = ((Iterable) tag).iterator();
                         while (it.hasNext()) {
                             it.next();

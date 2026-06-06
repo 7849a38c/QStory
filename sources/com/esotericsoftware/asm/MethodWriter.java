@@ -17,7 +17,7 @@ import com.android.dx.cf.attrib.AttSynthetic;
 import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
 /* JADX INFO: loaded from: classes.dex */
 class MethodWriter extends MethodVisitor {
@@ -364,7 +364,7 @@ class MethodWriter extends MethodVisitor {
                                 zArr[iA] = true;
                             }
                             int i16 = (iA + 4) - (iA & 3);
-                            iA = AbstractC6133.m11541(a(bArr, i16 + 4), 8, 8, i16);
+                            iA = AbstractC6136.m11541(a(bArr, i16 + 4), 8, 8, i16);
                             break;
                         case 17:
                             if ((bArr[iA + 1] & DefaultClassResolver.NAME) == 132) {
@@ -1902,7 +1902,7 @@ class MethodWriter extends MethodVisitor {
                 return 0;
             }
             this.b.newUTF8(AttCode.ATTRIBUTE_NAME);
-            iA = AbstractC6133.m11541(this.A, 8, this.r.b + 18, 8);
+            iA = AbstractC6136.m11541(this.A, 8, this.r.b + 18, 8);
             if (this.E != null) {
                 this.b.newUTF8(AttLocalVariableTable.ATTRIBUTE_NAME);
                 iA += this.E.b + 8;
@@ -1937,7 +1937,7 @@ class MethodWriter extends MethodVisitor {
         }
         if (this.j > 0) {
             this.b.newUTF8(AttExceptions.ATTRIBUTE_NAME);
-            iA = AbstractC6133.m11541(this.j, 2, 8, iA);
+            iA = AbstractC6136.m11541(this.j, 2, 8, iA);
         }
         int i2 = this.c;
         if ((i2 & 4096) != 0) {

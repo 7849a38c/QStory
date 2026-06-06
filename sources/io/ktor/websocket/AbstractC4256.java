@@ -7,10 +7,10 @@ import kotlin.C5175;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
 import kotlinx.io.C5476;
-import p058.AbstractC6851;
+import p058.AbstractC6854;
 
 /* JADX INFO: renamed from: io.ktor.websocket.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4256 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -32,8 +32,8 @@ public abstract class AbstractC4256 {
             return null;
         }
         C5476 c5476 = new C5476();
-        AbstractC6851.m12056(c5476, bArr, 0, bArr.length);
-        return new C4262(AbstractC6851.m12050(c5476, null, 3), c5476.readShort());
+        AbstractC6854.m12055(c5476, bArr, 0, bArr.length);
+        return new C4262(AbstractC6854.m12049(c5476, null, 3), c5476.readShort());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
@@ -82,7 +82,7 @@ public abstract class AbstractC4256 {
             goto L57
         L2b:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L31:
             java.lang.Object r6 = r0.L$0

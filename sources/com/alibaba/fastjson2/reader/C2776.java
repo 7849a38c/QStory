@@ -8,11 +8,11 @@ import java.lang.reflect.Method;
 import java.lang.reflect.Type;
 import java.util.LinkedHashMap;
 import java.util.function.Consumer;
-import p278.C8359;
-import p278.C8361;
+import p278.C8362;
+import p278.C8364;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2776 implements Consumer {
 
@@ -29,7 +29,7 @@ public final /* synthetic */ class C2776 implements Consumer {
     public final /* synthetic */ Class f8480;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final /* synthetic */ C8361 f8481;
+    public final /* synthetic */ C8364 f8481;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public final /* synthetic */ LinkedHashMap f8482;
@@ -41,7 +41,7 @@ public final /* synthetic */ class C2776 implements Consumer {
     public final /* synthetic */ String[] f8484;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final /* synthetic */ C8359 f8485;
+    public final /* synthetic */ C8362 f8485;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final /* synthetic */ long f8486;
@@ -49,15 +49,15 @@ public final /* synthetic */ class C2776 implements Consumer {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f8487 = 1;
 
-    public /* synthetic */ C2776(C2775 c2775, C8359 c8359, long j, Class cls, Type type, String str, String[] strArr, C8361 c8361, LinkedHashMap linkedHashMap, C2801 c2801) {
+    public /* synthetic */ C2776(C2775 c2775, C8362 c8362, long j, Class cls, Type type, String str, String[] strArr, C8364 c8364, LinkedHashMap linkedHashMap, C2801 c2801) {
         this.f8477 = c2775;
-        this.f8485 = c8359;
+        this.f8485 = c8362;
         this.f8486 = j;
         this.f8480 = cls;
         this.f8479 = type;
         this.f8483 = str;
         this.f8484 = strArr;
-        this.f8481 = c8361;
+        this.f8481 = c8364;
         this.f8482 = linkedHashMap;
         this.f8478 = c2801;
     }
@@ -71,39 +71,39 @@ public final /* synthetic */ class C2776 implements Consumer {
             case 0:
                 String str = (String) obj2;
                 Field field = (Field) obj;
-                C8359 c8359 = this.f8485;
-                c8359.m13846();
-                c8359.f23043 = (field.getModifiers() & 1) == 0 && (JSONReader$Feature.FieldBased.mask & j) == 0;
-                c8359.f23044 = j | c8359.f23044;
-                c8359.f23047 = this.f8483;
-                C2775.m5547(this.f8480, this.f8479, str, this.f8484, c8359, field, this.f8482, this.f8478);
-                if (c8359.f23050) {
-                    String name = c8359.f23048;
+                C8362 c8362 = this.f8485;
+                c8362.m13848();
+                c8362.f23045 = (field.getModifiers() & 1) == 0 && (JSONReader$Feature.FieldBased.mask & j) == 0;
+                c8362.f23046 = j | c8362.f23046;
+                c8362.f23049 = this.f8483;
+                C2775.m5547(this.f8480, this.f8479, str, this.f8484, c8362, field, this.f8482, this.f8478);
+                if (c8362.f23052) {
+                    String name = c8362.f23050;
                     if (name == null || name.isEmpty()) {
                         name = field.getName();
                     }
-                    C8361 c8361 = this.f8481;
-                    String str2 = c8361.f23095;
+                    C8364 c8364 = this.f8481;
+                    String str2 = c8364.f23097;
                     if (str2 != null) {
                         JSONObject object = JSONObject.parseObject(str2);
                         object.getJSONArray("required").add(name);
-                        c8361.f23095 = object.toString();
+                        c8364.f23097 = object.toString();
                     } else {
-                        c8361.f23095 = JSONObject.of("required", (Object) JSONArray.of((Object) name)).toString();
+                        c8364.f23097 = JSONObject.of("required", (Object) JSONArray.of((Object) name)).toString();
                     }
                 }
                 break;
             default:
-                C8359 c83592 = this.f8485;
-                c83592.m13846();
-                c83592.f23044 |= j;
-                ((C2775) obj2).m5558(this.f8480, this.f8479, this.f8483, this.f8484, this.f8481, c83592, (Method) obj, this.f8482, this.f8478);
+                C8362 c83622 = this.f8485;
+                c83622.m13848();
+                c83622.f23046 |= j;
+                ((C2775) obj2).m5558(this.f8480, this.f8479, this.f8483, this.f8484, this.f8481, c83622, (Method) obj, this.f8482, this.f8478);
                 break;
         }
     }
 
-    public /* synthetic */ C2776(C2775 c2775, C8359 c8359, long j, String str, Class cls, Type type, String str2, String[] strArr, LinkedHashMap linkedHashMap, C2801 c2801, C8361 c8361) {
-        this.f8485 = c8359;
+    public /* synthetic */ C2776(C2775 c2775, C8362 c8362, long j, String str, Class cls, Type type, String str2, String[] strArr, LinkedHashMap linkedHashMap, C2801 c2801, C8364 c8364) {
+        this.f8485 = c8362;
         this.f8486 = j;
         this.f8483 = str;
         this.f8480 = cls;
@@ -112,6 +112,6 @@ public final /* synthetic */ class C2776 implements Consumer {
         this.f8484 = strArr;
         this.f8482 = linkedHashMap;
         this.f8478 = c2801;
-        this.f8481 = c8361;
+        this.f8481 = c8364;
     }
 }

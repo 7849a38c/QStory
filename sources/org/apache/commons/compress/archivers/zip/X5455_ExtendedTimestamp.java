@@ -10,10 +10,10 @@ import java.util.Date;
 import java.util.Objects;
 import java.util.concurrent.TimeUnit;
 import java.util.zip.ZipException;
-import p360.AbstractC8926;
-import top.suzhelan.qstory.hook.item.C5880;
+import p360.AbstractC8929;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Serializable {
     public static final byte ACCESS_TIME_BIT = 2;
@@ -40,7 +40,7 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
         if (fileTime == null) {
             return null;
         }
-        MathContext mathContext = AbstractC8926.f25126;
+        MathContext mathContext = AbstractC8929.f25128;
         return unixTimeToZipLong(fileTime.to(TimeUnit.SECONDS));
     }
 
@@ -56,16 +56,16 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
             return null;
         }
         long intValue = zipLong.getIntValue();
-        MathContext mathContext = AbstractC8926.f25126;
+        MathContext mathContext = AbstractC8929.f25128;
         return FileTime.from(intValue, TimeUnit.SECONDS);
     }
 
     private static ZipLong unixTimeToZipLong(long j) {
-        MathContext mathContext = AbstractC8926.f25126;
+        MathContext mathContext = AbstractC8929.f25128;
         if (-2147483648L <= j && j <= 2147483647L) {
             return new ZipLong(j);
         }
-        C5880.m11230(AbstractC2442.m4572(j, "X5455 timestamps must fit in a signed 32 bit integer: "));
+        C5919.m11249(AbstractC2442.m4572(j, "X5455 timestamps must fit in a signed 32 bit integer: "));
         return null;
     }
 
@@ -295,7 +295,7 @@ public class X5455_ExtendedTimestamp implements InterfaceC5588, Cloneable, Seria
 
     public String toString() {
         StringBuilder sb = new StringBuilder("0x5455 Zip Extra Field: Flags=");
-        sb.append(Integer.toBinaryString(AbstractC5580.m10883(this.flags)));
+        sb.append(Integer.toBinaryString(AbstractC5580.m10884(this.flags)));
         sb.append(" ");
         if (this.bit0_modifyTimePresent && this.modifyTime != null) {
             Date modifyJavaTime = getModifyJavaTime();

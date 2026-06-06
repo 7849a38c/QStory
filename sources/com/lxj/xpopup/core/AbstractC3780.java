@@ -12,15 +12,15 @@ import com.lxj.xpopup.enums.PopupAnimation;
 import com.lxj.xpopup.enums.PopupStatus;
 import com.lxj.xpopup.widget.RunnableC3790;
 import com.lxj.xpopup.widget.SmartDragLayout;
-import p275.AbstractC8351;
-import p275.C8348;
+import p275.AbstractC8354;
+import p275.C8351;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3780 extends AbstractC3775 {
     protected SmartDragLayout bottomPopupContainer;
-    private C8348 translateAnimator;
+    private C8351 translateAnimator;
 
     public AbstractC3780(Context context) {
         super(context);
@@ -106,12 +106,12 @@ public abstract class AbstractC3780 extends AbstractC3775 {
     }
 
     @Override // com.lxj.xpopup.core.AbstractC3775
-    public AbstractC8351 getPopupAnimator() {
+    public AbstractC8354 getPopupAnimator() {
         if (this.popupInfo == null) {
             return null;
         }
         if (this.translateAnimator == null) {
-            this.translateAnimator = new C8348(getPopupContentView(), getAnimationDuration(), PopupAnimation.TranslateFromBottom);
+            this.translateAnimator = new C8351(getPopupContentView(), getAnimationDuration(), PopupAnimation.TranslateFromBottom);
         }
         this.popupInfo.getClass();
         return null;

@@ -1,12 +1,12 @@
 package androidx.collection;
 
 import io.ktor.util.C4210;
-import p000.AbstractC6084;
-import p048.C6515;
-import p251.C8173;
+import p000.AbstractC6087;
+import p048.C6518;
+import p144.C7546;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0278 {
 
@@ -24,9 +24,9 @@ public abstract class AbstractC0278 {
             if (i == i2) {
                 int[] iArr = this.f986;
                 int[] iArr2 = abstractC0278.f986;
-                C6515 c6515M11422 = AbstractC6084.m11422(0, i2);
-                int i3 = c6515M11422.f17821;
-                int i4 = c6515M11422.f17819;
+                C6518 c6518M11422 = AbstractC6087.m11422(0, i2);
+                int i3 = c6518M11422.f17822;
+                int i4 = c6518M11422.f17820;
                 if (i3 > i4) {
                     return true;
                 }
@@ -92,7 +92,7 @@ public abstract class AbstractC0278 {
         if (i >= 0 && i < this.f985) {
             return this.f986[i];
         }
-        C8173.m13642("Index must be between 0 and size");
+        C7546.m12743("Index must be between 0 and size");
         return 0;
     }
 }

@@ -13,13 +13,13 @@ import java.util.Locale;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.reflect.jvm.internal.AbstractC5061;
-import p167.C7708;
-import p195.AbstractC7829;
-import p212.C7940;
-import p282.C8371;
+import p167.C7712;
+import p195.AbstractC7833;
+import p212.C7944;
+import p282.C8374;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2019 {
 
@@ -42,16 +42,16 @@ public final class C2019 {
         this.f5959 = 4;
         this.f5956 = charSequence;
         if (charSequence.length() < 0) {
-            AbstractC7829.m13157("input start index is outside the CharSequence");
+            AbstractC7833.m13170("input start index is outside the CharSequence");
         }
         if (i < 0 || i > charSequence.length()) {
-            AbstractC7829.m13157("input end index is outside the CharSequence");
+            AbstractC7833.m13170("input end index is outside the CharSequence");
         }
         BreakIterator wordInstance = BreakIterator.getWordInstance(locale);
         this.f5955 = wordInstance;
         this.f5958 = Math.max(0, -50);
         this.f5957 = Math.min(charSequence.length(), i + 50);
-        wordInstance.setText(new C7940(charSequence, i));
+        wordInstance.setText(new C7944(charSequence, i));
     }
 
     public String toString() {
@@ -119,11 +119,11 @@ public final class C2019 {
         if (!Character.isLetterOrDigit(Character.codePointBefore(charSequence, i))) {
             int i3 = i - 1;
             if (!Character.isSurrogate(charSequence.charAt(i3))) {
-                if (!C7708.m12966()) {
+                if (!C7712.m12979()) {
                     return false;
                 }
-                C7708 c7708M12967 = C7708.m12967();
-                if (c7708M12967.m12970() != 1 || c7708M12967.m12971(i3, charSequence) == -1) {
+                C7712 c7712M12980 = C7712.m12980();
+                if (c7712M12980.m12983() != 1 || c7712M12980.m12984(i3, charSequence) == -1) {
                     return false;
                 }
             }
@@ -155,7 +155,7 @@ public final class C2019 {
         StringBuilder sbM151 = AbstractC0053.m151(i, i2, "Invalid offset: ", ". Valid range is [", " , ");
         sbM151.append(i3);
         sbM151.append(']');
-        AbstractC7829.m13157(sbM151.toString());
+        AbstractC7833.m13170(sbM151.toString());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
@@ -175,11 +175,11 @@ public final class C2019 {
             return false;
         }
         if (!Character.isLetterOrDigit(Character.codePointAt(charSequence, i)) && !Character.isSurrogate(charSequence.charAt(i))) {
-            if (!C7708.m12966()) {
+            if (!C7712.m12979()) {
                 return false;
             }
-            C7708 c7708M12967 = C7708.m12967();
-            if (c7708M12967.m12970() != 1 || c7708M12967.m12971(i, charSequence) == -1) {
+            C7712 c7712M12980 = C7712.m12980();
+            if (c7712M12980.m12983() != 1 || c7712M12980.m12984(i, charSequence) == -1) {
                 return false;
             }
         }
@@ -189,10 +189,10 @@ public final class C2019 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public void m3714(int i, int i2, String str) {
         if (i > i2) {
-            AbstractC7829.m13157("start index must be less than or equal to end index: " + i + " > " + i2);
+            AbstractC7833.m13170("start index must be less than or equal to end index: " + i + " > " + i2);
         }
         if (i < 0) {
-            AbstractC7829.m13157("start must be non-negative, but was " + i);
+            AbstractC7833.m13170("start must be non-negative, but was " + i);
         }
         C0920 c0920 = (C0920) this.f5955;
         if (c0920 == null) {
@@ -297,12 +297,12 @@ public final class C2019 {
         this.f5958 = i;
     }
 
-    public C2019(int i, int i2, String str, C8371 c8371) {
+    public C2019(int i, int i2, String str, C8374 c8374) {
         this.f5959 = 5;
         this.f5958 = i;
         this.f5957 = i2;
         this.f5956 = str;
-        this.f5955 = c8371;
+        this.f5955 = c8374;
     }
 
     public C2019(C3194 c3194, C0108 c0108) {

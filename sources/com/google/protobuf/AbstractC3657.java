@@ -6,10 +6,10 @@ import com.google.protobuf.DescriptorProtos$FeatureSet;
 import com.google.protobuf.DescriptorProtos$FeatureSetDefaults;
 import java.util.Iterator;
 import java.util.logging.Logger;
-import p355.C8890;
+import p330.C8796;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言楪子兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3657 {
 
@@ -136,7 +136,7 @@ public abstract class AbstractC3657 {
                 }
             }
             if (featureSetEditionDefault == null) {
-                C8890.m14524(descriptorProtos$EditionM7861, "Edition ", " does not have a valid default FeatureSet!");
+                C8796.m14448(descriptorProtos$EditionM7861, "Edition ", " does not have a valid default FeatureSet!");
                 return;
             }
             builder = featureSetEditionDefault.getFixedFeatures().toBuilder().mergeFrom(featureSetEditionDefault.getOverridableFeatures()).build().toBuilder();

@@ -6,10 +6,10 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.Arrays;
 import java.util.Objects;
-import p383.AbstractC9029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p383.AbstractC9032;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serializable {
     private static final long serialVersionUID = 0;
@@ -20,7 +20,7 @@ final class GsonTypes$ParameterizedTypeImpl implements ParameterizedType, Serial
     public GsonTypes$ParameterizedTypeImpl(Type type, Class<?> cls, Type... typeArr) {
         Objects.requireNonNull(cls);
         if (type == null && !Modifier.isStatic(cls.getModifiers()) && cls.getDeclaringClass() != null) {
-            C5880.m11230(AbstractC9029.m14588(cls, "Must specify owner type for "));
+            C5919.m11249(AbstractC9032.m14590(cls, "Must specify owner type for "));
             throw null;
         }
         this.ownerType = type != null ? AbstractC3220.m7326(type) : null;

@@ -9,11 +9,11 @@ import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
 import com.google.android.material.behavior.HideViewOnScrollBehavior;
-import p128.AbstractC7479;
-import p323.C8728;
+import p128.AbstractC7482;
+import p323.C8731;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2281 extends AnimatorListenerAdapter {
 
@@ -26,9 +26,9 @@ public final class C2281 extends AnimatorListenerAdapter {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final /* synthetic */ int f6628;
 
-    public C2281(AbstractC7479 abstractC7479, C0257 c0257) {
+    public C2281(AbstractC7482 abstractC7482, C0257 c0257) {
         this.f6628 = 1;
-        this.f6626 = abstractC7479;
+        this.f6626 = abstractC7482;
         this.f6627 = c0257;
     }
 
@@ -36,7 +36,7 @@ public final class C2281 extends AnimatorListenerAdapter {
     public void onAnimationCancel(Animator animator) {
         switch (this.f6628) {
             case 4:
-                AbstractC3056.m6668(-3540560423355174579L);
+                AbstractC3056.m6668(-3937831887725397415L);
                 animator.getClass();
                 ((TextView) this.f6627).setTag(R.id.tag_sticker_dir_color_animator, null);
                 break;
@@ -59,7 +59,7 @@ public final class C2281 extends AnimatorListenerAdapter {
                 break;
             case 1:
                 ((C0257) obj2).remove(animator);
-                ((AbstractC7479) obj).f20255.remove(animator);
+                ((AbstractC7482) obj).f20256.remove(animator);
                 break;
             case 2:
                 View view = (View) obj;
@@ -80,11 +80,11 @@ public final class C2281 extends AnimatorListenerAdapter {
                 }
                 break;
             default:
-                AbstractC3056.m6668(-3540560423355174579L);
+                AbstractC3056.m6668(-3937831887725397415L);
                 animator.getClass();
                 TextView textView = (TextView) obj2;
                 textView.setTag(R.id.tag_sticker_dir_color_animator, null);
-                textView.setTag(R.id.tag_sticker_dir_state, (C8728) obj);
+                textView.setTag(R.id.tag_sticker_dir_state, (C8731) obj);
                 break;
         }
     }
@@ -93,7 +93,7 @@ public final class C2281 extends AnimatorListenerAdapter {
     public void onAnimationStart(Animator animator) {
         switch (this.f6628) {
             case 1:
-                ((AbstractC7479) this.f6626).f20255.add(animator);
+                ((AbstractC7482) this.f6626).f20256.add(animator);
                 break;
             default:
                 super.onAnimationStart(animator);

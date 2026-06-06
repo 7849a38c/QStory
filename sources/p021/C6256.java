@@ -1,120 +1,42 @@
 package p021;
 
-import androidx.compose.foundation.lazy.layout.C0734;
-import java.util.ArrayList;
-import kotlin.jvm.internal.AbstractC4394;
-import p013.C6174;
-import p013.C6176;
-import p013.InterfaceC6181;
-import p015.C6195;
-import p015.C6201;
-import p015.C6219;
-import p015.InterfaceC6210;
-import p015.InterfaceC6211;
-import top.suzhelan.qstory.hook.item.C5880;
+import p015.InterfaceC6213;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰苏子楪哲.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰苏子楪哲.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6256 implements InterfaceC6211 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int f17228;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final C6195 f17229;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C0734 f17230;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final int f17231;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ArrayList f17232;
+public final class C6256 implements InterfaceC6213 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6174 f17233;
+    public static final C6256 f17226 = new C6256();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final int f17234;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final int f17235;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public int f17236;
-
-    public C6256(C6174 c6174, ArrayList arrayList, int i, C0734 c0734, C6195 c6195, int i2, int i3, int i4) {
-        this.f17233 = c6174;
-        this.f17232 = arrayList;
-        this.f17231 = i;
-        this.f17230 = c0734;
-        this.f17229 = c6195;
-        this.f17228 = i2;
-        this.f17235 = i3;
-        this.f17234 = i4;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C6256 m11742(C6256 c6256, int i, C0734 c0734, C6195 c6195, int i2) {
-        if ((i2 & 1) != 0) {
-            i = c6256.f17231;
-        }
-        int i3 = i;
-        if ((i2 & 2) != 0) {
-            c0734 = c6256.f17230;
-        }
-        C0734 c07342 = c0734;
-        if ((i2 & 4) != 0) {
-            c6195 = c6256.f17229;
-        }
-        C6195 c61952 = c6195;
-        int i4 = c6256.f17228;
-        int i5 = c6256.f17235;
-        int i6 = c6256.f17234;
-        c61952.getClass();
-        return new C6256(c6256.f17233, c6256.f17232, i3, c07342, c61952, i4, i5, i6);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C6201 m11743(C6195 c6195) {
-        c6195.getClass();
-        ArrayList arrayList = this.f17232;
-        int size = arrayList.size();
-        int i = this.f17231;
-        if (i >= size) {
-            C5880.m11233("Check failed.");
-            return null;
-        }
-        this.f17236++;
-        C0734 c0734 = this.f17230;
-        if (c0734 != null) {
-            C6176 c6176Mo11198 = ((InterfaceC6181) c0734.f2069).mo11198();
-            C6219 c6219 = c6195.f16954;
-            c6176Mo11198.getClass();
-            c6219.getClass();
-            C6219 c62192 = c6176Mo11198.f16897.f17053;
-            if (c6219.f17118 != c62192.f17118 || !AbstractC4394.m8917(c6219.f17119, c62192.f17119)) {
-                C5880.m11231(arrayList.get(i - 1), "network interceptor ", " must retain the same host and port");
-                return null;
-            }
-            if (this.f17236 != 1) {
-                C5880.m11231(arrayList.get(i - 1), "network interceptor ", " must call proceed() exactly once");
-                return null;
-            }
-        }
-        int i2 = i + 1;
-        C6256 c6256M11742 = m11742(this, i2, null, c6195, 58);
-        InterfaceC6210 interfaceC6210 = (InterfaceC6210) arrayList.get(i);
-        C6201 c6201Intercept = interfaceC6210.intercept(c6256M11742);
-        if (c6201Intercept == null) {
-            throw new NullPointerException("interceptor " + interfaceC6210 + " returned null");
-        }
-        if (c0734 == null || i2 >= arrayList.size() || c6256M11742.f17236 == 1) {
-            return c6201Intercept;
-        }
-        C5880.m11231(interfaceC6210, "network interceptor ", " must call proceed() exactly once");
-        return null;
+    /* JADX WARN: Multi-variable type inference failed */
+    /* JADX WARN: Removed duplicated region for block: B:106:0x01da A[Catch: IOException -> 0x00e3, TryCatch #4 {IOException -> 0x00e3, blocks: (B:56:0x00d9, B:60:0x00e6, B:74:0x0138, B:80:0x0146, B:81:0x014d, B:83:0x0150, B:86:0x0158, B:91:0x0163, B:99:0x01b9, B:101:0x01ca, B:104:0x01d4, B:111:0x01e9, B:114:0x01f6, B:115:0x021a, B:106:0x01da, B:98:0x01a8, B:117:0x021c, B:118:0x021f, B:68:0x010f, B:93:0x0182, B:97:0x018e), top: B:130:0x00d9, inners: #8 }] */
+    /* JADX WARN: Removed duplicated region for block: B:124:0x0228 A[ADDED_TO_REGION, REMOVE] */
+    /* JADX WARN: Removed duplicated region for block: B:52:0x00d2  */
+    /* JADX WARN: Type inference failed for: r14v0 */
+    /* JADX WARN: Type inference failed for: r14v10 */
+    /* JADX WARN: Type inference failed for: r14v11 */
+    /* JADX WARN: Type inference failed for: r14v12 */
+    /* JADX WARN: Type inference failed for: r14v13 */
+    /* JADX WARN: Type inference failed for: r14v2 */
+    /* JADX WARN: Type inference failed for: r14v3 */
+    /* JADX WARN: Type inference failed for: r14v4, types: [java.lang.String] */
+    /* JADX WARN: Type inference failed for: r14v5 */
+    /* JADX WARN: Type inference failed for: r14v6 */
+    /* JADX WARN: Type inference failed for: r14v7 */
+    /* JADX WARN: Type inference failed for: r14v8 */
+    /* JADX WARN: Type inference failed for: r14v9 */
+    @Override // p015.InterfaceC6213
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final p015.C6204 intercept(p015.InterfaceC6214 r21) throws java.io.IOException {
+        /*
+            Method dump skipped, instruction units count: 553
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p021.C6256.intercept(飘花落叶言世兰楪子苏哲.飘花落叶言子楪兰世苏哲):飘花落叶言世兰楪子苏哲.飘花落叶言子世苏哲楪兰");
     }
 }

@@ -2,69 +2,78 @@ package p291;
 
 import com.alibaba.fastjson2.AbstractC2896;
 import com.alibaba.fastjson2.C2941;
+import com.alibaba.fastjson2.util.AbstractC2853;
 import java.lang.reflect.Field;
-import java.lang.reflect.InvocationTargetException;
-import java.lang.reflect.Method;
-import java.lang.reflect.Type;
-import java.util.Locale;
+import java.text.DecimalFormat;
+import p144.C7546;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8503 extends AbstractC8505 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-    public final /* synthetic */ int f23627;
-
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public /* synthetic */ C8503(String str, int i, long j, String str2, Locale locale, String str3, Type type, Class cls, Field field, Method method, int i2) {
-        super(str, i, j, str2, locale, str3, type, cls, field, method, 0);
-        this.f23627 = i2;
+public final class C8503 extends AbstractC8502 {
+    public C8503(String str, int i, long j, String str2, String str3, Field field) {
+        super(str, i, j, str2, null, str3, Float.class, Float.class, field, null);
     }
 
-    @Override // p291.AbstractC8499
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final Object mo13974(Object obj) {
-        switch (this.f23627) {
-            case 0:
-                try {
-                    return this.f23610.invoke(obj, null);
-                } catch (IllegalAccessException | IllegalArgumentException | InvocationTargetException e) {
-                    C2941.m6343("invoke getter method error, ", this.f23625, e);
-                    return null;
-                }
-            default:
-                throw null;
+    public final Object mo13976(Object obj) {
+        String str = this.f23627;
+        if (obj == null) {
+            C2941.m6346(str, "field.get error, ");
+            return null;
         }
+        long j = this.f23611;
+        if (j != -1) {
+            try {
+                if (!this.f23626.isPrimitive()) {
+                    return AbstractC2853.f8919.getObject(obj, j);
+                }
+            } catch (IllegalAccessException e) {
+                e = e;
+                C7546.m12746("field.get error, ", str, e);
+                return null;
+            } catch (IllegalArgumentException e2) {
+                e = e2;
+                C7546.m12746("field.get error, ", str, e);
+                return null;
+            }
+        }
+        return this.f23622.get(obj);
     }
 
-    @Override // p291.AbstractC8505, p291.AbstractC8499
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
-    public void mo13977(AbstractC2896 abstractC2896, Object obj) {
-        switch (this.f23627) {
-            case 1:
-                throw null;
-            default:
-                super.mo13977(abstractC2896, obj);
-                return;
+    public final void mo13979(AbstractC2896 abstractC2896, Object obj) {
+        Float f = (Float) mo13976(obj);
+        if (f == null) {
+            abstractC2896.m6019();
+            return;
+        }
+        float fFloatValue = f.floatValue();
+        DecimalFormat decimalFormat = this.f23621;
+        if (decimalFormat != null) {
+            abstractC2896.m6021(fFloatValue, decimalFormat);
+        } else {
+            abstractC2896.mo5938(fFloatValue);
         }
     }
 
-    @Override // p291.AbstractC8505, p291.AbstractC8499
+    @Override // p291.AbstractC8502
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public boolean mo13978(AbstractC2896 abstractC2896, Object obj) {
-        switch (this.f23627) {
-            case 1:
-                try {
-                    throw null;
-                } catch (RuntimeException e) {
-                    if (abstractC2896.m6026()) {
-                        return false;
-                    }
-                    throw e;
-                }
-            default:
-                return super.mo13978(abstractC2896, obj);
+    public final boolean mo13980(AbstractC2896 abstractC2896, Object obj) {
+        Float f = (Float) mo13976(obj);
+        if (f == null) {
+            return m14058(abstractC2896);
         }
+        m14059(abstractC2896);
+        float fFloatValue = f.floatValue();
+        DecimalFormat decimalFormat = this.f23621;
+        if (decimalFormat != null) {
+            abstractC2896.m6021(fFloatValue, decimalFormat);
+            return true;
+        }
+        abstractC2896.mo5938(fFloatValue);
+        return true;
     }
 }

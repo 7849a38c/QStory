@@ -16,16 +16,16 @@ import java.nio.file.attribute.BasicFileAttributes;
 import java.util.Arrays;
 import java.util.Objects;
 import org.apache.commons.io.RandomAccessFileMode;
-import p007.AbstractC6133;
-import p330.C8788;
-import p359.AbstractC8922;
-import p359.InterfaceC8918;
-import p377.AbstractC8982;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p330.C8791;
+import p359.AbstractC8925;
+import p359.InterfaceC8921;
+import p377.AbstractC8985;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class MagicNumberFileFilter extends AbstractC8922 implements Serializable {
+public class MagicNumberFileFilter extends AbstractC8925 implements Serializable {
     private static final long serialVersionUID = -547733176983104172L;
     private final long byteOffset;
     private final byte[] magicNumbers;
@@ -33,11 +33,11 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
     public MagicNumberFileFilter(byte[] bArr, long j) {
         Objects.requireNonNull(bArr, "magicNumbers");
         if (bArr.length == 0) {
-            C5880.m11230("The magic number must contain at least one byte");
+            C5919.m11249("The magic number must contain at least one byte");
             throw null;
         }
         if (j < 0) {
-            C5880.m11230("The offset cannot be negative");
+            C5919.m11249("The offset cannot be negative");
             throw null;
         }
         this.magicNumbers = (byte[]) bArr.clone();
@@ -51,13 +51,13 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
         long j = this.byteOffset;
         int length = bArr2.length;
         randomAccessFile.seek(j);
-        byte[] bArr3 = AbstractC8982.f25234;
+        byte[] bArr3 = AbstractC8985.f25236;
         if (length < 0) {
-            C5880.m11230(AbstractC6133.m11556(length, "Size must be equal or greater than zero: "));
+            C5919.m11249(AbstractC6136.m11556(length, "Size must be equal or greater than zero: "));
             return null;
         }
         if (length == 0) {
-            bArr = AbstractC8982.f25234;
+            bArr = AbstractC8985.f25236;
         } else {
             byte[] bArr4 = new byte[length];
             int i = 0;
@@ -69,7 +69,7 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
                 i += i2;
             }
             if (i != length) {
-                C5880.m11229(AbstractC6133.m11559(i, length, "Unexpected read size, current: ", ", expected: "));
+                C5919.m11246(AbstractC6136.m11559(i, length, "Unexpected read size, current: ", ", expected: "));
                 return null;
             }
             bArr = bArr4;
@@ -77,7 +77,7 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
         return Boolean.valueOf(Arrays.equals(bArr2, bArr));
     }
 
-    @Override // p359.InterfaceC8918
+    @Override // p359.InterfaceC8921
     public FileVisitResult accept(Path path, BasicFileAttributes basicFileAttributes) {
         if (path != null && Files.isRegularFile(path, new LinkOption[0]) && Files.isReadable(path)) {
             try {
@@ -98,26 +98,26 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
         return FileVisitResult.TERMINATE;
     }
 
-    @Override // p359.InterfaceC8918
-    public InterfaceC8918 and(InterfaceC8918 interfaceC8918) {
-        return new AndFileFilter(this, interfaceC8918);
+    @Override // p359.InterfaceC8921
+    public InterfaceC8921 and(InterfaceC8921 interfaceC8921) {
+        return new AndFileFilter(this, interfaceC8921);
     }
 
-    @Override // p359.InterfaceC8918, java.nio.file.PathMatcher
+    @Override // p359.InterfaceC8921, java.nio.file.PathMatcher
     public /* bridge */ /* synthetic */ boolean matches(Path path) {
         return super.matches(path);
     }
 
-    @Override // p359.InterfaceC8918
-    public InterfaceC8918 negate() {
+    @Override // p359.InterfaceC8921
+    public InterfaceC8921 negate() {
         return new NotFileFilter(this);
     }
 
-    public InterfaceC8918 or(InterfaceC8918 interfaceC8918) {
-        return new OrFileFilter(this, interfaceC8918);
+    public InterfaceC8921 or(InterfaceC8921 interfaceC8921) {
+        return new OrFileFilter(this, interfaceC8921);
     }
 
-    @Override // p359.AbstractC8922
+    @Override // p359.AbstractC8925
     public String toString() {
         return super.toString() + "(" + new String(this.magicNumbers, Charset.defaultCharset()) + "," + this.byteOffset + ")";
     }
@@ -134,13 +134,13 @@ public class MagicNumberFileFilter extends AbstractC8922 implements Serializable
         this(str.getBytes(Charset.defaultCharset()), j);
     }
 
-    @Override // p359.AbstractC8922, p359.InterfaceC8918, java.io.FileFilter
+    @Override // p359.AbstractC8925, p359.InterfaceC8921, java.io.FileFilter
     public boolean accept(File file) {
         if (!isFile(file) || !file.canRead()) {
             return false;
         }
         try {
-            return ((Boolean) RandomAccessFileMode.READ_ONLY.apply(file.toPath(), new C8788(this))).booleanValue();
+            return ((Boolean) RandomAccessFileMode.READ_ONLY.apply(file.toPath(), new C8791(this))).booleanValue();
         } catch (IOException unused) {
             return false;
         }

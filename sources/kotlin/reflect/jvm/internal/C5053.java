@@ -16,11 +16,11 @@ import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.KVariance;
 import kotlin.reflect.full.AbstractC4405;
 import kotlin.reflect.jvm.internal.types.C4936;
-import p175.AbstractC7734;
-import top.suzhelan.qstory.hook.item.C5880;
+import p175.AbstractC7738;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5053 {
 
@@ -49,9 +49,9 @@ public final class C5053 {
     public final List f14592;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final AbstractC7734 f14593;
+    public final AbstractC7738 f14593;
 
-    public C5053(SignatureKind signatureKind, String str, String str2, List list, ArrayList arrayList, List list2, List list3, boolean z, AbstractC7734 abstractC7734) {
+    public C5053(SignatureKind signatureKind, String str, String str2, List list, ArrayList arrayList, List list2, List list3, boolean z, AbstractC7738 abstractC7738) {
         signatureKind.getClass();
         str.getClass();
         list2.getClass();
@@ -64,7 +64,7 @@ public final class C5053 {
         this.f14585 = list2;
         this.f14592 = list3;
         this.f14591 = z;
-        this.f14593 = abstractC7734;
+        this.f14593 = abstractC7738;
         if (signatureKind != SignatureKind.FIELD_IN_JAVA_CLASS || (arrayList.isEmpty() && list.isEmpty() && list2.isEmpty())) {
             if (list2.size() == list3.size()) {
                 return;
@@ -74,7 +74,7 @@ public final class C5053 {
             sb.append(") and javaGenericParameterTypesIfFunction.size (");
             sb.append(list3.size());
             sb.append(") must be equal. For member: '");
-            C5880.m11228(AbstractC0053.m155(sb, str, '\''));
+            C5919.m11251(AbstractC0053.m155(sb, str, '\''));
             throw null;
         }
         StringBuilder sb2 = new StringBuilder("Inconsistent combination of EquatableCallableSignature values. kind: ");
@@ -106,12 +106,12 @@ public final class C5053 {
             List list3 = c5053.f14585;
             String str = c5053.f14589;
             ArrayList arrayList = c5053.f14586;
-            AbstractC7734 abstractC7734 = c5053.f14593;
-            AbstractC7734 abstractC77342 = this.f14593;
-            boolean zEquals = abstractC77342.equals(abstractC7734);
+            AbstractC7738 abstractC7738 = c5053.f14593;
+            AbstractC7738 abstractC77382 = this.f14593;
+            boolean zEquals = abstractC77382.equals(abstractC7738);
             String str2 = this.f14589;
             if (!zEquals) {
-                C5880.m11228(AbstractC0053.m156("Equality modes must be the same for member '", str2, "'. Please recreate signatures on inheritance"));
+                C5919.m11251(AbstractC0053.m156("Equality modes must be the same for member '", str2, "'. Please recreate signatures on inheritance"));
                 return false;
             }
             SignatureKind signatureKind = c5053.f14590;
@@ -119,7 +119,7 @@ public final class C5053 {
             if (signatureKind2 == signatureKind && this.f14591 == c5053.f14591) {
                 ArrayList arrayList2 = this.f14586;
                 if (arrayList2.size() == arrayList.size()) {
-                    if (!abstractC77342.equals(C4940.f14298) || signatureKind2 != SignatureKind.FUNCTION) {
+                    if (!abstractC77382.equals(C4940.f14298) || signatureKind2 != SignatureKind.FUNCTION) {
                         if (!AbstractC4394.m8917(str2, str) || (c4936M10011 = AbstractC5056.m10011((list = this.f14587), list2)) == null) {
                             return false;
                         }
@@ -177,7 +177,7 @@ public final class C5053 {
                                 sb.append(") and kotlinParameterTypes.size (");
                                 sb.append(arrayList2.size());
                                 sb.append(") must be equal for member '");
-                                C5880.m11228(AbstractC0053.m155(sb, str2, '\''));
+                                C5919.m11251(AbstractC0053.m155(sb, str2, '\''));
                                 return false;
                             }
                             int size3 = list4.size();

@@ -8,13 +8,13 @@ import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import kotlin.C5175;
 import kotlin.coroutines.InterfaceC4356;
 import kotlinx.coroutines.channels.InterfaceC5199;
-import p052.InterfaceC6554;
-import p291.AbstractC8498;
+import p052.InterfaceC6557;
+import p291.AbstractC8501;
 import sun.misc.Unsafe;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.network.sockets.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4030 implements InterfaceC5199 {
     private volatile /* synthetic */ int closed;
@@ -25,14 +25,14 @@ public final class C4030 implements InterfaceC5199 {
     public static final /* synthetic */ AtomicReferenceFieldUpdater f12295 = AtomicReferenceFieldUpdater.newUpdater(C4030.class, Object.class, "onCloseHandler");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final /* synthetic */ long f12294 = AbstractC8498.f23598.objectFieldOffset(C4030.class.getDeclaredField("onCloseHandler"));
+    public static final /* synthetic */ long f12294 = AbstractC8501.f23600.objectFieldOffset(C4030.class.getDeclaredField("onCloseHandler"));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final /* synthetic */ AtomicIntegerFieldUpdater f12293 = AtomicIntegerFieldUpdater.newUpdater(C4030.class, "closed");
 
     @Override // kotlinx.coroutines.channels.InterfaceC5199
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final void mo8442(InterfaceC6554 interfaceC6554) {
+    public final void mo8442(InterfaceC6557 interfaceC6557) {
         String str;
         Unsafe unsafe;
         long j;
@@ -40,41 +40,41 @@ public final class C4030 implements InterfaceC5199 {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = f12295;
         while (true) {
             atomicReferenceFieldUpdater.getClass();
-            Unsafe unsafe2 = AbstractC8498.f23598;
+            Unsafe unsafe2 = AbstractC8501.f23600;
             long j2 = f12294;
             C4030 c4030 = this;
-            InterfaceC6554 interfaceC65542 = interfaceC6554;
-            if (unsafe2.compareAndSwapObject(c4030, j2, (Object) null, interfaceC65542)) {
+            InterfaceC6557 interfaceC65572 = interfaceC6557;
+            if (unsafe2.compareAndSwapObject(c4030, j2, (Object) null, interfaceC65572)) {
                 return;
             }
             if (unsafe2.getObjectVolatile(c4030, j2) != null) {
                 Object obj = c4030.onCloseHandler;
                 C3806 c38062 = AbstractC4009.f12270;
                 if (obj != c38062) {
-                    InterfaceC6554 interfaceC65543 = (InterfaceC6554) c4030.onCloseHandler;
-                    if (interfaceC65543 == c3806) {
+                    InterfaceC6557 interfaceC65573 = (InterfaceC6557) c4030.onCloseHandler;
+                    if (interfaceC65573 == c3806) {
                         str = "Another handler was already registered and successfully invoked";
                     } else {
-                        str = "Another handler was already registered: " + interfaceC65543;
+                        str = "Another handler was already registered: " + interfaceC65573;
                     }
-                    C5880.m11233(str);
+                    C5919.m11250(str);
                     return;
                 }
                 AtomicReferenceFieldUpdater atomicReferenceFieldUpdater2 = f12295;
                 do {
                     atomicReferenceFieldUpdater2.getClass();
-                    unsafe = AbstractC8498.f23598;
+                    unsafe = AbstractC8501.f23600;
                     j = f12294;
                     if (unsafe.compareAndSwapObject(c4030, j, c38062, c3806)) {
-                        interfaceC65542.invoke(c4030.closedCause);
+                        interfaceC65572.invoke(c4030.closedCause);
                         return;
                     }
                 } while (unsafe.getObjectVolatile(c4030, j) == c38062);
-                C5880.m11230("Failed requirement.");
+                C5919.m11249("Failed requirement.");
                 return;
             }
             this = c4030;
-            interfaceC6554 = interfaceC65542;
+            interfaceC6557 = interfaceC65572;
         }
     }
 
@@ -130,7 +130,7 @@ public final class C4030 implements InterfaceC5199 {
             goto L6d
         L31:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L37:
             java.lang.Object r2 = r0.L$2
@@ -141,7 +141,7 @@ public final class C4030 implements InterfaceC5199 {
             io.ktor.network.sockets.飘花落叶言子楪苏哲兰世 r4 = (io.ktor.network.sockets.C4030) r4
             kotlin.AbstractC5184.m10206(r7)
             飘花落叶言世苏哲楪子兰.飘花落叶言子楪世兰苏哲 r7 = kotlinx.coroutines.AbstractC5394.f15030     // Catch: java.lang.Throwable -> L6a
-            飘花落叶言世苏哲楪子兰.飘花落叶言子楪世哲兰苏 r7 = p095.ExecutorC7204.f19229     // Catch: java.lang.Throwable -> L6a
+            飘花落叶言世苏哲楪子兰.飘花落叶言子楪世哲兰苏 r7 = p095.ExecutorC7207.f19230     // Catch: java.lang.Throwable -> L6a
             io.ktor.network.sockets.DatagramSendChannel$send$2$1 r5 = new io.ktor.network.sockets.DatagramSendChannel$send$2$1     // Catch: java.lang.Throwable -> L67
             r5.<init>(r3, r4, r3)     // Catch: java.lang.Throwable -> L67
             r0.L$0 = r2     // Catch: java.lang.Throwable -> L67

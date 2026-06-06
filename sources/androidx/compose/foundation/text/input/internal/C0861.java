@@ -14,10 +14,10 @@ import androidx.compose.ui.platform.C1868;
 import kotlin.C5175;
 import kotlin.coroutines.InterfaceC4356;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0861 implements InterfaceC5317 {
 
@@ -51,7 +51,7 @@ public final class C0861 implements InterfaceC5317 {
                 throw null;
             case 2:
                 if (((InterfaceC0582) obj) instanceof C0576) {
-                    ((InterfaceC6539) obj2).invoke();
+                    ((InterfaceC6542) obj2).invoke();
                 }
                 return c5175;
             case 3:

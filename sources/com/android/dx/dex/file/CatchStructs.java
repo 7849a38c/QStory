@@ -11,10 +11,10 @@ import java.io.PrintWriter;
 import java.util.Iterator;
 import java.util.Map;
 import java.util.TreeMap;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class CatchStructs {
     private static final int TRY_ITEM_WRITE_SIZE = 8;
@@ -54,7 +54,7 @@ public final class CatchStructs {
         for (int i3 = 0; i3 < size; i3++) {
             CatchTable.Entry entry = this.table.get(i3);
             CatchHandlerList handlers = entry.getHandlers();
-            StringBuilder sbM11553 = AbstractC6133.m11553(strM136, "try ");
+            StringBuilder sbM11553 = AbstractC6136.m11553(strM136, "try ");
             sbM11553.append(Hex.u2or4(entry.getStart()));
             sbM11553.append("..");
             sbM11553.append(Hex.u2or4(entry.getEnd()));
@@ -73,7 +73,7 @@ public final class CatchStructs {
         }
         annotatedOutput.annotate(0, str + "handlers:");
         int i4 = this.encodedHandlerHeaderSize;
-        StringBuilder sbM115532 = AbstractC6133.m11553(strM136, "size: ");
+        StringBuilder sbM115532 = AbstractC6136.m11553(strM136, "size: ");
         sbM115532.append(Hex.u2(this.handlerOffsets.size()));
         annotatedOutput.annotate(i4, sbM115532.toString());
         Iterator<Map.Entry<CatchHandlerList, Integer>> it = this.handlerOffsets.entrySet().iterator();
@@ -127,7 +127,7 @@ public final class CatchStructs {
             i++;
         }
         if (treeMap.size() > 65535) {
-            C5880.m11227("too many catch handlers");
+            C5919.m11247("too many catch handlers");
             return;
         }
         ByteArrayAnnotatedOutput byteArrayAnnotatedOutput = new ByteArrayAnnotatedOutput();

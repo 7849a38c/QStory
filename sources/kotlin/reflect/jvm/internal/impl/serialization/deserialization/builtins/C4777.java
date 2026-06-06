@@ -15,18 +15,18 @@ import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4810;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.C4832;
 import kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.C4795;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
-import p066.AbstractC6866;
-import p070.AbstractC6899;
-import p070.C6907;
-import p074.C6942;
-import p079.AbstractC6982;
-import p101.InterfaceC7250;
-import top.suzhelan.qstory.hook.item.C5880;
+import p066.AbstractC6869;
+import p070.AbstractC6902;
+import p070.C6910;
+import p074.C6945;
+import p079.AbstractC6985;
+import p101.InterfaceC7253;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.builtins.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4777 extends AbstractC6982 implements InterfaceC4465 {
+public final class C4777 extends AbstractC6985 implements InterfaceC4465 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public C4795 f13912;
@@ -35,46 +35,46 @@ public final class C4777 extends AbstractC6982 implements InterfaceC4465 {
     public ProtoBuf$PackageFragment f13913;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final C6907 f13914;
+    public final C6910 f13914;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
     public final C0325 f13915;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final AbstractC6899 f13916;
+    public final AbstractC6902 f13916;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public C4777(C4686 c4686, C4844 c4844, InterfaceC4485 interfaceC4485, ProtoBuf$PackageFragment protoBuf$PackageFragment, C6942 c6942) {
+    public C4777(C4686 c4686, C4844 c4844, InterfaceC4485 interfaceC4485, ProtoBuf$PackageFragment protoBuf$PackageFragment, C6945 c6945) {
         super(interfaceC4485, c4686);
         c4686.getClass();
         interfaceC4485.getClass();
-        c6942.getClass();
-        this.f13916 = c6942;
+        c6945.getClass();
+        this.f13916 = c6945;
         ProtoBuf$StringTable strings = protoBuf$PackageFragment.getStrings();
         strings.getClass();
         ProtoBuf$QualifiedNameTable qualifiedNames = protoBuf$PackageFragment.getQualifiedNames();
         qualifiedNames.getClass();
-        C6907 c6907 = new C6907(strings, qualifiedNames);
-        this.f13914 = c6907;
-        this.f13915 = new C0325(protoBuf$PackageFragment, c6907, c6942, new C4810(this));
+        C6910 c6910 = new C6910(strings, qualifiedNames);
+        this.f13914 = c6910;
+        this.f13915 = new C0325(protoBuf$PackageFragment, c6910, c6945, new C4810(this));
         this.f13913 = protoBuf$PackageFragment;
     }
 
-    @Override // p079.AbstractC6982, p079.AbstractC7005
+    @Override // p079.AbstractC6985, p079.AbstractC7008
     public final String toString() {
         StringBuilder sb = new StringBuilder("builtins package fragment for ");
-        sb.append(this.f18691);
+        sb.append(this.f18692);
         sb.append(" from ");
         int i = AbstractC4772.f13905;
-        InterfaceC4485 interfaceC4485M12077 = AbstractC6866.m12077(this);
-        interfaceC4485M12077.getClass();
-        sb.append(interfaceC4485M12077);
+        InterfaceC4485 interfaceC4485M12076 = AbstractC6869.m12076(this);
+        interfaceC4485M12076.getClass();
+        sb.append(interfaceC4485M12076);
         return sb.toString();
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4465
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲 */
-    public final InterfaceC7250 mo8960() {
+    public final InterfaceC7253 mo8960() {
         C4795 c4795 = this.f13912;
         if (c4795 != null) {
             return c4795;
@@ -88,7 +88,7 @@ public final class C4777 extends AbstractC6982 implements InterfaceC4465 {
         c4832.getClass();
         ProtoBuf$PackageFragment protoBuf$PackageFragment = this.f13913;
         if (protoBuf$PackageFragment == null) {
-            C5880.m11233("Repeated call to DeserializedPackageFragmentImpl::initialize");
+            C5919.m11250("Repeated call to DeserializedPackageFragmentImpl::initialize");
             return;
         }
         this.f13913 = null;

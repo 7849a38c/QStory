@@ -4,12 +4,12 @@ import android.view.View;
 import android.view.ViewTreeObserver;
 import java.util.ArrayList;
 import java.util.Iterator;
-import p190.C7777;
-import p190.ViewOnKeyListenerC7771;
-import p190.ViewOnKeyListenerC7776;
+import p190.C7781;
+import p190.ViewOnKeyListenerC7775;
+import p190.ViewOnKeyListenerC7780;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewTreeObserverOnGlobalLayoutListenerC0121 implements ViewTreeObserver.OnGlobalLayoutListener {
 
@@ -50,30 +50,30 @@ public final class ViewTreeObserverOnGlobalLayoutListenerC0121 implements ViewTr
                 }
                 break;
             case 2:
-                ViewOnKeyListenerC7776 viewOnKeyListenerC7776 = (ViewOnKeyListenerC7776) obj;
-                ArrayList arrayList = viewOnKeyListenerC7776.f21161;
-                if (viewOnKeyListenerC7776.mo645() && arrayList.size() > 0 && !((C7777) arrayList.get(0)).f21168.f712) {
-                    View view = viewOnKeyListenerC7776.f21157;
+                ViewOnKeyListenerC7780 viewOnKeyListenerC7780 = (ViewOnKeyListenerC7780) obj;
+                ArrayList arrayList = viewOnKeyListenerC7780.f21163;
+                if (viewOnKeyListenerC7780.mo645() && arrayList.size() > 0 && !((C7781) arrayList.get(0)).f21170.f712) {
+                    View view = viewOnKeyListenerC7780.f21159;
                     if (view != null && view.isShown()) {
                         Iterator it = arrayList.iterator();
                         while (it.hasNext()) {
-                            ((C7777) it.next()).f21168.show();
+                            ((C7781) it.next()).f21170.show();
                         }
                     } else {
-                        viewOnKeyListenerC7776.dismiss();
+                        viewOnKeyListenerC7780.dismiss();
                     }
                     break;
                 }
                 break;
             default:
-                ViewOnKeyListenerC7771 viewOnKeyListenerC7771 = (ViewOnKeyListenerC7771) obj;
-                C0168 c0168 = viewOnKeyListenerC7771.f21126;
-                if (viewOnKeyListenerC7771.mo645() && !c0168.f712) {
-                    View view2 = viewOnKeyListenerC7771.f21112;
+                ViewOnKeyListenerC7775 viewOnKeyListenerC7775 = (ViewOnKeyListenerC7775) obj;
+                C0168 c0168 = viewOnKeyListenerC7775.f21128;
+                if (viewOnKeyListenerC7775.mo645() && !c0168.f712) {
+                    View view2 = viewOnKeyListenerC7775.f21114;
                     if (view2 != null && view2.isShown()) {
                         c0168.show();
                     } else {
-                        viewOnKeyListenerC7771.dismiss();
+                        viewOnKeyListenerC7775.dismiss();
                     }
                     break;
                 }

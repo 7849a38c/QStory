@@ -14,11 +14,11 @@ import androidx.compose.ui.text.input.InterfaceC2005;
 import androidx.compose.ui.text.input.InterfaceC2022;
 import androidx.compose.ui.text.style.ResolvedTextDirection;
 import java.util.List;
-import p052.InterfaceC6554;
-import p253.AbstractC8186;
+import p052.InterfaceC6557;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0888 {
 
@@ -162,13 +162,13 @@ public final class C0888 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List m1777(InterfaceC6554 interfaceC6554) {
+    public final List m1777(InterfaceC6557 interfaceC6557) {
         if (!C2035.m3742(this.f2517)) {
-            return AbstractC8186.m13658(new C2010("", 0), new C2016(C2035.m3747(this.f2517), C2035.m3747(this.f2517)));
+            return AbstractC8189.m13659(new C2010("", 0), new C2016(C2035.m3747(this.f2517), C2035.m3747(this.f2517)));
         }
-        InterfaceC2005 interfaceC2005 = (InterfaceC2005) interfaceC6554.invoke(this);
+        InterfaceC2005 interfaceC2005 = (InterfaceC2005) interfaceC6557.invoke(this);
         if (interfaceC2005 != null) {
-            return AbstractC8186.m13659(interfaceC2005);
+            return AbstractC8189.m13660(interfaceC2005);
         }
         return null;
     }
@@ -262,7 +262,7 @@ public final class C0888 {
         L11:
             if (r9 != 0) goto L15
         L13:
-            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = p112.C7324.f19540
+            飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r9 = p112.C7327.f19541
         L15:
             androidx.compose.ui.text.input.飘花落叶言子楪兰哲世苏 r0 = r8.f2523
             long r2 = r0.f5945
@@ -273,9 +273,9 @@ public final class C0888 {
             androidx.compose.ui.text.input.飘花落叶言子楪哲苏兰世 r8 = r8.f2519
             r8.mo1872(r0)
             飘花落叶言子世哲兰楪苏.飘花落叶言子楪世哲苏兰 r0 = r1.m3733(r0)
-            float r2 = r0.f19544
-            float r0 = r0.f19543
-            long r6 = r9.m12493()
+            float r2 = r0.f19545
+            float r0 = r0.f19544
+            long r6 = r9.m12492()
             long r6 = r6 & r4
             int r9 = (int) r6
             float r9 = java.lang.Float.intBitsToFloat(r9)
@@ -303,7 +303,7 @@ public final class C0888 {
         int iM1781 = m1781();
         C0931 c0931 = this.f2518;
         if (c0931.f2640 == null) {
-            c0931.f2640 = Float.valueOf(c2033.m3733(iM1781).f19544);
+            c0931.f2640 = Float.valueOf(c2033.m3733(iM1781).f19545);
         }
         C2062 c2062 = c2033.f5989;
         int iM3778 = c2062.m3778(iM1781) + i;

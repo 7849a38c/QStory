@@ -5,16 +5,16 @@ import java.util.ArrayList;
 import java.util.List;
 import kotlin.C5175;
 import okhttp3.internal.http2.ErrorCode;
-import p007.AbstractC6133;
-import p022.C6273;
-import p052.InterfaceC6539;
-import p217.AbstractC7964;
-import p251.C8173;
+import p007.AbstractC6136;
+import p022.C6281;
+import p052.InterfaceC6542;
+import p144.C7546;
+import p217.AbstractC7968;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C0916 implements InterfaceC6539 {
+public final /* synthetic */ class C0916 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ int f2604;
@@ -25,13 +25,13 @@ public final /* synthetic */ class C0916 implements InterfaceC6539 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f2606;
 
-    public /* synthetic */ C0916(C6273 c6273, int i, ErrorCode errorCode) {
+    public /* synthetic */ C0916(C6281 c6281, int i, ErrorCode errorCode) {
         this.f2606 = 1;
-        this.f2605 = c6273;
+        this.f2605 = c6281;
         this.f2604 = i;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         ArrayList arrayList;
         switch (this.f2606) {
@@ -39,30 +39,30 @@ public final /* synthetic */ class C0916 implements InterfaceC6539 {
                 C0920 c0920 = (C0920) this.f2605;
                 return Integer.valueOf(((C2033) c0920.f2609).f5989.m3778(this.f2604));
             case 1:
-                C6273 c6273 = (C6273) this.f2605;
+                C6281 c6281 = (C6281) this.f2605;
                 int i = this.f2604;
-                c6273.f17312.getClass();
-                synchronized (c6273) {
-                    c6273.f17306.remove(Integer.valueOf(i));
+                c6281.f17326.getClass();
+                synchronized (c6281) {
+                    c6281.f17320.remove(Integer.valueOf(i));
                 }
                 return C5175.f14739;
             default:
-                AbstractC7964 abstractC7964 = (AbstractC7964) this.f2605;
+                AbstractC7968 abstractC7968 = (AbstractC7968) this.f2605;
                 int i2 = this.f2604;
-                if (i2 < 0 || i2 >= abstractC7964.f22043.size()) {
-                    C8173.m13642(AbstractC6133.m11559(i2, abstractC7964.f22043.size(), "position: ", ". size:"));
+                if (i2 < 0 || i2 >= abstractC7968.f22045.size()) {
+                    C7546.m12743(AbstractC6136.m11559(i2, abstractC7968.f22045.size(), "position: ", ". size:"));
                     return null;
                 }
-                List list = abstractC7964.f22043;
+                List list = abstractC7968.f22045;
                 if (list instanceof ArrayList) {
                     arrayList = (ArrayList) list;
                 } else {
-                    arrayList = new ArrayList(abstractC7964.f22043);
-                    abstractC7964.f22043 = arrayList;
+                    arrayList = new ArrayList(abstractC7968.f22045);
+                    abstractC7968.f22045 = arrayList;
                 }
                 arrayList.remove(i2);
-                abstractC7964.f7297.m4799(i2, 1);
-                abstractC7964.f22043.getClass();
+                abstractC7968.f7297.m4799(i2, 1);
+                abstractC7968.f22045.getClass();
                 return C5175.f14739;
         }
     }

@@ -1,63 +1,123 @@
 package p087;
 
-import p090.InterfaceC7184;
-import p090.InterfaceC7185;
+import androidx.activity.AbstractC0053;
+import java.util.List;
+import kotlin.collections.EmptyList;
+import kotlin.reflect.jvm.internal.types.AbstractC4921;
+import kotlin.text.AbstractC5138;
+import p091.C7197;
+import p091.InterfaceC7190;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7077 extends AbstractC7122 {
+public final class C7077 implements InterfaceC7190 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C7077 f18997 = new C7077(C7076.f18996);
+    public final InterfaceC7190 f18993;
 
-    @Override // p087.AbstractC7110, p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final void mo12363(InterfaceC7185 interfaceC7185, int i, Object obj) {
-        C7078 c7078 = (C7078) obj;
-        c7078.getClass();
-        float fMo6871 = interfaceC7185.mo6871(this.f19068, i);
-        c7078.mo12369(c7078.mo12368() + 1);
-        float[] fArr = c7078.f18999;
-        int i2 = c7078.f18998;
-        c7078.f18998 = i2 + 1;
-        fArr[i2] = fMo6871;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC7190 f18994;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f18995;
+
+    public C7077(String str, InterfaceC7190 interfaceC7190, InterfaceC7190 interfaceC71902) {
+        this.f18995 = str;
+        this.f18994 = interfaceC7190;
+        this.f18993 = interfaceC71902;
     }
 
-    @Override // p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo12364(Object obj) {
-        float[] fArr = (float[]) obj;
-        fArr.getClass();
-        return fArr.length;
-    }
-
-    @Override // p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final Object mo12365(Object obj) {
-        float[] fArr = (float[]) obj;
-        fArr.getClass();
-        C7078 c7078 = new C7078();
-        c7078.f18999 = fArr;
-        c7078.f18998 = fArr.length;
-        c7078.mo12369(10);
-        return c7078;
-    }
-
-    @Override // p087.AbstractC7122
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo12366(InterfaceC7184 interfaceC7184, Object obj, int i) {
-        float[] fArr = (float[]) obj;
-        interfaceC7184.getClass();
-        fArr.getClass();
-        for (int i2 = 0; i2 < i; i2++) {
-            interfaceC7184.mo6803(this.f19068, i2, fArr[i2]);
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
         }
+        if (!(obj instanceof C7077)) {
+            return false;
+        }
+        C7077 c7077 = (C7077) obj;
+        return this.f18995.equals(c7077.f18995) && this.f18994.equals(c7077.f18994) && this.f18993.equals(c7077.f18993);
     }
 
-    @Override // p087.AbstractC7122
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final Object mo12367() {
-        return new float[0];
+    @Override // p091.InterfaceC7190
+    public final AbstractC4921 getKind() {
+        return C7197.f19215;
+    }
+
+    public final int hashCode() {
+        return this.f18993.hashCode() + ((this.f18994.hashCode() + (this.f18995.hashCode() * 31)) * 31);
+    }
+
+    public final String toString() {
+        return this.f18995 + '(' + this.f18994 + ", " + this.f18993 + ')';
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final String mo12352(int i) {
+        return String.valueOf(i);
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
+    public final int mo12353() {
+        return 2;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final int mo12354(String str) {
+        str.getClass();
+        Integer numM10136 = AbstractC5138.m10136(str);
+        if (numM10136 != null) {
+            return numM10136.intValue();
+        }
+        C5919.m11249(str.concat(" is not a valid map index"));
+        return 0;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final String mo12355() {
+        return this.f18995;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final InterfaceC7190 mo12356(int i) {
+        if (i < 0) {
+            C5919.m11253(AbstractC0053.m146(AbstractC0053.m148(i, "Illegal index ", ", "), this.f18995, " expects only non-negative indices"));
+            return null;
+        }
+        int i2 = i % 2;
+        if (i2 == 0) {
+            return this.f18994;
+        }
+        if (i2 == 1) {
+            return this.f18993;
+        }
+        C5919.m11250("Unreached");
+        return null;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final List mo12357(int i) {
+        if (i >= 0) {
+            return EmptyList.INSTANCE;
+        }
+        C5919.m11253(AbstractC0053.m146(AbstractC0053.m148(i, "Illegal index ", ", "), this.f18995, " expects only non-negative indices"));
+        return null;
+    }
+
+    @Override // p091.InterfaceC7190
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
+    public final boolean mo12358(int i) {
+        if (i >= 0) {
+            return false;
+        }
+        C5919.m11253(AbstractC0053.m146(AbstractC0053.m148(i, "Illegal index ", ", "), this.f18995, " expects only non-negative indices"));
+        return false;
     }
 }

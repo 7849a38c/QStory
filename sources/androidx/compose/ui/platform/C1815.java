@@ -5,10 +5,10 @@ import android.view.View;
 import androidx.compose.ui.graphics.AbstractC1581;
 import androidx.compose.ui.graphics.C1587;
 import java.util.ArrayList;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1815 implements InterfaceC1814 {
 
@@ -35,7 +35,7 @@ public final class C1815 implements InterfaceC1814 {
         float[] fArr2 = this.f5292;
         if (z) {
             m3440((View) parent, fArr);
-            InterfaceC6554 interfaceC6554 = AbstractC1836.f5337;
+            InterfaceC6557 interfaceC6557 = AbstractC1836.f5337;
             C1587.m2894(fArr2);
             C1587.m2892(fArr2, -view.getScrollX(), -view.getScrollY());
             AbstractC1836.m3459(fArr, fArr2);
@@ -47,7 +47,7 @@ public final class C1815 implements InterfaceC1814 {
         } else {
             int[] iArr = this.f5293;
             view.getLocationInWindow(iArr);
-            InterfaceC6554 interfaceC65542 = AbstractC1836.f5337;
+            InterfaceC6557 interfaceC65572 = AbstractC1836.f5337;
             C1587.m2894(fArr2);
             C1587.m2892(fArr2, -view.getScrollX(), -view.getScrollY());
             AbstractC1836.m3459(fArr, fArr2);

@@ -11,10 +11,10 @@ import android.os.Build;
 import android.widget.TextView;
 import androidx.appcompat.app.C0108;
 import java.lang.ref.WeakReference;
-import p188.AbstractC7768;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0212 {
 
@@ -159,7 +159,7 @@ public final class C0212 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final void m712(Context context, int i) {
         String string;
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i, AbstractC7768.f21096);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(i, AbstractC7772.f21098);
         C0108 c0108 = new C0108(context, typedArrayObtainStyledAttributes);
         boolean zHasValue = typedArrayObtainStyledAttributes.hasValue(14);
         TextView textView = this.f819;

@@ -7,14 +7,14 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.text.input.internal.TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1", f = "TextFieldCoreModifier.kt", l = {Opcodes.RSUB_INT, Opcodes.MUL_INT_LIT16}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.text.input.internal.TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1", f = "TextFieldCoreModifier.kt", l = {Opcodes.RSUB_INT, Opcodes.MUL_INT_LIT16}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\b\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0001\u0010\u0002"}, d2 = {"Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "()V"}, k = 3, mv = {2, 1, 0})
-final class TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1 extends SuspendLambda implements InterfaceC6554 {
+final class TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1 extends SuspendLambda implements InterfaceC6557 {
     int label;
     final /* synthetic */ AbstractC0849 this$0;
 
@@ -27,7 +27,7 @@ final class TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1 extend
         return new TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1(null, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public final Object invoke(InterfaceC4356<? super C5175> interfaceC4356) {
         return ((TextFieldCoreModifierNode$textContextMenuToolbarHandlerNode$1) create(interfaceC4356)).invokeSuspend(C5175.f14739);
     }

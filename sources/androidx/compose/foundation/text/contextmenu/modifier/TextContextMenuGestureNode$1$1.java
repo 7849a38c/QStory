@@ -7,20 +7,20 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.FunctionReferenceImpl;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6554;
-import p112.C7325;
+import p052.InterfaceC6557;
+import p112.C7328;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
-final /* synthetic */ class TextContextMenuGestureNode$1$1 extends FunctionReferenceImpl implements InterfaceC6554 {
+final /* synthetic */ class TextContextMenuGestureNode$1$1 extends FunctionReferenceImpl implements InterfaceC6557 {
     public TextContextMenuGestureNode$1$1(Object obj) {
         super(1, obj, C0821.class, "tryShowContextMenu", "tryShowContextMenu-k-4lQ0M(J)V", 0);
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public /* synthetic */ Object invoke(Object obj) {
-        m1627invokek4lQ0M(((C7325) obj).f19545);
+        m1627invokek4lQ0M(((C7328) obj).f19546);
         return C5175.f14739;
     }
 

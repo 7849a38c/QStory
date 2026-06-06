@@ -8,12 +8,12 @@ import com.google.android.material.behavior.HideBottomViewOnScrollBehavior;
 import com.google.android.material.behavior.HideViewOnScrollBehavior;
 import com.google.android.material.textfield.C3194;
 import kotlinx.coroutines.C5416;
-import p190.ViewOnKeyListenerC7771;
-import p190.ViewOnKeyListenerC7776;
-import p316.AccessibilityManagerTouchExplorationStateChangeListenerC8674;
+import p190.ViewOnKeyListenerC7775;
+import p190.ViewOnKeyListenerC7780;
+import p316.AccessibilityManagerTouchExplorationStateChangeListenerC8677;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnAttachStateChangeListenerC1592 implements View.OnAttachStateChangeListener {
 
@@ -81,41 +81,41 @@ public final class ViewOnAttachStateChangeListenerC1592 implements View.OnAttach
                 }
                 break;
             case 3:
-                ViewOnKeyListenerC7776 viewOnKeyListenerC7776 = (ViewOnKeyListenerC7776) obj;
-                ViewTreeObserver viewTreeObserver = viewOnKeyListenerC7776.f21144;
+                ViewOnKeyListenerC7780 viewOnKeyListenerC7780 = (ViewOnKeyListenerC7780) obj;
+                ViewTreeObserver viewTreeObserver = viewOnKeyListenerC7780.f21146;
                 if (viewTreeObserver != null) {
                     if (!viewTreeObserver.isAlive()) {
-                        viewOnKeyListenerC7776.f21144 = view.getViewTreeObserver();
+                        viewOnKeyListenerC7780.f21146 = view.getViewTreeObserver();
                     }
-                    viewOnKeyListenerC7776.f21144.removeGlobalOnLayoutListener(viewOnKeyListenerC7776.f21151);
+                    viewOnKeyListenerC7780.f21146.removeGlobalOnLayoutListener(viewOnKeyListenerC7780.f21153);
                 }
                 view.removeOnAttachStateChangeListener(this);
                 break;
             case 4:
-                ViewOnKeyListenerC7771 viewOnKeyListenerC7771 = (ViewOnKeyListenerC7771) obj;
-                ViewTreeObserver viewTreeObserver2 = viewOnKeyListenerC7771.f21122;
+                ViewOnKeyListenerC7775 viewOnKeyListenerC7775 = (ViewOnKeyListenerC7775) obj;
+                ViewTreeObserver viewTreeObserver2 = viewOnKeyListenerC7775.f21124;
                 if (viewTreeObserver2 != null) {
                     if (!viewTreeObserver2.isAlive()) {
-                        viewOnKeyListenerC7771.f21122 = view.getViewTreeObserver();
+                        viewOnKeyListenerC7775.f21124 = view.getViewTreeObserver();
                     }
-                    viewOnKeyListenerC7771.f21122.removeGlobalOnLayoutListener(viewOnKeyListenerC7771.f21116);
+                    viewOnKeyListenerC7775.f21124.removeGlobalOnLayoutListener(viewOnKeyListenerC7775.f21118);
                 }
                 view.removeOnAttachStateChangeListener(this);
                 break;
             case 5:
                 HideBottomViewOnScrollBehavior hideBottomViewOnScrollBehavior = (HideBottomViewOnScrollBehavior) obj;
-                AccessibilityManagerTouchExplorationStateChangeListenerC8674 accessibilityManagerTouchExplorationStateChangeListenerC8674 = hideBottomViewOnScrollBehavior.f9985;
-                if (accessibilityManagerTouchExplorationStateChangeListenerC8674 != null && (accessibilityManager2 = hideBottomViewOnScrollBehavior.f9986) != null) {
-                    accessibilityManager2.removeTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC8674);
+                AccessibilityManagerTouchExplorationStateChangeListenerC8677 accessibilityManagerTouchExplorationStateChangeListenerC8677 = hideBottomViewOnScrollBehavior.f9985;
+                if (accessibilityManagerTouchExplorationStateChangeListenerC8677 != null && (accessibilityManager2 = hideBottomViewOnScrollBehavior.f9986) != null) {
+                    accessibilityManager2.removeTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC8677);
                     hideBottomViewOnScrollBehavior.f9985 = null;
                     break;
                 }
                 break;
             default:
                 HideViewOnScrollBehavior hideViewOnScrollBehavior = (HideViewOnScrollBehavior) obj;
-                AccessibilityManagerTouchExplorationStateChangeListenerC8674 accessibilityManagerTouchExplorationStateChangeListenerC86742 = hideViewOnScrollBehavior.f9994;
-                if (accessibilityManagerTouchExplorationStateChangeListenerC86742 != null && (accessibilityManager3 = hideViewOnScrollBehavior.f9995) != null) {
-                    accessibilityManager3.removeTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC86742);
+                AccessibilityManagerTouchExplorationStateChangeListenerC8677 accessibilityManagerTouchExplorationStateChangeListenerC86772 = hideViewOnScrollBehavior.f9994;
+                if (accessibilityManagerTouchExplorationStateChangeListenerC86772 != null && (accessibilityManager3 = hideViewOnScrollBehavior.f9995) != null) {
+                    accessibilityManager3.removeTouchExplorationStateChangeListener(accessibilityManagerTouchExplorationStateChangeListenerC86772);
                     hideViewOnScrollBehavior.f9994 = null;
                     break;
                 }

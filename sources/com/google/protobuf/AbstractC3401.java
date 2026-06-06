@@ -4,10 +4,10 @@ import androidx.collection.C0276;
 import bsh.C2632;
 import java.nio.ByteBuffer;
 import java.nio.charset.Charset;
-import p383.AbstractC9029;
+import p383.AbstractC9032;
 
 /* JADX INFO: renamed from: com.google.protobuf.飘花落叶言世子苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3401 {
 
@@ -54,7 +54,7 @@ public abstract class AbstractC3401 {
             java.lang.reflect.Method method = cls.getMethod("getDefaultInstance", null);
             return (InterfaceC3440) method.invoke(method, null);
         } catch (Exception e) {
-            C0276.m847(AbstractC9029.m14588(cls, "Failed to get default instance for "), e);
+            C0276.m847(AbstractC9032.m14590(cls, "Failed to get default instance for "), e);
             return null;
         }
     }

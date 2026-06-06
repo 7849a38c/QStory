@@ -2,25 +2,25 @@ package com.google.gson;
 
 import java.io.IOException;
 import java.io.StringWriter;
-import p259.C8240;
-import p271.AbstractC8323;
-import p271.C8311;
-import top.suzhelan.qstory.hook.item.C5880;
+import p259.C8243;
+import p271.AbstractC8326;
+import p271.C8314;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.gson.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3256 {
     public final String toString() {
         try {
             StringWriter stringWriter = new StringWriter();
-            C8240 c8240 = new C8240(stringWriter);
-            c8240.m13759(Strictness.LENIENT);
-            AbstractC8323.f22964.getClass();
-            C8311.m13829(c8240, this);
+            C8243 c8243 = new C8243(stringWriter);
+            c8243.m13761(Strictness.LENIENT);
+            AbstractC8326.f22966.getClass();
+            C8314.m13831(c8243, this);
             return stringWriter.toString();
         } catch (IOException e) {
-            C5880.m11224(e);
+            C5919.m11243(e);
             return null;
         }
     }

@@ -5,9 +5,9 @@ import com.google.protobuf.AbstractC3532;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage implements InterfaceC3385 {
     private static final JavaFeaturesProto$JavaFeatures DEFAULT_INSTANCE;
@@ -262,7 +262,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         getUnknownFields().writeTo(abstractC3461);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class NestInFileClassFeature extends GeneratedMessage implements InterfaceC3388 {
         private static final NestInFileClassFeature DEFAULT_INSTANCE;
         private static final InterfaceC3374 PARSER;
@@ -380,7 +380,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         }
 
         /* JADX INFO: renamed from: com.google.protobuf.JavaFeaturesProto$JavaFeatures$NestInFileClassFeature$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static final class C3310 extends GeneratedMessage.AbstractC3304 implements InterfaceC3388 {
             public static final C3662 getDescriptor() {
                 return AbstractC3384.f11035;
@@ -512,7 +512,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             return (NestInFileClassFeature) ((AbstractC3527) PARSER).m7767(byteString, c3696);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum NestInFileClass implements InterfaceC3380 {
             NEST_IN_FILE_CLASS_UNKNOWN(0),
             NO(1),
@@ -565,7 +565,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
                 if (c3663.f11379 == getDescriptor()) {
                     return VALUES[c3663.f11380];
                 }
-                C5880.m11230("EnumValueDescriptor is not for this type.");
+                C5919.m11249("EnumValueDescriptor is not for this type.");
                 return null;
             }
 
@@ -615,7 +615,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.JavaFeaturesProto$JavaFeatures$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class C3311 extends GeneratedMessage.AbstractC3304 implements InterfaceC3385 {
         private int bitField0_;
         private boolean largeEnum_;
@@ -968,7 +968,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
         return (JavaFeaturesProto$JavaFeatures) ((AbstractC3527) PARSER).m7767(byteString, c3696);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Utf8Validation implements InterfaceC3380 {
         UTF8_VALIDATION_UNKNOWN(0),
         DEFAULT(1),
@@ -1016,7 +1016,7 @@ public final class JavaFeaturesProto$JavaFeatures extends GeneratedMessage imple
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 

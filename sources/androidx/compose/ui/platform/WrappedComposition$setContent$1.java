@@ -17,21 +17,21 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Lambda;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 @Metadata(d1 = {"\u0000\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0003\u0010\u0005\u001a\u00020\u00022\u0006\u0010\u0001\u001a\u00020\u0000H\n¢\u0006\u0004\b\u0003\u0010\u0004"}, d2 = {"Landroidx/compose/ui/platform/飘花落叶言子苏世哲兰楪;", "composeViewContext", "Lkotlin/飘花落叶言子楪兰苏哲世;", "invoke", "(Landroidx/compose/ui/platform/飘花落叶言子苏世哲兰楪;)V", "<anonymous>"}, k = 3, mv = {2, 1, 0})
-final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC6554 {
-    final /* synthetic */ InterfaceC6550 $content;
+final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC6557 {
+    final /* synthetic */ InterfaceC6553 $content;
     final /* synthetic */ C1851 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public WrappedComposition$setContent$1(C1851 c1851, InterfaceC6550 interfaceC6550) {
+    public WrappedComposition$setContent$1(C1851 c1851, InterfaceC6553 interfaceC6553) {
         super(1);
         this.this$0 = c1851;
-        this.$content = interfaceC6550;
+        this.$content = interfaceC6553;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -56,8 +56,8 @@ final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC
             if (((C2386) lifecycle).f7018.isAtLeast(Lifecycle$State.CREATED)) {
                 final C1851 c18512 = this.this$0;
                 C1363 c1363 = c18512.f5357;
-                final InterfaceC6550 interfaceC6550 = this.$content;
-                c1363.m2433(new C1242(-1723985096, true, new InterfaceC6550() { // from class: androidx.compose.ui.platform.WrappedComposition$setContent$1.2
+                final InterfaceC6553 interfaceC6553 = this.$content;
+                c1363.m2433(new C1242(-1723985096, true, new InterfaceC6553() { // from class: androidx.compose.ui.platform.WrappedComposition$setContent$1.2
                     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                     {
                         super(2);
@@ -89,7 +89,7 @@ final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC
                             objM2335 = new WrappedComposition$setContent$1$2$1$1(c18514, null);
                             c1324.m2376(objM2335);
                         }
-                        AbstractC1367.m2490(c1324, viewTreeObserverOnGlobalLayoutListenerC1884, (InterfaceC6550) objM2335);
+                        AbstractC1367.m2490(c1324, viewTreeObserverOnGlobalLayoutListenerC1884, (InterfaceC6553) objM2335);
                         C1851 c18515 = c18512;
                         ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC18842 = c18515.f5359;
                         boolean zM23682 = c1324.m2368(c18515);
@@ -99,11 +99,11 @@ final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC
                             objM23352 = new WrappedComposition$setContent$1$2$2$1(c18516, null);
                             c1324.m2376(objM23352);
                         }
-                        AbstractC1367.m2490(c1324, viewTreeObserverOnGlobalLayoutListenerC18842, (InterfaceC6550) objM23352);
-                        c1903.m3592(c18512.f5359, interfaceC6550, c1324, 0);
+                        AbstractC1367.m2490(c1324, viewTreeObserverOnGlobalLayoutListenerC18842, (InterfaceC6553) objM23352);
+                        c1903.m3592(c18512.f5359, interfaceC6553, c1324, 0);
                     }
 
-                    @Override // p052.InterfaceC6550
+                    @Override // p052.InterfaceC6553
                     public /* bridge */ /* synthetic */ Object invoke(Object obj, Object obj2) {
                         invoke((InterfaceC1373) obj, ((Number) obj2).intValue());
                         return C5175.f14739;
@@ -128,7 +128,7 @@ final class WrappedComposition$setContent$1 extends Lambda implements InterfaceC
         }
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public /* bridge */ /* synthetic */ Object invoke(Object obj) {
         invoke((C1903) obj);
         return C5175.f14739;

@@ -1,172 +1,123 @@
 package p015;
 
-import java.io.EOFException;
-import java.util.Iterator;
+import androidx.activity.AbstractC0053;
+import java.net.ProxySelector;
 import java.util.List;
-import kotlin.text.Regex;
-import okio.ByteString;
-import p005.C6098;
-import p005.InterfaceC6117;
-import p253.AbstractC8186;
+import java.util.Objects;
+import javax.net.SocketFactory;
+import javax.net.ssl.HostnameVerifier;
+import javax.net.ssl.SSLSocketFactory;
+import kotlin.jvm.internal.AbstractC4394;
+import p004.AbstractC6098;
+import p007.AbstractC6136;
+import p017.AbstractC6234;
+import p017.AbstractC6238;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6212 extends AbstractC6203 {
+public final class C6212 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C6214 f17057;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final byte[] f17058;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C6214 f17059;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static final byte[] f17060;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public static final byte[] f17061;
+    public final C6211 f17048;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public long f17062;
+    public final C6208 f17049;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C6214 f17063;
+    public final HostnameVerifier f17050;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final List f17064;
+    public final SSLSocketFactory f17051;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final ByteString f17065;
+    public final SocketFactory f17052;
 
-    static {
-        Regex regex = C6214.f17097;
-        f17057 = AbstractC8186.m13678("multipart/mixed");
-        AbstractC8186.m13678("multipart/alternative");
-        AbstractC8186.m13678("multipart/digest");
-        AbstractC8186.m13678("multipart/parallel");
-        f17059 = AbstractC8186.m13678("multipart/form-data");
-        f17058 = new byte[]{58, 32};
-        f17060 = new byte[]{13, 10};
-        f17061 = new byte[]{45, 45};
-    }
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final InterfaceC6228 f17053;
 
-    public C6212(ByteString byteString, C6214 c6214, List list) {
-        byteString.getClass();
-        c6214.getClass();
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final C6222 f17054;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final ProxySelector f17055;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final List f17056;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final List f17057;
+
+    public C6212(String str, int i, InterfaceC6228 interfaceC6228, SocketFactory socketFactory, SSLSocketFactory sSLSocketFactory, HostnameVerifier hostnameVerifier, C6208 c6208, C6211 c6211, List list, List list2, ProxySelector proxySelector) {
+        str.getClass();
+        interfaceC6228.getClass();
+        socketFactory.getClass();
+        c6211.getClass();
         list.getClass();
-        this.f17065 = byteString;
-        this.f17064 = list;
-        Regex regex = C6214.f17097;
-        this.f17063 = AbstractC8186.m13678(c6214 + "; boundary=" + byteString.utf8());
-        this.f17062 = -1L;
-    }
-
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final long m11657(InterfaceC6117 interfaceC6117, boolean z) throws EOFException {
-        C6098 c6098;
-        InterfaceC6117 c60982;
-        if (z) {
-            c60982 = new C6098();
-            c6098 = c60982;
+        list2.getClass();
+        proxySelector.getClass();
+        this.f17053 = interfaceC6228;
+        this.f17052 = socketFactory;
+        this.f17051 = sSLSocketFactory;
+        this.f17050 = hostnameVerifier;
+        this.f17049 = c6208;
+        this.f17048 = c6211;
+        this.f17055 = proxySelector;
+        C6221 c6221 = new C6221(0);
+        String str2 = sSLSocketFactory != null ? "https" : "http";
+        if (str2.equalsIgnoreCase("http")) {
+            c6221.f17112 = "http";
         } else {
-            c6098 = 0;
-            c60982 = interfaceC6117;
+            if (!str2.equalsIgnoreCase("https")) {
+                C5919.m11249("unexpected scheme: ".concat(str2));
+                throw null;
+            }
+            c6221.f17112 = "https";
         }
-        List list = this.f17064;
-        int size = list.size();
-        long j = 0;
-        int i = 0;
-        while (true) {
-            ByteString byteString = this.f17065;
-            byte[] bArr = f17061;
-            byte[] bArr2 = f17060;
-            if (i >= size) {
-                c60982.getClass();
-                c60982.write(bArr);
-                c60982.mo11464(byteString);
-                c60982.write(bArr);
-                c60982.write(bArr2);
-                if (!z) {
-                    return j;
-                }
-                c6098.getClass();
-                long j2 = j + c6098.f16656;
-                c6098.m11481();
-                return j2;
-            }
-            C6215 c6215 = (C6215) list.get(i);
-            C6221 c6221 = c6215.f17102;
-            AbstractC6203 abstractC6203 = c6215.f17101;
-            c60982.getClass();
-            c60982.write(bArr);
-            c60982.mo11464(byteString);
-            c60982.write(bArr2);
-            int size2 = c6221.size();
-            for (int i2 = 0; i2 < size2; i2++) {
-                c60982.mo11477(c6221.m11679(i2)).write(f17058).mo11477(c6221.m11681(i2)).write(bArr2);
-            }
-            C6214 c6214Mo11095 = abstractC6203.mo11095();
-            if (c6214Mo11095 != null) {
-                c60982.mo11477("Content-Type: ").mo11477(c6214Mo11095.f17100).write(bArr2);
-            }
-            long jMo11096 = abstractC6203.mo11096();
-            if (jMo11096 == -1 && z) {
-                c6098.getClass();
-                c6098.m11481();
-                return -1L;
-            }
-            c60982.write(bArr2);
-            if (z) {
-                j += jMo11096;
-            } else {
-                abstractC6203.mo11094(c60982);
-            }
-            c60982.write(bArr2);
-            i++;
+        String strM11699 = AbstractC6234.m11699(AbstractC6098.m11452(0, 0, str, 7));
+        if (strM11699 == null) {
+            C5919.m11249("unexpected host: ".concat(str));
+            throw null;
         }
+        c6221.f17109 = strM11699;
+        if (1 > i || i >= 65536) {
+            C5919.m11253(AbstractC6136.m11556(i, "unexpected port: "));
+            throw null;
+        }
+        c6221.f17113 = i;
+        this.f17054 = c6221.m11664();
+        this.f17056 = AbstractC6238.m11711(list);
+        this.f17057 = AbstractC6238.m11711(list2);
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo11094(InterfaceC6117 interfaceC6117) throws EOFException {
-        m11657(interfaceC6117, false);
-    }
-
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final boolean mo11652() {
-        List list = this.f17064;
-        if (list != null && list.isEmpty()) {
+    public final boolean equals(Object obj) {
+        if (!(obj instanceof C6212)) {
             return false;
         }
-        Iterator it = list.iterator();
-        while (it.hasNext()) {
-            if (((C6215) it.next()).f17101.mo11652()) {
-                return true;
-            }
-        }
-        return false;
+        C6212 c6212 = (C6212) obj;
+        return AbstractC4394.m8917(this.f17054, c6212.f17054) && m11656(c6212);
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final C6214 mo11095() {
-        return this.f17063;
+    public final int hashCode() {
+        return Objects.hashCode(this.f17049) + ((Objects.hashCode(this.f17050) + ((Objects.hashCode(this.f17051) + ((this.f17055.hashCode() + AbstractC0053.m159(this.f17057, AbstractC0053.m159(this.f17056, (this.f17048.hashCode() + ((this.f17053.hashCode() + AbstractC6136.m11539(527, 31, this.f17054.f17126)) * 31)) * 31, 31), 31)) * 961)) * 31)) * 31);
     }
 
-    @Override // p015.AbstractC6203
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
-    public final long mo11096() throws EOFException {
-        long j = this.f17062;
-        if (j != -1) {
-            return j;
-        }
-        long jM11657 = m11657(null, true);
-        this.f17062 = jM11657;
-        return jM11657;
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("Address{");
+        C6222 c6222 = this.f17054;
+        sb.append(c6222.f17120);
+        sb.append(':');
+        sb.append(c6222.f17119);
+        sb.append(", ");
+        sb.append("proxySelector=" + this.f17055);
+        sb.append('}');
+        return sb.toString();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final boolean m11656(C6212 c6212) {
+        c6212.getClass();
+        return AbstractC4394.m8917(this.f17053, c6212.f17053) && AbstractC4394.m8917(this.f17048, c6212.f17048) && AbstractC4394.m8917(this.f17056, c6212.f17056) && AbstractC4394.m8917(this.f17057, c6212.f17057) && AbstractC4394.m8917(this.f17055, c6212.f17055) && AbstractC4394.m8917(this.f17051, c6212.f17051) && AbstractC4394.m8917(this.f17050, c6212.f17050) && AbstractC4394.m8917(this.f17049, c6212.f17049) && this.f17054.f17119 == c6212.f17054.f17119;
     }
 }

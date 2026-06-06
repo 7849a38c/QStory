@@ -6,25 +6,25 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ScrollableNode$drag$2$1", f = "Scrollable.kt", l = {370}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ScrollableNode$drag$2$1", f = "Scrollable.kt", l = {370}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;)V"}, k = 3, mv = {2, 1, 0})
-final class ScrollableNode$drag$2$1 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6550 $forEachDelta;
+final class ScrollableNode$drag$2$1 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6553 $forEachDelta;
     final /* synthetic */ C0502 $this_with;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ScrollableNode$drag$2$1(InterfaceC6550 interfaceC6550, C0502 c0502, InterfaceC4356<? super ScrollableNode$drag$2$1> interfaceC4356) {
+    public ScrollableNode$drag$2$1(InterfaceC6553 interfaceC6553, C0502 c0502, InterfaceC4356<? super ScrollableNode$drag$2$1> interfaceC4356) {
         super(2, interfaceC4356);
-        this.$forEachDelta = interfaceC6550;
+        this.$forEachDelta = interfaceC6553;
         this.$this_with = c0502;
     }
 
@@ -32,7 +32,7 @@ final class ScrollableNode$drag$2$1 extends SuspendLambda implements InterfaceC6
     public static final C5175 invokeSuspend$lambda$0(InterfaceC0557 interfaceC0557, C0502 c0502, C0480 c0480) {
         float f = c0480.f1445 ? -1.0f : 1.0f;
         long j = c0480.f1446;
-        ((C0515) interfaceC0557).m1279(1, C7325.m12506(f, c0502.f1488 == Orientation.Horizontal ? C7325.m12504(j, 0.0f, 1) : C7325.m12504(j, 0.0f, 2)));
+        ((C0515) interfaceC0557).m1279(1, C7328.m12505(f, c0502.f1488 == Orientation.Horizontal ? C7328.m12503(j, 0.0f, 1) : C7328.m12503(j, 0.0f, 2)));
         return C5175.f14739;
     }
 
@@ -43,7 +43,7 @@ final class ScrollableNode$drag$2$1 extends SuspendLambda implements InterfaceC6
         return scrollableNode$drag$2$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ScrollableNode$drag$2$1) create(interfaceC0557, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -55,15 +55,15 @@ final class ScrollableNode$drag$2$1 extends SuspendLambda implements InterfaceC6
         if (i == 0) {
             AbstractC5184.m10206(obj);
             InterfaceC0557 interfaceC0557 = (InterfaceC0557) this.L$0;
-            InterfaceC6550 interfaceC6550 = this.$forEachDelta;
+            InterfaceC6553 interfaceC6553 = this.$forEachDelta;
             C0516 c0516 = new C0516(interfaceC0557, 0, this.$this_with);
             this.label = 1;
-            if (interfaceC6550.invoke(c0516, this) == coroutineSingletons) {
+            if (interfaceC6553.invoke(c0516, this) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

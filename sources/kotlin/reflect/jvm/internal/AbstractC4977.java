@@ -14,11 +14,11 @@ import kotlin.reflect.jvm.internal.impl.km.AbstractC4544;
 import kotlin.reflect.jvm.internal.impl.km.C4534;
 import kotlin.reflect.jvm.internal.impl.km.Modality;
 import kotlin.reflect.jvm.internal.impl.km.Visibility;
-import p033.AbstractC6321;
-import p047.InterfaceC6485;
+import p033.AbstractC6325;
+import p047.InterfaceC6488;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子兰楪哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4977 extends AbstractC5006 implements InterfaceC5109, InterfaceC5104 {
     @Override // kotlin.reflect.InterfaceC5094
@@ -27,9 +27,9 @@ public abstract class AbstractC4977 extends AbstractC5006 implements InterfaceC5
         if (AbstractC3056.m6675(mo9962())) {
             return EmptyList.INSTANCE;
         }
-        Member memberMo11954 = mo9944().mo11954();
+        Member memberMo11953 = mo9944().mo11953();
         List listM8850 = null;
-        Method method = memberMo11954 instanceof Method ? (Method) memberMo11954 : null;
+        Method method = memberMo11953 instanceof Method ? (Method) memberMo11953 : null;
         if (method != null && (annotations = method.getAnnotations()) != null) {
             listM8850 = AbstractC4346.m8850(annotations);
         }
@@ -47,9 +47,9 @@ public abstract class AbstractC4977 extends AbstractC5006 implements InterfaceC5
     @Override // kotlin.reflect.InterfaceC5093
     public final KVisibility getVisibility() {
         Visibility visibility;
-        KVisibility kVisibilityM11838;
+        KVisibility kVisibilityM11843;
         C4534 c4534Mo9965 = mo9965();
-        return (c4534Mo9965 == null || (visibility = (Visibility) AbstractC4544.f13264.m959(c4534Mo9965, AbstractC4544.f13259[44])) == null || (kVisibilityM11838 = AbstractC6321.m11838(visibility)) == null) ? mo9962().getVisibility() : kVisibilityM11838;
+        return (c4534Mo9965 == null || (visibility = (Visibility) AbstractC4544.f13264.m959(c4534Mo9965, AbstractC4544.f13259[44])) == null || (kVisibilityM11843 = AbstractC6325.m11843(visibility)) == null) ? mo9962().getVisibility() : kVisibilityM11843;
     }
 
     @Override // kotlin.reflect.InterfaceC5109
@@ -81,7 +81,7 @@ public abstract class AbstractC4977 extends AbstractC5006 implements InterfaceC5
 
     @Override // kotlin.reflect.jvm.internal.InterfaceC5063
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6485 mo9942() {
+    public final InterfaceC6488 mo9942() {
         return null;
     }
 

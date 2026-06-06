@@ -10,11 +10,11 @@ import java.lang.reflect.Method;
 import kotlin.C5175;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p052.InterfaceC6550;
-import p112.C7325;
+import p052.InterfaceC6553;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子哲兰楪世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0502 {
 
@@ -69,14 +69,14 @@ public final class C0502 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final Object m1252(MutatePriority mutatePriority, InterfaceC6550 interfaceC6550, ContinuationImpl continuationImpl) {
-        Object objMo1239 = this.f1491.mo1239(mutatePriority, new ScrollingLogic$scroll$2(this, interfaceC6550, null), continuationImpl);
+    public final Object m1252(MutatePriority mutatePriority, InterfaceC6553 interfaceC6553, ContinuationImpl continuationImpl) {
+        Object objMo1239 = this.f1491.mo1239(mutatePriority, new ScrollingLogic$scroll$2(this, interfaceC6553, null), continuationImpl);
         return objMo1239 == CoroutineSingletons.COROUTINE_SUSPENDED ? objMo1239 : C5175.f14739;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final long m1253(long j) {
-        return this.f1487 ? C7325.m12506(-1.0f, j) : j;
+        return this.f1487 ? C7328.m12505(-1.0f, j) : j;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
@@ -87,8 +87,8 @@ public final class C0502 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final long m1255(InterfaceC0507 interfaceC0507, long j, int i) {
         long jM2982 = this.f1486.m2982(i, j);
-        long jM12500 = C7325.m12500(j, jM2982);
-        long jM1253 = m1253(m1258(interfaceC0507.mo1241(m1259(m1253(this.f1488 == Orientation.Horizontal ? C7325.m12504(jM12500, 0.0f, 1) : C7325.m12504(jM12500, 0.0f, 2))))));
+        long jM12499 = C7328.m12499(j, jM2982);
+        long jM1253 = m1253(m1258(interfaceC0507.mo1241(m1259(m1253(this.f1488 == Orientation.Horizontal ? C7328.m12503(jM12499, 0.0f, 1) : C7328.m12503(jM12499, 0.0f, 2))))));
         C0517 c0517 = this.f1494;
         if (c0517.f6278) {
             ViewTreeObserver viewTreeObserver = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1785.m3337(c0517)).getViewTreeObserver();
@@ -105,7 +105,7 @@ public final class C0502 {
             } catch (Exception unused) {
             }
         }
-        return C7325.m12499(C7325.m12499(jM2982, jM1253), this.f1486.m2984(jM1253, C7325.m12500(jM12500, jM1253), i));
+        return C7328.m12498(C7328.m12498(jM2982, jM1253), this.f1486.m2984(jM1253, C7328.m12499(jM12499, jM1253), i));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:6:0x000b  */
@@ -130,7 +130,7 @@ public final class C0502 {
             if (r5 != r0) goto L18
             r5 = 1
         L13:
-            long r3 = p205.C7897.m13311(r3, r1, r1, r5)
+            long r3 = p205.C7901.m13324(r3, r1, r1, r5)
             goto L1a
         L18:
             r5 = 2
@@ -209,7 +209,7 @@ public final class C0502 {
             goto L6a
         L31:
             java.lang.String r11 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r11)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r11)
             r11 = 0
             return r11
         L38:

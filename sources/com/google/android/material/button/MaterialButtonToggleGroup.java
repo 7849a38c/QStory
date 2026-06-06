@@ -21,13 +21,13 @@ import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Set;
-import p124.C7409;
-import p268.AbstractC8263;
-import p305.C8623;
-import p305.C8633;
-import p314.AbstractC8666;
+import p124.C7412;
+import p268.AbstractC8266;
+import p305.C8626;
+import p305.C8636;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialButtonToggleGroup extends AbstractC3098 {
 
@@ -53,16 +53,16 @@ public class MaterialButtonToggleGroup extends AbstractC3098 {
     public boolean f10130;
 
     public MaterialButtonToggleGroup(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup), attributeSet);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup), attributeSet);
         this.f10127 = new LinkedHashSet();
         this.f10126 = false;
         this.f10128 = new HashSet();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(getContext(), attributeSet, AbstractC8666.f24447, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup, new int[0]);
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(getContext(), attributeSet, AbstractC8669.f24449, R.attr.materialButtonToggleGroupStyle, R.style.Widget_MaterialComponents_MaterialButtonToggleGroup, new int[0]);
         setSingleSelection(typedArrayM7195.getBoolean(7, false));
         this.f10129 = typedArrayM7195.getResourceId(2, -1);
         this.f10130 = typedArrayM7195.getBoolean(4, false);
         if (this.f10163 == null) {
-            this.f10163 = C8623.m14277(new C8633(0.0f));
+            this.f10163 = C8626.m14279(new C8636(0.0f));
         }
         setEnabled(typedArrayM7195.getBoolean(0, true));
         typedArrayM7195.recycle();
@@ -137,7 +137,7 @@ public class MaterialButtonToggleGroup extends AbstractC3098 {
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7409.m12617(1, getVisibleButtonCount(), this.f10125 ? 1 : 2).f20103);
+        accessibilityNodeInfo.setCollectionInfo((AccessibilityNodeInfo.CollectionInfo) C7412.m12616(1, getVisibleButtonCount(), this.f10125 ? 1 : 2).f20104);
     }
 
     public void removeOnButtonCheckedListener(InterfaceC3100 interfaceC3100) {

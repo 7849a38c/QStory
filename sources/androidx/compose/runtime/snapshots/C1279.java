@@ -11,17 +11,17 @@ import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4344;
 import kotlin.jvm.internal.AbstractC4381;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6558;
-import p054.InterfaceC6560;
+import p054.InterfaceC6561;
 import p054.InterfaceC6563;
-import p123.C7395;
-import p123.C7397;
-import p125.InterfaceC7417;
+import p054.InterfaceC6566;
+import p123.C7398;
+import p123.C7400;
+import p125.InterfaceC7420;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1279 implements Set, InterfaceC6558 {
+public final class C1279 implements Set, InterfaceC6561 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ int f3739;
@@ -36,7 +36,7 @@ public final class C1279 implements Set, InterfaceC6558 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     private final boolean m2247(Collection collection) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         AbstractC1286 abstractC1286M2270;
         boolean zM2241;
@@ -48,28 +48,28 @@ public final class C1279 implements Set, InterfaceC6558 {
                 C1273 c1273 = c1277.f3725;
                 c1273.getClass();
                 C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                c7397 = c12732.f3703;
+                c7400 = c12732.f3703;
                 i = c12732.f3702;
             }
-            c7397.getClass();
-            C7395 c7395Mo2177 = c7397.mo2177();
+            c7400.getClass();
+            C7398 c7398Mo2177 = c7400.mo2177();
             Iterator it = c1277.f3723.iterator();
             while (((C1258) it).hasNext()) {
                 Map.Entry entry = (Map.Entry) ((C1258) it).next();
                 if (!setM8800.contains(entry.getKey())) {
-                    c7395Mo2177.remove(entry.getKey());
+                    c7398Mo2177.remove(entry.getKey());
                     z = true;
                 }
             }
-            C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-            if (AbstractC4394.m8917(c7397Mo2163, c7397)) {
+            C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+            if (AbstractC4394.m8917(c7400Mo2163, c7400)) {
                 break;
             }
             C1273 c12733 = c1277.f3725;
             c12733.getClass();
             synchronized (AbstractC1280.f3744) {
                 abstractC1286M2270 = AbstractC1280.m2270();
-                zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7397Mo2163);
+                zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7400Mo2163);
             }
             AbstractC1280.m2259(abstractC1286M2270, c1277);
         } while (!zM2241);
@@ -117,7 +117,7 @@ public final class C1279 implements Set, InterfaceC6558 {
         C1277 c1277 = this.f3740;
         switch (i) {
             case 0:
-                if (!(obj instanceof Map.Entry) || ((obj instanceof InterfaceC6563) && !(obj instanceof InterfaceC6560))) {
+                if (!(obj instanceof Map.Entry) || ((obj instanceof InterfaceC6566) && !(obj instanceof InterfaceC6563))) {
                     return false;
                 }
                 Map.Entry entry = (Map.Entry) obj;
@@ -182,11 +182,11 @@ public final class C1279 implements Set, InterfaceC6558 {
         C1277 c1277 = this.f3740;
         switch (i) {
             case 0:
-                return new C1258(c1277, ((InterfaceC7417) c1277.m2242().f3703.entrySet()).iterator(), 0);
+                return new C1258(c1277, ((InterfaceC7420) c1277.m2242().f3703.entrySet()).iterator(), 0);
             case 1:
-                return new C1258(c1277, ((InterfaceC7417) c1277.m2242().f3703.entrySet()).iterator(), 1);
+                return new C1258(c1277, ((InterfaceC7420) c1277.m2242().f3703.entrySet()).iterator(), 1);
             default:
-                return new C1258(c1277, ((InterfaceC7417) c1277.m2242().f3703.entrySet()).iterator(), 2);
+                return new C1258(c1277, ((InterfaceC7420) c1277.m2242().f3703.entrySet()).iterator(), 2);
         }
     }
 
@@ -198,7 +198,7 @@ public final class C1279 implements Set, InterfaceC6558 {
         switch (i) {
             case 0:
                 if (obj instanceof Map.Entry) {
-                    if ((!(obj instanceof InterfaceC6563) || (obj instanceof InterfaceC6560)) && c1277.remove(((Map.Entry) obj).getKey()) != null) {
+                    if ((!(obj instanceof InterfaceC6566) || (obj instanceof InterfaceC6563)) && c1277.remove(((Map.Entry) obj).getKey()) != null) {
                     }
                 }
                 break;
@@ -228,7 +228,7 @@ public final class C1279 implements Set, InterfaceC6558 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean removeAll(Collection collection) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         AbstractC1286 abstractC1286M2270;
         boolean zM2241;
@@ -266,26 +266,26 @@ public final class C1279 implements Set, InterfaceC6558 {
                         C1273 c1273 = c1277.f3725;
                         c1273.getClass();
                         C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                        c7397 = c12732.f3703;
+                        c7400 = c12732.f3703;
                         i = c12732.f3702;
                     }
-                    c7397.getClass();
-                    C7395 c7395Mo2177 = c7397.mo2177();
+                    c7400.getClass();
+                    C7398 c7398Mo2177 = c7400.mo2177();
                     Iterator it3 = c1277.f3723.iterator();
                     while (((C1258) it3).hasNext()) {
                         Map.Entry entry = (Map.Entry) ((C1258) it3).next();
                         if (setM8800.contains(entry.getValue())) {
-                            c7395Mo2177.remove(entry.getKey());
+                            c7398Mo2177.remove(entry.getKey());
                             z = true;
                         }
                     }
-                    C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-                    if (!AbstractC4394.m8917(c7397Mo2163, c7397)) {
+                    C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+                    if (!AbstractC4394.m8917(c7400Mo2163, c7400)) {
                         C1273 c12733 = c1277.f3725;
                         c12733.getClass();
                         synchronized (AbstractC1280.f3744) {
                             abstractC1286M2270 = AbstractC1280.m2270();
-                            zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7397Mo2163);
+                            zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7400Mo2163);
                         }
                         AbstractC1280.m2259(abstractC1286M2270, c1277);
                     }
@@ -297,11 +297,11 @@ public final class C1279 implements Set, InterfaceC6558 {
 
     @Override // java.util.Set, java.util.Collection
     public final boolean retainAll(Collection collection) {
-        C7397 c7397;
+        C7400 c7400;
         int i;
         AbstractC1286 abstractC1286M2270;
         boolean zM2241;
-        C7397 c73972;
+        C7400 c74002;
         int i2;
         AbstractC1286 abstractC1286M22702;
         boolean zM22412;
@@ -324,26 +324,26 @@ public final class C1279 implements Set, InterfaceC6558 {
                         C1273 c1273 = c1277.f3725;
                         c1273.getClass();
                         C1273 c12732 = (C1273) AbstractC1280.m2265(c1273);
-                        c7397 = c12732.f3703;
+                        c7400 = c12732.f3703;
                         i = c12732.f3702;
                     }
-                    c7397.getClass();
-                    C7395 c7395Mo2177 = c7397.mo2177();
+                    c7400.getClass();
+                    C7398 c7398Mo2177 = c7400.mo2177();
                     Iterator it = c1277.f3723.iterator();
                     while (((C1258) it).hasNext()) {
                         Map.Entry entry2 = (Map.Entry) ((C1258) it).next();
                         if (!linkedHashMap.containsKey(entry2.getKey()) || !AbstractC4394.m8917(linkedHashMap.get(entry2.getKey()), entry2.getValue())) {
-                            c7395Mo2177.remove(entry2.getKey());
+                            c7398Mo2177.remove(entry2.getKey());
                             z = true;
                         }
                     }
-                    C7397 c7397Mo2163 = c7395Mo2177.mo2163();
-                    if (!AbstractC4394.m8917(c7397Mo2163, c7397)) {
+                    C7400 c7400Mo2163 = c7398Mo2177.mo2163();
+                    if (!AbstractC4394.m8917(c7400Mo2163, c7400)) {
                         C1273 c12733 = c1277.f3725;
                         c12733.getClass();
                         synchronized (AbstractC1280.f3744) {
                             abstractC1286M2270 = AbstractC1280.m2270();
-                            zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7397Mo2163);
+                            zM2241 = C1277.m2241(c1277, (C1273) AbstractC1280.m2256(c12733, c1277, abstractC1286M2270), i, c7400Mo2163);
                         }
                         AbstractC1280.m2259(abstractC1286M2270, c1277);
                     }
@@ -360,26 +360,26 @@ public final class C1279 implements Set, InterfaceC6558 {
                         C1273 c12734 = c12772.f3725;
                         c12734.getClass();
                         C1273 c12735 = (C1273) AbstractC1280.m2265(c12734);
-                        c73972 = c12735.f3703;
+                        c74002 = c12735.f3703;
                         i2 = c12735.f3702;
                     }
-                    c73972.getClass();
-                    C7395 c7395Mo21772 = c73972.mo2177();
+                    c74002.getClass();
+                    C7398 c7398Mo21772 = c74002.mo2177();
                     Iterator it2 = c12772.f3723.iterator();
                     while (((C1258) it2).hasNext()) {
                         Map.Entry entry3 = (Map.Entry) ((C1258) it2).next();
                         if (!setM8800.contains(entry3.getValue())) {
-                            c7395Mo21772.remove(entry3.getKey());
+                            c7398Mo21772.remove(entry3.getKey());
                             z = true;
                         }
                     }
-                    C7397 c7397Mo21632 = c7395Mo21772.mo2163();
-                    if (!AbstractC4394.m8917(c7397Mo21632, c73972)) {
+                    C7400 c7400Mo21632 = c7398Mo21772.mo2163();
+                    if (!AbstractC4394.m8917(c7400Mo21632, c74002)) {
                         C1273 c12736 = c12772.f3725;
                         c12736.getClass();
                         synchronized (AbstractC1280.f3744) {
                             abstractC1286M22702 = AbstractC1280.m2270();
-                            zM22412 = C1277.m2241(c12772, (C1273) AbstractC1280.m2256(c12736, c12772, abstractC1286M22702), i2, c7397Mo21632);
+                            zM22412 = C1277.m2241(c12772, (C1273) AbstractC1280.m2256(c12736, c12772, abstractC1286M22702), i2, c7400Mo21632);
                         }
                         AbstractC1280.m2259(abstractC1286M22702, c12772);
                     }

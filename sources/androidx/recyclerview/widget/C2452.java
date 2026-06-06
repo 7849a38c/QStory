@@ -3,10 +3,10 @@ package androidx.recyclerview.widget;
 import android.view.View;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.Scroller;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2452 extends AbstractC2516 {
 
@@ -97,7 +97,7 @@ public class C2452 extends AbstractC2516 {
         this.f7301 = recyclerView;
         if (recyclerView != null) {
             if (recyclerView.getOnFlingListener() != null) {
-                C5880.m11233("An instance of OnFlingListener already set.");
+                C5919.m11250("An instance of OnFlingListener already set.");
                 return;
             }
             this.f7301.addOnScrollListener(c2483);

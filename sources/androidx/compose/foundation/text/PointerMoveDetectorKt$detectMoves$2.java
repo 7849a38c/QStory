@@ -13,39 +13,39 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.text.PointerMoveDetectorKt$detectMoves$2", f = "PointerMoveDetector.kt", l = {41}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.text.PointerMoveDetectorKt$detectMoves$2", f = "PointerMoveDetector.kt", l = {41}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6554 $onMove;
+final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6557 $onMove;
     final /* synthetic */ PointerEventPass $pointerEventPass;
     final /* synthetic */ InterfaceC1635 $this_detectMoves;
     int label;
 
     /* JADX INFO: renamed from: androidx.compose.foundation.text.PointerMoveDetectorKt$detectMoves$2$1, reason: invalid class name */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-    @InterfaceC6858(c = "androidx.compose.foundation.text.PointerMoveDetectorKt$detectMoves$2$1", f = "PointerMoveDetector.kt", l = {44}, m = "invokeSuspend", v = 1)
-    public static final class AnonymousClass1 extends RestrictedSuspendLambda implements InterfaceC6550 {
+    @InterfaceC6861(c = "androidx.compose.foundation.text.PointerMoveDetectorKt$detectMoves$2$1", f = "PointerMoveDetector.kt", l = {44}, m = "invokeSuspend", v = 1)
+    public static final class AnonymousClass1 extends RestrictedSuspendLambda implements InterfaceC6553 {
         final /* synthetic */ InterfaceC4359 $currentContext;
-        final /* synthetic */ InterfaceC6554 $onMove;
+        final /* synthetic */ InterfaceC6557 $onMove;
         final /* synthetic */ PointerEventPass $pointerEventPass;
         private /* synthetic */ Object L$0;
         Object L$1;
         int label;
 
         /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-        public AnonymousClass1(InterfaceC4359 interfaceC4359, PointerEventPass pointerEventPass, InterfaceC6554 interfaceC6554, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
+        public AnonymousClass1(InterfaceC4359 interfaceC4359, PointerEventPass pointerEventPass, InterfaceC6557 interfaceC6557, InterfaceC4356<? super AnonymousClass1> interfaceC4356) {
             super(2, interfaceC4356);
             this.$currentContext = interfaceC4359;
             this.$pointerEventPass = pointerEventPass;
-            this.$onMove = interfaceC6554;
+            this.$onMove = interfaceC6557;
         }
 
         @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -55,7 +55,7 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
             return anonymousClass1;
         }
 
-        @Override // p052.InterfaceC6550
+        @Override // p052.InterfaceC6553
         public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
             return ((AnonymousClass1) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
         }
@@ -89,7 +89,7 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
                 goto L44
             L16:
                 java.lang.String r10 = "call to 'resume' before 'invoke' with coroutine"
-                top.suzhelan.qstory.hook.item.C5880.m11233(r10)
+                top.suzhelan.qstory.hook.item.C5919.m11250(r10)
                 return r2
             L1c:
                 kotlin.AbstractC5184.m10206(r11)
@@ -134,12 +134,12 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
                 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲 r11 = new 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲
                 r11.<init>(r5)
                 T r7 = r1.element
-                boolean r8 = r7 instanceof p112.C7325
+                boolean r8 = r7 instanceof p112.C7328
                 if (r8 != 0) goto L69
                 goto L73
             L69:
-                飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲 r7 = (p112.C7325) r7
-                long r7 = r7.f19545
+                飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲 r7 = (p112.C7328) r7
+                long r7 = r7.f19546
                 int r5 = (r5 > r7 ? 1 : (r5 == r7 ? 0 : -1))
                 if (r5 == 0) goto L72
                 goto L73
@@ -148,7 +148,7 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
             L73:
                 if (r11 == 0) goto L88
                 飘花落叶言世子哲楪兰苏.飘花落叶言子楪苏兰哲世 r5 = r10.$onMove
-                long r6 = r11.f19545
+                long r6 = r11.f19546
                 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲 r11 = new 飘花落叶言子世哲兰楪苏.飘花落叶言子楪世苏兰哲
                 r11.<init>(r6)
                 r1.element = r11
@@ -167,11 +167,11 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
     }
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public PointerMoveDetectorKt$detectMoves$2(InterfaceC1635 interfaceC1635, PointerEventPass pointerEventPass, InterfaceC6554 interfaceC6554, InterfaceC4356<? super PointerMoveDetectorKt$detectMoves$2> interfaceC4356) {
+    public PointerMoveDetectorKt$detectMoves$2(InterfaceC1635 interfaceC1635, PointerEventPass pointerEventPass, InterfaceC6557 interfaceC6557, InterfaceC4356<? super PointerMoveDetectorKt$detectMoves$2> interfaceC4356) {
         super(2, interfaceC4356);
         this.$this_detectMoves = interfaceC1635;
         this.$pointerEventPass = pointerEventPass;
-        this.$onMove = interfaceC6554;
+        this.$onMove = interfaceC6557;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -179,7 +179,7 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
         return new PointerMoveDetectorKt$detectMoves$2(this.$this_detectMoves, this.$pointerEventPass, this.$onMove, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((PointerMoveDetectorKt$detectMoves$2) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -199,7 +199,7 @@ final class PointerMoveDetectorKt$detectMoves$2 extends SuspendLambda implements
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

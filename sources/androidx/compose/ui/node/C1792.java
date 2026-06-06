@@ -5,10 +5,10 @@ import androidx.compose.ui.layout.C1705;
 import androidx.compose.ui.layout.InterfaceC1655;
 import androidx.compose.ui.layout.InterfaceC1698;
 import net.bytebuddy.asm.Advice;
-import p205.C7893;
+import p205.C7897;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1792 implements InterfaceC1655 {
 
@@ -37,22 +37,22 @@ public final class C1792 implements InterfaceC1655 {
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
     public final AbstractC1724 mo3045(long j) {
         NodeMeasuringIntrinsics$IntrinsicWidthHeight nodeMeasuringIntrinsics$IntrinsicWidthHeight = NodeMeasuringIntrinsics$IntrinsicWidthHeight.Width;
-        int iM13296 = Advice.MethodSizeHandler.UNDEFINED_SIZE;
+        int iM13309 = Advice.MethodSizeHandler.UNDEFINED_SIZE;
         InterfaceC1698 interfaceC1698 = this.f5232;
         NodeMeasuringIntrinsics$IntrinsicWidthHeight nodeMeasuringIntrinsics$IntrinsicWidthHeight2 = this.f5231;
         NodeMeasuringIntrinsics$IntrinsicMinMax nodeMeasuringIntrinsics$IntrinsicMinMax = this.f5230;
         if (nodeMeasuringIntrinsics$IntrinsicWidthHeight2 == nodeMeasuringIntrinsics$IntrinsicWidthHeight) {
-            int iMo3048 = nodeMeasuringIntrinsics$IntrinsicMinMax == NodeMeasuringIntrinsics$IntrinsicMinMax.Max ? interfaceC1698.mo3048(C7893.m13297(j)) : interfaceC1698.mo3049(C7893.m13297(j));
-            if (C7893.m13293(j)) {
-                iM13296 = C7893.m13297(j);
+            int iMo3048 = nodeMeasuringIntrinsics$IntrinsicMinMax == NodeMeasuringIntrinsics$IntrinsicMinMax.Max ? interfaceC1698.mo3048(C7897.m13310(j)) : interfaceC1698.mo3049(C7897.m13310(j));
+            if (C7897.m13306(j)) {
+                iM13309 = C7897.m13310(j);
             }
-            return new C1705(iMo3048, iM13296, 2);
+            return new C1705(iMo3048, iM13309, 2);
         }
-        int iMo3047 = nodeMeasuringIntrinsics$IntrinsicMinMax == NodeMeasuringIntrinsics$IntrinsicMinMax.Max ? interfaceC1698.mo3047(C7893.m13296(j)) : interfaceC1698.mo3044(C7893.m13296(j));
-        if (C7893.m13292(j)) {
-            iM13296 = C7893.m13296(j);
+        int iMo3047 = nodeMeasuringIntrinsics$IntrinsicMinMax == NodeMeasuringIntrinsics$IntrinsicMinMax.Max ? interfaceC1698.mo3047(C7897.m13309(j)) : interfaceC1698.mo3044(C7897.m13309(j));
+        if (C7897.m13305(j)) {
+            iM13309 = C7897.m13309(j);
         }
-        return new C1705(iM13296, iMo3047, 2);
+        return new C1705(iM13309, iMo3047, 2);
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1698

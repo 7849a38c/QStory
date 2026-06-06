@@ -2,10 +2,10 @@ package androidx.compose.foundation.text;
 
 import androidx.compose.ui.layout.InterfaceC1695;
 import androidx.compose.ui.text.C2033;
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0963 {
 
@@ -79,36 +79,36 @@ public final class C0963 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final long m1869(long j) {
-        C7324 c7324Mo3079;
+        C7327 c7327Mo3079;
         InterfaceC1695 interfaceC1695 = this.f2743;
-        C7324 c7324 = C7324.f19540;
+        C7327 c7327 = C7327.f19541;
         if (interfaceC1695 != null) {
             if (interfaceC1695.mo3076()) {
                 InterfaceC1695 interfaceC16952 = this.f2742;
-                c7324Mo3079 = interfaceC16952 != null ? interfaceC16952.mo3079(interfaceC1695, true) : null;
+                c7327Mo3079 = interfaceC16952 != null ? interfaceC16952.mo3079(interfaceC1695, true) : null;
             } else {
-                c7324Mo3079 = c7324;
+                c7327Mo3079 = c7327;
             }
-            if (c7324Mo3079 != null) {
-                c7324 = c7324Mo3079;
+            if (c7327Mo3079 != null) {
+                c7327 = c7327Mo3079;
             }
         }
         int i = (int) (j >> 32);
         float fIntBitsToFloat = Float.intBitsToFloat(i);
-        float fIntBitsToFloat2 = c7324.f19544;
+        float fIntBitsToFloat2 = c7327.f19545;
         if (fIntBitsToFloat >= fIntBitsToFloat2) {
             float fIntBitsToFloat3 = Float.intBitsToFloat(i);
-            fIntBitsToFloat2 = c7324.f19542;
+            fIntBitsToFloat2 = c7327.f19543;
             if (fIntBitsToFloat3 <= fIntBitsToFloat2) {
                 fIntBitsToFloat2 = Float.intBitsToFloat(i);
             }
         }
         int i2 = (int) (j & 4294967295L);
         float fIntBitsToFloat4 = Float.intBitsToFloat(i2);
-        float fIntBitsToFloat5 = c7324.f19543;
+        float fIntBitsToFloat5 = c7327.f19544;
         if (fIntBitsToFloat4 >= fIntBitsToFloat5) {
             float fIntBitsToFloat6 = Float.intBitsToFloat(i2);
-            fIntBitsToFloat5 = c7324.f19541;
+            fIntBitsToFloat5 = c7327.f19542;
             if (fIntBitsToFloat6 <= fIntBitsToFloat5) {
                 fIntBitsToFloat5 = Float.intBitsToFloat(i2);
             }

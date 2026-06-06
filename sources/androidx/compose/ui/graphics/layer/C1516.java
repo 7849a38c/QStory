@@ -31,16 +31,16 @@ import io.ktor.util.C4210;
 import java.util.Locale;
 import kotlin.C5175;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p052.InterfaceC6554;
-import p112.C7322;
-import p112.C7324;
+import p052.InterfaceC6557;
 import p112.C7325;
-import p205.InterfaceC7891;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p112.C7327;
+import p112.C7328;
+import p205.InterfaceC7895;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.layer.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1516 {
 
@@ -96,14 +96,14 @@ public final class C1516 {
     public float f4373;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public InterfaceC7891 f4354 = AbstractC1505.f4281;
+    public InterfaceC7895 f4354 = AbstractC1505.f4281;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public LayoutDirection f4353 = LayoutDirection.Ltr;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public InterfaceC6554 f4352 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.layer.GraphicsLayer$drawBlock$1
-        @Override // p052.InterfaceC6554
+    public InterfaceC6557 f4352 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.layer.GraphicsLayer$drawBlock$1
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
             invoke((InterfaceC1504) obj);
             return C5175.f14739;
@@ -114,7 +114,7 @@ public final class C1516 {
     };
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final InterfaceC6554 f4351 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.layer.GraphicsLayer$clipDrawBlock$1
+    public final InterfaceC6557 f4351 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.layer.GraphicsLayer$clipDrawBlock$1
         {
             super(1);
         }
@@ -138,7 +138,7 @@ public final class C1516 {
             }
         }
 
-        @Override // p052.InterfaceC6554
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
             invoke((InterfaceC1504) obj);
             return C5175.f14739;
@@ -193,21 +193,21 @@ public final class C1516 {
             this.f4370 = c1586;
             return c1586;
         }
-        long jM13653 = AbstractC8186.m13653(this.f4360);
+        long jM13654 = AbstractC8189.m13654(this.f4360);
         long j = this.f4368;
         long j2 = this.f4372;
         if (j2 != 9205357640488583168L) {
-            jM13653 = j2;
+            jM13654 = j2;
         }
         float fIntBitsToFloat = Float.intBitsToFloat((int) (j >> 32));
         float fIntBitsToFloat2 = Float.intBitsToFloat((int) (j & 4294967295L));
-        float fIntBitsToFloat3 = Float.intBitsToFloat((int) (jM13653 >> 32)) + fIntBitsToFloat;
-        float fIntBitsToFloat4 = Float.intBitsToFloat((int) (jM13653 & 4294967295L)) + fIntBitsToFloat2;
+        float fIntBitsToFloat3 = Float.intBitsToFloat((int) (jM13654 >> 32)) + fIntBitsToFloat;
+        float fIntBitsToFloat4 = Float.intBitsToFloat((int) (jM13654 & 4294967295L)) + fIntBitsToFloat2;
         float f = this.f4373;
         if (f > 0.0f) {
             c1585 = new C1576(AbstractC4921.m9888(fIntBitsToFloat, fIntBitsToFloat2, fIntBitsToFloat3, fIntBitsToFloat4, (((long) Float.floatToRawIntBits(f)) << 32) | (4294967295L & ((long) Float.floatToRawIntBits(f)))));
         } else {
-            c1585 = new C1585(new C7324(fIntBitsToFloat, fIntBitsToFloat2, fIntBitsToFloat3, fIntBitsToFloat4));
+            c1585 = new C1585(new C7327(fIntBitsToFloat, fIntBitsToFloat2, fIntBitsToFloat3, fIntBitsToFloat4));
         }
         this.f4370 = c1585;
         return c1585;
@@ -439,10 +439,10 @@ public final class C1516 {
                 this.f4366 = c1507;
             }
             C0108 c0108 = c1507.f4283;
-            InterfaceC7891 interfaceC7891 = this.f4354;
+            InterfaceC7895 interfaceC7895 = this.f4354;
             LayoutDirection layoutDirection = this.f4353;
-            long jM13653 = AbstractC8186.m13653(this.f4360);
-            InterfaceC7891 interfaceC7891M388 = c0108.m388();
+            long jM13654 = AbstractC8189.m13654(this.f4360);
+            InterfaceC7895 interfaceC7895M388 = c0108.m388();
             LayoutDirection layoutDirectionM369 = c0108.m369();
             InterfaceC1601 interfaceC1601M385 = c0108.m385();
             z2 = z5;
@@ -450,17 +450,17 @@ public final class C1516 {
             long jM367 = c0108.m367();
             z = z4;
             C1516 c15163 = (C1516) c0108.f320;
-            c0108.m363(interfaceC7891);
+            c0108.m363(interfaceC7895);
             c0108.m359(layoutDirection);
             c0108.m364(interfaceC1601);
-            c0108.m360(jM13653);
+            c0108.m360(jM13654);
             c0108.f320 = this;
             interfaceC1601.mo2667();
             try {
                 m2784(c1507);
             } finally {
                 interfaceC1601.mo2679();
-                c0108.m363(interfaceC7891M388);
+                c0108.m363(interfaceC7895M388);
                 c0108.m359(layoutDirectionM369);
                 c0108.m364(interfaceC1601M385);
                 c0108.m360(jM367);
@@ -582,7 +582,7 @@ public final class C1516 {
                     }
                     boolean z2 = c1614 instanceof C1614;
                     if (!z2) {
-                        C5880.m11227("Unable to obtain android.graphics.Path");
+                        C5919.m11247("Unable to obtain android.graphics.Path");
                         return;
                     }
                     Path path = c1614.f4724;
@@ -596,13 +596,13 @@ public final class C1516 {
                         }
                         if (i >= 30) {
                             if (!z2) {
-                                C5880.m11227("Unable to obtain android.graphics.Path");
+                                C5919.m11247("Unable to obtain android.graphics.Path");
                                 return;
                             }
                             outline.setPath(path);
                         } else {
                             if (!z2) {
-                                C5880.m11227("Unable to obtain android.graphics.Path");
+                                C5919.m11247("Unable to obtain android.graphics.Path");
                                 return;
                             }
                             outline.setConvexPath(path);
@@ -636,16 +636,16 @@ public final class C1516 {
                         this.f4350 = outline4;
                     }
                     Outline outline5 = outline4;
-                    long jM13653 = AbstractC8186.m13653(this.f4360);
+                    long jM13654 = AbstractC8189.m13654(this.f4360);
                     long j = this.f4368;
                     long j2 = this.f4372;
                     if (j2 != 9205357640488583168L) {
-                        jM13653 = j2;
+                        jM13654 = j2;
                     }
                     int i2 = (int) (j >> 32);
                     int i3 = (int) (j & 4294967295L);
-                    int i4 = (int) (jM13653 >> 32);
-                    int i5 = (int) (jM13653 & 4294967295L);
+                    int i4 = (int) (jM13654 >> 32);
+                    int i5 = (int) (jM13654 & 4294967295L);
                     outline5.setRoundRect(Math.round(Float.intBitsToFloat(i2)), Math.round(Float.intBitsToFloat(i3)), Math.round(Float.intBitsToFloat(i4) + Float.intBitsToFloat(i2)), Math.round(Float.intBitsToFloat(i5) + Float.intBitsToFloat(i3)), this.f4373);
                     outline5.setAlpha(interfaceC1514.mo2730());
                     interfaceC1514.mo2744(outline5, (4294967295L & ((long) Math.round(Float.intBitsToFloat(i5)))) | (((long) Math.round(Float.intBitsToFloat(i4))) << 32));
@@ -660,7 +660,7 @@ public final class C1516 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final void m2788(float f, long j, long j2) {
-        if (C7325.m12502(this.f4368, j) && C7322.m12489(this.f4372, j2) && this.f4373 == f && this.f4371 == null) {
+        if (C7328.m12501(this.f4368, j) && C7325.m12488(this.f4372, j2) && this.f4373 == f && this.f4371 == null) {
             return;
         }
         this.f4370 = null;

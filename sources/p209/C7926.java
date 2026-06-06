@@ -1,59 +1,45 @@
 package p209;
 
 import androidx.activity.AbstractC0053;
-import java.util.ArrayList;
-import p207.AbstractC7909;
 
-/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7926 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final int f21963;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public static final C7926 f21954 = new C7926(1.0f, 0.0f);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7926 f21962 = new C7926(0);
+    public final float f21955;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C7926 f21961 = new C7926(1);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final float f21956;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C7926 f21960 = new C7926(2);
-
-    public C7926(int i) {
-        this.f21963 = i;
+    public C7926(float f, float f2) {
+        this.f21956 = f;
+        this.f21955 = f2;
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (obj instanceof C7926) {
-            return this.f21963 == ((C7926) obj).f21963;
+        if (!(obj instanceof C7926)) {
+            return false;
         }
-        return false;
+        C7926 c7926 = (C7926) obj;
+        return this.f21956 == c7926.f21956 && this.f21955 == c7926.f21955;
     }
 
     public final int hashCode() {
-        return this.f21963;
+        return Float.hashCode(this.f21955) + (Float.hashCode(this.f21956) * 31);
     }
 
     public final String toString() {
-        int i = this.f21963;
-        if (i == 0) {
-            return "TextDecoration.None";
-        }
-        ArrayList arrayList = new ArrayList();
-        if ((i & 1) != 0) {
-            arrayList.add("Underline");
-        }
-        if ((i & 2) != 0) {
-            arrayList.add("LineThrough");
-        }
-        if (arrayList.size() != 1) {
-            return AbstractC0053.m155(new StringBuilder("TextDecoration["), AbstractC7909.m13370(arrayList, ", ", null, 62), ']');
-        }
-        return "TextDecoration." + ((String) arrayList.get(0));
+        StringBuilder sb = new StringBuilder("TextGeometricTransform(scaleX=");
+        sb.append(this.f21956);
+        sb.append(", skewX=");
+        return AbstractC0053.m157(sb, this.f21955, ')');
     }
 }

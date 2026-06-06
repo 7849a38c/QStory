@@ -5,10 +5,10 @@ import com.esotericsoftware.kryo.KryoException;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Iterator;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class IntMap<V> implements Iterable<Entry<V>> {
     boolean hasZeroValue;
@@ -21,7 +21,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
     V[] valueTable;
     V zeroValue;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entry<V> {
         public int key;
         public V value;
@@ -31,7 +31,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class MapIterator<V> {
         private static final int INDEX_ILLEGAL = -2;
         static final int INDEX_ZERO = -1;
@@ -120,7 +120,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
                 return
             L50:
                 java.lang.String r9 = "next must be called before remove."
-                top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+                top.suzhelan.qstory.hook.item.C5919.m11250(r9)
                 return
             */
             throw new UnsupportedOperationException("Method not decompiled: com.esotericsoftware.kryo.util.IntMap.MapIterator.remove():void");
@@ -521,7 +521,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
 
     public void shrink(int i) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "maximumCapacity must be >= 0: "));
+            C5919.m11249(AbstractC6136.m11556(i, "maximumCapacity must be >= 0: "));
             return;
         }
         int iTableSize = ObjectMap.tableSize(i, this.loadFactor);
@@ -602,7 +602,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
         return new Values<>(this);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Entries<V> extends MapIterator<V> implements Iterable<Entry<V>>, Iterator<Entry<V>> {
         private final Entry<V> entry;
 
@@ -660,7 +660,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Values<V> extends MapIterator<V> implements Iterable<V>, Iterator<V> {
         public Values(IntMap<V> intMap) {
             super(intMap);
@@ -709,7 +709,7 @@ public class IntMap<V> implements Iterable<Entry<V>> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Keys extends MapIterator {
         public Keys(IntMap intMap) {
             super(intMap);

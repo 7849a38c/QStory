@@ -2,11 +2,11 @@ package androidx.compose.foundation.layout;
 
 import androidx.activity.AbstractC0053;
 import androidx.compose.ui.unit.LayoutDirection;
-import p180.AbstractC7749;
-import p205.C7888;
+import p180.AbstractC7753;
+import p205.C7892;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.layout.飘花落叶言子苏哲兰楪世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0666 implements InterfaceC0664 {
 
@@ -28,7 +28,7 @@ public final class C0666 implements InterfaceC0664 {
         this.f1847 = f3;
         this.f1846 = f4;
         if (!((f >= 0.0f) & (f2 >= 0.0f) & (f3 >= 0.0f)) || !(f4 >= 0.0f)) {
-            AbstractC7749.m13070("Padding must be non-negative");
+            AbstractC7753.m13083("Padding must be non-negative");
         }
     }
 
@@ -37,7 +37,7 @@ public final class C0666 implements InterfaceC0664 {
             return false;
         }
         C0666 c0666 = (C0666) obj;
-        return C7888.m13277(this.f1849, c0666.f1849) && C7888.m13277(this.f1848, c0666.f1848) && C7888.m13277(this.f1847, c0666.f1847) && C7888.m13277(this.f1846, c0666.f1846);
+        return C7892.m13290(this.f1849, c0666.f1849) && C7892.m13290(this.f1848, c0666.f1848) && C7892.m13290(this.f1847, c0666.f1847) && C7892.m13290(this.f1846, c0666.f1846);
     }
 
     public final int hashCode() {
@@ -45,7 +45,7 @@ public final class C0666 implements InterfaceC0664 {
     }
 
     public final String toString() {
-        return "PaddingValues(start=" + ((Object) C7888.m13276(this.f1849)) + ", top=" + ((Object) C7888.m13276(this.f1848)) + ", end=" + ((Object) C7888.m13276(this.f1847)) + ", bottom=" + ((Object) C7888.m13276(this.f1846)) + ')';
+        return "PaddingValues(start=" + ((Object) C7892.m13289(this.f1849)) + ", top=" + ((Object) C7892.m13289(this.f1848)) + ", end=" + ((Object) C7892.m13289(this.f1847)) + ", bottom=" + ((Object) C7892.m13289(this.f1846)) + ')';
     }
 
     @Override // androidx.compose.foundation.layout.InterfaceC0664

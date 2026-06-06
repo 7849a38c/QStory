@@ -5,10 +5,10 @@ import android.view.ActionMode;
 import android.view.Menu;
 import android.view.MenuItem;
 import android.view.View;
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.contextmenu.internal.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ActionModeCallbackC0799 extends ActionMode.Callback2 implements ActionMode.Callback {
 
@@ -38,8 +38,8 @@ public final class ActionModeCallbackC0799 extends ActionMode.Callback2 implemen
 
     @Override // android.view.ActionMode.Callback2
     public final void onGetContentRect(ActionMode actionMode, View view, Rect rect) {
-        C7324 c7324 = (C7324) ((C0791) this.f2283).f2262.invoke();
-        rect.set(Math.round(c7324.f19544), Math.round(c7324.f19543), Math.round(c7324.f19542), Math.round(c7324.f19541));
+        C7327 c7327 = (C7327) ((C0791) this.f2283).f2262.invoke();
+        rect.set(Math.round(c7327.f19545), Math.round(c7327.f19544), Math.round(c7327.f19543), Math.round(c7327.f19542));
     }
 
     @Override // android.view.ActionMode.Callback

@@ -1,179 +1,388 @@
 package p236;
 
-import com.android.dx.io.Opcodes;
-import java.util.LinkedHashMap;
-import java.util.List;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4344;
-import p253.AbstractC8186;
+import androidx.activity.compose.C0004;
+import java.util.ArrayList;
+import kotlin.AbstractC5186;
+import kotlin.InterfaceC5183;
+import kotlin.text.AbstractC5143;
+import p007.AbstractC6136;
+import p052.InterfaceC6542;
+import p089.C7184;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C8092 implements Comparable {
+/* JADX INFO: renamed from: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes.dex */
+public final class C8092 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public static final C8092 f22340;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public final String f22326;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public static final C8092 f22341;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final boolean f22327;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public static final C8092 f22342;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final String f22328;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public static final C8092 f22343;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    public final String f22329;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public static final C8092 f22344;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final int f22330;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public static final C8092 f22345;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f22331;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-    public static final List f22346;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public final InterfaceC5183 f22332;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public static final C8092 f22347;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public final InterfaceC5183 f22333;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public static final C8092 f22348;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final C8090 f22334;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-    public static final C8092 f22349;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public final ArrayList f22335;
 
-    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public static final C8092 f22350;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public final InterfaceC5183 f22336;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public static final C8092 f22351;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public final InterfaceC5183 f22337;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public static final C8092 f22352;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final C8090 f22338;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public static final C8092 f22353;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public final InterfaceC5183 f22339;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public static final C8092 f22354;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public static final C8092 f22355;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public static final C8092 f22356;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final C8092 f22357;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final String f22358;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final int f22359;
-
-    static {
-        C8092 c8092 = new C8092(100, "Continue");
-        f22357 = c8092;
-        C8092 c80922 = new C8092(101, "Switching Protocols");
-        f22352 = c80922;
-        C8092 c80923 = new C8092(102, "Processing");
-        C8092 c80924 = new C8092(200, "OK");
-        f22351 = c80924;
-        C8092 c80925 = new C8092(201, "Created");
-        C8092 c80926 = new C8092(Opcodes.REM_FLOAT_2ADDR, "Accepted");
-        C8092 c80927 = new C8092(Opcodes.ADD_DOUBLE_2ADDR, "Non-Authoritative Information");
-        C8092 c80928 = new C8092(Opcodes.SUB_DOUBLE_2ADDR, "No Content");
-        f22355 = c80928;
-        C8092 c80929 = new C8092(Opcodes.MUL_DOUBLE_2ADDR, "Reset Content");
-        C8092 c809210 = new C8092(Opcodes.DIV_DOUBLE_2ADDR, "Partial Content");
-        C8092 c809211 = new C8092(Opcodes.REM_DOUBLE_2ADDR, "Multi-Status");
-        C8092 c809212 = new C8092(300, "Multiple Choices");
-        C8092 c809213 = new C8092(301, "Moved Permanently");
-        C8092 c809214 = new C8092(302, "Found");
-        C8092 c809215 = new C8092(303, "See Other");
-        C8092 c809216 = new C8092(304, "Not Modified");
-        f22356 = c809216;
-        C8092 c809217 = new C8092(305, "Use Proxy");
-        C8092 c809218 = new C8092(306, "Switch Proxy");
-        C8092 c809219 = new C8092(307, "Temporary Redirect");
-        C8092 c809220 = new C8092(308, "Permanent Redirect");
-        C8092 c809221 = new C8092(400, "Bad Request");
-        f22353 = c809221;
-        C8092 c809222 = new C8092(401, "Unauthorized");
-        C8092 c809223 = new C8092(402, "Payment Required");
-        C8092 c809224 = new C8092(403, "Forbidden");
-        f22354 = c809224;
-        C8092 c809225 = new C8092(404, "Not Found");
-        f22345 = c809225;
-        C8092 c809226 = new C8092(405, "Method Not Allowed");
-        f22344 = c809226;
-        C8092 c809227 = new C8092(406, "Not Acceptable");
-        f22343 = c809227;
-        C8092 c809228 = new C8092(407, "Proxy Authentication Required");
-        C8092 c809229 = new C8092(408, "Request Timeout");
-        C8092 c809230 = new C8092(409, "Conflict");
-        C8092 c809231 = new C8092(410, "Gone");
-        f22342 = c809231;
-        C8092 c809232 = new C8092(411, "Length Required");
-        C8092 c809233 = new C8092(412, "Precondition Failed");
-        f22341 = c809233;
-        C8092 c809234 = new C8092(413, "Payload Too Large");
-        f22340 = c809234;
-        C8092 c809235 = new C8092(414, "Request-URI Too Long");
-        C8092 c809236 = new C8092(415, "Unsupported Media Type");
-        f22350 = c809236;
-        C8092 c809237 = new C8092(416, "Requested Range Not Satisfiable");
-        C8092 c809238 = new C8092(417, "Expectation Failed");
-        f22349 = c809238;
-        C8092 c809239 = new C8092(422, "Unprocessable Entity");
-        C8092 c809240 = new C8092(423, "Locked");
-        C8092 c809241 = new C8092(424, "Failed Dependency");
-        C8092 c809242 = new C8092(425, "Too Early");
-        C8092 c809243 = new C8092(426, "Upgrade Required");
-        C8092 c809244 = new C8092(429, "Too Many Requests");
-        C8092 c809245 = new C8092(431, "Request Header Fields Too Large");
-        C8092 c809246 = new C8092(500, "Internal Server Error");
-        f22348 = c809246;
-        C8092 c809247 = new C8092(501, "Not Implemented");
-        C8092 c809248 = new C8092(502, "Bad Gateway");
-        C8092 c809249 = new C8092(503, "Service Unavailable");
-        C8092 c809250 = new C8092(504, "Gateway Timeout");
-        f22347 = c809250;
-        List listM13658 = AbstractC8186.m13658(c8092, c80922, c80923, c80924, c80925, c80926, c80927, c80928, c80929, c809210, c809211, c809212, c809213, c809214, c809215, c809216, c809217, c809218, c809219, c809220, c809221, c809222, c809223, c809224, c809225, c809226, c809227, c809228, c809229, c809230, c809231, c809232, c809233, c809234, c809235, c809236, c809237, c809238, c809239, c809240, c809241, c809242, c809243, c809244, c809245, c809246, c809247, c809248, c809249, c809250, new C8092(505, "HTTP Version Not Supported"), new C8092(506, "Variant Also Negotiates"), new C8092(507, "Insufficient Storage"));
-        f22346 = listM13658;
-        int iM8779 = AbstractC4338.m8779(AbstractC4344.m8832(listM13658, 10));
-        if (iM8779 < 16) {
-            iM8779 = 16;
-        }
-        LinkedHashMap linkedHashMap = new LinkedHashMap(iM8779);
-        for (Object obj : listM13658) {
-            linkedHashMap.put(Integer.valueOf(((C8092) obj).f22359), obj);
-        }
-    }
-
-    public C8092(int i, String str) {
+    public C8092(C8090 c8090, String str, int i, ArrayList arrayList, InterfaceC8094 interfaceC8094, String str2, String str3, String str4, boolean z, String str5) {
         str.getClass();
-        this.f22359 = i;
-        this.f22358 = str;
-    }
+        interfaceC8094.getClass();
+        str2.getClass();
+        this.f22331 = str;
+        this.f22330 = i;
+        this.f22329 = str3;
+        this.f22328 = str4;
+        this.f22327 = z;
+        this.f22326 = str5;
+        if (i < 0 || i >= 65536) {
+            C5919.m11253(AbstractC6136.m11556(i, "Port must be between 0 and 65535, or 0 if not set. Provided: "));
+            throw null;
+        }
+        this.f22335 = arrayList;
+        final int i2 = 1;
+        AbstractC5186.m10210(new C7184(i2, arrayList));
+        this.f22334 = c8090;
+        this.f22338 = c8090 == null ? C8090.f22322 : c8090;
+        this.f22339 = AbstractC5186.m10210(new C0004(arrayList, 19, this));
+        final int i3 = 0;
+        this.f22336 = AbstractC5186.m10210(new InterfaceC6542(this) { // from class: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲楪兰苏
 
-    @Override // java.lang.Comparable
-    public final int compareTo(Object obj) {
-        C8092 c8092 = (C8092) obj;
-        c8092.getClass();
-        return this.f22359 - c8092.f22359;
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ C8092 f22319;
+
+            {
+                this.f22319 = this;
+            }
+
+            @Override // p052.InterfaceC6542
+            public final Object invoke() {
+                int i4 = i3;
+                C8092 c8092 = this.f22319;
+                switch (i4) {
+                    case 0:
+                        String str6 = c8092.f22326;
+                        int iM10151 = AbstractC5143.m10151(str6, '?', 0, 6) + 1;
+                        if (iM10151 == 0) {
+                            return "";
+                        }
+                        int iM101512 = AbstractC5143.m10151(str6, '#', iM10151, 4);
+                        return iM101512 == -1 ? str6.substring(iM10151) : str6.substring(iM10151, iM101512);
+                    case 1:
+                        String str7 = c8092.f22326;
+                        int iM101513 = AbstractC5143.m10151(str7, '/', c8092.f22338.f22324.length() + 3, 4);
+                        if (iM101513 == -1) {
+                            return "";
+                        }
+                        int iM101514 = AbstractC5143.m10151(str7, '#', iM101513, 4);
+                        return iM101514 == -1 ? str7.substring(iM101513) : str7.substring(iM101513, iM101514);
+                    case 2:
+                        String str8 = c8092.f22326;
+                        String str9 = c8092.f22329;
+                        if (str9 == null) {
+                            return null;
+                        }
+                        if (str9.length() == 0) {
+                            return "";
+                        }
+                        int length = c8092.f22338.f22324.length() + 3;
+                        return str8.substring(length, AbstractC5143.m10168(str8, new char[]{':', '@'}, length, false));
+                    case 3:
+                        String str10 = c8092.f22326;
+                        String str11 = c8092.f22328;
+                        if (str11 == null) {
+                            return null;
+                        }
+                        return str11.length() == 0 ? "" : str10.substring(AbstractC5143.m10151(str10, ':', c8092.f22338.f22324.length() + 3, 4) + 1, AbstractC5143.m10151(str10, '@', 0, 6));
+                    default:
+                        String str12 = c8092.f22326;
+                        int iM101515 = AbstractC5143.m10151(str12, '#', 0, 6) + 1;
+                        return iM101515 == 0 ? "" : str12.substring(iM101515);
+                }
+            }
+        });
+        AbstractC5186.m10210(new InterfaceC6542(this) { // from class: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲楪兰苏
+
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ C8092 f22319;
+
+            {
+                this.f22319 = this;
+            }
+
+            @Override // p052.InterfaceC6542
+            public final Object invoke() {
+                int i4 = i2;
+                C8092 c8092 = this.f22319;
+                switch (i4) {
+                    case 0:
+                        String str6 = c8092.f22326;
+                        int iM10151 = AbstractC5143.m10151(str6, '?', 0, 6) + 1;
+                        if (iM10151 == 0) {
+                            return "";
+                        }
+                        int iM101512 = AbstractC5143.m10151(str6, '#', iM10151, 4);
+                        return iM101512 == -1 ? str6.substring(iM10151) : str6.substring(iM10151, iM101512);
+                    case 1:
+                        String str7 = c8092.f22326;
+                        int iM101513 = AbstractC5143.m10151(str7, '/', c8092.f22338.f22324.length() + 3, 4);
+                        if (iM101513 == -1) {
+                            return "";
+                        }
+                        int iM101514 = AbstractC5143.m10151(str7, '#', iM101513, 4);
+                        return iM101514 == -1 ? str7.substring(iM101513) : str7.substring(iM101513, iM101514);
+                    case 2:
+                        String str8 = c8092.f22326;
+                        String str9 = c8092.f22329;
+                        if (str9 == null) {
+                            return null;
+                        }
+                        if (str9.length() == 0) {
+                            return "";
+                        }
+                        int length = c8092.f22338.f22324.length() + 3;
+                        return str8.substring(length, AbstractC5143.m10168(str8, new char[]{':', '@'}, length, false));
+                    case 3:
+                        String str10 = c8092.f22326;
+                        String str11 = c8092.f22328;
+                        if (str11 == null) {
+                            return null;
+                        }
+                        return str11.length() == 0 ? "" : str10.substring(AbstractC5143.m10151(str10, ':', c8092.f22338.f22324.length() + 3, 4) + 1, AbstractC5143.m10151(str10, '@', 0, 6));
+                    default:
+                        String str12 = c8092.f22326;
+                        int iM101515 = AbstractC5143.m10151(str12, '#', 0, 6) + 1;
+                        return iM101515 == 0 ? "" : str12.substring(iM101515);
+                }
+            }
+        });
+        final int i4 = 2;
+        this.f22337 = AbstractC5186.m10210(new InterfaceC6542(this) { // from class: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲楪兰苏
+
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ C8092 f22319;
+
+            {
+                this.f22319 = this;
+            }
+
+            @Override // p052.InterfaceC6542
+            public final Object invoke() {
+                int i42 = i4;
+                C8092 c8092 = this.f22319;
+                switch (i42) {
+                    case 0:
+                        String str6 = c8092.f22326;
+                        int iM10151 = AbstractC5143.m10151(str6, '?', 0, 6) + 1;
+                        if (iM10151 == 0) {
+                            return "";
+                        }
+                        int iM101512 = AbstractC5143.m10151(str6, '#', iM10151, 4);
+                        return iM101512 == -1 ? str6.substring(iM10151) : str6.substring(iM10151, iM101512);
+                    case 1:
+                        String str7 = c8092.f22326;
+                        int iM101513 = AbstractC5143.m10151(str7, '/', c8092.f22338.f22324.length() + 3, 4);
+                        if (iM101513 == -1) {
+                            return "";
+                        }
+                        int iM101514 = AbstractC5143.m10151(str7, '#', iM101513, 4);
+                        return iM101514 == -1 ? str7.substring(iM101513) : str7.substring(iM101513, iM101514);
+                    case 2:
+                        String str8 = c8092.f22326;
+                        String str9 = c8092.f22329;
+                        if (str9 == null) {
+                            return null;
+                        }
+                        if (str9.length() == 0) {
+                            return "";
+                        }
+                        int length = c8092.f22338.f22324.length() + 3;
+                        return str8.substring(length, AbstractC5143.m10168(str8, new char[]{':', '@'}, length, false));
+                    case 3:
+                        String str10 = c8092.f22326;
+                        String str11 = c8092.f22328;
+                        if (str11 == null) {
+                            return null;
+                        }
+                        return str11.length() == 0 ? "" : str10.substring(AbstractC5143.m10151(str10, ':', c8092.f22338.f22324.length() + 3, 4) + 1, AbstractC5143.m10151(str10, '@', 0, 6));
+                    default:
+                        String str12 = c8092.f22326;
+                        int iM101515 = AbstractC5143.m10151(str12, '#', 0, 6) + 1;
+                        return iM101515 == 0 ? "" : str12.substring(iM101515);
+                }
+            }
+        });
+        final int i5 = 3;
+        this.f22333 = AbstractC5186.m10210(new InterfaceC6542(this) { // from class: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲楪兰苏
+
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ C8092 f22319;
+
+            {
+                this.f22319 = this;
+            }
+
+            @Override // p052.InterfaceC6542
+            public final Object invoke() {
+                int i42 = i5;
+                C8092 c8092 = this.f22319;
+                switch (i42) {
+                    case 0:
+                        String str6 = c8092.f22326;
+                        int iM10151 = AbstractC5143.m10151(str6, '?', 0, 6) + 1;
+                        if (iM10151 == 0) {
+                            return "";
+                        }
+                        int iM101512 = AbstractC5143.m10151(str6, '#', iM10151, 4);
+                        return iM101512 == -1 ? str6.substring(iM10151) : str6.substring(iM10151, iM101512);
+                    case 1:
+                        String str7 = c8092.f22326;
+                        int iM101513 = AbstractC5143.m10151(str7, '/', c8092.f22338.f22324.length() + 3, 4);
+                        if (iM101513 == -1) {
+                            return "";
+                        }
+                        int iM101514 = AbstractC5143.m10151(str7, '#', iM101513, 4);
+                        return iM101514 == -1 ? str7.substring(iM101513) : str7.substring(iM101513, iM101514);
+                    case 2:
+                        String str8 = c8092.f22326;
+                        String str9 = c8092.f22329;
+                        if (str9 == null) {
+                            return null;
+                        }
+                        if (str9.length() == 0) {
+                            return "";
+                        }
+                        int length = c8092.f22338.f22324.length() + 3;
+                        return str8.substring(length, AbstractC5143.m10168(str8, new char[]{':', '@'}, length, false));
+                    case 3:
+                        String str10 = c8092.f22326;
+                        String str11 = c8092.f22328;
+                        if (str11 == null) {
+                            return null;
+                        }
+                        return str11.length() == 0 ? "" : str10.substring(AbstractC5143.m10151(str10, ':', c8092.f22338.f22324.length() + 3, 4) + 1, AbstractC5143.m10151(str10, '@', 0, 6));
+                    default:
+                        String str12 = c8092.f22326;
+                        int iM101515 = AbstractC5143.m10151(str12, '#', 0, 6) + 1;
+                        return iM101515 == 0 ? "" : str12.substring(iM101515);
+                }
+            }
+        });
+        final int i6 = 4;
+        this.f22332 = AbstractC5186.m10210(new InterfaceC6542(this) { // from class: 飘花落叶言楪兰世哲子苏.飘花落叶言子世哲楪兰苏
+
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ C8092 f22319;
+
+            {
+                this.f22319 = this;
+            }
+
+            @Override // p052.InterfaceC6542
+            public final Object invoke() {
+                int i42 = i6;
+                C8092 c8092 = this.f22319;
+                switch (i42) {
+                    case 0:
+                        String str6 = c8092.f22326;
+                        int iM10151 = AbstractC5143.m10151(str6, '?', 0, 6) + 1;
+                        if (iM10151 == 0) {
+                            return "";
+                        }
+                        int iM101512 = AbstractC5143.m10151(str6, '#', iM10151, 4);
+                        return iM101512 == -1 ? str6.substring(iM10151) : str6.substring(iM10151, iM101512);
+                    case 1:
+                        String str7 = c8092.f22326;
+                        int iM101513 = AbstractC5143.m10151(str7, '/', c8092.f22338.f22324.length() + 3, 4);
+                        if (iM101513 == -1) {
+                            return "";
+                        }
+                        int iM101514 = AbstractC5143.m10151(str7, '#', iM101513, 4);
+                        return iM101514 == -1 ? str7.substring(iM101513) : str7.substring(iM101513, iM101514);
+                    case 2:
+                        String str8 = c8092.f22326;
+                        String str9 = c8092.f22329;
+                        if (str9 == null) {
+                            return null;
+                        }
+                        if (str9.length() == 0) {
+                            return "";
+                        }
+                        int length = c8092.f22338.f22324.length() + 3;
+                        return str8.substring(length, AbstractC5143.m10168(str8, new char[]{':', '@'}, length, false));
+                    case 3:
+                        String str10 = c8092.f22326;
+                        String str11 = c8092.f22328;
+                        if (str11 == null) {
+                            return null;
+                        }
+                        return str11.length() == 0 ? "" : str10.substring(AbstractC5143.m10151(str10, ':', c8092.f22338.f22324.length() + 3, 4) + 1, AbstractC5143.m10151(str10, '@', 0, 6));
+                    default:
+                        String str12 = c8092.f22326;
+                        int iM101515 = AbstractC5143.m10151(str12, '#', 0, 6) + 1;
+                        return iM101515 == 0 ? "" : str12.substring(iM101515);
+                }
+            }
+        });
     }
 
     public final boolean equals(Object obj) {
-        return (obj instanceof C8092) && ((C8092) obj).f22359 == this.f22359;
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || C8092.class != obj.getClass()) {
+            return false;
+        }
+        return this.f22326.equals(((C8092) obj).f22326);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f22359);
+        return this.f22326.hashCode();
     }
 
     public final String toString() {
-        return this.f22359 + ' ' + this.f22358;
+        return this.f22326;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final int m13538() {
+        int i = this.f22330;
+        Integer numValueOf = Integer.valueOf(i);
+        if (i == 0) {
+            numValueOf = null;
+        }
+        return numValueOf != null ? numValueOf.intValue() : this.f22338.f22323;
     }
 }

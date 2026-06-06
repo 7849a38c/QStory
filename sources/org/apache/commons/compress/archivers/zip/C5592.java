@@ -18,15 +18,15 @@ import java.util.Objects;
 import java.util.zip.Inflater;
 import java.util.zip.ZipException;
 import net.bytebuddy.pool.TypePool;
-import p007.AbstractC6133;
-import p375.AbstractC8973;
-import p377.AbstractC8982;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p375.AbstractC8976;
+import p377.AbstractC8985;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5592 extends AbstractC8973 {
+public final class C5592 extends AbstractC8976 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
     public final byte[] f15388;
@@ -146,7 +146,7 @@ public final class C5592 extends AbstractC8973 {
     public final long skip(long j) throws IOException {
         long j2 = 0;
         if (j < 0) {
-            C5880.m11230("Negative skip value");
+            C5919.m11249("Negative skip value");
             return 0L;
         }
         while (j2 < j) {
@@ -171,16 +171,16 @@ public final class C5592 extends AbstractC8973 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final org.apache.commons.compress.archivers.zip.C5584 m10899() throws java.io.IOException {
+    public final org.apache.commons.compress.archivers.zip.C5584 m10900() throws java.io.IOException {
         /*
             Method dump skipped, instruction units count: 1122
             To view this dump add '--comments-level debug' option
         */
-        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10899():org.apache.commons.compress.archivers.zip.飘花落叶言子世楪哲兰苏");
+        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10900():org.apache.commons.compress.archivers.zip.飘花落叶言子世楪哲兰苏");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m10900() throws EOFException {
+    public final void m10901() throws EOFException {
         Character.UnicodeBlock unicodeBlockOf;
         long compressedSize = this.f15400.f15407.getCompressedSize() - this.f15400.f15403;
         while (compressedSize > 0) {
@@ -203,16 +203,16 @@ public final class C5592 extends AbstractC8973 {
                 sb.append(sb2.toString());
                 throw new EOFException(sb.toString());
             }
-            m14559(j);
+            m14561(j);
             compressedSize -= j;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m10901(long j) throws IOException {
+    public final void m10902(long j) throws IOException {
         long j2 = 0;
         if (j < 0) {
-            C5880.m11226();
+            C5919.m11245();
             return;
         }
         while (j2 < j) {
@@ -227,14 +227,14 @@ public final class C5592 extends AbstractC8973 {
                 return;
             }
             long j3 = i;
-            m14559(j3);
+            m14561(j3);
             j2 += j3;
         }
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:34:0x0066, code lost:
     
-        top.suzhelan.qstory.hook.item.C5880.m11229("Truncated ZIP file");
+        top.suzhelan.qstory.hook.item.C5919.m11246("Truncated ZIP file");
      */
     /* JADX WARN: Code restructure failed: missing block: B:35:0x006b, code lost:
     
@@ -247,7 +247,7 @@ public final class C5592 extends AbstractC8973 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m10902() throws java.io.IOException {
+    public final void m10903() throws java.io.IOException {
         /*
             r6 = this;
             int r0 = r6.f15394
@@ -257,7 +257,7 @@ public final class C5592 extends AbstractC8973 {
             long r0 = r0 * r2
             r2 = 30
             long r0 = r0 - r2
-            r6.m10901(r0)
+            r6.m10902(r0)
         Le:
             r0 = 0
             r1 = -1
@@ -265,13 +265,13 @@ public final class C5592 extends AbstractC8973 {
             r3 = r1
         L12:
             if (r2 != 0) goto L1a
-            int r3 = r6.m10906()
+            int r3 = r6.m10907()
             if (r3 <= r1) goto L66
         L1a:
             byte[] r2 = org.apache.commons.compress.archivers.zip.AbstractC5591.f15381
             r4 = r2[r0]
             if (r3 != r4) goto L6c
-            int r3 = r6.m10906()
+            int r3 = r6.m10907()
             r4 = 1
             r5 = r2[r4]
             if (r3 == r5) goto L31
@@ -282,7 +282,7 @@ public final class C5592 extends AbstractC8973 {
             r2 = r4
             goto L12
         L31:
-            int r3 = r6.m10906()
+            int r3 = r6.m10907()
             r5 = 2
             r5 = r2[r5]
             if (r3 == r5) goto L41
@@ -291,19 +291,19 @@ public final class C5592 extends AbstractC8973 {
             if (r3 != r2) goto L6c
             goto L2f
         L41:
-            int r3 = r6.m10906()
+            int r3 = r6.m10907()
             if (r3 == r1) goto L66
             r5 = 3
             r5 = r2[r5]
             if (r3 != r5) goto L61
             r1 = 16
-            r6.m10901(r1)
+            r6.m10902(r1)
             byte[] r1 = r6.f15390
-            r6.m10905(r1, r0)
+            r6.m10906(r1, r0)
             int r0 = org.apache.commons.compress.archivers.zip.ZipShort.getValue(r1)
             if (r0 < 0) goto L66
             long r0 = (long) r0
-            r6.m10901(r0)
+            r6.m10902(r0)
             return
         L61:
             r2 = r2[r0]
@@ -311,27 +311,27 @@ public final class C5592 extends AbstractC8973 {
             goto L2f
         L66:
             java.lang.String r6 = "Truncated ZIP file"
-            top.suzhelan.qstory.hook.item.C5880.m11229(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11246(r6)
             return
         L6c:
             r2 = r0
             goto L12
         */
-        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10902():void");
+        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10903():void");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m10903() throws IOException {
+    public final void m10904() throws IOException {
         byte[] bArr = this.f15389;
-        m10905(bArr, 0);
+        m10906(bArr, 0);
         ZipLong zipLong = new ZipLong(bArr);
         if (ZipLong.DD_SIG.equals(zipLong)) {
-            m10905(bArr, 0);
+            m10906(bArr, 0);
             zipLong = new ZipLong(bArr);
         }
         this.f15400.f15407.setCrc(zipLong.getValue());
         byte[] bArr2 = this.f15388;
-        m10905(bArr2, 0);
+        m10906(bArr2, 0);
         ZipLong zipLong2 = new ZipLong(bArr2, 8);
         if (!zipLong2.equals(ZipLong.CFH_SIG) && !zipLong2.equals(ZipLong.LFH_SIG)) {
             long longValue = ZipEightByteInteger.getLongValue(bArr2);
@@ -346,7 +346,7 @@ public final class C5592 extends AbstractC8973 {
             this.f15400.f15407.setSize(longValue2);
             return;
         }
-        m10904(8, bArr2, 8);
+        m10905(8, bArr2, 8);
         long value = ZipLong.getValue(bArr2);
         if (value < 0) {
             throw new ZipException("broken archive, entry with negative compressed size");
@@ -360,16 +360,16 @@ public final class C5592 extends AbstractC8973 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m10904(int i, byte[] bArr, int i2) throws IOException {
+    public final void m10905(int i, byte[] bArr, int i2) throws IOException {
         if (i < 0) {
             throw new IOException(String.format("Negative offset %,d into buffer", Integer.valueOf(i)));
         }
         ((PushbackInputStream) ((FilterInputStream) this).in).unread(bArr, i, i2);
-        this.f25215 -= (long) i2;
+        this.f25217 -= (long) i2;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public final void m10905(byte[] bArr, int i) throws IOException {
+    public final void m10906(byte[] bArr, int i) throws IOException {
         int i2;
         int i3;
         int length = bArr.length - i;
@@ -377,13 +377,13 @@ public final class C5592 extends AbstractC8973 {
         if (length < 0 || i < 0 || (i2 = length + i) > bArr.length || i2 < 0) {
             throw new IndexOutOfBoundsException();
         }
-        byte[] bArr2 = AbstractC8982.f25234;
+        byte[] bArr2 = AbstractC8985.f25236;
         if (length == 0) {
             i3 = 0;
         } else {
             Objects.requireNonNull(inputStream);
             if (length < 0) {
-                C5880.m11230(AbstractC6133.m11556(length, "Length must not be negative: "));
+                C5919.m11249(AbstractC6136.m11556(length, "Length must not be negative: "));
                 return;
             }
             int i4 = length;
@@ -397,17 +397,17 @@ public final class C5592 extends AbstractC8973 {
             }
             i3 = length - i4;
         }
-        m14559(i3);
+        m14561(i3);
         if (i3 < length) {
             throw new EOFException();
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final int m10906() throws IOException {
+    public final int m10907() throws IOException {
         int i = ((FilterInputStream) this).in.read();
         if (i != -1) {
-            m14559(1L);
+            m14561(1L);
         }
         return i;
     }
@@ -416,9 +416,9 @@ public final class C5592 extends AbstractC8973 {
     
         r4 = r1 - r5;
         java.lang.System.arraycopy(r2, r5, r2, 0, r4);
-        m10905(r2, r4);
+        m10906(r2, r4);
         java.lang.System.arraycopy(r2, 0, r0, 0, r1);
-        m10905(r0, r1);
+        m10906(r0, r1);
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x005d, code lost:
     
@@ -444,7 +444,7 @@ public final class C5592 extends AbstractC8973 {
     /* JADX WARN: Code restructure failed: missing block: B:29:0x007b, code lost:
     
         java.lang.System.arraycopy(r0, 4, r0, 0, r0.length - 4);
-        m10905(r0, r0.length - 4);
+        m10906(r0, r0.length - 4);
      */
     /* JADX WARN: Code restructure failed: missing block: B:30:0x0086, code lost:
     
@@ -459,7 +459,7 @@ public final class C5592 extends AbstractC8973 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final boolean m10907() throws java.io.IOException {
+    public final boolean m10908() throws java.io.IOException {
         /*
             r9 = this;
             byte[] r0 = r9.f15392
@@ -468,7 +468,7 @@ public final class C5592 extends AbstractC8973 {
             int r1 = java.lang.Math.min(r1, r2)
             byte[] r2 = new byte[r1]
             r3 = 0
-            r9.m10905(r2, r3)
+            r9.m10906(r2, r3)
             r4 = r3
         L11:
             r5 = r3
@@ -496,7 +496,7 @@ public final class C5592 extends AbstractC8973 {
             boolean r6 = r6.equals(r7)     // Catch: java.io.EOFException -> La4
             if (r6 == 0) goto L4a
             int r1 = r1 - r5
-            r9.m10904(r5, r2, r1)     // Catch: java.io.EOFException -> La4
+            r9.m10905(r5, r2, r1)     // Catch: java.io.EOFException -> La4
             return r3
         L4a:
             int r5 = r5 + 1
@@ -505,9 +505,9 @@ public final class C5592 extends AbstractC8973 {
         L4f:
             int r4 = r1 - r5
             java.lang.System.arraycopy(r2, r5, r2, r3, r4)     // Catch: java.io.EOFException -> La4
-            r9.m10905(r2, r4)     // Catch: java.io.EOFException -> La4
+            r9.m10906(r2, r4)     // Catch: java.io.EOFException -> La4
             java.lang.System.arraycopy(r2, r3, r0, r3, r1)     // Catch: java.io.EOFException -> La4
-            r9.m10905(r0, r1)     // Catch: java.io.EOFException -> La4
+            r9.m10906(r0, r1)     // Catch: java.io.EOFException -> La4
             org.apache.commons.compress.archivers.zip.ZipLong r1 = new org.apache.commons.compress.archivers.zip.ZipLong
             r1.<init>(r0)
             org.apache.commons.compress.archivers.zip.ZipLong r2 = org.apache.commons.compress.archivers.zip.ZipLong.DD_SIG
@@ -529,7 +529,7 @@ public final class C5592 extends AbstractC8973 {
             java.lang.System.arraycopy(r0, r2, r0, r3, r1)
             int r1 = r0.length
             int r1 = r1 - r2
-            r9.m10905(r0, r1)
+            r9.m10906(r0, r1)
             return r5
         L87:
             org.apache.commons.compress.archivers.zip.UnsupportedZipFeatureException r9 = new org.apache.commons.compress.archivers.zip.UnsupportedZipFeatureException
@@ -541,7 +541,7 @@ public final class C5592 extends AbstractC8973 {
             int r5 = r1 + (-3)
             r6 = 3
             java.lang.System.arraycopy(r2, r5, r2, r3, r6)     // Catch: java.io.EOFException -> La4
-            r9.m10905(r2, r6)     // Catch: java.io.EOFException -> La4
+            r9.m10906(r2, r6)     // Catch: java.io.EOFException -> La4
             goto L11
         L9c:
             java.util.zip.ZipException r9 = new java.util.zip.ZipException     // Catch: java.io.EOFException -> La4
@@ -554,6 +554,6 @@ public final class C5592 extends AbstractC8973 {
             r9.<init>(r0)
             throw r9
         */
-        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10907():boolean");
+        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.compress.archivers.zip.C5592.m10908():boolean");
     }
 }

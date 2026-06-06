@@ -16,7 +16,7 @@ import kotlin.collections.AbstractC4343;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5143;
 import net.bytebuddy.pool.TypePool;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.io.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
@@ -92,7 +92,7 @@ public abstract class AbstractC4380 extends AbstractC3064 {
             charBufferAllocate.limit(iMin + i2);
             i2 = 1;
             if (!charsetEncoderOnUnmappableCharacter.encode(charBufferAllocate, byteBufferAllocate, i3 == str.length()).isUnderflow()) {
-                C5880.m11233("Check failed.");
+                C5919.m11250("Check failed.");
                 return;
             }
             fileOutputStream.write(byteBufferAllocate.array(), 0, byteBufferAllocate.position());

@@ -3,10 +3,10 @@ package androidx.compose.runtime.snapshots;
 import androidx.collection.C0235;
 import androidx.compose.foundation.text.C0995;
 import androidx.compose.runtime.internal.AbstractC1254;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1262 extends C1271 {
 
@@ -14,13 +14,13 @@ public final class C1262 extends C1271 {
     public final long f3665;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public InterfaceC6554 f3666;
+    public InterfaceC6557 f3666;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final boolean f3667;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public InterfaceC6554 f3668;
+    public InterfaceC6557 f3668;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
     public final C1271 f3669;
@@ -29,11 +29,11 @@ public final class C1262 extends C1271 {
     public final boolean f3670;
 
     /* JADX WARN: Illegal instructions before constructor call */
-    public C1262(C1271 c1271, InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542, boolean z, boolean z2) {
-        InterfaceC6554 interfaceC6554Mo2203;
-        InterfaceC6554 interfaceC6554Mo2193;
+    public C1262(C1271 c1271, InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572, boolean z, boolean z2) {
+        InterfaceC6557 interfaceC6557Mo2203;
+        InterfaceC6557 interfaceC6557Mo2193;
         C0995 c0995 = AbstractC1280.f3746;
-        super(0L, C1287.f3763, AbstractC1280.m2267(interfaceC6554, (c1271 == null || (interfaceC6554Mo2193 = c1271.mo2193()) == null) ? AbstractC1280.f3751.f3694 : interfaceC6554Mo2193, z), AbstractC1280.m2268(interfaceC65542, (c1271 == null || (interfaceC6554Mo2203 = c1271.mo2203()) == null) ? AbstractC1280.f3751.f3693 : interfaceC6554Mo2203));
+        super(0L, C1287.f3763, AbstractC1280.m2267(interfaceC6557, (c1271 == null || (interfaceC6557Mo2193 = c1271.mo2193()) == null) ? AbstractC1280.f3751.f3694 : interfaceC6557Mo2193, z), AbstractC1280.m2268(interfaceC65572, (c1271 == null || (interfaceC6557Mo2203 = c1271.mo2203()) == null) ? AbstractC1280.f3751.f3693 : interfaceC6557Mo2203));
         this.f3669 = c1271;
         this.f3670 = z;
         this.f3667 = z2;
@@ -50,10 +50,10 @@ public final class C1262 extends C1271 {
 
     @Override // androidx.compose.runtime.snapshots.C1271
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-    public final C1271 mo2205(InterfaceC6554 interfaceC6554, InterfaceC6554 interfaceC65542) {
-        InterfaceC6554 interfaceC6554M2267 = AbstractC1280.m2267(interfaceC6554, this.f3668, true);
-        InterfaceC6554 interfaceC6554M2268 = AbstractC1280.m2268(interfaceC65542, this.f3666);
-        return !this.f3670 ? new C1262(m2204().mo2205(null, interfaceC6554M2268), interfaceC6554M2267, interfaceC6554M2268, false, true) : m2204().mo2205(interfaceC6554M2267, interfaceC6554M2268);
+    public final C1271 mo2205(InterfaceC6557 interfaceC6557, InterfaceC6557 interfaceC65572) {
+        InterfaceC6557 interfaceC6557M2267 = AbstractC1280.m2267(interfaceC6557, this.f3668, true);
+        InterfaceC6557 interfaceC6557M2268 = AbstractC1280.m2268(interfaceC65572, this.f3666);
+        return !this.f3670 ? new C1262(m2204().mo2205(null, interfaceC6557M2268), interfaceC6557M2267, interfaceC6557M2268, false, true) : m2204().mo2205(interfaceC6557M2267, interfaceC6557M2268);
     }
 
     @Override // androidx.compose.runtime.snapshots.C1271
@@ -65,7 +65,7 @@ public final class C1262 extends C1271 {
 
     @Override // androidx.compose.runtime.snapshots.C1271
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6554 mo2193() {
+    public final InterfaceC6557 mo2193() {
         return this.f3668;
     }
 
@@ -77,7 +77,7 @@ public final class C1262 extends C1271 {
 
     @Override // androidx.compose.runtime.snapshots.C1271, androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    public final InterfaceC6554 mo2193() {
+    public final InterfaceC6557 mo2193() {
         return this.f3668;
     }
 
@@ -125,9 +125,9 @@ public final class C1262 extends C1271 {
 
     @Override // androidx.compose.runtime.snapshots.C1271, androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
-    public final AbstractC1286 mo2196(InterfaceC6554 interfaceC6554) {
-        InterfaceC6554 interfaceC6554M2267 = AbstractC1280.m2267(interfaceC6554, this.f3668, true);
-        return !this.f3670 ? AbstractC1280.m2266(m2204().mo2196(null), interfaceC6554M2267, true) : m2204().mo2196(interfaceC6554M2267);
+    public final AbstractC1286 mo2196(InterfaceC6557 interfaceC6557) {
+        InterfaceC6557 interfaceC6557M2267 = AbstractC1280.m2267(interfaceC6557, this.f3668, true);
+        return !this.f3670 ? AbstractC1280.m2266(m2204().mo2196(null), interfaceC6557M2267, true) : m2204().mo2196(interfaceC6557M2267);
     }
 
     @Override // androidx.compose.runtime.snapshots.C1271, androidx.compose.runtime.snapshots.AbstractC1286
@@ -177,7 +177,7 @@ public final class C1262 extends C1271 {
 
     @Override // androidx.compose.runtime.snapshots.C1271, androidx.compose.runtime.snapshots.AbstractC1286
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final InterfaceC6554 mo2203() {
+    public final InterfaceC6557 mo2203() {
         return this.f3666;
     }
 }

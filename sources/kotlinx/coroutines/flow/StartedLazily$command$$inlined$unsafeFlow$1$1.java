@@ -3,10 +3,10 @@ package kotlinx.coroutines.flow;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "kotlinx.coroutines.flow.StartedLazily$command$$inlined$unsafeFlow$1", f = "SharingStarted.kt", l = {113}, m = "collect", v = 1)
+@InterfaceC6861(c = "kotlinx.coroutines.flow.StartedLazily$command$$inlined$unsafeFlow$1", f = "SharingStarted.kt", l = {113}, m = "collect", v = 1)
 @Metadata(k = 3, mv = {2, 2, 0}, xi = 48)
 public final class StartedLazily$command$$inlined$unsafeFlow$1$1 extends ContinuationImpl {
     int I$0;

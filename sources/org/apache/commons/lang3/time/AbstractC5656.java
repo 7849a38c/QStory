@@ -5,7 +5,7 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.time.飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5656 {
 
@@ -16,7 +16,7 @@ public abstract class AbstractC5656 {
     public static final TimeZone f15557 = new GmtTimeZone(false, 0, 0);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static TimeZone m10987(String str) {
+    public static TimeZone m10988(String str) {
         if (!"Z".equals(str) && !"UTC".equals(str)) {
             Matcher matcher = f15558.matcher(str);
             if (!matcher.matches()) {

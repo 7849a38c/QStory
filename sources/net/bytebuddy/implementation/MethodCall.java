@@ -50,12 +50,12 @@ import net.bytebuddy.utility.ConstantValue;
 import net.bytebuddy.utility.JavaConstant;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p251.C8173;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class MethodCall implements Implementation.Composable {
@@ -67,7 +67,7 @@ public class MethodCall implements Implementation.Composable {
     protected final TerminationHandler.Factory terminationHandler;
     protected final Assigner.Typing typing;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
     public class Appender implements ByteCodeAppender {
         private final List<ArgumentLoader.ArgumentProvider> argumentProviders;
@@ -125,7 +125,7 @@ public class MethodCall implements Implementation.Composable {
             if (parameters.size() != arrayList.size()) {
                 StringBuilder sb = new StringBuilder();
                 sb.append(methodDescription2);
-                C5553.m10819(sb, " does not accept ", arrayList.size(), " arguments");
+                C5553.m10820(sb, " does not accept ", arrayList.size(), " arguments");
                 return null;
             }
             Iterator<?> it2 = parameters.iterator();
@@ -159,7 +159,7 @@ public class MethodCall implements Implementation.Composable {
         try {
             return invoke(Callable.class.getMethod("call", null)).on(callable, (Class<? super Callable<?>>) Callable.class).withAssigner(Assigner.DEFAULT, Assigner.Typing.DYNAMIC);
         } catch (NoSuchMethodException e) {
-            C8890.m14523("Could not locate Callable::call method", e);
+            C8796.m14449("Could not locate Callable::call method", e);
             return null;
         }
     }
@@ -168,7 +168,7 @@ public class MethodCall implements Implementation.Composable {
         if (methodDescription.isConstructor()) {
             return new MethodCall(new MethodLocator.ForExplicitMethod(methodDescription), TargetHandler.ForConstructingInvocation.Factory.INSTANCE, Collections.EMPTY_LIST, MethodInvoker.ForContextualInvocation.Factory.INSTANCE, TerminationHandler.Simple.RETURNING, Assigner.DEFAULT, Assigner.Typing.STATIC);
         }
-        C5880.m11230(AbstractC2442.m4562("Not a constructor: ", methodDescription));
+        C5919.m11249(AbstractC2442.m4562("Not a constructor: ", methodDescription));
         return null;
     }
 
@@ -188,7 +188,7 @@ public class MethodCall implements Implementation.Composable {
         try {
             return invoke(Runnable.class.getMethod("run", null)).on(runnable, (Class<? super Runnable>) Runnable.class).withAssigner(Assigner.DEFAULT, Assigner.Typing.DYNAMIC);
         } catch (NoSuchMethodException e) {
-            C8890.m14523("Could not locate Runnable::run method", e);
+            C8796.m14449("Could not locate Runnable::run method", e);
             return null;
         }
     }
@@ -247,7 +247,7 @@ public class MethodCall implements Implementation.Composable {
         ArrayList arrayList = new ArrayList(iArr.length);
         for (int i : iArr) {
             if (i < 0) {
-                C5880.m11230(AbstractC6133.m11556(i, "Negative index: "));
+                C5919.m11249(AbstractC6136.m11556(i, "Negative index: "));
                 return null;
             }
             arrayList.add(new ArgumentLoader.ForMethodParameter.Factory(i));
@@ -261,18 +261,18 @@ public class MethodCall implements Implementation.Composable {
 
     public MethodCall withArgumentArrayElements(int i, int i2, int i3) {
         if (i < 0) {
-            C5880.m11230(AbstractC6133.m11556(i, "A parameter index cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i, "A parameter index cannot be negative: "));
             return null;
         }
         if (i2 < 0) {
-            C5880.m11230(AbstractC6133.m11556(i2, "An array index cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i2, "An array index cannot be negative: "));
             return null;
         }
         if (i3 == 0) {
             return this;
         }
         if (i3 < 0) {
-            C5880.m11230(AbstractC6133.m11556(i3, "Size cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i3, "Size cannot be negative: "));
             return null;
         }
         ArrayList arrayList = new ArrayList(i3);
@@ -316,25 +316,25 @@ public class MethodCall implements Implementation.Composable {
         return with(ArgumentLoader.ForThisReference.Factory.INSTANCE);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface ArgumentLoader {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ArgumentProvider {
             List<ArgumentLoader> resolve(MethodDescription methodDescription, MethodDescription methodDescription2);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory extends InstrumentedType.Prepareable {
             ArgumentProvider make(Implementation.Target target);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForInstance implements ArgumentLoader, ArgumentProvider {
             private final FieldDescription fieldDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private static final String FIELD_PREFIX = "methodCall";
@@ -401,7 +401,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodCall implements ArgumentLoader {
             private final Appender appender;
@@ -409,7 +409,7 @@ public class MethodCall implements Implementation.Composable {
             private final MethodDescription methodDescription;
             private final TargetHandler.Resolved targetHandler;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ArgumentProvider implements ArgumentProvider {
                 private final Appender appender;
@@ -437,7 +437,7 @@ public class MethodCall implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final MethodCall methodCall;
@@ -508,7 +508,7 @@ public class MethodCall implements Implementation.Composable {
 
         StackManipulation toStackManipulation(ParameterDescription parameterDescription, Assigner assigner, Assigner.Typing typing);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForStackManipulation implements ArgumentLoader, ArgumentProvider, Factory {
             private final StackManipulation stackManipulation;
@@ -554,7 +554,7 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb = new StringBuilder("Cannot assign ");
                 sb.append(parameterDescription);
-                C5553.m10823(sb, " to ", this.typeDefinition);
+                C5553.m10824(sb, " to ", this.typeDefinition);
                 return null;
             }
 
@@ -574,13 +574,13 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForField implements ArgumentLoader {
             private final FieldDescription fieldDescription;
             private final MethodDescription instrumentedMethod;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ArgumentProvider implements ArgumentProvider {
                 private final FieldDescription fieldDescription;
@@ -631,7 +631,7 @@ public class MethodCall implements Implementation.Composable {
                 if (!this.fieldDescription.isStatic() && this.instrumentedMethod.isStatic()) {
                     StringBuilder sb = new StringBuilder("Cannot access non-static ");
                     sb.append(this.fieldDescription);
-                    C5553.m10823(sb, " from ", this.instrumentedMethod);
+                    C5553.m10824(sb, " from ", this.instrumentedMethod);
                     return null;
                 }
                 StackManipulation.Compound compound = new StackManipulation.Compound(this.fieldDescription.isStatic() ? StackManipulation.Trivial.INSTANCE : MethodVariableAccess.loadThis(), FieldAccess.forField(this.fieldDescription).read(), assigner.assign(this.fieldDescription.getType(), parameterDescription.getType(), typing));
@@ -642,7 +642,7 @@ public class MethodCall implements Implementation.Composable {
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final FieldLocator.Factory fieldLocatorFactory;
@@ -665,7 +665,7 @@ public class MethodCall implements Implementation.Composable {
                 }
 
                 public int hashCode() {
-                    return this.fieldLocatorFactory.hashCode() + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name);
+                    return this.fieldLocatorFactory.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
                 }
 
                 @Override // net.bytebuddy.implementation.MethodCall.ArgumentLoader.Factory
@@ -685,7 +685,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForInstrumentedType implements ArgumentLoader, ArgumentProvider {
             private final TypeDescription instrumentedType;
@@ -716,11 +716,11 @@ public class MethodCall implements Implementation.Composable {
                 if (compound.isValid()) {
                     return compound;
                 }
-                C8173.m13643(parameterDescription, "Cannot assign Class value to ");
+                C7546.m12745(parameterDescription, "Cannot assign Class value to ");
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -736,7 +736,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodParameter implements ArgumentLoader {
             private final int index;
@@ -773,11 +773,11 @@ public class MethodCall implements Implementation.Composable {
                 sb.append(parameterDescription2);
                 sb.append(" to ");
                 sb.append(parameterDescription);
-                C5553.m10823(sb, " for ", this.instrumentedMethod);
+                C5553.m10824(sb, " for ", this.instrumentedMethod);
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory, ArgumentProvider {
                 private final int index;
@@ -804,7 +804,7 @@ public class MethodCall implements Implementation.Composable {
                     }
                     StringBuilder sb = new StringBuilder();
                     sb.append(methodDescription);
-                    C5553.m10820(sb, " does not have a parameter with index ", this.index, methodDescription.getParameters().size());
+                    C5553.m10821(sb, " does not have a parameter with index ", this.index, methodDescription.getParameters().size());
                     return null;
                 }
 
@@ -819,7 +819,7 @@ public class MethodCall implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum OfInstrumentedMethod implements Factory, ArgumentProvider {
                 INSTANCE;
 
@@ -845,7 +845,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodParameterArray implements ArgumentLoader {
             private final ParameterList<?> parameters;
@@ -872,7 +872,7 @@ public class MethodCall implements Implementation.Composable {
                     componentType = TypeDescription.Generic.OfNonGenericType.ForLoadedType.of(Object.class);
                 } else {
                     if (!parameterDescription.getType().isArray()) {
-                        C8173.m13643(parameterDescription, "Cannot set method parameter array for non-array type: ");
+                        C7546.m12745(parameterDescription, "Cannot set method parameter array for non-array type: ");
                         return null;
                     }
                     componentType = parameterDescription.getType().getComponentType();
@@ -883,7 +883,7 @@ public class MethodCall implements Implementation.Composable {
                     ParameterDescription parameterDescription2 = (ParameterDescription) it.next();
                     StackManipulation.Compound compound = new StackManipulation.Compound(MethodVariableAccess.load(parameterDescription2), assigner.assign(parameterDescription2.getType(), componentType, typing));
                     if (!compound.isValid()) {
-                        C5553.m10829("Cannot assign ", parameterDescription2, " to ", componentType);
+                        C5553.m10830("Cannot assign ", parameterDescription2, " to ", componentType);
                         return null;
                     }
                     arrayList.add(compound);
@@ -891,7 +891,7 @@ public class MethodCall implements Implementation.Composable {
                 return new StackManipulation.Compound(ArrayFactory.forType(componentType).withValues(arrayList));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum ForInstrumentedMethod implements Factory, ArgumentProvider {
                 INSTANCE;
 
@@ -912,7 +912,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodParameterArrayElement implements ArgumentLoader {
             private final int index;
@@ -948,7 +948,7 @@ public class MethodCall implements Implementation.Composable {
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfInvokedMethod implements Factory, ArgumentProvider {
                 private final int index;
@@ -973,13 +973,13 @@ public class MethodCall implements Implementation.Composable {
                     if (methodDescription.getParameters().size() <= this.index) {
                         StringBuilder sb = new StringBuilder();
                         sb.append(methodDescription);
-                        C5553.m10820(sb, " does not declare a parameter with index ", this.index, methodDescription.getParameters().size());
+                        C5553.m10821(sb, " does not declare a parameter with index ", this.index, methodDescription.getParameters().size());
                         return null;
                     }
                     if (!((ParameterDescription) methodDescription.getParameters().get(this.index)).getType().isArray()) {
                         StringBuilder sb2 = new StringBuilder("Cannot access an item from non-array parameter ");
                         sb2.append(methodDescription.getParameters().get(this.index));
-                        C5553.m10828(sb2, " at index ", this.index);
+                        C5553.m10829(sb2, " at index ", this.index);
                         return null;
                     }
                     ArrayList arrayList = new ArrayList(methodDescription2.getParameters().size());
@@ -1000,7 +1000,7 @@ public class MethodCall implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfParameter implements Factory, ArgumentProvider {
                 private final int arrayIndex;
@@ -1031,7 +1031,7 @@ public class MethodCall implements Implementation.Composable {
                     if (methodDescription.getParameters().size() <= this.index) {
                         StringBuilder sb = new StringBuilder();
                         sb.append(methodDescription);
-                        C5553.m10820(sb, " does not declare a parameter with index ", this.index, methodDescription.getParameters().size());
+                        C5553.m10821(sb, " does not declare a parameter with index ", this.index, methodDescription.getParameters().size());
                         return null;
                     }
                     if (((ParameterDescription) methodDescription.getParameters().get(this.index)).getType().isArray()) {
@@ -1039,7 +1039,7 @@ public class MethodCall implements Implementation.Composable {
                     }
                     StringBuilder sb2 = new StringBuilder("Cannot access an item from non-array parameter ");
                     sb2.append(methodDescription.getParameters().get(this.index));
-                    C5553.m10828(sb2, " at index ", this.index);
+                    C5553.m10829(sb2, " at index ", this.index);
                     return null;
                 }
 
@@ -1055,7 +1055,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForThisReference implements ArgumentLoader, ArgumentProvider {
             private final TypeDescription instrumentedType;
@@ -1080,7 +1080,7 @@ public class MethodCall implements Implementation.Composable {
                 if (!methodDescription.isStatic()) {
                     return Collections.singletonList(this);
                 }
-                C5553.m10821(methodDescription, " is static and cannot supply an invoker instance");
+                C5553.m10822(methodDescription, " is static and cannot supply an invoker instance");
                 return null;
             }
 
@@ -1094,7 +1094,7 @@ public class MethodCall implements Implementation.Composable {
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1110,7 +1110,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForNullConstant implements ArgumentLoader, ArgumentProvider, Factory {
             INSTANCE;
 
@@ -1124,7 +1124,7 @@ public class MethodCall implements Implementation.Composable {
                 if (!parameterDescription.getType().isPrimitive()) {
                     return NullConstant.INSTANCE;
                 }
-                C8173.m13643(parameterDescription, "Cannot assign null to ");
+                C7546.m12745(parameterDescription, "Cannot assign null to ");
                 return null;
             }
 
@@ -1160,12 +1160,12 @@ public class MethodCall implements Implementation.Composable {
         return new WithoutSpecifiedTarget(factory);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class FieldSetting implements Implementation.Composable {
         private final MethodCall methodCall;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Appender implements ByteCodeAppender {
             INSTANCE;
 
@@ -1174,7 +1174,7 @@ public class MethodCall implements Implementation.Composable {
                 if (methodDescription.getReturnType().represents(Void.TYPE)) {
                     return new ByteCodeAppender.Size(MethodReturn.VOID.apply(methodVisitor, context).getMaximalSize(), methodDescription.getStackSize());
                 }
-                C5553.m10825(methodDescription, "Instrumented method ", " does not return void for field setting method call");
+                C5553.m10826(methodDescription, "Instrumented method ", " does not return void for field setting method call");
                 return null;
             }
         }
@@ -1219,20 +1219,20 @@ public class MethodCall implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodInvoker {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             MethodInvoker make(TypeDescription typeDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForContextualInvocation implements MethodInvoker {
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1264,17 +1264,17 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb = new StringBuilder("Cannot invoke ");
                 sb.append(methodDescription);
-                C5553.m10823(sb, " on ", this.instrumentedType);
+                C5553.m10824(sb, " on ", this.instrumentedType);
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForDefaultMethodInvocation implements MethodInvoker {
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1304,7 +1304,7 @@ public class MethodCall implements Implementation.Composable {
                 if (!methodDescription.isInvokableOn(this.instrumentedType)) {
                     StringBuilder sb = new StringBuilder("Cannot invoke ");
                     sb.append(methodDescription);
-                    C5553.m10823(sb, " as default method of ", this.instrumentedType);
+                    C5553.m10824(sb, " as default method of ", this.instrumentedType);
                     return null;
                 }
                 Implementation.SpecialMethodInvocation specialMethodInvocationWithCheckedCompatibilityTo = target.invokeDefault(methodDescription.asSignatureToken(), methodDescription.getDeclaringType().asErasure()).withCheckedCompatibilityTo(methodDescription.asTypeToken());
@@ -1313,17 +1313,17 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot invoke ");
                 sb2.append(methodDescription);
-                C5553.m10823(sb2, " on ", this.instrumentedType);
+                C5553.m10824(sb2, " on ", this.instrumentedType);
                 return null;
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForSuperMethodInvocation implements MethodInvoker {
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1332,7 +1332,7 @@ public class MethodCall implements Implementation.Composable {
                     if (typeDescription.getSuperClass() != null) {
                         return new ForSuperMethodInvocation(typeDescription);
                     }
-                    C5880.m11233(AbstractC2442.m4566("Cannot invoke super method for ", typeDescription));
+                    C5919.m11250(AbstractC2442.m4566("Cannot invoke super method for ", typeDescription));
                     return null;
                 }
             }
@@ -1357,26 +1357,26 @@ public class MethodCall implements Implementation.Composable {
                 if (!methodDescription.isInvokableOn(target.getOriginType().asErasure())) {
                     StringBuilder sb = new StringBuilder("Cannot invoke ");
                     sb.append(methodDescription);
-                    C5553.m10823(sb, " as super method of ", this.instrumentedType);
+                    C5553.m10824(sb, " as super method of ", this.instrumentedType);
                     return null;
                 }
                 Implementation.SpecialMethodInvocation specialMethodInvocationWithCheckedCompatibilityTo = target.invokeDominant(methodDescription.asSignatureToken()).withCheckedCompatibilityTo(methodDescription.asTypeToken());
                 if (specialMethodInvocationWithCheckedCompatibilityTo.isValid()) {
                     return specialMethodInvocationWithCheckedCompatibilityTo;
                 }
-                C5553.m10825(methodDescription, "Cannot invoke ", " as a super method");
+                C5553.m10826(methodDescription, "Cannot invoke ", " as a super method");
                 return null;
             }
         }
 
         StackManipulation toStackManipulation(MethodDescription methodDescription, Implementation.Target target);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForVirtualInvocation implements MethodInvoker {
             private final TypeDescription typeDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final TypeDescription typeDescription;
@@ -1403,7 +1403,7 @@ public class MethodCall implements Implementation.Composable {
                     if (zIsAccessibleTo) {
                         return new ForVirtualInvocation(typeDescription2);
                     }
-                    C5553.m10815(typeDescription2, " is not accessible to ", typeDescription);
+                    C5553.m10816(typeDescription2, " is not accessible to ", typeDescription);
                     return null;
                 }
             }
@@ -1430,11 +1430,11 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb = new StringBuilder("Cannot invoke ");
                 sb.append(methodDescription);
-                C5553.m10823(sb, " on ", this.typeDescription);
+                C5553.m10824(sb, " on ", this.typeDescription);
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum WithImplicitType implements MethodInvoker, Factory {
                 INSTANCE;
 
@@ -1443,7 +1443,7 @@ public class MethodCall implements Implementation.Composable {
                     if (methodDescription.isAccessibleTo(target.getInstrumentedType()) && methodDescription.isVirtual()) {
                         return MethodInvocation.invoke(methodDescription);
                     }
-                    C5553.m10825(methodDescription, "Cannot invoke ", " virtually");
+                    C5553.m10826(methodDescription, "Cannot invoke ", " virtually");
                     return null;
                 }
 
@@ -1455,20 +1455,20 @@ public class MethodCall implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface TargetHandler {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory extends InstrumentedType.Prepareable {
             TargetHandler make(Implementation.Target target);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodCall implements TargetHandler {
             private final Appender appender;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final MethodCall methodCall;
@@ -1501,7 +1501,7 @@ public class MethodCall implements Implementation.Composable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved implements Resolved {
                 private final Appender appender;
@@ -1579,7 +1579,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Resolved {
             TypeDescription getTypeDescription();
 
@@ -1588,7 +1588,7 @@ public class MethodCall implements Implementation.Composable {
 
         Resolved resolve(MethodDescription methodDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForConstructingInvocation implements TargetHandler, Resolved {
             private final TypeDescription instrumentedType;
@@ -1618,7 +1618,7 @@ public class MethodCall implements Implementation.Composable {
                 return new StackManipulation.Compound(TypeCreation.of(methodDescription.getDeclaringType().asErasure()), Duplication.SINGLE);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1639,15 +1639,15 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForField implements TargetHandler, Resolved {
             private final FieldDescription fieldDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Location {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForExplicitField implements Location {
                     private final FieldDescription fieldDescription;
@@ -1673,7 +1673,7 @@ public class MethodCall implements Implementation.Composable {
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForImplicitField implements Location {
                     private final FieldLocator.Factory fieldLocatorFactory;
@@ -1696,7 +1696,7 @@ public class MethodCall implements Implementation.Composable {
                     }
 
                     public int hashCode() {
-                        return this.fieldLocatorFactory.hashCode() + AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.name);
+                        return this.fieldLocatorFactory.hashCode() + AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.name);
                     }
 
                     @Override // net.bytebuddy.implementation.MethodCall.TargetHandler.ForField.Location
@@ -1738,7 +1738,7 @@ public class MethodCall implements Implementation.Composable {
                 if (!methodDescription.isMethod() || !methodDescription.isVirtual() || !methodDescription.isVisibleTo(this.fieldDescription.getType().asErasure())) {
                     StringBuilder sb = new StringBuilder("Cannot invoke ");
                     sb.append(methodDescription);
-                    C5553.m10823(sb, " on ", this.fieldDescription);
+                    C5553.m10824(sb, " on ", this.fieldDescription);
                     return null;
                 }
                 StackManipulation stackManipulationAssign = assigner.assign(this.fieldDescription.getType(), methodDescription.getDeclaringType().asGenericType(), typing);
@@ -1747,11 +1747,11 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb2 = new StringBuilder("Cannot invoke ");
                 sb2.append(methodDescription);
-                C5553.m10823(sb2, " on ", this.fieldDescription);
+                C5553.m10824(sb2, " on ", this.fieldDescription);
                 return null;
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final Location location;
@@ -1779,7 +1779,7 @@ public class MethodCall implements Implementation.Composable {
                     }
                     StringBuilder sb = new StringBuilder("Cannot access ");
                     sb.append(fieldDescriptionResolve);
-                    C5553.m10823(sb, " from ", target.getInstrumentedType());
+                    C5553.m10824(sb, " from ", target.getInstrumentedType());
                     return null;
                 }
 
@@ -1795,12 +1795,12 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForSelfOrStaticInvocation implements TargetHandler {
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved implements Resolved {
                 private final MethodDescription instrumentedMethod;
@@ -1836,7 +1836,7 @@ public class MethodCall implements Implementation.Composable {
                     if (this.instrumentedMethod.isStatic() && !methodDescription.isStatic() && !methodDescription.isConstructor()) {
                         StringBuilder sb = new StringBuilder("Cannot invoke ");
                         sb.append(methodDescription);
-                        C5553.m10823(sb, " from ", this.instrumentedMethod);
+                        C5553.m10824(sb, " from ", this.instrumentedMethod);
                         return null;
                     }
                     if (!methodDescription.isConstructor() || (this.instrumentedMethod.isConstructor() && (this.instrumentedType.equals(methodDescription.getDeclaringType().asErasure()) || (this.instrumentedType.getSuperClass() != null && this.instrumentedType.getSuperClass().asErasure().equals(methodDescription.getDeclaringType().asErasure()))))) {
@@ -1849,7 +1849,7 @@ public class MethodCall implements Implementation.Composable {
                     sb2.append(methodDescription);
                     sb2.append(" from ");
                     sb2.append(this.instrumentedMethod);
-                    C5553.m10823(sb2, " in ", this.instrumentedType);
+                    C5553.m10824(sb2, " in ", this.instrumentedType);
                     return null;
                 }
             }
@@ -1874,7 +1874,7 @@ public class MethodCall implements Implementation.Composable {
                 return new Resolved(this.instrumentedType, methodDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Factory implements Factory {
                 INSTANCE;
 
@@ -1890,12 +1890,12 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForMethodParameter implements TargetHandler, Factory {
             private final int index;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Resolved implements Resolved {
                 private final ParameterDescription parameterDescription;
@@ -1928,7 +1928,7 @@ public class MethodCall implements Implementation.Composable {
                     }
                     StringBuilder sb = new StringBuilder("Cannot invoke ");
                     sb.append(methodDescription);
-                    C5553.m10823(sb, " on ", this.parameterDescription.getType());
+                    C5553.m10824(sb, " on ", this.parameterDescription.getType());
                     return null;
                 }
             }
@@ -1972,12 +1972,12 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForValue implements TargetHandler, Resolved {
             private final FieldDescription.InDefinedShape fieldDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private static final String FIELD_PREFIX = "invocationTarget";
@@ -2047,7 +2047,7 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb = new StringBuilder("Cannot invoke ");
                 sb.append(methodDescription);
-                C5553.m10823(sb, " on ", this.fieldDescription);
+                C5553.m10824(sb, " on ", this.fieldDescription);
                 return null;
             }
 
@@ -2057,7 +2057,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Simple implements TargetHandler, Factory, Resolved {
             private final StackManipulation stackManipulation;
@@ -2110,7 +2110,7 @@ public class MethodCall implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class WithoutSpecifiedTarget extends MethodCall {
         public WithoutSpecifiedTarget(MethodLocator.Factory factory) {
             super(factory, TargetHandler.ForSelfOrStaticInvocation.Factory.INSTANCE, Collections.EMPTY_LIST, MethodInvoker.ForContextualInvocation.Factory.INSTANCE, TerminationHandler.Simple.RETURNING, Assigner.DEFAULT, Assigner.Typing.STATIC);
@@ -2124,7 +2124,7 @@ public class MethodCall implements Implementation.Composable {
             if (i >= 0) {
                 return new MethodCall(this.methodLocator, new TargetHandler.ForMethodParameter(i), this.argumentLoaders, MethodInvoker.ForVirtualInvocation.WithImplicitType.INSTANCE, this.terminationHandler, this.assigner, this.typing);
             }
-            C5880.m11230(AbstractC6133.m11556(i, "An argument index cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i, "An argument index cannot be negative: "));
             return null;
         }
 
@@ -2169,22 +2169,22 @@ public class MethodCall implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface MethodLocator {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             MethodLocator make(TypeDescription typeDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForElementMatcher implements MethodLocator {
             private final TypeDescription instrumentedType;
             private final ElementMatcher<? super MethodDescription> matcher;
             private final MethodGraph.Compiler methodGraphCompiler;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Factory implements Factory {
                 private final ElementMatcher<? super MethodDescription> matcher;
@@ -2259,7 +2259,7 @@ public class MethodCall implements Implementation.Composable {
 
         MethodDescription resolve(TypeDescription typeDescription, MethodDescription methodDescription);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ForExplicitMethod implements MethodLocator, Factory {
             private final MethodDescription methodDescription;
@@ -2290,7 +2290,7 @@ public class MethodCall implements Implementation.Composable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum ForInstrumentedMethod implements MethodLocator, Factory {
             INSTANCE;
 
@@ -2306,20 +2306,20 @@ public class MethodCall implements Implementation.Composable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface TerminationHandler {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Factory {
             TerminationHandler make(TypeDescription typeDescription);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class FieldSetting implements TerminationHandler {
             private final FieldDescription fieldDescription;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements Factory {
                 private final FieldDescription fieldDescription;
@@ -2350,12 +2350,12 @@ public class MethodCall implements Implementation.Composable {
                     if (zIsVisibleTo) {
                         return new FieldSetting(fieldDescription);
                     }
-                    C5553.m10829("Cannot access ", fieldDescription, " from ", typeDescription);
+                    C5553.m10830("Cannot access ", fieldDescription, " from ", typeDescription);
                     return null;
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Implicit implements Factory {
                 private final ElementMatcher<? super FieldDescription> matcher;
@@ -2384,12 +2384,12 @@ public class MethodCall implements Implementation.Composable {
                             return new FieldSetting((FieldDescription) fieldListFilter.getOnly());
                         }
                         if (fieldListFilter.size() == 2) {
-                            C5553.m10808(this.matcher, " is ambiguous and resolved: ", fieldListFilter);
+                            C5553.m10809(this.matcher, " is ambiguous and resolved: ", fieldListFilter);
                             return null;
                         }
                         superClass = superClass.getSuperClass();
                     } while (superClass != null);
-                    C5553.m10808(this.matcher, " does not locate any accessible fields for ", typeDescription);
+                    C5553.m10809(this.matcher, " does not locate any accessible fields for ", typeDescription);
                     return null;
                 }
             }
@@ -2422,7 +2422,7 @@ public class MethodCall implements Implementation.Composable {
                 }
                 StringBuilder sb = new StringBuilder("Cannot assign result of ");
                 sb.append(methodDescription);
-                C5553.m10823(sb, " to ", this.fieldDescription);
+                C5553.m10824(sb, " to ", this.fieldDescription);
                 return null;
             }
         }
@@ -2431,7 +2431,7 @@ public class MethodCall implements Implementation.Composable {
 
         StackManipulation toStackManipulation(MethodDescription methodDescription, MethodDescription methodDescription2, Assigner assigner, Assigner.Typing typing);
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum Simple implements TerminationHandler, Factory {
             RETURNING { // from class: net.bytebuddy.implementation.MethodCall.TerminationHandler.Simple.1
                 @Override // net.bytebuddy.implementation.MethodCall.TerminationHandler
@@ -2542,7 +2542,7 @@ public class MethodCall implements Implementation.Composable {
         if (i >= 0) {
             return with(new ArgumentLoader.ForMethodParameterArrayElement.OfInvokedMethod(i));
         }
-        C5880.m11230(AbstractC6133.m11556(i, "A parameter index cannot be negative: "));
+        C5919.m11249(AbstractC6136.m11556(i, "A parameter index cannot be negative: "));
         return null;
     }
 }

@@ -6,9 +6,9 @@ import com.google.protobuf.DescriptorProtos$FieldOptions;
 import com.google.protobuf.GeneratedMessage;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessage implements InterfaceC3504 {
     private static final DescriptorProtos$FieldDescriptorProto DEFAULT_INSTANCE;
@@ -530,7 +530,7 @@ public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessag
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.DescriptorProtos$FieldDescriptorProto$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class C3275 extends GeneratedMessage.AbstractC3304 implements InterfaceC3504 {
         private int bitField0_;
         private Object defaultValue_;
@@ -1355,7 +1355,7 @@ public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessag
         return (DescriptorProtos$FieldDescriptorProto) ((AbstractC3527) PARSER).m7767(byteString, c3696);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Label implements InterfaceC3380 {
         LABEL_OPTIONAL(1),
         LABEL_REPEATED(3),
@@ -1403,7 +1403,7 @@ public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessag
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 
@@ -1427,7 +1427,7 @@ public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessag
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Type implements InterfaceC3380 {
         TYPE_DOUBLE(1),
         TYPE_FLOAT(2),
@@ -1535,7 +1535,7 @@ public final class DescriptorProtos$FieldDescriptorProto extends GeneratedMessag
             if (c3663.f11379 == getDescriptor()) {
                 return VALUES[c3663.f11380];
             }
-            C5880.m11230("EnumValueDescriptor is not for this type.");
+            C5919.m11249("EnumValueDescriptor is not for this type.");
             return null;
         }
 

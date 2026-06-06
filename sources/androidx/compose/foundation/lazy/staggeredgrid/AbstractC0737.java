@@ -6,11 +6,11 @@ import androidx.compose.foundation.lazy.layout.C0678;
 import kotlin.collections.EmptyList;
 import kotlin.coroutines.EmptyCoroutineContext;
 import kotlinx.coroutines.AbstractC5398;
-import p033.AbstractC6321;
-import p305.C8628;
+import p033.AbstractC6325;
+import p305.C8631;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.staggeredgrid.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0737 {
 
@@ -19,6 +19,6 @@ public abstract class AbstractC0737 {
 
     static {
         int[] iArr = new int[0];
-        f2087 = new C0738(iArr, iArr, 0.0f, new C0740(2), false, new C8628(iArr, iArr), new C0113(new C0678(), 12), AbstractC6321.m11854(), EmptyList.INSTANCE, AbstractC5398.m10485(EmptyCoroutineContext.INSTANCE));
+        f2087 = new C0738(iArr, iArr, 0.0f, new C0740(2), false, new C8631(iArr, iArr), new C0113(new C0678(), 12), AbstractC6325.m11859(), EmptyList.INSTANCE, AbstractC5398.m10485(EmptyCoroutineContext.INSTANCE));
     }
 }

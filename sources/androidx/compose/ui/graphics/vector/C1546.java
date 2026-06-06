@@ -13,10 +13,10 @@ import java.util.ArrayList;
 import java.util.List;
 import kotlin.C5175;
 import kotlin.collections.EmptyList;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1546 extends AbstractC1532 {
 
@@ -42,7 +42,7 @@ public final class C1546 extends AbstractC1532 {
     public float f4529;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public InterfaceC6554 f4530;
+    public InterfaceC6557 f4530;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final ArrayList f4517 = new ArrayList();
@@ -60,20 +60,20 @@ public final class C1546 extends AbstractC1532 {
     public boolean f4527 = true;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final InterfaceC6554 f4531 = new InterfaceC6554() { // from class: androidx.compose.ui.graphics.vector.GroupComponent$wrappedListener$1
+    public final InterfaceC6557 f4531 = new InterfaceC6557() { // from class: androidx.compose.ui.graphics.vector.GroupComponent$wrappedListener$1
         {
             super(1);
         }
 
         public final void invoke(AbstractC1532 abstractC1532) {
             this.this$0.m2816(abstractC1532);
-            InterfaceC6554 interfaceC6554 = this.this$0.f4530;
-            if (interfaceC6554 != null) {
-                interfaceC6554.invoke(abstractC1532);
+            InterfaceC6557 interfaceC6557 = this.this$0.f4530;
+            if (interfaceC6557 != null) {
+                interfaceC6557.invoke(abstractC1532);
             }
         }
 
-        @Override // p052.InterfaceC6554
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
             invoke((AbstractC1532) obj);
             return C5175.f14739;
@@ -138,13 +138,13 @@ public final class C1546 extends AbstractC1532 {
 
     @Override // androidx.compose.ui.graphics.vector.AbstractC1532
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final void mo2809(InterfaceC6554 interfaceC6554) {
-        this.f4530 = interfaceC6554;
+    public final void mo2809(InterfaceC6557 interfaceC6557) {
+        this.f4530 = interfaceC6557;
     }
 
     @Override // androidx.compose.ui.graphics.vector.AbstractC1532
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final InterfaceC6554 mo2811() {
+    public final InterfaceC6557 mo2811() {
         return this.f4530;
     }
 

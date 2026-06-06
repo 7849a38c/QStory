@@ -12,12 +12,12 @@ import java.time.OffsetTime;
 import java.time.ZoneId;
 import java.time.ZonedDateTime;
 import java.time.format.DateTimeFormatter;
-import p278.AbstractC8360;
+import p278.AbstractC8363;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子兰哲世苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2701 extends AbstractC8360 implements InterfaceC2787 {
+public final class C2701 extends AbstractC8363 implements InterfaceC2787 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public static final C2701 f8200 = new C2701(null, null);
@@ -27,7 +27,7 @@ public final class C2701 extends AbstractC8360 implements InterfaceC2787 {
     public final Object mo5418(AbstractC2898 abstractC2898, Type type, Object obj, long j) {
         C2942 c2942 = abstractC2898.f9199;
         boolean zMo6135 = abstractC2898.mo6135();
-        boolean z = this.f23068;
+        boolean z = this.f23070;
         if (zMo6135) {
             long jMo6164 = abstractC2898.mo6164();
             if (z) {
@@ -42,12 +42,12 @@ public final class C2701 extends AbstractC8360 implements InterfaceC2787 {
         if (abstractC2898.mo6073()) {
             return null;
         }
-        if (this.f23069 == null) {
+        if (this.f23071 == null) {
             return abstractC2898.mo6142();
         }
         String strMo6139 = abstractC2898.mo6139();
         ZoneId zoneIdM63512 = c2942.m6351();
-        if (this.f23067 || z) {
+        if (this.f23069 || z) {
             long j2 = Long.parseLong(strMo6139);
             if (z) {
                 j2 *= 1000;
@@ -56,15 +56,15 @@ public final class C2701 extends AbstractC8360 implements InterfaceC2787 {
             return OffsetDateTime.of(LocalDateTime.ofInstant(instantOfEpochMilli2, zoneIdM63512), zoneIdM63512.getRules().getOffset(instantOfEpochMilli2)).toOffsetTime();
         }
         abstractC2898.m6061();
-        DateTimeFormatter dateTimeFormatterM13849 = m13849();
-        if (!this.f23075) {
-            LocalDateTime localDateTimeOf = LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13849), LocalTime.MIN);
+        DateTimeFormatter dateTimeFormatterM13851 = m13851();
+        if (!this.f23077) {
+            LocalDateTime localDateTimeOf = LocalDateTime.of(LocalDate.parse(strMo6139, dateTimeFormatterM13851), LocalTime.MIN);
             return OffsetDateTime.of(localDateTimeOf, zoneIdM63512.getRules().getOffset(localDateTimeOf)).toOffsetTime();
         }
-        if (!this.f23065) {
-            return ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13849), zoneIdM63512).toOffsetDateTime().toOffsetTime();
+        if (!this.f23067) {
+            return ZonedDateTime.of(LocalDate.of(1970, 1, 1), LocalTime.parse(strMo6139, dateTimeFormatterM13851), zoneIdM63512).toOffsetDateTime().toOffsetTime();
         }
-        LocalDateTime localDateTime = LocalDateTime.parse(strMo6139, dateTimeFormatterM13849);
+        LocalDateTime localDateTime = LocalDateTime.parse(strMo6139, dateTimeFormatterM13851);
         return OffsetDateTime.of(localDateTime, zoneIdM63512.getRules().getOffset(localDateTime)).toOffsetTime();
     }
 

@@ -28,24 +28,24 @@ import java.io.IOException;
 import java.lang.ref.WeakReference;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
-import p251.AbstractC8170;
-import p305.C8628;
-import p305.C8633;
-import p305.C8641;
-import p305.C8643;
-import p305.C8645;
+import p251.AbstractC8174;
+import p305.C8631;
+import p305.C8636;
+import p305.C8644;
+import p305.C8646;
 import p305.C8648;
-import p305.InterfaceC8640;
-import p309.C8657;
-import p309.C8658;
-import p314.AbstractC8666;
+import p305.C8651;
+import p305.InterfaceC8643;
+import p309.C8660;
+import p309.C8661;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class FocusRingDrawable extends DrawableWrapper {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public C8657 f10390;
+    public C8660 f10390;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public boolean f10391;
@@ -78,7 +78,7 @@ public class FocusRingDrawable extends DrawableWrapper {
     public final Matrix f10400;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final C8643 f10401;
+    public final C8646 f10401;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final RectF f10402;
@@ -99,9 +99,9 @@ public class FocusRingDrawable extends DrawableWrapper {
     public static final OvershootInterpolator f10387 = new OvershootInterpolator(4.0f);
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public static final C8658 f10386 = new C8658("interpolation");
+    public static final C8661 f10386 = new C8661("interpolation");
 
-    private FocusRingDrawable(C8657 c8657, Resources resources) {
+    private FocusRingDrawable(C8660 c8660, Resources resources) {
         super(null);
         Paint paint = new Paint(1);
         this.f10404 = paint;
@@ -110,22 +110,22 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f10397 = new Path();
         this.f10396 = new Path();
         this.f10400 = new Matrix();
-        this.f10401 = C8643.m14295();
+        this.f10401 = C8646.m14297();
         this.f10399 = -1.0f;
         this.f10394 = 1.0f;
         this.f10392 = false;
         this.f10391 = false;
-        C8657 c86572 = new C8657(c8657);
-        this.f10390 = c86572;
-        Drawable.ConstantState constantState = c86572.f24365;
+        C8660 c86602 = new C8660(c8660);
+        this.f10390 = c86602;
+        Drawable.ConstantState constantState = c86602.f24367;
         if (constantState != null) {
             setDrawable(resources != null ? constantState.newDrawable(resources) : constantState.newDrawable());
         }
         paint.setStyle(Paint.Style.STROKE);
-        if (Float.isNaN(this.f10390.f24383)) {
+        if (Float.isNaN(this.f10390.f24385)) {
             return;
         }
-        paint.setStrokeWidth(this.f10390.f24383);
+        paint.setStrokeWidth(this.f10390.f24385);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -151,13 +151,13 @@ public class FocusRingDrawable extends DrawableWrapper {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static FocusRingDrawable m7162(Context context, LayerDrawable layerDrawable, C8648 c8648) {
-        if (!AbstractC8170.m13584(context.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.focusRingsEnabled, false)) {
+    public static FocusRingDrawable m7162(Context context, LayerDrawable layerDrawable, C8651 c8651) {
+        if (!AbstractC8174.m13596(context.getTheme(), com.davemorrissey.labs.subscaleview.R.attr.focusRingsEnabled, false)) {
             return null;
         }
         FocusRingDrawable focusRingDrawable = new FocusRingDrawable(context, f10389);
-        if (c8648 != null) {
-            focusRingDrawable.f10398 = new WeakReference(c8648);
+        if (c8651 != null) {
+            focusRingDrawable.f10398 = new WeakReference(c8651);
         }
         layerDrawable.addLayer(focusRingDrawable);
         focusRingDrawable.setCallback(layerDrawable);
@@ -204,11 +204,11 @@ public class FocusRingDrawable extends DrawableWrapper {
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final Drawable.ConstantState getConstantState() {
-        C8657 c8657 = this.f10390;
-        if (c8657.f24365 == null) {
+        C8660 c8660 = this.f10390;
+        if (c8660.f24367 == null) {
             return null;
         }
-        c8657.f24364 = getChangingConfigurations();
+        c8660.f24366 = getChangingConfigurations();
         return this.f10390;
     }
 
@@ -218,65 +218,65 @@ public class FocusRingDrawable extends DrawableWrapper {
             if (super.hasFocusStateSpecified()) {
                 return true;
             }
-            return this.f10390.f24363;
+            return this.f10390.f24365;
         } catch (NoSuchMethodError unused) {
-            return this.f10390.f24363;
+            return this.f10390.f24365;
         }
     }
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final void inflate(Resources resources, XmlPullParser xmlPullParser, AttributeSet attributeSet, Resources.Theme theme) throws XmlPullParserException, IOException {
         super.inflate(resources, xmlPullParser, attributeSet, theme);
-        int[] iArr = AbstractC8666.f24453;
+        int[] iArr = AbstractC8669.f24455;
         TypedArray typedArrayObtainStyledAttributes = theme != null ? theme.obtainStyledAttributes(attributeSet, iArr, 0, 0) : resources.obtainAttributes(attributeSet, iArr);
-        this.f10390.f24362 = m7163(typedArrayObtainStyledAttributes, 0);
-        if (this.f10390.f24362 == Integer.MIN_VALUE && typedArrayObtainStyledAttributes.hasValue(0)) {
-            C8657 c8657 = this.f10390;
-            c8657.f24363 = typedArrayObtainStyledAttributes.getBoolean(0, c8657.f24363);
-            this.f10390.f24361 = true;
+        this.f10390.f24364 = m7163(typedArrayObtainStyledAttributes, 0);
+        if (this.f10390.f24364 == Integer.MIN_VALUE && typedArrayObtainStyledAttributes.hasValue(0)) {
+            C8660 c8660 = this.f10390;
+            c8660.f24365 = typedArrayObtainStyledAttributes.getBoolean(0, c8660.f24365);
+            this.f10390.f24363 = true;
         }
-        this.f10390.f24379 = m7163(typedArrayObtainStyledAttributes, 5);
-        C8657 c86572 = this.f10390;
-        if (c86572.f24379 == Integer.MIN_VALUE) {
-            c86572.f24360 = typedArrayObtainStyledAttributes.getColor(5, Integer.MIN_VALUE);
+        this.f10390.f24381 = m7163(typedArrayObtainStyledAttributes, 5);
+        C8660 c86602 = this.f10390;
+        if (c86602.f24381 == Integer.MIN_VALUE) {
+            c86602.f24362 = typedArrayObtainStyledAttributes.getColor(5, Integer.MIN_VALUE);
         }
-        this.f10390.f24382 = m7163(typedArrayObtainStyledAttributes, 1);
-        C8657 c86573 = this.f10390;
-        if (c86573.f24382 == Integer.MIN_VALUE) {
-            c86573.f24378 = typedArrayObtainStyledAttributes.getColor(1, Integer.MIN_VALUE);
+        this.f10390.f24384 = m7163(typedArrayObtainStyledAttributes, 1);
+        C8660 c86603 = this.f10390;
+        if (c86603.f24384 == Integer.MIN_VALUE) {
+            c86603.f24380 = typedArrayObtainStyledAttributes.getColor(1, Integer.MIN_VALUE);
         }
-        this.f10390.f24380 = m7163(typedArrayObtainStyledAttributes, 6);
-        C8657 c86574 = this.f10390;
-        if (c86574.f24380 == Integer.MIN_VALUE) {
-            c86574.f24383 = typedArrayObtainStyledAttributes.getDimension(6, Float.NaN);
+        this.f10390.f24382 = m7163(typedArrayObtainStyledAttributes, 6);
+        C8660 c86604 = this.f10390;
+        if (c86604.f24382 == Integer.MIN_VALUE) {
+            c86604.f24385 = typedArrayObtainStyledAttributes.getDimension(6, Float.NaN);
         }
-        this.f10390.f24373 = m7163(typedArrayObtainStyledAttributes, 3);
-        C8657 c86575 = this.f10390;
-        if (c86575.f24373 == Integer.MIN_VALUE) {
-            c86575.f24381 = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
+        this.f10390.f24375 = m7163(typedArrayObtainStyledAttributes, 3);
+        C8660 c86605 = this.f10390;
+        if (c86605.f24375 == Integer.MIN_VALUE) {
+            c86605.f24383 = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
         }
-        this.f10390.f24373 = m7163(typedArrayObtainStyledAttributes, 3);
-        C8657 c86576 = this.f10390;
-        if (c86576.f24373 == Integer.MIN_VALUE) {
-            c86576.f24381 = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
+        this.f10390.f24375 = m7163(typedArrayObtainStyledAttributes, 3);
+        C8660 c86606 = this.f10390;
+        if (c86606.f24375 == Integer.MIN_VALUE) {
+            c86606.f24383 = typedArrayObtainStyledAttributes.getDimension(3, Float.NaN);
         }
-        this.f10390.f24376 = m7163(typedArrayObtainStyledAttributes, 7);
-        C8657 c86577 = this.f10390;
-        if (c86577.f24376 == Integer.MIN_VALUE) {
-            c86577.f24372 = typedArrayObtainStyledAttributes.getDimension(7, Float.NaN);
+        this.f10390.f24378 = m7163(typedArrayObtainStyledAttributes, 7);
+        C8660 c86607 = this.f10390;
+        if (c86607.f24378 == Integer.MIN_VALUE) {
+            c86607.f24374 = typedArrayObtainStyledAttributes.getDimension(7, Float.NaN);
         }
-        this.f10390.f24374 = m7163(typedArrayObtainStyledAttributes, 4);
-        C8657 c86578 = this.f10390;
-        if (c86578.f24374 == Integer.MIN_VALUE) {
-            c86578.f24377 = typedArrayObtainStyledAttributes.getDimension(4, Float.NaN);
+        this.f10390.f24376 = m7163(typedArrayObtainStyledAttributes, 4);
+        C8660 c86608 = this.f10390;
+        if (c86608.f24376 == Integer.MIN_VALUE) {
+            c86608.f24379 = typedArrayObtainStyledAttributes.getDimension(4, Float.NaN);
         }
-        this.f10390.f24367 = m7163(typedArrayObtainStyledAttributes, 2);
-        C8657 c86579 = this.f10390;
-        if (c86579.f24367 == Integer.MIN_VALUE) {
-            c86579.f24375 = typedArrayObtainStyledAttributes.getDimension(2, Float.NaN);
+        this.f10390.f24369 = m7163(typedArrayObtainStyledAttributes, 2);
+        C8660 c86609 = this.f10390;
+        if (c86609.f24369 == Integer.MIN_VALUE) {
+            c86609.f24377 = typedArrayObtainStyledAttributes.getDimension(2, Float.NaN);
         }
-        this.f10390.f24371 = m7163(typedArrayObtainStyledAttributes, 8);
-        this.f10390.f24370 = typedArrayObtainStyledAttributes.getType(8) == 1 ? typedArrayObtainStyledAttributes.getResourceId(8, Integer.MIN_VALUE) : Integer.MIN_VALUE;
+        this.f10390.f24373 = m7163(typedArrayObtainStyledAttributes, 8);
+        this.f10390.f24372 = typedArrayObtainStyledAttributes.getType(8) == 1 ? typedArrayObtainStyledAttributes.getResourceId(8, Integer.MIN_VALUE) : Integer.MIN_VALUE;
         typedArrayObtainStyledAttributes.recycle();
         int depth = xmlPullParser.getDepth();
         Drawable drawableCreateFromXmlInner = null;
@@ -290,11 +290,11 @@ public class FocusRingDrawable extends DrawableWrapper {
         }
         if (drawableCreateFromXmlInner != null) {
             setDrawable(drawableCreateFromXmlInner);
-            this.f10390.f24365 = drawableCreateFromXmlInner.getConstantState();
+            this.f10390.f24367 = drawableCreateFromXmlInner.getConstantState();
         } else {
             ColorDrawable colorDrawable = f10389;
             setDrawable(colorDrawable);
-            this.f10390.f24365 = colorDrawable.getConstantState();
+            this.f10390.f24367 = colorDrawable.getConstantState();
         }
     }
 
@@ -306,7 +306,7 @@ public class FocusRingDrawable extends DrawableWrapper {
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final boolean isStateful() {
-        return super.isStateful() || this.f10390.f24363;
+        return super.isStateful() || this.f10390.f24365;
     }
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
@@ -322,10 +322,10 @@ public class FocusRingDrawable extends DrawableWrapper {
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final Drawable mutate() {
         if (!this.f10391 && super.mutate() == this) {
-            this.f10390 = new C8657(this.f10390);
+            this.f10390 = new C8660(this.f10390);
             Drawable drawable = getDrawable();
             if (drawable != null) {
-                this.f10390.f24365 = drawable.getConstantState();
+                this.f10390.f24367 = drawable.getConstantState();
             }
             this.f10391 = true;
         }
@@ -336,49 +336,49 @@ public class FocusRingDrawable extends DrawableWrapper {
     public final void onBoundsChange(Rect rect) {
         float[] cornerRadii;
         float cornerRadius;
-        C8645 c8645;
+        C8648 c8648;
         super.onBoundsChange(rect);
-        C8657 c8657 = this.f10390;
-        if (c8657.f24363) {
-            InterfaceC8640 interfaceC8640 = c8657.f24366;
-            if (interfaceC8640 != null) {
-                m7167(interfaceC8640);
+        C8660 c8660 = this.f10390;
+        if (c8660.f24365) {
+            InterfaceC8643 interfaceC8643 = c8660.f24368;
+            if (interfaceC8643 != null) {
+                m7167(interfaceC8643);
                 return;
             }
             Drawable drawable = getDrawable();
             int i = 0;
-            InterfaceC8640 interfaceC86402 = null;
+            InterfaceC8643 interfaceC86432 = null;
             if (drawable instanceof ShapeDrawable) {
                 Outline outline = new Outline();
                 ((ShapeDrawable) drawable).getOutline(outline);
                 if (outline.getRadius() > 0.0f) {
-                    C8641 c8641 = new C8641();
-                    C8641 c86412 = new C8641();
-                    C8641 c86413 = new C8641();
-                    C8641 c86414 = new C8641();
-                    C8628 c8628 = new C8628(i);
-                    C8628 c86282 = new C8628(i);
-                    C8628 c86283 = new C8628(i);
-                    C8628 c86284 = new C8628(i);
+                    C8644 c8644 = new C8644();
+                    C8644 c86442 = new C8644();
+                    C8644 c86443 = new C8644();
+                    C8644 c86444 = new C8644();
+                    C8631 c8631 = new C8631(i);
+                    C8631 c86312 = new C8631(i);
+                    C8631 c86313 = new C8631(i);
+                    C8631 c86314 = new C8631(i);
                     float radius = outline.getRadius();
-                    C8633 c8633 = new C8633(radius);
-                    C8633 c86332 = new C8633(radius);
-                    C8633 c86333 = new C8633(radius);
-                    C8633 c86334 = new C8633(radius);
-                    c8645 = new C8645();
-                    c8645.f24278 = c8641;
-                    c8645.f24277 = c86412;
-                    c8645.f24276 = c86413;
-                    c8645.f24275 = c86414;
-                    c8645.f24274 = c8633;
-                    c8645.f24273 = c86332;
-                    c8645.f24280 = c86333;
-                    c8645.f24279 = c86334;
-                    c8645.f24283 = c8628;
-                    c8645.f24284 = c86282;
-                    c8645.f24281 = c86283;
-                    c8645.f24282 = c86284;
-                    interfaceC86402 = c8645;
+                    C8636 c8636 = new C8636(radius);
+                    C8636 c86362 = new C8636(radius);
+                    C8636 c86363 = new C8636(radius);
+                    C8636 c86364 = new C8636(radius);
+                    c8648 = new C8648();
+                    c8648.f24280 = c8644;
+                    c8648.f24279 = c86442;
+                    c8648.f24278 = c86443;
+                    c8648.f24277 = c86444;
+                    c8648.f24276 = c8636;
+                    c8648.f24275 = c86362;
+                    c8648.f24282 = c86363;
+                    c8648.f24281 = c86364;
+                    c8648.f24285 = c8631;
+                    c8648.f24286 = c86312;
+                    c8648.f24283 = c86313;
+                    c8648.f24284 = c86314;
+                    interfaceC86432 = c8648;
                 }
             } else if (drawable instanceof GradientDrawable) {
                 GradientDrawable gradientDrawable = (GradientDrawable) drawable;
@@ -388,32 +388,32 @@ public class FocusRingDrawable extends DrawableWrapper {
                     cornerRadii = null;
                 }
                 if (cornerRadii != null) {
-                    C8641 c86415 = new C8641();
-                    C8641 c86416 = new C8641();
-                    C8641 c86417 = new C8641();
-                    C8641 c86418 = new C8641();
-                    C8628 c86285 = new C8628(i);
-                    C8628 c86286 = new C8628(i);
-                    C8628 c86287 = new C8628(i);
-                    C8628 c86288 = new C8628(i);
-                    C8633 c86335 = new C8633(Math.min(cornerRadii[0], cornerRadii[1]));
-                    C8633 c86336 = new C8633(Math.min(cornerRadii[2], cornerRadii[3]));
-                    C8633 c86337 = new C8633(Math.min(cornerRadii[4], cornerRadii[5]));
-                    C8633 c86338 = new C8633(Math.min(cornerRadii[6], cornerRadii[7]));
-                    c8645 = new C8645();
-                    c8645.f24278 = c86415;
-                    c8645.f24277 = c86416;
-                    c8645.f24276 = c86417;
-                    c8645.f24275 = c86418;
-                    c8645.f24274 = c86335;
-                    c8645.f24273 = c86336;
-                    c8645.f24280 = c86337;
-                    c8645.f24279 = c86338;
-                    c8645.f24283 = c86285;
-                    c8645.f24284 = c86286;
-                    c8645.f24281 = c86287;
-                    c8645.f24282 = c86288;
-                    interfaceC86402 = c8645;
+                    C8644 c86445 = new C8644();
+                    C8644 c86446 = new C8644();
+                    C8644 c86447 = new C8644();
+                    C8644 c86448 = new C8644();
+                    C8631 c86315 = new C8631(i);
+                    C8631 c86316 = new C8631(i);
+                    C8631 c86317 = new C8631(i);
+                    C8631 c86318 = new C8631(i);
+                    C8636 c86365 = new C8636(Math.min(cornerRadii[0], cornerRadii[1]));
+                    C8636 c86366 = new C8636(Math.min(cornerRadii[2], cornerRadii[3]));
+                    C8636 c86367 = new C8636(Math.min(cornerRadii[4], cornerRadii[5]));
+                    C8636 c86368 = new C8636(Math.min(cornerRadii[6], cornerRadii[7]));
+                    c8648 = new C8648();
+                    c8648.f24280 = c86445;
+                    c8648.f24279 = c86446;
+                    c8648.f24278 = c86447;
+                    c8648.f24277 = c86448;
+                    c8648.f24276 = c86365;
+                    c8648.f24275 = c86366;
+                    c8648.f24282 = c86367;
+                    c8648.f24281 = c86368;
+                    c8648.f24285 = c86315;
+                    c8648.f24286 = c86316;
+                    c8648.f24283 = c86317;
+                    c8648.f24284 = c86318;
+                    interfaceC86432 = c8648;
                 } else {
                     try {
                         cornerRadius = gradientDrawable.getCornerRadius();
@@ -421,37 +421,37 @@ public class FocusRingDrawable extends DrawableWrapper {
                         cornerRadius = -1.0f;
                     }
                     if (cornerRadius > 0.0f) {
-                        C8641 c86419 = new C8641();
-                        C8641 c864110 = new C8641();
-                        C8641 c864111 = new C8641();
-                        C8641 c864112 = new C8641();
-                        C8628 c86289 = new C8628(i);
-                        C8628 c862810 = new C8628(i);
-                        C8628 c862811 = new C8628(i);
-                        C8628 c862812 = new C8628(i);
-                        C8633 c86339 = new C8633(cornerRadius);
-                        C8633 c863310 = new C8633(cornerRadius);
-                        C8633 c863311 = new C8633(cornerRadius);
-                        C8633 c863312 = new C8633(cornerRadius);
-                        C8645 c86452 = new C8645();
-                        c86452.f24278 = c86419;
-                        c86452.f24277 = c864110;
-                        c86452.f24276 = c864111;
-                        c86452.f24275 = c864112;
-                        c86452.f24274 = c86339;
-                        c86452.f24273 = c863310;
-                        c86452.f24280 = c863311;
-                        c86452.f24279 = c863312;
-                        c86452.f24283 = c86289;
-                        c86452.f24284 = c862810;
-                        c86452.f24281 = c862811;
-                        c86452.f24282 = c862812;
-                        interfaceC86402 = c86452;
+                        C8644 c86449 = new C8644();
+                        C8644 c864410 = new C8644();
+                        C8644 c864411 = new C8644();
+                        C8644 c864412 = new C8644();
+                        C8631 c86319 = new C8631(i);
+                        C8631 c863110 = new C8631(i);
+                        C8631 c863111 = new C8631(i);
+                        C8631 c863112 = new C8631(i);
+                        C8636 c86369 = new C8636(cornerRadius);
+                        C8636 c863610 = new C8636(cornerRadius);
+                        C8636 c863611 = new C8636(cornerRadius);
+                        C8636 c863612 = new C8636(cornerRadius);
+                        C8648 c86482 = new C8648();
+                        c86482.f24280 = c86449;
+                        c86482.f24279 = c864410;
+                        c86482.f24278 = c864411;
+                        c86482.f24277 = c864412;
+                        c86482.f24276 = c86369;
+                        c86482.f24275 = c863610;
+                        c86482.f24282 = c863611;
+                        c86482.f24281 = c863612;
+                        c86482.f24285 = c86319;
+                        c86482.f24286 = c863110;
+                        c86482.f24283 = c863111;
+                        c86482.f24284 = c863112;
+                        interfaceC86432 = c86482;
                     }
                 }
             }
-            if (interfaceC86402 != null) {
-                m7167(interfaceC86402);
+            if (interfaceC86432 != null) {
+                m7167(interfaceC86432);
             } else {
                 this.f10399 = -1.0f;
                 this.f10396.reset();
@@ -461,12 +461,12 @@ public class FocusRingDrawable extends DrawableWrapper {
 
     @Override // android.graphics.drawable.DrawableWrapper, android.graphics.drawable.Drawable
     public final boolean onStateChange(int[] iArr) {
-        C8657 c8657 = this.f10390;
-        if (!c8657.f24363) {
+        C8660 c8660 = this.f10390;
+        if (!c8660.f24365) {
             this.f10392 = false;
             return super.onStateChange(iArr);
         }
-        boolean zStateSetMatches = StateSet.stateSetMatches(c8657.f24369, iArr);
+        boolean zStateSetMatches = StateSet.stateSetMatches(c8660.f24371, iArr);
         boolean z = this.f10392 != zStateSetMatches;
         this.f10392 = zStateSetMatches;
         if (z && iArr.length > 0 && !this.f10393) {
@@ -526,14 +526,14 @@ public class FocusRingDrawable extends DrawableWrapper {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final void m7166(RectF rectF) {
-        Rect rect = this.f10390.f24368;
+        Rect rect = this.f10390.f24370;
         if (rect != null) {
             rectF.set(rect);
             return;
         }
         WeakReference weakReference = this.f10398;
         if (weakReference != null && weakReference.get() != null) {
-            rectF.set(((C8648) this.f10398.get()).getBounds());
+            rectF.set(((C8651) this.f10398.get()).getBounds());
             return;
         }
         if (!(getDrawable() instanceof RippleDrawable)) {
@@ -551,21 +551,21 @@ public class FocusRingDrawable extends DrawableWrapper {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final void m7167(InterfaceC8640 interfaceC8640) {
+    public final void m7167(InterfaceC8643 interfaceC8643) {
         RectF rectF = this.f10402;
         m7166(rectF);
-        C8645 c8645Mo14273 = interfaceC8640.mo14273(f10388);
-        boolean zM14304 = c8645Mo14273.m14304(rectF);
+        C8648 c8648Mo14275 = interfaceC8643.mo14275(f10388);
+        boolean zM14306 = c8648Mo14275.m14306(rectF);
         Path path = this.f10396;
-        if (!zM14304) {
-            this.f10401.m14297(c8645Mo14273, null, 1.0f, rectF, null, path);
+        if (!zM14306) {
+            this.f10401.m14299(c8648Mo14275, null, 1.0f, rectF, null, path);
             this.f10399 = -1.0f;
             return;
         }
-        C8657 c8657 = this.f10390;
-        float f = ((c8657.f24383 / 2.0f) * this.f10394) + c8657.f24377;
+        C8660 c8660 = this.f10390;
+        float f = ((c8660.f24385 / 2.0f) * this.f10394) + c8660.f24379;
         rectF.inset(f, f);
-        this.f10399 = c8645Mo14273.f24274.mo14292(rectF);
+        this.f10399 = c8648Mo14275.f24276.mo14294(rectF);
         path.reset();
     }
 
@@ -577,12 +577,12 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f10397 = new Path();
         this.f10396 = new Path();
         this.f10400 = new Matrix();
-        this.f10401 = C8643.m14295();
+        this.f10401 = C8646.m14297();
         this.f10399 = -1.0f;
         this.f10394 = 1.0f;
         this.f10392 = false;
         this.f10391 = false;
-        this.f10390 = new C8657(null);
+        this.f10390 = new C8660(null);
     }
 
     public FocusRingDrawable(Context context, Drawable drawable) {
@@ -593,21 +593,21 @@ public class FocusRingDrawable extends DrawableWrapper {
         this.f10397 = new Path();
         this.f10396 = new Path();
         this.f10400 = new Matrix();
-        this.f10401 = C8643.m14295();
+        this.f10401 = C8646.m14297();
         this.f10399 = -1.0f;
         this.f10394 = 1.0f;
         this.f10392 = false;
         this.f10391 = false;
-        C8657 c8657 = new C8657(null);
-        this.f10390 = c8657;
+        C8660 c8660 = new C8660(null);
+        this.f10390 = c8660;
         if (drawable != null) {
-            c8657.f24365 = drawable.getConstantState();
+            c8660.f24367 = drawable.getConstantState();
         }
         m7164(context.getTheme());
     }
 
-    public /* synthetic */ FocusRingDrawable(C8657 c8657, Resources resources, C8658 c8658) {
-        this(c8657, resources);
+    public /* synthetic */ FocusRingDrawable(C8660 c8660, Resources resources, C8661 c8661) {
+        this(c8660, resources);
     }
 
     @Override // android.graphics.drawable.Drawable

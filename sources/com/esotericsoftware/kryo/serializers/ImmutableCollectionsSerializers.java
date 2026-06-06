@@ -14,9 +14,9 @@ import java.util.List;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ImmutableCollectionsSerializers {
     public static void addDefaultSerializers(Kryo kryo) {
@@ -33,7 +33,7 @@ public final class ImmutableCollectionsSerializers {
         JdkImmutableSetSerializer.registerSerializers(kryo);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class JdkImmutableListSerializer extends CollectionSerializer<List<Object>> {
         private JdkImmutableListSerializer() {
             setElementsCanBeNull(false);
@@ -143,7 +143,7 @@ public final class ImmutableCollectionsSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class JdkImmutableSetSerializer extends CollectionSerializer<Set<Object>> {
         private JdkImmutableSetSerializer() {
             setElementsCanBeNull(false);
@@ -156,7 +156,7 @@ public final class ImmutableCollectionsSerializers {
             Object obj = new Object[]{1}[0];
             Objects.requireNonNull(obj);
             if (!hashSet.add(obj)) {
-                C5880.m11230(AbstractC0053.m153(obj, "duplicate element: "));
+                C5919.m11249(AbstractC0053.m153(obj, "duplicate element: "));
                 return;
             }
             kryo.addDefaultSerializer(Collections.unmodifiableSet(hashSet).getClass(), jdkImmutableSetSerializer);
@@ -166,7 +166,7 @@ public final class ImmutableCollectionsSerializers {
                 Object obj2 = objArr[i];
                 Objects.requireNonNull(obj2);
                 if (!hashSet2.add(obj2)) {
-                    C5880.m11230(AbstractC0053.m153(obj2, "duplicate element: "));
+                    C5919.m11249(AbstractC0053.m153(obj2, "duplicate element: "));
                     return;
                 }
             }
@@ -180,7 +180,7 @@ public final class ImmutableCollectionsSerializers {
             Object obj = new Object[]{1}[0];
             Objects.requireNonNull(obj);
             if (!hashSet.add(obj)) {
-                C5880.m11230(AbstractC0053.m153(obj, "duplicate element: "));
+                C5919.m11249(AbstractC0053.m153(obj, "duplicate element: "));
                 return;
             }
             kryo.register(Collections.unmodifiableSet(hashSet).getClass(), jdkImmutableSetSerializer);
@@ -190,7 +190,7 @@ public final class ImmutableCollectionsSerializers {
                 Object obj2 = objArr[i];
                 Objects.requireNonNull(obj2);
                 if (!hashSet2.add(obj2)) {
-                    C5880.m11230(AbstractC0053.m153(obj2, "duplicate element: "));
+                    C5919.m11249(AbstractC0053.m153(obj2, "duplicate element: "));
                     return;
                 }
             }
@@ -224,7 +224,7 @@ public final class ImmutableCollectionsSerializers {
             for (Object obj : array) {
                 Objects.requireNonNull(obj);
                 if (!hashSet.add(obj)) {
-                    C5880.m11230(AbstractC0053.m153(obj, "duplicate element: "));
+                    C5919.m11249(AbstractC0053.m153(obj, "duplicate element: "));
                     return null;
                 }
             }
@@ -252,7 +252,7 @@ public final class ImmutableCollectionsSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class JdkImmutableMapSerializer extends MapSerializer<Map<Object, Object>> {
         private JdkImmutableMapSerializer() {
             setKeysCanBeNull(false);
@@ -270,7 +270,7 @@ public final class ImmutableCollectionsSerializers {
             Object value = entry.getValue();
             Objects.requireNonNull(value);
             if (map.put(key, value) != null) {
-                C5880.m11230(AbstractC0053.m153(key, "duplicate key: "));
+                C5919.m11249(AbstractC0053.m153(key, "duplicate key: "));
                 return;
             }
             kryo.addDefaultSerializer(Collections.unmodifiableMap(map).getClass(), jdkImmutableMapSerializer);
@@ -283,7 +283,7 @@ public final class ImmutableCollectionsSerializers {
                 Object value2 = entry2.getValue();
                 Objects.requireNonNull(value2);
                 if (map2.put(key2, value2) != null) {
-                    C5880.m11230(AbstractC0053.m153(key2, "duplicate key: "));
+                    C5919.m11249(AbstractC0053.m153(key2, "duplicate key: "));
                     return;
                 }
             }
@@ -301,7 +301,7 @@ public final class ImmutableCollectionsSerializers {
             Object value = entry.getValue();
             Objects.requireNonNull(value);
             if (map.put(key, value) != null) {
-                C5880.m11230(AbstractC0053.m153(key, "duplicate key: "));
+                C5919.m11249(AbstractC0053.m153(key, "duplicate key: "));
                 return;
             }
             kryo.register(Collections.unmodifiableMap(map).getClass(), jdkImmutableMapSerializer);
@@ -314,7 +314,7 @@ public final class ImmutableCollectionsSerializers {
                 Object value2 = entry2.getValue();
                 Objects.requireNonNull(value2);
                 if (map2.put(key2, value2) != null) {
-                    C5880.m11230(AbstractC0053.m153(key2, "duplicate key: "));
+                    C5919.m11249(AbstractC0053.m153(key2, "duplicate key: "));
                     return;
                 }
             }

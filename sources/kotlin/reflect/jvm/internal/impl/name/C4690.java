@@ -1,11 +1,11 @@
 package kotlin.reflect.jvm.internal.impl.name;
 
 import net.bytebuddy.description.method.MethodDescription;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.name.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4690 implements Comparable {
 
@@ -119,7 +119,7 @@ public final class C4690 implements Comparable {
         if (str.startsWith("<")) {
             return new C4690(str, true);
         }
-        C5880.m11230("special name must start with '<': ".concat(str));
+        C5919.m11249("special name must start with '<': ".concat(str));
         return null;
     }
 
@@ -150,7 +150,7 @@ public final class C4690 implements Comparable {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final String m9344() {
         if (this.f13700) {
-            C8173.m13643(this, "not identifier: ");
+            C7546.m12745(this, "not identifier: ");
             return null;
         }
         String strM9345 = m9345();

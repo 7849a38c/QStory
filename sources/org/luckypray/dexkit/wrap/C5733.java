@@ -8,12 +8,12 @@ import kotlin.jvm.internal.AbstractC4394;
 import kotlin.text.AbstractC5143;
 import net.bytebuddy.pool.TypePool;
 import org.luckypray.dexkit.util.AbstractC5730;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.luckypray.dexkit.wrap.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5733 implements InterfaceC5732 {
 
@@ -35,21 +35,21 @@ public final class C5733 implements InterfaceC5732 {
     public C5733(String str) {
         int i;
         str.getClass();
-        this.f15718 = AbstractC5186.m10210(new InterfaceC6539() { // from class: org.luckypray.dexkit.wrap.DexMethod$methodSign$2
+        this.f15718 = AbstractC5186.m10210(new InterfaceC6542() { // from class: org.luckypray.dexkit.wrap.DexMethod$methodSign$2
             {
                 super(0);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public final String invoke() {
                 C5733 c5733 = this.this$0;
-                return "(" + AbstractC4343.m8813(c5733.f15720, "", null, null, new InterfaceC6554() { // from class: org.luckypray.dexkit.wrap.DexMethod$getSign$1$1
-                    @Override // p052.InterfaceC6554
+                return "(" + AbstractC4343.m8813(c5733.f15720, "", null, null, new InterfaceC6557() { // from class: org.luckypray.dexkit.wrap.DexMethod$getSign$1$1
+                    @Override // p052.InterfaceC6557
                     public final CharSequence invoke(String str2) {
                         str2.getClass();
-                        return AbstractC5730.m11071(str2);
+                        return AbstractC5730.m11072(str2);
                     }
-                }, 30) + ")" + AbstractC5730.m11071(c5733.f15719);
+                }, 30) + ")" + AbstractC5730.m11072(c5733.f15719);
             }
         });
         int iM10151 = 0;
@@ -60,7 +60,7 @@ public final class C5733 implements InterfaceC5732 {
         if (iM10167 == -1 || iM101672 == -1 || iM101673 == -1) {
             throw new IllegalAccessError("not method descriptor: ".concat(str));
         }
-        this.f15722 = AbstractC5730.m11073(str.substring(0, iM10167));
+        this.f15722 = AbstractC5730.m11074(str.substring(0, iM10167));
         this.f15721 = str.substring(iM10167 + 2, iM101672);
         String strSubstring = str.substring(i2, iM101673);
         ArrayList arrayList = new ArrayList();
@@ -75,17 +75,17 @@ public final class C5733 implements InterfaceC5732 {
                         iM10151 = AbstractC5143.m10151(strSubstring, TypePool.Default.LazyTypeDescription.GenericTypeToken.INDEXED_TYPE_DELIMITER, iM10151, 4);
                     }
                     iM10151++;
-                    arrayList.add(AbstractC5730.m11073(strSubstring.substring(i, iM10151)));
+                    arrayList.add(AbstractC5730.m11074(strSubstring.substring(i, iM10151)));
                 }
             }
             break loop0;
         }
         if (i != iM10151) {
-            C5880.m11233("Unknown signString: ".concat(strSubstring));
+            C5919.m11250("Unknown signString: ".concat(strSubstring));
             throw null;
         }
         this.f15720 = arrayList;
-        this.f15719 = AbstractC5730.m11073(str.substring(iM101673 + 1));
+        this.f15719 = AbstractC5730.m11074(str.substring(iM101673 + 1));
     }
 
     public final boolean equals(Object obj) {
@@ -104,6 +104,6 @@ public final class C5733 implements InterfaceC5732 {
     }
 
     public final String toString() {
-        return AbstractC5730.m11071(this.f15722) + "->" + this.f15721 + ((String) this.f15718.getValue());
+        return AbstractC5730.m11072(this.f15722) + "->" + this.f15721 + ((String) this.f15718.getValue());
     }
 }

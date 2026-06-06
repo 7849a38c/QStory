@@ -2,10 +2,10 @@ package androidx.recyclerview.widget;
 
 import android.util.Log;
 import android.view.animation.Interpolator;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子苏兰世楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2523 {
 
@@ -45,12 +45,12 @@ public final class C2523 {
         }
         Interpolator interpolator = this.f7601;
         if (interpolator != null && this.f7603 < 1) {
-            C5880.m11233("If you provide an interpolator, you must set a positive duration");
+            C5919.m11250("If you provide an interpolator, you must set a positive duration");
             return;
         }
         int i2 = this.f7603;
         if (i2 < 1) {
-            C5880.m11233("Scroll duration must be a positive number");
+            C5919.m11250("Scroll duration must be a positive number");
             return;
         }
         recyclerView.f7239.m4885(this.f7605, this.f7604, i2, interpolator);

@@ -8,11 +8,11 @@ import android.widget.EditText;
 import androidx.compose.material.ripple.RunnableC1107;
 import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.internal.CheckableImageButton;
-import p175.AbstractC7734;
-import p317.AbstractC8677;
+import p175.AbstractC7738;
+import p317.AbstractC8680;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3178 extends AbstractC3191 {
 
@@ -47,10 +47,10 @@ public final class C3178 extends AbstractC3191 {
         super(c3194);
         this.f10676 = new ViewOnClickListenerC3182(this, 0);
         this.f10673 = new ViewOnFocusChangeListenerC3181(this, 0);
-        this.f10669 = AbstractC7734.m13011(c3194.getContext(), R.attr.motionDurationShort3, 100);
-        this.f10668 = AbstractC7734.m13011(c3194.getContext(), R.attr.motionDurationShort3, 150);
-        this.f10672 = AbstractC7734.m13014(c3194.getContext(), R.attr.motionEasingLinearInterpolator, AbstractC8677.f24474);
-        this.f10671 = AbstractC7734.m13014(c3194.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8677.f24471);
+        this.f10669 = AbstractC7738.m13024(c3194.getContext(), R.attr.motionDurationShort3, 100);
+        this.f10668 = AbstractC7738.m13024(c3194.getContext(), R.attr.motionDurationShort3, 150);
+        this.f10672 = AbstractC7738.m13027(c3194.getContext(), R.attr.motionEasingLinearInterpolator, AbstractC8680.f24476);
+        this.f10671 = AbstractC7738.m13027(c3194.getContext(), R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24473);
     }
 
     @Override // com.google.android.material.textfield.AbstractC3191

@@ -4,10 +4,10 @@ import android.content.res.ColorStateList;
 import java.util.Arrays;
 import kotlin.collections.AbstractC4346;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p187.AbstractC7767;
+import p187.AbstractC7771;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0282 implements Cloneable {
 
@@ -76,12 +76,12 @@ public final class C0282 implements Cloneable {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final void m857(int i, Object obj) {
-        int iM13083 = AbstractC7767.m13083(this.f992, this.f991, i);
-        if (iM13083 >= 0) {
-            this.f990[iM13083] = obj;
+        int iM13096 = AbstractC7771.m13096(this.f992, this.f991, i);
+        if (iM13096 >= 0) {
+            this.f990[iM13096] = obj;
             return;
         }
-        int i2 = ~iM13083;
+        int i2 = ~iM13096;
         int i3 = this.f991;
         if (i2 < i3) {
             Object[] objArr = this.f990;
@@ -125,8 +125,8 @@ public final class C0282 implements Cloneable {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final Object m858(int i) {
         Object obj;
-        int iM13083 = AbstractC7767.m13083(this.f992, this.f991, i);
-        if (iM13083 < 0 || (obj = this.f990[iM13083]) == AbstractC0267.f960) {
+        int iM13096 = AbstractC7771.m13096(this.f992, this.f991, i);
+        if (iM13096 < 0 || (obj = this.f990[iM13096]) == AbstractC0267.f960) {
             return null;
         }
         return obj;

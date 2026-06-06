@@ -1,134 +1,301 @@
 package p167;
 
-import android.content.Context;
-import android.content.pm.PackageManager;
-import android.os.Handler;
-import androidx.activity.AbstractC0053;
-import androidx.collection.C0276;
-import androidx.compose.material.ripple.RunnableC1107;
-import bsh.C2632;
-import com.google.android.flexbox.C3079;
+import android.text.Editable;
+import android.text.SpannableStringBuilder;
+import java.lang.reflect.Array;
 import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Objects;
-import java.util.concurrent.LinkedBlockingDeque;
-import java.util.concurrent.ThreadPoolExecutor;
-import java.util.concurrent.TimeUnit;
-import p053.AbstractC6557;
-import p075.C6954;
-import p153.AbstractC7595;
-import p153.C7594;
-import p153.C7597;
-import p251.AbstractC8170;
+import p053.AbstractC6560;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7701 implements InterfaceC7704 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public Handler f20905;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final Object f20906 = new Object();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public AbstractC8170 f20907;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public ThreadPoolExecutor f20908;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public ThreadPoolExecutor f20909;
+public final class C7701 extends SpannableStringBuilder {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C7594 f20910;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final C6954 f20911;
+    public final ArrayList f20899;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final Context f20912;
+    public final Class f20900;
 
-    public C7701(Context context, C7594 c7594) {
-        AbstractC6557.m12037(context, "Context cannot be null");
-        this.f20912 = context.getApplicationContext();
-        this.f20910 = c7594;
-        this.f20911 = C7693.f20885;
+    public C7701(Class cls, CharSequence charSequence) {
+        super(charSequence);
+        this.f20899 = new ArrayList();
+        AbstractC6560.m12036(cls, "watcherClass cannot be null");
+        this.f20900 = cls;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Editable append(CharSequence charSequence) {
+        super.append(charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final Editable delete(int i, int i2) {
+        super.delete(i, i2);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spanned
+    public final int getSpanEnd(Object obj) {
+        C7700 c7700M12969;
+        if (m12968(obj) && (c7700M12969 = m12969(obj)) != null) {
+            obj = c7700M12969;
+        }
+        return super.getSpanEnd(obj);
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spanned
+    public final int getSpanFlags(Object obj) {
+        C7700 c7700M12969;
+        if (m12968(obj) && (c7700M12969 = m12969(obj)) != null) {
+            obj = c7700M12969;
+        }
+        return super.getSpanFlags(obj);
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spanned
+    public final int getSpanStart(Object obj) {
+        C7700 c7700M12969;
+        if (m12968(obj) && (c7700M12969 = m12969(obj)) != null) {
+            obj = c7700M12969;
+        }
+        return super.getSpanStart(obj);
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spanned
+    public final Object[] getSpans(int i, int i2, Class cls) {
+        if (this.f20900 != cls) {
+            return super.getSpans(i, i2, cls);
+        }
+        C7700[] c7700Arr = (C7700[]) super.getSpans(i, i2, C7700.class);
+        Object[] objArr = (Object[]) Array.newInstance((Class<?>) cls, c7700Arr.length);
+        for (int i3 = 0; i3 < c7700Arr.length; i3++) {
+            objArr[i3] = c7700Arr[i3].f20898;
+        }
+        return objArr;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final Editable insert(int i, CharSequence charSequence) {
+        super.insert(i, charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spanned
+    public final int nextSpanTransition(int i, int i2, Class cls) {
+        if (cls == null || this.f20900 == cls) {
+            cls = C7700.class;
+        }
+        return super.nextSpanTransition(i, i2, cls);
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spannable
+    public final void removeSpan(Object obj) {
+        C7700 c7700M12969;
+        if (m12968(obj)) {
+            c7700M12969 = m12969(obj);
+            if (c7700M12969 != null) {
+                obj = c7700M12969;
+            }
+        } else {
+            c7700M12969 = null;
+        }
+        super.removeSpan(obj);
+        if (c7700M12969 != null) {
+            this.f20899.remove(c7700M12969);
+        }
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final SpannableStringBuilder replace(int i, int i2, CharSequence charSequence) {
+        m12971();
+        super.replace(i, i2, charSequence);
+        m12967();
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Spannable
+    public final void setSpan(Object obj, int i, int i2, int i3) {
+        if (m12968(obj)) {
+            C7700 c7700 = new C7700(obj);
+            this.f20899.add(c7700);
+            obj = c7700;
+        }
+        super.setSpan(obj, i, i2, i3);
+    }
+
+    @Override // android.text.SpannableStringBuilder, java.lang.CharSequence
+    public final CharSequence subSequence(int i, int i2) {
+        return new C7701(this.f20900, this, i, i2);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public final void m12967() {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f20899;
+            if (i >= arrayList.size()) {
+                return;
+            }
+            ((C7700) arrayList.get(i)).f20897.decrementAndGet();
+            i++;
+        }
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final boolean m12968(Object obj) {
+        if (obj != null) {
+            return this.f20900 == obj.getClass();
+        }
+        return false;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7597 m12962() {
-        try {
-            C6954 c6954 = this.f20911;
-            Context context = this.f20912;
-            C7594 c7594 = this.f20910;
-            c6954.getClass();
-            ArrayList arrayList = new ArrayList(1);
-            Object obj = new Object[]{c7594}[0];
-            Objects.requireNonNull(obj);
-            arrayList.add(obj);
-            C3079 c3079M12785 = AbstractC7595.m12785(context, Collections.unmodifiableList(arrayList));
-            int i = c3079M12785.f9898;
-            if (i != 0) {
-                C2632.m5294(AbstractC0053.m161(i, "fetchFonts failed (", ")"));
+    public final C7700 m12969(Object obj) {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f20899;
+            if (i >= arrayList.size()) {
                 return null;
             }
-            C7597[] c7597Arr = (C7597[]) c3079M12785.f9897.get(0);
-            if (c7597Arr != null && c7597Arr.length != 0) {
-                return c7597Arr[0];
+            C7700 c7700 = (C7700) arrayList.get(i);
+            if (c7700.f20898 == obj) {
+                return c7700;
             }
-            C2632.m5294("fetchFonts failed (empty result)");
-            return null;
-        } catch (PackageManager.NameNotFoundException e) {
-            C0276.m847("provider not found", e);
-            return null;
+            i++;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m12963() {
-        synchronized (this.f20906) {
-            try {
-                this.f20907 = null;
-                Handler handler = this.f20905;
-                if (handler != null) {
-                    handler.removeCallbacks(null);
-                }
-                this.f20905 = null;
-                ThreadPoolExecutor threadPoolExecutor = this.f20909;
-                if (threadPoolExecutor != null) {
-                    threadPoolExecutor.shutdown();
-                }
-                this.f20908 = null;
-                this.f20909 = null;
-            } catch (Throwable th) {
-                throw th;
+    public final void m12970() {
+        m12967();
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f20899;
+            if (i >= arrayList.size()) {
+                return;
             }
+            ((C7700) arrayList.get(i)).onTextChanged(this, 0, length(), length());
+            i++;
         }
     }
 
-    @Override // p167.InterfaceC7704
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void mo12964(AbstractC8170 abstractC8170) {
-        synchronized (this.f20906) {
-            this.f20907 = abstractC8170;
-        }
-        synchronized (this.f20906) {
-            try {
-                if (this.f20907 == null) {
-                    return;
-                }
-                if (this.f20908 == null) {
-                    ThreadPoolExecutor threadPoolExecutor = new ThreadPoolExecutor(0, 1, 15L, TimeUnit.SECONDS, new LinkedBlockingDeque(), new ThreadFactoryC7691("emojiCompat"));
-                    threadPoolExecutor.allowCoreThreadTimeOut(true);
-                    this.f20909 = threadPoolExecutor;
-                    this.f20908 = threadPoolExecutor;
-                }
-                this.f20908.execute(new RunnableC1107(this, 23));
-            } catch (Throwable th) {
-                throw th;
+    public final void m12971() {
+        int i = 0;
+        while (true) {
+            ArrayList arrayList = this.f20899;
+            if (i >= arrayList.size()) {
+                return;
             }
+            ((C7700) arrayList.get(i)).f20897.incrementAndGet();
+            i++;
         }
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final SpannableStringBuilder append(CharSequence charSequence) {
+        super.append(charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final SpannableStringBuilder delete(int i, int i2) {
+        super.delete(i, i2);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final SpannableStringBuilder insert(int i, CharSequence charSequence) {
+        super.insert(i, charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Appendable append(CharSequence charSequence) {
+        super.append(charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final Editable insert(int i, CharSequence charSequence, int i2, int i3) {
+        super.insert(i, charSequence, i2, i3);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Editable append(char c) {
+        super.append(c);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final SpannableStringBuilder insert(int i, CharSequence charSequence, int i2, int i3) {
+        super.insert(i, charSequence, i2, i3);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final SpannableStringBuilder append(char c) {
+        super.append(c);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Appendable append(char c) {
+        super.append(c);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Editable append(CharSequence charSequence, int i, int i2) {
+        super.append(charSequence, i, i2);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final SpannableStringBuilder append(CharSequence charSequence, int i, int i2) {
+        super.append(charSequence, i, i2);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final /* bridge */ /* synthetic */ Editable replace(int i, int i2, CharSequence charSequence, int i3, int i4) {
+        replace(i, i2, charSequence, i3, i4);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable, java.lang.Appendable
+    public final Appendable append(CharSequence charSequence, int i, int i2) {
+        super.append(charSequence, i, i2);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final /* bridge */ /* synthetic */ Editable replace(int i, int i2, CharSequence charSequence) {
+        replace(i, i2, charSequence);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder
+    public final SpannableStringBuilder append(CharSequence charSequence, Object obj, int i) {
+        super.append(charSequence, obj, i);
+        return this;
+    }
+
+    @Override // android.text.SpannableStringBuilder, android.text.Editable
+    public final SpannableStringBuilder replace(int i, int i2, CharSequence charSequence, int i3, int i4) {
+        m12971();
+        super.replace(i, i2, charSequence, i3, i4);
+        m12967();
+        return this;
+    }
+
+    public C7701(Class cls, C7701 c7701, int i, int i2) {
+        super(c7701, i, i2);
+        this.f20899 = new ArrayList();
+        AbstractC6560.m12036(cls, "watcherClass cannot be null");
+        this.f20900 = cls;
     }
 }

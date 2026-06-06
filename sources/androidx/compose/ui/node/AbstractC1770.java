@@ -8,10 +8,10 @@ import java.util.Map;
 import java.util.Set;
 import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1770 {
 
@@ -96,7 +96,7 @@ public abstract class AbstractC1770 {
     public final void m3313() {
         HashMap map = this.f5199;
         map.clear();
-        InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.compose.ui.node.AlignmentLines$recalculate$1
+        InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.compose.ui.node.AlignmentLines$recalculate$1
             {
                 super(1);
             }
@@ -126,14 +126,14 @@ public abstract class AbstractC1770 {
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((InterfaceC1769) obj);
                 return C5175.f14739;
             }
         };
         InterfaceC1769 interfaceC1769 = this.f5198;
-        interfaceC1769.mo3156(interfaceC6554);
+        interfaceC1769.mo3156(interfaceC6557);
         map.putAll(mo3303(interfaceC1769.mo3162()));
         this.f5197 = false;
     }

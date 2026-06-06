@@ -1,70 +1,39 @@
 package p056;
 
-import io.modelcontextprotocol.kotlin.sdk.Method$Defined;
-import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
-import p087.AbstractC7140;
-import p088.C7148;
-import p089.InterfaceC7177;
+import java.util.List;
+import kotlin.AbstractC5186;
+import kotlin.InterfaceC5183;
+import kotlin.LazyThreadSafetyMode;
+import p087.AbstractC7143;
+import p088.C7151;
+import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪苏世子哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪苏世哲兰子, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6828 implements InterfaceC6836 {
-    public static final C6844 Companion = new C6844();
+@InterfaceC7180
+public final class C6828 implements InterfaceC6795 {
+    public static final C6829 Companion = new C6829();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC6812 f18276;
+    public static final InterfaceC5183[] f18273 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C6630(22)), null};
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C7148 f18277;
+    public final C7151 f18274;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f18278;
+    public final List f18275;
 
-    public C6828(int i, String str, C7148 c7148, InterfaceC6812 interfaceC6812) {
+    public C6828(int i, List list, C7151 c7151) {
         if (1 != (i & 1)) {
-            AbstractC7140.m12394(i, 1, C6843.f18289.getDescriptor());
+            AbstractC7143.m12393(i, 1, C6830.f18276.getDescriptor());
             throw null;
         }
-        this.f18278 = str;
+        this.f18275 = list;
         if ((i & 2) == 0) {
-            this.f18277 = AbstractC6598.f17980;
+            this.f18274 = AbstractC6601.f17981;
         } else {
-            this.f18277 = c7148;
+            this.f18274 = c7151;
         }
-        if ((i & 4) == 0) {
-            this.f18276 = Method$Defined.ResourcesRead;
-        } else {
-            this.f18276 = interfaceC6812;
-        }
-    }
-
-    public final boolean equals(Object obj) {
-        if (this == obj) {
-            return true;
-        }
-        if (!(obj instanceof C6828)) {
-            return false;
-        }
-        C6828 c6828 = (C6828) obj;
-        return AbstractC4394.m8917(this.f18278, c6828.f18278) && AbstractC4394.m8917(this.f18277, c6828.f18277);
-    }
-
-    @Override // p056.InterfaceC6836
-    public final InterfaceC6812 getMethod() {
-        return this.f18276;
-    }
-
-    public final int hashCode() {
-        return this.f18277.f19120.hashCode() + (this.f18278.hashCode() * 31);
-    }
-
-    public final String toString() {
-        StringBuilder sb = new StringBuilder("ReadResourceRequest(uri=");
-        sb.append(this.f18278);
-        sb.append(", _meta=");
-        return AbstractC6133.m11552(sb, this.f18277, ')');
     }
 }

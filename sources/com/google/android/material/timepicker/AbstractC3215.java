@@ -10,17 +10,17 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.davemorrissey.labs.subscaleview.R;
-import p305.C8648;
-import p305.C8649;
-import p314.AbstractC8666;
+import p305.C8651;
+import p305.C8652;
+import p314.AbstractC8669;
 
 /* JADX INFO: renamed from: com.google.android.material.timepicker.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3215 extends ConstraintLayout {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final C8648 f10843;
+    public final C8651 f10843;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
     public int f10844;
@@ -32,12 +32,12 @@ public abstract class AbstractC3215 extends ConstraintLayout {
     public AbstractC3215(Context context, AttributeSet attributeSet) {
         super(context, attributeSet, R.attr.materialClockStyle);
         LayoutInflater.from(context).inflate(R.layout.material_radial_view_group, this);
-        C8648 c8648 = new C8648();
-        this.f10843 = c8648;
-        c8648.setShapeAppearanceModel(c8648.f24331.f24290.mo14270(new C8649(0.5f)));
-        this.f10843.m14321(ColorStateList.valueOf(-1));
+        C8651 c8651 = new C8651();
+        this.f10843 = c8651;
+        c8651.setShapeAppearanceModel(c8651.f24333.f24292.mo14272(new C8652(0.5f)));
+        this.f10843.m14323(ColorStateList.valueOf(-1));
         setBackground(this.f10843);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24420, R.attr.materialClockStyle, 0);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24422, R.attr.materialClockStyle, 0);
         this.f10844 = typedArrayObtainStyledAttributes.getDimensionPixelSize(0, 0);
         this.f10845 = new Runnable() { // from class: com.google.android.material.timepicker.飘花落叶言子楪苏世兰哲
             @Override // java.lang.Runnable
@@ -81,7 +81,7 @@ public abstract class AbstractC3215 extends ConstraintLayout {
 
     @Override // android.view.View
     public final void setBackgroundColor(int i) {
-        this.f10843.m14321(ColorStateList.valueOf(i));
+        this.f10843.m14323(ColorStateList.valueOf(i));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */

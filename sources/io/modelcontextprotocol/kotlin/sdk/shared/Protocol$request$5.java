@@ -7,33 +7,33 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
-import p052.InterfaceC6550;
-import p056.C6674;
-import p056.InterfaceC6832;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p056.C6677;
+import p056.InterfaceC6835;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.shared.Protocol$request$5", f = "Protocol.kt", l = {395}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.shared.Protocol$request$5", f = "Protocol.kt", l = {395}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u0004\u0018\u00010\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-final class Protocol$request$5 extends SuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ C6674 $message;
-    final /* synthetic */ InterfaceC6832 $messageId;
+final class Protocol$request$5 extends SuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ C6677 $message;
+    final /* synthetic */ InterfaceC6835 $messageId;
     int label;
     final /* synthetic */ AbstractC4306 this$0;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public Protocol$request$5(AbstractC4306 abstractC4306, C6674 c6674, InterfaceC6832 interfaceC6832, InterfaceC4356<? super Protocol$request$5> interfaceC4356) {
+    public Protocol$request$5(AbstractC4306 abstractC4306, C6677 c6677, InterfaceC6835 interfaceC6835, InterfaceC4356<? super Protocol$request$5> interfaceC4356) {
         super(2, interfaceC4356);
         this.this$0 = abstractC4306;
-        this.$message = c6674;
-        this.$messageId = interfaceC6832;
+        this.$message = c6677;
+        this.$messageId = interfaceC6835;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final Object invokeSuspend$lambda$0(InterfaceC6832 interfaceC6832) {
-        return "Sending request message with id: " + interfaceC6832;
+    public static final Object invokeSuspend$lambda$0(InterfaceC6835 interfaceC6835) {
+        return "Sending request message with id: " + interfaceC6835;
     }
 
     @Override // kotlin.coroutines.jvm.internal.BaseContinuationImpl
@@ -41,7 +41,7 @@ final class Protocol$request$5 extends SuspendLambda implements InterfaceC6550 {
         return new Protocol$request$5(this.this$0, this.$message, this.$messageId, interfaceC4356);
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((Protocol$request$5) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -57,14 +57,14 @@ final class Protocol$request$5 extends SuspendLambda implements InterfaceC6550 {
             if (interfaceC4308 == null) {
                 return null;
             }
-            C6674 c6674 = this.$message;
+            C6677 c6677 = this.$message;
             this.label = 1;
-            if (((AbstractC4309) interfaceC4308).m8752(c6674, this) == coroutineSingletons) {
+            if (((AbstractC4309) interfaceC4308).m8752(c6677, this) == coroutineSingletons) {
                 return coroutineSingletons;
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

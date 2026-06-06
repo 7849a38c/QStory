@@ -8,10 +8,10 @@ import java.util.Properties;
 import java.util.concurrent.atomic.AtomicReferenceFieldUpdater;
 import net.bytebuddy.asm.Advice;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p291.C8544;
+import p291.C8547;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2932 {
 
@@ -58,7 +58,7 @@ public abstract class AbstractC2932 {
     public static final ThreadLocal f9291;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-    public static final C8544 f9292;
+    public static final C8547 f9292;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public static final C2801 f9293;

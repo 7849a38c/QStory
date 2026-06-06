@@ -8,17 +8,17 @@ import java.util.Iterator;
 import java.util.List;
 import kotlin.collections.AbstractC4343;
 import kotlin.collections.AbstractC4344;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5144 extends AbstractC3055 {
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
     public static String m10173(String str) throws IOException {
         if (AbstractC5143.m10164("|")) {
-            C5880.m11230("marginPrefix must be non-blank string.");
+            C5919.m11249("marginPrefix must be non-blank string.");
             return null;
         }
         List listM10161 = AbstractC5143.m10161(str);
@@ -30,7 +30,7 @@ public abstract class AbstractC5144 extends AbstractC3055 {
         for (Object obj : listM10161) {
             int i2 = i + 1;
             if (i < 0) {
-                AbstractC8186.m13661();
+                AbstractC8189.m13662();
                 throw null;
             }
             String str2 = (String) obj;
@@ -120,7 +120,7 @@ public abstract class AbstractC5144 extends AbstractC3055 {
         for (Object obj2 : listM10161) {
             int i = length + 1;
             if (length < 0) {
-                AbstractC8186.m13661();
+                AbstractC8189.m13662();
                 throw null;
             }
             String str3 = (String) obj2;

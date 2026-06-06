@@ -5,13 +5,13 @@ import androidx.compose.ui.graphics.C1607;
 import androidx.compose.ui.graphics.C1610;
 import androidx.compose.ui.graphics.drawscope.InterfaceC1504;
 import kotlin.jvm.internal.AbstractC4394;
-import p205.C7901;
-import p205.C7903;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p205.C7905;
+import p205.C7907;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.painter.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1529 extends AbstractC1528 {
 
@@ -41,7 +41,7 @@ public final class C1529 extends AbstractC1528 {
         this.f4426 = 1;
         int i2 = (int) (width >> 32);
         if (i2 < 0 || (i = (int) (width & 4294967295L)) < 0 || i2 > c1610.f4718.getWidth() || i > c1610.f4718.getHeight()) {
-            C5880.m11230("Failed requirement.");
+            C5919.m11249("Failed requirement.");
             throw null;
         }
         this.f4425 = width;
@@ -56,7 +56,7 @@ public final class C1529 extends AbstractC1528 {
             return false;
         }
         C1529 c1529 = (C1529) obj;
-        return AbstractC4394.m8917(this.f4424, c1529.f4424) && C7903.m13323(0L, 0L) && C7901.m13316(this.f4423, c1529.f4423) && this.f4426 == c1529.f4426;
+        return AbstractC4394.m8917(this.f4424, c1529.f4424) && C7907.m13336(0L, 0L) && C7905.m13329(this.f4423, c1529.f4423) && this.f4426 == c1529.f4426;
     }
 
     public final int hashCode() {
@@ -67,9 +67,9 @@ public final class C1529 extends AbstractC1528 {
         StringBuilder sb = new StringBuilder("BitmapPainter(image=");
         sb.append(this.f4424);
         sb.append(", srcOffset=");
-        sb.append((Object) C7903.m13320(0L));
+        sb.append((Object) C7907.m13333(0L));
         sb.append(", srcSize=");
-        sb.append((Object) C7901.m13315(this.f4423));
+        sb.append((Object) C7905.m13328(this.f4423));
         sb.append(", filterQuality=");
         int i = this.f4426;
         sb.append((Object) (i == 0 ? "None" : i == 1 ? "Low" : i == 2 ? "Medium" : i == 3 ? "High" : "Unknown"));
@@ -91,7 +91,7 @@ public final class C1529 extends AbstractC1528 {
     @Override // androidx.compose.ui.graphics.painter.AbstractC1528
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final long mo2798() {
-        return AbstractC8186.m13653(this.f4425);
+        return AbstractC8189.m13654(this.f4425);
     }
 
     @Override // androidx.compose.ui.graphics.painter.AbstractC1528

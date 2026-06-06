@@ -2,13 +2,13 @@ package com.google.android.material.internal;
 
 import android.graphics.Typeface;
 import com.google.android.material.chip.Chip;
-import p301.C8610;
-import p392.AbstractC9121;
+import p301.C8613;
+import p392.AbstractC9124;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C3155 extends AbstractC9121 {
+public final class C3155 extends AbstractC9124 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final /* synthetic */ int f10503;
@@ -21,7 +21,7 @@ public final class C3155 extends AbstractC9121 {
         this.f10504 = obj;
     }
 
-    @Override // p392.AbstractC9121
+    @Override // p392.AbstractC9124
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final void mo7192(Typeface typeface, boolean z) {
         int i = this.f10503;
@@ -31,35 +31,35 @@ public final class C3155 extends AbstractC9121 {
                 if (!z) {
                     C3154 c3154 = (C3154) obj;
                     c3154.f10499 = true;
-                    C8610 c8610 = (C8610) c3154.f10498.get();
-                    if (c8610 != null) {
-                        c8610.m14241();
-                        c8610.invalidateSelf();
+                    C8613 c8613 = (C8613) c3154.f10498.get();
+                    if (c8613 != null) {
+                        c8613.m14243();
+                        c8613.invalidateSelf();
                     }
                     break;
                 }
                 break;
             default:
                 Chip chip = (Chip) obj;
-                C8610 c86102 = chip.f10224;
-                chip.setText(c86102.f24092 ? c86102.f24128 : chip.getText());
+                C8613 c86132 = chip.f10224;
+                chip.setText(c86132.f24094 ? c86132.f24130 : chip.getText());
                 chip.requestLayout();
                 chip.invalidate();
                 break;
         }
     }
 
-    @Override // p392.AbstractC9121
+    @Override // p392.AbstractC9124
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final void mo7193(int i) {
         switch (this.f10503) {
             case 0:
                 C3154 c3154 = (C3154) this.f10504;
                 c3154.f10499 = true;
-                C8610 c8610 = (C8610) c3154.f10498.get();
-                if (c8610 != null) {
-                    c8610.m14241();
-                    c8610.invalidateSelf();
+                C8613 c8613 = (C8613) c3154.f10498.get();
+                if (c8613 != null) {
+                    c8613.m14243();
+                    c8613.invalidateSelf();
                 }
                 break;
         }

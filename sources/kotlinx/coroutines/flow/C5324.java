@@ -1,10 +1,10 @@
 package kotlinx.coroutines.flow;
 
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.flow.飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5324 implements InterfaceC5317 {
 
@@ -12,10 +12,10 @@ public final class C5324 implements InterfaceC5317 {
     public final /* synthetic */ Ref$ObjectRef f14894;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC6550 f14895;
+    public final /* synthetic */ InterfaceC6553 f14895;
 
-    public C5324(InterfaceC6550 interfaceC6550, Ref$ObjectRef ref$ObjectRef) {
-        this.f14895 = interfaceC6550;
+    public C5324(InterfaceC6553 interfaceC6553, Ref$ObjectRef ref$ObjectRef) {
+        this.f14895 = interfaceC6553;
         this.f14894 = ref$ObjectRef;
     }
 
@@ -58,7 +58,7 @@ public final class C5324 implements InterfaceC5317 {
             goto L4b
         L2e:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L34:
             kotlin.AbstractC5184.m10206(r7)

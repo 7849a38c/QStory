@@ -36,23 +36,23 @@ import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlinx.coroutines.channels.InterfaceC5199;
 import kotlinx.coroutines.channels.InterfaceC5206;
 import net.bytebuddy.description.method.MethodDescription;
-import p046.InterfaceC6475;
-import p046.InterfaceC6477;
-import p052.InterfaceC6554;
-import p070.InterfaceC6904;
-import p099.AbstractC7238;
-import p100.InterfaceC7240;
-import p228.C8013;
+import p046.InterfaceC6478;
+import p046.InterfaceC6480;
+import p052.InterfaceC6557;
+import p070.InterfaceC6907;
+import p099.AbstractC7241;
+import p100.InterfaceC7243;
 import p228.C8017;
-import p228.C8022;
-import p228.InterfaceC8028;
-import p228.InterfaceC8029;
-import top.suzhelan.qstory.hook.item.C5880;
+import p228.C8021;
+import p228.C8026;
+import p228.InterfaceC8032;
+import p228.InterfaceC8033;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子哲世苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, InterfaceC6475, InterfaceC7240, InterfaceC8029 {
+public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, InterfaceC6478, InterfaceC7243, InterfaceC8033 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final Object f3894;
@@ -120,17 +120,17 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         throw new IllegalStateException(str2);
     }
 
-    @Override // p046.InterfaceC6475
-    public InterfaceC6477 getAnnotations() {
-        InterfaceC6477 interfaceC6477 = (InterfaceC6477) this.f3894;
-        if (interfaceC6477 != null) {
-            return interfaceC6477;
+    @Override // p046.InterfaceC6478
+    public InterfaceC6480 getAnnotations() {
+        InterfaceC6480 interfaceC6480 = (InterfaceC6480) this.f3894;
+        if (interfaceC6480 != null) {
+            return interfaceC6480;
         }
         m2395(1);
         throw null;
     }
 
-    @Override // p100.InterfaceC7240
+    @Override // p100.InterfaceC7243
     public AbstractC4881 getType() {
         AbstractC4881 abstractC4881 = (AbstractC4881) this.f3894;
         if (abstractC4881 != null) {
@@ -143,15 +143,15 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
     public List mo2397(AbstractC4807 abstractC4807, InterfaceC4700 interfaceC4700, AnnotatedCallableKind annotatedCallableKind) {
-        AbstractC7238 abstractC7238 = (AbstractC7238) this.f3894;
-        InterfaceC6904 interfaceC6904 = abstractC4807.f14015;
+        AbstractC7241 abstractC7241 = (AbstractC7241) this.f3894;
+        InterfaceC6907 interfaceC6907 = abstractC4807.f14015;
         interfaceC4700.getClass();
         annotatedCallableKind.getClass();
         if (interfaceC4700 instanceof ProtoBuf$Function) {
             List<ProtoBuf$Annotation> extensionReceiverAnnotationList = ((ProtoBuf$Function) interfaceC4700).getExtensionReceiverAnnotationList();
             extensionReceiverAnnotationList.getClass();
-            abstractC7238.getClass();
-            return m2407(extensionReceiverAnnotationList, null, interfaceC6904);
+            abstractC7241.getClass();
+            return m2407(extensionReceiverAnnotationList, null, interfaceC6907);
         }
         if (!(interfaceC4700 instanceof ProtoBuf$Property)) {
             C4210.m8602(interfaceC4700, "Unknown message: ");
@@ -164,8 +164,8 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         }
         List<ProtoBuf$Annotation> extensionReceiverAnnotationList2 = ((ProtoBuf$Property) interfaceC4700).getExtensionReceiverAnnotationList();
         extensionReceiverAnnotationList2.getClass();
-        abstractC7238.getClass();
-        return m2407(extensionReceiverAnnotationList2, null, interfaceC6904);
+        abstractC7241.getClass();
+        return m2407(extensionReceiverAnnotationList2, null, interfaceC6907);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
@@ -174,7 +174,7 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         protoBuf$Property.getClass();
         List<ProtoBuf$Annotation> backingFieldAnnotationList = protoBuf$Property.getBackingFieldAnnotationList();
         backingFieldAnnotationList.getClass();
-        ((AbstractC7238) this.f3894).getClass();
+        ((AbstractC7241) this.f3894).getClass();
         return m2407(backingFieldAnnotationList, null, abstractC4807.f14015);
     }
 
@@ -197,7 +197,7 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         abstractC4807.getClass();
         List<ProtoBuf$Annotation> annotationList = protoBuf$EnumEntry.getAnnotationList();
         annotationList.getClass();
-        return m2407(annotationList, (List) protoBuf$EnumEntry.getExtension(((AbstractC7238) this.f3894).f19302), abstractC4807.f14015);
+        return m2407(annotationList, (List) protoBuf$EnumEntry.getExtension(((AbstractC7241) this.f3894).f19303), abstractC4807.f14015);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲世楪兰苏, reason: contains not printable characters */
@@ -244,7 +244,7 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰苏世 */
-    public abstract InterfaceC6554 mo2391(InterfaceC5199 interfaceC5199);
+    public abstract InterfaceC6557 mo2391(InterfaceC5199 interfaceC5199);
 
     /* JADX INFO: renamed from: 飘花落叶言子哲楪苏世兰, reason: contains not printable characters */
     public List m2406(String str) {
@@ -253,15 +253,15 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲楪苏兰世, reason: contains not printable characters */
-    public ArrayList m2407(List list, List list2, InterfaceC6904 interfaceC6904) {
+    public ArrayList m2407(List list, List list2, InterfaceC6907 interfaceC6907) {
         if (list.isEmpty()) {
             list = list2 == null ? EmptyList.INSTANCE : list2;
         }
         ArrayList arrayList = new ArrayList(AbstractC4344.m8832(list, 10));
         for (ProtoBuf$Annotation protoBuf$Annotation : list) {
             protoBuf$Annotation.getClass();
-            interfaceC6904.getClass();
-            arrayList.add(((C4814) this).f14029.m9564(protoBuf$Annotation, interfaceC6904));
+            interfaceC6907.getClass();
+            arrayList.add(((C4814) this).f14029.m9564(protoBuf$Annotation, interfaceC6907));
         }
         return arrayList;
     }
@@ -283,7 +283,7 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         ProtoBuf$Class protoBuf$Class = c4819.f14040;
         List<ProtoBuf$Annotation> annotationList = protoBuf$Class.getAnnotationList();
         annotationList.getClass();
-        return m2407(annotationList, (List) protoBuf$Class.getExtension(((AbstractC7238) this.f3894).f19299), c4819.f14015);
+        return m2407(annotationList, (List) protoBuf$Class.getExtension(((AbstractC7241) this.f3894).f19300), c4819.f14015);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
@@ -297,12 +297,12 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public ArrayList mo2411(ProtoBuf$Type protoBuf$Type, InterfaceC6904 interfaceC6904) {
+    public ArrayList mo2411(ProtoBuf$Type protoBuf$Type, InterfaceC6907 interfaceC6907) {
         protoBuf$Type.getClass();
-        interfaceC6904.getClass();
+        interfaceC6907.getClass();
         List<ProtoBuf$Annotation> annotationList = protoBuf$Type.getAnnotationList();
         annotationList.getClass();
-        return m2407(annotationList, (List) protoBuf$Type.getExtension(((AbstractC7238) this.f3894).f19304), interfaceC6904);
+        return m2407(annotationList, (List) protoBuf$Type.getExtension(((AbstractC7241) this.f3894).f19305), interfaceC6907);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
@@ -313,7 +313,7 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         protoBuf$ValueParameter.getClass();
         List<ProtoBuf$Annotation> annotationList = protoBuf$ValueParameter.getAnnotationList();
         annotationList.getClass();
-        return m2407(annotationList, (List) protoBuf$ValueParameter.getExtension(((AbstractC7238) this.f3894).f19307), abstractC4807.f14015);
+        return m2407(annotationList, (List) protoBuf$ValueParameter.getExtension(((AbstractC7241) this.f3894).f19308), abstractC4807.f14015);
     }
 
     @Override // io.ktor.util.InterfaceC4214
@@ -328,21 +328,21 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰楪哲, reason: contains not printable characters */
     public List mo2414(AbstractC4807 abstractC4807, InterfaceC4700 interfaceC4700, AnnotatedCallableKind annotatedCallableKind) {
-        AbstractC7238 abstractC7238 = (AbstractC7238) this.f3894;
-        InterfaceC6904 interfaceC6904 = abstractC4807.f14015;
+        AbstractC7241 abstractC7241 = (AbstractC7241) this.f3894;
+        InterfaceC6907 interfaceC6907 = abstractC4807.f14015;
         interfaceC4700.getClass();
         annotatedCallableKind.getClass();
         if (interfaceC4700 instanceof ProtoBuf$Constructor) {
             ProtoBuf$Constructor protoBuf$Constructor = (ProtoBuf$Constructor) interfaceC4700;
             List<ProtoBuf$Annotation> annotationList = protoBuf$Constructor.getAnnotationList();
             annotationList.getClass();
-            return m2407(annotationList, (List) protoBuf$Constructor.getExtension(abstractC7238.f19300), interfaceC6904);
+            return m2407(annotationList, (List) protoBuf$Constructor.getExtension(abstractC7241.f19301), interfaceC6907);
         }
         if (interfaceC4700 instanceof ProtoBuf$Function) {
             ProtoBuf$Function protoBuf$Function = (ProtoBuf$Function) interfaceC4700;
             List<ProtoBuf$Annotation> annotationList2 = protoBuf$Function.getAnnotationList();
             annotationList2.getClass();
-            return m2407(annotationList2, (List) protoBuf$Function.getExtension(abstractC7238.f19298), interfaceC6904);
+            return m2407(annotationList2, (List) protoBuf$Function.getExtension(abstractC7241.f19299), interfaceC6907);
         }
         if (!(interfaceC4700 instanceof ProtoBuf$Property)) {
             C4210.m8602(interfaceC4700, "Unknown message: ");
@@ -353,22 +353,22 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
             ProtoBuf$Property protoBuf$Property = (ProtoBuf$Property) interfaceC4700;
             List<ProtoBuf$Annotation> annotationList3 = protoBuf$Property.getAnnotationList();
             annotationList3.getClass();
-            return m2407(annotationList3, (List) protoBuf$Property.getExtension(abstractC7238.f19297), interfaceC6904);
+            return m2407(annotationList3, (List) protoBuf$Property.getExtension(abstractC7241.f19298), interfaceC6907);
         }
         if (i == 2) {
             ProtoBuf$Property protoBuf$Property2 = (ProtoBuf$Property) interfaceC4700;
             List<ProtoBuf$Annotation> getterAnnotationList = protoBuf$Property2.getGetterAnnotationList();
             getterAnnotationList.getClass();
-            return m2407(getterAnnotationList, (List) protoBuf$Property2.getExtension(abstractC7238.f19296), interfaceC6904);
+            return m2407(getterAnnotationList, (List) protoBuf$Property2.getExtension(abstractC7241.f19297), interfaceC6907);
         }
         if (i != 3) {
-            C5880.m11233("Unsupported callable kind with property proto");
+            C5919.m11250("Unsupported callable kind with property proto");
             return null;
         }
         ProtoBuf$Property protoBuf$Property3 = (ProtoBuf$Property) interfaceC4700;
         List<ProtoBuf$Annotation> setterAnnotationList = protoBuf$Property3.getSetterAnnotationList();
         setterAnnotationList.getClass();
-        return m2407(setterAnnotationList, (List) protoBuf$Property3.getExtension(abstractC7238.f19303), interfaceC6904);
+        return m2407(setterAnnotationList, (List) protoBuf$Property3.getExtension(abstractC7241.f19304), interfaceC6907);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏兰世哲楪 */
@@ -386,10 +386,10 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
     /* JADX INFO: renamed from: 飘花落叶言子苏兰哲楪世 */
     public abstract void mo2394();
 
-    @Override // p228.InterfaceC8029
+    @Override // p228.InterfaceC8033
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
-    public InterfaceC8028 mo316(C8022 c8022) {
-        return new C8017((C8013) this.f3894, 2);
+    public InterfaceC8032 mo316(C8026 c8026) {
+        return new C8021((C8017) this.f3894, 2);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
@@ -398,23 +398,23 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         protoBuf$Property.getClass();
         List<ProtoBuf$Annotation> delegateFieldAnnotationList = protoBuf$Property.getDelegateFieldAnnotationList();
         delegateFieldAnnotationList.getClass();
-        ((AbstractC7238) this.f3894).getClass();
+        ((AbstractC7241) this.f3894).getClass();
         return m2407(delegateFieldAnnotationList, null, abstractC4807.f14015);
     }
 
     @Override // kotlin.reflect.jvm.internal.impl.serialization.deserialization.InterfaceC4811
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
-    public ArrayList mo2417(ProtoBuf$TypeParameter protoBuf$TypeParameter, InterfaceC6904 interfaceC6904) {
+    public ArrayList mo2417(ProtoBuf$TypeParameter protoBuf$TypeParameter, InterfaceC6907 interfaceC6907) {
         protoBuf$TypeParameter.getClass();
-        interfaceC6904.getClass();
+        interfaceC6907.getClass();
         List<ProtoBuf$Annotation> annotationList = protoBuf$TypeParameter.getAnnotationList();
         annotationList.getClass();
-        return m2407(annotationList, (List) protoBuf$TypeParameter.getExtension(((AbstractC7238) this.f3894).f19305), interfaceC6904);
+        return m2407(annotationList, (List) protoBuf$TypeParameter.getExtension(((AbstractC7241) this.f3894).f19306), interfaceC6907);
     }
 
-    public AbstractC1332(InterfaceC6477 interfaceC6477) {
-        if (interfaceC6477 != null) {
-            this.f3894 = interfaceC6477;
+    public AbstractC1332(InterfaceC6480 interfaceC6480) {
+        if (interfaceC6480 != null) {
+            this.f3894 = interfaceC6480;
         } else {
             m2395(0);
             throw null;
@@ -430,12 +430,12 @@ public abstract class AbstractC1332 implements InterfaceC4214, InterfaceC4811, I
         }
     }
 
-    public AbstractC1332(C8013 c8013) {
-        this.f3894 = c8013;
+    public AbstractC1332(C8017 c8017) {
+        this.f3894 = c8017;
     }
 
-    public AbstractC1332(AbstractC7238 abstractC7238) {
-        abstractC7238.getClass();
-        this.f3894 = abstractC7238;
+    public AbstractC1332(AbstractC7241 abstractC7241) {
+        abstractC7241.getClass();
+        this.f3894 = abstractC7241;
     }
 }

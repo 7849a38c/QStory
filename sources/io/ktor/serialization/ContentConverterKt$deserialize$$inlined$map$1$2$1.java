@@ -3,10 +3,10 @@ package io.ktor.serialization;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p063.InterfaceC6858;
+import p063.InterfaceC6861;
 
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.ktor.serialization.ContentConverterKt$deserialize$$inlined$map$1$2", f = "ContentConverter.kt", l = {51, 50}, m = "emit")
+@InterfaceC6861(c = "io.ktor.serialization.ContentConverterKt$deserialize$$inlined$map$1$2", f = "ContentConverter.kt", l = {51, 50}, m = "emit")
 @Metadata(k = 3, mv = {2, 0, 0}, xi = 48)
 public final class ContentConverterKt$deserialize$$inlined$map$1$2$1 extends ContinuationImpl {
     Object L$0;

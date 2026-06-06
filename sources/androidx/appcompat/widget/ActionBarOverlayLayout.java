@@ -36,13 +36,13 @@ import androidx.core.view.InterfaceC2251;
 import com.bumptech.glide.AbstractC3054;
 import com.davemorrissey.labs.subscaleview.R;
 import java.util.WeakHashMap;
-import p164.C7660;
-import p190.InterfaceC7784;
-import p190.MenuC7797;
-import p192.C7813;
-import top.suzhelan.qstory.hook.item.C5880;
+import p164.C7664;
+import p190.InterfaceC7788;
+import p190.MenuC7801;
+import p192.C7817;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251, InterfaceC2206 {
 
@@ -142,7 +142,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251,
     static {
         int i = Build.VERSION.SDK_INT;
         AbstractC2223 c2220 = i >= 36 ? new C2220() : i >= 35 ? new C2221() : i >= 34 ? new C2233() : i >= 31 ? new C2232() : i >= 30 ? new C2235() : i >= 29 ? new C2234() : new C2231();
-        c2220.mo4048(C7660.m12897(0, 1, 0, 1));
+        c2220.mo4048(C7664.m12910(0, 1, 0, 1));
         f420 = c2220.mo4046();
         f419 = new Rect();
     }
@@ -373,15 +373,15 @@ public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251,
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final void onNestedScrollAccepted(View view, View view2, int i) {
         C0111 c0111;
-        C7813 c7813;
+        C7817 c7817;
         this.f423.f2755 = i;
         this.f432 = getActionBarHideOffset();
         m474();
         InterfaceC0186 interfaceC0186 = this.f434;
-        if (interfaceC0186 == null || (c7813 = (c0111 = (C0111) interfaceC0186).f338) == null) {
+        if (interfaceC0186 == null || (c7817 = (c0111 = (C0111) interfaceC0186).f338) == null) {
             return;
         }
-        c7813.m13140();
+        c7817.m13153();
         c0111.f338 = null;
     }
 
@@ -580,7 +580,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251,
                 wrapper = (InterfaceC0220) callbackFindViewById;
             } else {
                 if (!(callbackFindViewById instanceof Toolbar)) {
-                    C5880.m11233("Can't make a decor toolbar out of ".concat(callbackFindViewById.getClass().getSimpleName()));
+                    C5919.m11250("Can't make a decor toolbar out of ".concat(callbackFindViewById.getClass().getSimpleName()));
                     return;
                 }
                 wrapper = ((Toolbar) callbackFindViewById).getWrapper();
@@ -590,7 +590,7 @@ public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251,
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m478(Menu menu, InterfaceC7784 interfaceC7784) {
+    public final void m478(Menu menu, InterfaceC7788 interfaceC7788) {
         m477();
         C0146 c0146 = (C0146) this.f440;
         Toolbar toolbar = c0146.f612;
@@ -598,28 +598,28 @@ public class ActionBarOverlayLayout extends ViewGroup implements InterfaceC2251,
             c0146.f614 = new C0197(toolbar.getContext());
         }
         C0197 c0197 = c0146.f614;
-        c0197.f788 = interfaceC7784;
-        MenuC7797 menuC7797 = (MenuC7797) menu;
-        if (menuC7797 == null && toolbar.f511 == null) {
+        c0197.f788 = interfaceC7788;
+        MenuC7801 menuC7801 = (MenuC7801) menu;
+        if (menuC7801 == null && toolbar.f511 == null) {
             return;
         }
         toolbar.m492();
-        MenuC7797 menuC77972 = toolbar.f511.f461;
-        if (menuC77972 == menuC7797) {
+        MenuC7801 menuC78012 = toolbar.f511.f461;
+        if (menuC78012 == menuC7801) {
             return;
         }
-        if (menuC77972 != null) {
-            menuC77972.m13122(toolbar.f521);
-            menuC77972.m13122(toolbar.f522);
+        if (menuC78012 != null) {
+            menuC78012.m13135(toolbar.f521);
+            menuC78012.m13135(toolbar.f522);
         }
         if (toolbar.f522 == null) {
             toolbar.f522 = new C0159(toolbar);
         }
         c0197.f786 = true;
         Context context = toolbar.f496;
-        if (menuC7797 != null) {
-            menuC7797.m13114(c0197, context);
-            menuC7797.m13114(toolbar.f522, toolbar.f496);
+        if (menuC7801 != null) {
+            menuC7801.m13127(c0197, context);
+            menuC7801.m13127(toolbar.f522, toolbar.f496);
         } else {
             c0197.mo610(context, null);
             toolbar.f522.mo610(toolbar.f496, null);

@@ -12,12 +12,12 @@ import com.davemorrissey.labs.subscaleview.R;
 import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;
-import p155.C7602;
-import p155.C7605;
+import p155.C7606;
+import p155.C7609;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2247 extends View.AccessibilityDelegate {
 
@@ -51,7 +51,7 @@ public final class C2247 extends View.AccessibilityDelegate {
     public final void onInitializeAccessibilityNodeInfo(View view, AccessibilityNodeInfo accessibilityNodeInfo) {
         Object tag;
         Object tag2;
-        C7602 c7602 = new C7602(accessibilityNodeInfo);
+        C7606 c7606 = new C7606(accessibilityNodeInfo);
         WeakHashMap weakHashMap = AbstractC2270.f6593;
         Object objM4275 = null;
         if (Build.VERSION.SDK_INT >= 28) {
@@ -68,7 +68,7 @@ public final class C2247 extends View.AccessibilityDelegate {
         if (i >= 28) {
             accessibilityNodeInfo.setScreenReaderFocusable(z);
         } else {
-            c7602.m12796(1, z);
+            c7606.m12809(1, z);
         }
         if (Build.VERSION.SDK_INT >= 28) {
             tag2 = Boolean.valueOf(AbstractC2284.m4266(view));
@@ -83,7 +83,7 @@ public final class C2247 extends View.AccessibilityDelegate {
         if (i >= 28) {
             accessibilityNodeInfo.setHeading(z2);
         } else {
-            c7602.m12796(2, z2);
+            c7606.m12809(2, z2);
         }
         CharSequence charSequenceM4223 = AbstractC2270.m4223(view);
         if (i >= 28) {
@@ -105,14 +105,14 @@ public final class C2247 extends View.AccessibilityDelegate {
         } else {
             accessibilityNodeInfo.getExtras().putCharSequence("androidx.view.accessibility.AccessibilityNodeInfoCompat.STATE_DESCRIPTION_KEY", charSequence);
         }
-        this.f6547.mo3581(view, c7602);
+        this.f6547.mo3581(view, c7606);
         accessibilityNodeInfo.getText();
         List list = (List) view.getTag(R.id.tag_accessibility_actions);
         if (list == null) {
             list = Collections.EMPTY_LIST;
         }
         for (int i2 = 0; i2 < list.size(); i2++) {
-            c7602.m12792((C7605) list.get(i2));
+            c7606.m12805((C7609) list.get(i2));
         }
     }
 

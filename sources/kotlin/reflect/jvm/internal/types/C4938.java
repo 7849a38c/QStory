@@ -4,10 +4,10 @@ import java.util.List;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.InterfaceC5091;
 import kotlin.reflect.InterfaceC5092;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.types.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4938 extends AbstractC4925 {
 
@@ -20,8 +20,8 @@ public final class C4938 extends AbstractC4925 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final AbstractC4925 f14296;
 
-    public C4938(AbstractC4925 abstractC4925, AbstractC4925 abstractC49252, boolean z, InterfaceC6539 interfaceC6539) {
-        super(interfaceC6539);
+    public C4938(AbstractC4925 abstractC4925, AbstractC4925 abstractC49252, boolean z, InterfaceC6542 interfaceC6542) {
+        super(interfaceC6542);
         this.f14295 = abstractC4925;
         this.f14296 = abstractC49252;
         this.f14294 = z;

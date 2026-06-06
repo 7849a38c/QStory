@@ -35,32 +35,32 @@ import androidx.compose.ui.platform.AbstractC1835;
 import androidx.compose.ui.platform.AbstractC1909;
 import kotlin.C5175;
 import net.bytebuddy.jar.asm.Opcodes;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p053.AbstractC6557;
-import p106.AbstractC7304;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p053.AbstractC6560;
 import p106.AbstractC7307;
-import p176.AbstractC7736;
-import p205.C7893;
-import p205.InterfaceC7891;
+import p106.AbstractC7310;
+import p176.AbstractC7740;
+import p205.C7897;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1072 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public static final void m1969(long j, Orientation orientation) {
         if (orientation == Orientation.Vertical) {
-            if (C7893.m13297(j) != Integer.MAX_VALUE) {
+            if (C7897.m13310(j) != Integer.MAX_VALUE) {
                 return;
             }
-            AbstractC7736.m13054("Vertically scrollable component was measured with an infinity maximum height constraints, which is disallowed. One of the common reasons is nesting layouts like LazyColumn and Column(Modifier.verticalScroll()). If you want to add a header before the list of items please add a header as a separate item() before the main items() inside the LazyColumn scope. There could be other reasons for this to happen: your ComposeView was added into a LinearLayout with some weight, you applied Modifier.wrapContentSize(unbounded = true) or wrote a custom layout. Please try to remove the source of infinite constraints in the hierarchy above the scrolling container.");
+            AbstractC7740.m13067("Vertically scrollable component was measured with an infinity maximum height constraints, which is disallowed. One of the common reasons is nesting layouts like LazyColumn and Column(Modifier.verticalScroll()). If you want to add a header before the list of items please add a header as a separate item() before the main items() inside the LazyColumn scope. There could be other reasons for this to happen: your ComposeView was added into a LinearLayout with some weight, you applied Modifier.wrapContentSize(unbounded = true) or wrote a custom layout. Please try to remove the source of infinite constraints in the hierarchy above the scrolling container.");
         } else {
-            if (C7893.m13296(j) != Integer.MAX_VALUE) {
+            if (C7897.m13309(j) != Integer.MAX_VALUE) {
                 return;
             }
-            AbstractC7736.m13054("Horizontally scrollable component was measured with an infinity maximum width constraints, which is disallowed. One of the common reasons is nesting layouts like LazyRow and Row(Modifier.horizontalScroll()). If you want to add a header before the list of items please add a header as a separate item() before the main items() inside the LazyRow scope. There could be other reasons for this to happen: your ComposeView was added into a LinearLayout with some weight, you applied Modifier.wrapContentSize(unbounded = true) or wrote a custom layout. Please try to remove the source of infinite constraints in the hierarchy above the scrolling container.");
+            AbstractC7740.m13067("Horizontally scrollable component was measured with an infinity maximum width constraints, which is disallowed. One of the common reasons is nesting layouts like LazyRow and Row(Modifier.horizontalScroll()). If you want to add a header before the list of items please add a header as a separate item() before the main items() inside the LazyRow scope. There could be other reasons for this to happen: your ComposeView was added into a LinearLayout with some weight, you applied Modifier.wrapContentSize(unbounded = true) or wrote a custom layout. Please try to remove the source of infinite constraints in the hierarchy above the scrolling container.");
         }
     }
 
@@ -77,9 +77,9 @@ public abstract class AbstractC1072 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static float m1972(EdgeEffect edgeEffect, float f, float f2, InterfaceC7891 interfaceC7891) {
+    public static float m1972(EdgeEffect edgeEffect, float f, float f2, InterfaceC7895 interfaceC7895) {
         float f3 = AbstractC1035.f3042;
-        double dMo1246 = interfaceC7891.mo1246() * 386.0878f * 160.0f * 0.84f;
+        double dMo1246 = interfaceC7895.mo1246() * 386.0878f * 160.0f * 0.84f;
         double dAbs = Math.abs(f) * 0.35f;
         double d = ((double) AbstractC1035.f3042) * dMo1246;
         float fExp = (float) (Math.exp((AbstractC1035.f3041 / AbstractC1035.f3040) * Math.log(dAbs / d)) * d);
@@ -87,13 +87,13 @@ public abstract class AbstractC1072 {
         if (fExp > (i >= 31 ? AbstractC1069.m1967(edgeEffect) : 0.0f) * f2) {
             return 0.0f;
         }
-        int iM12007 = AbstractC6557.m12007(f);
+        int iM12006 = AbstractC6560.m12006(f);
         if (i >= 31) {
-            edgeEffect.onAbsorb(iM12007);
+            edgeEffect.onAbsorb(iM12006);
             return f;
         }
         if (edgeEffect.isFinished()) {
-            edgeEffect.onAbsorb(iM12007);
+            edgeEffect.onAbsorb(iM12006);
         }
         return f;
     }
@@ -156,10 +156,10 @@ public abstract class AbstractC1072 {
             InterfaceC2129 interfaceC2129M3851 = AbstractC2120.m3851(c1324, interfaceC2129M2572);
             C1253 c1253M2371 = c1324.m2371();
             InterfaceC1784.f5221.getClass();
-            InterfaceC6539 interfaceC6539 = C1765.f5184;
+            InterfaceC6542 interfaceC6542 = C1765.f5184;
             c1324.m2386();
             if (c1324.f3837) {
-                c1324.m2370(interfaceC6539);
+                c1324.m2370(interfaceC6542);
             } else {
                 c1324.m2380();
             }
@@ -180,8 +180,8 @@ public abstract class AbstractC1072 {
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new InterfaceC6550() { // from class: androidx.compose.foundation.飘花落叶言子世兰苏哲楪
-                @Override // p052.InterfaceC6550
+            c1389M2365.f4033 = new InterfaceC6553() { // from class: androidx.compose.foundation.飘花落叶言子世兰苏哲楪
+                @Override // p052.InterfaceC6553
                 public final Object invoke(Object obj, Object obj2) {
                     ((Integer) obj2).getClass();
                     AbstractC1072.m1973(abstractC1528, interfaceC2129, interfaceC21183, c1730, f3, c16072, (InterfaceC1373) obj, AbstractC1367.m2460(i | 1), i2);
@@ -192,19 +192,19 @@ public abstract class AbstractC1072 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final void m1974(InterfaceC2129 interfaceC2129, InterfaceC6554 interfaceC6554, InterfaceC1373 interfaceC1373, int i) {
+    public static final void m1974(InterfaceC2129 interfaceC2129, InterfaceC6557 interfaceC6557, InterfaceC1373 interfaceC1373, int i) {
         C1324 c1324 = (C1324) interfaceC1373;
         c1324.m2381(-932836462);
-        int i2 = (c1324.m2350(interfaceC2129) ? 4 : 2) | i | (c1324.m2368(interfaceC6554) ? 32 : 16);
+        int i2 = (c1324.m2350(interfaceC2129) ? 4 : 2) | i | (c1324.m2368(interfaceC6557) ? 32 : 16);
         int i3 = 0;
         if (c1324.m2333(i2 & 1, (i2 & 19) != 18)) {
-            AbstractC0628.m1413(c1324, AbstractC1445.m2575(interfaceC2129, interfaceC6554));
+            AbstractC0628.m1413(c1324, AbstractC1445.m2575(interfaceC2129, interfaceC6557));
         } else {
             c1324.m2329();
         }
         C1389 c1389M2365 = c1324.m2365();
         if (c1389M2365 != null) {
-            c1389M2365.f4033 = new C1060(i, i3, interfaceC2129, interfaceC6554);
+            c1389M2365.f4033 = new C1060(i, i3, interfaceC2129, interfaceC6557);
         }
     }
 
@@ -221,19 +221,19 @@ public abstract class AbstractC1072 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static InterfaceC2129 m1977(InterfaceC0580 interfaceC0580, InterfaceC1016 interfaceC1016, InterfaceC6539 interfaceC6539, InterfaceC6539 interfaceC65392) {
+    public static InterfaceC2129 m1977(InterfaceC0580 interfaceC0580, InterfaceC1016 interfaceC1016, InterfaceC6542 interfaceC6542, InterfaceC6542 interfaceC65422) {
         if (interfaceC1016 instanceof InterfaceC1095) {
-            return new C1031((InterfaceC1095) interfaceC1016, interfaceC0580, interfaceC65392, interfaceC6539);
+            return new C1031((InterfaceC1095) interfaceC1016, interfaceC0580, interfaceC65422, interfaceC6542);
         }
         if (interfaceC1016 == null) {
-            return new C1031(null, interfaceC0580, interfaceC65392, interfaceC6539);
+            return new C1031(null, interfaceC0580, interfaceC65422, interfaceC6542);
         }
         C2125 c2125 = C2125.f6275;
-        return interfaceC0580 != null ? AbstractC1092.m1994(c2125, interfaceC0580, interfaceC1016).mo3856(new C1031(null, interfaceC0580, interfaceC65392, interfaceC6539)) : AbstractC2120.m3853(c2125, new C1058(interfaceC1016, interfaceC65392, interfaceC6539));
+        return interfaceC0580 != null ? AbstractC1092.m1994(c2125, interfaceC0580, interfaceC1016).mo3856(new C1031(null, interfaceC0580, interfaceC65422, interfaceC6542)) : AbstractC2120.m3853(c2125, new C1058(interfaceC1016, interfaceC65422, interfaceC6542));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static InterfaceC2129 m1978(InterfaceC2129 interfaceC2129, boolean z, String str, InterfaceC0580 interfaceC0580, InterfaceC6539 interfaceC6539, int i) {
+    public static InterfaceC2129 m1978(InterfaceC2129 interfaceC2129, boolean z, String str, InterfaceC0580 interfaceC0580, InterfaceC6542 interfaceC6542, int i) {
         if ((i & 1) != 0) {
             z = true;
         }
@@ -243,7 +243,7 @@ public abstract class AbstractC1072 {
         if ((i & 8) != 0) {
             interfaceC0580 = null;
         }
-        return interfaceC2129.mo3856(new C1061(interfaceC0580, z, str, interfaceC6539));
+        return interfaceC2129.mo3856(new C1061(interfaceC0580, z, str, interfaceC6542));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
@@ -265,8 +265,8 @@ public abstract class AbstractC1072 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public static final boolean m1982(KeyEvent keyEvent) {
-        long jM12478 = AbstractC7304.m12478(keyEvent);
-        int i = AbstractC7307.f19458;
-        return AbstractC7307.m12480(jM12478, AbstractC7307.f19493) || AbstractC7307.m12480(jM12478, AbstractC7307.f19490) || AbstractC7307.m12480(jM12478, AbstractC7307.f19474) || AbstractC7307.m12480(jM12478, AbstractC7307.f19489);
+        long jM12477 = AbstractC7307.m12477(keyEvent);
+        int i = AbstractC7310.f19459;
+        return AbstractC7310.m12479(jM12477, AbstractC7310.f19494) || AbstractC7310.m12479(jM12477, AbstractC7310.f19491) || AbstractC7310.m12479(jM12477, AbstractC7310.f19475) || AbstractC7310.m12479(jM12477, AbstractC7310.f19490);
     }
 }

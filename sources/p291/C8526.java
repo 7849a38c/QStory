@@ -1,84 +1,152 @@
 package p291;
 
-import androidx.collection.C0276;
-import com.alibaba.fastjson2.util.AbstractC2836;
-import com.alibaba.fastjson2.util.AbstractC2859;
-import com.alibaba.fastjson2.util.C2830;
-import com.alibaba.fastjson2.util.C2832;
-import com.alibaba.fastjson2.util.C2834;
-import com.alibaba.fastjson2.util.C2837;
-import com.alibaba.fastjson2.util.C2838;
-import com.alibaba.fastjson2.util.C2841;
-import com.alibaba.fastjson2.util.C2849;
-import com.alibaba.fastjson2.util.C2850;
-import java.sql.Clob;
-import p230.C8044;
+import com.alibaba.fastjson2.AbstractC2896;
+import com.alibaba.fastjson2.JSONWriter$Feature;
+import java.lang.reflect.Type;
+import java.util.List;
 
-/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏兰哲世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪子哲兰世苏.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8526 {
+public final class C8526 extends C8532 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static C8529 f23712;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
+    public final AbstractC8502 f23689;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final C8044 f23713 = new C8044(this, 11);
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
+    public final AbstractC8502 f23690;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C8544 f23714;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
+    public final AbstractC8502 f23691;
 
-    public C8526(C8544 c8544) {
-        this.f23714 = c8544;
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
+    public final AbstractC8502 f23692;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
+    public final AbstractC8502 f23693;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final AbstractC8502 f23694;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final AbstractC8502 f23695;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+    public final AbstractC8502 f23696;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final AbstractC8502 f23697;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final AbstractC8502 f23698;
+
+    public C8526(Class cls, String str, String str2, long j, List list) {
+        super(cls, str, str2, j, list);
+        this.f23694 = (AbstractC8502) list.get(0);
+        this.f23697 = (AbstractC8502) list.get(1);
+        this.f23698 = (AbstractC8502) list.get(2);
+        this.f23695 = (AbstractC8502) list.get(3);
+        this.f23696 = (AbstractC8502) list.get(4);
+        this.f23693 = (AbstractC8502) list.get(5);
+        this.f23692 = (AbstractC8502) list.get(6);
+        this.f23691 = (AbstractC8502) list.get(7);
+        this.f23690 = (AbstractC8502) list.get(8);
+        this.f23689 = (AbstractC8502) list.get(9);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static InterfaceC8528 m14073(Class cls, String str) {
-        switch (str) {
-            case "org.joda.time.LocalDate":
-                int i = AbstractC2836.f8828;
-                return new C2837(cls, null);
-            case "org.joda.time.chrono.GregorianChronology":
-                int i2 = AbstractC2836.f8828;
-                return new C2830(cls);
-            case "java.sql.Time":
-                return C2834.f8819;
-            case "org.joda.time.chrono.ISOChronology":
-                int i3 = AbstractC2836.f8828;
-                return new C2841(cls);
-            case "org.joda.time.DateTime":
-                return new C8457(null, null, new C2849(4));
-            case "java.sql.Timestamp":
-                return new C2832(null, null);
-            case "org.joda.time.LocalDateTime":
-                int i4 = AbstractC2836.f8828;
-                return new C2838(cls, null);
-            default:
-                if (AbstractC2859.f8979 == null && !AbstractC2859.f8980) {
-                    try {
-                        AbstractC2859.f8979 = Clob.class;
-                    } catch (Throwable unused) {
-                        AbstractC2859.f8980 = true;
-                    }
-                    break;
-                }
-                Class cls2 = AbstractC2859.f8979;
-                if (cls2 != null && cls2.isAssignableFrom(cls)) {
-                    C2850 c2850 = new C2850();
-                    if (AbstractC2859.f8979 == null && !AbstractC2859.f8980) {
-                        try {
-                            AbstractC2859.f8979 = Clob.class;
-                        } catch (Throwable unused2) {
-                            AbstractC2859.f8980 = true;
-                        }
-                    }
-                    if (AbstractC2859.f8979 != null) {
-                        return c2850;
-                    }
-                    C0276.m849("class java.sql.Clob not found");
-                    break;
-                }
-                return null;
+    @Override // p291.C8532, p291.InterfaceC8531
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final AbstractC8502 mo14072(long j) {
+        AbstractC8502 abstractC8502 = this.f23694;
+        if (j == abstractC8502.f23609) {
+            return abstractC8502;
         }
+        AbstractC8502 abstractC85022 = this.f23697;
+        if (j == abstractC85022.f23609) {
+            return abstractC85022;
+        }
+        AbstractC8502 abstractC85023 = this.f23698;
+        if (j == abstractC85023.f23609) {
+            return abstractC85023;
+        }
+        AbstractC8502 abstractC85024 = this.f23695;
+        if (j == abstractC85024.f23609) {
+            return abstractC85024;
+        }
+        AbstractC8502 abstractC85025 = this.f23696;
+        if (j == abstractC85025.f23609) {
+            return abstractC85025;
+        }
+        AbstractC8502 abstractC85026 = this.f23693;
+        if (j == abstractC85026.f23609) {
+            return abstractC85026;
+        }
+        AbstractC8502 abstractC85027 = this.f23692;
+        if (j == abstractC85027.f23609) {
+            return abstractC85027;
+        }
+        AbstractC8502 abstractC85028 = this.f23691;
+        if (j == abstractC85028.f23609) {
+            return abstractC85028;
+        }
+        AbstractC8502 abstractC85029 = this.f23690;
+        if (j == abstractC85029.f23609) {
+            return abstractC85029;
+        }
+        AbstractC8502 abstractC850210 = this.f23689;
+        if (j == abstractC850210.f23609) {
+            return abstractC850210;
+        }
+        return null;
+    }
+
+    @Override // p291.C8532, p291.InterfaceC8531
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
+    public final void mo5634(AbstractC2896 abstractC2896, Object obj, Object obj2, Type type, long j) {
+        long j2 = j | this.f23727;
+        long j3 = j2 | abstractC2896.f9176.f9151;
+        boolean z = (JSONWriter$Feature.BeanToArray.mask & j3) != 0;
+        if (abstractC2896.f9169) {
+            if (z) {
+                mo13999(abstractC2896, obj, type, j);
+                return;
+            } else {
+                mo5633(abstractC2896, obj, obj2, type, j);
+                return;
+            }
+        }
+        if (z) {
+            mo14000(abstractC2896, obj, obj2, type, j2);
+            return;
+        }
+        if (!this.f23728) {
+            if ((JSONWriter$Feature.ErrorOnNoneSerializable.mask & j3) != 0) {
+                m14082();
+                throw null;
+            }
+            if ((JSONWriter$Feature.IgnoreNoneSerializable.mask & j3) != 0) {
+                abstractC2896.mo5922();
+                return;
+            }
+        }
+        if (mo14078(abstractC2896)) {
+            m14080(abstractC2896, obj, obj2, type, 0L);
+            return;
+        }
+        abstractC2896.mo5952();
+        if ((JSONWriter$Feature.WriteClassName.mask & j2) != 0 || abstractC2896.m6013(obj, j)) {
+            m14081(abstractC2896);
+        }
+        this.f23694.mo13980(abstractC2896, obj);
+        this.f23697.mo13980(abstractC2896, obj);
+        this.f23698.mo13980(abstractC2896, obj);
+        this.f23695.mo13980(abstractC2896, obj);
+        this.f23696.mo13980(abstractC2896, obj);
+        this.f23693.mo13980(abstractC2896, obj);
+        this.f23692.mo13980(abstractC2896, obj);
+        this.f23691.mo13980(abstractC2896, obj);
+        this.f23690.mo13980(abstractC2896, obj);
+        this.f23689.mo13980(abstractC2896, obj);
+        abstractC2896.mo5949();
     }
 }

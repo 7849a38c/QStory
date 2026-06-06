@@ -12,11 +12,11 @@ import net.bytebuddy.description.type.TypeList;
 import net.bytebuddy.matcher.ElementMatcher;
 import net.bytebuddy.matcher.FilterableList;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface RecordComponentList<T extends RecordComponentDescription> extends FilterableList<T, RecordComponentList<T>> {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase<S extends RecordComponentDescription> extends FilterableList.AbstractBase<S, RecordComponentList<S>> implements RecordComponentList<S> {
         @Override // net.bytebuddy.description.type.RecordComponentList
         public RecordComponentList<RecordComponentDescription.InDefinedShape> asDefined() {
@@ -54,7 +54,7 @@ public interface RecordComponentList<T extends RecordComponentDescription> exten
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Empty<S extends RecordComponentDescription> extends FilterableList.Empty<S, RecordComponentList<S>> implements RecordComponentList<S> {
         @Override // net.bytebuddy.description.type.RecordComponentList
         public RecordComponentList<RecordComponentDescription.InDefinedShape> asDefined() {
@@ -72,7 +72,7 @@ public interface RecordComponentList<T extends RecordComponentDescription> exten
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TypeSubstituting extends AbstractBase<RecordComponentDescription.InGenericShape> {
         private final TypeDescription.Generic declaringType;
         private final List<? extends RecordComponentDescription> recordComponentDescriptions;
@@ -101,7 +101,7 @@ public interface RecordComponentList<T extends RecordComponentDescription> exten
 
     TypeList.Generic asTypeList();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Explicit<S extends RecordComponentDescription> extends AbstractBase<S> {
         private final List<? extends S> recordComponents;
 
@@ -124,7 +124,7 @@ public interface RecordComponentList<T extends RecordComponentDescription> exten
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedRecordComponents extends AbstractBase<RecordComponentDescription.InDefinedShape> {
         private final List<?> recordComponents;
 
@@ -147,7 +147,7 @@ public interface RecordComponentList<T extends RecordComponentDescription> exten
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForTokens extends AbstractBase<RecordComponentDescription.InDefinedShape> {
         private final List<? extends RecordComponentDescription.Token> tokens;
         private final TypeDescription typeDescription;

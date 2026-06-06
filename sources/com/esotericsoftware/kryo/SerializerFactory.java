@@ -8,11 +8,11 @@ import com.esotericsoftware.kryo.serializers.VersionFieldSerializer;
 import com.esotericsoftware.kryo.util.C3075;
 import com.esotericsoftware.kryo.util.Util;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface SerializerFactory<T extends Serializer> {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class BaseSerializerFactory<T extends Serializer> implements SerializerFactory<T> {
         @Override // com.esotericsoftware.kryo.SerializerFactory
         public boolean isSupported(Class cls) {
@@ -20,7 +20,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SingletonSerializerFactory<T extends Serializer> extends BaseSerializerFactory<T> {
         private final T serializer;
 
@@ -38,7 +38,7 @@ public interface SerializerFactory<T extends Serializer> {
 
     T newSerializer(Kryo kryo, Class cls);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class CompatibleFieldSerializerFactory extends BaseSerializerFactory<CompatibleFieldSerializer> {
         private final CompatibleFieldSerializer.CompatibleFieldSerializerConfig config;
 
@@ -60,7 +60,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class FieldSerializerFactory extends BaseSerializerFactory<FieldSerializer> {
         private final FieldSerializer.FieldSerializerConfig config;
 
@@ -82,7 +82,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class TaggedFieldSerializerFactory extends BaseSerializerFactory<TaggedFieldSerializer> {
         private final TaggedFieldSerializer.TaggedFieldSerializerConfig config;
 
@@ -104,7 +104,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class VersionFieldSerializerFactory extends BaseSerializerFactory<VersionFieldSerializer> {
         private final VersionFieldSerializer.VersionFieldSerializerConfig config;
 
@@ -126,7 +126,7 @@ public interface SerializerFactory<T extends Serializer> {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ReflectionSerializerFactory<T extends Serializer> extends BaseSerializerFactory<T> {
         private final Class<T> serializerClass;
 

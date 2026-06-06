@@ -9,12 +9,12 @@ import android.util.AttributeSet;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.View;
-import p162.AbstractC7648;
-import p164.AbstractC7662;
-import p188.AbstractC7768;
+import p162.AbstractC7652;
+import p164.AbstractC7666;
+import p188.AbstractC7772;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰楪哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0152 {
 
@@ -47,7 +47,7 @@ public abstract class AbstractC0152 {
         iArr[0] = i;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes((AttributeSet) null, iArr);
         try {
-            if (!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0 || (colorStateList = AbstractC7648.m12877(context, resourceId)) == null) {
+            if (!typedArrayObtainStyledAttributes.hasValue(0) || (resourceId = typedArrayObtainStyledAttributes.getResourceId(0, 0)) == 0 || (colorStateList = AbstractC7652.m12890(context, resourceId)) == null) {
                 colorStateList = typedArrayObtainStyledAttributes.getColorStateList(0);
             }
             return colorStateList;
@@ -82,12 +82,12 @@ public abstract class AbstractC0152 {
         }
         context.getTheme().resolveAttribute(R.attr.disabledAlpha, typedValue, true);
         float f = typedValue.getFloat();
-        return AbstractC7662.m12931(m604(context, i), Math.round(Color.alpha(r4) * f));
+        return AbstractC7666.m12944(m604(context, i), Math.round(Color.alpha(r4) * f));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public static void m606(Context context, View view) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC7768.f21108);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC7772.f21110);
         try {
             if (!typedArrayObtainStyledAttributes.hasValue(117)) {
                 Log.e("ThemeUtils", "View " + view.getClass() + " is an AppCompat widget that can only be used with a Theme.AppCompat theme (or descendant).");

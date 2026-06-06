@@ -7,10 +7,10 @@ import androidx.compose.runtime.snapshots.C1267;
 import kotlin.collections.AbstractC4343;
 import kotlinx.coroutines.channels.InterfaceC5199;
 import kotlinx.coroutines.channels.InterfaceC5206;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子哲世楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1330 extends AbstractC1332 {
 
@@ -57,7 +57,7 @@ public final class C1330 extends AbstractC1332 {
 
     @Override // androidx.compose.runtime.AbstractC1332
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰苏世, reason: contains not printable characters */
-    public final InterfaceC6554 mo2391(InterfaceC5199 interfaceC5199) {
+    public final InterfaceC6557 mo2391(InterfaceC5199 interfaceC5199) {
         InterfaceC5199 interfaceC51992 = this.f3889;
         if (interfaceC51992 != null && !interfaceC51992.equals(interfaceC5199)) {
             AbstractC1392.m2527("Requested a SingleSubscriptionSnapshotFlowManager to manage multiple subscriptions");

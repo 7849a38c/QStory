@@ -39,35 +39,35 @@ import lin.xposed.hook.javaplugin.view.C5548;
 import okio.ByteString;
 import org.slf4j.event.InterfaceC5746;
 import org.slf4j.helpers.NOPLogger;
-import p000.AbstractC6084;
-import p002.C6090;
-import p010.AbstractC6154;
-import p017.AbstractC6230;
-import p031.C6305;
-import p032.AbstractC6314;
-import p032.InterfaceC6311;
-import p033.AbstractC6321;
-import p035.C6338;
-import p139.C7530;
-import p160.AbstractC7631;
-import p160.C7632;
-import p175.AbstractC7734;
-import p257.C8204;
-import p263.AbstractC8252;
-import p263.C8251;
-import p266.C8259;
-import p349.C8861;
-import p400.InterfaceC9153;
-import p400.InterfaceC9154;
+import p000.AbstractC6087;
+import p002.C6093;
+import p010.AbstractC6157;
+import p017.AbstractC6233;
+import p031.C6309;
+import p032.AbstractC6318;
+import p032.InterfaceC6315;
+import p033.AbstractC6325;
+import p035.C6343;
+import p139.C7533;
+import p160.AbstractC7635;
+import p160.C7636;
+import p175.AbstractC7738;
+import p257.C8207;
+import p263.AbstractC8255;
+import p263.C8254;
+import p266.C8262;
+import p349.C8865;
+import p400.InterfaceC9156;
+import p400.InterfaceC9157;
 import retrofit2.C5754;
 import retrofit2.InterfaceC5777;
 import retrofit2.InterfaceC5794;
 import top.suzhelan.qstory.entity.QSResult;
 
 /* JADX INFO: renamed from: io.ktor.client.plugins.api.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, InterfaceC1620, InterfaceC2212, InterfaceC2440, InterfaceC2978, InterfaceC3035, InterfaceC3022, InterfaceC5746, InterfaceC9154, InterfaceC6311, InterfaceC5794 {
+public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, InterfaceC1620, InterfaceC2212, InterfaceC2440, InterfaceC2978, InterfaceC3035, InterfaceC3022, InterfaceC5746, InterfaceC9157, InterfaceC6315, InterfaceC5794 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f12089;
@@ -80,24 +80,24 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public static double m8274(C8251 c8251) {
-        return AbstractC6321.m11862(c8251, new double[]{0.0d, 71.0d, 124.0d, 253.0d, 278.0d, 300.0d, 360.0d}, new double[]{10.0d, 0.0d, 10.0d, 0.0d, 10.0d, 0.0d});
+    public static double m8274(C8254 c8254) {
+        return AbstractC6325.m11867(c8254, new double[]{0.0d, 71.0d, 124.0d, 253.0d, 278.0d, 300.0d, 360.0d}, new double[]{10.0d, 0.0d, 10.0d, 0.0d, 10.0d, 0.0d});
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public static double m8275(double d, double d2, double d3, boolean z) {
-        C8251 c8251M13804 = AbstractC8252.m13804(d, d2, d3);
+        C8254 c8254M13806 = AbstractC8255.m13806(d, d2, d3);
         double d4 = d3;
         while (true) {
-            double d5 = c8251M13804.f22854;
+            double d5 = c8254M13806.f22856;
             if (d5 >= d2 || 0.0d > d3 || d3 > 100.0d) {
                 break;
             }
             d3 += z ? -1.0d : 1.0d;
-            C8251 c8251M138042 = AbstractC8252.m13804(d, d2, d3);
-            if (d5 < c8251M138042.f22854) {
+            C8254 c8254M138062 = AbstractC8255.m13806(d, d2, d3);
+            if (d5 < c8254M138062.f22856) {
                 d4 = d3;
-                c8251M13804 = c8251M138042;
+                c8254M13806 = c8254M138062;
             }
         }
         return d4;
@@ -115,17 +115,17 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
     public static C2422 m8277(InterfaceC2421 interfaceC2421, C2418 c2418, int i) {
         InterfaceC2427 defaultViewModelProviderFactory = c2418;
         if ((i & 2) != 0) {
-            defaultViewModelProviderFactory = interfaceC2421 instanceof InterfaceC2405 ? ((InterfaceC2405) interfaceC2421).getDefaultViewModelProviderFactory() : C7530.f20419;
+            defaultViewModelProviderFactory = interfaceC2421 instanceof InterfaceC2405 ? ((InterfaceC2405) interfaceC2421).getDefaultViewModelProviderFactory() : C7533.f20420;
         }
-        AbstractC7631 defaultViewModelCreationExtras = interfaceC2421 instanceof InterfaceC2405 ? ((InterfaceC2405) interfaceC2421).getDefaultViewModelCreationExtras() : C7632.f20728;
+        AbstractC7635 defaultViewModelCreationExtras = interfaceC2421 instanceof InterfaceC2405 ? ((InterfaceC2405) interfaceC2421).getDefaultViewModelCreationExtras() : C7636.f20730;
         defaultViewModelProviderFactory.getClass();
         defaultViewModelCreationExtras.getClass();
         return new C2422(interfaceC2421.getViewModelStore(), defaultViewModelProviderFactory, defaultViewModelCreationExtras);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public static final double m8278(C8251 c8251, DynamicScheme$Platform dynamicScheme$Platform) {
-        double dM8282 = m8282(c8251);
+    public static final double m8278(C8254 c8254, DynamicScheme$Platform dynamicScheme$Platform) {
+        double dM8282 = m8282(c8254);
         int i = 28;
         if (dynamicScheme$Platform != DynamicScheme$Platform.PHONE && (dM8282 < 250.0d || dM8282 >= 270.0d)) {
             i = 20;
@@ -134,24 +134,24 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public static final double m8279(C8251 c8251, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
-        double dM8274 = m8274(c8251);
+    public static final double m8279(C8254 c8254, boolean z, DynamicScheme$Platform dynamicScheme$Platform) {
+        double dM8274 = m8274(c8254);
         return dynamicScheme$Platform == DynamicScheme$Platform.PHONE ? z ? (dM8274 < 105.0d || dM8274 >= 125.0d) ? 14 : 6 : 18 : 12;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public static double m8280(C8259 c8259, double d, double d2) {
-        return AbstractC6084.m11415(m8275(c8259.f22877, c8259.f22876, 0.0d, false), d, d2);
+    public static double m8280(C8262 c8262, double d, double d2) {
+        return AbstractC6087.m11415(m8275(c8262.f22879, c8262.f22878, 0.0d, false), d, d2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public static double m8281(C8259 c8259, double d, double d2) {
-        return AbstractC6084.m11415(m8275(c8259.f22877, c8259.f22876 * 1.0d, 100.0d, true), d, d2);
+    public static double m8281(C8262 c8262, double d, double d2) {
+        return AbstractC6087.m11415(m8275(c8262.f22879, c8262.f22878 * 1.0d, 100.0d, true), d, d2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰, reason: contains not printable characters */
-    public static double m8282(C8251 c8251) {
-        return AbstractC6321.m11862(c8251, new double[]{0.0d, 38.0d, 105.0d, 140.0d, 333.0d, 360.0d}, new double[]{-14.0d, 10.0d, -14.0d, 10.0d, -14.0d});
+    public static double m8282(C8254 c8254) {
+        return AbstractC6325.m11867(c8254, new double[]{0.0d, 38.0d, 105.0d, 140.0d, 333.0d, 360.0d}, new double[]{-14.0d, 10.0d, -14.0d, 10.0d, -14.0d});
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
@@ -165,7 +165,7 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
         boolean z;
         int i3;
         int i4;
-        ByteString byteString2 = C6090.f16646;
+        ByteString byteString2 = C6093.f16647;
         int size = byteString.size();
         int i5 = 0;
         while (i5 < size) {
@@ -193,13 +193,13 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
                     z = false;
                 } else {
                     byte b = byteStringArr[i10].getByte(i11);
-                    byte[] bArr = AbstractC6230.f17180;
+                    byte[] bArr = AbstractC6233.f17181;
                     int i13 = b & DefaultClassResolver.NAME;
                     z = z2;
                     i3 = i13;
                 }
                 byte b2 = byteString.getByte(i7 + i12);
-                byte[] bArr2 = AbstractC6230.f17180;
+                byte[] bArr2 = AbstractC6233.f17181;
                 i4 = i3 - (b2 & DefaultClassResolver.NAME);
                 if (i4 != 0) {
                     break;
@@ -243,58 +243,58 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
 
     @Override // retrofit2.InterfaceC5794
     public void onFailure(InterfaceC5777 interfaceC5777, Throwable th) {
-        AbstractC3056.m6668(-3540416778173959859L);
-        AbstractC3056.m6668(-3540419922090020531L);
-        String strM6668 = AbstractC3056.m6668(-3540419930679955123L);
-        String str = AbstractC6154.f16778;
-        AbstractC6154.m11574(strM6668, th.toString(), th, true);
-        C6338.f17466.m14638(Boolean.FALSE, AbstractC3056.m6668(-3540417280685133491L));
+        AbstractC3056.m6668(-3937677161528559015L);
+        AbstractC3056.m6668(-3937694049339966887L);
+        String strM6668 = AbstractC3056.m6668(-3937694057929901479L);
+        String str = AbstractC6157.f16779;
+        AbstractC6157.m11574(strM6668, th.toString(), th, true);
+        C6343.f17469.m14640(Boolean.FALSE, AbstractC3056.m6668(-3937676641837516199L));
     }
 
     @Override // retrofit2.InterfaceC5794
     public void onResponse(InterfaceC5777 interfaceC5777, C5754 c5754) throws InterruptedException {
-        AbstractC3056.m6668(-3540416778173959859L);
-        AbstractC3056.m6668(-3540416756699123379L);
+        AbstractC3056.m6668(-3937677161528559015L);
+        AbstractC3056.m6668(-3937677148643657127L);
         QSResult qSResult = (QSResult) c5754.f15756;
         if (qSResult == null || !qSResult.isSuccess()) {
-            C6338.f17466.m14638(Boolean.FALSE, AbstractC3056.m6668(-3540417280685133491L));
+            C6343.f17469.m14640(Boolean.FALSE, AbstractC3056.m6668(-3937676641837516199L));
             return;
         }
         Object data = qSResult.getData();
         Boolean bool = Boolean.TRUE;
         if (AbstractC4394.m8917(data, bool)) {
-            C6338.f17466.m14638(Boolean.FALSE, AbstractC3056.m6668(-3540417280685133491L));
+            C6343.f17469.m14640(Boolean.FALSE, AbstractC3056.m6668(-3937676641837516199L));
             return;
         }
-        C6338.f17466.m14638(bool, AbstractC3056.m6668(-3540417280685133491L));
-        C6338 c6338 = C6338.f17467;
+        C6343.f17469.m14640(bool, AbstractC3056.m6668(-3937676641837516199L));
+        C6343 c6343 = C6343.f17470;
         String msg = qSResult.getMsg();
-        AbstractC3056.m6668(-3540419973629628083L);
+        AbstractC3056.m6668(-3937694169599051175L);
         msg.getClass();
-        c6338.getClass();
-        while (AbstractC7734.m13018() == null) {
+        c6343.getClass();
+        while (AbstractC7738.m13031() == null) {
             Thread.sleep(100L);
         }
-        C8204 c8204 = new C8204();
-        c8204.f22614 = AbstractC3056.m6668(-3540518878136520371L);
-        c8204.mo13703();
-        c8204.f22626 = msg;
-        c8204.mo13703();
-        c8204.mo13701(AbstractC3056.m6668(-3540436238670778035L), new C5548(2));
-        c8204.m13713();
+        C8207 c8207 = new C8207();
+        c8207.f22615 = AbstractC3056.m6668(-3937577501107422631L);
+        c8207.mo13704();
+        c8207.f22627 = msg;
+        c8207.mo13704();
+        c8207.mo13702(AbstractC3056.m6668(-3937640074485958055L), new C5548(2));
+        c8207.m13714();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
     public void m8285() {
-        C8204 c8204 = new C8204();
-        c8204.f22614 = AbstractC3056.m6668(-3540417242030427827L);
-        c8204.mo13703();
-        c8204.f22626 = AbstractC3056.m6668(-3540417229145525939L);
-        c8204.mo13703();
-        c8204.f22625 = AbstractC3056.m6668(-3540417211965656755L);
-        c8204.mo13703();
-        c8204.m13713();
-        C8861.m14504().m14494(0).mo11105(new C6305(this, c8204, 0));
+        C8207 c8207 = new C8207();
+        c8207.f22615 = AbstractC3056.m6668(-3937677075629213095L);
+        c8207.mo13704();
+        c8207.f22627 = AbstractC3056.m6668(-3937677140053722535L);
+        c8207.mo13704();
+        c8207.f22626 = AbstractC3056.m6668(-3937677122873853351L);
+        c8207.mo13704();
+        c8207.m13714();
+        C8865.m14508().m14498(0).mo11106(new C6309(this, c8207, 0));
     }
 
     @Override // androidx.compose.ui.text.font.InterfaceC1972
@@ -351,9 +351,9 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
         return 0;
     }
 
-    @Override // p400.InterfaceC9154
+    @Override // p400.InterfaceC9157
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public InterfaceC9153 mo8286(String str) {
+    public InterfaceC9156 mo8286(String str) {
         return NOPLogger.NOP_LOGGER;
     }
 
@@ -370,10 +370,10 @@ public class C3885 implements InterfaceC0322, InterfaceC0847, InterfaceC1972, In
         }
     }
 
-    @Override // p032.InterfaceC6311
+    @Override // p032.InterfaceC6315
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public boolean mo8287(Method method) {
-        return method.getReturnType() == Void.TYPE && method.getParameterTypes().length == 1 && method.getParameterTypes()[0].equals(AbstractC6314.m11833(AbstractC3056.m6668(-3540505447773785779L)));
+        return method.getReturnType() == Void.TYPE && method.getParameterTypes().length == 1 && method.getParameterTypes()[0].equals(AbstractC6318.m11838(AbstractC3056.m6668(-3937553702693635495L)));
     }
 
     @Override // com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2978

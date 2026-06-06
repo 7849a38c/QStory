@@ -10,11 +10,11 @@ import androidx.compose.ui.layout.InterfaceC1695;
 import androidx.compose.ui.unit.LayoutDirection;
 import java.util.LinkedHashMap;
 import kotlin.jvm.internal.AbstractC4394;
-import p052.InterfaceC6554;
-import p205.C7903;
+import p052.InterfaceC6557;
+import p205.C7907;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1745 extends AbstractC1754 implements InterfaceC1655 {
 
@@ -142,22 +142,22 @@ public abstract class AbstractC1745 extends AbstractC1754 implements InterfaceC1
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰世楪, reason: contains not printable characters */
     public final long m3199(AbstractC1745 abstractC1745, boolean z) {
-        long jM13321 = 0;
+        long jM13334 = 0;
         while (!this.equals(abstractC1745)) {
             if (!this.f5149 || !z) {
-                jM13321 = C7903.m13321(jM13321, this.f5061);
+                jM13334 = C7907.m13334(jM13334, this.f5061);
             }
             AbstractC1794 abstractC1794 = this.f5062.f5255;
             abstractC1794.getClass();
             this = abstractC1794.mo3275();
             this.getClass();
         }
-        return jM13321;
+        return jM13334;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏兰楪世, reason: contains not printable characters */
     public final void m3200(long j) {
-        if (!C7903.m13323(this.f5061, j)) {
+        if (!C7907.m13336(this.f5061, j)) {
             this.f5061 = j;
             AbstractC1794 abstractC1794 = this.f5062;
             C1747 c1747 = abstractC1794.f5258.f5131.f5164;
@@ -178,13 +178,13 @@ public abstract class AbstractC1745 extends AbstractC1754 implements InterfaceC1
         mo3118(this.f5061, 0.0f, null);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return this.f5062.mo1246();
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return this.f5062.mo1247();
@@ -198,7 +198,7 @@ public abstract class AbstractC1745 extends AbstractC1754 implements InterfaceC1
 
     @Override // androidx.compose.ui.layout.AbstractC1724
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰 */
-    public final void mo3118(long j, float f, InterfaceC6554 interfaceC6554) {
+    public final void mo3118(long j, float f, InterfaceC6557 interfaceC6557) {
         m3200(j);
         if (this.f5147) {
             return;

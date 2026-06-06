@@ -5,16 +5,16 @@ import com.bumptech.glide.AbstractC3056;
 import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.InterfaceC3749;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p075.C6954;
-import p175.AbstractC7734;
-import p230.C8044;
+import p075.C6957;
+import p175.AbstractC7738;
 import p230.C8048;
-import p257.C8194;
-import p257.C8204;
-import p348.InterfaceC8857;
+import p230.C8052;
+import p257.C8197;
+import p257.C8207;
+import p348.InterfaceC8861;
 
 /* JADX INFO: renamed from: lin.xposed.hook.javaplugin.view.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final /* synthetic */ class C5548 implements InterfaceC3749 {
 
@@ -31,23 +31,23 @@ public final /* synthetic */ class C5548 implements InterfaceC3749 {
             case 0:
                 break;
             case 1:
-                new C6954(26).m12238();
+                new C6957(26).m12237();
                 break;
             case 2:
-                AbstractC7734.m13025(AbstractC7734.m13018());
+                AbstractC7738.m13038(AbstractC7738.m13031());
                 break;
             case 3:
                 break;
             case 4:
-                C8204 c8204 = (C8204) abstractC3737;
-                C8044 c8044 = new C8044(15);
-                c8204.getClass();
-                C8194.m13689(AbstractC3056.m6668(-3540766882433093299L));
-                InterfaceC8857 interfaceC8857 = (InterfaceC8857) c8044.f22219;
+                C8207 c8207 = (C8207) abstractC3737;
+                C8048 c8048 = new C8048(15);
+                c8207.getClass();
+                C8197.m13690(AbstractC3056.m6668(-3937326447384069543L));
+                InterfaceC8861 interfaceC8861 = (InterfaceC8861) c8048.f22221;
                 String currentUin = QQEnvTool.getCurrentUin();
-                AbstractC3056.m6668(-3540420712364002995L);
+                AbstractC3056.m6668(-3937693259065984423L);
                 currentUin.getClass();
-                interfaceC8857.m14497(currentUin).mo11105(new C8048(c8204, c8044));
+                interfaceC8861.m14501(currentUin).mo11106(new C8052(c8207, c8048));
                 break;
             case 5:
                 break;

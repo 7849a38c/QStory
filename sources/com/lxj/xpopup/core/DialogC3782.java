@@ -16,10 +16,10 @@ import com.lxj.xpopup.enums.PopupStatus;
 import com.lxj.xpopup.util.AbstractC3785;
 import com.lxj.xpopup.util.AbstractC3787;
 import net.bytebuddy.utility.JavaConstant;
-import p276.AbstractC8353;
+import p276.AbstractC8356;
 
 /* JADX INFO: renamed from: com.lxj.xpopup.core.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class DialogC3782 extends Dialog {
 
@@ -217,7 +217,7 @@ public final class DialogC3782 extends Dialog {
         getWindow().setAttributes(attributes);
         getWindow().setStatusBarColor(0);
         this.f11808.popupInfo.getClass();
-        int i2 = AbstractC8353.f23037;
+        int i2 = AbstractC8356.f23039;
         getWindow().addFlags(Integer.MIN_VALUE);
         this.f11808.popupInfo.getClass();
         this.f11808.popupInfo.getClass();
@@ -258,7 +258,7 @@ public final class DialogC3782 extends Dialog {
         super.onWindowFocusChanged(z);
         this.f11808.popupInfo.getClass();
         this.f11808.popupInfo.getClass();
-        int i = AbstractC8353.f23037;
+        int i = AbstractC8356.f23039;
         this.f11808.popupInfo.getClass();
         this.f11808.popupInfo.getClass();
         if (z && (abstractC3775 = this.f11808) != null && abstractC3775.hasMoveUp && abstractC3775.popupStatus == PopupStatus.Show) {

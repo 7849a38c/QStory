@@ -10,12 +10,12 @@ import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
 import net.bytebuddy.pool.TypePool;
-import p066.AbstractC6866;
-import p079.AbstractC6985;
-import p098.C7236;
+import p066.AbstractC6869;
+import p079.AbstractC6988;
+import p098.C7239;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4770 extends AbstractC4767 {
 
@@ -46,13 +46,13 @@ public final class C4770 extends AbstractC4767 {
         AbstractC4877 abstractC4877Mo9035;
         interfaceC4485.getClass();
         C4687 c4687 = this.f13903;
-        AbstractC6985 abstractC6985M9087 = AbstractC4490.m9087(interfaceC4485, c4687);
-        if (abstractC6985M9087 != null) {
-            int i = AbstractC6866.f18316;
-            if (!AbstractC6866.m12089(abstractC6985M9087, ClassKind.ENUM_CLASS)) {
-                abstractC6985M9087 = null;
+        AbstractC6988 abstractC6988M9087 = AbstractC4490.m9087(interfaceC4485, c4687);
+        if (abstractC6988M9087 != null) {
+            int i = AbstractC6869.f18317;
+            if (!AbstractC6869.m12088(abstractC6988M9087, ClassKind.ENUM_CLASS)) {
+                abstractC6988M9087 = null;
             }
-            if (abstractC6985M9087 != null && (abstractC4877Mo9035 = abstractC6985M9087.mo9035()) != null) {
+            if (abstractC6988M9087 != null && (abstractC4877Mo9035 = abstractC6988M9087.mo9035()) != null) {
                 return abstractC4877Mo9035;
             }
         }
@@ -60,6 +60,6 @@ public final class C4770 extends AbstractC4767 {
         String string = c4687.toString();
         String str = this.f13902.f13701;
         str.getClass();
-        return C7236.m12444(errorTypeKind, string, str);
+        return C7239.m12443(errorTypeKind, string, str);
     }
 }

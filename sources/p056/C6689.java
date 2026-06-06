@@ -1,56 +1,119 @@
 package p056;
 
-import androidx.window.area.C2558;
 import java.util.List;
-import kotlin.AbstractC5186;
 import kotlin.InterfaceC5183;
-import kotlin.LazyThreadSafetyMode;
-import p087.AbstractC7140;
-import p088.C7148;
-import p089.InterfaceC7177;
+import kotlin.jvm.internal.AbstractC4394;
+import p087.AbstractC7143;
+import p087.C7099;
+import p087.C7128;
+import p087.InterfaceC7078;
+import p088.C7149;
+import p088.C7151;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p090.InterfaceC7187;
+import p090.InterfaceC7188;
+import p091.InterfaceC7190;
+import p144.C7546;
+import p316.C8675;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
-public final class C6689 implements InterfaceC6792 {
-    public static final C6685 Companion = new C6685();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final InterfaceC5183[] f18106 = {AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C2558(27)), null, null, null};
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final C7148 f18107;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C7148 f18108;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final Boolean f18109;
+public final /* synthetic */ class C6689 implements InterfaceC7078 {
+    private static final InterfaceC7190 descriptor;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final List f18110;
+    public static final C6689 f18105;
 
-    public C6689(int i, List list, Boolean bool, C7148 c7148, C7148 c71482) {
-        if (1 != (i & 1)) {
-            AbstractC7140.m12394(i, 1, C6686.f18104.getDescriptor());
-            throw null;
+    static {
+        C6689 c6689 = new C6689();
+        f18105 = c6689;
+        C7128 c7128 = new C7128("io.modelcontextprotocol.kotlin.sdk.CompatibilityCallToolResult", c6689, 4);
+        c7128.m12382("content", false);
+        c7128.m12382("isError", true);
+        c7128.m12382("_meta", true);
+        c7128.m12382("toolResult", true);
+        descriptor = c7128;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // p087.InterfaceC7078
+    public final InterfaceC7183[] childSerializers() {
+        C7149 c7149 = C7149.f19117;
+        return new InterfaceC7183[]{C6692.f18107[0].getValue(), C8675.m14355(C7099.f19030), c7149, c7149};
+    }
+
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7188 interfaceC7188Mo6876 = interfaceC7186.mo6876(interfaceC7190);
+        InterfaceC5183[] interfaceC5183Arr = C6692.f18107;
+        interfaceC7188Mo6876.getClass();
+        boolean z = true;
+        int i = 0;
+        List list = null;
+        Boolean bool = null;
+        C7151 c7151 = null;
+        C7151 c71512 = null;
+        while (z) {
+            int iMo10672 = interfaceC7188Mo6876.mo10672(interfaceC7190);
+            if (iMo10672 == -1) {
+                z = false;
+            } else if (iMo10672 == 0) {
+                list = (List) interfaceC7188Mo6876.mo6874(interfaceC7190, 0, (InterfaceC7183) interfaceC5183Arr[0].getValue(), list);
+                i |= 1;
+            } else if (iMo10672 == 1) {
+                bool = (Boolean) interfaceC7188Mo6876.mo6875(interfaceC7190, 1, C7099.f19030, bool);
+                i |= 2;
+            } else if (iMo10672 == 2) {
+                c7151 = (C7151) interfaceC7188Mo6876.mo6874(interfaceC7190, 2, C7149.f19117, c7151);
+                i |= 4;
+            } else {
+                if (iMo10672 != 3) {
+                    C7546.m12738(iMo10672);
+                    return null;
+                }
+                c71512 = (C7151) interfaceC7188Mo6876.mo6874(interfaceC7190, 3, C7149.f19117, c71512);
+                i |= 8;
+            }
         }
-        this.f18110 = list;
-        if ((i & 2) == 0) {
-            this.f18109 = Boolean.FALSE;
-        } else {
-            this.f18109 = bool;
+        interfaceC7188Mo6876.mo6877(interfaceC7190);
+        return new C6692(i, list, bool, c7151, c71512);
+    }
+
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return descriptor;
+    }
+
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        C6692 c6692 = (C6692) obj;
+        c6692.getClass();
+        InterfaceC7190 interfaceC7190 = descriptor;
+        InterfaceC7187 interfaceC7187Mo6800 = interfaceC7185.mo6800(interfaceC7190);
+        InterfaceC7183 interfaceC7183 = (InterfaceC7183) C6692.f18107[0].getValue();
+        List list = c6692.f18111;
+        C7151 c7151 = c6692.f18108;
+        C7151 c71512 = c6692.f18109;
+        Boolean bool = c6692.f18110;
+        interfaceC7187Mo6800.mo6791(interfaceC7190, 0, interfaceC7183, list);
+        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || !AbstractC4394.m8917(bool, Boolean.FALSE)) {
+            interfaceC7187Mo6800.mo6807(interfaceC7190, 1, C7099.f19030, bool);
         }
-        if ((i & 4) == 0) {
-            this.f18108 = AbstractC6598.f17980;
-        } else {
-            this.f18108 = c7148;
+        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || !AbstractC4394.m8917(c71512, AbstractC6601.f17981)) {
+            interfaceC7187Mo6800.mo6791(interfaceC7190, 2, C7149.f19117, c71512);
         }
-        if ((i & 8) == 0) {
-            this.f18107 = AbstractC6598.f17980;
-        } else {
-            this.f18107 = c71482;
+        if (interfaceC7187Mo6800.mo10671(interfaceC7190) || !AbstractC4394.m8917(c7151, AbstractC6601.f17981)) {
+            interfaceC7187Mo6800.mo6791(interfaceC7190, 3, C7149.f19117, c7151);
         }
+        interfaceC7187Mo6800.mo6801(interfaceC7190);
+    }
+
+    @Override // p087.InterfaceC7078
+    public final InterfaceC7183[] typeParametersSerializers() {
+        return AbstractC7143.f19108;
     }
 }

@@ -1,23 +1,23 @@
 package androidx.compose.ui.semantics;
 
-import p048.C6511;
-import top.suzhelan.qstory.hook.item.C5880;
+import p048.C6514;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C1955 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C1955 f5773 = new C1955(new C6511());
+    public static final C1955 f5773 = new C1955(new C6514());
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6511 f5774;
+    public final C6514 f5774;
 
-    public C1955(C6511 c6511) {
-        this.f5774 = c6511;
+    public C1955(C6514 c6514) {
+        this.f5774 = c6514;
         if (Float.isNaN(0.0f)) {
-            C5880.m11230("current must not be NaN");
+            C5919.m11249("current must not be NaN");
             throw null;
         }
     }

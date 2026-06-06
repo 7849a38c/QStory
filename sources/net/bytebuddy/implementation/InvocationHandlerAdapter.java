@@ -30,10 +30,10 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public abstract class InvocationHandlerAdapter implements Implementation.Composable {
@@ -50,12 +50,12 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
     protected final boolean privileged;
     protected final boolean returning;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface AssignerConfigurable extends Implementation.Composable {
         Implementation.Composable withAssigner(Assigner assigner);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface WithoutPrivilegeConfiguration extends AssignerConfigurable {
         AssignerConfigurable withPrivilegedLookup();
     }
@@ -89,7 +89,7 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
 
     public ByteCodeAppender.Size apply(MethodVisitor methodVisitor, Implementation.Context context, MethodDescription methodDescription, StackManipulation stackManipulation, FieldDescription fieldDescription) {
         if (methodDescription.isStatic() || methodDescription.isConstructor()) {
-            C5880.m11233(AbstractC2442.m4562("It is not possible to apply an invocation handler onto the static method or constructor ", methodDescription));
+            C5919.m11250(AbstractC2442.m4562("It is not possible to apply an invocation handler onto the static method or constructor ", methodDescription));
             return null;
         }
         MethodConstant.CanCache canCacheOfPrivileged = this.privileged ? MethodConstant.ofPrivileged(methodDescription.asDefined()) : MethodConstant.of(methodDescription.asDefined());
@@ -114,7 +114,7 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
     }
 
     public int hashCode() {
-        return this.assigner.hashCode() + ((((((AbstractC6133.m11539(getClass().hashCode() * 31, 31, this.fieldName) + (this.cached ? 1 : 0)) * 31) + (this.privileged ? 1 : 0)) * 31) + (this.returning ? 1 : 0)) * 31);
+        return this.assigner.hashCode() + ((((((AbstractC6136.m11539(getClass().hashCode() * 31, 31, this.fieldName) + (this.cached ? 1 : 0)) * 31) + (this.privileged ? 1 : 0)) * 31) + (this.returning ? 1 : 0)) * 31);
     }
 
     public abstract Implementation withAssigner(Assigner assigner);
@@ -131,12 +131,12 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
         return new ForInstance(str, true, false, true, Assigner.DEFAULT, invocationHandler);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForField extends InvocationHandlerAdapter implements WithoutPrivilegeConfiguration {
         private final FieldLocator.Factory fieldLocatorFactory;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final FieldDescription fieldDescription;
@@ -232,13 +232,13 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForInstance extends InvocationHandlerAdapter implements WithoutPrivilegeConfiguration {
         private static final String PREFIX = "invocationHandler";
         protected final InvocationHandler invocationHandler;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public class Appender implements ByteCodeAppender {
             private final TypeDescription instrumentedType;
@@ -306,7 +306,7 @@ public abstract class InvocationHandlerAdapter implements Implementation.Composa
             if (zIsEmpty) {
                 return instrumentedType.withField(new FieldDescription.Token(str, 4169, InvocationHandlerAdapter.INVOCATION_HANDLER_TYPE)).withInitializer(new LoadedTypeInitializer.ForStaticField(this.fieldName, this.invocationHandler));
             }
-            C2308.m4342(AbstractC6133.m11550("Field with name ", str, " and type "), InvocationHandlerAdapter.INVOCATION_HANDLER_TYPE.asErasure(), " already declared by ", instrumentedType);
+            C2308.m4342(AbstractC6136.m11550("Field with name ", str, " and type "), InvocationHandlerAdapter.INVOCATION_HANDLER_TYPE.asErasure(), " already declared by ", instrumentedType);
             return null;
         }
 

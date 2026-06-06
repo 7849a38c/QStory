@@ -10,14 +10,14 @@ import kotlin.collections.AbstractC4346;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.ContinuationImpl;
-import p056.AbstractC6600;
-import p056.C6711;
-import p063.InterfaceC6858;
-import top.suzhelan.qstory.hook.item.C5880;
+import p056.AbstractC6603;
+import p056.C6714;
+import p063.InterfaceC6861;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.client.Client", f = "Client.kt", l = {82, 90, 101, 103}, m = "connect$suspendImpl")
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.client.Client", f = "Client.kt", l = {82, 90, 101, 103}, m = "connect$suspendImpl")
 @Metadata(k = 3, mv = {2, 1, 0}, xi = 48)
 final class Client$connect$1 extends ContinuationImpl {
     Object L$0;
@@ -59,11 +59,11 @@ final class Client$connect$1 extends ContinuationImpl {
             if (i2 == 2) {
                 AbstractC0053.m137(this.L$0);
                 AbstractC5184.m10206(obj2);
-                C6711 c6711 = (C6711) obj2;
-                if (AbstractC4346.m8843(c6711.f18149, AbstractC6600.f17983)) {
+                C6714 c6714 = (C6714) obj2;
+                if (AbstractC4346.m8843(c6714.f18150, AbstractC6603.f17984)) {
                     throw null;
                 }
-                throw new IllegalStateException("Server's protocol version is not supported: " + c6711.f18149);
+                throw new IllegalStateException("Server's protocol version is not supported: " + c6714.f18150);
             }
             if (i2 == 3) {
                 AbstractC0053.m137(this.L$0);
@@ -71,7 +71,7 @@ final class Client$connect$1 extends ContinuationImpl {
                 return C5175.f14739;
             }
             if (i2 != 4) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             Throwable th = (Throwable) this.L$0;

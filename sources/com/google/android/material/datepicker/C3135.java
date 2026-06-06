@@ -42,14 +42,14 @@ import java.util.WeakHashMap;
 import kotlin.reflect.jvm.internal.AbstractC5061;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
 import lin.xposed.hook.javaplugin.C5553;
-import p251.AbstractC8170;
-import p300.ViewOnTouchListenerC8605;
-import p305.C8648;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p251.AbstractC8174;
+import p300.ViewOnTouchListenerC8608;
+import p305.C8651;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.android.material.datepicker.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
 
@@ -75,7 +75,7 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
     public CheckableImageButton f10329;
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪哲苏世, reason: contains not printable characters */
-    public C8648 f10330;
+    public C8651 f10330;
 
     /* JADX INFO: renamed from: 飘花落叶言子兰楪苏世哲, reason: contains not printable characters */
     public TextView f10331;
@@ -145,7 +145,7 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
     public static boolean m7154(Context context, int i) {
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC8170.m13583(context, MaterialCalendar.class.getCanonicalName(), R.attr.materialCalendarStyle).data, new int[]{i});
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(AbstractC8174.m13595(context, MaterialCalendar.class.getCanonicalName(), R.attr.materialCalendarStyle).data, new int[]{i});
         boolean z = typedArrayObtainStyledAttributes.getBoolean(0, false);
         typedArrayObtainStyledAttributes.recycle();
         return z;
@@ -236,7 +236,7 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
         C2332 c2332 = new C2332(abstractC2313M4432);
         c2332.m4421(R.id.mtrl_calendar_frame, this.f10333, str);
         if (c2332.f6855) {
-            C5880.m11233("This transaction is already being added to the back stack");
+            C5919.m11250("This transaction is already being added to the back stack");
         } else {
             c2332.f6854 = false;
             c2332.f6850.m4368(c2332, false);
@@ -268,13 +268,13 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
         Dialog dialog = new Dialog(contextM4425, iMo7109);
         Context context = dialog.getContext();
         this.f10350 = m7154(context, android.R.attr.windowFullscreen);
-        this.f10330 = new C8648(context, null, R.attr.materialCalendarStyle, R.style.Widget_MaterialComponents_MaterialCalendar);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC8666.f24444, R.attr.materialCalendarStyle, R.style.Widget_MaterialComponents_MaterialCalendar);
+        this.f10330 = new C8651(context, null, R.attr.materialCalendarStyle, R.style.Widget_MaterialComponents_MaterialCalendar);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(null, AbstractC8669.f24446, R.attr.materialCalendarStyle, R.style.Widget_MaterialComponents_MaterialCalendar);
         int color = typedArrayObtainStyledAttributes.getColor(1, 0);
         typedArrayObtainStyledAttributes.recycle();
-        this.f10330.m14318(context);
-        this.f10330.m14321(ColorStateList.valueOf(color));
-        this.f10330.m14320(dialog.getWindow().getDecorView().getElevation());
+        this.f10330.m14320(context);
+        this.f10330.m14323(ColorStateList.valueOf(color));
+        this.f10330.m14322(dialog.getWindow().getDecorView().getElevation());
         return dialog;
     }
 
@@ -284,7 +284,7 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
         super.mo4438();
         Dialog dialog = this.f6927;
         if (dialog == null) {
-            C5553.m10825(this, "DialogFragment ", " does not have a Dialog.");
+            C5553.m10826(this, "DialogFragment ", " does not have a Dialog.");
             return;
         }
         Window window = dialog.getWindow();
@@ -326,10 +326,10 @@ public class C3135<S> extends DialogInterfaceOnCancelListenerC2343 {
             View decorView = window.getDecorView();
             Dialog dialog2 = this.f6927;
             if (dialog2 == null) {
-                C5553.m10825(this, "DialogFragment ", " does not have a Dialog.");
+                C5553.m10826(this, "DialogFragment ", " does not have a Dialog.");
                 return;
             }
-            decorView.setOnTouchListener(new ViewOnTouchListenerC8605(dialog2, rect));
+            decorView.setOnTouchListener(new ViewOnTouchListenerC8608(dialog2, rect));
         }
         m7157();
     }

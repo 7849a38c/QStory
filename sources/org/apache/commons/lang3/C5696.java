@@ -1,11 +1,11 @@
 package org.apache.commons.lang3;
 
-import p371.AbstractC8965;
+import p371.AbstractC8968;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5696 extends AbstractC8965 {
+public final class C5696 extends AbstractC8968 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public static final String f15632 = String.valueOf('\"');
@@ -14,13 +14,13 @@ public final class C5696 extends AbstractC8965 {
     public static final char[] f15631 = {',', '\"', '\r', '\n'};
 
     /* JADX WARN: Removed duplicated region for block: B:29:0x007d  */
-    @Override // p371.AbstractC8965
+    @Override // p371.AbstractC8968
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final int mo11002(java.lang.CharSequence r11, int r12, java.io.StringWriter r13) throws java.io.IOException {
+    public final int mo11003(java.lang.CharSequence r11, int r12, java.io.StringWriter r13) throws java.io.IOException {
         /*
             r10 = this;
             r10 = 0
@@ -39,10 +39,10 @@ public final class C5696 extends AbstractC8965 {
             int r12 = r12 - r1
             java.lang.CharSequence r12 = r11.subSequence(r1, r12)
             java.lang.String r12 = r12.toString()
-            boolean r0 = org.apache.commons.lang3.AbstractC5694.m11001(r12)
+            boolean r0 = org.apache.commons.lang3.AbstractC5694.m11002(r12)
             if (r0 != 0) goto L7d
             char[] r0 = org.apache.commons.lang3.C5696.f15631
-            boolean r1 = org.apache.commons.lang3.AbstractC5685.m10994(r0)
+            boolean r1 = org.apache.commons.lang3.AbstractC5685.m10995(r0)
             if (r1 == 0) goto L35
             goto L7d
         L35:
@@ -74,7 +74,7 @@ public final class C5696 extends AbstractC8965 {
             java.lang.String r1 = org.apache.commons.lang3.C5696.f15632
             java.lang.String r0 = androidx.activity.AbstractC0053.m146(r0, r1, r1)
             org.apache.commons.lang3.飘花落叶言子楪兰世苏哲 r2 = org.apache.commons.lang3.C5690.f15623
-            java.lang.String r12 = r2.m10997(r12, r0, r1)
+            java.lang.String r12 = r2.m10998(r12, r0, r1)
             r13.write(r12)
             goto L84
         L77:
@@ -98,9 +98,9 @@ public final class C5696 extends AbstractC8965 {
             return r10
         L9d:
             java.lang.String r11 = "CsvUnescaper should never reach the [1] index"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r11)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r11)
             return r10
         */
-        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.lang3.C5696.mo11002(java.lang.CharSequence, int, java.io.StringWriter):int");
+        throw new UnsupportedOperationException("Method not decompiled: org.apache.commons.lang3.C5696.mo11003(java.lang.CharSequence, int, java.io.StringWriter):int");
     }
 }

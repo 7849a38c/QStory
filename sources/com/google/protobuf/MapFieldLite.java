@@ -8,7 +8,7 @@ import java.util.Map;
 import java.util.Set;
 import lin.xposed.hook.javaplugin.C5553;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
     private static final MapFieldLite<?, ?> EMPTY_MAP_FIELD;
@@ -37,7 +37,7 @@ public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
             if (!(obj instanceof InterfaceC3398)) {
                 return obj.hashCode();
             }
-            C5553.m10824();
+            C5553.m10825();
             return 0;
         }
         byte[] bArr = (byte[]) obj;
@@ -74,7 +74,7 @@ public final class MapFieldLite<K, V> extends LinkedHashMap<K, V> {
         if (isMutable()) {
             return;
         }
-        C5553.m10824();
+        C5553.m10825();
     }
 
     public static <K, V> boolean equals(Map<K, V> map, Map<K, V> map2) {

@@ -6,12 +6,12 @@ import java.nio.charset.StandardCharsets;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.pool.TypePool;
 import net.bytebuddy.utility.JavaConstant;
-import p278.C8361;
-import p297.AbstractC8596;
-import p297.C8595;
+import p278.C8364;
+import p297.AbstractC8599;
+import p297.C8598;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲楪世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2731 {
 
@@ -25,13 +25,13 @@ public final class C2731 {
     public final boolean f8326;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C8595 f8327;
+    public final C8598 f8327;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final Class f8328;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C8361 f8329;
+    public final C8364 f8329;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
     public final String f8330;
@@ -57,15 +57,15 @@ public final class C2731 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final String f8337;
 
-    public C2731(C8361 c8361, Class cls, C8595 c8595, boolean z, AbstractC2761[] abstractC2761Arr, Constructor constructor) {
-        this.f8329 = c8361;
+    public C2731(C8364 c8364, Class cls, C8598 c8598, boolean z, AbstractC2761[] abstractC2761Arr, Constructor constructor) {
+        this.f8329 = c8364;
         this.f8328 = cls;
-        this.f8327 = c8595;
+        this.f8327 = c8598;
         this.f8326 = cls == null || Modifier.isPublic(cls.getModifiers());
         this.f8325 = z;
         this.f8324 = abstractC2761Arr;
         this.f8335 = constructor;
-        this.f8330 = cls == null ? TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME : AbstractC8596.m14195(cls);
+        this.f8330 = cls == null ? TypeProxy.SilentConstruction.Appender.JAVA_LANG_OBJECT_INTERNAL_NAME : AbstractC8599.m14197(cls);
         boolean z2 = false;
         int iMin = 0;
         int iMax = 0;
@@ -115,16 +115,16 @@ public final class C2731 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final boolean m5486() {
-        return (this.f8329.f23099 & 288230376151711744L) != 0;
+        return (this.f8329.f23101 & 288230376151711744L) != 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final boolean m5487() {
-        return (this.f8329.f23099 & 1152921504606846976L) != 0;
+        return (this.f8329.f23101 & 1152921504606846976L) != 0;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final boolean m5488() {
-        return (this.f8329.f23099 & 576460752303423488L) != 0;
+        return (this.f8329.f23101 & 576460752303423488L) != 0;
     }
 }

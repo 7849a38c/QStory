@@ -36,17 +36,17 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 import java.util.WeakHashMap;
-import p198.AbstractC7845;
-import p201.AbstractC7867;
+import p198.AbstractC7849;
 import p201.AbstractC7871;
-import p201.C7868;
-import p201.InterfaceC7870;
-import p201.ViewGroupOnHierarchyChangeListenerC7869;
-import p225.ViewTreeObserverOnPreDrawListenerC7996;
-import top.suzhelan.qstory.hook.item.C5880;
+import p201.AbstractC7875;
+import p201.C7872;
+import p201.InterfaceC7874;
+import p201.ViewGroupOnHierarchyChangeListenerC7873;
+import p225.ViewTreeObserverOnPreDrawListenerC8000;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, InterfaceC2206 {
 
@@ -75,7 +75,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     public boolean f6404;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰, reason: contains not printable characters */
-    public ViewTreeObserverOnPreDrawListenerC7996 f6405;
+    public ViewTreeObserverOnPreDrawListenerC8000 f6405;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
     public View f6406;
@@ -122,7 +122,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final ArrayList f6420;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C2164();
 
@@ -176,7 +176,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         this.f6412 = new int[2];
         this.f6416 = new int[2];
         this.f6408 = new C0966();
-        int[] iArr = AbstractC7845.f21412;
+        int[] iArr = AbstractC7849.f21414;
         TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, iArr, R.attr.coordinatorLayoutStyle, 0);
         if (Build.VERSION.SDK_INT >= 29) {
             saveAttributeDataForStyleable(context, iArr, attributeSet, typedArrayObtainStyledAttributes, R.attr.coordinatorLayoutStyle, 0);
@@ -195,7 +195,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         this.f6411 = typedArrayObtainStyledAttributes.getDrawable(1);
         typedArrayObtainStyledAttributes.recycle();
         m3927();
-        super.setOnHierarchyChangeListener(new ViewGroupOnHierarchyChangeListenerC7869(this));
+        super.setOnHierarchyChangeListener(new ViewGroupOnHierarchyChangeListenerC7873(this));
         WeakHashMap weakHashMap = AbstractC2270.f6593;
         if (getImportantForAccessibility() == 0) {
             setImportantForAccessibility(1);
@@ -210,68 +210,68 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public static void m3920(View view, int i) {
-        C7868 c7868 = (C7868) view.getLayoutParams();
-        int i2 = c7868.f21666;
+        C7872 c7872 = (C7872) view.getLayoutParams();
+        int i2 = c7872.f21668;
         if (i2 != i) {
             WeakHashMap weakHashMap = AbstractC2270.f6593;
             view.offsetLeftAndRight(i - i2);
-            c7868.f21666 = i;
+            c7872.f21668 = i;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
     public static void m3921(View view, int i) {
-        C7868 c7868 = (C7868) view.getLayoutParams();
-        int i2 = c7868.f21667;
+        C7872 c7872 = (C7872) view.getLayoutParams();
+        int i2 = c7872.f21669;
         if (i2 != i) {
             WeakHashMap weakHashMap = AbstractC2270.f6593;
             view.offsetTopAndBottom(i - i2);
-            c7868.f21667 = i;
+            c7872.f21669 = i;
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static C7868 m3922(View view) {
-        C7868 c7868 = (C7868) view.getLayoutParams();
-        if (!c7868.f21657) {
-            InterfaceC7870 interfaceC7870 = null;
+    public static C7872 m3922(View view) {
+        C7872 c7872 = (C7872) view.getLayoutParams();
+        if (!c7872.f21659) {
+            InterfaceC7874 interfaceC7874 = null;
             for (Class<?> superclass = view.getClass(); superclass != null; superclass = superclass.getSuperclass()) {
-                interfaceC7870 = (InterfaceC7870) superclass.getAnnotation(InterfaceC7870.class);
-                if (interfaceC7870 != null) {
+                interfaceC7874 = (InterfaceC7874) superclass.getAnnotation(InterfaceC7874.class);
+                if (interfaceC7874 != null) {
                     break;
                 }
             }
-            if (interfaceC7870 != null) {
+            if (interfaceC7874 != null) {
                 try {
-                    AbstractC7871 abstractC7871 = (AbstractC7871) interfaceC7870.value().getDeclaredConstructor(null).newInstance(null);
-                    AbstractC7871 abstractC78712 = c7868.f21658;
-                    if (abstractC78712 != abstractC7871) {
-                        if (abstractC78712 != null) {
-                            abstractC78712.mo7039();
+                    AbstractC7875 abstractC7875 = (AbstractC7875) interfaceC7874.value().getDeclaredConstructor(null).newInstance(null);
+                    AbstractC7875 abstractC78752 = c7872.f21660;
+                    if (abstractC78752 != abstractC7875) {
+                        if (abstractC78752 != null) {
+                            abstractC78752.mo7039();
                         }
-                        c7868.f21658 = abstractC7871;
-                        c7868.f21657 = true;
-                        if (abstractC7871 != null) {
-                            abstractC7871.mo7040(c7868);
+                        c7872.f21660 = abstractC7875;
+                        c7872.f21659 = true;
+                        if (abstractC7875 != null) {
+                            abstractC7875.mo7040(c7872);
                         }
                     }
                 } catch (Exception e) {
-                    Log.e("CoordinatorLayout", "Default behavior class " + interfaceC7870.value().getName() + " could not be instantiated. Did you forget a default constructor?", e);
+                    Log.e("CoordinatorLayout", "Default behavior class " + interfaceC7874.value().getName() + " could not be instantiated. Did you forget a default constructor?", e);
                 }
             }
-            c7868.f21657 = true;
+            c7872.f21659 = true;
         }
-        return c7868;
+        return c7872;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static void m3923(int i, Rect rect, Rect rect2, C7868 c7868, int i2, int i3) {
-        int i4 = c7868.f21656;
+    public static void m3923(int i, Rect rect, Rect rect2, C7872 c7872, int i2, int i3) {
+        int i4 = c7872.f21658;
         if (i4 == 0) {
             i4 = 17;
         }
         int absoluteGravity = Gravity.getAbsoluteGravity(i4, i);
-        int i5 = c7868.f21655;
+        int i5 = c7872.f21657;
         if ((i5 & 7) == 0) {
             i5 |= 8388611;
         }
@@ -300,14 +300,14 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup
     public final boolean checkLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return (layoutParams instanceof C7868) && super.checkLayoutParams(layoutParams);
+        return (layoutParams instanceof C7872) && super.checkLayoutParams(layoutParams);
     }
 
     @Override // android.view.ViewGroup
     public final boolean drawChild(Canvas canvas, View view, long j) {
-        AbstractC7871 abstractC7871 = ((C7868) view.getLayoutParams()).f21658;
-        if (abstractC7871 != null) {
-            abstractC7871.getClass();
+        AbstractC7875 abstractC7875 = ((C7872) view.getLayoutParams()).f21660;
+        if (abstractC7875 != null) {
+            abstractC7875.getClass();
         }
         return super.drawChild(canvas, view, j);
     }
@@ -324,12 +324,12 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateDefaultLayoutParams() {
-        return new C7868();
+        return new C7872();
     }
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        return layoutParams instanceof C7868 ? new C7868((C7868) layoutParams) : layoutParams instanceof ViewGroup.MarginLayoutParams ? new C7868((ViewGroup.MarginLayoutParams) layoutParams) : new C7868(layoutParams);
+        return layoutParams instanceof C7872 ? new C7872((C7872) layoutParams) : layoutParams instanceof ViewGroup.MarginLayoutParams ? new C7872((ViewGroup.MarginLayoutParams) layoutParams) : new C7872(layoutParams);
     }
 
     public final List<View> getDependencySortedChildren() {
@@ -367,7 +367,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         m3925(false);
         if (this.f6404) {
             if (this.f6405 == null) {
-                this.f6405 = new ViewTreeObserverOnPreDrawListenerC7996(this);
+                this.f6405 = new ViewTreeObserverOnPreDrawListenerC8000(this);
             }
             getViewTreeObserver().addOnPreDrawListener(this.f6405);
         }
@@ -424,14 +424,14 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup, android.view.View
     public final void onLayout(boolean z, int i, int i2, int i3, int i4) {
-        AbstractC7871 abstractC7871;
+        AbstractC7875 abstractC7875;
         WeakHashMap weakHashMap = AbstractC2270.f6593;
         int layoutDirection = getLayoutDirection();
         ArrayList arrayList = this.f6420;
         int size = arrayList.size();
         for (int i5 = 0; i5 < size; i5++) {
             View view = (View) arrayList.get(i5);
-            if (view.getVisibility() != 8 && ((abstractC7871 = ((C7868) view.getLayoutParams()).f21658) == null || !abstractC7871.mo7006(this, view, layoutDirection))) {
+            if (view.getVisibility() != 8 && ((abstractC7875 = ((C7872) view.getLayoutParams()).f21660) == null || !abstractC7875.mo7006(this, view, layoutDirection))) {
                 m3929(view, layoutDirection);
             }
         }
@@ -459,9 +459,9 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             if (childAt.getVisibility() != 8) {
-                C7868 c7868 = (C7868) childAt.getLayoutParams();
-                if (c7868.m13192(0)) {
-                    AbstractC7871 abstractC7871 = c7868.f21658;
+                C7872 c7872 = (C7872) childAt.getLayoutParams();
+                if (c7872.m13205(0)) {
+                    AbstractC7875 abstractC7875 = c7872.f21660;
                 }
             }
         }
@@ -470,15 +470,15 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean onNestedPreFling(View view, float f, float f2) {
-        AbstractC7871 abstractC7871;
+        AbstractC7875 abstractC7875;
         int childCount = getChildCount();
         boolean zMo7046 = false;
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             if (childAt.getVisibility() != 8) {
-                C7868 c7868 = (C7868) childAt.getLayoutParams();
-                if (c7868.m13192(0) && (abstractC7871 = c7868.f21658) != null) {
-                    zMo7046 |= abstractC7871.mo7046(view);
+                C7872 c7872 = (C7872) childAt.getLayoutParams();
+                if (c7872.m13205(0) && (abstractC7875 = c7872.f21660) != null) {
+                    zMo7046 |= abstractC7875.mo7046(view);
                 }
             }
         }
@@ -514,9 +514,9 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             int id = childAt.getId();
-            AbstractC7871 abstractC7871 = m3922(childAt).f21658;
-            if (id != -1 && abstractC7871 != null && (parcelable2 = (Parcelable) sparseArray.get(id)) != null) {
-                abstractC7871.mo7002(childAt, parcelable2);
+            AbstractC7875 abstractC7875 = m3922(childAt).f21660;
+            if (id != -1 && abstractC7875 != null && (parcelable2 = (Parcelable) sparseArray.get(id)) != null) {
+                abstractC7875.mo7002(childAt, parcelable2);
             }
         }
     }
@@ -530,8 +530,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
             int id = childAt.getId();
-            AbstractC7871 abstractC7871 = ((C7868) childAt.getLayoutParams()).f21658;
-            if (id != -1 && abstractC7871 != null && (parcelableMo7001 = abstractC7871.mo7001(childAt)) != null) {
+            AbstractC7875 abstractC7875 = ((C7872) childAt.getLayoutParams()).f21660;
+            if (id != -1 && abstractC7875 != null && (parcelableMo7001 = abstractC7875.mo7001(childAt)) != null) {
                 sparseArray.append(id, parcelableMo7001);
             }
         }
@@ -580,8 +580,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         L18:
             android.view.View r6 = r0.f6407
             android.view.ViewGroup$LayoutParams r6 = r6.getLayoutParams()
-            飘花落叶言子苏兰哲楪世.飘花落叶言子楪世哲兰苏 r6 = (p201.C7868) r6
-            飘花落叶言子苏兰哲楪世.飘花落叶言子楪世苏哲兰 r6 = r6.f21658
+            飘花落叶言子苏兰哲楪世.飘花落叶言子楪世哲兰苏 r6 = (p201.C7872) r6
+            飘花落叶言子苏兰哲楪世.飘花落叶言子楪世苏哲兰 r6 = r6.f21660
             if (r6 == 0) goto L15
             android.view.View r7 = r0.f6407
             boolean r6 = r6.mo7021(r7, r1)
@@ -621,8 +621,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup, android.view.ViewParent
     public final boolean requestChildRectangleOnScreen(View view, Rect rect, boolean z) {
-        AbstractC7871 abstractC7871 = ((C7868) view.getLayoutParams()).f21658;
-        if (abstractC7871 == null || !abstractC7871.mo7013(this, view, rect)) {
+        AbstractC7875 abstractC7875 = ((C7872) view.getLayoutParams()).f21660;
+        if (abstractC7875 == null || !abstractC7875.mo7013(this, view, rect)) {
             return super.requestChildRectangleOnScreen(view, rect, z);
         }
         return true;
@@ -708,7 +708,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         this.f6406 = view2;
         int childCount = getChildCount();
         for (int i3 = 0; i3 < childCount; i3++) {
-            ((C7868) getChildAt(i3).getLayoutParams()).getClass();
+            ((C7872) getChildAt(i3).getLayoutParams()).getClass();
         }
     }
 
@@ -720,20 +720,20 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i3 = 0; i3 < childCount; i3++) {
             View childAt = getChildAt(i3);
             if (childAt.getVisibility() != 8) {
-                C7868 c7868 = (C7868) childAt.getLayoutParams();
-                AbstractC7871 abstractC7871 = c7868.f21658;
-                if (abstractC7871 != null) {
-                    boolean zMo7003 = abstractC7871.mo7003(childAt, i, i2);
+                C7872 c7872 = (C7872) childAt.getLayoutParams();
+                AbstractC7875 abstractC7875 = c7872.f21660;
+                if (abstractC7875 != null) {
+                    boolean zMo7003 = abstractC7875.mo7003(childAt, i, i2);
                     z |= zMo7003;
                     if (i2 == 0) {
-                        c7868.f21660 = zMo7003;
+                        c7872.f21662 = zMo7003;
                     } else if (i2 == 1) {
-                        c7868.f21659 = zMo7003;
+                        c7872.f21661 = zMo7003;
                     }
                 } else if (i2 == 0) {
-                    c7868.f21660 = false;
+                    c7872.f21662 = false;
                 } else if (i2 == 1) {
-                    c7868.f21659 = false;
+                    c7872.f21661 = false;
                 }
             }
         }
@@ -749,7 +749,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     @Override // androidx.core.view.InterfaceC2206
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
     public final void mo473(View view, int i, int i2, int i3, int i4, int i5, int[] iArr) {
-        AbstractC7871 abstractC7871;
+        AbstractC7875 abstractC7875;
         int childCount = getChildCount();
         int iMax = 0;
         int iMax2 = 0;
@@ -757,12 +757,12 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i6 = 0; i6 < childCount; i6++) {
             View childAt = getChildAt(i6);
             if (childAt.getVisibility() != 8) {
-                C7868 c7868 = (C7868) childAt.getLayoutParams();
-                if (c7868.m13192(i5) && (abstractC7871 = c7868.f21658) != null) {
+                C7872 c7872 = (C7872) childAt.getLayoutParams();
+                if (c7872.m13205(i5) && (abstractC7875 = c7872.f21660) != null) {
                     int[] iArr2 = this.f6412;
                     iArr2[0] = 0;
                     iArr2[1] = 0;
-                    abstractC7871.mo7007(this, childAt, i2, i3, i4, iArr2);
+                    abstractC7875.mo7007(this, childAt, i2, i3, i4, iArr2);
                     iMax = i3 > 0 ? Math.max(iMax, iArr2[0]) : Math.min(iMax, iArr2[0]);
                     iMax2 = i4 > 0 ? Math.max(iMax2, iArr2[1]) : Math.min(iMax2, iArr2[1]);
                     z = true;
@@ -777,11 +777,11 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m3924(C7868 c7868, Rect rect, int i, int i2) {
+    public final void m3924(C7872 c7872, Rect rect, int i, int i2) {
         int width = getWidth();
         int height = getHeight();
-        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c7868).leftMargin, Math.min(rect.left, ((width - getPaddingRight()) - i) - ((ViewGroup.MarginLayoutParams) c7868).rightMargin));
-        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) c7868).topMargin, Math.min(rect.top, ((height - getPaddingBottom()) - i2) - ((ViewGroup.MarginLayoutParams) c7868).bottomMargin));
+        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c7872).leftMargin, Math.min(rect.left, ((width - getPaddingRight()) - i) - ((ViewGroup.MarginLayoutParams) c7872).rightMargin));
+        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) c7872).topMargin, Math.min(rect.top, ((height - getPaddingBottom()) - i2) - ((ViewGroup.MarginLayoutParams) c7872).bottomMargin));
         rect.set(iMax, iMax2, i + iMax, i2 + iMax2);
     }
 
@@ -790,20 +790,20 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         int childCount = getChildCount();
         for (int i = 0; i < childCount; i++) {
             View childAt = getChildAt(i);
-            AbstractC7871 abstractC7871 = ((C7868) childAt.getLayoutParams()).f21658;
-            if (abstractC7871 != null) {
+            AbstractC7875 abstractC7875 = ((C7872) childAt.getLayoutParams()).f21660;
+            if (abstractC7875 != null) {
                 long jUptimeMillis = SystemClock.uptimeMillis();
                 MotionEvent motionEventObtain = MotionEvent.obtain(jUptimeMillis, jUptimeMillis, 3, 0.0f, 0.0f, 0);
                 if (z) {
-                    abstractC7871.mo7020(this, childAt, motionEventObtain);
+                    abstractC7875.mo7020(this, childAt, motionEventObtain);
                 } else {
-                    abstractC7871.mo7021(childAt, motionEventObtain);
+                    abstractC7875.mo7021(childAt, motionEventObtain);
                 }
                 motionEventObtain.recycle();
             }
         }
         for (int i2 = 0; i2 < childCount; i2++) {
-            ((C7868) getChildAt(i2).getLayoutParams()).getClass();
+            ((C7872) getChildAt(i2).getLayoutParams()).getClass();
         }
         this.f6407 = null;
         this.f6417 = false;
@@ -857,10 +857,10 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     public final void m3929(View view, int i) {
         Rect rectM3919;
         Rect rectM39192;
-        C7868 c7868 = (C7868) view.getLayoutParams();
-        View view2 = c7868.f21664;
-        if (view2 == null && c7868.f21653 != -1) {
-            C5880.m11233("An anchor may not be changed after CoordinatorLayout measurement begins before layout is complete.");
+        C7872 c7872 = (C7872) view.getLayoutParams();
+        View view2 = c7872.f21666;
+        if (view2 == null && c7872.f21655 != -1) {
+            C5919.m11250("An anchor may not be changed after CoordinatorLayout measurement begins before layout is complete.");
             return;
         }
         C2184 c2184 = f6399;
@@ -869,11 +869,11 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
             rectM39192 = m3919();
             try {
                 m3933(rectM3919, view2);
-                C7868 c78682 = (C7868) view.getLayoutParams();
+                C7872 c78722 = (C7872) view.getLayoutParams();
                 int measuredWidth = view.getMeasuredWidth();
                 int measuredHeight = view.getMeasuredHeight();
-                m3923(i, rectM3919, rectM39192, c78682, measuredWidth, measuredHeight);
-                m3924(c78682, rectM39192, measuredWidth, measuredHeight);
+                m3923(i, rectM3919, rectM39192, c78722, measuredWidth, measuredHeight);
+                m3924(c78722, rectM39192, measuredWidth, measuredHeight);
                 view.layout(rectM39192.left, rectM39192.top, rectM39192.right, rectM39192.bottom);
                 return;
             } finally {
@@ -883,11 +883,11 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
                 c2184.mo3979(rectM39192);
             }
         }
-        int i2 = c7868.f21654;
+        int i2 = c7872.f21656;
         if (i2 < 0) {
-            C7868 c78683 = (C7868) view.getLayoutParams();
+            C7872 c78723 = (C7872) view.getLayoutParams();
             rectM3919 = m3919();
-            rectM3919.set(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c78683).leftMargin, getPaddingTop() + ((ViewGroup.MarginLayoutParams) c78683).topMargin, (getWidth() - getPaddingRight()) - ((ViewGroup.MarginLayoutParams) c78683).rightMargin, (getHeight() - getPaddingBottom()) - ((ViewGroup.MarginLayoutParams) c78683).bottomMargin);
+            rectM3919.set(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c78723).leftMargin, getPaddingTop() + ((ViewGroup.MarginLayoutParams) c78723).topMargin, (getWidth() - getPaddingRight()) - ((ViewGroup.MarginLayoutParams) c78723).rightMargin, (getHeight() - getPaddingBottom()) - ((ViewGroup.MarginLayoutParams) c78723).bottomMargin);
             if (this.f6403 != null) {
                 WeakHashMap weakHashMap = AbstractC2270.f6593;
                 if (getFitsSystemWindows() && !view.getFitsSystemWindows()) {
@@ -898,7 +898,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
                 }
             }
             rectM39192 = m3919();
-            int i3 = c78683.f21656;
+            int i3 = c78723.f21658;
             if ((i3 & 7) == 0) {
                 i3 |= 8388611;
             }
@@ -909,8 +909,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
             view.layout(rectM39192.left, rectM39192.top, rectM39192.right, rectM39192.bottom);
             return;
         }
-        C7868 c78684 = (C7868) view.getLayoutParams();
-        int i4 = c78684.f21656;
+        C7872 c78724 = (C7872) view.getLayoutParams();
+        int i4 = c78724.f21658;
         if (i4 == 0) {
             i4 = 8388661;
         }
@@ -931,8 +931,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
             iM3928 += measuredWidth2;
         }
         int i7 = i6 != 16 ? i6 != 80 ? 0 : measuredHeight2 : measuredHeight2 / 2;
-        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c78684).leftMargin, Math.min(iM3928, ((width - getPaddingRight()) - measuredWidth2) - ((ViewGroup.MarginLayoutParams) c78684).rightMargin));
-        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) c78684).topMargin, Math.min(i7, ((height - getPaddingBottom()) - measuredHeight2) - ((ViewGroup.MarginLayoutParams) c78684).bottomMargin));
+        int iMax = Math.max(getPaddingLeft() + ((ViewGroup.MarginLayoutParams) c78724).leftMargin, Math.min(iM3928, ((width - getPaddingRight()) - measuredWidth2) - ((ViewGroup.MarginLayoutParams) c78724).rightMargin));
+        int iMax2 = Math.max(getPaddingTop() + ((ViewGroup.MarginLayoutParams) c78724).topMargin, Math.min(i7, ((height - getPaddingBottom()) - measuredHeight2) - ((ViewGroup.MarginLayoutParams) c78724).bottomMargin));
         view.layout(iMax, iMax2, measuredWidth2 + iMax, measuredHeight2 + iMax2);
     }
 
@@ -955,24 +955,24 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         boolean zMo7020 = false;
         for (int i3 = 0; i3 < size; i3++) {
             View view = (View) arrayList.get(i3);
-            AbstractC7871 abstractC7871 = ((C7868) view.getLayoutParams()).f21658;
+            AbstractC7875 abstractC7875 = ((C7872) view.getLayoutParams()).f21660;
             if (zMo7020 && actionMasked != 0) {
-                if (abstractC7871 != null) {
+                if (abstractC7875 != null) {
                     if (motionEventObtain == null) {
                         long jUptimeMillis = SystemClock.uptimeMillis();
                         motionEventObtain = MotionEvent.obtain(jUptimeMillis, jUptimeMillis, 3, 0.0f, 0.0f, 0);
                     }
                     if (i == 0) {
-                        abstractC7871.mo7020(this, view, motionEventObtain);
+                        abstractC7875.mo7020(this, view, motionEventObtain);
                     } else if (i == 1) {
-                        abstractC7871.mo7021(view, motionEventObtain);
+                        abstractC7875.mo7021(view, motionEventObtain);
                     }
                 }
-            } else if (!zMo7020 && abstractC7871 != null) {
+            } else if (!zMo7020 && abstractC7875 != null) {
                 if (i == 0) {
-                    zMo7020 = abstractC7871.mo7020(this, view, motionEvent);
+                    zMo7020 = abstractC7875.mo7020(this, view, motionEvent);
                 } else if (i == 1) {
-                    zMo7020 = abstractC7871.mo7021(view, motionEvent);
+                    zMo7020 = abstractC7875.mo7021(view, motionEvent);
                 }
                 if (zMo7020) {
                     this.f6407 = view;
@@ -1017,7 +1017,7 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
     @Override // androidx.core.view.InterfaceC2251
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final void mo475(View view, int i, int i2, int[] iArr, int i3) {
-        AbstractC7871 abstractC7871;
+        AbstractC7875 abstractC7875;
         int childCount = getChildCount();
         boolean z = false;
         int iMax = 0;
@@ -1025,12 +1025,12 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         for (int i4 = 0; i4 < childCount; i4++) {
             View childAt = getChildAt(i4);
             if (childAt.getVisibility() != 8) {
-                C7868 c7868 = (C7868) childAt.getLayoutParams();
-                if (c7868.m13192(i3) && (abstractC7871 = c7868.f21658) != null) {
+                C7872 c7872 = (C7872) childAt.getLayoutParams();
+                if (c7872.m13205(i3) && (abstractC7875 = c7872.f21660) != null) {
                     int[] iArr2 = this.f6412;
                     iArr2[0] = 0;
                     iArr2[1] = 0;
-                    abstractC7871.mo7008(this, childAt, view, i, i2, iArr2, i3);
+                    abstractC7875.mo7008(this, childAt, view, i, i2, iArr2, i3);
                     iMax = i > 0 ? Math.max(iMax, iArr2[0]) : Math.min(iMax, iArr2[0]);
                     iMax2 = i2 > 0 ? Math.max(iMax2, iArr2[1]) : Math.min(iMax2, iArr2[1]);
                     z = true;
@@ -1056,16 +1056,16 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         int childCount = getChildCount();
         for (int i2 = 0; i2 < childCount; i2++) {
             View childAt = getChildAt(i2);
-            C7868 c7868 = (C7868) childAt.getLayoutParams();
-            if (c7868.m13192(i)) {
-                AbstractC7871 abstractC7871 = c7868.f21658;
-                if (abstractC7871 != null) {
-                    abstractC7871.mo7004(childAt, view, i);
+            C7872 c7872 = (C7872) childAt.getLayoutParams();
+            if (c7872.m13205(i)) {
+                AbstractC7875 abstractC7875 = c7872.f21660;
+                if (abstractC7875 != null) {
+                    abstractC7875.mo7004(childAt, view, i);
                 }
                 if (i == 0) {
-                    c7868.f21660 = false;
+                    c7872.f21662 = false;
                 } else if (i == 1) {
-                    c7868.f21659 = false;
+                    c7872.f21661 = false;
                 }
             }
         }
@@ -1074,9 +1074,9 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public final void m3933(Rect rect, View view) {
-        ThreadLocal threadLocal = AbstractC7867.f21652;
+        ThreadLocal threadLocal = AbstractC7871.f21654;
         rect.set(0, 0, view.getWidth(), view.getHeight());
-        ThreadLocal threadLocal2 = AbstractC7867.f21652;
+        ThreadLocal threadLocal2 = AbstractC7871.f21654;
         Matrix matrix = (Matrix) threadLocal2.get();
         if (matrix == null) {
             matrix = new Matrix();
@@ -1084,8 +1084,8 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
         } else {
             matrix.reset();
         }
-        AbstractC7867.m13191(this, view, matrix);
-        ThreadLocal threadLocal3 = AbstractC7867.f21651;
+        AbstractC7871.m13204(this, view, matrix);
+        ThreadLocal threadLocal3 = AbstractC7871.f21653;
         RectF rectF = (RectF) threadLocal3.get();
         if (rectF == null) {
             rectF = new RectF();
@@ -1131,6 +1131,6 @@ public class CoordinatorLayout extends ViewGroup implements InterfaceC2251, Inte
 
     @Override // android.view.ViewGroup
     public final ViewGroup.LayoutParams generateLayoutParams(AttributeSet attributeSet) {
-        return new C7868(getContext(), attributeSet);
+        return new C7872(getContext(), attributeSet);
     }
 }

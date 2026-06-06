@@ -9,12 +9,12 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.material.sidesheet.SideSheetBehavior;
 import java.lang.ref.WeakReference;
 import java.util.function.IntConsumer;
-import p007.C6129;
-import p007.RunnableC6144;
-import p161.AbstractC7637;
+import p007.C6132;
+import p007.RunnableC6147;
+import p161.AbstractC7641;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class RunnableC0876 implements Runnable {
 
@@ -50,16 +50,16 @@ public final /* synthetic */ class RunnableC0876 implements Runnable {
             case 2:
                 AbstractC2484 abstractC2484M4706 = ((RecyclerView) obj).m4706(i2);
                 if (abstractC2484M4706 != null && (view = abstractC2484M4706.itemView) != null) {
-                    C6129.f16714.getClass();
-                    AbstractC3056.m6668(-3540424135452937907L);
+                    C6132.f16715.getClass();
+                    AbstractC3056.m6668(-3937687825932354983L);
                     view.clearAnimation();
                     view.animate().cancel();
-                    view.post(new RunnableC6144(view, new ColorDrawable(-14235942), view.getBackground(), 1));
+                    view.post(new RunnableC6147(view, new ColorDrawable(-14235942), view.getBackground(), 1));
                     break;
                 }
                 break;
             case 3:
-                ((AbstractC7637) obj).mo734(i2);
+                ((AbstractC7641) obj).mo734(i2);
                 break;
             default:
                 SideSheetBehavior sideSheetBehavior = (SideSheetBehavior) obj;

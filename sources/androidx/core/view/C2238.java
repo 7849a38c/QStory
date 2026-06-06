@@ -6,11 +6,11 @@ import android.view.View;
 import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
-import p164.C7660;
-import top.suzhelan.qstory.hook.item.C5880;
+import p164.C7664;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲苏兰世楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2238 {
 
@@ -80,12 +80,12 @@ public class C2238 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
-    public C7660 mo4037() {
-        return C7660.f20809;
+    public C7664 mo4037() {
+        return C7664.f20811;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public C7660 mo4124() {
+    public C7664 mo4124() {
         return mo4037();
     }
 
@@ -95,7 +95,7 @@ public class C2238 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    public C7660 mo4125() {
+    public C7664 mo4125() {
         return mo4037();
     }
 
@@ -110,26 +110,26 @@ public class C2238 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public C7660 mo4126() {
+    public C7664 mo4126() {
         return mo4037();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
-    public C7660 mo4010() {
-        return C7660.f20809;
+    public C7664 mo4010() {
+        return C7664.f20811;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public C7660 mo4042(int i) {
-        return C7660.f20809;
+    public C7664 mo4042(int i) {
+        return C7664.f20811;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public C7660 mo4043(int i) {
+    public C7664 mo4043(int i) {
         if ((i & 8) == 0) {
-            return C7660.f20809;
+            return C7664.f20811;
         }
-        C5880.m11230("Unable to query the maximum insets for IME");
+        C5919.m11249("Unable to query the maximum insets for IME");
         return null;
     }
 
@@ -150,7 +150,7 @@ public class C2238 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲 */
-    public void mo4006(C7660 c7660) {
+    public void mo4006(C7664 c7664) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰 */
@@ -166,11 +166,11 @@ public class C2238 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏 */
-    public void mo4033(C7660[] c7660Arr) {
+    public void mo4033(C7664[] c7664Arr) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public void mo4034(C7660 c7660) {
+    public void mo4034(C7664 c7664) {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */

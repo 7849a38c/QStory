@@ -7,14 +7,14 @@ import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$BooleanRef;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "io.ktor.http.cio.MultipartKt$trySkipDelimiterSuspend$2", f = "Multipart.kt", l = {414, 414}, m = "invokeSuspend")
+@InterfaceC6861(c = "io.ktor.http.cio.MultipartKt$trySkipDelimiterSuspend$2", f = "Multipart.kt", l = {414, 414}, m = "invokeSuspend")
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lio/ktor/utils/io/飘花落叶言子楪兰哲苏世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lio/ktor/utils/io/飘花落叶言子楪兰哲苏世;)V"}, k = 3, mv = {2, 0, 0})
-final class MultipartKt$trySkipDelimiterSuspend$2 extends SuspendLambda implements InterfaceC6550 {
+final class MultipartKt$trySkipDelimiterSuspend$2 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ ByteBuffer $delimiter;
     final /* synthetic */ Ref$BooleanRef $result;
     private /* synthetic */ Object L$0;
@@ -34,7 +34,7 @@ final class MultipartKt$trySkipDelimiterSuspend$2 extends SuspendLambda implemen
         return multipartKt$trySkipDelimiterSuspend$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(C4239 c4239, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((MultipartKt$trySkipDelimiterSuspend$2) create(c4239, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -66,7 +66,7 @@ final class MultipartKt$trySkipDelimiterSuspend$2 extends SuspendLambda implemen
             goto L54
         L17:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r2
         L1d:
             java.lang.Object r1 = r7.L$0
@@ -119,7 +119,7 @@ final class MultipartKt$trySkipDelimiterSuspend$2 extends SuspendLambda implemen
             return r3
         L72:
             java.lang.String r7 = "Broken delimiter occurred"
-            top.suzhelan.qstory.hook.item.C5880.m11229(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11246(r7)
             return r2
         */
         throw new UnsupportedOperationException("Method not decompiled: io.ktor.http.cio.MultipartKt$trySkipDelimiterSuspend$2.invokeSuspend(java.lang.Object):java.lang.Object");

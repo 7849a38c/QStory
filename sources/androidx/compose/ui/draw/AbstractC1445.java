@@ -8,10 +8,10 @@ import androidx.compose.ui.graphics.C1607;
 import androidx.compose.ui.graphics.InterfaceC1569;
 import androidx.compose.ui.graphics.painter.AbstractC1528;
 import androidx.compose.ui.layout.C1730;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.draw.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1445 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -27,18 +27,18 @@ public abstract class AbstractC1445 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final InterfaceC2129 m2573(InterfaceC2129 interfaceC2129, InterfaceC6554 interfaceC6554) {
-        return interfaceC2129.mo3856(new C1447(interfaceC6554));
+    public static final InterfaceC2129 m2573(InterfaceC2129 interfaceC2129, InterfaceC6557 interfaceC6557) {
+        return interfaceC2129.mo3856(new C1447(interfaceC6557));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final InterfaceC2129 m2574(InterfaceC2129 interfaceC2129, InterfaceC6554 interfaceC6554) {
-        return interfaceC2129.mo3856(new C1450(interfaceC6554));
+    public static final InterfaceC2129 m2574(InterfaceC2129 interfaceC2129, InterfaceC6557 interfaceC6557) {
+        return interfaceC2129.mo3856(new C1450(interfaceC6557));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final InterfaceC2129 m2575(InterfaceC2129 interfaceC2129, InterfaceC6554 interfaceC6554) {
-        return interfaceC2129.mo3856(new C1446(interfaceC6554));
+    public static final InterfaceC2129 m2575(InterfaceC2129 interfaceC2129, InterfaceC6557 interfaceC6557) {
+        return interfaceC2129.mo3856(new C1446(interfaceC6557));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */

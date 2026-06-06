@@ -8,10 +8,10 @@ import java.io.OutputStream;
 import java.nio.Buffer;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ByteBufferOutput extends Output {
     private static final ByteOrder nativeOrder = ByteOrder.nativeOrder();
@@ -19,7 +19,7 @@ public class ByteBufferOutput extends Output {
 
     public ByteBufferOutput(int i, int i2) {
         if (i2 < -1) {
-            C5880.m11230(AbstractC6133.m11556(i2, "maxBufferSize cannot be < -1: "));
+            C5919.m11249(AbstractC6136.m11556(i2, "maxBufferSize cannot be < -1: "));
             throw null;
         }
         this.capacity = i;
@@ -149,7 +149,7 @@ public class ByteBufferOutput extends Output {
         if (i > i4 - i3) {
             int i5 = this.maxCapacity;
             if (i > i4) {
-                throw new KryoBufferOverflowException(AbstractC6133.m11559(i5, i, "Buffer overflow. Max capacity: ", ", required: "));
+                throw new KryoBufferOverflowException(AbstractC6136.m11559(i5, i, "Buffer overflow. Max capacity: ", ", required: "));
             }
             throw new KryoBufferOverflowException("Buffer overflow. Available: " + (i5 - this.position) + ", required: " + i);
         }
@@ -179,11 +179,11 @@ public class ByteBufferOutput extends Output {
 
     public void setBuffer(ByteBuffer byteBuffer, int i) {
         if (byteBuffer == null) {
-            C5880.m11230("buffer cannot be null.");
+            C5919.m11249("buffer cannot be null.");
             return;
         }
         if (i < -1) {
-            C5880.m11230(AbstractC6133.m11556(i, "maxBufferSize cannot be < -1: "));
+            C5919.m11249(AbstractC6136.m11556(i, "maxBufferSize cannot be < -1: "));
             return;
         }
         this.byteBuffer = byteBuffer;
@@ -298,7 +298,7 @@ public class ByteBufferOutput extends Output {
     @Override // com.esotericsoftware.kryo.io.Output
     public void writeBytes(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
             return;
         }
         int iMin = Math.min(this.capacity - this.position, i2);
@@ -428,7 +428,7 @@ public class ByteBufferOutput extends Output {
     @Override // com.esotericsoftware.kryo.io.Output
     public void writeInt(int i, int i2) {
         if (i2 < 0 || i2 > 4) {
-            C5880.m11230(AbstractC6133.m11556(i2, "count must be >= 0 and <= 4: "));
+            C5919.m11249(AbstractC6136.m11556(i2, "count must be >= 0 and <= 4: "));
             return;
         }
         require(i2);
@@ -833,7 +833,7 @@ public class ByteBufferOutput extends Output {
         if (bArr != null) {
             writeBytes(bArr, 0, bArr.length);
         } else {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
         }
     }
 
@@ -871,7 +871,7 @@ public class ByteBufferOutput extends Output {
         if (outputStream != null) {
             this.outputStream = outputStream;
         } else {
-            C5880.m11230("outputStream cannot be null.");
+            C5919.m11249("outputStream cannot be null.");
             throw null;
         }
     }
@@ -881,7 +881,7 @@ public class ByteBufferOutput extends Output {
         if (outputStream != null) {
             this.outputStream = outputStream;
         } else {
-            C5880.m11230("outputStream cannot be null.");
+            C5919.m11249("outputStream cannot be null.");
             throw null;
         }
     }
@@ -891,7 +891,7 @@ public class ByteBufferOutput extends Output {
         if (bArr != null) {
             writeBytes(bArr, 0, bArr.length);
         } else {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
         }
     }
 

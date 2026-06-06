@@ -26,17 +26,17 @@ import kotlin.text.AbstractC5138;
 import net.bytebuddy.description.method.MethodDescription;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import okio.internal.AbstractC5570;
-import p005.AbstractC6103;
-import p005.C6098;
-import p005.C6120;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p005.AbstractC6106;
+import p005.C6101;
+import p005.C6123;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000r\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0010\u000f\n\u0002\u0010\u0012\n\u0002\b\u0003\n\u0002\u0010\u000e\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0019\n\u0002\u0010\b\n\u0002\b\u0005\n\u0002\u0010\u0005\n\u0002\b\r\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\b\u0002\n\u0002\u0018\u0002\n\u0002\b\u0007\n\u0002\u0010\u000b\n\u0002\b\u0012\n\u0002\u0010\u0000\n\u0002\b\t\n\u0002\u0018\u0002\n\u0002\b\u0003\n\u0002\u0018\u0002\n\u0002\b\u000f\b\u0016\u0018\u0000 v2\u00020\u00012\b\u0012\u0004\u0012\u00020\u00000\u0002:\u0001wB\u0011\b\u0000\u0012\u0006\u0010\u0004\u001a\u00020\u0003¢\u0006\u0004\b\u0005\u0010\u0006J\u000f\u0010\b\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\b\u0010\tJ\u0017\u0010\f\u001a\u00020\u00072\u0006\u0010\u000b\u001a\u00020\nH\u0016¢\u0006\u0004\b\f\u0010\rJ\u000f\u0010\u000e\u001a\u00020\u0007H\u0016¢\u0006\u0004\b\u000e\u0010\tJ\r\u0010\u000f\u001a\u00020\u0000¢\u0006\u0004\b\u000f\u0010\u0010J\r\u0010\u0011\u001a\u00020\u0000¢\u0006\u0004\b\u0011\u0010\u0010J\r\u0010\u0012\u001a\u00020\u0000¢\u0006\u0004\b\u0012\u0010\u0010J\r\u0010\u0013\u001a\u00020\u0000¢\u0006\u0004\b\u0013\u0010\u0010J\u0017\u0010\u0017\u001a\u00020\u00002\u0006\u0010\u0014\u001a\u00020\u0007H\u0010¢\u0006\u0004\b\u0015\u0010\u0016J\u0017\u0010\u0019\u001a\u00020\u00002\u0006\u0010\u0018\u001a\u00020\u0000H\u0016¢\u0006\u0004\b\u0019\u0010\u001aJ\u0017\u0010\u001b\u001a\u00020\u00002\u0006\u0010\u0018\u001a\u00020\u0000H\u0016¢\u0006\u0004\b\u001b\u0010\u001aJ\u0017\u0010\u001c\u001a\u00020\u00002\u0006\u0010\u0018\u001a\u00020\u0000H\u0016¢\u0006\u0004\b\u001c\u0010\u001aJ\u001f\u0010\u001f\u001a\u00020\u00002\u0006\u0010\u0014\u001a\u00020\u00072\u0006\u0010\u0018\u001a\u00020\u0000H\u0010¢\u0006\u0004\b\u001d\u0010\u001eJ\u000f\u0010 \u001a\u00020\u0007H\u0016¢\u0006\u0004\b \u0010\tJ\u000f\u0010!\u001a\u00020\u0007H\u0016¢\u0006\u0004\b!\u0010\tJ\u000f\u0010\"\u001a\u00020\u0000H\u0016¢\u0006\u0004\b\"\u0010\u0010J\u000f\u0010#\u001a\u00020\u0000H\u0016¢\u0006\u0004\b#\u0010\u0010J#\u0010'\u001a\u00020\u00002\b\b\u0002\u0010%\u001a\u00020$2\b\b\u0002\u0010&\u001a\u00020$H\u0017¢\u0006\u0004\b'\u0010(J\u0017\u0010-\u001a\u00020*2\u0006\u0010)\u001a\u00020$H\u0010¢\u0006\u0004\b+\u0010,J\u0018\u00100\u001a\u00020*2\u0006\u0010.\u001a\u00020$H\u0087\u0002¢\u0006\u0004\b/\u0010,J\u000f\u00103\u001a\u00020$H\u0010¢\u0006\u0004\b1\u00102J\u000f\u00104\u001a\u00020\u0003H\u0016¢\u0006\u0004\b4\u00105J\u000f\u00107\u001a\u00020\u0003H\u0010¢\u0006\u0004\b6\u00105J\u000f\u00109\u001a\u000208H\u0016¢\u0006\u0004\b9\u0010:J\u0017\u0010>\u001a\u00020=2\u0006\u0010<\u001a\u00020;H\u0016¢\u0006\u0004\b>\u0010?J'\u0010>\u001a\u00020=2\u0006\u0010A\u001a\u00020@2\u0006\u0010B\u001a\u00020$2\u0006\u0010C\u001a\u00020$H\u0010¢\u0006\u0004\bD\u0010EJ/\u0010I\u001a\u00020H2\u0006\u0010B\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00002\u0006\u0010G\u001a\u00020$2\u0006\u0010C\u001a\u00020$H\u0016¢\u0006\u0004\bI\u0010JJ/\u0010I\u001a\u00020H2\u0006\u0010B\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00032\u0006\u0010G\u001a\u00020$2\u0006\u0010C\u001a\u00020$H\u0016¢\u0006\u0004\bI\u0010KJ3\u0010N\u001a\u00020=2\b\b\u0002\u0010B\u001a\u00020$2\u0006\u0010L\u001a\u00020\u00032\b\b\u0002\u0010M\u001a\u00020$2\u0006\u0010C\u001a\u00020$H\u0016¢\u0006\u0004\bN\u0010OJ\u0015\u0010Q\u001a\u00020H2\u0006\u0010P\u001a\u00020\u0000¢\u0006\u0004\bQ\u0010RJ\u0015\u0010Q\u001a\u00020H2\u0006\u0010P\u001a\u00020\u0003¢\u0006\u0004\bQ\u0010SJ\u0015\u0010U\u001a\u00020H2\u0006\u0010T\u001a\u00020\u0000¢\u0006\u0004\bU\u0010RJ\u0015\u0010U\u001a\u00020H2\u0006\u0010T\u001a\u00020\u0003¢\u0006\u0004\bU\u0010SJ!\u0010W\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00002\b\b\u0002\u0010V\u001a\u00020$H\u0007¢\u0006\u0004\bW\u0010XJ!\u0010W\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00032\b\b\u0002\u0010V\u001a\u00020$H\u0017¢\u0006\u0004\bW\u0010YJ!\u0010Z\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00002\b\b\u0002\u0010V\u001a\u00020$H\u0007¢\u0006\u0004\bZ\u0010XJ!\u0010Z\u001a\u00020$2\u0006\u0010F\u001a\u00020\u00032\b\b\u0002\u0010V\u001a\u00020$H\u0017¢\u0006\u0004\bZ\u0010YJ\u001a\u0010\\\u001a\u00020H2\b\u0010F\u001a\u0004\u0018\u00010[H\u0096\u0002¢\u0006\u0004\b\\\u0010]J\u000f\u0010^\u001a\u00020$H\u0016¢\u0006\u0004\b^\u00102J\u0018\u0010_\u001a\u00020$2\u0006\u0010F\u001a\u00020\u0000H\u0096\u0002¢\u0006\u0004\b_\u0010`J\u000f\u0010a\u001a\u00020\u0007H\u0016¢\u0006\u0004\ba\u0010\tJ\u0017\u0010/\u001a\u00020*2\u0006\u0010.\u001a\u00020$H\u0007¢\u0006\u0004\bb\u0010,J\u000f\u0010d\u001a\u00020$H\u0007¢\u0006\u0004\bc\u00102J\u0017\u0010g\u001a\u00020=2\u0006\u0010f\u001a\u00020eH\u0002¢\u0006\u0004\bg\u0010hJ\u0017\u0010j\u001a\u00020=2\u0006\u0010<\u001a\u00020iH\u0002¢\u0006\u0004\bj\u0010kR\u001a\u0010\u0004\u001a\u00020\u00038\u0000X\u0080\u0004¢\u0006\f\n\u0004\b\u0004\u0010l\u001a\u0004\bm\u00105R\"\u0010^\u001a\u00020$8\u0000@\u0000X\u0080\u000e¢\u0006\u0012\n\u0004\b^\u0010n\u001a\u0004\bo\u00102\"\u0004\bp\u0010qR$\u0010\b\u001a\u0004\u0018\u00010\u00078\u0000@\u0000X\u0080\u000e¢\u0006\u0012\n\u0004\b\b\u0010r\u001a\u0004\bs\u0010\t\"\u0004\bt\u0010uR\u0011\u0010d\u001a\u00020$8G¢\u0006\u0006\u001a\u0004\bd\u00102¨\u0006x"}, d2 = {"Lokio/ByteString;", "Ljava/io/Serializable;", "", "", "data", MethodDescription.CONSTRUCTOR_INTERNAL_NAME, "([B)V", "", "utf8", "()Ljava/lang/String;", "Ljava/nio/charset/Charset;", "charset", "string", "(Ljava/nio/charset/Charset;)Ljava/lang/String;", "base64", "md5", "()Lokio/ByteString;", "sha1", "sha256", "sha512", "algorithm", "digest$okio", "(Ljava/lang/String;)Lokio/ByteString;", "digest", "key", "hmacSha1", "(Lokio/ByteString;)Lokio/ByteString;", "hmacSha256", "hmacSha512", "hmac$okio", "(Ljava/lang/String;Lokio/ByteString;)Lokio/ByteString;", "hmac", "base64Url", "hex", "toAsciiLowercase", "toAsciiUppercase", "", "beginIndex", "endIndex", "substring", "(II)Lokio/ByteString;", "pos", "", "internalGet$okio", "(I)B", "internalGet", "index", "getByte", "get", "getSize$okio", "()I", "getSize", "toByteArray", "()[B", "internalArray$okio", "internalArray", "Ljava/nio/ByteBuffer;", "asByteBuffer", "()Ljava/nio/ByteBuffer;", "Ljava/io/OutputStream;", "out", "Lkotlin/飘花落叶言子楪兰苏哲世;", "write", "(Ljava/io/OutputStream;)V", "L飘花落叶言世兰哲苏楪子/飘花落叶言子楪世兰哲苏;", "buffer", "offset", "byteCount", "write$okio", "(L飘花落叶言世兰哲苏楪子/飘花落叶言子楪世兰哲苏;II)V", "other", "otherOffset", "", "rangeEquals", "(ILokio/ByteString;II)Z", "(I[BII)Z", TypeProxy.INSTANCE_FIELD, "targetOffset", "copyInto", "(I[BII)V", "prefix", "startsWith", "(Lokio/ByteString;)Z", "([B)Z", "suffix", "endsWith", "fromIndex", "indexOf", "(Lokio/ByteString;I)I", "([BI)I", "lastIndexOf", "", "equals", "(Ljava/lang/Object;)Z", "hashCode", "compareTo", "(Lokio/ByteString;)I", "toString", "-deprecated_getByte", "-deprecated_size", "size", "Ljava/io/ObjectInputStream;", "in", "readObject", "(Ljava/io/ObjectInputStream;)V", "Ljava/io/ObjectOutputStream;", "writeObject", "(Ljava/io/ObjectOutputStream;)V", "[B", "getData$okio", "I", "getHashCode$okio", "setHashCode$okio", "(I)V", "Ljava/lang/String;", "getUtf8$okio", "setUtf8$okio", "(Ljava/lang/String;)V", "Companion", "飘花落叶言世兰哲苏楪子/飘花落叶言子楪苏哲世兰", "okio"}, k = 1, mv = {2, 2, 0}, xi = 48)
 public class ByteString implements Serializable, Comparable<ByteString> {
-    public static final C6120 Companion = new C6120();
+    public static final C6123 Companion = new C6123();
     public static final ByteString EMPTY = new ByteString(new byte[0]);
     private static final long serialVersionUID = 1;
     private final byte[] data;
@@ -50,7 +50,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static /* synthetic */ void copyInto$default(ByteString byteString, int i, byte[] bArr, int i2, int i3, int i4, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: copyInto");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: copyInto");
             return;
         }
         if ((i4 & 1) != 0) {
@@ -67,7 +67,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         char cCharAt;
         Companion.getClass();
         str.getClass();
-        byte[] bArr = AbstractC6103.f16672;
+        byte[] bArr = AbstractC6106.f16673;
         int length = str.length();
         while (length > 0 && ((cCharAt = str.charAt(length - 1)) == '=' || cCharAt == '\n' || cCharAt == '\r' || cCharAt == ' ' || cCharAt == '\t')) {
             length--;
@@ -137,7 +137,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static final ByteString decodeHex(String str) {
         Companion.getClass();
-        return C6120.m11518(str);
+        return C6123.m11518(str);
     }
 
     public static final ByteString encodeString(String str, Charset charset) {
@@ -151,12 +151,12 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static final ByteString encodeUtf8(String str) {
         Companion.getClass();
-        return C6120.m11517(str);
+        return C6123.m11517(str);
     }
 
     public static /* synthetic */ int indexOf$default(ByteString byteString, ByteString byteString2, int i, int i2, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: indexOf");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: indexOf");
             return 0;
         }
         if ((i2 & 2) != 0) {
@@ -167,7 +167,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static /* synthetic */ int lastIndexOf$default(ByteString byteString, ByteString byteString2, int i, int i2, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: lastIndexOf");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: lastIndexOf");
             return 0;
         }
         if ((i2 & 2) != 0) {
@@ -188,13 +188,13 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static final ByteString read(InputStream inputStream, int i) {
         Companion.getClass();
-        return C6120.m11516(inputStream, i);
+        return C6123.m11516(inputStream, i);
     }
 
     private final void readObject(ObjectInputStream in) throws IllegalAccessException, NoSuchFieldException, IOException {
         int i = in.readInt();
         Companion.getClass();
-        ByteString byteStringM11516 = C6120.m11516(in, i);
+        ByteString byteStringM11516 = C6123.m11516(in, i);
         Field declaredField = ByteString.class.getDeclaredField("data");
         declaredField.setAccessible(true);
         declaredField.set(this, byteStringM11516.data);
@@ -202,7 +202,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static /* synthetic */ ByteString substring$default(ByteString byteString, int i, int i2, int i3, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: substring");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: substring");
             return null;
         }
         if ((i3 & 1) != 0) {
@@ -221,13 +221,13 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     @InterfaceC5168
     /* JADX INFO: renamed from: -deprecated_getByte, reason: not valid java name */
-    public final byte m10869deprecated_getByte(int index) {
+    public final byte m10870deprecated_getByte(int index) {
         return getByte(index);
     }
 
     @InterfaceC5168
     /* JADX INFO: renamed from: -deprecated_size, reason: not valid java name */
-    public final int m10870deprecated_size() {
+    public final int m10871deprecated_size() {
         return size();
     }
 
@@ -238,11 +238,11 @@ public class ByteString implements Serializable, Comparable<ByteString> {
     }
 
     public String base64() {
-        return AbstractC6103.m11503(getData(), AbstractC6103.f16672);
+        return AbstractC6106.m11503(getData(), AbstractC6106.f16673);
     }
 
     public String base64Url() {
-        return AbstractC6103.m11503(getData(), AbstractC6103.f16671);
+        return AbstractC6106.m11503(getData(), AbstractC6106.f16672);
     }
 
     @Override // java.lang.Comparable
@@ -456,17 +456,17 @@ public class ByteString implements Serializable, Comparable<ByteString> {
             endIndex = size();
         }
         if (beginIndex < 0) {
-            C5880.m11230("beginIndex < 0");
+            C5919.m11249("beginIndex < 0");
             return null;
         }
         if (endIndex > getData().length) {
-            C5880.m11232(AbstractC0053.m154(new StringBuilder("endIndex > length("), getData().length, ')'));
+            C5919.m11253(AbstractC0053.m154(new StringBuilder("endIndex > length("), getData().length, ')'));
             return null;
         }
         if (endIndex - beginIndex >= 0) {
             return (beginIndex == 0 && endIndex == getData().length) ? this : new ByteString(AbstractC4346.m8834(beginIndex, getData(), endIndex));
         }
-        C5880.m11230("endIndex < beginIndex");
+        C5919.m11249("endIndex < beginIndex");
         return null;
     }
 
@@ -669,7 +669,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
             String strUtf8 = utf8();
             String strM10128 = AbstractC5138.m10128(AbstractC5138.m10128(AbstractC5138.m10128(strUtf8.substring(0, i3), "\\", "\\\\"), "\n", "\\n"), "\r", "\\r");
             if (i3 >= strUtf8.length()) {
-                return AbstractC6133.m11558(']', "[text=", strM10128);
+                return AbstractC6136.m11558(']', "[text=", strM10128);
             }
             return "[size=" + getData().length + " text=" + strM10128 + "…]";
         }
@@ -680,7 +680,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         sb.append(getData().length);
         sb.append(" hex=");
         if (64 > getData().length) {
-            C5880.m11232(AbstractC0053.m154(new StringBuilder("endIndex > length("), getData().length, ')'));
+            C5919.m11253(AbstractC0053.m154(new StringBuilder("endIndex > length("), getData().length, ')'));
             return null;
         }
         sb.append((64 == getData().length ? this : new ByteString(AbstractC4346.m8834(0, getData(), 64))).hex());
@@ -705,7 +705,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
         out.write(this.data);
     }
 
-    public void write$okio(C6098 buffer, int offset, int byteCount) {
+    public void write$okio(C6101 buffer, int offset, int byteCount) {
         buffer.getClass();
         buffer.write(getData(), offset, byteCount);
     }
@@ -717,7 +717,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static /* synthetic */ int indexOf$default(ByteString byteString, byte[] bArr, int i, int i2, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: indexOf");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: indexOf");
             return 0;
         }
         if ((i2 & 2) != 0) {
@@ -728,7 +728,7 @@ public class ByteString implements Serializable, Comparable<ByteString> {
 
     public static /* synthetic */ int lastIndexOf$default(ByteString byteString, byte[] bArr, int i, int i2, Object obj) {
         if (obj != null) {
-            C5880.m11227("Super calls with default arguments not supported in this target, function: lastIndexOf");
+            C5919.m11247("Super calls with default arguments not supported in this target, function: lastIndexOf");
             return 0;
         }
         if ((i2 & 2) != 0) {

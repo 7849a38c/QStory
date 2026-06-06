@@ -13,11 +13,11 @@ import kotlin.collections.AbstractC4346;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4473;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4479;
 import kotlin.reflect.jvm.internal.types.AbstractC4925;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5033 implements InterfaceC6539 {
+public final class C5033 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final int f14513;
@@ -34,14 +34,14 @@ public final class C5033 implements InterfaceC6539 {
         this.f14513 = i;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14515;
         int i2 = this.f14513;
         Object obj = this.f14514;
         switch (i) {
             case 0:
-                AbstractC4925 abstractC4925 = (AbstractC4925) ((InterfaceC6539) obj).invoke();
+                AbstractC4925 abstractC4925 = (AbstractC4925) ((InterfaceC6542) obj).invoke();
                 InterfaceC5183 interfaceC5183M10211 = AbstractC5186.m10211(LazyThreadSafetyMode.PUBLICATION, new C5011(abstractC4925, 2));
                 C5073 c5073 = abstractC4925.f14261;
                 Type type = c5073 != null ? (Type) c5073.invoke() : null;

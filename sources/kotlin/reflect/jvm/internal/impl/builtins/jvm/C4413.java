@@ -9,10 +9,10 @@ import kotlin.collections.AbstractC4343;
 import kotlin.reflect.jvm.internal.impl.load.kotlin.C4651;
 import kotlin.reflect.jvm.internal.impl.resolve.jvm.JvmPrimitiveType;
 import net.bytebuddy.pool.TypePool;
-import p253.AbstractC8186;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.builtins.jvm.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4413 {
 
@@ -38,9 +38,9 @@ public final class C4413 {
     public static final LinkedHashSet f13004;
 
     static {
-        List<JvmPrimitiveType> listM13658 = AbstractC8186.m13658(JvmPrimitiveType.BOOLEAN, JvmPrimitiveType.CHAR);
+        List<JvmPrimitiveType> listM13659 = AbstractC8189.m13659(JvmPrimitiveType.BOOLEAN, JvmPrimitiveType.CHAR);
         LinkedHashSet linkedHashSet = new LinkedHashSet();
-        for (JvmPrimitiveType jvmPrimitiveType : listM13658) {
+        for (JvmPrimitiveType jvmPrimitiveType : listM13659) {
             String strM9345 = jvmPrimitiveType.getWrapperFqName().f13692.m9328().m9345();
             strM9345.getClass();
             String[] strArr = {jvmPrimitiveType.getJavaKeywordName() + "Value()" + jvmPrimitiveType.getDesc()};
@@ -58,9 +58,9 @@ public final class C4413 {
         f12999 = AbstractC0455.m1156(AbstractC0455.m1156(C4651.m9270("Collection", "removeIf(Ljava/util/function/Predicate;)Z"), C4651.m9270("List", "replaceAll(Ljava/util/function/UnaryOperator;)V", "sort(Ljava/util/Comparator;)V", "addFirst(Ljava/lang/Object;)V", "addLast(Ljava/lang/Object;)V", "removeFirst()Ljava/lang/Object;", "removeLast()Ljava/lang/Object;")), C4651.m9270("Map", "computeIfAbsent(Ljava/lang/Object;Ljava/util/function/Function;)Ljava/lang/Object;", "computeIfPresent(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;", "compute(Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;", "merge(Ljava/lang/Object;Ljava/lang/Object;Ljava/util/function/BiFunction;)Ljava/lang/Object;", "putIfAbsent(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;", "remove(Ljava/lang/Object;Ljava/lang/Object;)Z", "replaceAll(Ljava/util/function/BiFunction;)V", "replace(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;", "replace(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Z"));
         JvmPrimitiveType jvmPrimitiveType2 = JvmPrimitiveType.BOOLEAN;
         JvmPrimitiveType jvmPrimitiveType3 = JvmPrimitiveType.BYTE;
-        List listM136582 = AbstractC8186.m13658(jvmPrimitiveType2, jvmPrimitiveType3, JvmPrimitiveType.DOUBLE, JvmPrimitiveType.FLOAT, jvmPrimitiveType3, JvmPrimitiveType.INT, JvmPrimitiveType.LONG, JvmPrimitiveType.SHORT);
+        List listM136592 = AbstractC8189.m13659(jvmPrimitiveType2, jvmPrimitiveType3, JvmPrimitiveType.DOUBLE, JvmPrimitiveType.FLOAT, jvmPrimitiveType3, JvmPrimitiveType.INT, JvmPrimitiveType.LONG, JvmPrimitiveType.SHORT);
         LinkedHashSet linkedHashSet3 = new LinkedHashSet();
-        Iterator it = listM136582.iterator();
+        Iterator it = listM136592.iterator();
         while (it.hasNext()) {
             String strM93452 = ((JvmPrimitiveType) it.next()).getWrapperFqName().f13692.m9328().m9345();
             strM93452.getClass();

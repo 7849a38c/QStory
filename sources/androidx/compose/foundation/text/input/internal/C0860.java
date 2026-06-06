@@ -25,12 +25,12 @@ import kotlinx.coroutines.channels.BufferOverflow;
 import kotlinx.coroutines.flow.AbstractC5321;
 import kotlinx.coroutines.flow.C5286;
 import kotlinx.coroutines.flow.InterfaceC5293;
-import p053.AbstractC6557;
-import p112.C7324;
-import p176.AbstractC7736;
+import p053.AbstractC6560;
+import p112.C7327;
+import p176.AbstractC7740;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.input.internal.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0860 implements InterfaceC2020 {
 
@@ -84,11 +84,11 @@ public final class C0860 implements InterfaceC2020 {
 
     @Override // androidx.compose.ui.text.input.InterfaceC2020
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void mo1674(C7324 c7324) {
+    public final void mo1674(C7327 c7327) {
         Rect rect;
         C0851 c0851 = this.f2413;
         if (c0851 != null) {
-            c0851.f2401 = new Rect(AbstractC6557.m12007(c7324.f19544), AbstractC6557.m12007(c7324.f19543), AbstractC6557.m12007(c7324.f19542), AbstractC6557.m12007(c7324.f19541));
+            c0851.f2401 = new Rect(AbstractC6560.m12006(c7327.f19545), AbstractC6560.m12006(c7327.f19544), AbstractC6560.m12006(c7327.f19543), AbstractC6560.m12006(c7327.f19542));
             if (!c0851.f2403.isEmpty() || (rect = c0851.f2401) == null) {
                 return;
             }
@@ -110,7 +110,7 @@ public final class C0860 implements InterfaceC2020 {
 
     @Override // androidx.compose.ui.text.input.InterfaceC2020
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void mo1677(C2013 c2013, InterfaceC2022 interfaceC2022, C2033 c2033, C1012 c1012, C7324 c7324, C7324 c73242) {
+    public final void mo1677(C2013 c2013, InterfaceC2022 interfaceC2022, C2033 c2033, C1012 c1012, C7327 c7327, C7327 c73272) {
         C0851 c0851 = this.f2413;
         if (c0851 != null) {
             C0866 c0866 = c0851.f2397;
@@ -119,8 +119,8 @@ public final class C0860 implements InterfaceC2020 {
                     c0866.f2440 = c2013;
                     c0866.f2438 = interfaceC2022;
                     c0866.f2437 = c2033;
-                    c0866.f2431 = c7324;
-                    c0866.f2430 = c73242;
+                    c0866.f2431 = c7327;
+                    c0866.f2430 = c73272;
                     if (c0866.f2425 || c0866.f2426) {
                         c0866.m1683();
                     }
@@ -199,7 +199,7 @@ public final class C0860 implements InterfaceC2020 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public final void m1679(C0865 c0865) {
         if (this.f2415 != c0865) {
-            AbstractC7736.m13054("Expected textInputModifierNode to be " + c0865 + " but was " + this.f2415);
+            AbstractC7740.m13067("Expected textInputModifierNode to be " + c0865 + " but was " + this.f2415);
         }
         this.f2415 = null;
     }

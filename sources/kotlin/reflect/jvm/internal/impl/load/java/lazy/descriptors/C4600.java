@@ -37,27 +37,27 @@ import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
 import kotlin.reflect.jvm.internal.impl.types.TypeUsage;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p000.AbstractC6084;
-import p033.AbstractC6321;
-import p046.C6470;
-import p046.C6478;
-import p052.InterfaceC6539;
-import p065.C6865;
-import p073.C6922;
-import p077.C6964;
-import p079.AbstractC6985;
-import p079.C6975;
-import p079.C7014;
-import p082.C7030;
-import p083.C7035;
-import p083.C7037;
-import p083.InterfaceC7033;
-import p251.C8173;
-import p253.AbstractC8186;
+import p000.AbstractC6087;
+import p033.AbstractC6325;
+import p046.C6473;
+import p046.C6481;
+import p052.InterfaceC6542;
+import p065.C6868;
+import p073.C6925;
+import p077.C6967;
+import p079.AbstractC6988;
+import p079.C6978;
+import p079.C7017;
+import p082.C7033;
+import p083.C7038;
+import p083.C7040;
+import p083.InterfaceC7036;
+import p144.C7546;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4600 implements InterfaceC6539 {
+public final class C4600 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final C0325 f13431;
@@ -92,9 +92,9 @@ public final class C4600 implements InterfaceC6539 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() throws IllegalAccessException, InvocationTargetException {
-        C6470 c6470;
+        C6473 c6473;
         ?? arrayList;
         ?? r7;
         Pair pair;
@@ -106,15 +106,15 @@ public final class C4600 implements InterfaceC6539 {
                 ?? r3 = this.f13432;
                 C4451 c4451 = r3.f13385;
                 C0325 c03252 = r3.f13332;
-                AbstractC6985 abstractC6985 = r3.f13382;
+                AbstractC6988 abstractC6988 = r3.f13382;
                 List<C4441> listM9002 = c4451.m9002();
                 ArrayList arrayList2 = new ArrayList(listM9002.size());
                 for (C4441 c4441 : listM9002) {
-                    C7035 c7035M11847 = AbstractC6321.m11847(c03252, c4441);
-                    C7037 c7037 = (C7037) c03252.f1095;
-                    c7037.f18916.getClass();
-                    C4567 c4567M9155 = C4567.m9155(abstractC6985, c7035M11847, false, C6964.m12258(c4441));
-                    C0325 c03253 = new C0325(c7037, new C2495(c03252, c4567M9155, c4441, abstractC6985.mo9025().size()), (InterfaceC5183) c03252.f1094);
+                    C7038 c7038M11852 = AbstractC6325.m11852(c03252, c4441);
+                    C7040 c7040 = (C7040) c03252.f1095;
+                    c7040.f18917.getClass();
+                    C4567 c4567M9155 = C4567.m9155(abstractC6988, c7038M11852, false, C6967.m12257(c4441));
+                    C0325 c03253 = new C0325(c7040, new C2495(c03252, c4567M9155, c4441, abstractC6988.mo9025().size()), (InterfaceC5183) c03252.f1094);
                     Constructor constructor = c4441.f13067;
                     Type[] genericParameterTypes = constructor.getGenericParameterTypes();
                     genericParameterTypes.getClass();
@@ -127,7 +127,7 @@ public final class C4600 implements InterfaceC6539 {
                         }
                         Annotation[][] parameterAnnotations = constructor.getParameterAnnotations();
                         if (parameterAnnotations.length < genericParameterTypes.length) {
-                            C8173.m13643(constructor, "Illegal generic signature: ");
+                            C7546.m12745(constructor, "Illegal generic signature: ");
                             return null;
                         }
                         if (parameterAnnotations.length > genericParameterTypes.length) {
@@ -136,87 +136,87 @@ public final class C4600 implements InterfaceC6539 {
                         listM8993 = c4441.m8993(genericParameterTypes, parameterAnnotations, constructor.isVarArgs());
                     }
                     C2621 c2621M9173 = AbstractC4574.m9173(c03253, c4567M9155, listM8993);
-                    List listMo9025 = abstractC6985.mo9025();
+                    List listMo9025 = abstractC6988.mo9025();
                     listMo9025.getClass();
                     ArrayList typeParameters = c4441.getTypeParameters();
                     ArrayList arrayList3 = new ArrayList(AbstractC4344.m8832(typeParameters, 10));
                     Iterator it = typeParameters.iterator();
                     while (it.hasNext()) {
-                        InterfaceC4462 interfaceC4462Mo4933 = ((InterfaceC7033) c03253.f1096).mo4933((C4437) it.next());
+                        InterfaceC4462 interfaceC4462Mo4933 = ((InterfaceC7036) c03253.f1096).mo4933((C4437) it.next());
                         interfaceC4462Mo4933.getClass();
                         arrayList3.add(interfaceC4462Mo4933);
                     }
-                    c4567M9155.m12337(c2621M9173.f7861, AbstractC3056.m6711(c4441.m8992()), AbstractC4343.m8825(arrayList3, listMo9025));
+                    c4567M9155.m12336(c2621M9173.f7861, AbstractC3056.m6711(c4441.m8992()), AbstractC4343.m8825(arrayList3, listMo9025));
                     c4567M9155.mo9159(false);
                     c4567M9155.mo9158(c2621M9173.f7860);
-                    c4567M9155.m12308(abstractC6985.mo9035());
-                    ((C7037) c03253.f1095).f18912.getClass();
+                    c4567M9155.m12307(abstractC6988.mo9035());
+                    ((C7040) c03253.f1095).f18913.getClass();
                     arrayList2.add(c4567M9155);
                 }
                 boolean zM9003 = c4451.m9003();
                 Class cls = c4451.f13079;
-                C6470 c64702 = C6478.f17771;
+                C6473 c64732 = C6481.f17772;
                 if (zM9003) {
-                    ((C7037) c03252.f1095).f18916.getClass();
-                    C4567 c4567M91552 = C4567.m9155(abstractC6985, c64702, true, C6964.m12258(c4451));
+                    ((C7040) c03252.f1095).f18917.getClass();
+                    C4567 c4567M91552 = C4567.m9155(abstractC6988, c64732, true, C6967.m12257(c4451));
                     ArrayList<C4439> arrayListM9004 = c4451.m9004();
                     ArrayList arrayList4 = new ArrayList(arrayListM9004.size());
-                    C7030 c7030M9872 = AbstractC4921.m9872(TypeUsage.COMMON, false, null, 6);
+                    C7033 c7033M9872 = AbstractC4921.m9872(TypeUsage.COMMON, false, null, 6);
                     int i2 = 0;
                     for (C4439 c4439 : arrayListM9004) {
-                        AbstractC4881 abstractC4881M356 = ((C0108) c03252.f1093).m356(c4439.m8991(), c7030M9872);
+                        AbstractC4881 abstractC4881M356 = ((C0108) c03252.f1093).m356(c4439.m8991(), c7033M9872);
                         C4690 c4690M8994 = c4439.m8994();
-                        ((C7037) c03252.f1095).f18916.getClass();
-                        C6470 c64703 = c64702;
-                        arrayList4.add(new C6975(c4567M91552, null, i2, c64703, c4690M8994, abstractC4881M356, false, false, false, null, C6964.m12258(c4439)));
+                        ((C7040) c03252.f1095).f18917.getClass();
+                        C6473 c64733 = c64732;
+                        arrayList4.add(new C6978(c4567M91552, null, i2, c64733, c4690M8994, abstractC4881M356, false, false, false, null, C6967.m12257(c4439)));
                         i2++;
-                        c64702 = c64703;
+                        c64732 = c64733;
                     }
-                    c6470 = c64702;
+                    c6473 = c64732;
                     c4567M91552.mo9158(false);
-                    C4489 visibility = abstractC6985.getVisibility();
+                    C4489 visibility = abstractC6988.getVisibility();
                     visibility.getClass();
                     if (visibility.equals(AbstractC4616.f13513)) {
                         visibility = AbstractC4616.f13512;
                         visibility.getClass();
                     }
-                    c4567M91552.m12336(arrayList4, visibility);
+                    c4567M91552.m12335(arrayList4, visibility);
                     c4567M91552.mo9159(false);
-                    c4567M91552.m12308(abstractC6985.mo9035());
-                    String strM11410 = AbstractC6084.m11410(c4567M91552, 2);
+                    c4567M91552.m12307(abstractC6988.mo9035());
+                    String strM11410 = AbstractC6087.m11410(c4567M91552, 2);
                     if (arrayList2.isEmpty()) {
                         arrayList2.add(c4567M91552);
-                        ((C7037) c0325.f1095).f18912.getClass();
+                        ((C7040) c0325.f1095).f18913.getClass();
                     } else {
                         Iterator it2 = arrayList2.iterator();
                         while (it2.hasNext()) {
-                            if (AbstractC6084.m11410((C7014) it2.next(), 2).equals(strM11410)) {
+                            if (AbstractC6087.m11410((C7017) it2.next(), 2).equals(strM11410)) {
                             }
                         }
                         arrayList2.add(c4567M91552);
-                        ((C7037) c0325.f1095).f18912.getClass();
+                        ((C7040) c0325.f1095).f18913.getClass();
                     }
                 } else {
-                    c6470 = c64702;
+                    c6473 = c64732;
                 }
-                ((C6865) ((C7037) c0325.f1095).f18902).m12071(abstractC6985, arrayList2, c0325);
-                C6922 c6922 = ((C7037) c0325.f1095).f18908;
+                ((C6868) ((C7040) c0325.f1095).f18903).m12070(abstractC6988, arrayList2, c0325);
+                C6925 c6925 = ((C7040) c0325.f1095).f18909;
                 boolean zIsEmpty = arrayList2.isEmpty();
-                List listM13657 = arrayList2;
+                List listM13658 = arrayList2;
                 if (zIsEmpty) {
                     boolean zIsAnnotation = cls.isAnnotation();
                     if (!cls.isInterface()) {
                         c4451.getClass();
                     }
                     if (zIsAnnotation) {
-                        C7037 c70372 = (C7037) c03252.f1095;
+                        C7040 c70402 = (C7040) c03252.f1095;
                         C0108 c0108 = (C0108) c03252.f1093;
-                        c70372.f18916.getClass();
-                        ?? M9155 = C4567.m9155(abstractC6985, c6470, true, C6964.m12258(c4451));
+                        c70402.f18917.getClass();
+                        ?? M9155 = C4567.m9155(abstractC6988, c6473, true, C6967.m12257(c4451));
                         if (zIsAnnotation) {
                             List listM8999 = c4451.m8999();
                             arrayList = new ArrayList(listM8999.size());
-                            C7030 c7030M98722 = AbstractC4921.m9872(TypeUsage.COMMON, true, null, 6);
+                            C7033 c7033M98722 = AbstractC4921.m9872(TypeUsage.COMMON, true, null, 6);
                             ArrayList arrayList5 = new ArrayList();
                             ArrayList arrayList6 = new ArrayList();
                             for (Object obj : listM8999) {
@@ -235,41 +235,41 @@ public final class C4600 implements InterfaceC6539 {
                                 AbstractC4436 abstractC4436M8988 = c4435.m8988();
                                 if (abstractC4436M8988 instanceof C4450) {
                                     C4450 c4450 = (C4450) abstractC4436M8988;
-                                    pair = new Pair(c0108.m355(c4450, c7030M98722, true), c0108.m356(c4450.f13077, c7030M98722));
+                                    pair = new Pair(c0108.m355(c4450, c7033M98722, true), c0108.m356(c4450.f13077, c7033M98722));
                                 } else {
-                                    pair = new Pair(c0108.m356(abstractC4436M8988, c7030M98722), null);
+                                    pair = new Pair(c0108.m356(abstractC4436M8988, c7033M98722), null);
                                 }
                                 r3.m9218(arrayList, M9155, 0, c4435, (AbstractC4881) pair.component1(), (AbstractC4881) pair.component2());
                             }
                             int i3 = c4435 != null ? 1 : 0;
                             int i4 = 0;
                             for (C4435 c44352 : list2) {
-                                r3.m9218(arrayList, M9155, i4 + i3, c44352, c0108.m356(c44352.m8988(), c7030M98722), null);
+                                r3.m9218(arrayList, M9155, i4 + i3, c44352, c0108.m356(c44352.m8988(), c7033M98722), null);
                                 i4++;
                             }
                         } else {
                             arrayList = Collections.EMPTY_LIST;
                         }
                         M9155.mo9158(false);
-                        C4489 visibility2 = abstractC6985.getVisibility();
+                        C4489 visibility2 = abstractC6988.getVisibility();
                         visibility2.getClass();
                         if (visibility2.equals(AbstractC4616.f13513)) {
                             visibility2 = AbstractC4616.f13512;
                             visibility2.getClass();
                         }
-                        M9155.m12336(arrayList, visibility2);
+                        M9155.m12335(arrayList, visibility2);
                         M9155.mo9159(true);
-                        M9155.m12308(abstractC6985.mo9035());
-                        ((C7037) c03252.f1095).f18912.getClass();
+                        M9155.m12307(abstractC6988.mo9035());
+                        ((C7040) c03252.f1095).f18913.getClass();
                         r7 = M9155;
                     } else {
                         r7 = 0;
                     }
-                    listM13657 = AbstractC8186.m13657(r7);
+                    listM13658 = AbstractC8189.m13658(r7);
                 }
-                return AbstractC4343.m8804(c6922.m12197(c0325, listM13657));
+                return AbstractC4343.m8804(c6925.m12196(c0325, listM13658));
             default:
-                return AbstractC4343.m8800(((C6865) ((C7037) c0325.f1095).f18902).m12066(this.f13432.f13382, c0325));
+                return AbstractC4343.m8800(((C6868) ((C7040) c0325.f1095).f18903).m12065(this.f13432.f13382, c0325));
         }
     }
 

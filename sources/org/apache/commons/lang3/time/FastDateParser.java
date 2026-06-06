@@ -26,9 +26,9 @@ import java.util.function.Function;
 import java.util.stream.Stream;
 import org.apache.commons.lang3.AbstractC5692;
 import org.apache.commons.lang3.AbstractC5702;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class FastDateParser implements Serializable {
     private static final long serialVersionUID = 3;
@@ -202,7 +202,7 @@ public class FastDateParser implements Serializable {
                                             return C5673.f15594;
                                         }
                                         C5673 c5673 = C5673.f15596;
-                                        C5880.m11230("invalid number of X");
+                                        C5919.m11249("invalid number of X");
                                         return null;
                                     case 'Y':
                                         break;
@@ -234,7 +234,7 @@ public class FastDateParser implements Serializable {
                 c5674 = null;
             } else {
                 char cCharAt = this.pattern.charAt(i);
-                if (AbstractC5702.m11004(cCharAt)) {
+                if (AbstractC5702.m11005(cCharAt)) {
                     int i2 = i;
                     do {
                         i2++;
@@ -251,7 +251,7 @@ public class FastDateParser implements Serializable {
                     boolean z = false;
                     while (i < this.pattern.length()) {
                         char cCharAt2 = this.pattern.charAt(i);
-                        if (!z && AbstractC5702.m11004(cCharAt2)) {
+                        if (!z && AbstractC5702.m11005(cCharAt2)) {
                             break;
                         }
                         if (cCharAt2 != '\'' || ((i = i + 1) != this.pattern.length() && this.pattern.charAt(i) == '\'')) {
@@ -262,7 +262,7 @@ public class FastDateParser implements Serializable {
                         }
                     }
                     if (z) {
-                        C5880.m11230("Unterminated quote");
+                        C5919.m11249("Unterminated quote");
                         return;
                     } else {
                         String string = sb.toString();
@@ -398,7 +398,7 @@ public class FastDateParser implements Serializable {
             java.lang.Object r1 = r0.next()
             org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r1 = (org.apache.commons.lang3.time.C5674) r1
             org.apache.commons.lang3.time.飘花落叶言子楪哲苏兰世 r2 = r1.f15598
-            boolean r2 = r2.mo10993()
+            boolean r2 = r2.mo10994()
             r3 = 0
             if (r2 == 0) goto L37
             boolean r2 = r0.hasNext()
@@ -409,7 +409,7 @@ public class FastDateParser implements Serializable {
             org.apache.commons.lang3.time.飘花落叶言子楪哲兰世苏 r2 = (org.apache.commons.lang3.time.C5674) r2
             org.apache.commons.lang3.time.飘花落叶言子楪哲苏兰世 r2 = r2.f15598
             r0.previous()
-            boolean r2 = r2.mo10993()
+            boolean r2 = r2.mo10994()
             if (r2 == 0) goto L37
             int r2 = r1.f15597
             r9 = r2
@@ -422,7 +422,7 @@ public class FastDateParser implements Serializable {
             r7 = r11
             r8 = r12
             r6 = r13
-            boolean r10 = r4.mo10992(r5, r6, r7, r8, r9)
+            boolean r10 = r4.mo10993(r5, r6, r7, r8, r9)
             if (r10 != 0) goto L45
             return r3
         L45:

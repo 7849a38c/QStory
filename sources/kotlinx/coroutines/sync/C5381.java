@@ -11,10 +11,10 @@ import kotlinx.coroutines.DispatchException;
 import kotlinx.coroutines.InterfaceC5411;
 import kotlinx.coroutines.InterfaceC5446;
 import kotlinx.coroutines.internal.AbstractC5360;
-import p052.InterfaceC6547;
+import p052.InterfaceC6550;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.sync.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5381 implements InterfaceC5446, InterfaceC5411 {
 
@@ -47,7 +47,7 @@ public final class C5381 implements InterfaceC5446, InterfaceC5411 {
 
     @Override // kotlinx.coroutines.InterfaceC5446
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void mo10430(Object obj, InterfaceC6547 interfaceC6547) throws DispatchException {
+    public final void mo10430(Object obj, InterfaceC6550 interfaceC6550) throws DispatchException {
         AtomicReferenceFieldUpdater atomicReferenceFieldUpdater = C5379.f14991;
         C5379 c5379 = this.f14996;
         atomicReferenceFieldUpdater.set(c5379, null);
@@ -70,7 +70,7 @@ public final class C5381 implements InterfaceC5446, InterfaceC5411 {
 
     @Override // kotlinx.coroutines.InterfaceC5446
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C4484 mo10432(Object obj, InterfaceC6547 interfaceC6547) {
+    public final C4484 mo10432(Object obj, InterfaceC6550 interfaceC6550) {
         C5379 c5379 = this.f14996;
         C1093 c1093 = new C1093(c5379, 2, this);
         C4484 c4484M10532 = this.f14997.m10532((C5175) obj, c1093);

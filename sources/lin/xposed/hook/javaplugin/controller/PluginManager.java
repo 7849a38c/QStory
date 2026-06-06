@@ -29,9 +29,9 @@ import lin.xposed.hook.javaplugin.PluginOutput;
 import lin.xposed.hook.javaplugin.bean.PluginInfo;
 import lin.xposed.hook.javaplugin.view.PluginItemView;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p010.AbstractC6151;
+import p010.AbstractC6154;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginManager {
     static final /* synthetic */ boolean $assertionsDisabled = false;
@@ -43,9 +43,9 @@ public class PluginManager {
             objArr = new Class[0];
         }
         StringBuilder sbM149 = AbstractC0053.m149(str);
-        sbM149.append(AbstractC3056.m6668(-3540526136631250611L));
+        sbM149.append(AbstractC3056.m6668(-3937587577100699047L));
         sbM149.append(objArr.length);
-        sbM149.append(AbstractC3056.m6668(-3540524461594005171L));
+        sbM149.append(AbstractC3056.m6668(-3937587482611418535L));
         return sbM149.toString();
     }
 
@@ -53,11 +53,11 @@ public class PluginManager {
         if (pluginInfo.getDate() == null) {
             return false;
         }
-        DateTimeFormatterBuilder dateTimeFormatterBuilderAppendPattern = new DateTimeFormatterBuilder().appendPattern(AbstractC3056.m6668(-3540431428307406515L));
+        DateTimeFormatterBuilder dateTimeFormatterBuilderAppendPattern = new DateTimeFormatterBuilder().appendPattern(AbstractC3056.m6668(-3937629766564447655L));
         ChronoField chronoField = ChronoField.MONTH_OF_YEAR;
         SignStyle signStyle = SignStyle.NORMAL;
         DateTimeFormatter formatter = dateTimeFormatterBuilderAppendPattern.appendValue(chronoField, 1, 2, signStyle).appendLiteral(SignatureVisitor.SUPER).appendValue(ChronoField.DAY_OF_MONTH, 1, 2, signStyle).toFormatter();
-        return LocalDate.parse(pluginInfo.getDate(), formatter).isAfter(LocalDate.parse(AbstractC3056.m6668(-3540431419717471923L), formatter));
+        return LocalDate.parse(pluginInfo.getDate(), formatter).isAfter(LocalDate.parse(AbstractC3056.m6668(-3937629689255036327L), formatter));
     }
 
     public static Collection<PluginLoader> getAllRunningPluginLoader() {
@@ -121,7 +121,7 @@ public class PluginManager {
                 if (pluginItemView != null) {
                     pluginItemView.notificationError();
                 }
-                AbstractC6151.m11561(AbstractC3056.m6668(-3540431106184859315L) + pluginInfo.getPluginName() + AbstractC3056.m6668(-3540431084710022835L));
+                AbstractC6154.m11561(AbstractC3056.m6668(-3937629985607779751L) + pluginInfo.getPluginName() + AbstractC3056.m6668(-3937629972722877863L));
                 return false;
             }
             Map<String, PluginLoader> map = pluginLoaderMap;
@@ -129,7 +129,7 @@ public class PluginManager {
                 if (pluginItemView != null) {
                     pluginItemView.notificationError();
                 }
-                AbstractC6151.m11561(AbstractC3056.m6668(-3540431522796687027L) + pluginInfo.getPluginID());
+                AbstractC6154.m11561(AbstractC3056.m6668(-3937629861053728167L) + pluginInfo.getPluginID());
                 return false;
             }
             try {
@@ -153,19 +153,19 @@ public class PluginManager {
         Properties properties = new Properties();
         PluginInfo pluginInfo = new PluginInfo();
         try {
-            properties.load(new FileReader(new File(file, AbstractC3056.m6668(-3540430822717017779L))));
-            pluginInfo.setPluginID(properties.getProperty(AbstractC3056.m6668(-3540469077990723251L), UUID.randomUUID().toString().replace(AbstractC3056.m6668(-3540430762587475635L), AbstractC3056.m6668(-3540498958078201523L))));
-            pluginInfo.setPluginName(properties.getProperty(AbstractC3056.m6668(-3540478612818120371L), null));
-            pluginInfo.setPluginAuthor(properties.getProperty(AbstractC3056.m6668(-3540430771177410227L), null));
-            pluginInfo.setPluginVersion(properties.getProperty(AbstractC3056.m6668(-3540431273688583859L), null));
-            pluginInfo.setDate(properties.getProperty(AbstractC3056.m6668(-3540431239328845491L), null));
-            pluginInfo.setTags(properties.getProperty(AbstractC3056.m6668(-3540431235033878195L), AbstractC3056.m6668(-3540498958078201523L)));
+            properties.load(new FileReader(new File(file, AbstractC3056.m6668(-3937630251895752103L))));
+            pluginInfo.setPluginID(properties.getProperty(AbstractC3056.m6668(-3937592030981784999L), UUID.randomUUID().toString().replace(AbstractC3056.m6668(-3937630191766209959L), AbstractC3056.m6668(-3937561979095614887L))));
+            pluginInfo.setPluginName(properties.getProperty(AbstractC3056.m6668(-3937597717518484903L), null));
+            pluginInfo.setPluginAuthor(properties.getProperty(AbstractC3056.m6668(-3937630200356144551L), null));
+            pluginInfo.setPluginVersion(properties.getProperty(AbstractC3056.m6668(-3937630092981962151L), null));
+            pluginInfo.setDate(properties.getProperty(AbstractC3056.m6668(-3937630127341700519L), null));
+            pluginInfo.setTags(properties.getProperty(AbstractC3056.m6668(-3937630114456798631L), AbstractC3056.m6668(-3937561979095614887L)));
             pluginInfo.setPluginLocalPath(file.getAbsolutePath());
-            File file2 = new File(file, AbstractC3056.m6668(-3540431213559041715L));
+            File file2 = new File(file, AbstractC3056.m6668(-3937630032852420007L));
             if (file2.exists()) {
                 pluginInfo.setPluginDesc(AbstractC0455.m1142(file2.getAbsolutePath()));
             }
-            File file3 = new File(file, AbstractC3056.m6668(-3540431157724466867L));
+            File file3 = new File(file, AbstractC3056.m6668(-3937630037147387303L));
             if (file3.exists() && file3.isDirectory() && (fileArrListFiles = file3.listFiles()) != null) {
                 int length = fileArrListFiles.length;
                 int i = 0;
@@ -174,14 +174,14 @@ public class PluginManager {
                         break;
                     }
                     File file4 = fileArrListFiles[i];
-                    if (file4.getName().startsWith(AbstractC3056.m6668(-3540431144839564979L))) {
+                    if (file4.getName().startsWith(AbstractC3056.m6668(-3937629964132943271L))) {
                         pluginInfo.setIconPath(file4.getAbsolutePath());
                         break;
                     }
                     i++;
                 }
                 for (File file5 : fileArrListFiles) {
-                    if (!file5.getName().startsWith(AbstractC3056.m6668(-3540431144839564979L))) {
+                    if (!file5.getName().startsWith(AbstractC3056.m6668(-3937629964132943271L))) {
                         List<String> previewPaths = pluginInfo.getPreviewPaths();
                         if (previewPaths == null) {
                             previewPaths = new ArrayList<>();

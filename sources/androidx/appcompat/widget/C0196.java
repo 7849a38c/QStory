@@ -9,10 +9,10 @@ import android.util.AttributeSet;
 import android.widget.CheckBox;
 import androidx.core.widget.InterfaceC2298;
 import com.bumptech.glide.AbstractC3054;
-import p053.AbstractC6557;
+import p053.AbstractC6560;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C0196 extends CheckBox implements InterfaceC2298 {
 
@@ -168,7 +168,7 @@ public class C0196 extends CheckBox implements InterfaceC2298 {
 
     @Override // android.widget.TextView
     public void setFilters(InputFilter[] inputFilterArr) {
-        super.setFilters(((AbstractC6557) getEmojiTextViewHelper().f561.f16007).mo12046(inputFilterArr));
+        super.setFilters(((AbstractC6560) getEmojiTextViewHelper().f561.f16007).mo12045(inputFilterArr));
     }
 
     public void setSupportBackgroundTintList(ColorStateList colorStateList) {

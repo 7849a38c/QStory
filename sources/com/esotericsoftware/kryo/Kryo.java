@@ -48,12 +48,12 @@ import java.util.TimeZone;
 import java.util.TreeMap;
 import java.util.TreeSet;
 import java.util.concurrent.ConcurrentSkipListMap;
-import p007.AbstractC6133;
-import p395.InterfaceC9129;
-import p399.InterfaceC9150;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p395.InterfaceC9132;
+import p399.InterfaceC9153;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Kryo {
     private static final int DEFAULT_SERIALIZER_SIZE = 68;
@@ -83,11 +83,11 @@ public class Kryo {
     private ReferenceResolver referenceResolver;
     private boolean references;
     private boolean registrationRequired;
-    private InterfaceC9150 strategy;
+    private InterfaceC9153 strategy;
     private volatile Thread thread;
     private boolean warnUnregisteredClasses;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static final class DefaultSerializerEntry {
         final SerializerFactory serializerFactory;
         final Class type;
@@ -111,7 +111,7 @@ public class Kryo {
         this.copyReferences = true;
         this.generics = new DefaultGenerics(this);
         if (classResolver == null) {
-            C5880.m11230("classResolver cannot be null.");
+            C5919.m11249("classResolver cannot be null.");
             throw null;
         }
         this.classResolver = classResolver;
@@ -214,11 +214,11 @@ public class Kryo {
 
     public void addDefaultSerializer(Class cls, Serializer serializer) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
         } else if (serializer != null) {
             insertDefaultSerializer(cls, new SerializerFactory.SingletonSerializerFactory(serializer));
         } else {
-            C5880.m11230("serializer cannot be null.");
+            C5919.m11249("serializer cannot be null.");
         }
     }
 
@@ -334,7 +334,7 @@ public class Kryo {
 
     public Serializer getDefaultSerializer(Class cls) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         Serializer defaultSerializerForAnnotatedType = getDefaultSerializerForAnnotatedType(cls);
@@ -374,7 +374,7 @@ public class Kryo {
         return this.graphContext;
     }
 
-    public InterfaceC9150 getInstantiatorStrategy() {
+    public InterfaceC9153 getInstantiatorStrategy() {
         return this.strategy;
     }
 
@@ -407,7 +407,7 @@ public class Kryo {
 
     public Registration getRegistration(Class cls) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         Registration registration = this.classResolver.getRegistration(cls);
@@ -434,7 +434,7 @@ public class Kryo {
             }
             if (registration == null) {
                 if (this.registrationRequired) {
-                    C5880.m11230(unregisteredClassMessage(cls));
+                    C5919.m11249(unregisteredClassMessage(cls));
                     return null;
                 }
                 if (Log.WARN && this.warnUnregisteredClasses) {
@@ -458,7 +458,7 @@ public class Kryo {
         if (cls != null) {
             return cls.isSynthetic() && cls.getName().indexOf(47) >= 0;
         }
-        C5880.m11230("type cannot be null.");
+        C5919.m11249("type cannot be null.");
         return false;
     }
 
@@ -466,7 +466,7 @@ public class Kryo {
         if (cls != null) {
             return cls.isArray() ? Modifier.isFinal(Util.getElementClass(cls).getModifiers()) : Modifier.isFinal(cls.getModifiers());
         }
-        C5880.m11230("type cannot be null.");
+        C5919.m11249("type cannot be null.");
         return false;
     }
 
@@ -474,7 +474,7 @@ public class Kryo {
         if (cls != null) {
             return Proxy.isProxyClass(cls);
         }
-        C5880.m11230("type cannot be null.");
+        C5919.m11249("type cannot be null.");
         return false;
     }
 
@@ -488,7 +488,7 @@ public class Kryo {
 
     public <T> T newInstance(Class<T> cls) {
         Registration registration = getRegistration(cls);
-        InterfaceC9129 instantiator = registration.getInstantiator();
+        InterfaceC9132 instantiator = registration.getInstantiator();
         if (instantiator == null) {
             instantiator = newInstantiator(cls);
             registration.setInstantiator(instantiator);
@@ -496,13 +496,13 @@ public class Kryo {
         return (T) instantiator.newInstance();
     }
 
-    public InterfaceC9129 newInstantiator(Class cls) {
+    public InterfaceC9132 newInstantiator(Class cls) {
         return this.strategy.newInstantiatorOf(cls);
     }
 
     public Registration readClass(Input input) {
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         try {
@@ -517,7 +517,7 @@ public class Kryo {
     public Object readClassAndObject(Input input) {
         Object obj;
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         beginObject();
@@ -566,11 +566,11 @@ public class Kryo {
     public <T> T readObject(Input input, Class<T> cls) {
         T t;
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         beginObject();
@@ -608,11 +608,11 @@ public class Kryo {
     public <T> T readObjectOrNull(Input input, Class<T> cls) {
         T t;
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         beginObject();
@@ -726,7 +726,7 @@ public class Kryo {
         Object obj2 = this.needsCopyReference;
         if (obj2 != null) {
             if (obj == null) {
-                C5880.m11230("object cannot be null.");
+                C5919.m11249("object cannot be null.");
             } else {
                 this.originalToCopy.put(obj2, obj);
                 this.needsCopyReference = null;
@@ -737,7 +737,7 @@ public class Kryo {
     public Registration register(Registration registration) {
         int id = registration.getId();
         if (id < 0) {
-            C5880.m11230(AbstractC6133.m11556(id, "id must be > 0: "));
+            C5919.m11249(AbstractC6136.m11556(id, "id must be > 0: "));
             return null;
         }
         Registration registrationUnregister = this.classResolver.unregister(id);
@@ -776,7 +776,7 @@ public class Kryo {
         if (classLoader != null) {
             this.classLoader = classLoader;
         } else {
-            C5880.m11230("classLoader cannot be null.");
+            C5919.m11249("classLoader cannot be null.");
         }
     }
 
@@ -788,19 +788,19 @@ public class Kryo {
         if (cls != null) {
             this.defaultSerializer = new SerializerFactory.ReflectionSerializerFactory(cls);
         } else {
-            C5880.m11230("serializer cannot be null.");
+            C5919.m11249("serializer cannot be null.");
         }
     }
 
-    public void setInstantiatorStrategy(InterfaceC9150 interfaceC9150) {
-        this.strategy = interfaceC9150;
+    public void setInstantiatorStrategy(InterfaceC9153 interfaceC9153) {
+        this.strategy = interfaceC9153;
     }
 
     public void setMaxDepth(int i) {
         if (i > 0) {
             this.maxDepth = i;
         } else {
-            C5880.m11230("maxDepth must be > 0.");
+            C5919.m11249("maxDepth must be > 0.");
         }
     }
 
@@ -810,7 +810,7 @@ public class Kryo {
 
     public void setReferenceResolver(ReferenceResolver referenceResolver) {
         if (referenceResolver == null) {
-            C5880.m11230("referenceResolver cannot be null.");
+            C5919.m11249("referenceResolver cannot be null.");
             return;
         }
         this.references = true;
@@ -859,7 +859,7 @@ public class Kryo {
 
     public Registration writeClass(Output output, Class cls) {
         if (output == null) {
-            C5880.m11230("output cannot be null.");
+            C5919.m11249("output cannot be null.");
             return null;
         }
         try {
@@ -875,7 +875,7 @@ public class Kryo {
         int i;
         boolean z;
         if (output == null) {
-            C5880.m11230("output cannot be null.");
+            C5919.m11249("output cannot be null.");
             return;
         }
         beginObject();
@@ -923,11 +923,11 @@ public class Kryo {
         int i;
         boolean z;
         if (output == null) {
-            C5880.m11230("output cannot be null.");
+            C5919.m11249("output cannot be null.");
             return;
         }
         if (obj == null) {
-            C5880.m11230("object cannot be null.");
+            C5919.m11249("object cannot be null.");
             return;
         }
         beginObject();
@@ -964,11 +964,11 @@ public class Kryo {
         int i;
         boolean z;
         if (output == null) {
-            C5880.m11230("output cannot be null.");
+            C5919.m11249("output cannot be null.");
             return;
         }
         if (serializer == null) {
-            C5880.m11230("serializer cannot be null.");
+            C5919.m11249("serializer cannot be null.");
             return;
         }
         beginObject();
@@ -1067,17 +1067,17 @@ public class Kryo {
         if (serializerFactory != null) {
             this.defaultSerializer = serializerFactory;
         } else {
-            C5880.m11230("serializer cannot be null.");
+            C5919.m11249("serializer cannot be null.");
         }
     }
 
     public void addDefaultSerializer(Class cls, SerializerFactory serializerFactory) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
         } else if (serializerFactory != null) {
             insertDefaultSerializer(cls, serializerFactory);
         } else {
-            C5880.m11230("serializerFactory cannot be null.");
+            C5919.m11249("serializerFactory cannot be null.");
         }
     }
 
@@ -1091,11 +1091,11 @@ public class Kryo {
 
     public void addDefaultSerializer(Class cls, Class<? extends Serializer> cls2) {
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
         } else if (cls2 != null) {
             insertDefaultSerializer(cls, new SerializerFactory.ReflectionSerializerFactory(cls2));
         } else {
-            C5880.m11230("serializerClass cannot be null.");
+            C5919.m11249("serializerClass cannot be null.");
         }
     }
 
@@ -1117,7 +1117,7 @@ public class Kryo {
         if (i >= 0) {
             return register(new Registration(cls, serializer, i));
         }
-        C5880.m11230(AbstractC6133.m11556(i, "id must be >= 0: "));
+        C5919.m11249(AbstractC6136.m11556(i, "id must be >= 0: "));
         return null;
     }
 
@@ -1130,11 +1130,11 @@ public class Kryo {
         int i;
         boolean z;
         if (output == null) {
-            C5880.m11230("output cannot be null.");
+            C5919.m11249("output cannot be null.");
             return;
         }
         if (obj == null) {
-            C5880.m11230("object cannot be null.");
+            C5919.m11249("object cannot be null.");
             return;
         }
         if (serializer != null) {
@@ -1169,7 +1169,7 @@ public class Kryo {
                 }
             }
         }
-        C5880.m11230("serializer cannot be null.");
+        C5919.m11249("serializer cannot be null.");
     }
 
     public <T> T copy(T t, Serializer serializer) {
@@ -1284,11 +1284,11 @@ public class Kryo {
     public <T> T readObject(Input input, Class<T> cls, Serializer serializer) {
         T t;
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         if (serializer != null) {
@@ -1323,18 +1323,18 @@ public class Kryo {
                 }
             }
         }
-        C5880.m11230("serializer cannot be null.");
+        C5919.m11249("serializer cannot be null.");
         return null;
     }
 
     public <T> T readObjectOrNull(Input input, Class<T> cls, Serializer serializer) {
         T t;
         if (input == null) {
-            C5880.m11230("input cannot be null.");
+            C5919.m11249("input cannot be null.");
             return null;
         }
         if (cls == null) {
-            C5880.m11230("type cannot be null.");
+            C5919.m11249("type cannot be null.");
             return null;
         }
         if (serializer != null) {
@@ -1380,7 +1380,7 @@ public class Kryo {
                 }
             }
         }
-        C5880.m11230("serializer cannot be null.");
+        C5919.m11249("serializer cannot be null.");
         return null;
     }
 
@@ -1440,7 +1440,7 @@ public class Kryo {
                 }
             }
         }
-        C5880.m11230("output cannot be null.");
+        C5919.m11249("output cannot be null.");
     }
 
     public Kryo(ReferenceResolver referenceResolver) {

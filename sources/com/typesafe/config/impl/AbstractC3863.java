@@ -4,15 +4,15 @@ import java.io.DataOutputStream;
 import java.io.IOException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
-import p250.InterfaceC8156;
+import p250.InterfaceC8160;
 
 /* JADX INFO: renamed from: com.typesafe.config.impl.飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3863 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static void m8257(ObjectOutputStream objectOutputStream, InterfaceC8156 interfaceC8156) throws IOException {
-        SerializedConfigValue.writeOrigin(new DataOutputStream(objectOutputStream), (C3837) interfaceC8156, null);
+    public static void m8257(ObjectOutputStream objectOutputStream, InterfaceC8160 interfaceC8160) throws IOException {
+        SerializedConfigValue.writeOrigin(new DataOutputStream(objectOutputStream), (C3837) interfaceC8160, null);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */

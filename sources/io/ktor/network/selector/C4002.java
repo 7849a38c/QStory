@@ -30,10 +30,10 @@ import kotlinx.coroutines.C5443;
 import kotlinx.coroutines.C5444;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.InterfaceC5446;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: io.ktor.network.selector.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4002 implements Closeable, InterfaceC5400, InterfaceC4005 {
     private volatile boolean closed;
@@ -194,7 +194,7 @@ public final class C4002 implements Closeable, InterfaceC5400, InterfaceC4005 {
             goto L49
         L30:
             java.lang.String r4 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r4)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r4)
             r4 = 0
             return r4
         L37:
@@ -243,7 +243,7 @@ public final class C4002 implements Closeable, InterfaceC5400, InterfaceC4005 {
         int iMo8424 = interfaceC4007.mo8424();
         int flag = selectInterest.getFlag();
         if (interfaceC4007.isClosed()) {
-            C5880.m11229("Selectable is already closed");
+            C5919.m11246("Selectable is already closed");
             return null;
         }
         if ((iMo8424 & flag) == 0) {
@@ -400,7 +400,7 @@ public final class C4002 implements Closeable, InterfaceC5400, InterfaceC4005 {
             goto L3c
         L33:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r4
         L39:
             kotlin.AbstractC5184.m10206(r9)
@@ -454,7 +454,7 @@ public final class C4002 implements Closeable, InterfaceC5400, InterfaceC4005 {
             goto L60
         L8e:
             java.lang.String r7 = "Continuation is already set"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r4
         L94:
             if (r9 != 0) goto L98

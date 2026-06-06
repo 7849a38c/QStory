@@ -5,10 +5,10 @@ import androidx.compose.ui.node.AbstractC1754;
 import androidx.compose.ui.platform.ViewTreeObserverOnGlobalLayoutListenerC1884;
 import androidx.compose.ui.unit.LayoutDirection;
 import kotlin.collections.AbstractC4346;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.ui.layout.飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1664 extends AbstractC1708 {
 
@@ -73,9 +73,9 @@ public final class C1664 extends AbstractC1708 {
         int iM8844;
         switch (this.f4878) {
             case 0:
-                InterfaceC6550 interfaceC6550 = abstractC1720.f4991;
-                if (interfaceC6550 != null) {
-                    return ((Number) interfaceC6550.invoke(this, Float.valueOf(Float.NaN))).floatValue();
+                InterfaceC6553 interfaceC6553 = abstractC1720.f4991;
+                if (interfaceC6553 != null) {
+                    return ((Number) interfaceC6553.invoke(this, Float.valueOf(Float.NaN))).floatValue();
                 }
                 AbstractC1754 abstractC1754 = (AbstractC1754) this.f4879;
                 if (abstractC1754.f5146) {
@@ -102,7 +102,7 @@ public final class C1664 extends AbstractC1708 {
         }
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         int i = this.f4878;
@@ -115,7 +115,7 @@ public final class C1664 extends AbstractC1708 {
         }
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         int i = this.f4878;

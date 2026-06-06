@@ -22,10 +22,10 @@ import kotlin.reflect.jvm.internal.impl.storage.C4836;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.reflect.jvm.internal.impl.storage.C4846;
 import kotlin.reflect.jvm.internal.impl.storage.C4847;
-import p175.AbstractC7734;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.serialization.deserialization.descriptors.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4790 {
 
@@ -63,11 +63,11 @@ public final class C4790 {
         this.f13955 = abstractC4794;
         LinkedHashMap linkedHashMap = new LinkedHashMap();
         for (Object obj : list) {
-            C4690 c4690M13034 = AbstractC7734.m13034(abstractC4794.f13973.f14057, ((ProtoBuf$Function) ((InterfaceC4700) obj)).getName());
-            Object arrayList = linkedHashMap.get(c4690M13034);
+            C4690 c4690M13047 = AbstractC7738.m13047(abstractC4794.f13973.f14057, ((ProtoBuf$Function) ((InterfaceC4700) obj)).getName());
+            Object arrayList = linkedHashMap.get(c4690M13047);
             if (arrayList == null) {
                 arrayList = new ArrayList();
-                linkedHashMap.put(c4690M13034, arrayList);
+                linkedHashMap.put(c4690M13047, arrayList);
             }
             ((List) arrayList).add(obj);
         }
@@ -75,11 +75,11 @@ public final class C4790 {
         AbstractC4794 abstractC47942 = this.f13955;
         LinkedHashMap linkedHashMap2 = new LinkedHashMap();
         for (Object obj2 : list2) {
-            C4690 c4690M130342 = AbstractC7734.m13034(abstractC47942.f13973.f14057, ((ProtoBuf$Property) ((InterfaceC4700) obj2)).getName());
-            Object arrayList2 = linkedHashMap2.get(c4690M130342);
+            C4690 c4690M130472 = AbstractC7738.m13047(abstractC47942.f13973.f14057, ((ProtoBuf$Property) ((InterfaceC4700) obj2)).getName());
+            Object arrayList2 = linkedHashMap2.get(c4690M130472);
             if (arrayList2 == null) {
                 arrayList2 = new ArrayList();
-                linkedHashMap2.put(c4690M130342, arrayList2);
+                linkedHashMap2.put(c4690M130472, arrayList2);
             }
             ((List) arrayList2).add(obj2);
         }
@@ -88,11 +88,11 @@ public final class C4790 {
         AbstractC4794 abstractC47943 = this.f13955;
         LinkedHashMap linkedHashMap3 = new LinkedHashMap();
         for (Object obj3 : list3) {
-            C4690 c4690M130343 = AbstractC7734.m13034(abstractC47943.f13973.f14057, ((ProtoBuf$TypeAlias) ((InterfaceC4700) obj3)).getName());
-            Object arrayList3 = linkedHashMap3.get(c4690M130343);
+            C4690 c4690M130473 = AbstractC7738.m13047(abstractC47943.f13973.f14057, ((ProtoBuf$TypeAlias) ((InterfaceC4700) obj3)).getName());
+            Object arrayList3 = linkedHashMap3.get(c4690M130473);
             if (arrayList3 == null) {
                 arrayList3 = new ArrayList();
-                linkedHashMap3.put(c4690M130343, arrayList3);
+                linkedHashMap3.put(c4690M130473, arrayList3);
             }
             ((List) arrayList3).add(obj3);
         }

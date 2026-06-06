@@ -6,10 +6,10 @@ import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import com.esotericsoftware.kryo.util.Pool;
 import java.io.IOException;
 import java.io.InputStream;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class Input extends InputStream implements Pool.Poolable {
     protected byte[] buffer;
@@ -528,7 +528,7 @@ public class Input extends InputStream implements Pool.Poolable {
     @Override // java.io.InputStream
     public int read(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
             return 0;
         }
         int iMin = Math.min(this.limit - this.position, i2);
@@ -605,7 +605,7 @@ public class Input extends InputStream implements Pool.Poolable {
 
     public void readBytes(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
             return;
         }
         int iMin = Math.min(this.limit - this.position, i2);
@@ -714,7 +714,7 @@ public class Input extends InputStream implements Pool.Poolable {
 
     public int readInt(int i) {
         if (i < 0 || i > 4) {
-            C5880.m11230(AbstractC6133.m11556(i, "count must be >= 0 and <= 4: "));
+            C5919.m11249(AbstractC6136.m11556(i, "count must be >= 0 and <= 4: "));
             return 0;
         }
         require(i);
@@ -1098,7 +1098,7 @@ public class Input extends InputStream implements Pool.Poolable {
 
     public void setBuffer(byte[] bArr, int i, int i2) {
         if (bArr == null) {
-            C5880.m11230("bytes cannot be null.");
+            C5919.m11249("bytes cannot be null.");
             return;
         }
         this.buffer = bArr;
@@ -1185,7 +1185,7 @@ public class Input extends InputStream implements Pool.Poolable {
         if (inputStream != null) {
             this.inputStream = inputStream;
         } else {
-            C5880.m11230("inputStream cannot be null.");
+            C5919.m11249("inputStream cannot be null.");
             throw null;
         }
     }
@@ -1195,7 +1195,7 @@ public class Input extends InputStream implements Pool.Poolable {
         if (inputStream != null) {
             this.inputStream = inputStream;
         } else {
-            C5880.m11230("inputStream cannot be null.");
+            C5919.m11249("inputStream cannot be null.");
             throw null;
         }
     }
@@ -1239,7 +1239,7 @@ public class Input extends InputStream implements Pool.Poolable {
 
     public long readLong(int i) {
         if (i < 0 || i > 8) {
-            C5880.m11230(AbstractC6133.m11556(i, "count must be >= 0 and <= 8: "));
+            C5919.m11249(AbstractC6136.m11556(i, "count must be >= 0 and <= 8: "));
             return 0L;
         }
         if (i <= 4) {

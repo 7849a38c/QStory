@@ -37,15 +37,15 @@ import java.util.Map;
 import java.util.UUID;
 import java.util.function.Consumer;
 import java.util.function.Function;
-import p279.InterfaceC8363;
-import p291.C8529;
-import p291.InterfaceC8528;
-import p296.AbstractC8585;
-import p296.AbstractC8589;
-import p296.InterfaceC8588;
+import p279.InterfaceC8366;
+import p291.C8532;
+import p291.InterfaceC8531;
+import p296.AbstractC8588;
+import p296.AbstractC8592;
 import p296.InterfaceC8591;
+import p296.InterfaceC8594;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class JSONObject extends LinkedHashMap<String, Object> implements InvocationHandler {
     static final long NONE_DIRECT_FEATURES = ((JSONWriter$Feature.ReferenceDetection.mask | JSONWriter$Feature.PrettyFormat.mask) | JSONWriter$Feature.NotWriteEmptyArray.mask) | JSONWriter$Feature.NotWriteDefaultValue.mask;
@@ -63,9 +63,9 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         String strName = null;
         for (Annotation annotation : AbstractC2864.m5775(method)) {
             Class<? extends Annotation> clsAnnotationType = annotation.annotationType();
-            InterfaceC8363 interfaceC8363 = (InterfaceC8363) AbstractC2864.m5774(annotation, InterfaceC8363.class);
-            if (interfaceC8363 != null) {
-                strName = interfaceC8363.name();
+            InterfaceC8366 interfaceC8366 = (InterfaceC8366) AbstractC2864.m5774(annotation, InterfaceC8366.class);
+            if (interfaceC8366 != null) {
+                strName = interfaceC8366.name();
                 if (strName.isEmpty()) {
                     strName = null;
                 }
@@ -81,9 +81,9 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         return strName;
     }
 
-    public static void nameFilter(Map map, InterfaceC8588 interfaceC8588) {
+    public static void nameFilter(Map map, InterfaceC8591 interfaceC8591) {
         String str;
-        String strM14131;
+        String strM14133;
         Iterator it = map.entrySet().iterator();
         JSONObject jSONObject = null;
         while (it.hasNext()) {
@@ -91,15 +91,15 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
             Object key = entry.getKey();
             Object value = entry.getValue();
             if (value instanceof JSONObject) {
-                ((JSONObject) value).nameFilter(interfaceC8588);
+                ((JSONObject) value).nameFilter(interfaceC8591);
             } else if (value instanceof Iterable) {
-                nameFilter((Iterable<?>) value, interfaceC8588);
+                nameFilter((Iterable<?>) value, interfaceC8591);
             }
-            if ((key instanceof String) && (strM14131 = ((AbstractC8589) interfaceC8588).m14131(map, (str = (String) key), value)) != null && !strM14131.equals(str)) {
+            if ((key instanceof String) && (strM14133 = ((AbstractC8592) interfaceC8591).m14133(map, (str = (String) key), value)) != null && !strM14133.equals(str)) {
                 if (jSONObject == null) {
                     jSONObject = new JSONObject();
                 }
-                jSONObject.put(strM14131, value);
+                jSONObject.put(strM14133, value);
                 it.remove();
             }
         }
@@ -196,19 +196,19 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         }
     }
 
-    public static void valueFilter(Map map, InterfaceC8591 interfaceC8591) {
+    public static void valueFilter(Map map, InterfaceC8594 interfaceC8594) {
         for (Map.Entry entry : map.entrySet()) {
             Object key = entry.getKey();
             Object value = entry.getValue();
             if (value instanceof Map) {
-                valueFilter((Map) value, interfaceC8591);
+                valueFilter((Map) value, interfaceC8594);
             } else if (value instanceof Iterable) {
-                valueFilter((Iterable<?>) value, interfaceC8591);
+                valueFilter((Iterable<?>) value, interfaceC8594);
             }
             if (key instanceof String) {
-                Object objM14130 = ((AbstractC8585) interfaceC8591).m14130(map, (String) key, value);
-                if (objM14130 != value) {
-                    entry.setValue(objM14130);
+                Object objM14132 = ((AbstractC8588) interfaceC8594).m14132(map, (String) key, value);
+                if (objM14132 != value) {
+                    entry.setValue(objM14132);
                 }
             }
         }
@@ -584,13 +584,13 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
             return jSONObject;
         }
         Class<?> cls = obj.getClass();
-        InterfaceC8528 interfaceC8528M14085 = AbstractC2932.f9292.m14085(cls, cls, false);
-        if (!(interfaceC8528M14085 instanceof C8529)) {
+        InterfaceC8531 interfaceC8531M14087 = AbstractC2932.f9292.m14087(cls, cls, false);
+        if (!(interfaceC8531M14087 instanceof C8532)) {
             return null;
         }
-        JSONObject jSONObjectMo14071 = ((C8529) interfaceC8528M14085).mo14071(obj, 0L);
-        put(str, jSONObjectMo14071);
-        return jSONObjectMo14071;
+        JSONObject jSONObjectMo14073 = ((C8532) interfaceC8531M14087).mo14073(obj, 0L);
+        put(str, jSONObjectMo14073);
+        return jSONObjectMo14073;
     }
 
     public <T> List<T> getList(String str, Class<T> cls, JSONReader$Feature... jSONReader$FeatureArr) {
@@ -1072,18 +1072,18 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         return (T) to(abstractC2906.f9252, jSONReader$FeatureArr);
     }
 
-    public static void valueFilter(Iterable<?> iterable, InterfaceC8591 interfaceC8591) {
+    public static void valueFilter(Iterable<?> iterable, InterfaceC8594 interfaceC8594) {
         for (Object obj : iterable) {
             if (obj instanceof Map) {
-                valueFilter((Map) obj, interfaceC8591);
+                valueFilter((Map) obj, interfaceC8594);
             } else if (obj instanceof Iterable) {
-                valueFilter((Iterable<?>) obj, interfaceC8591);
+                valueFilter((Iterable<?>) obj, interfaceC8594);
             }
         }
     }
 
-    public void valueFilter(InterfaceC8591 interfaceC8591) {
-        valueFilter(this, interfaceC8591);
+    public void valueFilter(InterfaceC8594 interfaceC8594) {
+        valueFilter(this, interfaceC8594);
     }
 
     public int getIntValue(String str) {
@@ -1107,12 +1107,12 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         return jSONObject;
     }
 
-    public static void nameFilter(Iterable<?> iterable, InterfaceC8588 interfaceC8588) {
+    public static void nameFilter(Iterable<?> iterable, InterfaceC8591 interfaceC8591) {
         for (Object obj : iterable) {
             if (obj instanceof JSONObject) {
-                ((JSONObject) obj).nameFilter(interfaceC8588);
+                ((JSONObject) obj).nameFilter(interfaceC8591);
             } else if (obj instanceof Iterable) {
-                nameFilter((Iterable<?>) obj, interfaceC8588);
+                nameFilter((Iterable<?>) obj, interfaceC8591);
             }
         }
     }
@@ -1125,8 +1125,8 @@ public class JSONObject extends LinkedHashMap<String, Object> implements Invocat
         return jSONObject;
     }
 
-    public void nameFilter(InterfaceC8588 interfaceC8588) {
-        nameFilter(this, interfaceC8588);
+    public void nameFilter(InterfaceC8591 interfaceC8591) {
+        nameFilter(this, interfaceC8591);
     }
 
     public static JSONObject of(String str, Object obj, String str2, Object obj2, String str3, Object obj3, String str4, Object obj4) {

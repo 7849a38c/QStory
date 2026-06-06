@@ -11,10 +11,10 @@ import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
 import android.widget.TextView;
 import com.google.android.material.focus.FocusRingDrawable;
-import p164.AbstractC7662;
+import p164.AbstractC7666;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3183 extends ArrayAdapter {
 
@@ -48,7 +48,7 @@ public final class C3183 extends ArrayAdapter {
                     RippleDrawable rippleDrawable = new RippleDrawable(this.f10686, colorDrawable, null);
                     FocusRingDrawable focusRingDrawableM7162 = FocusRingDrawable.m7162(getContext(), rippleDrawable, null);
                     if (focusRingDrawableM7162 != null) {
-                        focusRingDrawableM7162.f10390.f24369 = c3187.f10737;
+                        focusRingDrawableM7162.f10390.f24371 = c3187.f10737;
                     }
                     drawable = rippleDrawable;
                 } else {
@@ -76,7 +76,7 @@ public final class C3183 extends ArrayAdapter {
         if (c3187.f10730 != 0 && c3187.f10729 != null) {
             int[] iArr2 = {R.attr.state_hovered, -16842919};
             int[] iArr3 = {R.attr.state_selected, -16842919};
-            colorStateList3 = new ColorStateList(new int[][]{iArr3, iArr2, new int[0]}, new int[]{AbstractC7662.m12933(c3187.f10729.getColorForState(iArr3, 0), c3187.f10730), AbstractC7662.m12933(c3187.f10729.getColorForState(iArr2, 0), c3187.f10730), c3187.f10730});
+            colorStateList3 = new ColorStateList(new int[][]{iArr3, iArr2, new int[0]}, new int[]{AbstractC7666.m12946(c3187.f10729.getColorForState(iArr3, 0), c3187.f10730), AbstractC7666.m12946(c3187.f10729.getColorForState(iArr2, 0), c3187.f10730), c3187.f10730});
         }
         this.f10687 = colorStateList3;
     }

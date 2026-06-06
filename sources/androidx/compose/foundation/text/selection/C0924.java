@@ -5,13 +5,13 @@ import androidx.compose.runtime.InterfaceC1373;
 import androidx.compose.ui.InterfaceC2129;
 import androidx.compose.ui.text.style.ResolvedTextDirection;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C0924 implements InterfaceC6550 {
+public final /* synthetic */ class C0924 implements InterfaceC6553 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final /* synthetic */ Object f2625;
@@ -28,14 +28,14 @@ public final /* synthetic */ class C0924 implements InterfaceC6550 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f2629 = 0;
 
-    public /* synthetic */ C0924(InterfaceC2129 interfaceC2129, InterfaceC6539 interfaceC6539, boolean z, int i) {
+    public /* synthetic */ C0924(InterfaceC2129 interfaceC2129, InterfaceC6542 interfaceC6542, boolean z, int i) {
         this.f2626 = interfaceC2129;
-        this.f2625 = interfaceC6539;
+        this.f2625 = interfaceC6542;
         this.f2627 = z;
         this.f2628 = i;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(Object obj, Object obj2) {
         int i = this.f2629;
         C5175 c5175 = C5175.f14739;
@@ -46,7 +46,7 @@ public final /* synthetic */ class C0924 implements InterfaceC6550 {
         switch (i) {
             case 0:
                 ((Integer) obj2).getClass();
-                AbstractC0895.m1794((InterfaceC2129) obj4, (InterfaceC6539) obj3, z, (InterfaceC1373) obj, AbstractC1367.m2460(i2 | 1));
+                AbstractC0895.m1794((InterfaceC2129) obj4, (InterfaceC6542) obj3, z, (InterfaceC1373) obj, AbstractC1367.m2460(i2 | 1));
                 break;
             default:
                 ((Integer) obj2).getClass();

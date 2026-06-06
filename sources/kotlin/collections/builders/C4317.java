@@ -5,13 +5,13 @@ import bsh.C2632;
 import java.util.AbstractList;
 import java.util.ListIterator;
 import kotlin.collections.builders.ListBuilder;
-import p054.InterfaceC6563;
-import top.suzhelan.qstory.hook.item.C5880;
+import p054.InterfaceC6566;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlin.collections.builders.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C4317 implements ListIterator, InterfaceC6563 {
+public final class C4317 implements ListIterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public int f12892;
@@ -97,7 +97,7 @@ public final class C4317 implements ListIterator, InterfaceC6563 {
         m8767();
         int i = this.f12894;
         if (i == -1) {
-            C5880.m11233("Call next() or previous() before removing element from the iterator.");
+            C5919.m11250("Call next() or previous() before removing element from the iterator.");
             return;
         }
         ListBuilder.BuilderSubList builderSubList = this.f12895;
@@ -114,7 +114,7 @@ public final class C4317 implements ListIterator, InterfaceC6563 {
         if (i != -1) {
             this.f12895.set(i, obj);
         } else {
-            C5880.m11233("Call next() or previous() before replacing element from the iterator.");
+            C5919.m11250("Call next() or previous() before replacing element from the iterator.");
         }
     }
 

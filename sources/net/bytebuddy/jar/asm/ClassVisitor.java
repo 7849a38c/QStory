@@ -1,9 +1,9 @@
 package net.bytebuddy.jar.asm;
 
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class ClassVisitor {
     protected final int api;
@@ -11,7 +11,7 @@ public abstract class ClassVisitor {
 
     public ClassVisitor(int i, ClassVisitor classVisitor) {
         if (i != 589824 && i != 524288 && i != 458752 && i != 393216 && i != 327680 && i != 262144 && i != 17432576) {
-            C5880.m11230(stringConcat$0(i));
+            C5919.m11249(stringConcat$0(i));
             throw null;
         }
         if (i == 17432576) {
@@ -22,7 +22,7 @@ public abstract class ClassVisitor {
     }
 
     private static /* synthetic */ String stringConcat$0(int i) {
-        return AbstractC6133.m11556(i, "Unsupported api ");
+        return AbstractC6136.m11556(i, "Unsupported api ");
     }
 
     public ClassVisitor getDelegate() {
@@ -31,7 +31,7 @@ public abstract class ClassVisitor {
 
     public void visit(int i, int i2, String str, String str2, String str3, String[] strArr) {
         if (this.api < 524288 && (65536 & i2) != 0) {
-            C5880.m11227("Records requires ASM8");
+            C5919.m11247("Records requires ASM8");
             return;
         }
         ClassVisitor classVisitor = this.cv;
@@ -87,7 +87,7 @@ public abstract class ClassVisitor {
 
     public ModuleVisitor visitModule(String str, int i, String str2) {
         if (this.api < 393216) {
-            C5880.m11227("Module requires ASM6");
+            C5919.m11247("Module requires ASM6");
             return null;
         }
         ClassVisitor classVisitor = this.cv;
@@ -99,7 +99,7 @@ public abstract class ClassVisitor {
 
     public void visitNestHost(String str) {
         if (this.api < 458752) {
-            C5880.m11227("NestHost requires ASM7");
+            C5919.m11247("NestHost requires ASM7");
             return;
         }
         ClassVisitor classVisitor = this.cv;
@@ -110,7 +110,7 @@ public abstract class ClassVisitor {
 
     public void visitNestMember(String str) {
         if (this.api < 458752) {
-            C5880.m11227("NestMember requires ASM7");
+            C5919.m11247("NestMember requires ASM7");
             return;
         }
         ClassVisitor classVisitor = this.cv;
@@ -128,7 +128,7 @@ public abstract class ClassVisitor {
 
     public void visitPermittedSubclass(String str) {
         if (this.api < 589824) {
-            C5880.m11227("PermittedSubclasses requires ASM9");
+            C5919.m11247("PermittedSubclasses requires ASM9");
             return;
         }
         ClassVisitor classVisitor = this.cv;
@@ -139,7 +139,7 @@ public abstract class ClassVisitor {
 
     public RecordComponentVisitor visitRecordComponent(String str, String str2, String str3) {
         if (this.api < 524288) {
-            C5880.m11227("Record requires ASM8");
+            C5919.m11247("Record requires ASM8");
             return null;
         }
         ClassVisitor classVisitor = this.cv;
@@ -158,7 +158,7 @@ public abstract class ClassVisitor {
 
     public AnnotationVisitor visitTypeAnnotation(int i, TypePath typePath, String str, boolean z) {
         if (this.api < 327680) {
-            C5880.m11227("TypeAnnotation requires ASM5");
+            C5919.m11247("TypeAnnotation requires ASM5");
             return null;
         }
         ClassVisitor classVisitor = this.cv;

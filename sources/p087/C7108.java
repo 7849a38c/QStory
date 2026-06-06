@@ -1,63 +1,71 @@
 package p087;
 
-import p090.InterfaceC7184;
+import androidx.activity.compose.C0004;
+import java.util.Arrays;
+import kotlin.AbstractC5186;
+import kotlin.InterfaceC5183;
+import kotlin.collections.AbstractC4346;
+import kotlinx.serialization.SerializationException;
+import p089.InterfaceC7183;
 import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7108 extends AbstractC7122 {
+public final class C7108 implements InterfaceC7183 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C7108 f19050 = new C7108(C7112.f19057);
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final InterfaceC5183 f19042;
 
-    @Override // p087.AbstractC7110, p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public final void mo12363(InterfaceC7185 interfaceC7185, int i, Object obj) {
-        C7109 c7109 = (C7109) obj;
-        c7109.getClass();
-        char cMo6866 = interfaceC7185.mo6866(this.f19068, i);
-        c7109.mo12369(c7109.mo12368() + 1);
-        char[] cArr = c7109.f19052;
-        int i2 = c7109.f19051;
-        c7109.f19051 = i2 + 1;
-        cArr[i2] = cMo6866;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Enum[] f19043;
+
+    public C7108(String str, Enum[] enumArr) {
+        enumArr.getClass();
+        this.f19043 = enumArr;
+        this.f19042 = AbstractC5186.m10210(new C0004(this, 16, str));
     }
 
-    @Override // p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
-    public final int mo12364(Object obj) {
-        char[] cArr = (char[]) obj;
-        cArr.getClass();
-        return cArr.length;
-    }
-
-    @Override // p087.AbstractC7101
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
-    public final Object mo12365(Object obj) {
-        char[] cArr = (char[]) obj;
-        cArr.getClass();
-        C7109 c7109 = new C7109();
-        c7109.f19052 = cArr;
-        c7109.f19051 = cArr.length;
-        c7109.mo12369(10);
-        return c7109;
-    }
-
-    @Override // p087.AbstractC7122
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
-    public final void mo12366(InterfaceC7184 interfaceC7184, Object obj, int i) {
-        char[] cArr = (char[]) obj;
-        interfaceC7184.getClass();
-        cArr.getClass();
-        for (int i2 = 0; i2 < i; i2++) {
-            interfaceC7184.mo6792(this.f19068, i2, cArr[i2]);
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        int iMo6873 = interfaceC7186.mo6873(getDescriptor());
+        Enum[] enumArr = this.f19043;
+        if (iMo6873 >= 0 && iMo6873 < enumArr.length) {
+            return enumArr[iMo6873];
         }
+        throw new SerializationException(iMo6873 + " is not among valid " + getDescriptor().mo12355() + " enum values, values size is " + enumArr.length);
     }
 
-    @Override // p087.AbstractC7122
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
-    public final Object mo12367() {
-        return new char[0];
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return (InterfaceC7190) this.f19042.getValue();
+    }
+
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        Enum r5 = (Enum) obj;
+        r5.getClass();
+        Enum[] enumArr = this.f19043;
+        int iM8844 = AbstractC4346.m8844(r5, enumArr);
+        if (iM8844 != -1) {
+            interfaceC7185.mo6794(getDescriptor(), iM8844);
+            return;
+        }
+        StringBuilder sb = new StringBuilder();
+        sb.append(r5);
+        String strMo12355 = getDescriptor().mo12355();
+        String string = Arrays.toString(enumArr);
+        string.getClass();
+        sb.append(" is not a valid enum ");
+        sb.append(strMo12355);
+        sb.append(", must be one of ");
+        sb.append(string);
+        throw new SerializationException(sb.toString());
+    }
+
+    public final String toString() {
+        return "kotlinx.serialization.internal.EnumSerializer<" + getDescriptor().mo12355() + '>';
     }
 }

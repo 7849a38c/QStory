@@ -3,10 +3,10 @@ package androidx.compose.ui.text.input;
 import androidx.activity.AbstractC0053;
 import androidx.compose.ui.text.C2068;
 import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6084;
+import p000.AbstractC6087;
 
 /* JADX INFO: renamed from: androidx.compose.ui.text.input.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2015 implements InterfaceC2005 {
 
@@ -70,7 +70,7 @@ public final class C2015 implements InterfaceC2005 {
         int i6 = c2023.f5964;
         int i7 = i5 == i6 ? i6 : -1;
         int i8 = this.f5949;
-        int iM11420 = AbstractC6084.m11420(i8 > 0 ? (i7 + i8) - 1 : (i7 + i8) - c2068.f6128.length(), 0, ((C2019) c2023.f5962).m3710());
+        int iM11420 = AbstractC6087.m11420(i8 > 0 ? (i7 + i8) - 1 : (i7 + i8) - c2068.f6128.length(), 0, ((C2019) c2023.f5962).m3710());
         c2023.m3717(iM11420, iM11420);
     }
 }

@@ -12,10 +12,10 @@ import kotlin.NoWhenBranchMatchedException;
 import kotlin.collections.AbstractC4343;
 import kotlinx.coroutines.channels.InterfaceC5199;
 import kotlinx.coroutines.channels.InterfaceC5206;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1393 extends AbstractC1332 {
 
@@ -59,9 +59,9 @@ public final class C1393 extends AbstractC1332 {
 
     @Override // androidx.compose.runtime.AbstractC1332
     /* JADX INFO: renamed from: 飘花落叶言子哲楪兰苏世 */
-    public final InterfaceC6554 mo2391(InterfaceC5199 interfaceC5199) {
+    public final InterfaceC6557 mo2391(InterfaceC5199 interfaceC5199) {
         C0236 c0236 = this.f4051;
-        InterfaceC6554 c0002 = (InterfaceC6554) c0236.m756(interfaceC5199);
+        InterfaceC6557 c0002 = (InterfaceC6557) c0236.m756(interfaceC5199);
         if (c0002 == null) {
             c0002 = new C0002(this, 15, interfaceC5199);
             int iM748 = c0236.m748(interfaceC5199);

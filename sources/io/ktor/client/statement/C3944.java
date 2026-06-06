@@ -1,10 +1,10 @@
 package io.ktor.client.statement;
 
 import kotlin.jvm.internal.AbstractC4394;
-import p059.C6853;
+import p059.C6856;
 
 /* JADX INFO: renamed from: io.ktor.client.statement.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3944 {
 
@@ -12,12 +12,12 @@ public final class C3944 {
     public final Object f12153;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6853 f12154;
+    public final C6856 f12154;
 
-    public C3944(C6853 c6853, Object obj) {
-        c6853.getClass();
+    public C3944(C6856 c6856, Object obj) {
+        c6856.getClass();
         obj.getClass();
-        this.f12154 = c6853;
+        this.f12154 = c6856;
         this.f12153 = obj;
     }
 

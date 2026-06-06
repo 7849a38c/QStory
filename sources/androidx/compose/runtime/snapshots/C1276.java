@@ -8,13 +8,13 @@ import bsh.C2632;
 import java.util.AbstractList;
 import java.util.ListIterator;
 import kotlin.collections.builders.ListBuilder;
-import p054.InterfaceC6563;
-import top.suzhelan.qstory.hook.item.C5880;
+import p054.InterfaceC6566;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.snapshots.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1276 implements ListIterator, InterfaceC6563 {
+public final class C1276 implements ListIterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public final Object f3717;
@@ -219,7 +219,7 @@ public final class C1276 implements ListIterator, InterfaceC6563 {
                 m2240();
                 int i2 = this.f3720;
                 if (i2 == -1) {
-                    C5880.m11233("Call next() or previous() before removing element from the iterator.");
+                    C5919.m11250("Call next() or previous() before removing element from the iterator.");
                     return;
                 }
                 listBuilder.removeAt(i2);
@@ -240,7 +240,7 @@ public final class C1276 implements ListIterator, InterfaceC6563 {
                 m2239();
                 int i2 = this.f3720;
                 if (i2 < 0) {
-                    C5880.m11233("Cannot call set before the first call to next() or previous() or immediately after a call to add() or remove()");
+                    C5919.m11250("Cannot call set before the first call to next() or previous() or immediately after a call to add() or remove()");
                     return;
                 } else {
                     snapshotStateList.set(i2, obj);
@@ -256,7 +256,7 @@ public final class C1276 implements ListIterator, InterfaceC6563 {
                     ((ListBuilder) obj2).set(i3, obj);
                     return;
                 } else {
-                    C5880.m11233("Call next() or previous() before replacing element from the iterator.");
+                    C5919.m11250("Call next() or previous() before replacing element from the iterator.");
                     return;
                 }
         }

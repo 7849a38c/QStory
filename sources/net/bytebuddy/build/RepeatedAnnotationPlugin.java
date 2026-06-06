@@ -21,13 +21,13 @@ import net.bytebuddy.jar.asm.Type;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class RepeatedAnnotationPlugin extends Plugin.ForElementMatcher implements Plugin.Factory {
     private static final MethodDescription.InDefinedShape VALUE = (MethodDescription.InDefinedShape) TypeDescription.ForLoadedType.of(Enhance.class).getDeclaredMethods().filter(ElementMatchers.named("value")).getOnly();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @Target({ElementType.ANNOTATION_TYPE})
     @Documented
     @Retention(RetentionPolicy.RUNTIME)
@@ -35,7 +35,7 @@ public class RepeatedAnnotationPlugin extends Plugin.ForElementMatcher implement
         Class<? extends Annotation> value();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class RepeatedAnnotationAppender implements TypeAttributeAppender {
         private final TypeDescription target;
@@ -73,13 +73,13 @@ public class RepeatedAnnotationPlugin extends Plugin.ForElementMatcher implement
     public DynamicType.Builder<?> apply(DynamicType.Builder<?> builder, TypeDescription typeDescription, ClassFileLocator classFileLocator) {
         TypeDescription typeDescription2 = (TypeDescription) typeDescription.getDeclaredAnnotations().ofType(Enhance.class).getValue(VALUE).resolve(TypeDescription.class);
         if (!typeDescription2.isAnnotation()) {
-            C5553.m10825(typeDescription2, "Expected ", " to be an annotation type");
+            C5553.m10826(typeDescription2, "Expected ", " to be an annotation type");
             return null;
         }
         if (typeDescription2.getDeclaredMethods().size() == 1 && typeDescription2.getDeclaredMethods().filter(ElementMatchers.named("value")).size() == 1 && ((MethodDescription.InDefinedShape) typeDescription2.getDeclaredMethods().filter(ElementMatchers.named("value")).getOnly()).getReturnType().isArray() && ((MethodDescription.InDefinedShape) typeDescription2.getDeclaredMethods().filter(ElementMatchers.named("value")).getOnly()).getReturnType().getComponentType().asErasure().equals(typeDescription)) {
             return builder.attribute(new RepeatedAnnotationAppender(typeDescription2));
         }
-        C5553.m10825(typeDescription2, "Expected ", " to declare exactly one property named value of an array type");
+        C5553.m10826(typeDescription2, "Expected ", " to declare exactly one property named value of an array type");
         return null;
     }
 

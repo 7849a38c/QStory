@@ -14,10 +14,10 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Objects;
 import lin.xposed.hook.javaplugin.C5553;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3220 {
 
@@ -89,7 +89,7 @@ public abstract class AbstractC3220 {
         if (z) {
             return;
         }
-        C5880.m11226();
+        C5919.m11245();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -131,7 +131,7 @@ public abstract class AbstractC3220 {
         if (type instanceof WildcardType) {
             return m7327(((WildcardType) type).getUpperBounds()[0]);
         }
-        C5553.m10816("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
+        C5553.m10817("Expected a Class, ParameterizedType, or GenericArrayType, but <", type, "> is of type ", type == null ? "null" : type.getClass().getName());
         return null;
     }
 

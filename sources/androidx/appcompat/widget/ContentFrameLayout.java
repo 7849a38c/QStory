@@ -8,9 +8,9 @@ import android.widget.FrameLayout;
 import androidx.appcompat.app.C0092;
 import androidx.appcompat.app.LayoutInflaterFactory2C0068;
 import androidx.core.view.C2282;
-import p190.MenuC7797;
+import p190.MenuC7801;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ContentFrameLayout extends FrameLayout {
 
@@ -108,8 +108,8 @@ public class ContentFrameLayout extends FrameLayout {
                 if (actionMenuView != null && (c0197 = actionMenuView.f457) != null) {
                     c0197.m703();
                     C0203 c0203 = c0197.f783;
-                    if (c0203 != null && c0203.m13104()) {
-                        c0203.f21196.dismiss();
+                    if (c0203 != null && c0203.m13117()) {
+                        c0203.f21198.dismiss();
                     }
                 }
             }
@@ -127,9 +127,9 @@ public class ContentFrameLayout extends FrameLayout {
             if (c2282 != null) {
                 c2282.m4261();
             }
-            MenuC7797 menuC7797 = layoutInflaterFactory2C0068.m217(0).f213;
-            if (menuC7797 != null) {
-                menuC7797.m13113(true);
+            MenuC7801 menuC7801 = layoutInflaterFactory2C0068.m217(0).f213;
+            if (menuC7801 != null) {
+                menuC7801.m13126(true);
             }
         }
     }

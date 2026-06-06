@@ -8,9 +8,9 @@ import java.lang.reflect.Modifier;
 import java.util.Map;
 import java.util.Objects;
 import java.util.concurrent.ConcurrentHashMap;
-import p281.C8368;
+import p281.C8371;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class LHS implements InterfaceC2614, Serializable {
     static final int FIELD = 1;
@@ -91,7 +91,7 @@ class LHS implements InterfaceC2614, Serializable {
         if (obj2 instanceof Class) {
             cls = (Class) obj2;
         }
-        C2655 c2655 = (C2655) C2659.f7958.m13851(cls);
+        C2655 c2655 = (C2655) C2659.f7958.m13853(cls);
         String str = this.varName;
         ConcurrentHashMap concurrentHashMap = c2655.f7946;
         this.field = !concurrentHashMap.containsKey(str) ? null : (AbstractC2624) concurrentHashMap.get(str);
@@ -129,11 +129,11 @@ class LHS implements InterfaceC2614, Serializable {
                 AbstractC2624 abstractC2624 = this.field;
                 Object[] objArr = AbstractC2666.f8000;
                 if (Modifier.isStatic(abstractC2624.getModifiers())) {
-                    C8368 c8368 = Interpreter.mainSecurityGuard;
+                    C8371 c8371 = Interpreter.mainSecurityGuard;
                     AbstractC2624 abstractC26242 = this.field;
-                    c8368.m13858(abstractC26242.f7883, abstractC26242.f7878, obj);
+                    c8371.m13860(abstractC26242.f7883, abstractC26242.f7878, obj);
                 } else {
-                    Interpreter.mainSecurityGuard.m13852(this.object, this.field.f7878, obj);
+                    Interpreter.mainSecurityGuard.m13854(this.object, this.field.f7878, obj);
                 }
                 AbstractC2624 abstractC26243 = this.field;
                 Objects.requireNonNull(abstractC26243, "assign value, field cannot be null");
@@ -225,13 +225,13 @@ class LHS implements InterfaceC2614, Serializable {
             AbstractC2624 abstractC2624 = this.field;
             Object[] objArr = AbstractC2666.f8000;
             if (Modifier.isStatic(abstractC2624.getModifiers())) {
-                C8368 c8368 = Interpreter.mainSecurityGuard;
+                C8371 c8371 = Interpreter.mainSecurityGuard;
                 AbstractC2624 abstractC26242 = this.field;
-                c8368.m13855(abstractC26242.f7883, abstractC26242.f7878);
+                c8371.m13857(abstractC26242.f7883, abstractC26242.f7878);
             } else {
-                C8368 c83682 = Interpreter.mainSecurityGuard;
+                C8371 c83712 = Interpreter.mainSecurityGuard;
                 String str = this.field.f7878;
-                c83682.m13856();
+                c83712.m13858();
             }
         }
         return getValueImpl();

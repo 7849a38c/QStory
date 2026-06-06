@@ -1,112 +1,99 @@
 package p005;
 
-import kotlin.collections.AbstractC4346;
-import top.suzhelan.qstory.hook.item.C5880;
+import androidx.appcompat.app.C0107;
+import java.io.IOException;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.locks.Condition;
+import java.util.concurrent.locks.ReentrantLock;
+import p305.C8631;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰哲苏楪子.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes2.dex */
-public final class C6104 {
+/* JADX INFO: renamed from: 飘花落叶言世兰哲苏楪子.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes.dex */
+public class C6104 extends C6099 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public static final long f16662;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final C0107 f16663;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static final Condition f16664;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public static final long f16665;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public static C6104 f16666;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public static final ReentrantLock f16667;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public C6104 f16673;
+    public int f16668 = -1;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final boolean f16674;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public boolean f16675;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public int f16676;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f16677;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final byte[] f16678;
+    public int f16669;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public C6104 f16679;
+    public long f16670;
 
-    public C6104(byte[] bArr, int i, int i2, boolean z) {
-        bArr.getClass();
-        this.f16678 = bArr;
-        this.f16677 = i;
-        this.f16676 = i2;
-        this.f16675 = z;
-        this.f16674 = false;
+    static {
+        C0107 c0107 = new C0107((byte) 0, 7);
+        c0107.f315 = new C6104[8];
+        f16663 = c0107;
+        ReentrantLock reentrantLock = new ReentrantLock();
+        f16667 = reentrantLock;
+        Condition conditionNewCondition = reentrantLock.newCondition();
+        conditionNewCondition.getClass();
+        f16664 = conditionNewCondition;
+        f16665 = 60000L;
+        f16662 = TimeUnit.MILLISECONDS.toNanos(60000L);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m11504(C6104 c6104, int i) {
-        c6104.getClass();
-        byte[] bArr = c6104.f16678;
-        if (!c6104.f16674) {
-            C5880.m11233("only owner can write");
-            return;
-        }
-        int i2 = c6104.f16676;
-        int i3 = i2 + i;
-        if (i3 > 8192) {
-            if (c6104.f16675) {
-                C5880.m11226();
-                return;
-            }
-            int i4 = c6104.f16677;
-            if (i3 - i4 > 8192) {
-                C5880.m11226();
-                return;
-            } else {
-                AbstractC4346.m8833(bArr, i4, bArr, i2, 2);
-                c6104.f16676 -= c6104.f16677;
-                c6104.f16677 = 0;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public final void m11501() {
+        long j = this.f16654;
+        boolean z = this.f16656;
+        if (j != 0 || z) {
+            ReentrantLock reentrantLock = f16667;
+            reentrantLock.lock();
+            try {
+                if (this.f16669 != 0) {
+                    throw new IllegalStateException("Unbalanced enter/exit");
+                }
+                this.f16669 = 1;
+                C8631.m14289(this);
+            } finally {
+                reentrantLock.unlock();
             }
         }
-        int i5 = c6104.f16676;
-        int i6 = this.f16677;
-        AbstractC4346.m8840(this.f16678, i5, bArr, i6, i6 + i);
-        c6104.f16676 += i;
-        this.f16677 += i;
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final C6104 m11505() {
-        this.f16675 = true;
-        return new C6104(this.f16678, this.f16677, this.f16676, true);
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void m11506(C6104 c6104) {
-        c6104.getClass();
-        c6104.f16679 = this;
-        c6104.f16673 = this.f16673;
-        C6104 c61042 = this.f16673;
-        c61042.getClass();
-        c61042.f16679 = c6104;
-        this.f16673 = c6104;
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C6104 m11507() {
-        C6104 c6104 = this.f16673;
-        if (c6104 == this) {
-            c6104 = null;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public final boolean m11502() {
+        ReentrantLock reentrantLock = f16667;
+        reentrantLock.lock();
+        try {
+            int i = this.f16669;
+            this.f16669 = 0;
+            if (i != 1) {
+                return i == 2;
+            }
+            f16663.m343(this);
+            return false;
+        } finally {
+            reentrantLock.unlock();
         }
-        C6104 c61042 = this.f16679;
-        c61042.getClass();
-        c61042.f16673 = this.f16673;
-        C6104 c61043 = this.f16673;
-        c61043.getClass();
-        c61043.f16679 = this.f16679;
-        this.f16673 = null;
-        this.f16679 = null;
-        return c6104;
     }
 
-    public C6104() {
-        this.f16678 = new byte[8192];
-        this.f16674 = true;
-        this.f16675 = false;
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
+    public IOException mo10874(IOException iOException) {
+        throw null;
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
+    public void mo10873() {
     }
 }

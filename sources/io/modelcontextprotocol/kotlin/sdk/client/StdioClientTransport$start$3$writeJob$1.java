@@ -6,14 +6,14 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.io.InterfaceC5483;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Lkotlinx/coroutines/飘花落叶言子世楪哲兰苏;)V"}, k = 3, mv = {2, 1, 0})
-@InterfaceC6858(c = "io.modelcontextprotocol.kotlin.sdk.client.StdioClientTransport$start$3$writeJob$1", f = "StdioClientTransport.kt", l = {131}, m = "invokeSuspend")
-public final class StdioClientTransport$start$3$writeJob$1 extends SuspendLambda implements InterfaceC6550 {
+@InterfaceC6861(c = "io.modelcontextprotocol.kotlin.sdk.client.StdioClientTransport$start$3$writeJob$1", f = "StdioClientTransport.kt", l = {131}, m = "invokeSuspend")
+public final class StdioClientTransport$start$3$writeJob$1 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ InterfaceC5483 $outputStream;
     private /* synthetic */ Object L$0;
     Object L$1;
@@ -43,7 +43,7 @@ public final class StdioClientTransport$start$3$writeJob$1 extends SuspendLambda
         return stdioClientTransport$start$3$writeJob$1;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC5400 interfaceC5400, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((StdioClientTransport$start$3$writeJob$1) create(interfaceC5400, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -85,14 +85,14 @@ public final class StdioClientTransport$start$3$writeJob$1 extends SuspendLambda
             if (r10 == 0) goto L64
             kotlinx.coroutines.channels.飘花落叶言子楪世哲兰苏 r1 = (kotlinx.coroutines.channels.C5190) r1     // Catch: java.lang.Throwable -> L62
             java.lang.Object r10 = r1.m10258()     // Catch: java.lang.Throwable -> L62
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r10 = (p056.InterfaceC6657) r10     // Catch: java.lang.Throwable -> L62
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪兰苏 r10 = (p056.InterfaceC6660) r10     // Catch: java.lang.Throwable -> L62
             r10.getClass()     // Catch: java.lang.Throwable -> L62
             飘花落叶言世苏兰哲楪子.飘花落叶言子楪世苏兰哲 r7 = io.modelcontextprotocol.kotlin.sdk.shared.AbstractC4310.m8753()     // Catch: java.lang.Throwable -> L62
             r7.getClass()     // Catch: java.lang.Throwable -> L62
-            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪苏兰 r8 = p056.InterfaceC6657.Companion     // Catch: java.lang.Throwable -> L62
+            飘花落叶言世子楪兰苏哲.飘花落叶言子哲世楪苏兰 r8 = p056.InterfaceC6660.Companion     // Catch: java.lang.Throwable -> L62
             飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰 r8 = r8.serializer()     // Catch: java.lang.Throwable -> L62
-            飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰 r8 = (p089.InterfaceC7180) r8     // Catch: java.lang.Throwable -> L62
-            java.lang.String r10 = r7.m12398(r8, r10)     // Catch: java.lang.Throwable -> L62
+            飘花落叶言世苏兰子楪哲.飘花落叶言子楪世苏哲兰 r8 = (p089.InterfaceC7183) r8     // Catch: java.lang.Throwable -> L62
+            java.lang.String r10 = r7.m12397(r8, r10)     // Catch: java.lang.Throwable -> L62
             java.lang.String r7 = "\n"
             java.lang.String r10 = r10.concat(r7)     // Catch: java.lang.Throwable -> L62
             int r7 = r10.length()     // Catch: java.lang.Throwable -> L62
@@ -128,7 +128,7 @@ public final class StdioClientTransport$start$3$writeJob$1 extends SuspendLambda
             throw r2
         L77:
             java.lang.String r9 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r9)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r9)
             return r2
         L7d:
             kotlin.AbstractC5184.m10206(r10)

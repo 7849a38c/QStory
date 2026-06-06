@@ -8,9 +8,9 @@ import android.widget.FrameLayout;
 import androidx.core.view.AbstractC2270;
 import com.lxj.xpopup.enums.PopupPosition;
 import java.util.WeakHashMap;
-import p169.C7712;
+import p169.C7716;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class PopupDrawerLayout extends FrameLayout {
 
@@ -33,7 +33,7 @@ public class PopupDrawerLayout extends FrameLayout {
     public View f11917;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public final C7712 f11918;
+    public final C7716 f11918;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
     public boolean f11919;
@@ -63,7 +63,7 @@ public class PopupDrawerLayout extends FrameLayout {
         this.f11924 = true;
         this.f11922 = false;
         this.f11919 = false;
-        this.f11918 = new C7712(getContext(), this, new C3793(this, 1));
+        this.f11918 = new C7716(getContext(), this, new C3793(this, 1));
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:37:0x007e, code lost:
@@ -100,9 +100,9 @@ public class PopupDrawerLayout extends FrameLayout {
             if (r3 == 0) goto L7f
             boolean r3 = r2 instanceof android.view.ViewGroup
             if (r3 == 0) goto L74
-            boolean r10 = r2 instanceof p150.AbstractC7578
+            boolean r10 = r2 instanceof p150.AbstractC7582
             if (r10 == 0) goto L39
-            飘花落叶言子兰苏楪哲世.飘花落叶言子楪苏世兰哲 r2 = (p150.AbstractC7578) r2
+            飘花落叶言子兰苏楪哲世.飘花落叶言子楪苏世兰哲 r2 = (p150.AbstractC7582) r2
             return r0
         L39:
             boolean r10 = r2 instanceof android.widget.HorizontalScrollView
@@ -175,7 +175,7 @@ public class PopupDrawerLayout extends FrameLayout {
     @Override // android.view.View
     public final void computeScroll() {
         super.computeScroll();
-        if (this.f11918.m12975(true)) {
+        if (this.f11918.m12988(true)) {
             WeakHashMap weakHashMap = AbstractC2270.f6593;
             postInvalidateOnAnimation();
         }
@@ -215,7 +215,7 @@ public class PopupDrawerLayout extends FrameLayout {
         L9:
             飘花落叶言子哲苏楪兰世.飘花落叶言子楪世兰苏哲 r0 = r6.f11918
             r1 = 1
-            boolean r2 = r0.m12975(r1)
+            boolean r2 = r0.m12988(r1)
             if (r2 != 0) goto L9f
             com.lxj.xpopup.enums.LayoutStatus r2 = com.lxj.xpopup.enums.LayoutStatus.Close
             if (r2 != 0) goto L18
@@ -271,7 +271,7 @@ public class PopupDrawerLayout extends FrameLayout {
             float r4 = r7.getY()
             boolean r1 = m8127(r6, r2, r4, r1)
             r6.f11912 = r1
-            boolean r0 = r0.m12984(r7)
+            boolean r0 = r0.m12997(r7)
             r6.f11919 = r0
             boolean r1 = r6.f11913
             if (r1 == 0) goto L89
@@ -318,11 +318,11 @@ public class PopupDrawerLayout extends FrameLayout {
         if (!this.f11923) {
             return super.onTouchEvent(motionEvent);
         }
-        C7712 c7712 = this.f11918;
-        if (c7712.m12975(true)) {
+        C7716 c7716 = this.f11918;
+        if (c7716.m12988(true)) {
             return true;
         }
-        c7712.m12990(motionEvent);
+        c7716.m13003(motionEvent);
         return true;
     }
 

@@ -6,11 +6,11 @@ import kotlin.collections.AbstractC4344;
 import kotlin.reflect.InterfaceC5086;
 import kotlin.reflect.KVariance;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4462;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5032 implements InterfaceC6539 {
+public final class C5032 implements InterfaceC6542 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final AbstractC5023 f14511;
@@ -23,7 +23,7 @@ public final class C5032 implements InterfaceC6539 {
         this.f14511 = abstractC5023;
     }
 
-    @Override // p052.InterfaceC6539
+    @Override // p052.InterfaceC6542
     public final Object invoke() {
         int i = this.f14512;
         AbstractC5023 abstractC5023 = this.f14511;

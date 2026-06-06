@@ -44,9 +44,9 @@ import net.bytebuddy.jar.asm.MethodVisitor;
 import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.RandomString;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @Target({ElementType.PARAMETER})
 @Documented
@@ -58,7 +58,7 @@ public @interface FieldProxy {
 
     String value() default "";
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Binder extends TargetMethodAnnotationDrivenBinder.ParameterBinder.ForFieldBinding<FieldProxy> {
         private static final MethodDescription.InDefinedShape DECLARING_TYPE;
@@ -66,7 +66,7 @@ public @interface FieldProxy {
         private static final MethodDescription.InDefinedShape SERIALIZABLE_PROXY;
         private final FieldResolver.Factory fieldResolverFactory;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
         public static class AccessorProxy extends StackManipulation.AbstractBase implements AuxiliaryType {
             protected static final String FIELD_NAME = "instance";
@@ -119,13 +119,13 @@ public @interface FieldProxy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface FieldResolver {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public interface Factory {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Duplex implements Factory {
                     private final MethodDescription.InDefinedShape getterMethod;
@@ -158,12 +158,12 @@ public @interface FieldProxy {
                         if (typeDescription.equals(this.proxyType)) {
                             return new ForGetterSetterPair(this.proxyType, this.getterMethod, this.setterMethod);
                         }
-                        C5880.m11233("Cannot use @FieldProxy on a non-installed type");
+                        C5919.m11250("Cannot use @FieldProxy on a non-installed type");
                         return null;
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simplex implements Factory {
                     private final MethodDescription.InDefinedShape getterMethod;
@@ -197,7 +197,7 @@ public @interface FieldProxy {
                         if (typeDescription.equals(this.setterMethod.getDeclaringType())) {
                             return fieldDescription.isFinal() ? Unresolved.INSTANCE : new ForSetter(this.setterMethod);
                         }
-                        C5880.m11233("Cannot use @FieldProxy on a non-installed type");
+                        C5919.m11250("Cannot use @FieldProxy on a non-installed type");
                         return null;
                     }
                 }
@@ -205,7 +205,7 @@ public @interface FieldProxy {
                 FieldResolver resolve(TypeDescription typeDescription, FieldDescription fieldDescription);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForGetter implements FieldResolver {
                 private final MethodDescription.InDefinedShape getterMethod;
@@ -241,7 +241,7 @@ public @interface FieldProxy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForGetterSetterPair implements FieldResolver {
                 private final MethodDescription.InDefinedShape getterMethod;
@@ -292,7 +292,7 @@ public @interface FieldProxy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForSetter implements FieldResolver {
                 private final MethodDescription.InDefinedShape setterMethod;
@@ -328,7 +328,7 @@ public @interface FieldProxy {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Unresolved implements FieldResolver {
                 INSTANCE;
 
@@ -355,12 +355,12 @@ public @interface FieldProxy {
             boolean isResolved();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class InstanceFieldConstructor implements Implementation {
             private final TypeDescription instrumentedType;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Appender implements ByteCodeAppender {
                 private final FieldDescription fieldDescription;
@@ -425,53 +425,53 @@ public @interface FieldProxy {
 
         public static TargetMethodAnnotationDrivenBinder.ParameterBinder<FieldProxy> install(TypeDescription typeDescription) {
             if (!typeDescription.isInterface()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not an interface"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface"));
                 return null;
             }
             if (!typeDescription.getInterfaces().isEmpty()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
                 return null;
             }
             if (!typeDescription.isPublic()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not public"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not public"));
                 return null;
             }
             MethodList methodListFilter = typeDescription.getDeclaredMethods().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() != 2) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " does not declare exactly two non-abstract methods"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " does not declare exactly two non-abstract methods"));
                 return null;
             }
             MethodList methodListFilter2 = methodListFilter.filter(ElementMatchers.isGetter((Class<?>) Object.class));
             if (methodListFilter2.size() != 1) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " does not declare a getter with an Object type"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " does not declare a getter with an Object type"));
                 return null;
             }
             MethodList methodListFilter3 = methodListFilter.filter(ElementMatchers.isSetter((Class<?>) Object.class));
             if (methodListFilter3.size() == 1) {
                 return new Binder(typeDescription, (MethodDescription.InDefinedShape) methodListFilter2.getOnly(), (MethodDescription.InDefinedShape) methodListFilter3.getOnly());
             }
-            C5880.m11230(AbstractC2442.m4554(typeDescription, " does not declare a setter with an Object type"));
+            C5919.m11249(AbstractC2442.m4554(typeDescription, " does not declare a setter with an Object type"));
             return null;
         }
 
         private static MethodDescription.InDefinedShape onlyMethod(TypeDescription typeDescription) {
             if (!typeDescription.isInterface()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not an interface"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not an interface"));
                 return null;
             }
             if (!typeDescription.getInterfaces().isEmpty()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " must not extend other interfaces"));
                 return null;
             }
             if (!typeDescription.isPublic()) {
-                C5880.m11230(AbstractC2442.m4554(typeDescription, " is not public"));
+                C5919.m11249(AbstractC2442.m4554(typeDescription, " is not public"));
                 return null;
             }
             MethodList methodListFilter = typeDescription.getDeclaredMethods().filter(ElementMatchers.isAbstract());
             if (methodListFilter.size() == 1) {
                 return (MethodDescription.InDefinedShape) methodListFilter.getOnly();
             }
-            C5880.m11230(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
+            C5919.m11249(AbstractC2442.m4554(typeDescription, " must declare exactly one abstract method"));
             return null;
         }
 
@@ -515,14 +515,14 @@ public @interface FieldProxy {
             this.fieldResolverFactory = factory;
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class FieldGetter implements Implementation {
             private final Assigner assigner;
             private final FieldDescription fieldDescription;
             private final MethodAccessorFactory methodAccessorFactory;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class Appender implements ByteCodeAppender {
                 private final TypeDescription typeDescription;
@@ -585,14 +585,14 @@ public @interface FieldProxy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class FieldSetter implements Implementation {
             private final Assigner assigner;
             private final FieldDescription fieldDescription;
             private final MethodAccessorFactory methodAccessorFactory;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
             public class Appender implements ByteCodeAppender {
                 private final TypeDescription typeDescription;
@@ -656,7 +656,7 @@ public @interface FieldProxy {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum StaticFieldConstructor implements Implementation {
             INSTANCE;
 

@@ -6,10 +6,10 @@ import kotlin.collections.EmptyList;
 import kotlin.reflect.jvm.internal.impl.descriptors.runtime.structure.C4435;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import p079.C7002;
+import p079.C7005;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4570 extends AbstractC4574 {
     @Override // kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.AbstractC4574
@@ -28,7 +28,7 @@ public abstract class AbstractC4570 extends AbstractC4574 {
 
     @Override // kotlin.reflect.jvm.internal.impl.load.java.lazy.descriptors.AbstractC4574
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final C7002 mo9163() {
+    public final C7005 mo9163() {
         return null;
     }
 }

@@ -11,13 +11,13 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.TimeUnit;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipException;
-import p007.AbstractC6133;
-import p360.AbstractC8926;
-import p376.AbstractC8974;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p360.AbstractC8929;
+import p376.AbstractC8977;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5584 extends ZipEntry {
 
@@ -62,7 +62,7 @@ public final class C5584 extends ZipEntry {
     public final Object clone() {
         C5584 c5584 = (C5584) super.clone();
         c5584.getClass();
-        c5584.m10898(m10894());
+        c5584.m10899(m10895());
         return c5584;
     }
 
@@ -85,11 +85,11 @@ public final class C5584 extends ZipEntry {
         if (comment2 == null) {
             comment2 = "";
         }
-        if (!Objects.equals(getLastModifiedTime(), c5584.getLastModifiedTime()) || !Objects.equals(getLastAccessTime(), c5584.getLastAccessTime()) || !Objects.equals(getCreationTime(), c5584.getCreationTime()) || !comment.equals(comment2) || this.f15370 != c5584.f15370 || this.f15371 != c5584.f15371 || this.f15369 != c5584.f15369 || getCrc() != c5584.getCrc() || getCompressedSize() != c5584.getCompressedSize() || !Arrays.equals(m10893(), c5584.m10893())) {
+        if (!Objects.equals(getLastModifiedTime(), c5584.getLastModifiedTime()) || !Objects.equals(getLastAccessTime(), c5584.getLastAccessTime()) || !Objects.equals(getCreationTime(), c5584.getCreationTime()) || !comment.equals(comment2) || this.f15370 != c5584.f15370 || this.f15371 != c5584.f15371 || this.f15369 != c5584.f15369 || getCrc() != c5584.getCrc() || getCompressedSize() != c5584.getCompressedSize() || !Arrays.equals(m10894(), c5584.m10894())) {
             return false;
         }
         byte[] extra = getExtra();
-        byte[] bArr = AbstractC8974.f25217;
+        byte[] bArr = AbstractC8977.f25219;
         if (extra == null) {
             extra = bArr;
         }
@@ -138,14 +138,14 @@ public final class C5584 extends ZipEntry {
     @Override // java.util.zip.ZipEntry
     public final ZipEntry setCreationTime(FileTime fileTime) {
         super.setCreationTime(fileTime);
-        m10897();
+        m10898();
         return this;
     }
 
     @Override // java.util.zip.ZipEntry
     public final void setExtra(byte[] bArr) {
         try {
-            m10889(AbstractC5612.m10916(bArr, ZipArchiveEntry$ExtraFieldParsingMode.BEST_EFFORT));
+            m10890(AbstractC5612.m10917(bArr, ZipArchiveEntry$ExtraFieldParsingMode.BEST_EFFORT));
         } catch (ZipException e) {
             C3075.m6913("Error parsing extra fields for entry: ", getName(), " - ", e.getMessage(), e);
         }
@@ -154,7 +154,7 @@ public final class C5584 extends ZipEntry {
     @Override // java.util.zip.ZipEntry
     public final ZipEntry setLastAccessTime(FileTime fileTime) {
         super.setLastAccessTime(fileTime);
-        m10897();
+        m10898();
         return this;
     }
 
@@ -163,7 +163,7 @@ public final class C5584 extends ZipEntry {
         super.setLastModifiedTime(fileTime);
         this.f15361 = fileTime.toMillis();
         this.f15362 = true;
-        m10897();
+        m10898();
         return this;
     }
 
@@ -172,7 +172,7 @@ public final class C5584 extends ZipEntry {
         if (i >= 0) {
             this.f15371 = i;
         } else {
-            C5880.m11230(AbstractC6133.m11556(i, "ZIP compression method cannot be negative: "));
+            C5919.m11249(AbstractC6136.m11556(i, "ZIP compression method cannot be negative: "));
         }
     }
 
@@ -181,7 +181,7 @@ public final class C5584 extends ZipEntry {
         if (j >= 0) {
             this.f15369 = j;
         } else {
-            C5880.m11230("Invalid entry size");
+            C5919.m11249("Invalid entry size");
         }
     }
 
@@ -242,7 +242,7 @@ public final class C5584 extends ZipEntry {
             r6.f15361 = r7
             r7 = 0
             r6.f15362 = r7
-            r6.m10897()
+            r6.m10898()
             return
         L69:
             int r0 = org.apache.commons.compress.archivers.zip.AbstractC5580.f15357
@@ -255,34 +255,34 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final void m10889(InterfaceC5588[] interfaceC5588Arr) {
+    public final void m10890(InterfaceC5588[] interfaceC5588Arr) {
         if (this.f15364 == null) {
-            m10898(interfaceC5588Arr);
+            m10899(interfaceC5588Arr);
             return;
         }
         for (InterfaceC5588 interfaceC5588 : interfaceC5588Arr) {
-            InterfaceC5588 interfaceC5588M10892 = interfaceC5588 instanceof C5608 ? this.f15363 : m10892(interfaceC5588.getHeaderId());
-            if (interfaceC5588M10892 == null) {
-                m10891(interfaceC5588);
+            InterfaceC5588 interfaceC5588M10893 = interfaceC5588 instanceof C5608 ? this.f15363 : m10893(interfaceC5588.getHeaderId());
+            if (interfaceC5588M10893 == null) {
+                m10892(interfaceC5588);
             } else {
                 byte[] localFileDataData = interfaceC5588.getLocalFileDataData();
                 try {
-                    interfaceC5588M10892.parseFromLocalFileData(localFileDataData, 0, localFileDataData.length);
+                    interfaceC5588M10893.parseFromLocalFileData(localFileDataData, 0, localFileDataData.length);
                 } catch (ZipException unused) {
                     C5609 c5609 = new C5609();
-                    c5609.f15462 = interfaceC5588M10892.getHeaderId();
-                    c5609.f15460 = AbstractC5580.m10888(localFileDataData);
-                    c5609.f15461 = AbstractC5580.m10888(interfaceC5588M10892.getCentralDirectoryData());
-                    m10890(interfaceC5588M10892.getHeaderId());
-                    m10891(c5609);
+                    c5609.f15462 = interfaceC5588M10893.getHeaderId();
+                    c5609.f15460 = AbstractC5580.m10889(localFileDataData);
+                    c5609.f15461 = AbstractC5580.m10889(interfaceC5588M10893.getCentralDirectoryData());
+                    m10891(interfaceC5588M10893.getHeaderId());
+                    m10892(c5609);
                 }
             }
         }
-        m10896();
+        m10897();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final void m10890(ZipShort zipShort) {
+    public final void m10891(ZipShort zipShort) {
         if (this.f15364 == null) {
             return;
         }
@@ -299,7 +299,7 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final void m10891(InterfaceC5588 interfaceC5588) {
+    public final void m10892(InterfaceC5588 interfaceC5588) {
         if (interfaceC5588 instanceof C5608) {
             this.f15363 = (C5608) interfaceC5588;
             return;
@@ -308,8 +308,8 @@ public final class C5584 extends ZipEntry {
             this.f15364 = new InterfaceC5588[]{interfaceC5588};
             return;
         }
-        if (m10892(interfaceC5588.getHeaderId()) != null) {
-            m10890(interfaceC5588.getHeaderId());
+        if (m10893(interfaceC5588.getHeaderId()) != null) {
+            m10891(interfaceC5588.getHeaderId());
         }
         InterfaceC5588[] interfaceC5588Arr = this.f15364;
         InterfaceC5588[] interfaceC5588Arr2 = (InterfaceC5588[]) Arrays.copyOf(interfaceC5588Arr, interfaceC5588Arr.length + 1);
@@ -318,7 +318,7 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC5588 m10892(ZipShort zipShort) {
+    public final InterfaceC5588 m10893(ZipShort zipShort) {
         InterfaceC5588[] interfaceC5588Arr = this.f15364;
         if (interfaceC5588Arr == null) {
             return null;
@@ -332,37 +332,37 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final byte[] m10893() {
+    public final byte[] m10894() {
         byte[] centralDirectoryData;
-        InterfaceC5588[] interfaceC5588ArrM10894 = m10894();
+        InterfaceC5588[] interfaceC5588ArrM10895 = m10895();
         ConcurrentHashMap concurrentHashMap = AbstractC5612.f15465;
-        int length = interfaceC5588ArrM10894.length;
-        boolean z = length > 0 && (interfaceC5588ArrM10894[length + (-1)] instanceof C5608);
+        int length = interfaceC5588ArrM10895.length;
+        boolean z = length > 0 && (interfaceC5588ArrM10895[length + (-1)] instanceof C5608);
         int i = z ? length - 1 : length;
         int value = i * 4;
-        for (InterfaceC5588 interfaceC5588 : interfaceC5588ArrM10894) {
+        for (InterfaceC5588 interfaceC5588 : interfaceC5588ArrM10895) {
             value += interfaceC5588.getCentralDirectoryLength().getValue();
         }
         byte[] bArr = new byte[value];
         int length2 = 0;
         for (int i2 = 0; i2 < i; i2++) {
-            System.arraycopy(interfaceC5588ArrM10894[i2].getHeaderId().getBytes(), 0, bArr, length2, 2);
-            System.arraycopy(interfaceC5588ArrM10894[i2].getCentralDirectoryLength().getBytes(), 0, bArr, length2 + 2, 2);
+            System.arraycopy(interfaceC5588ArrM10895[i2].getHeaderId().getBytes(), 0, bArr, length2, 2);
+            System.arraycopy(interfaceC5588ArrM10895[i2].getCentralDirectoryLength().getBytes(), 0, bArr, length2 + 2, 2);
             length2 += 4;
-            byte[] centralDirectoryData2 = interfaceC5588ArrM10894[i2].getCentralDirectoryData();
+            byte[] centralDirectoryData2 = interfaceC5588ArrM10895[i2].getCentralDirectoryData();
             if (centralDirectoryData2 != null) {
                 System.arraycopy(centralDirectoryData2, 0, bArr, length2, centralDirectoryData2.length);
                 length2 += centralDirectoryData2.length;
             }
         }
-        if (z && (centralDirectoryData = interfaceC5588ArrM10894[length - 1].getCentralDirectoryData()) != null) {
+        if (z && (centralDirectoryData = interfaceC5588ArrM10895[length - 1].getCentralDirectoryData()) != null) {
             System.arraycopy(centralDirectoryData, 0, bArr, length2, centralDirectoryData.length);
         }
         return bArr;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC5588[] m10894() {
+    public final InterfaceC5588[] m10895() {
         InterfaceC5588[] interfaceC5588Arr = this.f15364;
         C5608 c5608 = this.f15363;
         if (interfaceC5588Arr == null) {
@@ -377,7 +377,7 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public final void m10895(String str) {
+    public final void m10896(String str) {
         if (str != null && this.f15370 == 0 && !str.contains("/")) {
             str = str.replace('\\', '/');
         }
@@ -385,39 +385,39 @@ public final class C5584 extends ZipEntry {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final void m10896() {
+    public final void m10897() {
         FileTime createFileTime;
         FileTime accessFileTime;
         FileTime modifyFileTime;
         byte[] localFileDataData;
-        InterfaceC5588[] interfaceC5588ArrM10894 = m10894();
+        InterfaceC5588[] interfaceC5588ArrM10895 = m10895();
         ConcurrentHashMap concurrentHashMap = AbstractC5612.f15465;
-        int length = interfaceC5588ArrM10894.length;
-        boolean z = length > 0 && (interfaceC5588ArrM10894[length + (-1)] instanceof C5608);
+        int length = interfaceC5588ArrM10895.length;
+        boolean z = length > 0 && (interfaceC5588ArrM10895[length + (-1)] instanceof C5608);
         int i = z ? length - 1 : length;
         int value = i * 4;
-        for (InterfaceC5588 interfaceC5588 : interfaceC5588ArrM10894) {
+        for (InterfaceC5588 interfaceC5588 : interfaceC5588ArrM10895) {
             value += interfaceC5588.getLocalFileDataLength().getValue();
         }
         byte[] bArr = new byte[value];
         int length2 = 0;
         for (int i2 = 0; i2 < i; i2++) {
-            System.arraycopy(interfaceC5588ArrM10894[i2].getHeaderId().getBytes(), 0, bArr, length2, 2);
-            System.arraycopy(interfaceC5588ArrM10894[i2].getLocalFileDataLength().getBytes(), 0, bArr, length2 + 2, 2);
+            System.arraycopy(interfaceC5588ArrM10895[i2].getHeaderId().getBytes(), 0, bArr, length2, 2);
+            System.arraycopy(interfaceC5588ArrM10895[i2].getLocalFileDataLength().getBytes(), 0, bArr, length2 + 2, 2);
             length2 += 4;
-            byte[] localFileDataData2 = interfaceC5588ArrM10894[i2].getLocalFileDataData();
+            byte[] localFileDataData2 = interfaceC5588ArrM10895[i2].getLocalFileDataData();
             if (localFileDataData2 != null) {
                 System.arraycopy(localFileDataData2, 0, bArr, length2, localFileDataData2.length);
                 length2 += localFileDataData2.length;
             }
         }
-        if (z && (localFileDataData = interfaceC5588ArrM10894[length - 1].getLocalFileDataData()) != null) {
+        if (z && (localFileDataData = interfaceC5588ArrM10895[length - 1].getLocalFileDataData()) != null) {
             System.arraycopy(localFileDataData, 0, bArr, length2, localFileDataData.length);
         }
         super.setExtra(bArr);
-        InterfaceC5588 interfaceC5588M10892 = m10892(X5455_ExtendedTimestamp.HEADER_ID);
-        if (interfaceC5588M10892 instanceof X5455_ExtendedTimestamp) {
-            X5455_ExtendedTimestamp x5455_ExtendedTimestamp = (X5455_ExtendedTimestamp) interfaceC5588M10892;
+        InterfaceC5588 interfaceC5588M10893 = m10893(X5455_ExtendedTimestamp.HEADER_ID);
+        if (interfaceC5588M10893 instanceof X5455_ExtendedTimestamp) {
+            X5455_ExtendedTimestamp x5455_ExtendedTimestamp = (X5455_ExtendedTimestamp) interfaceC5588M10893;
             if (x5455_ExtendedTimestamp.isBit0_modifyTimePresent() && (modifyFileTime = x5455_ExtendedTimestamp.getModifyFileTime()) != null) {
                 super.setLastModifiedTime(modifyFileTime);
                 this.f15361 = modifyFileTime.toMillis();
@@ -430,41 +430,41 @@ public final class C5584 extends ZipEntry {
                 super.setCreationTime(createFileTime);
             }
         }
-        InterfaceC5588 interfaceC5588M108922 = m10892(C5600.f15430);
-        if (interfaceC5588M108922 instanceof C5600) {
-            C5600 c5600 = (C5600) interfaceC5588M108922;
-            FileTime fileTimeM10912 = C5600.m10912(c5600.f15434);
-            if (fileTimeM10912 != null) {
-                super.setLastModifiedTime(fileTimeM10912);
-                this.f15361 = fileTimeM10912.toMillis();
+        InterfaceC5588 interfaceC5588M108932 = m10893(C5600.f15430);
+        if (interfaceC5588M108932 instanceof C5600) {
+            C5600 c5600 = (C5600) interfaceC5588M108932;
+            FileTime fileTimeM10913 = C5600.m10913(c5600.f15434);
+            if (fileTimeM10913 != null) {
+                super.setLastModifiedTime(fileTimeM10913);
+                this.f15361 = fileTimeM10913.toMillis();
                 this.f15362 = true;
             }
-            FileTime fileTimeM109122 = C5600.m10912(c5600.f15432);
-            if (fileTimeM109122 != null) {
-                super.setLastAccessTime(fileTimeM109122);
+            FileTime fileTimeM109132 = C5600.m10913(c5600.f15432);
+            if (fileTimeM109132 != null) {
+                super.setLastAccessTime(fileTimeM109132);
             }
-            FileTime fileTimeM109123 = C5600.m10912(c5600.f15433);
-            if (fileTimeM109123 != null) {
-                super.setCreationTime(fileTimeM109123);
+            FileTime fileTimeM109133 = C5600.m10913(c5600.f15433);
+            if (fileTimeM109133 != null) {
+                super.setCreationTime(fileTimeM109133);
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final void m10897() {
+    public final void m10898() {
         ZipShort zipShort = X5455_ExtendedTimestamp.HEADER_ID;
-        if (m10892(zipShort) != null) {
-            m10890(zipShort);
+        if (m10893(zipShort) != null) {
+            m10891(zipShort);
         }
         ZipShort zipShort2 = C5600.f15430;
-        if (m10892(zipShort2) != null) {
-            m10890(zipShort2);
+        if (m10893(zipShort2) != null) {
+            m10891(zipShort2);
         }
         if ((getLastAccessTime() == null && getCreationTime() == null) ? this.f15362 : true) {
             FileTime lastModifiedTime = getLastModifiedTime();
             FileTime lastAccessTime = getLastAccessTime();
             FileTime creationTime = getCreationTime();
-            MathContext mathContext = AbstractC8926.f25126;
+            MathContext mathContext = AbstractC8929.f25128;
             TimeUnit timeUnit = TimeUnit.SECONDS;
             long j = lastModifiedTime != null ? lastModifiedTime.to(timeUnit) : 0L;
             if (-2147483648L <= j && j <= 2147483647L) {
@@ -482,27 +482,27 @@ public final class C5584 extends ZipEntry {
                         if (creationTime != null) {
                             x5455_ExtendedTimestamp.setCreateFileTime(creationTime);
                         }
-                        m10891(x5455_ExtendedTimestamp);
+                        m10892(x5455_ExtendedTimestamp);
                     }
                 }
             }
             C5600 c5600 = new C5600();
             if (lastModifiedTime != null) {
-                c5600.f15434 = C5600.m10913(lastModifiedTime);
+                c5600.f15434 = C5600.m10914(lastModifiedTime);
             }
             if (lastAccessTime != null) {
-                c5600.f15432 = C5600.m10913(lastAccessTime);
+                c5600.f15432 = C5600.m10914(lastAccessTime);
             }
             if (creationTime != null) {
-                c5600.f15433 = C5600.m10913(creationTime);
+                c5600.f15433 = C5600.m10914(creationTime);
             }
-            m10891(c5600);
+            m10892(c5600);
         }
-        m10896();
+        m10897();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final void m10898(InterfaceC5588[] interfaceC5588Arr) {
+    public final void m10899(InterfaceC5588[] interfaceC5588Arr) {
         this.f15363 = null;
         ArrayList arrayList = new ArrayList();
         if (interfaceC5588Arr != null) {
@@ -515,6 +515,6 @@ public final class C5584 extends ZipEntry {
             }
         }
         this.f15364 = (InterfaceC5588[]) arrayList.toArray(AbstractC5612.f15464);
-        m10896();
+        m10897();
     }
 }

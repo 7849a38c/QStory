@@ -5,9 +5,9 @@ import java.io.Serializable;
 import java.util.Comparator;
 import java.util.List;
 import org.apache.commons.io.IOCase;
-import p377.AbstractC8977;
+import p377.AbstractC8980;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class ExtensionFileComparator extends AbstractC5627 implements Serializable {
     public static final Comparator<File> EXTENSION_COMPARATOR;
@@ -37,7 +37,7 @@ public class ExtensionFileComparator extends AbstractC5627 implements Serializab
 
     @Override // java.util.Comparator
     public int compare(File file, File file2) {
-        return this.ioCase.checkCompareTo(AbstractC8977.m14567(file.getName()), AbstractC8977.m14567(file2.getName()));
+        return this.ioCase.checkCompareTo(AbstractC8980.m14569(file.getName()), AbstractC8980.m14569(file2.getName()));
     }
 
     @Override // org.apache.commons.io.comparator.AbstractC5627

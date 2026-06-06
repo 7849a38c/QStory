@@ -18,12 +18,12 @@ import androidx.core.view.C2266;
 import bsh.C2632;
 import com.bumptech.glide.AbstractC3055;
 import com.davemorrissey.labs.subscaleview.R;
-import p155.C7602;
-import p175.AbstractC7734;
-import p317.AbstractC8677;
+import p155.C7606;
+import p175.AbstractC7738;
+import p317.AbstractC8680;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3198 extends AbstractC3191 {
 
@@ -86,9 +86,9 @@ public final class C3198 extends AbstractC3191 {
             }
         };
         this.f10786 = Long.MAX_VALUE;
-        this.f10780 = AbstractC7734.m13011(c3194.getContext(), R.attr.motionDurationShort3, 67);
-        this.f10781 = AbstractC7734.m13011(c3194.getContext(), R.attr.motionDurationShort3, 50);
-        this.f10789 = AbstractC7734.m13014(c3194.getContext(), R.attr.motionEasingLinearInterpolator, AbstractC8677.f24474);
+        this.f10780 = AbstractC7738.m13024(c3194.getContext(), R.attr.motionDurationShort3, 67);
+        this.f10781 = AbstractC7738.m13024(c3194.getContext(), R.attr.motionDurationShort3, 50);
+        this.f10789 = AbstractC7738.m13027(c3194.getContext(), R.attr.motionEasingLinearInterpolator, AbstractC8680.f24476);
     }
 
     @Override // com.google.android.material.textfield.AbstractC3191
@@ -173,10 +173,10 @@ public final class C3198 extends AbstractC3191 {
 
     @Override // com.google.android.material.textfield.AbstractC3191
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
-    public final void mo7267(C7602 c7602) {
-        AccessibilityNodeInfo accessibilityNodeInfo = c7602.f20633;
+    public final void mo7267(C7606 c7606) {
+        AccessibilityNodeInfo accessibilityNodeInfo = c7606.f20635;
         if (!AbstractC3055.m6642(this.f10788)) {
-            c7602.m12801(Spinner.class.getName());
+            c7606.m12814(Spinner.class.getName());
         }
         if (accessibilityNodeInfo.isShowingHintText()) {
             accessibilityNodeInfo.setHintText(null);

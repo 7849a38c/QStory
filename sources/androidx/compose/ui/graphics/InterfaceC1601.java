@@ -1,22 +1,22 @@
 package androidx.compose.ui.graphics;
 
-import p112.C7324;
+import p112.C7327;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public interface InterfaceC1601 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-    static void m2945(InterfaceC1601 interfaceC1601, C7324 c7324) {
+    static void m2945(InterfaceC1601 interfaceC1601, C7327 c7327) {
         interfaceC1601.getClass();
-        interfaceC1601.mo2676(c7324.f19544, c7324.f19543, c7324.f19542, c7324.f19541, 1);
+        interfaceC1601.mo2676(c7327.f19545, c7327.f19544, c7327.f19543, c7327.f19542, 1);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     void mo2667();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲 */
-    void mo2668(C7324 c7324, C1609 c1609);
+    void mo2668(C7327 c7327, C1609 c1609);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     void mo2669(C1610 c1610, C1609 c1609);

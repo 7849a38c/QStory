@@ -13,9 +13,9 @@ import net.bytebuddy.dynamic.ClassFileLocator;
 import net.bytebuddy.dynamic.loading.ClassInjector;
 import net.bytebuddy.implementation.auxiliary.TypeProxy;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p355.C8890;
+import p330.C8796;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 @HashCodeAndEqualsPlugin.Enhance
 public class LambdaFactory {
@@ -35,7 +35,7 @@ public class LambdaFactory {
         } catch (RuntimeException e) {
             throw e;
         } catch (Exception e2) {
-            C8890.m14523("Cannot create class for lambda expression", e2);
+            C8796.m14449("Cannot create class for lambda expression", e2);
             return null;
         }
     }
@@ -66,7 +66,7 @@ public class LambdaFactory {
         } catch (RuntimeException e) {
             throw e;
         } catch (Exception e2) {
-            C8890.m14523("Could not register class file transformer", e2);
+            C8796.m14449("Could not register class file transformer", e2);
             return false;
         }
     }
@@ -85,7 +85,7 @@ public class LambdaFactory {
         } catch (RuntimeException e) {
             throw e;
         } catch (Exception e2) {
-            C8890.m14523("Could not release class file transformer", e2);
+            C8796.m14449("Could not release class file transformer", e2);
             return false;
         }
     }

@@ -4,13 +4,13 @@ import androidx.recyclerview.widget.RecyclerView;
 import com.google.android.material.datepicker.MaterialCalendar;
 import java.util.ArrayList;
 import java.util.List;
-import p053.AbstractC6557;
-import p161.AbstractC7637;
-import p167.AbstractC7705;
+import p053.AbstractC6560;
+import p161.AbstractC7641;
+import p167.AbstractC7709;
 import top.suzhelan.qstory.hook.item.chat.C5851;
 
 /* JADX INFO: renamed from: androidx.viewpager2.widget.飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class RunnableC2548 implements Runnable {
 
@@ -25,7 +25,7 @@ public final class RunnableC2548 implements Runnable {
 
     public RunnableC2548(List list, int i, Throwable th) {
         this.f7670 = 3;
-        AbstractC6557.m12037(list, "initCallbacks cannot be null");
+        AbstractC6560.m12036(list, "initCallbacks cannot be null");
         this.f7669 = new ArrayList(list);
         this.f7668 = i;
     }
@@ -43,9 +43,9 @@ public final class RunnableC2548 implements Runnable {
                 ((MaterialCalendar) obj).f10252.m4734(i2);
                 break;
             case 2:
-                AbstractC7637 abstractC7637 = (AbstractC7637) ((C5851) obj).f16007;
-                if (abstractC7637 != null) {
-                    abstractC7637.mo734(i2);
+                AbstractC7641 abstractC7641 = (AbstractC7641) ((C5851) obj).f16007;
+                if (abstractC7641 != null) {
+                    abstractC7641.mo734(i2);
                 }
                 break;
             default:
@@ -54,12 +54,12 @@ public final class RunnableC2548 implements Runnable {
                 int i3 = 0;
                 if (i2 == 1) {
                     while (i3 < size) {
-                        ((AbstractC7705) arrayList.get(i3)).mo12945();
+                        ((AbstractC7709) arrayList.get(i3)).mo12958();
                         i3++;
                     }
                 } else {
                     while (i3 < size) {
-                        ((AbstractC7705) arrayList.get(i3)).mo12965();
+                        ((AbstractC7709) arrayList.get(i3)).mo12978();
                         i3++;
                     }
                 }

@@ -6,11 +6,11 @@ import androidx.recyclerview.widget.AbstractC2519;
 import androidx.recyclerview.widget.RecyclerView;
 import java.util.Arrays;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p126.C7419;
-import top.suzhelan.qstory.hook.item.C5880;
+import p126.C7422;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0920 {
 
@@ -62,12 +62,12 @@ public final class C0920 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public Object m1813(int i) {
-        return ((C7419) this.f2609).f20124[this.f2610 + i];
+        return ((C7422) this.f2609).f20125[this.f2610 + i];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public int m1814(int i) {
-        return ((C7419) this.f2609).f20126[this.f2611 + i];
+        return ((C7422) this.f2609).f20127[this.f2611 + i];
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
@@ -109,11 +109,11 @@ public final class C0920 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public void m1818(int i, int i2) {
         if (i < 0) {
-            C5880.m11230("Layout positions must be non-negative");
+            C5919.m11249("Layout positions must be non-negative");
             return;
         }
         if (i2 < 0) {
-            C5880.m11230("Pixel distance must be non-negative");
+            C5919.m11249("Pixel distance must be non-negative");
             return;
         }
         int i3 = this.f2610;
@@ -134,9 +134,9 @@ public final class C0920 {
         this.f2610++;
     }
 
-    public C0920(C7419 c7419) {
+    public C0920(C7422 c7422) {
         this.f2613 = 3;
-        this.f2609 = c7419;
+        this.f2609 = c7422;
     }
 
     public /* synthetic */ C0920(int i) {

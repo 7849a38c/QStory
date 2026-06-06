@@ -1,81 +1,53 @@
 package p056;
 
-import p035.C6335;
-import p087.AbstractC7140;
-import p087.C7125;
-import p087.C7131;
-import p087.InterfaceC7075;
+import androidx.activity.AbstractC0053;
+import kotlin.jvm.internal.AbstractC4394;
+import p087.AbstractC7143;
 import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p090.InterfaceC7184;
-import p090.InterfaceC7185;
-import p091.InterfaceC7187;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪子哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言世楪哲苏子兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final /* synthetic */ class C6597 implements InterfaceC7075 {
-    private static final InterfaceC7187 descriptor;
+@InterfaceC7180
+public final class C6597 implements InterfaceC6782 {
+    public static final C6594 Companion = new C6594();
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final String f17977;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6597 f17979;
+    public final String f17978;
 
-    static {
-        C6597 c6597 = new C6597();
-        f17979 = c6597;
-        C7125 c7125 = new C7125("io.modelcontextprotocol.kotlin.sdk.UnknownContent", c6597, 1);
-        c7125.m12383("type", false);
-        descriptor = c7125;
-    }
-
-    @Override // p087.InterfaceC7075
-    public final InterfaceC7180[] childSerializers() {
-        return new InterfaceC7180[]{C7131.f19093};
-    }
-
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7185 interfaceC7185Mo6876 = interfaceC7183.mo6876(interfaceC7187);
-        interfaceC7185Mo6876.getClass();
-        boolean z = true;
-        int i = 0;
-        String strMo6878 = null;
-        while (z) {
-            int iMo10672 = interfaceC7185Mo6876.mo10672(interfaceC7187);
-            if (iMo10672 == -1) {
-                z = false;
-            } else {
-                if (iMo10672 != 0) {
-                    C6335.m11893(iMo10672);
-                    return null;
-                }
-                strMo6878 = interfaceC7185Mo6876.mo6878(interfaceC7187, 0);
-                i = 1;
-            }
+    public /* synthetic */ C6597(int i, String str, String str2) {
+        if (3 != (i & 3)) {
+            AbstractC7143.m12393(i, 3, C6595.f17975.getDescriptor());
+            throw null;
         }
-        interfaceC7185Mo6876.mo6877(interfaceC7187);
-        return new C6595(i, strMo6878);
+        this.f17978 = str;
+        this.f17977 = str2;
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return descriptor;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6597)) {
+            return false;
+        }
+        C6597 c6597 = (C6597) obj;
+        return AbstractC4394.m8917(this.f17978, c6597.f17978) && AbstractC4394.m8917(this.f17977, c6597.f17977);
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        C6595 c6595 = (C6595) obj;
-        c6595.getClass();
-        InterfaceC7187 interfaceC7187 = descriptor;
-        InterfaceC7184 interfaceC7184Mo6800 = interfaceC7182.mo6800(interfaceC7187);
-        interfaceC7184Mo6800.mo6814(interfaceC7187, 0, c6595.f17978);
-        interfaceC7184Mo6800.mo6801(interfaceC7187);
+    public final int hashCode() {
+        int iHashCode = this.f17978.hashCode() * 31;
+        String str = this.f17977;
+        return iHashCode + (str == null ? 0 : str.hashCode());
     }
 
-    @Override // p087.InterfaceC7075
-    public final InterfaceC7180[] typeParametersSerializers() {
-        return AbstractC7140.f19107;
+    public final String toString() {
+        StringBuilder sb = new StringBuilder("UnknownResourceContents(uri=");
+        sb.append(this.f17978);
+        sb.append(", mimeType=");
+        return AbstractC0053.m155(sb, this.f17977, ')');
     }
 }

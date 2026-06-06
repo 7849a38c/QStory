@@ -2,11 +2,11 @@ package org.luckypray.dexkit.query.matchers;
 
 import com.bumptech.glide.AbstractC3055;
 import com.google.flatbuffers.C3218;
-import p366.C8942;
 import p366.C8945;
+import p366.C8948;
 
 /* JADX INFO: renamed from: org.luckypray.dexkit.query.matchers.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5715 extends AbstractC3055 {
 
@@ -23,18 +23,18 @@ public final class C5715 extends AbstractC3055 {
     public C5708 f15674;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C8945 f15675;
+    public C8948 f15675;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C8942 f15676;
+    public C8945 f15676;
 
     @Override // com.bumptech.glide.AbstractC3055
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
     public final int mo6650(C3218 c3218) {
-        C8942 c8942 = this.f15676;
-        int iMo6650 = c8942 != null ? c8942.mo6650(c3218) : 0;
-        C8945 c8945 = this.f15675;
-        int iMo66502 = c8945 != null ? c8945.mo6650(c3218) : 0;
+        C8945 c8945 = this.f15676;
+        int iMo6650 = c8945 != null ? c8945.mo6650(c3218) : 0;
+        C8948 c8948 = this.f15675;
+        int iMo66502 = c8948 != null ? c8948.mo6650(c3218) : 0;
         C5708 c5708 = this.f15674;
         int iMo66503 = c5708 != null ? c5708.mo6650(c3218) : 0;
         C5708 c57082 = this.f15673;

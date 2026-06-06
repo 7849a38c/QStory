@@ -24,13 +24,13 @@ import com.davemorrissey.labs.subscaleview.R;
 import com.google.android.material.internal.AbstractC3159;
 import java.util.List;
 import java.util.Locale;
-import p253.AbstractC8186;
-import p268.AbstractC8263;
-import p305.C8648;
-import p314.AbstractC8666;
+import p253.AbstractC8189;
+import p268.AbstractC8266;
+import p305.C8651;
+import p314.AbstractC8669;
 
 /* JADX INFO: renamed from: com.google.android.material.textfield.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3187 extends C0192 {
 
@@ -62,11 +62,11 @@ public final class C3187 extends C0192 {
     public final int[] f10737;
 
     public C3187(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.autoCompleteTextViewStyle, 0), attributeSet);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.autoCompleteTextViewStyle, 0), attributeSet);
         this.f10737 = new int[]{android.R.attr.state_selected};
         this.f10734 = new Rect();
         Context context2 = getContext();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8666.f24451, R.attr.autoCompleteTextViewStyle, 605226016, new int[0]);
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24453, R.attr.autoCompleteTextViewStyle, 605226016, new int[0]);
         if (typedArrayM7195.hasValue(0) && typedArrayM7195.getInt(0, 0) == 0) {
             setKeyListener(null);
         }
@@ -77,7 +77,7 @@ public final class C3187 extends C0192 {
             this.f10731 = ColorStateList.valueOf(typedArrayM7195.getColor(2, 0));
         }
         this.f10730 = typedArrayM7195.getColor(4, 0);
-        this.f10729 = AbstractC8186.m13677(context2, typedArrayM7195, 5);
+        this.f10729 = AbstractC8189.m13678(context2, typedArrayM7195, 5);
         this.f10736 = (AccessibilityManager) context2.getSystemService("accessibility");
         C0182 c0182 = new C0182(context2, null, R.attr.listPopupWindowStyle, 0);
         this.f10733 = c0182;
@@ -239,8 +239,8 @@ public final class C3187 extends C0192 {
     public void setDropDownBackgroundTintList(ColorStateList colorStateList) {
         this.f10731 = colorStateList;
         Drawable dropDownBackground = getDropDownBackground();
-        if (dropDownBackground instanceof C8648) {
-            ((C8648) dropDownBackground).m14321(this.f10731);
+        if (dropDownBackground instanceof C8651) {
+            ((C8651) dropDownBackground).m14323(this.f10731);
         }
     }
 

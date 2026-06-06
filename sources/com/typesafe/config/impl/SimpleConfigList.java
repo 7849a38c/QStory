@@ -12,20 +12,20 @@ import java.util.Collections;
 import java.util.Iterator;
 import java.util.List;
 import java.util.ListIterator;
-import p250.C8163;
-import p250.InterfaceC8156;
+import p250.C8167;
 import p250.InterfaceC8160;
-import p250.InterfaceC8162;
+import p250.InterfaceC8164;
+import p250.InterfaceC8166;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, InterfaceC3860, Serializable {
+final class SimpleConfigList extends AbstractC3842 implements InterfaceC8164, InterfaceC3860, Serializable {
     private static final long serialVersionUID = 2;
     private final boolean resolved;
     private final List<AbstractC3842> value;
 
-    public SimpleConfigList(InterfaceC8156 interfaceC8156, List<AbstractC3842> list, ResolveStatus resolveStatus) {
-        super(interfaceC8156);
+    public SimpleConfigList(InterfaceC8160 interfaceC8160, List<AbstractC3842> list, ResolveStatus resolveStatus) {
+        super(interfaceC8160);
         this.value = list;
         this.resolved = resolveStatus == ResolveStatus.RESOLVED;
         if (resolveStatus == ResolveStatus.fromValues(list)) {
@@ -69,7 +69,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
         return new UnsupportedOperationException(AbstractC0053.m156("ConfigList is immutable, you can't call List.'", str, "'"));
     }
 
-    private static ListIterator<InterfaceC8162> wrapListIterator(ListIterator<AbstractC3842> listIterator) {
+    private static ListIterator<InterfaceC8166> wrapListIterator(ListIterator<AbstractC3842> listIterator) {
         return new C3828(listIterator);
     }
 
@@ -78,7 +78,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // java.util.List, java.util.Collection
-    public boolean addAll(Collection<? extends InterfaceC8162> collection) {
+    public boolean addAll(Collection<? extends InterfaceC8166> collection) {
         throw weAreImmutable("addAll");
     }
 
@@ -143,7 +143,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // java.util.List, java.util.Collection, java.lang.Iterable
-    public Iterator<InterfaceC8162> iterator() {
+    public Iterator<InterfaceC8166> iterator() {
         return new C3829(this.value.iterator());
     }
 
@@ -153,13 +153,13 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // java.util.List
-    public ListIterator<InterfaceC8162> listIterator() {
+    public ListIterator<InterfaceC8166> listIterator() {
         return wrapListIterator(this.value.listIterator());
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public SimpleConfigList newCopy(InterfaceC8156 interfaceC8156) {
-        return new SimpleConfigList(interfaceC8156, this.value);
+    public SimpleConfigList newCopy(InterfaceC8160 interfaceC8160) {
+        return new SimpleConfigList(interfaceC8160, this.value);
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
@@ -178,20 +178,20 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
-    public void render(StringBuilder sb, int i, boolean z, C8163 c8163) {
+    public void render(StringBuilder sb, int i, boolean z, C8167 c8167) {
         if (this.value.isEmpty()) {
             sb.append("[]");
             return;
         }
         sb.append("[");
-        boolean z2 = c8163.f22501;
+        boolean z2 = c8167.f22503;
         if (z2) {
             sb.append('\n');
         }
         for (AbstractC3842 abstractC3842 : this.value) {
-            if (c8163.f22503) {
+            if (c8167.f22505) {
                 for (String str : abstractC3842.origin().m8223().split("\n")) {
-                    AbstractC3842.indent(sb, i + 1, c8163);
+                    AbstractC3842.indent(sb, i + 1, c8167);
                     sb.append('#');
                     if (!str.isEmpty()) {
                         sb.append(' ');
@@ -200,18 +200,18 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
                     sb.append("\n");
                 }
             }
-            if (c8163.f22502) {
+            if (c8167.f22504) {
                 List list = abstractC3842.origin().f12055;
                 for (String str2 : list != null ? Collections.unmodifiableList(list) : Collections.EMPTY_LIST) {
-                    AbstractC3842.indent(sb, i + 1, c8163);
+                    AbstractC3842.indent(sb, i + 1, c8167);
                     sb.append("# ");
                     sb.append(str2);
                     sb.append("\n");
                 }
             }
             int i2 = i + 1;
-            AbstractC3842.indent(sb, i2, c8163);
-            abstractC3842.render(sb, i2, z, c8163);
+            AbstractC3842.indent(sb, i2, c8167);
+            abstractC3842.render(sb, i2, z, c8167);
             sb.append(",");
             if (z2) {
                 sb.append('\n');
@@ -221,7 +221,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
         if (z2) {
             sb.setLength(sb.length() - 1);
             sb.append('\n');
-            AbstractC3842.indent(sb, i, c8163);
+            AbstractC3842.indent(sb, i, c8167);
         }
         sb.append("]");
     }
@@ -272,7 +272,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // java.util.List
-    public List<InterfaceC8162> subList(int i, int i2) {
+    public List<InterfaceC8166> subList(int i, int i2) {
         ArrayList arrayList = new ArrayList();
         Iterator<AbstractC3842> it = this.value.subList(i, i2).iterator();
         while (it.hasNext()) {
@@ -286,7 +286,7 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
         return this.value.toArray();
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public List<Object> unwrapped() {
         ArrayList arrayList = new ArrayList();
         Iterator<AbstractC3842> it = this.value.iterator();
@@ -296,24 +296,24 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
         return arrayList;
     }
 
-    @Override // p250.InterfaceC8162
+    @Override // p250.InterfaceC8166
     public ConfigValueType valueType() {
         return ConfigValueType.LIST;
     }
 
     @Override // com.typesafe.config.impl.AbstractC3842
     /* JADX INFO: renamed from: withOrigin */
-    public SimpleConfigList mo8234withOrigin(InterfaceC8156 interfaceC8156) {
-        return (SimpleConfigList) super.mo8234withOrigin(interfaceC8156);
+    public SimpleConfigList mo8234withOrigin(InterfaceC8160 interfaceC8160) {
+        return (SimpleConfigList) super.mo8234withOrigin(interfaceC8160);
     }
 
     @Override // java.util.List
-    public boolean addAll(int i, Collection<? extends InterfaceC8162> collection) {
+    public boolean addAll(int i, Collection<? extends InterfaceC8166> collection) {
         throw weAreImmutable("addAll");
     }
 
     @Override // java.util.List
-    public InterfaceC8162 set(int i, InterfaceC8162 interfaceC8162) {
+    public InterfaceC8166 set(int i, InterfaceC8166 interfaceC8166) {
         throw weAreImmutable("set");
     }
 
@@ -323,26 +323,26 @@ final class SimpleConfigList extends AbstractC3842 implements InterfaceC8160, In
     }
 
     @Override // java.util.List, java.util.Collection
-    public boolean add(InterfaceC8162 interfaceC8162) {
+    public boolean add(InterfaceC8166 interfaceC8166) {
         throw weAreImmutable("add");
     }
 
     @Override // java.util.List
-    public InterfaceC8162 remove(int i) {
+    public InterfaceC8166 remove(int i) {
         throw weAreImmutable("remove");
     }
 
     @Override // java.util.List
-    public void add(int i, InterfaceC8162 interfaceC8162) {
+    public void add(int i, InterfaceC8166 interfaceC8166) {
         throw weAreImmutable("add");
     }
 
     @Override // java.util.List
-    public ListIterator<InterfaceC8162> listIterator(int i) {
+    public ListIterator<InterfaceC8166> listIterator(int i) {
         return wrapListIterator(this.value.listIterator(i));
     }
 
-    public SimpleConfigList(InterfaceC8156 interfaceC8156, List<AbstractC3842> list) {
-        this(interfaceC8156, list, ResolveStatus.fromValues(list));
+    public SimpleConfigList(InterfaceC8160 interfaceC8160, List<AbstractC3842> list) {
+        this(interfaceC8160, list, ResolveStatus.fromValues(list));
     }
 }

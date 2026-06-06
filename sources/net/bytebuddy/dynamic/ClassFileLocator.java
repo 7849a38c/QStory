@@ -51,17 +51,17 @@ import net.bytebuddy.utility.StreamDrainer;
 import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import p007.AbstractC6133;
-import p355.C8890;
-import p383.AbstractC9029;
+import p007.AbstractC6136;
+import p330.C8796;
+import p383.AbstractC9032;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface ClassFileLocator extends Closeable {
     public static final String CLASS_FILE_EXTENSION = ".class";
     public static final String META_INF_VERSIONS = "META-INF/versions/";
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Filtering implements ClassFileLocator {
         private final ClassFileLocator delegate;
@@ -98,7 +98,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static abstract class MultiReleaseAware implements ClassFileLocator {
         private static final String MULTI_RELEASE_ATTRIBUTE = "Multi-Release";
@@ -147,7 +147,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class PackageDiscriminating implements ClassFileLocator {
         private final Map<String, ClassFileLocator> classFileLocators;
@@ -183,10 +183,10 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Resolution {
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Explicit implements Resolution {
             private final byte[] binaryRepresentation;
@@ -217,7 +217,7 @@ public interface ClassFileLocator extends Closeable {
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class Illegal implements Resolution {
             private final String typeName;
@@ -255,7 +255,7 @@ public interface ClassFileLocator extends Closeable {
 
     Resolution locate(String str);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForFolder extends MultiReleaseAware {
         private final File folder;
@@ -345,7 +345,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForJarFile extends MultiReleaseAware {
         private static final List<String> RUNTIME_LOCATIONS = Arrays.asList("lib/rt.jar", "../lib/rt.jar", "../Classes/classes.jar");
@@ -423,7 +423,7 @@ public interface ClassFileLocator extends Closeable {
             if (file != null) {
                 return of(file);
             }
-            C2941.m6349(RUNTIME_LOCATIONS, AbstractC6133.m11550("Runtime jar does not exist in ", strReplace, " for any of "));
+            C2941.m6349(RUNTIME_LOCATIONS, AbstractC6136.m11550("Runtime jar does not exist in ", strReplace, " for any of "));
             return null;
         }
 
@@ -486,13 +486,13 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForUrl implements ClassFileLocator {
         private static final boolean ACCESS_CONTROLLER;
         private final ClassLoader classLoader;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class ClassLoaderCreationAction implements PrivilegedAction<ClassLoader> {
             private final URL[] url;
@@ -570,14 +570,14 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForClassLoader implements ClassFileLocator {
         private static final boolean ACCESS_CONTROLLER;
         private static final ClassLoader BOOT_LOADER_PROXY;
         private final ClassLoader classLoader;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public enum BootLoaderProxyCreationAction implements PrivilegedAction<ClassLoader> {
             INSTANCE;
 
@@ -650,7 +650,7 @@ public interface ClassFileLocator extends Closeable {
                 }
                 return locate(classLoader, TypeDescription.ForLoadedType.getName(cls)).resolve();
             } catch (IOException e) {
-                C8890.m14523(AbstractC9029.m14588(cls, "Cannot read class file for "), e);
+                C8796.m14449(AbstractC9032.m14590(cls, "Cannot read class file for "), e);
                 return null;
             }
         }
@@ -674,7 +674,7 @@ public interface ClassFileLocator extends Closeable {
             return this.classLoader.hashCode() + (getClass().hashCode() * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class WeaklyReferenced extends WeakReference<ClassLoader> implements ClassFileLocator {
             private final int hashCode;
 
@@ -736,7 +736,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForModule implements ClassFileLocator {
         private static final Object[] NO_ARGUMENT = new Object[0];
@@ -776,7 +776,7 @@ public interface ClassFileLocator extends Closeable {
                 }
                 return new PackageDiscriminating(map);
             } catch (Exception e) {
-                C8890.m14523("Cannot process boot layer", e);
+                C8796.m14449("Cannot process boot layer", e);
                 return null;
             }
         }
@@ -792,7 +792,7 @@ public interface ClassFileLocator extends Closeable {
             return this.module.hashCode() + (getClass().hashCode() * 31);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class WeaklyReferenced extends WeakReference<Object> implements ClassFileLocator {
             private final int hashCode;
 
@@ -838,7 +838,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForInstrumentation implements ClassFileLocator {
         private static final boolean ACCESS_CONTROLLER;
@@ -846,7 +846,7 @@ public interface ClassFileLocator extends Closeable {
         private final ClassLoadingDelegate classLoadingDelegate;
         private final Instrumentation instrumentation;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @JavaDispatcher.Proxied("java.lang.instrument.Instrumentation")
         public interface Dispatcher {
             @JavaDispatcher.Proxied("addTransformer")
@@ -859,7 +859,7 @@ public interface ClassFileLocator extends Closeable {
             void retransformClasses(Instrumentation instrumentation, Class<?>[] clsArr);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class ExtractionClassFileTransformer implements ClassFileTransformer {
 
             @AlwaysNull
@@ -941,7 +941,7 @@ public interface ClassFileLocator extends Closeable {
             } catch (RuntimeException e) {
                 throw e;
             } catch (Exception e2) {
-                C8890.m14523("The Byte Buddy agent is not installed or not accessible", e2);
+                C8796.m14449("The Byte Buddy agent is not installed or not accessible", e2);
                 return null;
             }
         }
@@ -992,16 +992,16 @@ public interface ClassFileLocator extends Closeable {
             this(instrumentation, ClassLoadingDelegate.Default.of(classLoader));
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ClassLoadingDelegate {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Default implements ClassLoadingDelegate {
                 private static final ClassLoader BOOT_LOADER_PROXY = (ClassLoader) ForInstrumentation.doPrivileged(BootLoaderProxyCreationAction.INSTANCE);
                 protected final ClassLoader classLoader;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum BootLoaderProxyCreationAction implements PrivilegedAction<ClassLoader> {
                     INSTANCE;
 
@@ -1050,17 +1050,17 @@ public interface ClassFileLocator extends Closeable {
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForDelegatingClassLoader extends Default {
                 private static final boolean ACCESS_CONTROLLER;
                 private static final String DELEGATING_CLASS_LOADER_NAME = "sun.reflect.DelegatingClassLoader";
                 private static final Dispatcher.Initializable DISPATCHER;
                 private static final int ONLY = 0;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public interface Dispatcher {
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public enum CreationAction implements PrivilegedAction<Initializable> {
                         INSTANCE;
 
@@ -1074,12 +1074,12 @@ public interface ClassFileLocator extends Closeable {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public interface Initializable {
                         Dispatcher initialize();
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Resolved implements Dispatcher, Initializable, PrivilegedAction<Dispatcher> {
                         private static final boolean ACCESS_CONTROLLER;
@@ -1119,7 +1119,7 @@ public interface ClassFileLocator extends Closeable {
                             try {
                                 return (Vector) this.field.get(classLoader);
                             } catch (IllegalAccessException e) {
-                                C8890.m14523("Cannot access field", e);
+                                C8796.m14449("Cannot access field", e);
                                 return null;
                             }
                         }
@@ -1140,7 +1140,7 @@ public interface ClassFileLocator extends Closeable {
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class Unresolved implements Initializable {
                         private final String message;
@@ -1216,7 +1216,7 @@ public interface ClassFileLocator extends Closeable {
 
             Class<?> locate(String str);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Explicit implements ClassLoadingDelegate {
                 private final ClassLoadingDelegate fallbackDelegate;
@@ -1268,7 +1268,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum NoOp implements ClassFileLocator {
         INSTANCE;
 
@@ -1282,7 +1282,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Simple implements ClassFileLocator {
         private final Map<String, byte[]> classFiles;
@@ -1339,7 +1339,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Compound implements ClassFileLocator, Closeable {
         private final List<ClassFileLocator> classFileLocators;
@@ -1391,7 +1391,7 @@ public interface ClassFileLocator extends Closeable {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class ForModuleFile implements ClassFileLocator {
         private static final List<String> BOOT_LOCATIONS = Arrays.asList("jmods", "../jmods", "modules");
@@ -1423,7 +1423,7 @@ public interface ClassFileLocator extends Closeable {
             if (file != null) {
                 return ofBootPath(file);
             }
-            C2941.m6349(BOOT_LOCATIONS, AbstractC6133.m11550("Boot modules do not exist in ", strReplace, " for any of "));
+            C2941.m6349(BOOT_LOCATIONS, AbstractC6136.m11550("Boot modules do not exist in ", strReplace, " for any of "));
             return null;
         }
 

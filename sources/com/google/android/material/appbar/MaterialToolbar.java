@@ -16,13 +16,13 @@ import com.google.android.material.internal.AbstractC3159;
 import java.util.ArrayList;
 import java.util.Collections;
 import kotlin.reflect.jvm.internal.AbstractC5061;
-import p053.AbstractC6557;
-import p268.AbstractC8263;
-import p305.C8645;
+import p053.AbstractC6560;
+import p268.AbstractC8266;
 import p305.C8648;
-import p314.AbstractC8666;
+import p305.C8651;
+import p314.AbstractC8669;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class MaterialToolbar extends Toolbar {
 
@@ -45,9 +45,9 @@ public class MaterialToolbar extends Toolbar {
     public Integer f9947;
 
     public MaterialToolbar(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar), attributeSet, 0);
+        super(AbstractC8266.m13812(context, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar), attributeSet, 0);
         Context context2 = getContext();
-        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8666.f24421, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar, new int[0]);
+        TypedArray typedArrayM7195 = AbstractC3159.m7195(context2, attributeSet, AbstractC8669.f24423, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar, new int[0]);
         if (typedArrayM7195.hasValue(2)) {
             setNavigationIconTint(typedArrayM7195.getColor(2, -1));
         }
@@ -64,15 +64,15 @@ public class MaterialToolbar extends Toolbar {
             this.f9945 = Boolean.valueOf(typedArrayM7195.getBoolean(0, false));
         }
         typedArrayM7195.recycle();
-        C8645 c8645M14299 = C8645.m14301(context2, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar).m14299();
+        C8648 c8648M14301 = C8648.m14303(context2, attributeSet, R.attr.toolbarStyle, R.style.Widget_MaterialComponents_Toolbar).m14301();
         Drawable background = getBackground();
         ColorStateList colorStateListValueOf = background == null ? ColorStateList.valueOf(0) : AbstractC5061.m10038(background);
         if (colorStateListValueOf != null) {
-            C8648 c8648 = new C8648(c8645M14299);
-            c8648.m14321(colorStateListValueOf);
-            c8648.m14318(context2);
-            c8648.m14320(getElevation());
-            setBackground(c8648);
+            C8651 c8651 = new C8651(c8648M14301);
+            c8651.m14323(colorStateListValueOf);
+            c8651.m14320(context2);
+            c8651.m14322(getElevation());
+            setBackground(c8651);
         }
     }
 
@@ -88,8 +88,8 @@ public class MaterialToolbar extends Toolbar {
     public final void onAttachedToWindow() {
         super.onAttachedToWindow();
         Drawable background = getBackground();
-        if (background instanceof C8648) {
-            AbstractC6557.m12001(this, (C8648) background);
+        if (background instanceof C8651) {
+            AbstractC6560.m12000(this, (C8651) background);
         }
     }
 
@@ -161,8 +161,8 @@ public class MaterialToolbar extends Toolbar {
     public void setElevation(float f) {
         super.setElevation(f);
         Drawable background = getBackground();
-        if (background instanceof C8648) {
-            ((C8648) background).m14320(f);
+        if (background instanceof C8651) {
+            ((C8651) background).m14322(f);
         }
     }
 

@@ -3,10 +3,10 @@ package androidx.compose.foundation.gestures;
 import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p052.InterfaceC6550;
+import p052.InterfaceC6553;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0522 implements InterfaceC5317 {
 
@@ -14,15 +14,15 @@ public final class C0522 implements InterfaceC5317 {
     public final /* synthetic */ InterfaceC5400 f1532;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public final /* synthetic */ InterfaceC6550 f1533;
+    public final /* synthetic */ InterfaceC6553 f1533;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ Ref$ObjectRef f1534;
 
-    public C0522(Ref$ObjectRef ref$ObjectRef, InterfaceC5400 interfaceC5400, InterfaceC6550 interfaceC6550) {
+    public C0522(Ref$ObjectRef ref$ObjectRef, InterfaceC5400 interfaceC5400, InterfaceC6553 interfaceC6553) {
         this.f1534 = ref$ObjectRef;
         this.f1532 = interfaceC5400;
-        this.f1533 = interfaceC6550;
+        this.f1533 = interfaceC6553;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -65,7 +65,7 @@ public final class C0522 implements InterfaceC5317 {
             goto L54
         L30:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L36:
             kotlin.AbstractC5184.m10206(r8)

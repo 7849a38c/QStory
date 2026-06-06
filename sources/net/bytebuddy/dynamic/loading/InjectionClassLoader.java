@@ -10,9 +10,9 @@ import java.util.concurrent.atomic.AtomicBoolean;
 import lin.xposed.hook.javaplugin.C5553;
 import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.utility.nullability.MaybeNull;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class InjectionClassLoader extends ClassLoader {
     private final AtomicBoolean sealed;
@@ -43,7 +43,7 @@ public abstract class InjectionClassLoader extends ClassLoader {
         if (!this.sealed.get()) {
             return doDefineClasses(map);
         }
-        C5880.m11233("Cannot inject classes into a sealed class loader");
+        C5919.m11250("Cannot inject classes into a sealed class loader");
         return null;
     }
 
@@ -57,7 +57,7 @@ public abstract class InjectionClassLoader extends ClassLoader {
         return !this.sealed.getAndSet(true);
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Strategy implements ClassLoadingStrategy<InjectionClassLoader> {
         INSTANCE;
 
@@ -79,7 +79,7 @@ public abstract class InjectionClassLoader extends ClassLoader {
                 }
                 return map3;
             } catch (ClassNotFoundException e) {
-                C5553.m10817("Cannot load classes: ", map, e);
+                C5553.m10818("Cannot load classes: ", map, e);
                 return null;
             }
         }

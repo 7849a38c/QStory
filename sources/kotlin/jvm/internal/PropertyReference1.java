@@ -4,7 +4,7 @@ import kotlin.reflect.InterfaceC5093;
 import kotlin.reflect.InterfaceC5100;
 import kotlin.reflect.InterfaceC5101;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class PropertyReference1 extends PropertyReference implements InterfaceC5101 {
     public PropertyReference1() {
@@ -28,7 +28,7 @@ public abstract class PropertyReference1 extends PropertyReference implements In
         return ((InterfaceC5101) getReflected()).getGetter();
     }
 
-    @Override // p052.InterfaceC6554
+    @Override // p052.InterfaceC6557
     public Object invoke(Object obj) {
         return get(obj);
     }

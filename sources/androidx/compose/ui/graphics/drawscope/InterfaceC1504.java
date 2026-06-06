@@ -7,13 +7,13 @@ import androidx.compose.ui.graphics.C1610;
 import androidx.compose.ui.graphics.C1614;
 import androidx.compose.ui.node.C1758;
 import androidx.compose.ui.unit.LayoutDirection;
-import p000.AbstractC6084;
-import p205.InterfaceC7891;
+import p000.AbstractC6087;
+import p205.InterfaceC7895;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.drawscope.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public interface InterfaceC1504 extends InterfaceC7891 {
+public interface InterfaceC1504 extends InterfaceC7895 {
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
     static /* synthetic */ void m2686(InterfaceC1504 interfaceC1504, long j, long j2, float f, C1509 c1509, int i) {
         if ((i & 4) != 0) {
@@ -97,7 +97,7 @@ public interface InterfaceC1504 extends InterfaceC7891 {
 
     /* JADX INFO: renamed from: 飘花落叶言子苏兰楪哲世, reason: contains not printable characters */
     default long mo2698() {
-        return AbstractC6084.m11406(mo2696().m367());
+        return AbstractC6087.m11406(mo2696().m367());
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子苏哲楪兰世, reason: contains not printable characters */

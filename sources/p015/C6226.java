@@ -1,121 +1,203 @@
 package p015;
 
-import androidx.activity.AbstractC0053;
-import java.text.DateFormat;
-import java.util.Date;
-import java.util.regex.Pattern;
-import kotlin.jvm.internal.AbstractC4394;
-import net.bytebuddy.jar.asm.signature.SignatureVisitor;
-import p007.AbstractC6133;
-import p021.AbstractC6252;
+import java.util.LinkedHashMap;
 
-/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世兰楪子苏哲.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C6226 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final boolean f17165;
+    public static final C6226 f17141;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final String f17166;
+    public static final C6226 f17142;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final String f17167;
+    public static final LinkedHashMap f17143;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final long f17168;
+    public static final C6207 f17144;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final String f17169;
+    public static final C6211 f17145;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String f17170;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public static final C6226 f17146;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final boolean f17171;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final boolean f17172;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final boolean f17173;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final String f17174;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final Pattern f17163 = Pattern.compile("(\\d{2,4})[^\\d]*");
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static final Pattern f17164 = Pattern.compile("(?i)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec).*");
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static final Pattern f17162 = Pattern.compile("(\\d{1,2})[^\\d]*");
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public static final C6226 f17147;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
-    public static final Pattern f17161 = Pattern.compile("(\\d{1,2}):(\\d{1,2}):(\\d{1,2})[^\\d]*");
+    public static final C6226 f17148;
 
-    public C6226(String str, String str2, long j, String str3, String str4, boolean z, boolean z2, boolean z3, boolean z4, String str5) {
-        this.f17170 = str;
-        this.f17169 = str2;
-        this.f17168 = j;
-        this.f17167 = str3;
-        this.f17166 = str4;
-        this.f17165 = z;
-        this.f17172 = z2;
-        this.f17171 = z3;
-        this.f17173 = z4;
-        this.f17174 = str5;
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public static final C6226 f17149;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public static final C6226 f17150;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final C6226 f17151;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+    public static final C6226 f17152;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public static final C6226 f17153;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final C6226 f17154;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public static final C6226 f17155;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static final C6226 f17156;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public static final C6226 f17157;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public static final C6226 f17158;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public static final C6226 f17159;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final String f17160;
+
+    static {
+        C6211 c6211 = new C6211();
+        f17145 = c6211;
+        f17144 = new C6207();
+        f17143 = new LinkedHashMap();
+        C6211.m11654(c6211, "SSL_RSA_WITH_NULL_MD5");
+        C6211.m11654(c6211, "SSL_RSA_WITH_NULL_SHA");
+        C6211.m11654(c6211, "SSL_RSA_EXPORT_WITH_RC4_40_MD5");
+        C6211.m11654(c6211, "SSL_RSA_WITH_RC4_128_MD5");
+        C6211.m11654(c6211, "SSL_RSA_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "SSL_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        C6211.m11654(c6211, "SSL_RSA_WITH_DES_CBC_SHA");
+        f17142 = C6211.m11654(c6211, "SSL_RSA_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_DSS_EXPORT_WITH_DES40_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_DSS_WITH_DES_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_DSS_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_RSA_WITH_DES_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DH_anon_EXPORT_WITH_RC4_40_MD5");
+        C6211.m11654(c6211, "SSL_DH_anon_WITH_RC4_128_MD5");
+        C6211.m11654(c6211, "SSL_DH_anon_EXPORT_WITH_DES40_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DH_anon_WITH_DES_CBC_SHA");
+        C6211.m11654(c6211, "SSL_DH_anon_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_DES_CBC_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_DES_CBC_MD5");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_3DES_EDE_CBC_MD5");
+        C6211.m11654(c6211, "TLS_KRB5_WITH_RC4_128_MD5");
+        C6211.m11654(c6211, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_EXPORT_WITH_RC4_40_SHA");
+        C6211.m11654(c6211, "TLS_KRB5_EXPORT_WITH_DES_CBC_40_MD5");
+        C6211.m11654(c6211, "TLS_KRB5_EXPORT_WITH_RC4_40_MD5");
+        f17141 = C6211.m11654(c6211, "TLS_RSA_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_128_CBC_SHA");
+        f17155 = C6211.m11654(c6211, "TLS_RSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_RSA_WITH_NULL_SHA256");
+        C6211.m11654(c6211, "TLS_RSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_RSA_WITH_AES_256_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_CAMELLIA_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_CAMELLIA_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_256_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_256_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_256_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_CAMELLIA_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_CAMELLIA_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_PSK_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_PSK_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_PSK_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_PSK_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_RSA_WITH_SEED_CBC_SHA");
+        f17154 = C6211.m11654(c6211, "TLS_RSA_WITH_AES_128_GCM_SHA256");
+        f17158 = C6211.m11654(c6211, "TLS_RSA_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_128_GCM_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_128_GCM_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_DSS_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_128_GCM_SHA256");
+        C6211.m11654(c6211, "TLS_DH_anon_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_EMPTY_RENEGOTIATION_INFO_SCSV");
+        C6211.m11654(c6211, "TLS_FALLBACK_SCSV");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_NULL_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_NULL_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_NULL_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_NULL_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_3DES_EDE_CBC_SHA");
+        f17159 = C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA");
+        f17156 = C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_anon_WITH_NULL_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_anon_WITH_RC4_128_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_anon_WITH_3DES_EDE_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_anon_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDH_anon_WITH_AES_256_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_256_CBC_SHA384");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_256_CBC_SHA384");
+        C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_256_CBC_SHA384");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_128_CBC_SHA256");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_256_CBC_SHA384");
+        f17157 = C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_128_GCM_SHA256");
+        f17149 = C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_128_GCM_SHA256");
+        C6211.m11654(c6211, "TLS_ECDH_ECDSA_WITH_AES_256_GCM_SHA384");
+        f17148 = C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256");
+        f17152 = C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_128_GCM_SHA256");
+        C6211.m11654(c6211, "TLS_ECDH_RSA_WITH_AES_256_GCM_SHA384");
+        C6211.m11654(c6211, "TLS_ECDHE_PSK_WITH_AES_128_CBC_SHA");
+        C6211.m11654(c6211, "TLS_ECDHE_PSK_WITH_AES_256_CBC_SHA");
+        f17153 = C6211.m11654(c6211, "TLS_ECDHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        f17150 = C6211.m11654(c6211, "TLS_ECDHE_ECDSA_WITH_CHACHA20_POLY1305_SHA256");
+        C6211.m11654(c6211, "TLS_DHE_RSA_WITH_CHACHA20_POLY1305_SHA256");
+        C6211.m11654(c6211, "TLS_ECDHE_PSK_WITH_CHACHA20_POLY1305_SHA256");
+        f17151 = C6211.m11654(c6211, "TLS_AES_128_GCM_SHA256");
+        f17147 = C6211.m11654(c6211, "TLS_AES_256_GCM_SHA384");
+        f17146 = C6211.m11654(c6211, "TLS_CHACHA20_POLY1305_SHA256");
+        C6211.m11654(c6211, "TLS_AES_128_CCM_SHA256");
+        C6211.m11654(c6211, "TLS_AES_128_CCM_8_SHA256");
     }
 
-    public final boolean equals(Object obj) {
-        if (!(obj instanceof C6226)) {
-            return false;
-        }
-        C6226 c6226 = (C6226) obj;
-        return c6226.f17170.equals(this.f17170) && c6226.f17169.equals(this.f17169) && c6226.f17168 == this.f17168 && c6226.f17167.equals(this.f17167) && c6226.f17166.equals(this.f17166) && c6226.f17165 == this.f17165 && c6226.f17172 == this.f17172 && c6226.f17171 == this.f17171 && c6226.f17173 == this.f17173 && AbstractC4394.m8917(c6226.f17174, this.f17174);
-    }
-
-    public final int hashCode() {
-        int iM140 = AbstractC0053.m140(AbstractC0053.m140(AbstractC0053.m140(AbstractC0053.m140(AbstractC6133.m11539(AbstractC6133.m11539(AbstractC0053.m141(AbstractC6133.m11539(AbstractC6133.m11539(527, 31, this.f17170), 31, this.f17169), 31, this.f17168), 31, this.f17167), 31, this.f17166), 31, this.f17165), 31, this.f17172), 31, this.f17171), 31, this.f17173);
-        String str = this.f17174;
-        return iM140 + (str != null ? str.hashCode() : 0);
+    public C6226(String str) {
+        this.f17160 = str;
     }
 
     public final String toString() {
-        StringBuilder sb = new StringBuilder();
-        sb.append(this.f17170);
-        sb.append(SignatureVisitor.INSTANCEOF);
-        sb.append(this.f17169);
-        if (this.f17171) {
-            long j = this.f17168;
-            if (j == Long.MIN_VALUE) {
-                sb.append("; max-age=0");
-            } else {
-                sb.append("; expires=");
-                String str = ((DateFormat) AbstractC6252.f17224.get()).format(new Date(j));
-                str.getClass();
-                sb.append(str);
-            }
-        }
-        if (!this.f17173) {
-            sb.append("; domain=");
-            sb.append(this.f17167);
-        }
-        sb.append("; path=");
-        sb.append(this.f17166);
-        if (this.f17165) {
-            sb.append("; secure");
-        }
-        if (this.f17172) {
-            sb.append("; httponly");
-        }
-        String str2 = this.f17174;
-        if (str2 != null) {
-            sb.append("; samesite=");
-            sb.append(str2);
-        }
-        return sb.toString();
+        return this.f17160;
     }
 }

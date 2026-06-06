@@ -12,14 +12,14 @@ import java.util.List;
 import java.util.concurrent.atomic.AtomicReference;
 import kotlinx.coroutines.flow.AbstractC5321;
 import kotlinx.coroutines.flow.C5266;
-import p007.AbstractC6133;
-import p183.C7760;
-import p183.C7762;
-import p191.C7800;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p183.C7764;
+import p183.C7766;
+import p191.C7804;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.lifecycle.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2386 extends AbstractC2402 {
 
@@ -36,7 +36,7 @@ public final class C2386 extends AbstractC2402 {
     public Lifecycle$State f7018;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C7762 f7019;
+    public C7766 f7019;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final boolean f7020;
@@ -53,7 +53,7 @@ public final class C2386 extends AbstractC2402 {
     public C2386(InterfaceC2388 interfaceC2388, boolean z) {
         new AtomicReference(null);
         this.f7020 = z;
-        this.f7019 = new C7762();
+        this.f7019 = new C7766();
         Lifecycle$State lifecycle$State = Lifecycle$State.INITIALIZED;
         this.f7018 = lifecycle$State;
         this.f7021 = new ArrayList();
@@ -86,7 +86,7 @@ public final class C2386 extends AbstractC2402 {
         m4494();
         this.f7015 = false;
         if (this.f7018 == lifecycle$State3) {
-            this.f7019 = new C7762();
+            this.f7019 = new C7766();
         }
     }
 
@@ -100,21 +100,21 @@ public final class C2386 extends AbstractC2402 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final void m4490(String str) {
         if (this.f7020) {
-            C7800.m13128().f21276.getClass();
+            C7804.m13141().f21278.getClass();
             if (Looper.getMainLooper().getThread() == Thread.currentThread()) {
                 return;
             }
-            C5880.m11228(AbstractC0053.m156("Method ", str, " must be called on the main thread"));
+            C5919.m11251(AbstractC0053.m156("Method ", str, " must be called on the main thread"));
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final Lifecycle$State m4491(InterfaceC2389 interfaceC2389) {
-        HashMap map = this.f7019.f21066;
-        C7760 c7760 = map.containsKey(interfaceC2389) ? ((C7760) map.get(interfaceC2389)).f21059 : null;
-        Lifecycle$State lifecycle$State = c7760 != null ? ((C2387) c7760.f21060).f7025 : null;
+        HashMap map = this.f7019.f21068;
+        C7764 c7764 = map.containsKey(interfaceC2389) ? ((C7764) map.get(interfaceC2389)).f21061 : null;
+        Lifecycle$State lifecycle$State = c7764 != null ? ((C2387) c7764.f21062).f7025 : null;
         ArrayList arrayList = this.f7021;
-        Lifecycle$State lifecycle$State2 = arrayList.isEmpty() ? null : (Lifecycle$State) AbstractC6133.m11555(1, arrayList);
+        Lifecycle$State lifecycle$State2 = arrayList.isEmpty() ? null : (Lifecycle$State) AbstractC6136.m11555(1, arrayList);
         Lifecycle$State lifecycle$State3 = this.f7018;
         lifecycle$State3.getClass();
         if (lifecycle$State == null || lifecycle$State.compareTo(lifecycle$State3) >= 0) {
@@ -128,7 +128,7 @@ public final class C2386 extends AbstractC2402 {
     public final void mo4492(InterfaceC2389 interfaceC2389) {
         interfaceC2389.getClass();
         m4490("removeObserver");
-        this.f7019.mo13074(interfaceC2389);
+        this.f7019.mo13087(interfaceC2389);
     }
 
     @Override // androidx.lifecycle.AbstractC2402
@@ -178,30 +178,30 @@ public final class C2386 extends AbstractC2402 {
         }
         c2387.f7024 = c0020;
         c2387.f7025 = lifecycle$State2;
-        C7762 c7762 = this.f7019;
-        C7760 c7760Mo13075 = c7762.mo13075(interfaceC2389);
-        if (c7760Mo13075 != null) {
-            obj = c7760Mo13075.f21060;
+        C7766 c7766 = this.f7019;
+        C7764 c7764Mo13088 = c7766.mo13088(interfaceC2389);
+        if (c7764Mo13088 != null) {
+            obj = c7764Mo13088.f21062;
         } else {
-            HashMap map2 = c7762.f21066;
-            C7760 c7760 = new C7760(interfaceC2389, c2387);
-            c7762.f21052++;
-            C7760 c77602 = c7762.f21053;
-            if (c77602 == null) {
-                c7762.f21055 = c7760;
-                c7762.f21053 = c7760;
+            HashMap map2 = c7766.f21068;
+            C7764 c7764 = new C7764(interfaceC2389, c2387);
+            c7766.f21054++;
+            C7764 c77642 = c7766.f21055;
+            if (c77642 == null) {
+                c7766.f21057 = c7764;
+                c7766.f21055 = c7764;
             } else {
-                c77602.f21061 = c7760;
-                c7760.f21059 = c77602;
-                c7762.f21053 = c7760;
+                c77642.f21063 = c7764;
+                c7764.f21061 = c77642;
+                c7766.f21055 = c7764;
             }
-            map2.put(interfaceC2389, c7760);
+            map2.put(interfaceC2389, c7764);
         }
         if (((C2387) obj) == null && (interfaceC2388 = (InterfaceC2388) this.f7017.get()) != null) {
             i = (this.f7016 != 0 || this.f7015) ? 1 : 0;
             Lifecycle$State lifecycle$StateM4491 = m4491(interfaceC2389);
             this.f7016++;
-            while (c2387.f7025.compareTo(lifecycle$StateM4491) < 0 && this.f7019.f21066.containsKey(interfaceC2389)) {
+            while (c2387.f7025.compareTo(lifecycle$StateM4491) < 0 && this.f7019.f21068.containsKey(interfaceC2389)) {
                 Lifecycle$State lifecycle$State3 = c2387.f7025;
                 ArrayList arrayList = this.f7021;
                 arrayList.add(lifecycle$State3);

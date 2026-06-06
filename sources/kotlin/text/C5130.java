@@ -2,20 +2,20 @@ package kotlin.text;
 
 import bsh.C2632;
 import java.util.Iterator;
-import p000.AbstractC6084;
-import p048.C6515;
-import p054.InterfaceC6563;
+import p000.AbstractC6087;
+import p048.C6518;
+import p054.InterfaceC6566;
 
 /* JADX INFO: renamed from: kotlin.text.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C5130 implements Iterator, InterfaceC6563 {
+public final class C5130 implements Iterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
     public int f14677;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public C6515 f14678;
+    public C6518 f14678;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public final /* synthetic */ C5129 f14679;
@@ -31,7 +31,7 @@ public final class C5130 implements Iterator, InterfaceC6563 {
 
     public C5130(C5129 c5129) {
         this.f14679 = c5129;
-        int iM11420 = AbstractC6084.m11420(0, 0, c5129.f14676.length());
+        int iM11420 = AbstractC6087.m11420(0, 0, c5129.f14676.length());
         this.f14680 = iM11420;
         this.f14681 = iM11420;
     }
@@ -53,11 +53,11 @@ public final class C5130 implements Iterator, InterfaceC6563 {
             C2632.m5291();
             return null;
         }
-        C6515 c6515 = this.f14678;
-        c6515.getClass();
+        C6518 c6518 = this.f14678;
+        c6518.getClass();
         this.f14678 = null;
         this.f14682 = -1;
-        return c6515;
+        return c6518;
     }
 
     @Override // java.util.Iterator
@@ -125,7 +125,7 @@ public final class C5130 implements Iterator, InterfaceC6563 {
             java.lang.Number r0 = (java.lang.Number) r0
             int r0 = r0.intValue()
             int r2 = r8.f14680
-            飘花落叶言世子兰楪苏哲.飘花落叶言子楪苏世哲兰 r2 = p000.AbstractC6084.m11422(r2, r1)
+            飘花落叶言世子兰楪苏哲.飘花落叶言子楪苏世哲兰 r2 = p000.AbstractC6087.m11422(r2, r1)
             r8.f14678 = r2
             int r1 = r1 + r0
             r8.f14680 = r1

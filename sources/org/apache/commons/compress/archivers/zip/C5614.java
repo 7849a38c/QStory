@@ -6,7 +6,7 @@ import java.nio.charset.CharsetDecoder;
 import java.nio.charset.CodingErrorAction;
 
 /* JADX INFO: renamed from: org.apache.commons.compress.archivers.zip.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C5614 {
 
@@ -19,6 +19,7 @@ public final class C5614 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final Charset f15472;
 
+    /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Removed duplicated region for block: B:9:0x0034  */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -29,7 +30,7 @@ public final class C5614 {
             r3 = this;
             r3.<init>()
             r3.f15472 = r4
-            int r0 = p377.AbstractC8981.f25231
+            int r0 = p377.AbstractC8984.f25233
             if (r4 != 0) goto Ld
             java.nio.charset.Charset r4 = java.nio.charset.Charset.defaultCharset()
         Ld:
@@ -56,7 +57,7 @@ public final class C5614 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final String m10918(byte[] bArr) {
+    public final String m10919(byte[] bArr) {
         CharsetDecoder charsetDecoderReplaceWith;
         boolean z = this.f15471;
         Charset charset = this.f15472;

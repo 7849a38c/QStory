@@ -31,18 +31,18 @@ import kotlin.collections.AbstractC4343;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.reflect.jvm.internal.impl.types.C4870;
-import p052.InterfaceC6554;
-import p116.AbstractC7343;
-import p176.AbstractC7736;
-import p316.C8672;
+import p052.InterfaceC6557;
+import p116.AbstractC7346;
+import p176.AbstractC7740;
+import p316.C8675;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0741 implements InterfaceC0513 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-    public static final C4870 f2102 = AbstractC7343.m12514(new C0753(0), new C0016(21));
+    public static final C4870 f2102 = AbstractC7346.m12513(new C0753(0), new C0016(21));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final InterfaceC1395 f2103;
@@ -193,7 +193,7 @@ public final class C0741 implements InterfaceC0513 {
             goto L4b
         L2b:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L31:
             kotlin.AbstractC5184.m10206(r8)
@@ -245,7 +245,7 @@ public final class C0741 implements InterfaceC0513 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final java.lang.Object mo1239(androidx.compose.foundation.MutatePriority r7, p052.InterfaceC6550 r8, kotlin.coroutines.jvm.internal.ContinuationImpl r9) {
+    public final java.lang.Object mo1239(androidx.compose.foundation.MutatePriority r7, p052.InterfaceC6553 r8, kotlin.coroutines.jvm.internal.ContinuationImpl r9) {
         /*
             r6 = this;
             boolean r0 = r9 instanceof androidx.compose.foundation.lazy.LazyListState$scroll$1
@@ -276,12 +276,12 @@ public final class C0741 implements InterfaceC0513 {
             goto L6b
         L2b:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L31:
             java.lang.Object r7 = r0.L$1
             r8 = r7
-            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r8 = (p052.InterfaceC6550) r8
+            飘花落叶言世子哲楪兰苏.飘花落叶言子楪哲苏兰世 r8 = (p052.InterfaceC6553) r8
             java.lang.Object r7 = r0.L$0
             androidx.compose.foundation.MutatePriority r7 = (androidx.compose.foundation.MutatePriority) r7
             kotlin.AbstractC5184.m10206(r9)
@@ -341,7 +341,7 @@ public final class C0741 implements InterfaceC0513 {
         if (!z && this.f2107) {
             this.f2106 = c0757;
             AbstractC1286 abstractC1286M2221 = AbstractC1274.m2221();
-            InterfaceC6554 interfaceC6554Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
+            InterfaceC6557 interfaceC6557Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
             AbstractC1286 abstractC1286M2233 = AbstractC1274.m2233(abstractC1286M2221);
             try {
                 if (!(((Number) ((AbstractC1347) c0686.f1916.f1199).getValue()).floatValue() == 0.0f) && c0749 != null && c0749.f2161 == c0748.m1550() && i2 == c0748.m1548()) {
@@ -349,7 +349,7 @@ public final class C0741 implements InterfaceC0513 {
                 }
                 return;
             } finally {
-                AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+                AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
             }
         }
         if (z) {
@@ -362,7 +362,7 @@ public final class C0741 implements InterfaceC0513 {
         if (z2) {
             c0748.getClass();
             if (i2 < 0.0f) {
-                AbstractC7736.m13054("scrollOffset should be non-negative");
+                AbstractC7740.m13067("scrollOffset should be non-negative");
             }
             ((AbstractC1346) ((InterfaceC1398) c0748.f2153)).m2423(i2);
         } else {
@@ -375,14 +375,14 @@ public final class C0741 implements InterfaceC0513 {
                 f = 0.0f;
                 j = -1;
             }
-            C8672.m14341(j, "firstVisibleItem:index");
-            C8672.m14341(c07493 != null ? c07493.f2161 : -1L, "lastVisibleItem:index");
+            C8675.m14343(j, "firstVisibleItem:index");
+            C8675.m14343(c07493 != null ? c07493.f2161 : -1L, "lastVisibleItem:index");
             c0748.getClass();
             c0748.f2152 = c0749 != null ? c0749.f2167 : null;
             if (c0748.f2155 || i > 0) {
                 c0748.f2155 = true;
                 if (i2 < f) {
-                    AbstractC7736.m13054("scrollOffset should be non-negative");
+                    AbstractC7740.m13067("scrollOffset should be non-negative");
                 }
                 c0748.m1546(c0749 != null ? c0749.f2161 : 0, i2);
             }

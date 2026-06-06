@@ -17,12 +17,12 @@ import java.util.IdentityHashMap;
 import java.util.Iterator;
 import java.util.List;
 import lin.xposed.hook.javaplugin.C5553;
-import p007.AbstractC6133;
-import p053.AbstractC6557;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p053.AbstractC6560;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.recyclerview.widget.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2493 extends AbstractC2450 {
 
@@ -38,7 +38,7 @@ public final class C2493 extends AbstractC2450 {
         }
         boolean z = ((ConcatAdapter$Config$StableIdMode) this.f7464.f7463) != ConcatAdapter$Config$StableIdMode.NO_STABLE_IDS;
         if (this.f7297.m4804()) {
-            C5880.m11233("Cannot change whether this adapter has stable IDs while the adapter has registered observers.");
+            C5919.m11250("Cannot change whether this adapter has stable IDs while the adapter has registered observers.");
             throw null;
         }
         this.f7296 = z;
@@ -127,7 +127,7 @@ public final class C2493 extends AbstractC2450 {
             throw new IndexOutOfBoundsException("Index must be between 0 and " + arrayList.size() + ". Given:" + size);
         }
         if (((ConcatAdapter$Config$StableIdMode) c2492.f7463) != ConcatAdapter$Config$StableIdMode.NO_STABLE_IDS) {
-            AbstractC6557.m12020("All sub adapters must have stable ids when stable id mode is ISOLATED_STABLE_IDS or SHARED_STABLE_IDS", abstractC2450.f7296);
+            AbstractC6560.m12019("All sub adapters must have stable ids when stable id mode is ISOLATED_STABLE_IDS or SHARED_STABLE_IDS", abstractC2450.f7296);
         } else if (abstractC2450.f7296) {
             Log.w("ConcatAdapter", "Stable ids in the adapter will be ignored as the ConcatAdapter is configured not to have stable ids");
         }
@@ -191,7 +191,7 @@ public final class C2493 extends AbstractC2450 {
     public final AbstractC2484 mo4788(int i, ViewGroup viewGroup) {
         C2461 c2461 = (C2461) ((SparseArray) ((C0107) this.f7464.f7460).f315).get(i);
         if (c2461 == null) {
-            C5880.m11230(AbstractC6133.m11556(i, "Cannot find the wrapper for global view type "));
+            C5919.m11249(AbstractC6136.m11556(i, "Cannot find the wrapper for global view type "));
             return null;
         }
         C0325 c0325 = c2461.f7333;
@@ -217,7 +217,7 @@ public final class C2493 extends AbstractC2450 {
         IdentityHashMap identityHashMap = (IdentityHashMap) c2492.f7457;
         C2461 c2461 = (C2461) identityHashMap.get(abstractC2484);
         if (c2461 == null) {
-            C5553.m10829("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", c2492);
+            C5553.m10830("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", c2492);
         } else {
             c2461.f7331.mo4790(abstractC2484);
             identityHashMap.remove(abstractC2484);
@@ -231,7 +231,7 @@ public final class C2493 extends AbstractC2450 {
         IdentityHashMap identityHashMap = (IdentityHashMap) c2492.f7457;
         C2461 c2461 = (C2461) identityHashMap.get(abstractC2484);
         if (c2461 == null) {
-            C5553.m10829("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", c2492);
+            C5553.m10830("Cannot find wrapper for ", abstractC2484, ", seems like it is not bound by this adapter: ", c2492);
             return false;
         }
         boolean zMo4791 = c2461.f7331.mo4791(abstractC2484);

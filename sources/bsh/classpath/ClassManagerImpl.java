@@ -15,10 +15,10 @@ import java.net.URL;
 import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.concurrent.ConcurrentHashMap;
-import p007.AbstractC6133;
-import p138.C7525;
+import p007.AbstractC6136;
+import p138.C7528;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ClassManagerImpl extends C2659 {
 
@@ -122,7 +122,7 @@ public class ClassManagerImpl extends C2659 {
             } catch (ClassNotFoundException unused5) {
             } catch (NoClassDefFoundError e2) {
                 PrintStream printStream = System.err;
-                StringBuilder sbM11550 = AbstractC6133.m11550("The class named '", str, "' could not be found, either because it no longer exists or it is not contained in the class file of the same name. Caused by: ");
+                StringBuilder sbM11550 = AbstractC6136.m11550("The class named '", str, "' could not be found, either because it no longer exists or it is not contained in the class file of the same name. Caused by: ");
                 sbM11550.append(e2.getMessage());
                 printStream.println(sbM11550.toString());
             }
@@ -180,7 +180,7 @@ public class ClassManagerImpl extends C2659 {
         if (classLoader == null) {
             classLoader = getClass().getClassLoader();
         }
-        this.f7961 = new C7525(classLoader);
+        this.f7961 = new C7528(classLoader);
         mo5088();
     }
 

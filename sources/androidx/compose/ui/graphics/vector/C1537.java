@@ -11,11 +11,11 @@ import androidx.compose.ui.graphics.drawscope.InterfaceC1504;
 import androidx.compose.ui.graphics.painter.AbstractC1528;
 import androidx.compose.ui.unit.LayoutDirection;
 import kotlin.C5175;
-import p052.InterfaceC6539;
-import p112.C7322;
+import p052.InterfaceC6542;
+import p112.C7325;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1537 extends AbstractC1528 {
 
@@ -32,14 +32,14 @@ public final class C1537 extends AbstractC1528 {
     public C1607 f4467;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final InterfaceC1395 f4463 = AbstractC1367.m2465(new C7322(0));
+    public final InterfaceC1395 f4463 = AbstractC1367.m2465(new C7325(0));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
     public final InterfaceC1395 f4462 = AbstractC1367.m2465(Boolean.FALSE);
 
     public C1537(C1546 c1546) {
         C1531 c1531 = new C1531(c1546);
-        c1531.f4443 = new InterfaceC6539() { // from class: androidx.compose.ui.graphics.vector.VectorPainter$vector$1$1
+        c1531.f4443 = new InterfaceC6542() { // from class: androidx.compose.ui.graphics.vector.VectorPainter$vector$1$1
             {
                 super(0);
             }
@@ -49,7 +49,7 @@ public final class C1537 extends AbstractC1528 {
                 ((AbstractC1347) this.this$0.f4464).setValue(C5175.f14739);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m2806invoke();
                 return C5175.f14739;
@@ -89,7 +89,7 @@ public final class C1537 extends AbstractC1528 {
     @Override // androidx.compose.ui.graphics.painter.AbstractC1528
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
     public final long mo2798() {
-        return ((C7322) ((AbstractC1347) this.f4463).getValue()).f19531;
+        return ((C7325) ((AbstractC1347) this.f4463).getValue()).f19532;
     }
 
     @Override // androidx.compose.ui.graphics.painter.AbstractC1528

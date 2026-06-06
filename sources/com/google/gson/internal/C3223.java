@@ -3,14 +3,14 @@ package com.google.gson.internal;
 import com.bumptech.glide.AbstractC3056;
 import de.robv.android.xposed.XC_MethodHook;
 import java.util.ArrayList;
-import p010.AbstractC6154;
-import p026.InterfaceC6290;
-import p032.AbstractC6313;
+import p010.AbstractC6157;
+import p026.InterfaceC6294;
+import p032.AbstractC6317;
 
 /* JADX INFO: renamed from: com.google.gson.internal.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC6290 {
+public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC6294 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ Class f10876;
@@ -30,7 +30,7 @@ public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC62
         }
     }
 
-    @Override // p026.InterfaceC6290
+    @Override // p026.InterfaceC6294
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public void mo1469(XC_MethodHook.MethodHookParam methodHookParam) {
         Object obj;
@@ -52,12 +52,12 @@ public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC62
         }
         if (obj != null) {
             try {
-                String strM6668 = AbstractC3056.m6668(-3540513157240082099L);
+                String strM6668 = AbstractC3056.m6668(-3937565801616508327L);
                 Class cls = Integer.TYPE;
-                int iIntValue = ((Integer) AbstractC6313.m11826(cls, strM6668, obj)).intValue();
-                int iIntValue2 = ((Integer) AbstractC6313.m11826(cls, AbstractC3056.m6668(-3540513118585376435L), obj)).intValue();
+                int iIntValue = ((Integer) AbstractC6317.m11831(cls, strM6668, obj)).intValue();
+                int iIntValue2 = ((Integer) AbstractC6317.m11831(cls, AbstractC3056.m6668(-3937565702832260519L), obj)).intValue();
                 if (iIntValue == 2 && iIntValue2 == 1) {
-                    AbstractC6154.m11573(AbstractC3056.m6668(-3540511254569569971L), AbstractC3056.m6668(-3540511276044406451L));
+                    AbstractC6157.m11573(AbstractC3056.m6668(-3937565488083895719L), AbstractC3056.m6668(-3937565500968797607L));
                     methodHookParam.setResult((Object) null);
                     return;
                 }
@@ -65,8 +65,8 @@ public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC62
             }
         }
         String strValueOf = String.valueOf(methodHookParam.args[1]);
-        if (strValueOf.contains(AbstractC3056.m6668(-3540511168670224051L))) {
-            AbstractC6154.m11573(strValueOf, AbstractC3056.m6668(-3540511276044406451L));
+        if (strValueOf.contains(AbstractC3056.m6668(-3937565470904026535L))) {
+            AbstractC6157.m11573(strValueOf, AbstractC3056.m6668(-3937565500968797607L));
             methodHookParam.setResult((Object) null);
             return;
         }
@@ -74,13 +74,13 @@ public final /* synthetic */ class C3223 implements InterfaceC3237, InterfaceC62
             return;
         }
         try {
-            ArrayList arrayList = (ArrayList) AbstractC6313.m11826(ArrayList.class, AbstractC3056.m6668(-3540513088520605363L), obj);
+            ArrayList arrayList = (ArrayList) AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937565732897031591L), obj);
             if (arrayList == null) {
                 return;
             }
             for (Object obj2 : arrayList) {
-                if (obj2 != null && (str = (String) AbstractC6313.m11826(String.class, AbstractC3056.m6668(-3540513019801128627L), obj2)) != null && str.contains(AbstractC3056.m6668(-3540512985441390259L))) {
-                    AbstractC6154.m11573(AbstractC3056.m6668(-3540511099950747315L), AbstractC3056.m6668(-3540511276044406451L));
+                if (obj2 != null && (str = (String) AbstractC6317.m11831(String.class, AbstractC3056.m6668(-3937565664177554855L), obj2)) != null && str.contains(AbstractC3056.m6668(-3937565561098339751L))) {
+                    AbstractC6157.m11573(AbstractC3056.m6668(-3937565402184549799L), AbstractC3056.m6668(-3937565500968797607L));
                     methodHookParam.setResult((Object) null);
                     return;
                 }

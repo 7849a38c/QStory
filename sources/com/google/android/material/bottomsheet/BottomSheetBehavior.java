@@ -48,22 +48,22 @@ import java.util.HashMap;
 import java.util.Iterator;
 import java.util.WeakHashMap;
 import net.bytebuddy.jar.asm.Opcodes;
-import p007.AbstractC6133;
-import p155.C7605;
-import p169.C7712;
-import p175.AbstractC7734;
-import p201.AbstractC7871;
-import p201.C7868;
-import p253.AbstractC8186;
-import p303.C8618;
-import p305.C8645;
+import p007.AbstractC6136;
+import p155.C7609;
+import p169.C7716;
+import p175.AbstractC7738;
+import p201.AbstractC7875;
+import p201.C7872;
+import p253.AbstractC8189;
+import p303.C8621;
 import p305.C8648;
-import p314.AbstractC8666;
-import top.suzhelan.qstory.hook.item.C5880;
+import p305.C8651;
+import p314.AbstractC8669;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
+public class BottomSheetBehavior<V extends View> extends AbstractC7875 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public final float f10015;
@@ -75,7 +75,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
     public boolean f10017;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
-    public C7712 f10018;
+    public C7716 f10018;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
     public boolean f10019;
@@ -114,7 +114,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
     public boolean f10030;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public final C8645 f10031;
+    public final C8648 f10031;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
     public final boolean f10032;
@@ -207,7 +207,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
     public final int f10061;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final C8648 f10062;
+    public final C8651 f10062;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世兰哲楪, reason: contains not printable characters */
     public final SparseIntArray f10063;
@@ -280,21 +280,21 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10070 = new Rect();
         this.f10069 = new C3793(this, 2);
         this.f10061 = context.getResources().getDimensionPixelSize(R.dimen.mtrl_min_touch_target_size);
-        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8666.f24435);
+        TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC8669.f24437);
         if (typedArrayObtainStyledAttributes.hasValue(3)) {
-            this.f10059 = AbstractC8186.m13677(context, typedArrayObtainStyledAttributes, 3);
+            this.f10059 = AbstractC8189.m13678(context, typedArrayObtainStyledAttributes, 3);
         }
         if (typedArrayObtainStyledAttributes.hasValue(24)) {
-            this.f10031 = C8645.m14301(context, attributeSet, R.attr.bottomSheetStyle, R.style.Widget_Design_BottomSheet_Modal).m14299();
+            this.f10031 = C8648.m14303(context, attributeSet, R.attr.bottomSheetStyle, R.style.Widget_Design_BottomSheet_Modal).m14301();
         }
-        C8645 c8645 = this.f10031;
-        if (c8645 != null) {
-            C8648 c8648 = new C8648(c8645);
-            this.f10062 = c8648;
-            c8648.m14318(context);
+        C8648 c8648 = this.f10031;
+        if (c8648 != null) {
+            C8651 c8651 = new C8651(c8648);
+            this.f10062 = c8651;
+            c8651.m14320(context);
             ColorStateList colorStateList = this.f10059;
             if (colorStateList != null) {
-                this.f10062.m14321(colorStateList);
+                this.f10062.m14323(colorStateList);
             } else {
                 TypedValue typedValue = new TypedValue();
                 context.getTheme().resolveAttribute(android.R.attr.colorBackground, typedValue, true);
@@ -343,7 +343,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10044 = typedArrayObtainStyledAttributes.getInt(13, 0);
         float f = typedArrayObtainStyledAttributes.getFloat(9, 0.5f);
         if (f <= 0.0f || f >= 1.0f) {
-            C5880.m11230("ratio must be a float value between 0 and 1");
+            C5919.m11249("ratio must be a float value between 0 and 1");
             throw null;
         }
         this.f10036 = f;
@@ -354,7 +354,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         if (typedValuePeekValue2 == null || typedValuePeekValue2.type != 16) {
             int dimensionPixelOffset = typedArrayObtainStyledAttributes.getDimensionPixelOffset(7, 0);
             if (dimensionPixelOffset < 0) {
-                C5880.m11230("offset must be greater than or equal to 0");
+                C5919.m11249("offset must be greater than or equal to 0");
                 throw null;
             }
             this.f10027 = dimensionPixelOffset;
@@ -362,7 +362,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         } else {
             int i2 = typedValuePeekValue2.data;
             if (i2 < 0) {
-                C5880.m11230("offset must be greater than or equal to 0");
+                C5919.m11249("offset must be greater than or equal to 0");
                 throw null;
             }
             this.f10027 = i2;
@@ -536,7 +536,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         if (i == 6) {
             return this.f10037;
         }
-        C5880.m11230(AbstractC6133.m11556(i, "Invalid state to get top offset: "));
+        C5919.m11249(AbstractC6136.m11556(i, "Invalid state to get top offset: "));
         return 0;
     }
 
@@ -550,12 +550,12 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
     public final void m7033(int i, boolean z) {
-        C8648 c8648;
+        C8651 c8651;
         if (i == 2) {
             return;
         }
         boolean z2 = this.f10022 == 3 && (this.f10032 || m7030());
-        if (this.f10030 == z2 || (c8648 = this.f10062) == null) {
+        if (this.f10030 == z2 || (c8651 = this.f10062) == null) {
             return;
         }
         this.f10030 = z2;
@@ -564,13 +564,13 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
             if (valueAnimator != null && valueAnimator.isRunning()) {
                 valueAnimator.cancel();
             }
-            c8648.m14313(this.f10030 ? m7041() : 1.0f);
+            c8651.m14315(this.f10030 ? m7041() : 1.0f);
             return;
         }
         if (valueAnimator.isRunning()) {
             valueAnimator.reverse();
         } else {
-            valueAnimator.setFloatValues(c8648.f24331.f24299, z2 ? m7041() : 1.0f);
+            valueAnimator.setFloatValues(c8651.f24333.f24301, z2 ? m7041() : 1.0f);
             valueAnimator.start();
         }
     }
@@ -615,7 +615,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         if (this.f10033) {
             int i4 = 5;
             if (this.f10022 != 5) {
-                AbstractC2270.m4229(view, C7605.f20643, new C0107(this, i4, 13));
+                AbstractC2270.m4229(view, C7609.f20645, new C0107(this, i4, 13));
             }
         }
         int i5 = this.f10022;
@@ -642,8 +642,8 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
     public final void m7035(View view, int i, boolean z) {
         int iM7031 = m7031(i);
-        C7712 c7712 = this.f10018;
-        if (c7712 == null || (!z ? c7712.m12985(view, view.getLeft(), iM7031) : c7712.m12981(view.getLeft(), iM7031))) {
+        C7716 c7716 = this.f10018;
+        if (c7716 == null || (!z ? c7716.m12998(view, view.getLeft(), iM7031) : c7716.m12994(view.getLeft(), iM7031))) {
             m7037(i);
             return;
         }
@@ -718,7 +718,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
 
     /* JADX WARN: Removed duplicated region for block: B:45:0x00bc  */
     /* JADX WARN: Removed duplicated region for block: B:78:0x0124  */
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -732,16 +732,16 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.bottomsheet.BottomSheetBehavior.mo7020(androidx.coordinatorlayout.widget.CoordinatorLayout, android.view.View, android.view.MotionEvent):boolean");
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public final void mo7039() {
         this.f10077 = null;
         this.f10018 = null;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void mo7040(C7868 c7868) {
+    public final void mo7040(C7872 c7872) {
         this.f10077 = null;
         this.f10018 = null;
     }
@@ -772,7 +772,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
             if (r5 == 0) goto L77
             android.view.WindowInsets r5 = r2.getRootWindowInsets()
             if (r5 == 0) goto L77
-            float r2 = r1.m14326()
+            float r2 = r1.m14328()
             android.view.RoundedCorner r3 = androidx.core.view.AbstractC2243.m4182(r5)
             if (r3 == 0) goto L42
             int r3 = androidx.core.view.AbstractC2243.m4171(r3)
@@ -786,18 +786,18 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         L42:
             r3 = r0
         L43:
-            float[] r2 = r1.f24305
+            float[] r2 = r1.f24307
             if (r2 == 0) goto L4b
             r1 = 0
             r1 = r2[r1]
             goto L5d
         L4b:
-            飘花落叶言楪苏兰世子哲.飘花落叶言子楪苏世兰哲 r2 = r1.f24331
-            飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲世兰苏 r2 = r2.f24290
-            飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲苏兰世 r2 = r2.mo14271()
-            飘花落叶言楪苏兰世子哲.飘花落叶言子楪世哲兰苏 r2 = r2.f24273
-            android.graphics.RectF r1 = r1.m14325()
-            float r1 = r2.mo14292(r1)
+            飘花落叶言楪苏兰世子哲.飘花落叶言子楪苏世兰哲 r2 = r1.f24333
+            飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲世兰苏 r2 = r2.f24292
+            飘花落叶言楪苏兰世子哲.飘花落叶言子楪哲苏兰世 r2 = r2.mo14273()
+            飘花落叶言楪苏兰世子哲.飘花落叶言子楪世哲兰苏 r2 = r2.f24275
+            android.graphics.RectF r1 = r1.m14327()
+            float r1 = r2.mo14294(r1)
         L5d:
             android.view.RoundedCorner r5 = androidx.core.view.AbstractC2243.m4172(r5)
             if (r5 == 0) goto L72
@@ -866,14 +866,14 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         }
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏 */
     public final Parcelable mo7001(View view) {
         AbsSavedState absSavedState = View.BaseSavedState.EMPTY_STATE;
         return new SavedState(this);
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰 */
     public final void mo7002(View view, Parcelable parcelable) {
         SavedState savedState = (SavedState) parcelable;
@@ -900,7 +900,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         }
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏 */
     public final boolean mo7021(View view, MotionEvent motionEvent) {
         if (!view.isShown()) {
@@ -911,10 +911,10 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         if (i == 1 && actionMasked == 0) {
             return true;
         }
-        C7712 c7712 = this.f10018;
+        C7716 c7716 = this.f10018;
         boolean z = this.f10023;
-        if (c7712 != null && (z || i == 1)) {
-            c7712.m12990(motionEvent);
+        if (c7716 != null && (z || i == 1)) {
+            c7716.m13003(motionEvent);
         }
         if (actionMasked == 0) {
             this.f10068 = -1;
@@ -932,9 +932,9 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10076.addMovement(motionEvent);
         if (this.f10018 != null && ((z || this.f10022 == 1) && actionMasked == 2 && !this.f10017)) {
             float fAbs = Math.abs(this.f10067 - motionEvent.getY());
-            C7712 c77122 = this.f10018;
-            if (fAbs > c77122.f20938) {
-                c77122.m12979(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
+            C7716 c77162 = this.f10018;
+            if (fAbs > c77162.f20940) {
+                c77162.m12992(view, motionEvent.getPointerId(motionEvent.getActionIndex()));
             }
         }
         return !this.f10017;
@@ -942,7 +942,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final int m7045(View view, int i, int i2) {
-        int iM12807;
+        int iM12820;
         String string = view.getResources().getString(i);
         C0107 c0107 = new C0107(this, i2, 13);
         ArrayList arrayListM4236 = AbstractC2270.m4236(view);
@@ -959,38 +959,38 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
                     int i6 = iArr[i4];
                     boolean z = true;
                     for (int i7 = 0; i7 < arrayListM4236.size(); i7++) {
-                        z &= ((C7605) arrayListM4236.get(i7)).m12807() != i6;
+                        z &= ((C7609) arrayListM4236.get(i7)).m12820() != i6;
                     }
                     if (z) {
                         i5 = i6;
                     }
                     i4++;
                 }
-                iM12807 = i5;
+                iM12820 = i5;
             } else {
-                if (TextUtils.equals(string, ((AccessibilityNodeInfo.AccessibilityAction) ((C7605) arrayListM4236.get(i3)).f20650).getLabel())) {
-                    iM12807 = ((C7605) arrayListM4236.get(i3)).m12807();
+                if (TextUtils.equals(string, ((AccessibilityNodeInfo.AccessibilityAction) ((C7609) arrayListM4236.get(i3)).f20652).getLabel())) {
+                    iM12820 = ((C7609) arrayListM4236.get(i3)).m12820();
                     break;
                 }
                 i3++;
             }
         }
-        if (iM12807 != -1) {
-            C7605 c7605 = new C7605(null, iM12807, string, c0107, null);
+        if (iM12820 != -1) {
+            C7609 c7609 = new C7609(null, iM12820, string, c0107, null);
             View.AccessibilityDelegate accessibilityDelegateM4224 = AbstractC2270.m4224(view);
             C2246 c2246 = accessibilityDelegateM4224 == null ? null : accessibilityDelegateM4224 instanceof C2247 ? ((C2247) accessibilityDelegateM4224).f6547 : new C2246(accessibilityDelegateM4224);
             if (c2246 == null) {
                 c2246 = new C2246();
             }
             AbstractC2270.m4234(view, c2246);
-            AbstractC2270.m4238(view, c7605.m12807());
-            AbstractC2270.m4236(view).add(c7605);
+            AbstractC2270.m4238(view, c7609.m12820());
+            AbstractC2270.m4236(view).add(c7609);
             AbstractC2270.m4239(view, 0);
         }
-        return iM12807;
+        return iM12820;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰 */
     public final boolean mo7003(View view, int i, int i2) {
         this.f10020 = 0;
@@ -1001,7 +1001,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
     /* JADX WARN: Removed duplicated region for block: B:28:0x0051  */
     /* JADX WARN: Removed duplicated region for block: B:45:0x0093  */
     /* JADX WARN: Removed duplicated region for block: B:48:0x00aa  */
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世 */
     /*
         Code decompiled incorrectly, please refer to instructions dump.
@@ -1111,7 +1111,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         throw new UnsupportedOperationException("Method not decompiled: com.google.android.material.bottomsheet.BottomSheetBehavior.mo7004(android.view.View, android.view.View, int):void");
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
     public final boolean mo7005(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3) {
         ViewGroup.MarginLayoutParams marginLayoutParams = (ViewGroup.MarginLayoutParams) view.getLayoutParams();
@@ -1119,7 +1119,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         return true;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
     public final boolean mo7006(CoordinatorLayout coordinatorLayout, View view, int i) {
         if (coordinatorLayout.getFitsSystemWindows() && !view.getFitsSystemWindows()) {
@@ -1148,24 +1148,24 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
                     view.addOnAttachStateChangeListener(new ViewOnAttachStateChangeListenerC3156());
                 }
             }
-            AbstractC2270.m4232(view, new C8618(view));
+            AbstractC2270.m4232(view, new C8621(view));
             this.f10077 = new WeakReference(view);
             new PathInterpolator(0.1f, 0.1f, 0.0f, 1.0f);
             Context context = view.getContext();
-            AbstractC7734.m13011(context, R.attr.motionDurationMedium2, 300);
-            AbstractC7734.m13011(context, R.attr.motionDurationShort3, 150);
-            AbstractC7734.m13011(context, R.attr.motionDurationShort2, 100);
+            AbstractC7738.m13024(context, R.attr.motionDurationMedium2, 300);
+            AbstractC7738.m13024(context, R.attr.motionDurationShort3, 150);
+            AbstractC7738.m13024(context, R.attr.motionDurationShort2, 100);
             Resources resources = view.getResources();
             resources.getDimension(R.dimen.m3_back_progress_bottom_container_max_scale_x_distance);
             resources.getDimension(R.dimen.m3_back_progress_bottom_container_max_scale_y_distance);
-            C8648 c8648 = this.f10062;
-            if (c8648 != null) {
-                view.setBackground(c8648);
+            C8651 c8651 = this.f10062;
+            if (c8651 != null) {
+                view.setBackground(c8651);
                 float elevation = this.f10034;
                 if (elevation == -1.0f) {
                     elevation = view.getElevation();
                 }
-                c8648.m14320(elevation);
+                c8651.m14322(elevation);
             } else {
                 ColorStateList colorStateList = this.f10059;
                 if (colorStateList != null) {
@@ -1178,7 +1178,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
             }
         }
         if (this.f10018 == null) {
-            this.f10018 = new C7712(coordinatorLayout.getContext(), coordinatorLayout, this.f10069);
+            this.f10018 = new C7716(coordinatorLayout.getContext(), coordinatorLayout, this.f10069);
         }
         int top2 = view.getTop();
         coordinatorLayout.m3929(view, i);
@@ -1247,7 +1247,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         return false;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世 */
     public final boolean mo7013(CoordinatorLayout coordinatorLayout, View view, Rect rect) {
         if (!this.f10021 || view.isInTouchMode()) {
@@ -1262,7 +1262,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
             WeakHashMap weakHashMap = AbstractC2270.f6593;
             C2225 c2225M3983 = AbstractC2189.m3983(view);
             if (c2225M3983 != null) {
-                rect2.bottom -= c2225M3983.f6520.mo4042(519).f20810;
+                rect2.bottom -= c2225M3983.f6520.mo4042(519).f20812;
             }
             if (rect.top >= rect2.top && rect.bottom <= rect2.bottom) {
                 return false;
@@ -1272,7 +1272,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         return true;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
     public final boolean mo7046(View view) {
         Iterator it = this.f10078.iterator();
@@ -1290,7 +1290,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         return false;
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世 */
     public final void mo7008(CoordinatorLayout coordinatorLayout, View view, View view2, int i, int i2, int[] iArr, int i3) {
         boolean zM7029;
@@ -1351,7 +1351,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends androidx.customview.view.AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C3090();
 
@@ -1422,7 +1422,7 @@ public class BottomSheetBehavior<V extends View> extends AbstractC7871 {
         this.f10069 = new C3793(this, 2);
     }
 
-    @Override // p201.AbstractC7871
+    @Override // p201.AbstractC7875
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final void mo7007(CoordinatorLayout coordinatorLayout, View view, int i, int i2, int i3, int[] iArr) {
     }

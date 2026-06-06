@@ -1,25 +1,55 @@
 package p056;
 
-import kotlin.jvm.internal.AbstractC4395;
-import p087.AbstractC7069;
-import p088.AbstractC7164;
-import p088.AbstractC7172;
-import p088.C7148;
+import kotlin.jvm.internal.AbstractC4394;
+import p087.AbstractC7143;
 import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪哲世兰子苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子楪兰苏哲.飘花落叶言楪兰苏哲子世, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6775 extends AbstractC7069 {
+@InterfaceC7180
+public final class C6775 {
+    public static final C6772 Companion = new C6772();
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final C6775 f18219 = new C6775(AbstractC4395.f12971.mo8927(InterfaceC6779.class));
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final Boolean f18217;
 
-    @Override // p087.AbstractC7069
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
-    public final InterfaceC7180 mo12047(AbstractC7172 abstractC7172) {
-        abstractC7172.getClass();
-        C7148 c7148M12403 = AbstractC7164.m12403(abstractC7172);
-        return c7148M12403.containsKey("text") ? C6576.Companion.serializer() : c7148M12403.containsKey("blob") ? C6682.Companion.serializer() : C6594.Companion.serializer();
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final Boolean f18218;
+
+    public /* synthetic */ C6775(int i, Boolean bool, Boolean bool2) {
+        if (3 != (i & 3)) {
+            AbstractC7143.m12393(i, 3, C6773.f18215.getDescriptor());
+            throw null;
+        }
+        this.f18218 = bool;
+        this.f18217 = bool2;
+    }
+
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (!(obj instanceof C6775)) {
+            return false;
+        }
+        C6775 c6775 = (C6775) obj;
+        return AbstractC4394.m8917(this.f18218, c6775.f18218) && AbstractC4394.m8917(this.f18217, c6775.f18217);
+    }
+
+    public final int hashCode() {
+        Boolean bool = this.f18218;
+        int iHashCode = (bool == null ? 0 : bool.hashCode()) * 31;
+        Boolean bool2 = this.f18217;
+        return iHashCode + (bool2 != null ? bool2.hashCode() : 0);
+    }
+
+    public final String toString() {
+        return "Resources(subscribe=" + this.f18218 + ", listChanged=" + this.f18217 + ')';
+    }
+
+    public C6775() {
+        this.f18218 = null;
+        this.f18217 = null;
     }
 }

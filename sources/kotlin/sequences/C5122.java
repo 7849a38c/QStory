@@ -9,16 +9,16 @@ import kotlin.io.C4379;
 import kotlin.reflect.jvm.internal.C5029;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4480;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
-import p052.InterfaceC6539;
-import p052.InterfaceC6554;
-import p054.InterfaceC6563;
-import p122.C7392;
-import p253.AbstractC8186;
+import p052.InterfaceC6542;
+import p052.InterfaceC6557;
+import p054.InterfaceC6566;
+import p122.C7395;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.sequences.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public class C5122 implements Iterator, InterfaceC6563 {
+public class C5122 implements Iterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
     public final Object f14658;
@@ -95,7 +95,7 @@ public class C5122 implements Iterator, InterfaceC6563 {
                 if (i2 >= 0) {
                     return c5029.invoke(Integer.valueOf(i2), ((Iterator) this.f14660).next());
                 }
-                AbstractC8186.m13661();
+                AbstractC8189.m13662();
                 throw null;
             default:
                 if (hasNext()) {
@@ -105,7 +105,7 @@ public class C5122 implements Iterator, InterfaceC6563 {
                     if (obj5 == null) {
                         throw new ConcurrentModificationException("Hash code of an element (" + obj2 + ") has changed after it was added to the persistent set.");
                     }
-                    this.f14660 = ((C7392) obj5).f20055;
+                    this.f14660 = ((C7395) obj5).f20056;
                 } else {
                     C2632.m5291();
                 }
@@ -149,12 +149,12 @@ public class C5122 implements Iterator, InterfaceC6563 {
         int i = this.f14659;
         C4379 c4379 = (C4379) this.f14658;
         if (i == -2) {
-            objInvoke = ((InterfaceC6539) c4379.f12956).invoke();
+            objInvoke = ((InterfaceC6542) c4379.f12956).invoke();
         } else {
-            InterfaceC6554 interfaceC6554 = (InterfaceC6554) c4379.f12955;
+            InterfaceC6557 interfaceC6557 = (InterfaceC6557) c4379.f12955;
             Object obj = this.f14660;
             obj.getClass();
-            objInvoke = interfaceC6554.invoke(obj);
+            objInvoke = interfaceC6557.invoke(obj);
         }
         this.f14660 = objInvoke;
         this.f14659 = objInvoke == null ? 0 : 1;

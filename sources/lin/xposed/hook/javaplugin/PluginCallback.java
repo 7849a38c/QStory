@@ -7,9 +7,9 @@ import lin.xposed.hook.javaplugin.controller.PluginLoader;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.util.PluginSendMsgTool;
 import lin.xposed.hook.util.qq.QQEnvTool;
-import p333.AbstractC8798;
+import p333.AbstractC8802;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginCallback {
     private static void invokeToPluginMethodMenuCallback(PluginLoader pluginLoader, String str) {
@@ -17,13 +17,13 @@ public class PluginCallback {
         String currentFriendUin = PluginSendMsgTool.getCurrentFriendUin();
         String currentGroupUin = PluginSendMsgTool.getCurrentGroupUin();
         if (chatType == 1) {
-            PluginManager.invokeToPluginMethod(pluginLoader, str, AbstractC3056.m6668(-3540498958078201523L), currentFriendUin, Integer.valueOf(chatType));
+            PluginManager.invokeToPluginMethod(pluginLoader, str, AbstractC3056.m6668(-3937561979095614887L), currentFriendUin, Integer.valueOf(chatType));
         }
         if (chatType == 2) {
-            PluginManager.invokeToPluginMethod(pluginLoader, str, currentGroupUin, AbstractC3056.m6668(-3540498958078201523L), Integer.valueOf(chatType));
+            PluginManager.invokeToPluginMethod(pluginLoader, str, currentGroupUin, AbstractC3056.m6668(-3937561979095614887L), Integer.valueOf(chatType));
         }
         if (chatType == 100) {
-            PluginManager.invokeToPluginMethod(pluginLoader, str, AbstractC3056.m6668(-3540498958078201523L), QQEnvTool.getUinFromUid(currentGroupUin), Integer.valueOf(chatType));
+            PluginManager.invokeToPluginMethod(pluginLoader, str, AbstractC3056.m6668(-3937561979095614887L), QQEnvTool.getUinFromUid(currentGroupUin), Integer.valueOf(chatType));
         }
         if (chatType != 1 && chatType != 100) {
             currentFriendUin = currentGroupUin;
@@ -32,24 +32,24 @@ public class PluginCallback {
     }
 
     public static void onCallbackOnRawMsg(Object obj) {
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491669518700211L), obj);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620120067900839L), obj);
     }
 
     public static void onClickFloatingWindow() {
         int chatType = PluginSendMsgTool.getChatType();
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491330216283827L), Integer.valueOf(chatType), (chatType == 1 || chatType == 100) ? PluginSendMsgTool.getCurrentFriendUin() : PluginSendMsgTool.getCurrentGroupUin());
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620321931363751L), Integer.valueOf(chatType), (chatType == 1 || chatType == 100) ? PluginSendMsgTool.getCurrentFriendUin() : PluginSendMsgTool.getCurrentGroupUin());
     }
 
     public static void onCreateMenu(PluginLoader pluginLoader, MessageData messageData) {
-        PluginManager.invokeToPluginMethodAndGetInvokeResult(pluginLoader, AbstractC3056.m6668(-3540491497720008371L), messageData);
+        PluginManager.invokeToPluginMethodAndGetInvokeResult(pluginLoader, AbstractC3056.m6668(-3937620016988685735L), messageData);
     }
 
     public static void onJoinTroop(String str, String str2, String str3) {
-        if (AbstractC8798.m14448(str2)) {
-            AbstractC8798.m14447(str, str2, AbstractC3056.m6668(-3540491755418046131L));
+        if (AbstractC8802.m14452(str2)) {
+            AbstractC8802.m14451(str, str2, AbstractC3056.m6668(-3937620205967246759L));
         }
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491725353275059L), str, str2, 2);
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491725353275059L), str, str2, str3, 2);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620236032017831L), str, str2, 2);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620236032017831L), str, str2, str3, 2);
     }
 
     public static void onMenuCallback(PluginLoader pluginLoader, String str) {
@@ -65,10 +65,10 @@ public class PluginCallback {
     }
 
     public static void onMessage(MessageData messageData) {
-        if (AbstractC8798.m14448(messageData.UserUin)) {
-            AbstractC8798.m14447(messageData.GroupUin, messageData.UserUin, AbstractC3056.m6668(-3540491506309942963L));
+        if (AbstractC8802.m14452(messageData.UserUin)) {
+            AbstractC8802.m14451(messageData.GroupUin, messageData.UserUin, AbstractC3056.m6668(-3937620025578620327L));
         }
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491506309942963L), messageData);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620025578620327L), messageData);
     }
 
     public static void onMsgMenuCallback(PluginLoader pluginLoader, String str, MessageData messageData) {
@@ -80,13 +80,13 @@ public class PluginCallback {
     }
 
     public static void onMsgRetract(MessageData messageData) {
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491974461378227L), messageData);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937619935384307111L), messageData);
     }
 
     public static String onSendMsg(String str, String str2, int i) {
         Iterator<PluginLoader> it = PluginManager.getAllRunningPluginLoader().iterator();
         while (it.hasNext()) {
-            String str3 = (String) PluginManager.invokeToPluginMethodAndGetInvokeResult(it.next(), AbstractC3056.m6668(-3540491218547134131L), str, str2, Integer.valueOf(i));
+            String str3 = (String) PluginManager.invokeToPluginMethodAndGetInvokeResult(it.next(), AbstractC3056.m6668(-3937620278981690791L), str, str2, Integer.valueOf(i));
             if (str3 != null) {
                 str = str3;
             }
@@ -95,11 +95,11 @@ public class PluginCallback {
     }
 
     public static void onTroopBanInfo(String str, String str2, String str3, long j) {
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491579324386995L), str, str2, str3, Long.valueOf(j));
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620090003129767L), str, str2, str3, Long.valueOf(j));
     }
 
     public static void onTroopQuit(String str, String str2) {
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491725353275059L), str, str2, 1);
-        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3540491725353275059L), str, str2, AbstractC3056.m6668(-3540498958078201523L), 1);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620236032017831L), str, str2, 1);
+        PluginManager.invokeInAllScriptCallbackMethod(AbstractC3056.m6668(-3937620236032017831L), str, str2, AbstractC3056.m6668(-3937561979095614887L), 1);
     }
 }

@@ -1,40 +1,34 @@
 package p087;
 
-import java.util.Arrays;
+import p089.InterfaceC7183;
+import p090.InterfaceC7185;
+import p090.InterfaceC7186;
+import p091.C7191;
+import p091.InterfaceC7190;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲子楪.飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7071 extends AbstractC7124 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public int f18985;
+public final class C7071 implements InterfaceC7183 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public long[] f18986;
+    public static final C7071 f18981 = new C7071();
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int mo12368() {
-        return this.f18985;
-    }
-
-    @Override // p087.AbstractC7124
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final void mo12369(int i) {
-        long[] jArr = this.f18986;
-        if (jArr.length < i) {
-            int length = jArr.length * 2;
-            if (i < length) {
-                i = length;
-            }
-            this.f18986 = Arrays.copyOf(jArr, i);
-        }
+    public static final C7124 f18980 = new C7124("kotlin.Long", C7191.f19194);
+
+    @Override // p089.InterfaceC7183
+    public final Object deserialize(InterfaceC7186 interfaceC7186) {
+        return Long.valueOf(interfaceC7186.mo6869());
     }
 
-    @Override // p087.AbstractC7124
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final Object mo12370() {
-        return Arrays.copyOf(this.f18986, this.f18985);
+    @Override // p089.InterfaceC7183
+    public final InterfaceC7190 getDescriptor() {
+        return f18980;
+    }
+
+    @Override // p089.InterfaceC7183
+    public final void serialize(InterfaceC7185 interfaceC7185, Object obj) {
+        interfaceC7185.mo6817(((Number) obj).longValue());
     }
 }

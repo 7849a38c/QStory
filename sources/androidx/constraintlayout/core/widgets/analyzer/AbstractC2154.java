@@ -1,11 +1,11 @@
 package androidx.constraintlayout.core.widgets.analyzer;
 
 import androidx.constraintlayout.core.widgets.ConstraintWidget$DimensionBehaviour;
-import p203.C7874;
-import p203.C7876;
+import p203.C7878;
+import p203.C7880;
 
 /* JADX INFO: renamed from: androidx.constraintlayout.core.widgets.analyzer.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2154 implements InterfaceC2147 {
 
@@ -16,7 +16,7 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
     public C2152 f6359;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public C7874 f6360;
+    public C7878 f6360;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public int f6361;
@@ -39,8 +39,8 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public WidgetRun$RunType f6365 = WidgetRun$RunType.NONE;
 
-    public AbstractC2154(C7874 c7874) {
-        this.f6360 = c7874;
+    public AbstractC2154(C7878 c7878) {
+        this.f6360 = c7878;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
@@ -51,40 +51,40 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static C2145 m3889(C7876 c7876) {
-        C7876 c78762 = c7876.f21761;
-        if (c78762 == null) {
+    public static C2145 m3889(C7880 c7880) {
+        C7880 c78802 = c7880.f21763;
+        if (c78802 == null) {
             return null;
         }
-        C7874 c7874 = c78762.f21763;
-        int i = AbstractC2153.f6355[c78762.f21762.ordinal()];
+        C7878 c7878 = c78802.f21765;
+        int i = AbstractC2153.f6355[c78802.f21764.ordinal()];
         if (i == 1) {
-            return c7874.f21718.f6362;
+            return c7878.f21720.f6362;
         }
         if (i == 2) {
-            return c7874.f21718.f6364;
+            return c7878.f21720.f6364;
         }
         if (i == 3) {
-            return c7874.f21717.f6362;
+            return c7878.f21719.f6362;
         }
         if (i == 4) {
-            return c7874.f21717.f6366;
+            return c7878.f21719.f6366;
         }
         if (i != 5) {
             return null;
         }
-        return c7874.f21717.f6364;
+        return c7878.f21719.f6364;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static C2145 m3890(C7876 c7876, int i) {
-        C7876 c78762 = c7876.f21761;
-        if (c78762 == null) {
+    public static C2145 m3890(C7880 c7880, int i) {
+        C7880 c78802 = c7880.f21763;
+        if (c78802 == null) {
             return null;
         }
-        C7874 c7874 = c78762.f21763;
-        AbstractC2154 abstractC2154 = i == 0 ? c7874.f21718 : c7874.f21717;
-        int i2 = AbstractC2153.f6355[c78762.f21762.ordinal()];
+        C7878 c7878 = c78802.f21765;
+        AbstractC2154 abstractC2154 = i == 0 ? c7878.f21720 : c7878.f21719;
+        int i2 = AbstractC2153.f6355[c78802.f21764.ordinal()];
         if (i2 != 1) {
             if (i2 != 2) {
                 if (i2 != 3) {
@@ -119,10 +119,10 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final int m3892(int i, int i2) {
-        C7874 c7874 = this.f6360;
+        C7878 c7878 = this.f6360;
         if (i2 == 0) {
-            int i3 = c7874.f21727;
-            int iMax = Math.max(c7874.f21726, i);
+            int i3 = c7878.f21729;
+            int iMax = Math.max(c7878.f21728, i);
             if (i3 > 0) {
                 iMax = Math.min(i3, i);
             }
@@ -130,8 +130,8 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
                 return iMax;
             }
         } else {
-            int i4 = c7874.f21709;
-            int iMax2 = Math.max(c7874.f21725, i);
+            int i4 = c7878.f21711;
+            int iMax2 = Math.max(c7878.f21727, i);
             if (i4 > 0) {
                 iMax2 = Math.min(i4, i);
             }
@@ -151,7 +151,7 @@ public abstract class AbstractC2154 implements InterfaceC2147 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m3893(p203.C7876 r13, p203.C7876 r14, int r15) {
+    public final void m3893(p203.C7880 r13, p203.C7880 r14, int r15) {
         /*
             Method dump skipped, instruction units count: 232
             To view this dump add '--comments-level debug' option

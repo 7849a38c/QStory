@@ -3,12 +3,12 @@ package androidx.collection;
 import androidx.activity.AbstractC0053;
 import io.ktor.util.C4210;
 import kotlin.jvm.internal.AbstractC4394;
-import p000.AbstractC6084;
-import p048.C6515;
-import p052.InterfaceC6554;
+import p000.AbstractC6087;
+import p048.C6518;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.collection.飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0288 {
 
@@ -26,9 +26,9 @@ public abstract class AbstractC0288 {
             if (i == i2) {
                 Object[] objArr = this.f1005;
                 Object[] objArr2 = abstractC0288.f1005;
-                C6515 c6515M11422 = AbstractC6084.m11422(0, i2);
-                int i3 = c6515M11422.f17821;
-                int i4 = c6515M11422.f17819;
+                C6518 c6518M11422 = AbstractC6087.m11422(0, i2);
+                int i3 = c6518M11422.f17822;
+                int i4 = c6518M11422.f17820;
                 if (i3 > i4) {
                     return true;
                 }
@@ -56,12 +56,12 @@ public abstract class AbstractC0288 {
     }
 
     public final String toString() {
-        InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.collection.ObjectList$toString$1
+        InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.collection.ObjectList$toString$1
             {
                 super(1);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public final CharSequence invoke(Object obj) {
                 return obj == this.this$0 ? "(this)" : String.valueOf(obj);
             }
@@ -84,7 +84,7 @@ public abstract class AbstractC0288 {
             if (i2 != 0) {
                 sb.append((CharSequence) ", ");
             }
-            sb.append((CharSequence) interfaceC6554.invoke(obj));
+            sb.append((CharSequence) interfaceC6557.invoke(obj));
             i2++;
         }
         return sb.toString();

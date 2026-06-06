@@ -65,33 +65,33 @@ import java.util.Iterator;
 import java.util.LinkedHashSet;
 import java.util.Locale;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p033.AbstractC6321;
-import p053.AbstractC6557;
-import p128.AbstractC7475;
-import p128.C7476;
-import p152.AbstractC7585;
-import p152.C7589;
-import p162.AbstractC7648;
-import p164.AbstractC7662;
-import p175.AbstractC7734;
-import p251.AbstractC8170;
-import p253.AbstractC8186;
-import p268.AbstractC8263;
-import p305.C8628;
-import p305.C8633;
-import p305.C8641;
+import p033.AbstractC6325;
+import p053.AbstractC6560;
+import p128.AbstractC7478;
+import p128.C7479;
+import p152.AbstractC7589;
+import p152.C7593;
+import p162.AbstractC7652;
+import p164.AbstractC7666;
+import p175.AbstractC7738;
+import p251.AbstractC8174;
+import p253.AbstractC8189;
+import p268.AbstractC8266;
+import p305.C8631;
+import p305.C8636;
 import p305.C8644;
-import p305.C8645;
-import p305.C8646;
+import p305.C8647;
 import p305.C8648;
-import p305.InterfaceC8630;
-import p310.C8659;
+import p305.C8649;
+import p305.C8651;
+import p305.InterfaceC8633;
 import p310.C8662;
-import p314.AbstractC8666;
-import p317.AbstractC8677;
-import top.suzhelan.qstory.hook.item.C5880;
+import p310.C8665;
+import p314.AbstractC8669;
+import p317.AbstractC8680;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class TextInputLayout extends LinearLayout implements ViewTreeObserver.OnGlobalLayoutListener {
 
@@ -102,7 +102,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     public boolean f10584;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
-    public C8648 f10585;
+    public C8651 f10585;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
     public ColorStateList f10586;
@@ -129,10 +129,10 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     public ColorStateList f10593;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-    public C7476 f10594;
+    public C7479 f10594;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
-    public C7476 f10595;
+    public C7479 f10595;
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
     public InterfaceC3174 f10596;
@@ -318,21 +318,21 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     public StateListDrawable f10656;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
-    public C8648 f10657;
+    public C8651 f10657;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public C8648 f10658;
+    public C8651 f10658;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰哲世, reason: contains not printable characters */
-    public C8645 f10659;
+    public C8648 f10659;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
     public boolean f10660;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-    public C8648 f10661;
+    public C8651 f10661;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SavedState extends AbsSavedState {
         public static final Parcelable.Creator<SavedState> CREATOR = new C3171();
 
@@ -361,7 +361,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     public TextInputLayout(Context context, AttributeSet attributeSet) {
-        super(AbstractC8263.m13810(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle);
+        super(AbstractC8266.m13812(context, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout), attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle);
         this.f10634 = -1;
         this.f10631 = -1;
         this.f10632 = -1;
@@ -382,7 +382,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         FrameLayout frameLayout = new FrameLayout(context2);
         this.f10637 = frameLayout;
         frameLayout.setAddStatesFromChildren(true);
-        LinearInterpolator linearInterpolator = AbstractC8677.f24474;
+        LinearInterpolator linearInterpolator = AbstractC8680.f24476;
         c3149.f10431 = linearInterpolator;
         c3149.m7184(false);
         c3149.f10432 = linearInterpolator;
@@ -392,7 +392,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             c3149.m7184(false);
         }
         AbstractC3159.m7199(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout);
-        int[] iArr = AbstractC8666.f24425;
+        int[] iArr = AbstractC8669.f24427;
         AbstractC3159.m7198(context2, attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout, 22, 20, 40, 45, 50);
         TypedArray typedArrayObtainStyledAttributes = context2.obtainStyledAttributes(attributeSet, iArr, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout);
         C0108 c0108 = new C0108(context2, typedArrayObtainStyledAttributes);
@@ -412,7 +412,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         } else if (typedArrayObtainStyledAttributes.hasValue(2)) {
             setMaxWidth(typedArrayObtainStyledAttributes.getDimensionPixelSize(2, -1));
         }
-        this.f10659 = C8645.m14301(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout).m14299();
+        this.f10659 = C8648.m14303(context2, attributeSet, com.davemorrissey.labs.subscaleview.R.attr.textInputStyle, com.davemorrissey.labs.subscaleview.R.style.Widget_Design_TextInputLayout).m14301();
         this.f10642 = context2.getResources().getDimensionPixelOffset(com.davemorrissey.labs.subscaleview.R.dimen.mtrl_textinput_box_label_cutout_padding);
         this.f10640 = typedArrayObtainStyledAttributes.getDimensionPixelOffset(9, 0);
         this.f10630 = getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.m3_multiline_hint_filled_text_extra_space);
@@ -423,34 +423,34 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         float dimension2 = typedArrayObtainStyledAttributes.getDimension(12, -1.0f);
         float dimension3 = typedArrayObtainStyledAttributes.getDimension(10, -1.0f);
         float dimension4 = typedArrayObtainStyledAttributes.getDimension(11, -1.0f);
-        C8644 c8644M14303 = this.f10659.m14303();
+        C8647 c8647M14305 = this.f10659.m14305();
         if (dimension >= 0.0f) {
-            c8644M14303.f24262 = new C8633(dimension);
+            c8647M14305.f24264 = new C8636(dimension);
         }
         if (dimension2 >= 0.0f) {
-            c8644M14303.f24261 = new C8633(dimension2);
+            c8647M14305.f24263 = new C8636(dimension2);
         }
         if (dimension3 >= 0.0f) {
-            c8644M14303.f24268 = new C8633(dimension3);
+            c8647M14305.f24270 = new C8636(dimension3);
         }
         if (dimension4 >= 0.0f) {
-            c8644M14303.f24267 = new C8633(dimension4);
+            c8647M14305.f24269 = new C8636(dimension4);
         }
-        this.f10659 = c8644M14303.m14299();
-        ColorStateList colorStateListM13681 = AbstractC8186.m13681(context2, c0108, 7);
-        if (colorStateListM13681 != null) {
-            int defaultColor = colorStateListM13681.getDefaultColor();
+        this.f10659 = c8647M14305.m14301();
+        ColorStateList colorStateListM13682 = AbstractC8189.m13682(context2, c0108, 7);
+        if (colorStateListM13682 != null) {
+            int defaultColor = colorStateListM13682.getDefaultColor();
             this.f10610 = defaultColor;
             this.f10651 = defaultColor;
-            if (colorStateListM13681.isStateful()) {
-                this.f10613 = colorStateListM13681.getColorForState(new int[]{-16842910}, -1);
-                this.f10612 = colorStateListM13681.getColorForState(new int[]{R.attr.state_focused, R.attr.state_enabled}, -1);
-                this.f10608 = colorStateListM13681.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
+            if (colorStateListM13682.isStateful()) {
+                this.f10613 = colorStateListM13682.getColorForState(new int[]{-16842910}, -1);
+                this.f10612 = colorStateListM13682.getColorForState(new int[]{R.attr.state_focused, R.attr.state_enabled}, -1);
+                this.f10608 = colorStateListM13682.getColorForState(new int[]{R.attr.state_hovered, R.attr.state_enabled}, -1);
             } else {
                 this.f10612 = this.f10610;
-                ColorStateList colorStateListM12877 = AbstractC7648.m12877(context2, com.davemorrissey.labs.subscaleview.R.color.mtrl_filled_background_color);
-                this.f10613 = colorStateListM12877.getColorForState(new int[]{-16842910}, -1);
-                this.f10608 = colorStateListM12877.getColorForState(new int[]{R.attr.state_hovered}, -1);
+                ColorStateList colorStateListM12890 = AbstractC7652.m12890(context2, com.davemorrissey.labs.subscaleview.R.color.mtrl_filled_background_color);
+                this.f10613 = colorStateListM12890.getColorForState(new int[]{-16842910}, -1);
+                this.f10608 = colorStateListM12890.getColorForState(new int[]{R.attr.state_hovered}, -1);
             }
         } else {
             this.f10651 = 0;
@@ -464,16 +464,16 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             this.f10621 = colorStateListM384;
             this.f10617 = colorStateListM384;
         }
-        ColorStateList colorStateListM136812 = AbstractC8186.m13681(context2, c0108, 14);
+        ColorStateList colorStateListM136822 = AbstractC8189.m13682(context2, c0108, 14);
         this.f10620 = typedArrayObtainStyledAttributes.getColor(14, 0);
         this.f10622 = context2.getColor(com.davemorrissey.labs.subscaleview.R.color.mtrl_textinput_default_box_stroke_color);
         this.f10609 = context2.getColor(com.davemorrissey.labs.subscaleview.R.color.mtrl_textinput_disabled_color);
         this.f10619 = context2.getColor(com.davemorrissey.labs.subscaleview.R.color.mtrl_textinput_hovered_box_stroke_color);
-        if (colorStateListM136812 != null) {
-            setBoxStrokeColorStateList(colorStateListM136812);
+        if (colorStateListM136822 != null) {
+            setBoxStrokeColorStateList(colorStateListM136822);
         }
         if (typedArrayObtainStyledAttributes.hasValue(15)) {
-            setBoxStrokeErrorColor(AbstractC8186.m13681(context2, c0108, 15));
+            setBoxStrokeErrorColor(AbstractC8189.m13682(context2, c0108, 15));
         }
         if (typedArrayObtainStyledAttributes.getResourceId(50, -1) != -1) {
             setHintTextAppearance(typedArrayObtainStyledAttributes.getResourceId(50, 0));
@@ -543,28 +543,28 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             return this.f10585;
         }
         EditText editText2 = this.f10629;
-        int iM9876 = AbstractC4921.m9876(editText2.getContext(), AbstractC8170.m13591(editText2, com.davemorrissey.labs.subscaleview.R.attr.colorControlHighlight));
+        int iM9876 = AbstractC4921.m9876(editText2.getContext(), AbstractC8174.m13603(editText2, com.davemorrissey.labs.subscaleview.R.attr.colorControlHighlight));
         int i = this.f10641;
         int[][] iArr = f10583;
         if (i != 2) {
             if (i != 1) {
                 return null;
             }
-            C8648 c8648 = this.f10585;
+            C8651 c8651 = this.f10585;
             int i2 = this.f10651;
-            return new RippleDrawable(new ColorStateList(iArr, new int[]{AbstractC4921.m9884(iM9876, 0.1f, i2), i2}), c8648, c8648);
+            return new RippleDrawable(new ColorStateList(iArr, new int[]{AbstractC4921.m9884(iM9876, 0.1f, i2), i2}), c8651, c8651);
         }
         Context context = getContext();
-        C8648 c86482 = this.f10585;
-        int iM98762 = AbstractC4921.m9876(context, AbstractC8170.m13583(context, "TextInputLayout", com.davemorrissey.labs.subscaleview.R.attr.colorSurface));
-        C8648 c86483 = new C8648(c86482.m14328());
+        C8651 c86512 = this.f10585;
+        int iM98762 = AbstractC4921.m9876(context, AbstractC8174.m13595(context, "TextInputLayout", com.davemorrissey.labs.subscaleview.R.attr.colorSurface));
+        C8651 c86513 = new C8651(c86512.m14330());
         int iM9884 = AbstractC4921.m9884(iM9876, 0.1f, iM98762);
-        c86483.m14321(new ColorStateList(iArr, new int[]{iM9884, 0}));
-        c86483.setTint(iM98762);
+        c86513.m14323(new ColorStateList(iArr, new int[]{iM9884, 0}));
+        c86513.setTint(iM98762);
         ColorStateList colorStateList = new ColorStateList(iArr, new int[]{iM9884, iM98762});
-        C8648 c86484 = new C8648(c86482.m14328());
-        c86484.setTint(-1);
-        return new LayerDrawable(new Drawable[]{new RippleDrawable(colorStateList, c86483, c86484), c86482});
+        C8651 c86514 = new C8651(c86512.m14330());
+        c86514.setTint(-1);
+        return new LayerDrawable(new Drawable[]{new RippleDrawable(colorStateList, c86513, c86514), c86512});
     }
 
     private Drawable getOrCreateFilledDropDownMenuBackground() {
@@ -586,7 +586,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
 
     private void setEditText(EditText editText) {
         if (this.f10629 != null) {
-            C5880.m11230("We already have an EditText, can only have one");
+            C5919.m11249("We already have an EditText, can only have one");
             return;
         }
         if (getEndIconMode() != 3 && !(editText instanceof TextInputEditText)) {
@@ -783,7 +783,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
 
     @Override // android.view.View
     public final void draw(Canvas canvas) {
-        C8648 c8648;
+        C8651 c8651;
         Canvas canvas2 = canvas;
         super.draw(canvas);
         boolean z = this.f10589;
@@ -812,7 +812,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
                         float f6 = c3149.f10448;
                         float f7 = c3149.f10447;
                         int i2 = c3149.f10438;
-                        textPaint.setShadowLayer(f5, f6, f7, AbstractC7662.m12931(i2, (textPaint.getAlpha() * Color.alpha(i2)) / Opcodes.CONST_METHOD_TYPE));
+                        textPaint.setShadowLayer(f5, f6, f7, AbstractC7666.m12944(i2, (textPaint.getAlpha() * Color.alpha(i2)) / Opcodes.CONST_METHOD_TYPE));
                     }
                     c3149.f10491.draw(canvas2);
                     textPaint.setAlpha((int) (c3149.f10489 * f4));
@@ -821,7 +821,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
                         float f9 = c3149.f10448;
                         float f10 = c3149.f10447;
                         int i3 = c3149.f10438;
-                        textPaint.setShadowLayer(f8, f9, f10, AbstractC7662.m12931(i3, (Color.alpha(i3) * textPaint.getAlpha()) / Opcodes.CONST_METHOD_TYPE));
+                        textPaint.setShadowLayer(f8, f9, f10, AbstractC7666.m12944(i3, (Color.alpha(i3) * textPaint.getAlpha()) / Opcodes.CONST_METHOD_TYPE));
                     }
                     int lineBaseline = c3149.f10491.getLineBaseline(0);
                     CharSequence charSequence = c3149.f10481;
@@ -845,17 +845,17 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
                 canvas2.restoreToCount(iSave);
             }
         }
-        if (this.f10658 == null || (c8648 = this.f10661) == null) {
+        if (this.f10658 == null || (c8651 = this.f10661) == null) {
             return;
         }
-        c8648.draw(canvas2);
+        c8651.draw(canvas2);
         if (this.f10629.isFocused()) {
             Rect bounds = this.f10658.getBounds();
             Rect bounds2 = this.f10661.getBounds();
             float f12 = c3149.f10457;
             int iCenterX = bounds2.centerX();
-            bounds.left = AbstractC8677.m14374(iCenterX, f12, bounds2.left);
-            bounds.right = AbstractC8677.m14374(iCenterX, f12, bounds2.right);
+            bounds.left = AbstractC8680.m14376(iCenterX, f12, bounds2.left);
+            bounds.right = AbstractC8680.m14376(iCenterX, f12, bounds2.right);
             this.f10658.draw(canvas2);
         }
     }
@@ -929,7 +929,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         return m7210() + getPaddingTop() + editText.getBaseline();
     }
 
-    public C8648 getBoxBackground() {
+    public C8651 getBoxBackground() {
         int i = this.f10641;
         if (i == 1 || i == 2) {
             return this.f10585;
@@ -952,30 +952,30 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
 
     public float getBoxCornerRadiusBottomEnd() {
         int layoutDirection = getLayoutDirection();
-        C8645 c8645 = this.f10659;
+        C8648 c8648 = this.f10659;
         RectF rectF = this.f10652;
-        return layoutDirection == 1 ? c8645.f24279.mo14292(rectF) : c8645.f24280.mo14292(rectF);
+        return layoutDirection == 1 ? c8648.f24281.mo14294(rectF) : c8648.f24282.mo14294(rectF);
     }
 
     public float getBoxCornerRadiusBottomStart() {
         int layoutDirection = getLayoutDirection();
-        C8645 c8645 = this.f10659;
+        C8648 c8648 = this.f10659;
         RectF rectF = this.f10652;
-        return layoutDirection == 1 ? c8645.f24280.mo14292(rectF) : c8645.f24279.mo14292(rectF);
+        return layoutDirection == 1 ? c8648.f24282.mo14294(rectF) : c8648.f24281.mo14294(rectF);
     }
 
     public float getBoxCornerRadiusTopEnd() {
         int layoutDirection = getLayoutDirection();
-        C8645 c8645 = this.f10659;
+        C8648 c8648 = this.f10659;
         RectF rectF = this.f10652;
-        return layoutDirection == 1 ? c8645.f24274.mo14292(rectF) : c8645.f24273.mo14292(rectF);
+        return layoutDirection == 1 ? c8648.f24276.mo14294(rectF) : c8648.f24275.mo14294(rectF);
     }
 
     public float getBoxCornerRadiusTopStart() {
         int layoutDirection = getLayoutDirection();
-        C8645 c8645 = this.f10659;
+        C8648 c8648 = this.f10659;
         RectF rectF = this.f10652;
-        return layoutDirection == 1 ? c8645.f24273.mo14292(rectF) : c8645.f24274.mo14292(rectF);
+        return layoutDirection == 1 ? c8648.f24275.mo14294(rectF) : c8648.f24276.mo14294(rectF);
     }
 
     public int getBoxStrokeColor() {
@@ -1179,7 +1179,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         return this.f10635.f10723;
     }
 
-    public C8645 getShapeAppearanceModel() {
+    public C8648 getShapeAppearanceModel() {
         return this.f10659;
     }
 
@@ -1248,15 +1248,15 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (editText != null) {
             Rect rect = this.f10650;
             AbstractC3148.m7169(this, editText, rect);
-            C8648 c8648 = this.f10661;
-            if (c8648 != null) {
+            C8651 c8651 = this.f10661;
+            if (c8651 != null) {
                 int i6 = rect.bottom;
-                c8648.setBounds(rect.left, i6 - this.f10638, rect.right, i6);
+                c8651.setBounds(rect.left, i6 - this.f10638, rect.right, i6);
             }
-            C8648 c86482 = this.f10658;
-            if (c86482 != null) {
+            C8651 c86512 = this.f10658;
+            if (c86512 != null) {
                 int i7 = rect.bottom;
-                c86482.setBounds(rect.left, i7 - this.f10654, rect.right, i7);
+                c86512.setBounds(rect.left, i7 - this.f10654, rect.right, i7);
             }
             if (this.f10589) {
                 float textSize = this.f10629.getTextSize();
@@ -1446,40 +1446,40 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         super.onRtlPropertiesChanged(i);
         boolean z = i == 1;
         if (z != this.f10643) {
-            InterfaceC8630 interfaceC8630 = this.f10659.f24274;
+            InterfaceC8633 interfaceC8633 = this.f10659.f24276;
             RectF rectF = this.f10652;
-            float fMo14292 = interfaceC8630.mo14292(rectF);
-            float fMo142922 = this.f10659.f24273.mo14292(rectF);
-            float fMo142923 = this.f10659.f24279.mo14292(rectF);
-            float fMo142924 = this.f10659.f24280.mo14292(rectF);
-            C8645 c8645 = this.f10659;
-            AbstractC6321 abstractC6321 = c8645.f24278;
-            AbstractC6321 abstractC63212 = c8645.f24277;
-            AbstractC6321 abstractC63213 = c8645.f24275;
-            AbstractC6321 abstractC63214 = c8645.f24276;
-            C8628 c8628 = new C8628(0);
-            C8628 c86282 = new C8628(0);
-            C8628 c86283 = new C8628(0);
-            C8628 c86284 = new C8628(0);
-            C8633 c8633 = new C8633(fMo142922);
-            C8633 c86332 = new C8633(fMo14292);
-            C8633 c86333 = new C8633(fMo142924);
-            C8633 c86334 = new C8633(fMo142923);
-            C8645 c86452 = new C8645();
-            c86452.f24278 = abstractC63212;
-            c86452.f24277 = abstractC6321;
-            c86452.f24276 = abstractC63213;
-            c86452.f24275 = abstractC63214;
-            c86452.f24274 = c8633;
-            c86452.f24273 = c86332;
-            c86452.f24280 = c86334;
-            c86452.f24279 = c86333;
-            c86452.f24283 = c8628;
-            c86452.f24284 = c86282;
-            c86452.f24281 = c86283;
-            c86452.f24282 = c86284;
+            float fMo14294 = interfaceC8633.mo14294(rectF);
+            float fMo142942 = this.f10659.f24275.mo14294(rectF);
+            float fMo142943 = this.f10659.f24281.mo14294(rectF);
+            float fMo142944 = this.f10659.f24282.mo14294(rectF);
+            C8648 c8648 = this.f10659;
+            AbstractC6325 abstractC6325 = c8648.f24280;
+            AbstractC6325 abstractC63252 = c8648.f24279;
+            AbstractC6325 abstractC63253 = c8648.f24277;
+            AbstractC6325 abstractC63254 = c8648.f24278;
+            C8631 c8631 = new C8631(0);
+            C8631 c86312 = new C8631(0);
+            C8631 c86313 = new C8631(0);
+            C8631 c86314 = new C8631(0);
+            C8636 c8636 = new C8636(fMo142942);
+            C8636 c86362 = new C8636(fMo14294);
+            C8636 c86363 = new C8636(fMo142944);
+            C8636 c86364 = new C8636(fMo142943);
+            C8648 c86482 = new C8648();
+            c86482.f24280 = abstractC63252;
+            c86482.f24279 = abstractC6325;
+            c86482.f24278 = abstractC63253;
+            c86482.f24277 = abstractC63254;
+            c86482.f24276 = c8636;
+            c86482.f24275 = c86362;
+            c86482.f24282 = c86364;
+            c86482.f24281 = c86363;
+            c86482.f24285 = c8631;
+            c86482.f24286 = c86312;
+            c86482.f24283 = c86313;
+            c86482.f24284 = c86314;
             this.f10643 = z;
-            setShapeAppearanceModel(c86452);
+            setShapeAppearanceModel(c86482);
         }
     }
 
@@ -1541,20 +1541,20 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     public void setBoxCornerFamily(int i) {
-        C8644 c8644M14303 = this.f10659.m14303();
-        InterfaceC8630 interfaceC8630 = this.f10659.f24274;
-        c8644M14303.f24266 = AbstractC6557.m12031(i);
-        c8644M14303.f24262 = interfaceC8630;
-        InterfaceC8630 interfaceC86302 = this.f10659.f24273;
-        c8644M14303.f24265 = AbstractC6557.m12031(i);
-        c8644M14303.f24261 = interfaceC86302;
-        InterfaceC8630 interfaceC86303 = this.f10659.f24279;
-        c8644M14303.f24263 = AbstractC6557.m12031(i);
-        c8644M14303.f24267 = interfaceC86303;
-        InterfaceC8630 interfaceC86304 = this.f10659.f24280;
-        c8644M14303.f24264 = AbstractC6557.m12031(i);
-        c8644M14303.f24268 = interfaceC86304;
-        this.f10659 = c8644M14303.m14299();
+        C8647 c8647M14305 = this.f10659.m14305();
+        InterfaceC8633 interfaceC8633 = this.f10659.f24276;
+        c8647M14305.f24268 = AbstractC6560.m12030(i);
+        c8647M14305.f24264 = interfaceC8633;
+        InterfaceC8633 interfaceC86332 = this.f10659.f24275;
+        c8647M14305.f24267 = AbstractC6560.m12030(i);
+        c8647M14305.f24263 = interfaceC86332;
+        InterfaceC8633 interfaceC86333 = this.f10659.f24281;
+        c8647M14305.f24265 = AbstractC6560.m12030(i);
+        c8647M14305.f24269 = interfaceC86333;
+        InterfaceC8633 interfaceC86334 = this.f10659.f24282;
+        c8647M14305.f24266 = AbstractC6560.m12030(i);
+        c8647M14305.f24270 = interfaceC86334;
+        this.f10659 = c8647M14305.m14301();
         m7212();
     }
 
@@ -1731,7 +1731,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         C3194 c3194 = this.f10636;
         if (i < 0) {
             c3194.getClass();
-            C5880.m11230("endIconSize cannot be less than 0");
+            C5919.m11249("endIconSize cannot be less than 0");
         } else if (i != c3194.f10757) {
             c3194.f10757 = i;
             CheckableImageButton checkableImageButton = c3194.f10772;
@@ -2068,31 +2068,31 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     public void setHintTextAppearance(int i) {
         C3149 c3149 = this.f10624;
         TextInputLayout textInputLayout = c3149.f10458;
-        C8659 c8659 = new C8659(textInputLayout.getContext(), i);
-        ColorStateList colorStateList = c8659.f24396;
+        C8662 c8662 = new C8662(textInputLayout.getContext(), i);
+        ColorStateList colorStateList = c8662.f24398;
         if (colorStateList != null) {
             c3149.f10473 = colorStateList;
         }
-        float f = c8659.f24397;
+        float f = c8662.f24399;
         if (f != 0.0f) {
             c3149.f10475 = f;
         }
-        ColorStateList colorStateList2 = c8659.f24389;
+        ColorStateList colorStateList2 = c8662.f24391;
         if (colorStateList2 != null) {
             c3149.f10430 = colorStateList2;
         }
-        c3149.f10433 = c8659.f24384;
-        c3149.f10429 = c8659.f24395;
-        c3149.f10434 = c8659.f24394;
-        c3149.f10487 = c8659.f24399;
-        C8662 c8662 = c3149.f10445;
-        if (c8662 != null) {
-            c8662.f24406 = true;
+        c3149.f10433 = c8662.f24386;
+        c3149.f10429 = c8662.f24397;
+        c3149.f10434 = c8662.f24396;
+        c3149.f10487 = c8662.f24401;
+        C8665 c8665 = c3149.f10445;
+        if (c8665 != null) {
+            c8665.f24408 = true;
         }
         C2242 c2242 = new C2242(c3149, 13);
-        c8659.m14337();
-        c3149.f10445 = new C8662(c2242, c8659.f24393);
-        c8659.m14336(textInputLayout.getContext(), c3149.f10445);
+        c8662.m14339();
+        c3149.f10445 = new C8665(c2242, c8662.f24395);
+        c8662.m14338(textInputLayout.getContext(), c3149.f10445);
         c3149.m7184(false);
         this.f10621 = c3149.f10473;
         if (this.f10629 != null) {
@@ -2210,9 +2210,9 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             c0225.setId(com.davemorrissey.labs.subscaleview.R.id.textinput_placeholder);
             this.f10602.setImportantForAccessibility(1);
             this.f10602.setAccessibilityLiveRegion(1);
-            C7476 c7476M7209 = m7209();
-            this.f10595 = c7476M7209;
-            c7476M7209.f20272 = 67L;
+            C7479 c7479M7209 = m7209();
+            this.f10595 = c7479M7209;
+            c7479M7209.f20273 = 67L;
             this.f10594 = m7209();
             setPlaceholderTextAppearance(this.f10592);
             setPlaceholderTextColor(this.f10593);
@@ -2265,12 +2265,12 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         this.f10635.f10723.setTextColor(colorStateList);
     }
 
-    public void setShapeAppearanceModel(C8645 c8645) {
-        C8648 c8648 = this.f10585;
-        if (c8648 == null || c8648.m14328() == c8645) {
+    public void setShapeAppearanceModel(C8648 c8648) {
+        C8651 c8651 = this.f10585;
+        if (c8651 == null || c8651.m14330() == c8648) {
             return;
         }
-        this.f10659 = c8645;
+        this.f10659 = c8648;
         m7212();
     }
 
@@ -2290,7 +2290,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         C3185 c3185 = this.f10635;
         if (i < 0) {
             c3185.getClass();
-            C5880.m11230("startIconSize cannot be less than 0");
+            C5919.m11249("startIconSize cannot be less than 0");
         } else if (i != c3185.f10722) {
             c3185.f10722 = i;
             CheckableImageButton checkableImageButton = c3185.f10718;
@@ -2484,11 +2484,11 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final C7476 m7209() {
-        C7476 c7476 = new C7476();
-        c7476.f20273 = AbstractC7734.m13011(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionDurationShort2, 87);
-        c7476.f20267 = AbstractC7734.m13014(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionEasingLinearInterpolator, AbstractC8677.f24474);
-        return c7476;
+    public final C7479 m7209() {
+        C7479 c7479 = new C7479();
+        c7479.f20274 = AbstractC7738.m13024(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionDurationShort2, 87);
+        c7479.f20268 = AbstractC7738.m13027(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionEasingLinearInterpolator, AbstractC8680.f24476);
+        return c7479;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
@@ -2548,38 +2548,38 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     public final void m7212() {
         int i;
         int i2;
-        C8648 c8648 = this.f10585;
-        if (c8648 == null) {
+        C8651 c8651 = this.f10585;
+        if (c8651 == null) {
             return;
         }
-        C8645 c8645M14328 = c8648.m14328();
-        C8645 c8645 = this.f10659;
-        if (c8645M14328 != c8645) {
-            this.f10585.setShapeAppearanceModel(c8645);
+        C8648 c8648M14330 = c8651.m14330();
+        C8648 c8648 = this.f10659;
+        if (c8648M14330 != c8648) {
+            this.f10585.setShapeAppearanceModel(c8648);
         }
         if (this.f10641 == 2 && (i = this.f10639) > -1 && (i2 = this.f10655) != 0) {
-            C8648 c86482 = this.f10585;
-            c86482.f24331.f24300 = i;
-            c86482.invalidateSelf();
+            C8651 c86512 = this.f10585;
+            c86512.f24333.f24302 = i;
+            c86512.invalidateSelf();
             ColorStateList colorStateListValueOf = ColorStateList.valueOf(i2);
-            C8646 c8646 = c86482.f24331;
-            if (c8646.f24287 != colorStateListValueOf) {
-                c8646.f24287 = colorStateListValueOf;
-                c86482.onStateChange(c86482.getState());
+            C8649 c8649 = c86512.f24333;
+            if (c8649.f24289 != colorStateListValueOf) {
+                c8649.f24289 = colorStateListValueOf;
+                c86512.onStateChange(c86512.getState());
             }
         }
-        int iM12933 = this.f10651;
+        int iM12946 = this.f10651;
         if (this.f10641 == 1) {
             Integer numM9893 = AbstractC4921.m9893(getContext(), com.davemorrissey.labs.subscaleview.R.attr.colorSurface);
-            iM12933 = AbstractC7662.m12933(this.f10651, numM9893 != null ? numM9893.intValue() : 0);
+            iM12946 = AbstractC7666.m12946(this.f10651, numM9893 != null ? numM9893.intValue() : 0);
         }
-        this.f10651 = iM12933;
-        this.f10585.m14321(ColorStateList.valueOf(iM12933));
-        C8648 c86483 = this.f10661;
-        if (c86483 != null && this.f10658 != null) {
+        this.f10651 = iM12946;
+        this.f10585.m14323(ColorStateList.valueOf(iM12946));
+        C8651 c86513 = this.f10661;
+        if (c86513 != null && this.f10658 != null) {
             if (this.f10639 > -1 && this.f10655 != 0) {
-                c86483.m14321(this.f10629.isFocused() ? ColorStateList.valueOf(this.f10622) : ColorStateList.valueOf(this.f10655));
-                this.f10658.m14321(ColorStateList.valueOf(this.f10655));
+                c86513.m14323(this.f10629.isFocused() ? ColorStateList.valueOf(this.f10622) : ColorStateList.valueOf(this.f10655));
+                this.f10658.m14323(ColorStateList.valueOf(this.f10655));
             }
             invalidate();
         }
@@ -2596,8 +2596,8 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (this.f10625 == null) {
             ValueAnimator valueAnimator = new ValueAnimator();
             this.f10625 = valueAnimator;
-            valueAnimator.setInterpolator(AbstractC7734.m13014(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionEasingEmphasizedInterpolator, AbstractC8677.f24473));
-            this.f10625.setDuration(AbstractC7734.m13011(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionDurationMedium4, 167));
+            valueAnimator.setInterpolator(AbstractC7738.m13027(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionEasingEmphasizedInterpolator, AbstractC8680.f24475));
+            this.f10625.setDuration(AbstractC7738.m13024(getContext(), com.davemorrissey.labs.subscaleview.R.attr.motionDurationMedium4, 167));
             this.f10625.addUpdateListener(new C3176(this, i));
         }
         this.f10625.setFloatValues(c3149.f10457, f);
@@ -2615,7 +2615,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         } else if (getContext().getResources().getConfiguration().fontScale >= 2.0f) {
             EditText editText2 = this.f10629;
             editText2.setPaddingRelative(editText2.getPaddingStart(), getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_filled_edittext_font_2_0_padding_top), this.f10629.getPaddingEnd(), getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_filled_edittext_font_2_0_padding_bottom));
-        } else if (AbstractC8186.m13673(getContext())) {
+        } else if (AbstractC8189.m13674(getContext())) {
             EditText editText3 = this.f10629;
             editText3.setPaddingRelative(editText3.getPaddingStart(), getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_filled_edittext_font_1_3_padding_top), this.f10629.getPaddingEnd(), getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_filled_edittext_font_1_3_padding_bottom));
         }
@@ -2729,7 +2729,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             C0225 c02253 = this.f10602;
             if (c02253 != null && this.f10603) {
                 c02253.setText((CharSequence) null);
-                AbstractC7475.m12669(this.f10637, this.f10594);
+                AbstractC7478.m12668(this.f10637, this.f10594);
                 this.f10602.setVisibility(4);
             }
             c3185.f10716 = true;
@@ -2750,7 +2750,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
                 return;
             }
             c0225.setText((CharSequence) null);
-            AbstractC7475.m12669(frameLayout, this.f10594);
+            AbstractC7478.m12668(frameLayout, this.f10594);
             this.f10602.setVisibility(4);
             return;
         }
@@ -2758,7 +2758,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             return;
         }
         this.f10602.setText(this.f10604);
-        AbstractC7475.m12669(frameLayout, this.f10595);
+        AbstractC7478.m12668(frameLayout, this.f10595);
         this.f10602.setVisibility(0);
         this.f10602.bringToFront();
     }
@@ -2834,7 +2834,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             android.content.Context r0 = r4.getContext()
             android.content.res.Resources$Theme r1 = r0.getTheme()
             r2 = 604242203(0x2404011b, float:2.8623874E-17)
-            android.util.TypedValue r1 = p251.AbstractC8170.m13585(r1, r2)
+            android.util.TypedValue r1 = p251.AbstractC8174.m13597(r1, r2)
             r2 = 0
             if (r1 != 0) goto L19
         L17:
@@ -2843,7 +2843,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         L19:
             int r3 = r1.resourceId
             if (r3 == 0) goto L22
-            android.content.res.ColorStateList r0 = p162.AbstractC7648.m12877(r0, r3)
+            android.content.res.ColorStateList r0 = p162.AbstractC7652.m12890(r0, r3)
             goto L2a
         L22:
             int r0 = r1.data
@@ -2900,13 +2900,13 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             if (z != this.f10597) {
                 m7222();
             }
-            String str = C7589.f20588;
-            C7589 c7589 = TextUtils.getLayoutDirectionFromLocale(Locale.getDefault()) == 1 ? C7589.f20585 : C7589.f20586;
+            String str = C7593.f20590;
+            C7593 c7593 = TextUtils.getLayoutDirectionFromLocale(Locale.getDefault()) == 1 ? C7593.f20587 : C7593.f20588;
             C0225 c0225 = this.f10607;
             String string = getContext().getString(com.davemorrissey.labs.subscaleview.R.string.character_counter_pattern, Integer.valueOf(length), Integer.valueOf(this.f10598));
-            c7589.getClass();
-            C0064 c0064 = AbstractC7585.f20579;
-            c0225.setText(string != null ? c7589.m12781(string).toString() : null);
+            c7593.getClass();
+            C0064 c0064 = AbstractC7589.f20581;
+            c0225.setText(string != null ? c7593.m12794(string).toString() : null);
         }
         if (this.f10629 == null || z == this.f10597) {
             return;
@@ -2917,57 +2917,57 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final C8648 m7226(boolean z) {
+    public final C8651 m7226(boolean z) {
         float dimensionPixelOffset = getResources().getDimensionPixelOffset(com.davemorrissey.labs.subscaleview.R.dimen.mtrl_shape_corner_size_small_component);
         float f = z ? dimensionPixelOffset : 0.0f;
         EditText editText = this.f10629;
         float popupElevation = editText instanceof C3187 ? ((C3187) editText).getPopupElevation() : getResources().getDimensionPixelOffset(com.davemorrissey.labs.subscaleview.R.dimen.m3_comp_outlined_autocomplete_menu_container_elevation);
         int dimensionPixelOffset2 = getResources().getDimensionPixelOffset(com.davemorrissey.labs.subscaleview.R.dimen.mtrl_exposed_dropdown_menu_popup_vertical_padding);
-        C8641 c8641 = new C8641();
-        C8641 c86412 = new C8641();
-        C8641 c86413 = new C8641();
-        C8641 c86414 = new C8641();
+        C8644 c8644 = new C8644();
+        C8644 c86442 = new C8644();
+        C8644 c86443 = new C8644();
+        C8644 c86444 = new C8644();
         int i = 0;
-        C8628 c8628 = new C8628(i);
-        C8628 c86282 = new C8628(i);
-        C8628 c86283 = new C8628(i);
-        C8628 c86284 = new C8628(i);
-        C8633 c8633 = new C8633(f);
-        C8633 c86332 = new C8633(f);
-        C8633 c86333 = new C8633(dimensionPixelOffset);
-        C8633 c86334 = new C8633(dimensionPixelOffset);
-        C8645 c8645 = new C8645();
-        c8645.f24278 = c8641;
-        c8645.f24277 = c86412;
-        c8645.f24276 = c86413;
-        c8645.f24275 = c86414;
-        c8645.f24274 = c8633;
-        c8645.f24273 = c86332;
-        c8645.f24280 = c86334;
-        c8645.f24279 = c86333;
-        c8645.f24283 = c8628;
-        c8645.f24284 = c86282;
-        c8645.f24281 = c86283;
-        c8645.f24282 = c86284;
+        C8631 c8631 = new C8631(i);
+        C8631 c86312 = new C8631(i);
+        C8631 c86313 = new C8631(i);
+        C8631 c86314 = new C8631(i);
+        C8636 c8636 = new C8636(f);
+        C8636 c86362 = new C8636(f);
+        C8636 c86363 = new C8636(dimensionPixelOffset);
+        C8636 c86364 = new C8636(dimensionPixelOffset);
+        C8648 c8648 = new C8648();
+        c8648.f24280 = c8644;
+        c8648.f24279 = c86442;
+        c8648.f24278 = c86443;
+        c8648.f24277 = c86444;
+        c8648.f24276 = c8636;
+        c8648.f24275 = c86362;
+        c8648.f24282 = c86364;
+        c8648.f24281 = c86363;
+        c8648.f24285 = c8631;
+        c8648.f24286 = c86312;
+        c8648.f24283 = c86313;
+        c8648.f24284 = c86314;
         EditText editText2 = this.f10629;
         ColorStateList dropDownBackgroundTintList = editText2 instanceof C3187 ? ((C3187) editText2).getDropDownBackgroundTintList() : null;
         Context context = getContext();
         if (dropDownBackgroundTintList == null) {
-            Paint paint = C8648.f24303;
-            dropDownBackgroundTintList = ColorStateList.valueOf(AbstractC4921.m9876(context, AbstractC8170.m13583(context, C8648.class.getSimpleName(), com.davemorrissey.labs.subscaleview.R.attr.colorSurface)));
+            Paint paint = C8651.f24305;
+            dropDownBackgroundTintList = ColorStateList.valueOf(AbstractC4921.m9876(context, AbstractC8174.m13595(context, C8651.class.getSimpleName(), com.davemorrissey.labs.subscaleview.R.attr.colorSurface)));
         }
-        C8648 c8648 = new C8648();
-        c8648.m14318(context);
-        c8648.m14321(dropDownBackgroundTintList);
-        c8648.m14320(popupElevation);
-        c8648.setShapeAppearanceModel(c8645);
-        C8646 c8646 = c8648.f24331;
-        if (c8646.f24296 == null) {
-            c8646.f24296 = new Rect();
+        C8651 c8651 = new C8651();
+        c8651.m14320(context);
+        c8651.m14323(dropDownBackgroundTintList);
+        c8651.m14322(popupElevation);
+        c8651.setShapeAppearanceModel(c8648);
+        C8649 c8649 = c8651.f24333;
+        if (c8649.f24298 == null) {
+            c8649.f24298 = new Rect();
         }
-        c8648.f24331.f24296.set(0, dimensionPixelOffset2, 0, dimensionPixelOffset2);
-        c8648.invalidateSelf();
-        return c8648;
+        c8651.f24333.f24298.set(0, dimensionPixelOffset2, 0, dimensionPixelOffset2);
+        c8651.invalidateSelf();
+        return c8651;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
@@ -2983,23 +2983,23 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
             this.f10661 = null;
             this.f10658 = null;
         } else if (i == 1) {
-            this.f10585 = new C8648(this.f10659);
-            this.f10661 = new C8648();
-            this.f10658 = new C8648();
+            this.f10585 = new C8651(this.f10659);
+            this.f10661 = new C8651();
+            this.f10658 = new C8651();
         } else {
             if (i != 2) {
-                C5880.m11230(AbstractC0053.m147(new StringBuilder(), " is illegal; only @BoxBackgroundMode constants are supported.", this.f10641));
+                C5919.m11249(AbstractC0053.m147(new StringBuilder(), " is illegal; only @BoxBackgroundMode constants are supported.", this.f10641));
                 return;
             }
             if (!this.f10589 || (this.f10585 instanceof C3195)) {
-                this.f10585 = new C8648(this.f10659);
+                this.f10585 = new C8651(this.f10659);
             } else {
-                C8645 c8645 = this.f10659;
+                C8648 c8648 = this.f10659;
                 int i2 = C3195.f10776;
-                if (c8645 == null) {
-                    c8645 = new C8645();
+                if (c8648 == null) {
+                    c8648 = new C8648();
                 }
-                C3196 c3196 = new C3196(c8645, new RectF());
+                C3196 c3196 = new C3196(c8648, new RectF());
                 C3195 c3195 = new C3195(c3196);
                 c3195.f10777 = c3196;
                 this.f10585 = c3195;
@@ -3012,7 +3012,7 @@ public class TextInputLayout extends LinearLayout implements ViewTreeObserver.On
         if (this.f10641 == 1) {
             if (getContext().getResources().getConfiguration().fontScale >= 2.0f) {
                 this.f10640 = getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_font_2_0_box_collapsed_padding_top);
-            } else if (AbstractC8186.m13673(getContext())) {
+            } else if (AbstractC8189.m13674(getContext())) {
                 this.f10640 = getResources().getDimensionPixelSize(com.davemorrissey.labs.subscaleview.R.dimen.material_font_1_3_box_collapsed_padding_top);
             }
         }

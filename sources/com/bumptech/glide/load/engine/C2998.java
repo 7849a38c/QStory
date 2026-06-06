@@ -8,20 +8,20 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.concurrent.Executor;
 import java.util.concurrent.atomic.AtomicInteger;
-import p193.C7823;
-import p218.C7965;
-import p218.InterfaceC7967;
-import p222.AbstractC7984;
-import p229.ExecutorServiceC8038;
-import p305.C8628;
+import p193.C7827;
+import p218.C7969;
+import p218.InterfaceC7971;
+import p222.AbstractC7988;
+import p229.ExecutorServiceC8042;
+import p305.C8631;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.engine.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C2998 implements InterfaceC7967 {
+public final class C2998 implements InterfaceC7971 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public static final C8628 f9495 = new C8628(14);
+    public static final C8631 f9495 = new C8631(14);
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
     public DataSource f9496;
@@ -60,16 +60,16 @@ public final class C2998 implements InterfaceC7967 {
     public final InterfaceC2186 f9509;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-    public final ExecutorServiceC8038 f9510;
+    public final ExecutorServiceC8042 f9510;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-    public final ExecutorServiceC8038 f9511;
+    public final ExecutorServiceC8042 f9511;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
     public final C3007 f9512;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
-    public final ExecutorServiceC8038 f9513;
+    public final ExecutorServiceC8042 f9513;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
     public final C3007 f9515;
@@ -78,21 +78,21 @@ public final class C2998 implements InterfaceC7967 {
     public final C3006 f9516 = new C3006(new ArrayList(2));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C7965 f9514 = new C7965();
+    public final C7969 f9514 = new C7969();
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
     public final AtomicInteger f9501 = new AtomicInteger();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
-    public final C8628 f9508 = f9495;
+    public final C8631 f9508 = f9495;
 
-    public C2998(ExecutorServiceC8038 executorServiceC8038, ExecutorServiceC8038 executorServiceC80382, ExecutorServiceC8038 executorServiceC80383, ExecutorServiceC8038 executorServiceC80384, C3007 c3007, C3007 c30072, C7823 c7823) {
-        this.f9513 = executorServiceC8038;
-        this.f9510 = executorServiceC80382;
-        this.f9511 = executorServiceC80384;
+    public C2998(ExecutorServiceC8042 executorServiceC8042, ExecutorServiceC8042 executorServiceC80422, ExecutorServiceC8042 executorServiceC80423, ExecutorServiceC8042 executorServiceC80424, C3007 c3007, C3007 c30072, C7827 c7827) {
+        this.f9513 = executorServiceC8042;
+        this.f9510 = executorServiceC80422;
+        this.f9511 = executorServiceC80424;
         this.f9512 = c3007;
         this.f9515 = c30072;
-        this.f9509 = c7823;
+        this.f9509 = c7827;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
@@ -131,7 +131,7 @@ public final class C2998 implements InterfaceC7967 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final synchronized void m6421(int i) {
         C3001 c3001;
-        AbstractC7984.m13431("Not yet complete!", m6420());
+        AbstractC7988.m13443("Not yet complete!", m6420());
         if (this.f9501.getAndAdd(i) == 0 && (c3001 = this.f9504) != null) {
             c3001.m6427();
         }
@@ -142,10 +142,10 @@ public final class C2998 implements InterfaceC7967 {
         C3001 c3001;
         synchronized (this) {
             try {
-                this.f9514.m13420();
-                AbstractC7984.m13431("Not yet complete!", m6420());
+                this.f9514.m13432();
+                AbstractC7988.m13443("Not yet complete!", m6420());
                 int iDecrementAndGet = this.f9501.decrementAndGet();
-                AbstractC7984.m13431("Can't decrement below 0", iDecrementAndGet >= 0);
+                AbstractC7988.m13443("Can't decrement below 0", iDecrementAndGet >= 0);
                 if (iDecrementAndGet == 0) {
                     c3001 = this.f9504;
                     m6419();
@@ -161,16 +161,16 @@ public final class C2998 implements InterfaceC7967 {
         }
     }
 
-    @Override // p218.InterfaceC7967
+    @Override // p218.InterfaceC7971
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
-    public final C7965 mo6415() {
+    public final C7969 mo6415() {
         return this.f9514;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final synchronized void m6423(C3047 c3047, Executor executor) {
         try {
-            this.f9514.m13420();
+            this.f9514.m13432();
             this.f9516.f9540.add(new C3005(c3047, executor));
             int i = 1;
             if (this.f9507) {
@@ -180,7 +180,7 @@ public final class C2998 implements InterfaceC7967 {
                 m6421(1);
                 executor.execute(new RunnableC3008(this, c3047, 0));
             } else {
-                AbstractC7984.m13431("Cannot add callbacks to a cancelled EngineJob", !this.f9502);
+                AbstractC7988.m13443("Cannot add callbacks to a cancelled EngineJob", !this.f9502);
             }
         } catch (Throwable th) {
             throw th;
@@ -190,8 +190,8 @@ public final class C2998 implements InterfaceC7967 {
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public final synchronized void m6424(C3047 c3047) {
         try {
-            this.f9514.m13420();
-            this.f9516.f9540.remove(new C3005(c3047, AbstractC7984.f22068));
+            this.f9514.m13432();
+            this.f9516.f9540.remove(new C3005(c3047, AbstractC7988.f22070));
             if (this.f9516.f9540.isEmpty()) {
                 if (!m6420()) {
                     this.f9502 = true;

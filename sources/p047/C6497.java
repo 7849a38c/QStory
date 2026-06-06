@@ -1,18 +1,26 @@
 package p047;
 
-import java.lang.reflect.Field;
-import kotlin.C5175;
-import kotlin.collections.AbstractC4346;
+import java.lang.reflect.Method;
+import java.util.Arrays;
+import kotlin.collections.EmptyList;
 
-/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子兰楪哲苏.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C6497 extends AbstractC6500 implements InterfaceC6486 {
-    @Override // p047.AbstractC6500, p047.InterfaceC6485
-    public final Object call(Object[] objArr) throws IllegalAccessException {
+public final class C6497 extends AbstractC6495 implements InterfaceC6489 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+    public final Object f17809;
+
+    public C6497(Method method, Object obj) {
+        super(method, EmptyList.INSTANCE);
+        this.f17809 = obj;
+    }
+
+    @Override // p047.InterfaceC6488
+    public final Object call(Object[] objArr) {
         objArr.getClass();
-        mo11956(objArr);
-        ((Field) this.f17802).set(null, AbstractC4346.m8855(objArr));
-        return C5175.f14739;
+        m11956(objArr);
+        return this.f17807.invoke(this.f17809, Arrays.copyOf(objArr, objArr.length));
     }
 }

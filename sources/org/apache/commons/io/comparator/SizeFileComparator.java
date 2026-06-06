@@ -4,9 +4,9 @@ import java.io.File;
 import java.io.Serializable;
 import java.util.Comparator;
 import java.util.List;
-import p377.AbstractC8978;
+import p377.AbstractC8981;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class SizeFileComparator extends AbstractC5627 implements Serializable {
     public static final Comparator<File> SIZE_COMPARATOR;
@@ -31,11 +31,11 @@ public class SizeFileComparator extends AbstractC5627 implements Serializable {
 
     @Override // java.util.Comparator
     public int compare(File file, File file2) {
-        long jM14568 = (file.isDirectory() ? (this.sumDirectoryContents && file.exists()) ? AbstractC8978.m14568(file) : 0L : file.length()) - (file2.isDirectory() ? (this.sumDirectoryContents && file2.exists()) ? AbstractC8978.m14568(file2) : 0L : file2.length());
-        if (jM14568 < 0) {
+        long jM14570 = (file.isDirectory() ? (this.sumDirectoryContents && file.exists()) ? AbstractC8981.m14570(file) : 0L : file.length()) - (file2.isDirectory() ? (this.sumDirectoryContents && file2.exists()) ? AbstractC8981.m14570(file2) : 0L : file2.length());
+        if (jM14570 < 0) {
             return -1;
         }
-        return jM14568 > 0 ? 1 : 0;
+        return jM14570 > 0 ? 1 : 0;
     }
 
     @Override // org.apache.commons.io.comparator.AbstractC5627

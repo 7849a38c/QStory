@@ -19,9 +19,9 @@ import java.util.Comparator;
 import java.util.HashMap;
 import java.util.HashSet;
 import java.util.Map;
-import p007.AbstractC6133;
+import p007.AbstractC6136;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class ConstCollector {
     private static final boolean COLLECT_ONE_LOCAL = false;
@@ -59,7 +59,7 @@ public class ConstCollector {
                 if (typeBearer.isConstant()) {
                     TypedConstant typedConstant = (TypedConstant) typeBearer;
                     if (definitionForRegister.getOpcode().getOpcode() == 56) {
-                        definitionForRegister = (SsaInsn) AbstractC6133.m11555(1, this.ssaMeth.getBlocks().get(definitionForRegister.getBlock().getPredecessors().nextSetBit(0)).getInsns());
+                        definitionForRegister = (SsaInsn) AbstractC6136.m11555(1, this.ssaMeth.getBlocks().get(definitionForRegister.getBlock().getPredecessors().nextSetBit(0)).getInsns());
                     }
                     if (!definitionForRegister.canThrow() && !this.ssaMeth.isRegALocal(result)) {
                         Integer num = (Integer) map.get(typedConstant);

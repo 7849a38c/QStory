@@ -4,16 +4,16 @@ import androidx.core.view.C2268;
 import java.util.Enumeration;
 import java.util.Iterator;
 import java.util.Map;
-import p054.InterfaceC6563;
-import p123.AbstractC7404;
-import p123.C7394;
-import p123.C7395;
-import p123.C7399;
+import p054.InterfaceC6566;
+import p123.AbstractC7407;
+import p123.C7397;
+import p123.C7398;
+import p123.C7402;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.vector.飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1541 implements Iterator, InterfaceC6563 {
+public final class C1541 implements Iterator, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
     public final Object f4479;
@@ -21,12 +21,12 @@ public final class C1541 implements Iterator, InterfaceC6563 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f4480 = 0;
 
-    public C1541(C7395 c7395) {
-        AbstractC7404[] abstractC7404Arr = new AbstractC7404[8];
+    public C1541(C7398 c7398) {
+        AbstractC7407[] abstractC7407Arr = new AbstractC7407[8];
         for (int i = 0; i < 8; i++) {
-            abstractC7404Arr[i] = new C7399(this);
+            abstractC7407Arr[i] = new C7402(this);
         }
-        this.f4479 = new C7394(c7395, abstractC7404Arr);
+        this.f4479 = new C7397(c7398, abstractC7407Arr);
     }
 
     @Override // java.util.Iterator
@@ -41,7 +41,7 @@ public final class C1541 implements Iterator, InterfaceC6563 {
             case 2:
                 return ((C2268) obj).hasNext();
             default:
-                return ((C7394) obj).f20070;
+                return ((C7397) obj).f20071;
         }
     }
 
@@ -57,7 +57,7 @@ public final class C1541 implements Iterator, InterfaceC6563 {
             case 2:
                 return ((C2268) obj).next();
             default:
-                return (Map.Entry) ((C7394) obj).next();
+                return (Map.Entry) ((C7397) obj).next();
         }
     }
 
@@ -71,7 +71,7 @@ public final class C1541 implements Iterator, InterfaceC6563 {
             case 2:
                 throw new UnsupportedOperationException();
             default:
-                ((C7394) this.f4479).remove();
+                ((C7397) this.f4479).remove();
                 return;
         }
     }

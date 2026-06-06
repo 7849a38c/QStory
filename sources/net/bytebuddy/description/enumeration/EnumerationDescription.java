@@ -8,11 +8,11 @@ import net.bytebuddy.description.NamedElement;
 import net.bytebuddy.description.type.TypeDescription;
 import net.bytebuddy.utility.nullability.MaybeNull;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface EnumerationDescription extends NamedElement {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase implements EnumerationDescription {
         private transient /* synthetic */ int hashCode;
 
@@ -47,7 +47,7 @@ public interface EnumerationDescription extends NamedElement {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedEnumeration extends AbstractBase {
         private final Enum<?> value;
 
@@ -81,7 +81,7 @@ public interface EnumerationDescription extends NamedElement {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Latent extends AbstractBase {
         private final TypeDescription enumerationType;
         private final String value;
@@ -108,7 +108,7 @@ public interface EnumerationDescription extends NamedElement {
             }
             StringBuilder sb = new StringBuilder();
             sb.append(cls);
-            C5553.m10818(sb, " does not represent ", this.enumerationType);
+            C5553.m10819(sb, " does not represent ", this.enumerationType);
             return null;
         }
     }

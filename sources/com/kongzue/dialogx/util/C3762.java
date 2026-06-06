@@ -2,10 +2,10 @@ package com.kongzue.dialogx.util;
 
 import com.bumptech.glide.AbstractC3056;
 import java.util.ArrayList;
-import p033.AbstractC6321;
+import p033.AbstractC6325;
 
 /* JADX INFO: renamed from: com.kongzue.dialogx.util.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C3762 extends ClassLoader {
 
@@ -25,7 +25,7 @@ public final class C3762 extends ClassLoader {
             case 0:
                 return C3762.class.getClassLoader().loadClass(str);
             case 3:
-                return AbstractC6321.class.getClassLoader().loadClass(str);
+                return AbstractC6325.class.getClassLoader().loadClass(str);
             default:
                 return super.findClass(str);
         }
@@ -47,7 +47,7 @@ public final class C3762 extends ClassLoader {
                 return findClass(str);
             case 3:
                 try {
-                    if (!str.startsWith(AbstractC3056.m6668(-3540470619883982515L))) {
+                    if (!str.startsWith(AbstractC3056.m6668(-3937590334469703079L))) {
                         Class<?> clsLoadClass2 = super.loadClass(str);
                         if (clsLoadClass2 != null) {
                             return clsLoadClass2;
@@ -98,7 +98,7 @@ public final class C3762 extends ClassLoader {
                 return findClass(str);
             case 3:
                 try {
-                    if (!str.startsWith(AbstractC3056.m6668(-3540470619883982515L))) {
+                    if (!str.startsWith(AbstractC3056.m6668(-3937590334469703079L))) {
                         Class<?> clsLoadClass2 = super.loadClass(str, z);
                         if (clsLoadClass2 != null) {
                             return clsLoadClass2;

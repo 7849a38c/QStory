@@ -3,11 +3,11 @@ package io.ktor.server.cio.backend;
 import io.ktor.http.cio.C3966;
 import io.ktor.http.cio.C3970;
 import kotlinx.io.C5476;
-import p236.C8092;
-import p236.C8093;
+import p236.C8096;
+import p236.C8097;
 
 /* JADX INFO: renamed from: io.ktor.server.cio.backend.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4073 {
 
@@ -16,19 +16,19 @@ public abstract class AbstractC4073 {
 
     static {
         C3966 c3966 = new C3966();
-        c3966.m8368(C8092.f22353.f22359, "Bad Request", "HTTP/1.0");
+        c3966.m8368(C8096.f22355.f22361, "Bad Request", "HTTP/1.0");
         c3966.m8369("Connection", "close");
         c3966.m8370();
         f12370 = c3966.f12201;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final boolean m8484(C8093 c8093, C3970 c3970) {
-        c8093.getClass();
-        if (c3970 == null && c8093.equals(C8093.f22360)) {
+    public static final boolean m8484(C8097 c8097, C3970 c3970) {
+        c8097.getClass();
+        if (c3970 == null && c8097.equals(C8097.f22362)) {
             return true;
         }
-        return c3970 == null ? !c8093.equals(C8093.f22361) : !c3970.f12210 && c3970.f12211;
+        return c3970 == null ? !c8097.equals(C8097.f22363) : !c3970.f12210 && c3970.f12211;
     }
 
     /* JADX WARN: Removed duplicated region for block: B:7:0x0013  */
@@ -69,7 +69,7 @@ public abstract class AbstractC4073 {
             goto L5c
         L30:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L36:
             kotlin.AbstractC5184.m10206(r6)
@@ -80,7 +80,7 @@ public abstract class AbstractC4073 {
             boolean r2 = r2 instanceof kotlinx.coroutines.channels.C5209
             if (r2 != 0) goto L60
             kotlinx.io.飘花落叶言子楪世苏哲兰 r2 = io.ktor.server.cio.backend.AbstractC4073.f12370
-            kotlinx.io.飘花落叶言子楪世苏哲兰 r2 = p058.AbstractC6851.m12054(r2)
+            kotlinx.io.飘花落叶言子楪世苏哲兰 r2 = p058.AbstractC6854.m12053(r2)
             r0.L$0 = r5
             r0.L$1 = r6
             r0.label = r4

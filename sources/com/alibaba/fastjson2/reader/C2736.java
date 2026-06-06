@@ -14,10 +14,10 @@ import java.lang.reflect.ParameterizedType;
 import java.lang.reflect.Type;
 import java.util.Arrays;
 import java.util.List;
-import p251.C8173;
+import p144.C7546;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子哲苏世兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2736 implements InterfaceC2787 {
 
@@ -125,7 +125,7 @@ public final class C2736 implements InterfaceC2787 {
             int iMo6167 = abstractC2898.mo6167();
             if (member == null) {
                 if (iMo6167 < 0 || iMo6167 >= enumArr.length) {
-                    C8173.m13638(iMo6167, cls.getCanonicalName(), ".", "No enum ordinal ");
+                    C7546.m12737(iMo6167, cls.getCanonicalName(), ".", "No enum ordinal ");
                     return null;
                 }
                 r3 = enumArr[iMo6167];
@@ -253,7 +253,7 @@ public final class C2736 implements InterfaceC2787 {
                     enumM5490 = enumArr[iMo6138];
                 }
             }
-            C8173.m13638(iMo6138, cls.getCanonicalName(), ".", "No enum ordinal ");
+            C7546.m12737(iMo6138, cls.getCanonicalName(), ".", "No enum ordinal ");
             return null;
         }
         if (abstractC2898.mo6105()) {

@@ -7,7 +7,7 @@ import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.channels.C5203;
 
 /* JADX INFO: renamed from: io.ktor.http.cio.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3958 implements InterfaceC3976, InterfaceC5400 {
 
@@ -88,7 +88,7 @@ public final class C3958 implements InterfaceC3976, InterfaceC5400 {
             goto L5f
         L2f:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L35:
             java.lang.Object r6 = r0.L$0
@@ -168,7 +168,7 @@ public final class C3958 implements InterfaceC3976, InterfaceC5400 {
             return r7
         L2b:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L31:
             java.lang.Object r6 = r0.L$0
@@ -267,7 +267,7 @@ public final class C3958 implements InterfaceC3976, InterfaceC5400 {
             goto L51
         L2f:
             java.lang.String r5 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r5)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r5)
             return r3
         L35:
             kotlin.AbstractC5184.m10206(r7)

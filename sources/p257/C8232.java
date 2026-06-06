@@ -1,202 +1,121 @@
 package p257;
 
-import androidx.appcompat.app.RunnableC0062;
+import android.view.View;
 import androidx.compose.animation.core.C0325;
-import androidx.lifecycle.Lifecycle$State;
-import androidx.recyclerview.widget.C2492;
-import com.kongzue.dialogx.interfaces.AbstractC3746;
-import com.kongzue.dialogx.util.views.DialogXBaseRelativeLayout;
+import com.davemorrissey.labs.subscaleview.R;
+import com.kongzue.dialogx.dialogs.CustomDialog$ALIGN;
+import com.kongzue.dialogx.interfaces.AbstractC3737;
+import com.kongzue.dialogx.interfaces.AbstractC3748;
+import com.kongzue.dialogx.interfaces.BaseDialog$BOOLEAN;
 import com.kongzue.dialogx.util.views.MaxRelativeLayout;
-import java.util.ArrayList;
-import java.util.Timer;
-import p033.AbstractC6321;
-import p251.AbstractC8170;
-import p261.AbstractC8244;
 
-/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪哲世兰子苏.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8232 extends AbstractC8170 {
+public final class C8232 extends AbstractC3737 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final /* synthetic */ Object f22731;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
+    public CustomDialog$ALIGN f22717;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final /* synthetic */ int f22732;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰哲苏楪, reason: contains not printable characters */
+    public int f22718;
 
-    public /* synthetic */ C8232(Object obj, int i) {
-        this.f22732 = i;
-        this.f22731 = obj;
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪哲苏, reason: contains not printable characters */
+    public C0325 f22719;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰楪苏哲, reason: contains not printable characters */
+    public C8232 f22720;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏哲楪, reason: contains not printable characters */
+    public int f22721;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
+    public int f22722;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+    public AbstractC3748 f22723;
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
+    public boolean f22724;
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪世哲兰, reason: contains not printable characters */
+    public BaseDialog$BOOLEAN f22725;
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
+    public int f22726;
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲世兰, reason: contains not printable characters */
+    public C8216 f22727;
+
+    /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
+    public int f22728;
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
+    public static C8232 m13736() {
+        C8232 c8232 = new C8232();
+        c8232.f22720 = c8232;
+        c8232.f22722 = R.anim.anim_dialogx_default_enter;
+        c8232.f22721 = R.anim.anim_dialogx_default_exit;
+        c8232.f22717 = CustomDialog$ALIGN.CENTER;
+        c8232.f22718 = 0;
+        c8232.f22724 = true;
+        c8232.f22728 = -1;
+        c8232.f22726 = -1;
+        return c8232;
     }
 
-    @Override // p251.AbstractC8170
-    /* JADX INFO: renamed from: 飘花落叶言子世楪哲苏兰 */
-    public final void mo13614() {
-        int i = this.f22732;
-        Object obj = this.f22731;
-        int i2 = 0;
-        int i3 = 1;
-        switch (i) {
-            case 0:
-                C8236 c8236 = ((C8235) obj).f22744;
-                c8236.f11579 = true;
-                c8236.f11581 = false;
-                c8236.m8059(Lifecycle$State.CREATED);
-                AbstractC3746 c8217 = c8236.f22766;
-                if (c8217 == null) {
-                    c8217 = new C8217(i2);
-                }
-                c8217.mo8079(c8236.f22765);
-                c8236.mo8056();
-                c8236.m13744();
-                break;
-            case 1:
-                C0325 c0325 = (C0325) obj;
-                C8229 c8229 = (C8229) c0325.f1093;
-                c8229.f11579 = true;
-                c8229.f11581 = false;
-                c8229.m8059(Lifecycle$State.CREATED);
-                new C8217(i3).mo8079(c8229.f22719);
-                c8229.mo8056();
-                ((MaxRelativeLayout) c0325.f1096).setVisibility(8);
-                break;
-            case 2:
-                C8223 c8223 = ((C8219) obj).f22691;
-                c8223.f11579 = true;
-                c8223.f11581 = false;
-                c8223.m8059(Lifecycle$State.CREATED);
-                c8223.mo8056();
-                AbstractC3746 c82172 = c8223.f22700;
-                if (c82172 == null) {
-                    c82172 = new C8217(2);
-                }
-                c82172.mo8079(c8223.f22701);
-                break;
-            case 3:
-                C8205 c8205 = (C8205) obj;
-                C8204 c8204 = c8205.f22640;
-                c8204.f11579 = true;
-                c8204.f11581 = false;
-                c8204.m8059(Lifecycle$State.CREATED);
-                c8204.mo8056();
-                C8217 c82173 = c8204.f22613;
-                int i4 = 3;
-                if (c82173 == null) {
-                    c82173 = new C8217(i4);
-                }
-                c82173.mo8079(c8204.f22615);
-                C8204 c82042 = c8204.f22615;
-                if (c8204.f22617 == null) {
-                    c8204.f22617 = new C8213(c8205, i4);
-                }
-                c8204.f22617.m13724(c82042);
-                c8204.f11578.getClass();
-                if (c8204.f11576) {
-                    c8205.f22645.postDelayed(new RunnableC0062(this, 21), 300L);
-                }
-                break;
-            case 4:
-                C2492 c2492 = (C2492) obj;
-                C8208 c8208 = (C8208) c2492.f7462;
-                c8208.f11579 = true;
-                c8208.f11581 = false;
-                c8208.m8059(Lifecycle$State.CREATED);
-                ((DialogXBaseRelativeLayout) c2492.f7461).setAlpha(0.0f);
-                c8208.mo8056();
-                new C8217(4).mo8079(c8208.f22656);
-                break;
-            default:
-                C8196 c8196 = (C8196) obj;
-                C8194 c8194 = c8196.f22592;
-                c8194.f11579 = true;
-                c8194.f11581 = false;
-                c8194.m8059(Lifecycle$State.CREATED);
-                c8196.f22587.setAlpha(0.0f);
-                c8196.f22586.post(new RunnableC0062(this, 25));
-                break;
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
+    public final void m13737() {
+        if (this.f22719 == null) {
+            return;
         }
+        AbstractC3737.m8043(new RunnableC8236(this, 0));
     }
 
-    @Override // p251.AbstractC8170
-    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲苏世 */
-    public final void mo13615() {
-        int i = this.f22732;
-        int i2 = 0;
-        Object obj = this.f22731;
-        switch (i) {
-            case 0:
-                C8235 c8235 = (C8235) obj;
-                C8236 c8236 = c8235.f22744;
-                c8236.f11579 = false;
-                AbstractC3746 c8217 = c8236.f22766;
-                if (c8217 == null) {
-                    c8217 = new C8217(i2);
-                }
-                c8217.mo8080(c8236.f22765);
-                c8236.m8059(Lifecycle$State.DESTROYED);
-                c8236.f22764 = null;
-                c8235.f22741 = null;
-                c8236.f22766 = null;
-                AbstractC6321 abstractC6321 = AbstractC8244.f22822;
-                break;
-            case 1:
-                C8229 c8229 = (C8229) ((C0325) obj).f1093;
-                c8229.f11579 = false;
-                new C8217(1).mo8080(c8229.f22719);
-                c8229.m8059(Lifecycle$State.DESTROYED);
-                c8229.f22718 = null;
-                AbstractC6321 abstractC63212 = AbstractC8244.f22822;
-                break;
-            case 2:
-                C8219 c8219 = (C8219) obj;
-                C8223 c8223 = c8219.f22691;
-                c8223.f11579 = false;
-                AbstractC3746 c82172 = c8223.f22700;
-                if (c82172 == null) {
-                    c82172 = new C8217(2);
-                }
-                c82172.mo8080(c8223.f22701);
-                c8223.m8059(Lifecycle$State.DESTROYED);
-                c8219.f22687 = null;
-                c8223.f22708 = null;
-                c8223.f22700 = null;
-                AbstractC6321 abstractC63213 = AbstractC8244.f22822;
-                break;
-            case 3:
-                C8204 c8204 = ((C8205) obj).f22640;
-                c8204.f11579 = false;
-                C8217 c82173 = c8204.f22613;
-                if (c82173 == null) {
-                    c82173 = new C8217(3);
-                }
-                c82173.mo8080(c8204.f22615);
-                C8204 c82042 = c8204.f22615;
-                c8204.m8059(Lifecycle$State.DESTROYED);
-                c8204.f22613 = null;
-                AbstractC6321 abstractC63214 = AbstractC8244.f22822;
-                break;
-            case 4:
-                C8208 c8208 = (C8208) ((C2492) obj).f7462;
-                ArrayList arrayList = C8208.f22649;
-                if (arrayList != null) {
-                    arrayList.remove(c8208);
-                    if (C8208.f22649.isEmpty()) {
-                        C8208.f22649 = null;
-                    }
-                }
-                c8208.f11579 = false;
-                Timer timer = c8208.f22660;
-                if (timer != null) {
-                    timer.cancel();
-                }
-                new C8217(4).mo8080(c8208.f22656);
-                c8208.m8059(Lifecycle$State.DESTROYED);
-                c8208.f22653 = null;
-                AbstractC6321 abstractC63215 = AbstractC8244.f22822;
-                break;
-            default:
-                ((C8196) obj).f22592.m13696();
-                break;
+    /* JADX INFO: renamed from: 飘花落叶言子世哲兰苏楪, reason: contains not printable characters */
+    public final void m13738() {
+        m8066();
+        if (m8068() != null) {
+            AbstractC3737.m8041(m8068());
+            return;
         }
+        View viewM8064 = m8064(m8072(mo8057()) != 0 ? m8072(mo8057()) : R.layout.layout_dialogx_custom);
+        this.f22719 = new C0325(this, viewM8064);
+        if (viewM8064 != null) {
+            viewM8064.setTag(this.f22720);
+        }
+        AbstractC3737.m8041(viewM8064);
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
+    public final void m13739() {
+        AbstractC3737.m8043(new RunnableC8236(this, 1));
+    }
+
+    @Override // com.kongzue.dialogx.interfaces.AbstractC3737
+    /* JADX INFO: renamed from: 飘花落叶言子世苏楪哲兰 */
+    public final void mo8061() {
+        MaxRelativeLayout maxRelativeLayout;
+        if (m8068() != null) {
+            AbstractC3737.m8044(m8068());
+            this.f11579 = false;
+        }
+        C0325 c0325 = this.f22719;
+        if (c0325 != null && (maxRelativeLayout = (MaxRelativeLayout) c0325.f1096) != null) {
+            maxRelativeLayout.removeAllViews();
+        }
+        this.f11575 = 0L;
+        View viewM8064 = m8064(m8072(mo8057()) != 0 ? m8072(mo8057()) : R.layout.layout_dialogx_custom);
+        this.f22719 = new C0325(this, viewM8064);
+        if (viewM8064 != null) {
+            viewM8064.setTag(this.f22720);
+        }
+        AbstractC3737.m8041(viewM8064);
+    }
+
+    @Override // com.kongzue.dialogx.interfaces.AbstractC3737
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏 */
+    public final String mo8063() {
+        return C8232.class.getSimpleName() + "(" + Integer.toHexString(hashCode()) + ")";
     }
 }

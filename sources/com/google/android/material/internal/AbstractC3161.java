@@ -3,10 +3,10 @@ package com.google.android.material.internal;
 import android.view.View;
 import android.view.ViewGroup;
 import com.davemorrissey.labs.subscaleview.R;
-import p301.AbstractC8612;
+import p301.AbstractC8615;
 
 /* JADX INFO: renamed from: com.google.android.material.internal.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC3161 extends ViewGroup {
 
@@ -123,7 +123,7 @@ public abstract class AbstractC3161 extends ViewGroup {
                     i5 = 0;
                 }
                 int i10 = i4;
-                if (childAt.getMeasuredWidth() + paddingLeft + i5 > paddingRight && !((AbstractC8612) this).f10519) {
+                if (childAt.getMeasuredWidth() + paddingLeft + i5 > paddingRight && !((AbstractC8615) this).f10519) {
                     paddingLeft = getPaddingLeft();
                     i7 = paddingTop + this.f10520;
                 }

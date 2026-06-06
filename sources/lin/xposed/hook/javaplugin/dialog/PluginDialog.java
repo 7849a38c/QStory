@@ -20,7 +20,6 @@ import androidx.compose.foundation.lazy.layout.C0707;
 import com.alibaba.fastjson2.reader.C2699;
 import com.bumptech.glide.AbstractC3056;
 import com.davemorrissey.labs.subscaleview.R;
-import com.kongzue.dialogx.interfaces.AbstractC3737;
 import com.kongzue.dialogx.interfaces.AbstractC3748;
 import io.ktor.client.plugins.AbstractC3932;
 import java.io.File;
@@ -32,25 +31,24 @@ import lin.xposed.hook.javaplugin.controller.C5531;
 import lin.xposed.hook.javaplugin.controller.PluginManager;
 import lin.xposed.hook.javaplugin.util.PluginDemoBuildUtil;
 import lin.xposed.hook.javaplugin.view.PluginItemView;
-import p010.AbstractC6151;
 import p010.AbstractC6154;
-import p175.AbstractC7734;
-import p257.C8229;
-import p257.RunnableC8233;
-import p316.C8672;
+import p010.AbstractC6157;
+import p175.AbstractC7738;
+import p257.C8232;
+import p316.C8675;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class PluginDialog {
     private List<PluginInfo> currentPluginList;
     private String currentSortType;
-    private final C8229 dialog;
+    private final C8232 dialog;
     private ProgressBar loadingView;
     private final String pluginDir;
     private LinearLayout pluginListContainer;
     private View rootView;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface PluginLoadCallback {
         void notificationError();
 
@@ -58,21 +56,21 @@ public class PluginDialog {
     }
 
     public PluginDialog(Context context) {
-        C8229 c8229M13735 = C8229.m13735();
-        this.dialog = c8229M13735;
-        this.pluginDir = AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540431372472831667L));
+        C8232 c8232M13736 = C8232.m13736();
+        this.dialog = c8232M13736;
+        this.pluginDir = AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937629702139938215L));
         this.currentPluginList = new ArrayList();
-        this.currentSortType = AbstractC3056.m6668(-3540431239328845491L);
-        c8229M13735.f22722 = new AbstractC3748(R.layout.dialog_java_plugin_pager) { // from class: lin.xposed.hook.javaplugin.dialog.PluginDialog.1
+        this.currentSortType = AbstractC3056.m6668(-3937630127341700519L);
+        c8232M13736.f22723 = new AbstractC3748(R.layout.dialog_java_plugin_pager) { // from class: lin.xposed.hook.javaplugin.dialog.PluginDialog.1
             @Override // com.kongzue.dialogx.interfaces.AbstractC3748
-            public void onBind(C8229 c8229, View view) {
+            public void onBind(C8232 c8232, View view) {
                 PluginDialog.this.rootView = view;
                 PluginDialog.this.initViews();
                 PluginDialog.this.setupPluginList();
                 PluginDialog.this.loadPlugins();
             }
         };
-        c8229M13735.m13737();
+        c8232M13736.m13737();
     }
 
     private void displayPlugins(List<PluginInfo> list) {
@@ -103,10 +101,8 @@ public class PluginDialog {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void initViews() {
-        TextView textView = (TextView) this.rootView.findViewById(R.id.plugin_path);
-        textView.setText(AbstractC3056.m6668(-3540431333818126003L) + this.pluginDir);
         final int i = 0;
-        textView.setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
+        ((TextView) this.rootView.findViewById(R.id.btn_back)).setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ PluginDialog f15281;
@@ -123,14 +119,19 @@ public class PluginDialog {
                     case 0:
                         pluginDialog.lambda$initViews$0(view);
                         break;
+                    case 1:
+                        pluginDialog.lambda$initViews$1(view);
+                        break;
                     default:
-                        pluginDialog.lambda$initViews$3(view);
+                        pluginDialog.lambda$initViews$4(view);
                         break;
                 }
             }
         });
+        TextView textView = (TextView) this.rootView.findViewById(R.id.plugin_path);
+        textView.setText(AbstractC3056.m6668(-3937629603355690407L) + this.pluginDir);
         final int i2 = 1;
-        ((Button) this.rootView.findViewById(R.id.create_demo_plugin)).setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
+        textView.setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
 
             /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
             public final /* synthetic */ PluginDialog f15281;
@@ -147,8 +148,38 @@ public class PluginDialog {
                     case 0:
                         pluginDialog.lambda$initViews$0(view);
                         break;
+                    case 1:
+                        pluginDialog.lambda$initViews$1(view);
+                        break;
                     default:
-                        pluginDialog.lambda$initViews$3(view);
+                        pluginDialog.lambda$initViews$4(view);
+                        break;
+                }
+            }
+        });
+        final int i3 = 2;
+        ((Button) this.rootView.findViewById(R.id.create_demo_plugin)).setOnClickListener(new View.OnClickListener(this) { // from class: lin.xposed.hook.javaplugin.dialog.飘花落叶言子楪世苏兰哲
+
+            /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+            public final /* synthetic */ PluginDialog f15281;
+
+            {
+                this.f15281 = this;
+            }
+
+            @Override // android.view.View.OnClickListener
+            public final void onClick(View view) {
+                int i22 = i3;
+                PluginDialog pluginDialog = this.f15281;
+                switch (i22) {
+                    case 0:
+                        pluginDialog.lambda$initViews$0(view);
+                        break;
+                    case 1:
+                        pluginDialog.lambda$initViews$1(view);
+                        break;
+                    default:
+                        pluginDialog.lambda$initViews$4(view);
                         break;
                 }
             }
@@ -159,53 +190,55 @@ public class PluginDialog {
 
     /* JADX INFO: Access modifiers changed from: private */
     public /* synthetic */ void lambda$initViews$0(View view) {
-        C8672.m14359(this.rootView.getContext(), this.pluginDir);
-        AbstractC6151.m11561(AbstractC3056.m6668(-3540430182766890675L));
+        this.dialog.m13739();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void lambda$initViews$1(View view) {
-        AbstractC6151.m11561(AbstractC3056.m6668(-3540429654485913267L));
-        C8229 c8229 = this.dialog;
-        c8229.getClass();
-        AbstractC3737.m8043(new RunnableC8233(c8229, 1));
+    public /* synthetic */ void lambda$initViews$1(View view) {
+        C8675.m14361(this.rootView.getContext(), this.pluginDir);
+        AbstractC6154.m11561(AbstractC3056.m6668(-3937629002060268967L));
+    }
+
+    /* JADX INFO: Access modifiers changed from: private */
+    public /* synthetic */ void lambda$initViews$2(View view) {
+        AbstractC6154.m11561(AbstractC3056.m6668(-3937629083664647591L));
+        this.dialog.m13739();
         new PluginDialog(view.getContext()).show();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public void lambda$initViews$2(View view) {
-        int i = 1;
+    public void lambda$initViews$3(View view) {
         try {
             new PluginDemoBuildUtil().createDemoPlugin(view.getContext());
-            new Handler(Looper.getMainLooper()).post(new RunnableC5534(this, view, i));
+            new Handler(Looper.getMainLooper()).post(new RunnableC5534(this, view, 0));
         } catch (Exception e) {
-            AbstractC6151.m11561(AbstractC3056.m6668(-3540429757565128371L));
-            String strM6668 = AbstractC3056.m6668(-3540429736090291891L);
-            String str = AbstractC6154.f16778;
-            AbstractC6154.m11574(strM6668, e.toString(), e, true);
+            AbstractC6154.m11561(AbstractC3056.m6668(-3937629118024385959L));
+            String strM6668 = AbstractC3056.m6668(-3937629173858960807L);
+            String str = AbstractC6157.f16779;
+            AbstractC6157.m11574(strM6668, e.toString(), e, true);
         }
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public /* synthetic */ void lambda$initViews$3(View view) {
-        new Thread(new RunnableC5534(this, view, 0)).start();
+    public /* synthetic */ void lambda$initViews$4(View view) {
+        new Thread(new RunnableC5534(this, view, 1)).start();
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static void lambda$initViews$4(View view) {
+    public static void lambda$initViews$5(View view) {
         Intent intent = new Intent();
-        intent.setAction(AbstractC3056.m6668(-3540523744334466739L));
-        intent.setData(Uri.parse(AbstractC3056.m6668(-3540431767609822899L)));
-        AbstractC7734.m13018().startActivity(intent);
+        intent.setAction(AbstractC3056.m6668(-3937572549010130343L));
+        intent.setData(Uri.parse(AbstractC3056.m6668(-3937629478801638823L)));
+        AbstractC7738.m13031().startActivity(intent);
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ void lambda$setupPluginList$5(View view) {
-        AbstractC6151.m11561(AbstractC3056.m6668(-3540431819149430451L));
+    public static /* synthetic */ void lambda$setupPluginList$6(View view) {
+        AbstractC6154.m11561(AbstractC3056.m6668(-3937629530341246375L));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static /* synthetic */ int lambda$sortPlugins$6(String str, String str2) {
+    public static /* synthetic */ int lambda$sortPlugins$7(String str, String str2) {
         if (str == null && str2 == null) {
             return 0;
         }
@@ -246,7 +279,7 @@ public class PluginDialog {
     }
 
     private File[] scanScriptDirectory() {
-        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3540491364576022195L))).listFiles(new C5531(0));
+        return new File(AbstractC3932.m8313().concat(AbstractC3056.m6668(-3937620425010578855L))).listFiles(new C5531(0));
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -285,7 +318,7 @@ public class PluginDialog {
     }
 
     public void show() {
-        this.dialog.m13736();
+        this.dialog.m13738();
     }
 
     public void switchToLocalScript() {

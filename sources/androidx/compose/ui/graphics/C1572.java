@@ -13,15 +13,15 @@ import androidx.compose.ui.semantics.AbstractC1946;
 import androidx.compose.ui.semantics.InterfaceC1944;
 import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1572 extends AbstractC2128 implements InterfaceC1773, InterfaceC1761 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
-    public InterfaceC6554 f4620;
+    public InterfaceC6557 f4620;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
     public long f4621;
@@ -99,7 +99,7 @@ public final class C1572 extends AbstractC2128 implements InterfaceC1773, Interf
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲 */
     public final InterfaceC1657 mo1101(InterfaceC1653 interfaceC1653, InterfaceC1655 interfaceC1655, long j) {
         final AbstractC1724 abstractC1724Mo3045 = interfaceC1655.mo3045(j);
-        return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$measure$1
+        return interfaceC1653.mo1485(abstractC1724Mo3045.f4998, abstractC1724Mo3045.f4996, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.ui.graphics.SimpleGraphicsLayerModifier$measure$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(1);
@@ -109,7 +109,7 @@ public final class C1572 extends AbstractC2128 implements InterfaceC1773, Interf
                 AbstractC1708.m3120(abstractC1708, abstractC1724Mo3045, 0, 0, this.f4620, 4);
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((AbstractC1708) obj);
                 return C5175.f14739;

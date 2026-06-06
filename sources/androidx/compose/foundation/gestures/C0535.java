@@ -4,10 +4,10 @@ import androidx.activity.AbstractC0053;
 import com.bumptech.glide.AbstractC3056;
 import kotlinx.coroutines.C5401;
 import kotlinx.coroutines.C5443;
-import p052.InterfaceC6539;
+import p052.InterfaceC6542;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.gestures.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0535 {
 
@@ -15,10 +15,10 @@ public final class C0535 {
     public final C5443 f1557;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final InterfaceC6539 f1558;
+    public final InterfaceC6542 f1558;
 
-    public C0535(InterfaceC6539 interfaceC6539, C5443 c5443) {
-        this.f1558 = interfaceC6539;
+    public C0535(InterfaceC6542 interfaceC6542, C5443 c5443) {
+        this.f1558 = interfaceC6542;
         this.f1557 = c5443;
     }
 

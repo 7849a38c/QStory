@@ -9,13 +9,13 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6563;
-import top.suzhelan.qstory.hook.item.C5880;
+import p054.InterfaceC6566;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.composer.gapbuffer.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1233 extends AbstractC1367 implements InterfaceC1293, Iterable, InterfaceC6563 {
+public final class C1233 extends AbstractC1367 implements InterfaceC1293, Iterable, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
     public C0246 f3538;
@@ -58,7 +58,7 @@ public final class C1233 extends AbstractC1367 implements InterfaceC1293, Iterab
     /* JADX INFO: renamed from: 飘花落叶言子世兰哲楪苏, reason: contains not printable characters */
     public final C1234 m2052() {
         if (this.f3542) {
-            C5880.m11233("Cannot read while a writer is pending");
+            C5919.m11250("Cannot read while a writer is pending");
             return null;
         }
         this.f3545++;

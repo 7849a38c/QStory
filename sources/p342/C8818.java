@@ -1,11 +1,50 @@
 package p342;
 
-import com.alibaba.fastjson2.AbstractC2906;
-import kotlin.Metadata;
+import android.location.Location;
+import android.location.LocationListener;
+import android.os.Bundle;
+import com.bumptech.glide.AbstractC3056;
+import java.util.concurrent.CountDownLatch;
+import kotlin.jvm.internal.Ref$ObjectRef;
 
-/* JADX INFO: renamed from: 飘花落叶言苏哲世子楪兰.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-/* JADX INFO: loaded from: classes.dex */
-@Metadata(d1 = {"\u0000\n\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\b\n\u0018\u00002\b\u0012\u0004\u0012\u00028\u00000\u0001¨\u0006\u0002"}, d2 = {"L飘花落叶言苏哲世子楪兰/飘花落叶言子楪世苏哲兰;", "Lcom/alibaba/fastjson2/飘花落叶言子哲苏兰世楪;", "app_publishRelease"}, k = 1, mv = {2, 3, 0}, xi = 50)
-public final class C8818 extends AbstractC2906<Object> {
+/* JADX INFO: renamed from: 飘花落叶言苏哲世子楪兰.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+/* JADX INFO: loaded from: classes2.dex */
+public final class C8818 implements LocationListener {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public final /* synthetic */ CountDownLatch f24804;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public final /* synthetic */ Ref$ObjectRef f24805;
+
+    public C8818(Ref$ObjectRef ref$ObjectRef, CountDownLatch countDownLatch) {
+        this.f24805 = ref$ObjectRef;
+        this.f24804 = countDownLatch;
+    }
+
+    /* JADX WARN: Multi-variable type inference failed */
+    @Override // android.location.LocationListener
+    public final void onLocationChanged(Location location) {
+        AbstractC3056.m6668(-3937677419226596775L);
+        location.getClass();
+        this.f24805.element = location;
+        this.f24804.countDown();
+    }
+
+    @Override // android.location.LocationListener
+    public final void onProviderDisabled(String str) {
+        AbstractC3056.m6668(-3937358878682121639L);
+        str.getClass();
+    }
+
+    @Override // android.location.LocationListener
+    public final void onProviderEnabled(String str) {
+        AbstractC3056.m6668(-3937358878682121639L);
+        str.getClass();
+    }
+
+    @Override // android.location.LocationListener
+    public final void onStatusChanged(String str, int i, Bundle bundle) {
+    }
 }

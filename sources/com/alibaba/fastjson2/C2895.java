@@ -20,12 +20,12 @@ import java.util.Arrays;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
-import p007.AbstractC6133;
-import p291.InterfaceC8528;
-import p298.C8601;
+import p007.AbstractC6136;
+import p291.InterfaceC8531;
+import p298.C8604;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2895 extends AbstractC2896 {
 
@@ -39,7 +39,7 @@ public final class C2895 extends AbstractC2896 {
     public int f9155;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪, reason: contains not printable characters */
-    public C8601 f9156;
+    public C8604 f9156;
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
     public byte[] f9157;
@@ -197,7 +197,7 @@ public final class C2895 extends AbstractC2896 {
         }
         int length = jArr.length;
         int i = this.f9167;
-        int iM11541 = AbstractC6133.m11541(length, 9, i, 5);
+        int iM11541 = AbstractC6136.m11541(length, 9, i, 5);
         byte[] bArrM5996 = this.f9157;
         if (iM11541 > bArrM5996.length) {
             bArrM5996 = m5996(iM11541);
@@ -422,7 +422,7 @@ public final class C2895 extends AbstractC2896 {
     /* JADX INFO: renamed from: 飘花落叶言子兰苏哲楪世, reason: contains not printable characters */
     public final void mo5988(long j, byte[] bArr) {
         boolean z;
-        int iM14210;
+        int iM14212;
         int iM6308;
         int iM63082;
         int i = this.f9167;
@@ -436,28 +436,28 @@ public final class C2895 extends AbstractC2896 {
             this.f9167 = i + bArr.length;
             return;
         }
-        C8601 c8601 = this.f9156;
-        if (c8601 != null) {
-            iM14210 = c8601.m14210(this.f9155, j);
+        C8604 c8604 = this.f9156;
+        if (c8604 != null) {
+            iM14212 = c8604.m14212(this.f9155, j);
             int i2 = this.f9155;
             z = true;
-            if (iM14210 == i2) {
+            if (iM14212 == i2) {
                 this.f9155 = i2 + 1;
                 z = false;
             }
         } else {
-            C8601 c86012 = new C8601();
-            this.f9156 = c86012;
+            C8604 c86042 = new C8604();
+            this.f9156 = c86042;
             int i3 = this.f9155;
             this.f9155 = i3 + 1;
-            c86012.m14211(i3, j);
+            c86042.m14213(i3, j);
             z = false;
-            iM14210 = i3;
+            iM14212 = i3;
         }
         if (z) {
             int i4 = i + 1;
             bArrM5996[i] = 127;
-            int i5 = -(-iM14210);
+            int i5 = -(-iM14212);
             if (i5 < -16 || i5 > 47) {
                 iM6308 = InterfaceC2912.m6308(i4, bArrM5996, i5);
             } else {
@@ -471,11 +471,11 @@ public final class C2895 extends AbstractC2896 {
         bArrM5996[i] = 127;
         System.arraycopy(bArr, 0, bArrM5996, i6, bArr.length);
         int length2 = i6 + bArr.length;
-        if (iM14210 < -16 || iM14210 > 47) {
-            iM63082 = InterfaceC2912.m6308(length2, bArrM5996, iM14210);
+        if (iM14212 < -16 || iM14212 > 47) {
+            iM63082 = InterfaceC2912.m6308(length2, bArrM5996, iM14212);
         } else {
             iM63082 = length2 + 1;
-            bArrM5996[length2] = (byte) iM14210;
+            bArrM5996[length2] = (byte) iM14212;
         }
         this.f9167 = iM63082;
     }
@@ -843,11 +843,11 @@ public final class C2895 extends AbstractC2896 {
         C2894 c2894 = this.f9176;
         boolean z = (c2894.f9151 & JSONWriter$Feature.FieldBased.mask) != 0;
         Class<?> cls = obj.getClass();
-        InterfaceC8528 interfaceC8528M14085 = c2894.f9152.m14085(cls, cls, z);
+        InterfaceC8531 interfaceC8531M14087 = c2894.f9152.m14087(cls, cls, z);
         if (m6033()) {
-            interfaceC8528M14085.mo13997(this, obj, null, 0L);
+            interfaceC8531M14087.mo13999(this, obj, null, 0L);
         } else {
-            interfaceC8528M14085.mo5633(this, obj, null, null, 0L);
+            interfaceC8531M14087.mo5633(this, obj, null, null, 0L);
         }
     }
 
@@ -995,7 +995,7 @@ public final class C2895 extends AbstractC2896 {
             飘花落叶言楪子苏兰哲世.飘花落叶言子楪世苏哲兰 r6 = r0.f9156
             r7 = -1
             if (r6 == 0) goto L5e
-            long[] r8 = r6.f24078
+            long[] r8 = r6.f24080
             int r9 = r8.length
             r10 = 32
             long r10 = r4 >>> r10
@@ -1012,7 +1012,7 @@ public final class C2895 extends AbstractC2896 {
         L36:
             int r11 = (r11 > r4 ? 1 : (r11 == r4 ? 0 : -1))
             if (r11 != 0) goto L3f
-            int[] r6 = r6.f24079
+            int[] r6 = r6.f24081
             r6 = r6[r9]
             goto L5f
         L3f:
@@ -1026,7 +1026,7 @@ public final class C2895 extends AbstractC2896 {
             if (r11 >= 0) goto L4a
             int r11 = r11 + r8
         L4a:
-            long[] r12 = r6.f24078
+            long[] r12 = r6.f24080
             r15 = r12[r11]
             int r12 = (r15 > r13 ? 1 : (r15 == r13 ? 0 : -1))
             if (r12 != 0) goto L53
@@ -1034,7 +1034,7 @@ public final class C2895 extends AbstractC2896 {
         L53:
             int r12 = (r4 > r15 ? 1 : (r4 == r15 ? 0 : -1))
             if (r12 != 0) goto L5c
-            int[] r6 = r6.f24079
+            int[] r6 = r6.f24081
             r6 = r6[r11]
             goto L5f
         L5c:
@@ -1053,7 +1053,7 @@ public final class C2895 extends AbstractC2896 {
             int r2 = r0.f9155
             int r6 = r2 + 1
             r0.f9155 = r6
-            r1.m14211(r2, r4)
+            r1.m14213(r2, r4)
             r0.f9167 = r3
             r17.mo5972(r18)
             r0.mo5928(r2)
@@ -1074,48 +1074,48 @@ public final class C2895 extends AbstractC2896 {
     @Override // com.alibaba.fastjson2.AbstractC2896
     /* JADX INFO: renamed from: 飘花落叶言楪世子苏哲兰, reason: contains not printable characters */
     public final void mo5998(long j, byte[] bArr) {
-        int iM14210;
+        int iM14212;
         boolean z;
         int iM6308;
         if (this.f9154 == j) {
             z = true;
-            iM14210 = 0;
+            iM14212 = 0;
         } else {
-            C8601 c8601 = this.f9156;
-            iM14210 = this.f9155;
-            if (c8601 != null) {
-                iM14210 = c8601.m14210(iM14210, j);
+            C8604 c8604 = this.f9156;
+            iM14212 = this.f9155;
+            if (c8604 != null) {
+                iM14212 = c8604.m14212(iM14212, j);
                 int i = this.f9155;
-                if (iM14210 != i) {
+                if (iM14212 != i) {
                     z = true;
                 } else {
                     this.f9155 = i + 1;
                 }
             } else {
-                this.f9155 = iM14210 + 1;
-                if (iM14210 == 0) {
+                this.f9155 = iM14212 + 1;
+                if (iM14212 == 0) {
                     this.f9154 = j;
                 }
-                if (iM14210 != 0 || (this.f9176.f9151 & JSONWriter$Feature.WriteNameAsSymbol.mask) != 0) {
-                    C8601 c86012 = new C8601();
-                    c86012.f24074 = 18;
+                if (iM14212 != 0 || (this.f9176.f9151 & JSONWriter$Feature.WriteNameAsSymbol.mask) != 0) {
+                    C8604 c86042 = new C8604();
+                    c86042.f24076 = 18;
                     long[] jArr = new long[37];
-                    c86012.f24078 = jArr;
+                    c86042.f24080 = jArr;
                     int[] iArr = new int[37];
-                    c86012.f24079 = iArr;
-                    c86012.f24077 = true;
+                    c86042.f24081 = iArr;
+                    c86042.f24079 = true;
                     int i2 = (((int) ((j >>> 32) ^ j)) & Integer.MAX_VALUE) % 37;
                     jArr[i2] = j;
-                    iArr[i2] = iM14210;
-                    c86012.f24075 = 36;
-                    c86012.f24076 = 1;
-                    this.f9156 = c86012;
+                    iArr[i2] = iM14212;
+                    c86042.f24077 = 36;
+                    c86042.f24078 = 1;
+                    this.f9156 = c86042;
                 }
             }
             z = false;
         }
         if (z) {
-            int i3 = -iM14210;
+            int i3 = -iM14212;
             int i4 = this.f9167;
             byte[] bArrM5996 = this.f9157;
             int i5 = i4 + 7;
@@ -1135,11 +1135,11 @@ public final class C2895 extends AbstractC2896 {
         bArrM59962[i6] = -110;
         System.arraycopy(bArr, 0, bArrM59962, i6 + 1, bArr.length);
         int length2 = bArr.length + 1 + i6;
-        if (iM14210 < -16 || iM14210 > 47) {
-            iM6308 = InterfaceC2912.m6308(length2, bArrM59962, iM14210);
+        if (iM14212 < -16 || iM14212 > 47) {
+            iM6308 = InterfaceC2912.m6308(length2, bArrM59962, iM14212);
         } else {
             iM6308 = length2 + 1;
-            bArrM59962[length2] = (byte) iM14210;
+            bArrM59962[length2] = (byte) iM14212;
         }
         this.f9167 = iM6308;
     }
@@ -1236,7 +1236,7 @@ public final class C2895 extends AbstractC2896 {
                     i10 += 3;
                 } else {
                     if (c4 > 56319 || i - i11 < 1 || (c = cArr[i11]) < 56320 || c > 57343) {
-                        C0276.m849(AbstractC6133.m11556(i11, "malformed input off : "));
+                        C0276.m849(AbstractC6136.m11556(i11, "malformed input off : "));
                         return;
                     }
                     int i12 = ((c4 << '\n') + c) - 56613888;

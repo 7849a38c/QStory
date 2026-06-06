@@ -1,77 +1,137 @@
 package p079;
 
-import kotlin.reflect.jvm.internal.impl.descriptors.C4460;
+import androidx.compose.foundation.text.C1012;
+import androidx.compose.runtime.C1322;
+import java.util.List;
+import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.PropertyReference1Impl;
+import kotlin.reflect.jvm.internal.impl.descriptors.C4489;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4461;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4495;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4496;
 import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4499;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
 import kotlin.reflect.jvm.internal.impl.storage.C4844;
-import kotlin.reflect.jvm.internal.impl.types.Variance;
-import net.bytebuddy.description.method.MethodDescription;
-import p046.InterfaceC6477;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4877;
+import kotlin.reflect.jvm.internal.impl.types.AbstractC4916;
+import kotlin.reflect.jvm.internal.impl.types.InterfaceC4872;
+import p046.InterfaceC6480;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public abstract class AbstractC6995 extends AbstractC7010 {
+public abstract class AbstractC6995 extends AbstractC7007 implements InterfaceC4495 {
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final C4844 f18755;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public final C6996 f18756;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final C4489 f18757;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public List f18758;
+
+    static {
+        new PropertyReference1Impl(AbstractC6995.class, "constructors", "getConstructors()Ljava/util/Collection;", 0);
+    }
+
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public AbstractC6995(C4844 c4844, InterfaceC4498 interfaceC4498, InterfaceC6477 interfaceC6477, C4690 c4690, Variance variance, boolean z, int i, C4460 c4460) {
-        super(c4844, interfaceC4498, interfaceC6477, c4690, variance, z, i, c4460);
-        if (c4844 == null) {
-            m12302(0);
-            throw null;
-        }
-        if (interfaceC4498 == null) {
-            m12302(1);
-            throw null;
-        }
-        if (variance == null) {
-            m12302(4);
-            throw null;
-        }
-        if (c4460 != null) {
-        } else {
-            m12302(6);
-            throw null;
-        }
+    public AbstractC6995(C4844 c4844, InterfaceC4498 interfaceC4498, InterfaceC6480 interfaceC6480, C4690 c4690, C4489 c4489) {
+        super(interfaceC4498, interfaceC6480, c4690, InterfaceC4461.f13087);
+        c4844.getClass();
+        interfaceC4498.getClass();
+        c4489.getClass();
+        this.f18755 = c4844;
+        this.f18757 = c4489;
+        c4844.m9590(new C1322(this, 14));
+        this.f18756 = new C6996(this);
     }
 
-    /* JADX INFO: renamed from: 飘花落叶言子苏兰楪世哲, reason: contains not printable characters */
-    public static /* synthetic */ void m12302(int i) {
-        Object[] objArr = new Object[3];
-        switch (i) {
-            case 1:
-                objArr[0] = "containingDeclaration";
-                break;
-            case 2:
-                objArr[0] = "annotations";
-                break;
-            case 3:
-                objArr[0] = "name";
-                break;
-            case 4:
-                objArr[0] = "variance";
-                break;
-            case 5:
-                objArr[0] = "source";
-                break;
-            case 6:
-                objArr[0] = "supertypeLoopChecker";
-                break;
-            default:
-                objArr[0] = "storageManager";
-                break;
-        }
-        objArr[1] = "kotlin/reflect/jvm/internal/impl/descriptors/impl/AbstractLazyTypeParameterDescriptor";
-        objArr[2] = MethodDescription.CONSTRUCTOR_INTERNAL_NAME;
-        throw new IllegalArgumentException(String.format("Argument for @NotNull parameter '%s' of %s.%s must not be null", objArr));
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4486, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4497
+    public final C4489 getVisibility() {
+        return this.f18757;
     }
 
-    @Override // p079.AbstractC7005
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4486
+    public final boolean isExternal() {
+        return false;
+    }
+
+    @Override // p079.AbstractC7008
     public final String toString() {
-        String str = "";
-        String str2 = this.f18848 ? "reified " : "";
-        if (mo9013() != Variance.INVARIANT) {
-            str = mo9013() + " ";
+        return "typealias " + getName().m9345();
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子哲世兰苏楪 */
+    public abstract AbstractC6988 mo9529();
+
+    /* JADX INFO: renamed from: 飘花落叶言子哲苏楪世兰 */
+    public abstract AbstractC4877 mo9531();
+
+    /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世 */
+    public abstract AbstractC4877 mo9532();
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
+    public final InterfaceC4872 mo9011() {
+        return this.f18756;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final Object mo9037(InterfaceC4496 interfaceC4496, Object obj) {
+        return interfaceC4496.mo299(this, obj);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4486
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲 */
+    public final boolean mo9018() {
+        return false;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4495
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰 */
+    public final boolean mo9021() {
+        return AbstractC4916.m9852(mo9532(), new C1012(this, 25), null);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4495
+    /* JADX INFO: renamed from: 飘花落叶言子苏哲世兰楪 */
+    public final List mo9025() {
+        List list = this.f18758;
+        if (list != null) {
+            return list;
         }
-        return str2 + str + getName();
+        AbstractC4394.m8918("declaredTypeParametersImpl");
+        throw null;
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4486
+    /* JADX INFO: renamed from: 飘花落叶言子苏哲世楪兰 */
+    public final boolean mo9026() {
+        return false;
+    }
+
+    @Override // p079.AbstractC7007, p079.AbstractC7008, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final InterfaceC4498 mo9012() {
+        return this;
+    }
+
+    @Override // p079.AbstractC7007
+    /* JADX INFO: renamed from: 飘花落叶言子哲世兰楪苏 */
+    public final InterfaceC4499 mo9012() {
+        return this;
+    }
+
+    @Override // p079.AbstractC7007, p079.AbstractC7008, kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final InterfaceC4476 mo9012() {
+        return this;
     }
 }

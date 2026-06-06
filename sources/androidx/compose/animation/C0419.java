@@ -9,10 +9,10 @@ import androidx.compose.runtime.AbstractC1367;
 import androidx.compose.runtime.InterfaceC1395;
 import androidx.compose.ui.InterfaceC2118;
 import androidx.compose.ui.unit.LayoutDirection;
-import p205.C7901;
+import p205.C7905;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0419 implements InterfaceC0418 {
 
@@ -23,7 +23,7 @@ public final class C0419 implements InterfaceC0418 {
     public final C0236 f1368;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final InterfaceC1395 f1369 = AbstractC1367.m2465(new C7901(0));
+    public final InterfaceC1395 f1369 = AbstractC1367.m2465(new C7905(0));
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public InterfaceC2118 f1370;
@@ -41,7 +41,7 @@ public final class C0419 implements InterfaceC0418 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
     public static final long m1116(C0419 c0419) {
         C0355 c0355 = c0419.f1367;
-        return c0355 != null ? ((C7901) c0355.getValue()).f21880 : ((C7901) ((AbstractC1347) c0419.f1369).getValue()).f21880;
+        return c0355 != null ? ((C7905) c0355.getValue()).f21882 : ((C7905) ((AbstractC1347) c0419.f1369).getValue()).f21882;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */

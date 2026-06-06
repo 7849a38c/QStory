@@ -3,10 +3,10 @@ package com.alibaba.fastjson2;
 import androidx.collection.C0276;
 import androidx.profileinstaller.AbstractC2442;
 import java.util.List;
-import p383.AbstractC9029;
+import p383.AbstractC9032;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2875 extends AbstractC2877 {
 
@@ -69,7 +69,7 @@ public final class C2875 extends AbstractC2877 {
             if (r6 > 0) goto L52
             goto L51
         L3f:
-            lin.xposed.hook.javaplugin.C5553.m10824()
+            lin.xposed.hook.javaplugin.C5553.m10825()
             return r5
         L43:
             if (r6 >= 0) goto L52
@@ -117,6 +117,6 @@ public final class C2875 extends AbstractC2877 {
     @Override // com.alibaba.fastjson2.AbstractC2951
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final void mo5909(AbstractC2898 abstractC2898, C2925 c2925) {
-        throw new JSONException(AbstractC9029.m14588(C2875.class, "UnsupportedOperation "));
+        throw new JSONException(AbstractC9032.m14590(C2875.class, "UnsupportedOperation "));
     }
 }

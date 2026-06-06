@@ -14,12 +14,12 @@ import kotlinx.coroutines.AbstractC5431;
 import kotlinx.coroutines.DispatchException;
 import kotlinx.coroutines.InterfaceC5403;
 import kotlinx.coroutines.InterfaceC5418;
-import p007.AbstractC6133;
-import p052.InterfaceC6550;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p052.InterfaceC6553;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.coroutines.internal.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5352 {
 
@@ -111,12 +111,12 @@ public abstract class AbstractC5352 {
         if (obj != f14931) {
             return (AbstractC5360) obj;
         }
-        C5880.m11233("Does not contain segment");
+        C5919.m11250("Does not contain segment");
         return null;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final Object m10362(AbstractC5360 abstractC5360, long j, InterfaceC6550 interfaceC6550) {
+    public static final Object m10362(AbstractC5360 abstractC5360, long j, InterfaceC6553 interfaceC6553) {
         while (true) {
             if (abstractC5360.f14944 >= j && !abstractC5360.mo10355()) {
                 return abstractC5360;
@@ -128,7 +128,7 @@ public abstract class AbstractC5352 {
             }
             AbstractC5360 abstractC53602 = (AbstractC5360) ((AbstractC5351) objM10350);
             if (abstractC53602 == null) {
-                abstractC53602 = (AbstractC5360) interfaceC6550.invoke(Long.valueOf(abstractC5360.f14944 + 1), abstractC5360);
+                abstractC53602 = (AbstractC5360) interfaceC6553.invoke(Long.valueOf(abstractC5360.f14944 + 1), abstractC5360);
                 if (abstractC5360.m10357(abstractC53602)) {
                     if (abstractC5360.mo10355()) {
                         abstractC5360.m10356();
@@ -144,7 +144,7 @@ public abstract class AbstractC5352 {
         if (i >= 1) {
             return;
         }
-        C5880.m11232(AbstractC6133.m11556(i, "Expected positive parallelism level, but got "));
+        C5919.m11253(AbstractC6136.m11556(i, "Expected positive parallelism level, but got "));
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */

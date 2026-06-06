@@ -3,11 +3,11 @@ package com.alibaba.fastjson2;
 import java.util.Collection;
 import java.util.List;
 import java.util.Map;
-import p291.AbstractC8499;
-import p291.C8544;
+import p291.AbstractC8502;
+import p291.C8547;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.飘花落叶言子苏楪世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2952 extends AbstractC2951 {
 
@@ -87,13 +87,13 @@ public final class C2952 extends AbstractC2951 {
             return;
         }
         if (!(obj instanceof C2920)) {
-            C8544 c8544 = c2925.f9272.m6321().f9152;
+            C8547 c8547 = c2925.f9272.m6321().f9152;
             Class<?> cls = obj.getClass();
-            List listMo14077 = c8544.m14085(cls, cls, false).mo14077();
-            int size = listMo14077.size();
+            List listMo14079 = c8547.m14087(cls, cls, false).mo14079();
+            int size = listMo14079.size();
             JSONArray jSONArray3 = new JSONArray(size);
             while (i < size) {
-                jSONArray3.add(((AbstractC8499) listMo14077.get(i)).mo13974(obj));
+                jSONArray3.add(((AbstractC8502) listMo14079.get(i)).mo13976(obj));
                 i++;
             }
             c2925.f9267 = jSONArray3;

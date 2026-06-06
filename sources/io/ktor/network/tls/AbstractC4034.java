@@ -1,7 +1,7 @@
 package io.ktor.network.tls;
 
 /* JADX INFO: renamed from: io.ktor.network.tls.飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4034 {
     /* JADX WARN: Code restructure failed: missing block: B:36:0x00e3, code lost:
@@ -67,7 +67,7 @@ public abstract class AbstractC4034 {
             goto L45
         L2c:
             java.lang.String r6 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r6)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r6)
             return r3
         L32:
             kotlin.AbstractC5184.m10206(r7)
@@ -99,8 +99,8 @@ public abstract class AbstractC4034 {
             goto L70
         L67:
             java.lang.String r6 = "Invalid TLS version code "
-            java.lang.String r6 = p007.AbstractC6133.m11556(r7, r6)
-            top.suzhelan.qstory.hook.item.C5880.m11230(r6)
+            java.lang.String r6 = p007.AbstractC6136.m11556(r7, r6)
+            top.suzhelan.qstory.hook.item.C5919.m11249(r6)
         L70:
             return r3
         */
@@ -161,7 +161,7 @@ public abstract class AbstractC4034 {
             goto L61
         L2d:
             java.lang.String r7 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r7)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r7)
             return r3
         L33:
             java.lang.Object r7 = r0.L$0
@@ -252,7 +252,7 @@ public abstract class AbstractC4034 {
             throw r4
         L45:
             java.lang.String r3 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r3)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r3)
             return r1
         L4b:
             kotlin.AbstractC5184.m10206(r7)

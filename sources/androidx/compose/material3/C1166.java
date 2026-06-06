@@ -2,11 +2,11 @@ package androidx.compose.material3;
 
 import androidx.compose.ui.text.C2031;
 import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
-import p118.AbstractC7357;
+import p007.AbstractC6136;
+import p118.AbstractC7360;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子哲世苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1166 {
 
@@ -101,21 +101,21 @@ public final class C1166 {
     public final C2031 f3352;
 
     public C1166() {
-        C2031 c2031 = AbstractC7357.f19701;
-        C2031 c20312 = AbstractC7357.f19700;
-        C2031 c20313 = AbstractC7357.f19699;
-        C2031 c20314 = AbstractC7357.f19709;
-        C2031 c20315 = AbstractC7357.f19708;
-        C2031 c20316 = AbstractC7357.f19712;
-        C2031 c20317 = AbstractC7357.f19706;
-        C2031 c20318 = AbstractC7357.f19705;
-        C2031 c20319 = AbstractC7357.f19707;
-        C2031 c203110 = AbstractC7357.f19704;
-        C2031 c203111 = AbstractC7357.f19703;
-        C2031 c203112 = AbstractC7357.f19702;
-        C2031 c203113 = AbstractC7357.f19713;
-        C2031 c203114 = AbstractC7357.f19710;
-        C2031 c203115 = AbstractC7357.f19711;
+        C2031 c2031 = AbstractC7360.f19702;
+        C2031 c20312 = AbstractC7360.f19701;
+        C2031 c20313 = AbstractC7360.f19700;
+        C2031 c20314 = AbstractC7360.f19710;
+        C2031 c20315 = AbstractC7360.f19709;
+        C2031 c20316 = AbstractC7360.f19713;
+        C2031 c20317 = AbstractC7360.f19707;
+        C2031 c20318 = AbstractC7360.f19706;
+        C2031 c20319 = AbstractC7360.f19708;
+        C2031 c203110 = AbstractC7360.f19705;
+        C2031 c203111 = AbstractC7360.f19704;
+        C2031 c203112 = AbstractC7360.f19703;
+        C2031 c203113 = AbstractC7360.f19714;
+        C2031 c203114 = AbstractC7360.f19711;
+        C2031 c203115 = AbstractC7360.f19712;
         this.f3334 = c2031;
         this.f3333 = c20312;
         this.f3332 = c20313;
@@ -160,7 +160,7 @@ public final class C1166 {
     }
 
     public final int hashCode() {
-        return this.f3323.hashCode() + AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(AbstractC6133.m11540(this.f3334.hashCode() * 31, 31, this.f3333), 31, this.f3332), 31, this.f3331), 31, this.f3330), 31, this.f3329), 31, this.f3348), 31, this.f3347), 31, this.f3351), 31, this.f3352), 31, this.f3349), 31, this.f3350), 31, this.f3342), 31, this.f3341), 31, this.f3345), 31, this.f3346), 31, this.f3343), 31, this.f3344), 31, this.f3336), 31, this.f3335), 31, this.f3339), 31, this.f3340), 31, this.f3337), 31, this.f3338), 31, this.f3328), 31, this.f3327), 31, this.f3326), 31, this.f3325), 31, this.f3324);
+        return this.f3323.hashCode() + AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(AbstractC6136.m11540(this.f3334.hashCode() * 31, 31, this.f3333), 31, this.f3332), 31, this.f3331), 31, this.f3330), 31, this.f3329), 31, this.f3348), 31, this.f3347), 31, this.f3351), 31, this.f3352), 31, this.f3349), 31, this.f3350), 31, this.f3342), 31, this.f3341), 31, this.f3345), 31, this.f3346), 31, this.f3343), 31, this.f3344), 31, this.f3336), 31, this.f3335), 31, this.f3339), 31, this.f3340), 31, this.f3337), 31, this.f3338), 31, this.f3328), 31, this.f3327), 31, this.f3326), 31, this.f3325), 31, this.f3324);
     }
 
     public final String toString() {

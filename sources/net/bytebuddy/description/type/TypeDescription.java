@@ -70,11 +70,11 @@ import net.bytebuddy.utility.dispatcher.JavaDispatcher;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.GetSystemPropertyAction;
-import p007.AbstractC6133;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVariableSource {
 
@@ -97,7 +97,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
     @AlwaysNull
     public static final TypeDescription UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Generic extends TypeDefinition, AnnotationSource {
 
         @Deprecated
@@ -115,7 +115,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         @AlwaysNull
         public static final Generic UNDEFINED = null;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static class LazyProxy implements InvocationHandler {
             private final Class<?> type;
@@ -182,14 +182,14 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
         TypeList.Generic getUpperBounds();
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface Visitor<T> {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum AnnotationStripper implements Visitor<Generic> {
                 INSTANCE;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class NonAnnotatedTypeVariable extends OfTypeVariable {
                     private final Generic typeVariable;
 
@@ -245,13 +245,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForSignatureVisitor implements Visitor<SignatureVisitor> {
                 private static final int ONLY_CHARACTER = 0;
                 protected final SignatureVisitor signatureVisitor;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class OfTypeArgument extends ForSignatureVisitor {
                     public OfTypeArgument(SignatureVisitor signatureVisitor) {
                         super(signatureVisitor);
@@ -367,7 +367,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Generalizing implements Visitor<Generic> {
                 INSTANCE;
 
@@ -408,7 +408,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Reifying implements Visitor<Generic> {
                 INITIATING { // from class: net.bytebuddy.description.type.TypeDescription.Generic.Visitor.Reifying.1
                     @Override // net.bytebuddy.description.type.TypeDescription.Generic.Visitor.Reifying, net.bytebuddy.description.type.TypeDescription.Generic.Visitor
@@ -495,7 +495,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
             T onWildcard(Generic generic);
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Assigner implements Visitor<Dispatcher> {
                 INSTANCE;
 
@@ -524,10 +524,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     throw new IllegalArgumentException("A wildcard is not a first level type: " + this);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public interface Dispatcher {
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public static abstract class AbstractBase implements Dispatcher, Visitor<Boolean> {
                         @Override // net.bytebuddy.description.type.TypeDescription.Generic.Visitor.Assigner.Dispatcher
                         public boolean isAssignableFrom(Generic generic) {
@@ -535,7 +535,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class ForNonGenericType extends AbstractBase {
                         private final TypeDescription typeDescription;
@@ -607,7 +607,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
                     boolean isAssignableFrom(Generic generic);
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class ForGenericArray extends AbstractBase {
                         private final Generic genericArray;
@@ -658,16 +658,16 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class ForParameterizedType extends AbstractBase {
                         private final Generic parameterizedType;
 
-                        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                         public enum ParameterAssigner implements Visitor<Dispatcher> {
                             INSTANCE;
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class ContravariantBinding implements Dispatcher {
                                 private final Generic lowerBound;
@@ -697,7 +697,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class CovariantBinding implements Dispatcher {
                                 private final Generic upperBound;
@@ -723,7 +723,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                                 }
                             }
 
-                            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                             @HashCodeAndEqualsPlugin.Enhance
                             public static class InvariantBinding implements Dispatcher {
                                 private final Generic typeDescription;
@@ -836,7 +836,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                             if (typeArguments.size() != typeArguments2.size()) {
                                 StringBuilder sb = new StringBuilder("Incompatible generic types: ");
                                 sb.append(generic);
-                                C5553.m10818(sb, " and ", this.parameterizedType);
+                                C5553.m10819(sb, " and ", this.parameterizedType);
                                 return null;
                             }
                             for (int i = 0; i < typeArguments.size(); i++) {
@@ -872,7 +872,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance
                     public static class ForTypeVariable extends AbstractBase {
                         private final Generic typeVariable;
@@ -934,10 +934,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class Substitutor implements Visitor<Generic> {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForDetachment extends Substitutor {
                     private final ElementMatcher<? super TypeDescription> typeMatcher;
@@ -992,7 +992,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForTokenNormalization extends Substitutor {
                     private final TypeDescription typeDescription;
@@ -1043,12 +1043,12 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForTypeVariableBinding extends WithoutTypeSubstitution {
                     private final Generic parameterizedType;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     public class RetainedMethodTypeVariable extends OfTypeVariable {
                         private final Generic typeVariable;
 
@@ -1077,7 +1077,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                         }
                     }
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                     public class TypeVariableSubstitutor implements TypeVariableSource.Visitor<Generic> {
                         private final Generic typeVariable;
@@ -1171,7 +1171,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     return new OfWildcardType.Latent(generic.getUpperBounds().accept(this), generic.getLowerBounds().accept(this), generic);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForReplacement extends Substitutor {
                     private final TypeDescription typeDescription;
@@ -1222,7 +1222,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static abstract class WithoutTypeSubstitution extends Substitutor {
                     @Override // net.bytebuddy.description.type.TypeDescription.Generic.Visitor.Substitutor, net.bytebuddy.description.type.TypeDescription.Generic.Visitor
                     public /* bridge */ /* synthetic */ Generic onGenericArray(Generic generic) {
@@ -1250,7 +1250,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForAttachment extends Substitutor {
                     private final TypeDescription declaringType;
@@ -1332,7 +1332,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForRawType implements Visitor<Generic> {
                 private final TypeDescription declaringType;
 
@@ -1366,7 +1366,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum NoOp implements Visitor<Generic> {
                 INSTANCE;
 
@@ -1396,7 +1396,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum TypeErasing implements Visitor<Generic> {
                 INSTANCE;
 
@@ -1436,7 +1436,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:100)
              */
             /* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Validator implements Visitor<Boolean> {
                 private static final /* synthetic */ Validator[] $VALUES;
                 public static final Validator EXCEPTION;
@@ -1452,7 +1452,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 private final boolean acceptsVariable;
                 private final boolean acceptsVoid;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public enum ForTypeAnnotations implements Visitor<Boolean> {
                     INSTANCE;
 
@@ -1687,7 +1687,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class Reducing implements Visitor<TypeDescription> {
                 private final TypeDescription declaringType;
@@ -1763,7 +1763,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfGenericArray extends AbstractBase {
             private transient /* synthetic */ int hashCode;
 
@@ -1910,7 +1910,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return getComponentType().getTypeName() + "[]";
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Latent extends OfGenericArray {
                 private final AnnotationSource annotationSource;
                 private final Generic componentType;
@@ -1931,7 +1931,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedType extends OfGenericArray {
                 private final AnnotationReader annotationReader;
                 private final GenericArrayType genericArrayType;
@@ -1963,7 +1963,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @HashCodeAndEqualsPlugin.Enhance
         public static abstract class Builder {
 
@@ -1971,7 +1971,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             private static final Type UNDEFINED = null;
             protected final List<? extends AnnotationDescription> annotations;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Visitor implements Visitor<Builder> {
                 INSTANCE;
 
@@ -2016,23 +2016,23 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
                 if (!typeDescription.represents(TargetType.class)) {
                     if (!typeDescription.isGenerified()) {
-                        C5880.m11230(AbstractC2442.m4554(typeDescription, " is not a parameterized type"));
+                        C5919.m11249(AbstractC2442.m4554(typeDescription, " is not a parameterized type"));
                         return null;
                     }
                     if (generic == null && declaringType != null && !typeDescription.isStatic()) {
-                        C5880.m11230(AbstractC2442.m4554(typeDescription, " requires an owner type"));
+                        C5919.m11249(AbstractC2442.m4554(typeDescription, " requires an owner type"));
                         return null;
                     }
                     if (generic != null && !generic.asErasure().equals(declaringType)) {
-                        C5553.m10807(generic, " does not represent required owner for ", typeDescription);
+                        C5553.m10808(generic, " does not represent required owner for ", typeDescription);
                         return null;
                     }
                     if (generic != null && (typeDescription.isStatic() ^ generic.getSort().isNonGeneric())) {
-                        C5553.m10807(generic, " does not define the correct parameters for owning ", typeDescription);
+                        C5553.m10808(generic, " does not define the correct parameters for owning ", typeDescription);
                         return null;
                     }
                     if (typeDescription.getTypeVariables().size() != collection.size()) {
-                        C5553.m10807(collection, " does not contain number of required parameters for ", typeDescription);
+                        C5553.m10808(collection, " does not contain number of required parameters for ", typeDescription);
                         return null;
                     }
                 }
@@ -2042,13 +2042,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             public static Builder rawType(TypeDescription typeDescription, @MaybeNull Generic generic) {
                 TypeDescription declaringType = typeDescription.getDeclaringType();
                 if (declaringType == null && generic != null) {
-                    C5553.m10807(typeDescription, " does not have a declaring type: ", generic);
+                    C5553.m10808(typeDescription, " does not have a declaring type: ", generic);
                     return null;
                 }
                 if (declaringType == null || (generic != null && declaringType.equals(generic.asErasure()))) {
                     return new OfNonGenericType(typeDescription, generic);
                 }
-                C5553.m10807(generic, " is not the declaring type of ", typeDescription);
+                C5553.m10808(generic, " is not the declaring type of ", typeDescription);
                 return null;
             }
 
@@ -2066,7 +2066,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
             public Builder asArray(int i) {
                 if (i < 1) {
-                    C5880.m11230(AbstractC6133.m11556(i, "Cannot define an array of a non-positive arity: "));
+                    C5919.m11249(AbstractC6136.m11556(i, "Cannot define an array of a non-positive arity: "));
                     return null;
                 }
                 Generic genericBuild = build();
@@ -2106,7 +2106,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return this.annotations.hashCode() + (getClass().hashCode() * 31);
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfGenericArrayType extends Builder {
                 private final Generic componentType;
@@ -2147,7 +2147,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfTypeVariable extends Builder {
                 private final String symbol;
@@ -2188,7 +2188,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfParameterizedType extends Builder {
 
@@ -2301,7 +2301,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return annotate((Collection<? extends AnnotationDescription>) Arrays.asList(annotationDescriptionArr));
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class OfNonGenericType extends Builder {
 
@@ -2324,7 +2324,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     if (!this.typeDescription.represents(Void.TYPE) || this.annotations.isEmpty()) {
                         return new OfNonGenericType.Latent(this.typeDescription, this.ownerType, new AnnotationSource.Explicit(this.annotations));
                     }
-                    C5880.m11230("The void non-type cannot be annotated");
+                    C5919.m11249("The void non-type cannot be annotated");
                     return null;
                 }
 
@@ -2505,11 +2505,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfNonGenericType extends AbstractBase {
             private transient /* synthetic */ int hashCode;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForErasure extends OfNonGenericType {
                 private final TypeDescription typeDescription;
 
@@ -2542,7 +2542,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForReifiedErasure extends OfNonGenericType {
                 private final TypeDescription typeDescription;
 
@@ -2731,7 +2731,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return asErasure().toString();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedType extends OfNonGenericType {
                 private static final Map<Class<?>, Generic> TYPE_CACHE;
                 private final AnnotationReader annotationReader;
@@ -2818,7 +2818,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Latent extends OfNonGenericType {
                 private final AnnotationSource annotationSource;
 
@@ -2865,11 +2865,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfParameterizedType extends AbstractBase {
             private transient /* synthetic */ int hashCode;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForGenerifiedErasure extends OfParameterizedType {
                 private final TypeDescription typeDescription;
 
@@ -2909,7 +2909,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForReifiedType extends OfParameterizedType {
                 private final Generic parameterizedType;
 
@@ -2967,7 +2967,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Latent extends OfParameterizedType {
                 private final AnnotationSource annotationSource;
 
@@ -3010,7 +3010,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum RenderingDelegate {
                 FOR_LEGACY_VM { // from class: net.bytebuddy.description.type.TypeDescription.Generic.OfParameterizedType.RenderingDelegate.1
                     @Override // net.bytebuddy.description.type.TypeDescription.Generic.OfParameterizedType.RenderingDelegate
@@ -3232,12 +3232,12 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return sb.toString();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedType extends OfParameterizedType {
                 private final AnnotationReader annotationReader;
                 private final ParameterizedType parameterizedType;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ParameterArgumentTypeList extends TypeList.Generic.AbstractBase {
                     private final AnnotationReader annotationReader;
                     private final Type[] argumentType;
@@ -3301,11 +3301,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfTypeVariable extends AbstractBase {
             private transient /* synthetic */ int hashCode;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Symbolic extends AbstractBase {
                 private final AnnotationSource annotationSource;
                 private final String symbol;
@@ -3462,7 +3462,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithAnnotationOverlay extends OfTypeVariable {
                 private final AnnotationSource annotationSource;
                 private final Generic typeVariable;
@@ -3630,12 +3630,12 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return getSymbol();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedType extends OfTypeVariable {
                 private final AnnotationReader annotationReader;
                 private final TypeVariable<?> typeVariable;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class TypeVariableBoundList extends TypeList.Generic.AbstractBase {
                     private final AnnotationReader annotationReader;
                     private final Type[] bound;
@@ -3688,7 +3688,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     if (genericDeclaration instanceof Constructor) {
                         return new MethodDescription.ForLoadedConstructor((Constructor) genericDeclaration);
                     }
-                    C8173.m13643(genericDeclaration, "Unknown declaration: ");
+                    C7546.m12745(genericDeclaration, "Unknown declaration: ");
                     return null;
                 }
 
@@ -3708,12 +3708,12 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfWildcardType extends AbstractBase {
             public static final String SYMBOL = "?";
             private transient /* synthetic */ int hashCode;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class Latent extends OfWildcardType {
                 private final AnnotationSource annotationSource;
                 private final List<? extends Generic> lowerBounds;
@@ -3921,12 +3921,12 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return sb.toString();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedType extends OfWildcardType {
                 private final AnnotationReader annotationReader;
                 private final WildcardType wildcardType;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WildcardLowerBoundTypeList extends TypeList.Generic.AbstractBase {
                     private final AnnotationReader annotationReader;
                     private final Type[] lowerBound;
@@ -3947,7 +3947,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class WildcardUpperBoundTypeList extends TypeList.Generic.AbstractBase {
                     private final AnnotationReader annotationReader;
                     private final Type[] upperBound;
@@ -4004,11 +4004,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class LazyProjection extends AbstractBase {
             private transient /* synthetic */ int hashCode;
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedFieldType extends WithEagerNavigation.OfAnnotatedElement {
                 private final Field field;
                 private transient /* synthetic */ Generic resolved;
@@ -4044,7 +4044,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedReturnType extends WithEagerNavigation.OfAnnotatedElement {
                 private final Method method;
                 private transient /* synthetic */ Generic resolved;
@@ -4080,7 +4080,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForLoadedSuperClass extends WithLazyNavigation.OfAnnotatedElement {
                 private transient /* synthetic */ Generic resolved;
                 private final Class<?> type;
@@ -4121,7 +4121,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class OfConstructorParameter extends WithEagerNavigation.OfAnnotatedElement {
                 private final Constructor<?> constructor;
                 private transient /* synthetic */ Generic delegate;
@@ -4171,7 +4171,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class OfMethodParameter extends WithEagerNavigation.OfAnnotatedElement {
                 private final Class<?>[] erasure;
                 private final int index;
@@ -4221,7 +4221,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class OfRecordComponent extends WithEagerNavigation.OfAnnotatedElement {
                 private final Object recordComponent;
                 private transient /* synthetic */ Generic resolved;
@@ -4257,10 +4257,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class WithEagerNavigation extends LazyProjection {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static abstract class OfAnnotatedElement extends WithEagerNavigation {
                     public abstract AnnotationReader getAnnotationReader();
 
@@ -4298,10 +4298,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class WithLazyNavigation extends LazyProjection {
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class LazyInterfaceList extends TypeList.Generic.AbstractBase {
                     private final LazyProjection delegate;
                     private final TypeList.Generic rawInterfaces;
@@ -4326,7 +4326,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class LazyInterfaceType extends WithLazyNavigation {
                     private final LazyProjection delegate;
                     private final int index;
@@ -4367,7 +4367,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class LazySuperClass extends WithLazyNavigation {
                     private final LazyProjection delegate;
                     private transient /* synthetic */ Generic resolved;
@@ -4409,7 +4409,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static abstract class OfAnnotatedElement extends WithLazyNavigation {
                     public abstract AnnotationReader getAnnotationReader();
 
@@ -4573,7 +4573,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 return resolve().toString();
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class WithResolvedErasure extends WithEagerNavigation {
                 private final AnnotationSource annotationSource;
                 private final Generic delegate;
@@ -4613,14 +4613,14 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface AnnotationReader {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class Delegator implements AnnotationReader {
                 private static final boolean ACCESS_CONTROLLER;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static abstract class Chained extends Delegator {
                     protected final AnnotationReader annotationReader;
@@ -4648,14 +4648,14 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     public abstract AnnotatedElement resolve(AnnotatedElement annotatedElement);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedExecutableExceptionType extends Delegator {
                     protected static final Dispatcher DISPATCHER = (Dispatcher) Delegator.doPrivileged(JavaDispatcher.of(Dispatcher.class));
                     private final AccessibleObject executable;
                     private final int index;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @JavaDispatcher.Proxied("java.lang.reflect.Executable")
                     public interface Dispatcher {
                         @JavaDispatcher.Defaults
@@ -4690,14 +4690,14 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedExecutableParameterType extends Delegator {
                     protected static final Dispatcher DISPATCHER = (Dispatcher) Delegator.doPrivileged(JavaDispatcher.of(Dispatcher.class));
                     private final AccessibleObject executable;
                     private final int index;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @JavaDispatcher.Proxied("java.lang.reflect.Executable")
                     public interface Dispatcher {
                         @JavaDispatcher.Defaults
@@ -4732,13 +4732,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedField extends Delegator {
                     protected static final Dispatcher DISPATCHER = (Dispatcher) Delegator.doPrivileged(JavaDispatcher.of(Dispatcher.class));
                     private final Field field;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @JavaDispatcher.Proxied("java.lang.reflect.Field")
                     public interface Dispatcher {
                         @JavaDispatcher.Defaults
@@ -4769,7 +4769,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedInterface extends Delegator {
                     private final int index;
@@ -4802,13 +4802,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedMethodReturnType extends Delegator {
                     protected static final Dispatcher DISPATCHER = (Dispatcher) Delegator.doPrivileged(JavaDispatcher.of(Dispatcher.class));
                     private final Method method;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @JavaDispatcher.Proxied("java.lang.reflect.Method")
                     public interface Dispatcher {
                         @JavaDispatcher.Defaults
@@ -4839,7 +4839,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 public static class ForLoadedRecordComponent extends Delegator {
                     private final Object recordComponent;
 
@@ -4853,7 +4853,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance(includeSyntheticFields = true)
                 public static class ForLoadedSuperClass extends Delegator {
                     private final Class<?> type;
@@ -4880,7 +4880,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class ForLoadedTypeVariable extends Delegator {
                     private final TypeVariable<?> typeVariable;
@@ -4913,7 +4913,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     }
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class Simple extends Delegator {
                     private final AnnotatedElement annotatedElement;
@@ -5016,11 +5016,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
             AnnotatedElement resolve();
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForOwnerType extends Delegator.Chained {
                 private static final AnnotatedType ANNOTATED_TYPE = (AnnotatedType) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedType.class));
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedType")
                 public interface AnnotatedType {
                     @JavaDispatcher.Defaults
@@ -5049,11 +5049,11 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static class ForComponentType extends Delegator.Chained {
                 private static final AnnotatedParameterizedType ANNOTATED_PARAMETERIZED_TYPE = (AnnotatedParameterizedType) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedParameterizedType.class));
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedArrayType")
                 public interface AnnotatedParameterizedType {
                     @JavaDispatcher.Proxied("getAnnotatedGenericComponentType")
@@ -5087,7 +5087,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum NoOp implements AnnotationReader, AnnotatedElement {
                 INSTANCE;
 
@@ -5157,13 +5157,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForTypeArgument extends Delegator.Chained {
                 private static final AnnotatedParameterizedType ANNOTATED_PARAMETERIZED_TYPE = (AnnotatedParameterizedType) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedParameterizedType.class));
                 private final int index;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedParameterizedType")
                 public interface AnnotatedParameterizedType {
                     @JavaDispatcher.Proxied("getAnnotatedActualTypeArguments")
@@ -5214,13 +5214,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForTypeVariableBoundType extends Delegator.Chained {
                 private static final AnnotatedTypeVariable ANNOTATED_TYPE_VARIABLE = (AnnotatedTypeVariable) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedTypeVariable.class));
                 private final int index;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedTypeVariable")
                 public interface AnnotatedTypeVariable {
                     @JavaDispatcher.Proxied("getAnnotatedBounds")
@@ -5231,14 +5231,14 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                     boolean isInstance(AnnotatedElement annotatedElement);
                 }
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @HashCodeAndEqualsPlugin.Enhance
                 public static class OfFormalTypeVariable extends Delegator {
                     private static final FormalTypeVariable TYPE_VARIABLE = (FormalTypeVariable) Delegator.doPrivileged(JavaDispatcher.of(FormalTypeVariable.class));
                     private final int index;
                     private final TypeVariable<?> typeVariable;
 
-                    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                     @JavaDispatcher.Proxied("java.lang.reflect.TypeVariable")
                     public interface FormalTypeVariable {
                         @JavaDispatcher.Defaults
@@ -5317,13 +5317,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForWildcardLowerBoundType extends Delegator.Chained {
                 private static final AnnotatedWildcardType ANNOTATED_WILDCARD_TYPE = (AnnotatedWildcardType) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedWildcardType.class));
                 private final int index;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedWildcardType")
                 public interface AnnotatedWildcardType {
                     @JavaDispatcher.Proxied("getAnnotatedLowerBounds")
@@ -5374,13 +5374,13 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
                 }
             }
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             @HashCodeAndEqualsPlugin.Enhance
             public static class ForWildcardUpperBoundType extends Delegator.Chained {
                 private static final AnnotatedWildcardType ANNOTATED_WILDCARD_TYPE = (AnnotatedWildcardType) Delegator.doPrivileged(JavaDispatcher.of(AnnotatedWildcardType.class));
                 private final int index;
 
-                /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+                /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
                 @JavaDispatcher.Proxied("java.lang.reflect.AnnotatedWildcardType")
                 public interface AnnotatedWildcardType {
                     @JavaDispatcher.Proxied("getAnnotatedUpperBounds")
@@ -5433,7 +5433,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class AbstractBase extends ModifierReviewable.AbstractBase implements Generic {
             @Override // net.bytebuddy.description.type.TypeDescription.Generic
             public Generic asRawType() {
@@ -5457,7 +5457,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class LazyProxy implements InvocationHandler {
         private final Class<?> type;
@@ -5599,7 +5599,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
     @MaybeNull
     ModuleDescription toModuleDescription();
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase extends TypeVariableSource.AbstractBase implements TypeDescription {
         private static final boolean ACCESS_CONTROLLER;
         public static final boolean RAW_TYPES;
@@ -6029,10 +6029,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             return sb.toString();
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static abstract class OfSimpleType extends AbstractBase {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public static abstract class WithDelegation extends OfSimpleType {
                 public abstract TypeDescription delegate();
 
@@ -6315,7 +6315,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ArrayProjection extends AbstractBase {
         private static final int ARRAY_EXCLUDED = 8712;
         private static final int ARRAY_IMPLIED = 1040;
@@ -6329,7 +6329,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
 
         public static TypeDescription of(TypeDescription typeDescription, int i) {
             if (i < 0) {
-                C5880.m11230("Arrays cannot have a negative arity");
+                C5919.m11249("Arrays cannot have a negative arity");
                 return null;
             }
             while (typeDescription.isArray()) {
@@ -6533,7 +6533,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForPackageDescription extends AbstractBase.OfSimpleType {
         private final PackageDescription packageDescription;
 
@@ -6652,7 +6652,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class SuperTypeLoading extends AbstractBase {
 
         @MaybeNull
@@ -6660,10 +6660,10 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         private final ClassLoadingDelegate classLoadingDelegate;
         private final TypeDescription delegate;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public interface ClassLoadingDelegate {
 
-            /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+            /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
             public enum Simple implements ClassLoadingDelegate {
                 INSTANCE;
 
@@ -6676,7 +6676,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             Class<?> load(String str, @MaybeNull ClassLoader classLoader);
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class ClassLoadingTypeList extends TypeList.Generic.AbstractBase {
 
             @MaybeNull
@@ -6701,7 +6701,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
             }
         }
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public static class ClassLoadingTypeProjection extends Generic.LazyProjection {
 
             @MaybeNull
@@ -6970,7 +6970,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Latent extends AbstractBase.OfSimpleType {
         private final List<? extends Generic> interfaces;
         private final int modifiers;
@@ -7101,7 +7101,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedType extends AbstractBase implements Serializable {
         private static final boolean ACCESS_CONTROLLER;
         private static final Dispatcher DISPATCHER;
@@ -7113,7 +7113,7 @@ public interface TypeDescription extends TypeDefinition, ByteCodeElement, TypeVa
         private transient /* synthetic */ MethodList declaredMethods;
         private final Class<?> type;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         @JavaDispatcher.Defaults
         @JavaDispatcher.Proxied("java.lang.Class")
         public interface Dispatcher {

@@ -1,45 +1,72 @@
 package p088;
 
-import kotlin.reflect.jvm.internal.AbstractC5061;
-import kotlinx.serialization.json.JsonDecodingException;
-import kotlinx.serialization.json.internal.AbstractC5506;
-import p089.InterfaceC7180;
-import p090.InterfaceC7182;
-import p090.InterfaceC7183;
-import p091.C7186;
-import p091.C7192;
-import p091.InterfaceC7187;
-import p392.AbstractC9121;
+import kotlin.jvm.internal.AbstractC4394;
+import kotlinx.serialization.json.internal.AbstractC5484;
+import p091.InterfaceC7190;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世苏兰哲楪子.飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7160 implements InterfaceC7180 {
+public final class C7160 extends AbstractC7147 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C7160 f19137 = new C7160();
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public final InterfaceC7190 f19134;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final C7186 f19136 = AbstractC5061.m10032("kotlinx.serialization.json.JsonNull", C7192.f19209, new InterfaceC7187[0]);
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final String f19135;
 
-    @Override // p089.InterfaceC7180
-    public final Object deserialize(InterfaceC7183 interfaceC7183) {
-        AbstractC9121.m14659(interfaceC7183);
-        if (interfaceC7183.mo6865()) {
-            throw new JsonDecodingException(AbstractC5506.m10701("Expected 'null' literal", null, null, -1, null), "Expected 'null' literal", -1, null, null, null);
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public final boolean f19136;
+
+    public C7160(Object obj, boolean z, InterfaceC7190 interfaceC7190) {
+        obj.getClass();
+        this.f19136 = z;
+        this.f19134 = interfaceC7190;
+        this.f19135 = obj.toString();
+        if (interfaceC7190 == null || interfaceC7190.isInline()) {
+            return;
         }
-        return C7159.INSTANCE;
+        C5919.m11249("Failed requirement.");
+        throw null;
     }
 
-    @Override // p089.InterfaceC7180
-    public final InterfaceC7187 getDescriptor() {
-        return f19136;
+    public final boolean equals(Object obj) {
+        if (this == obj) {
+            return true;
+        }
+        if (obj == null || C7160.class != obj.getClass()) {
+            return false;
+        }
+        C7160 c7160 = (C7160) obj;
+        return this.f19136 == c7160.f19136 && AbstractC4394.m8917(this.f19135, c7160.f19135);
     }
 
-    @Override // p089.InterfaceC7180
-    public final void serialize(InterfaceC7182 interfaceC7182, Object obj) {
-        ((C7159) obj).getClass();
-        AbstractC9121.m14661(interfaceC7182);
-        interfaceC7182.mo6799();
+    public final int hashCode() {
+        return this.f19135.hashCode() + (Boolean.hashCode(this.f19136) * 31);
+    }
+
+    @Override // p088.AbstractC7147
+    public final String toString() {
+        boolean z = this.f19136;
+        String str = this.f19135;
+        if (!z) {
+            return str;
+        }
+        StringBuilder sb = new StringBuilder();
+        AbstractC5484.m10638(sb, str);
+        return sb.toString();
+    }
+
+    @Override // p088.AbstractC7147
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
+    public final boolean mo12395() {
+        return this.f19136;
+    }
+
+    @Override // p088.AbstractC7147
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
+    public final String mo12396() {
+        return this.f19135;
     }
 }

@@ -11,33 +11,33 @@ import com.bumptech.glide.load.engine.bitmap_recycle.InterfaceC2978;
 import java.nio.ByteBuffer;
 import java.security.MessageDigest;
 import java.util.concurrent.locks.Lock;
-import p222.AbstractC7984;
-import p286.InterfaceC8389;
+import p222.AbstractC7988;
+import p286.InterfaceC8392;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子世楪苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3020 extends AbstractC3024 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final byte[] f9625 = "com.bumptech.glide.load.resource.bitmap.RoundedCorners".getBytes(InterfaceC8389.f23269);
+    public static final byte[] f9625 = "com.bumptech.glide.load.resource.bitmap.RoundedCorners".getBytes(InterfaceC8392.f23271);
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final int f9626;
 
     public C3020(int i) {
-        AbstractC7984.m13431("roundingRadius must be greater than 0.", i > 0);
+        AbstractC7988.m13443("roundingRadius must be greater than 0.", i > 0);
         this.f9626 = i;
     }
 
-    @Override // p286.InterfaceC8389
+    @Override // p286.InterfaceC8392
     public final boolean equals(Object obj) {
         return (obj instanceof C3020) && this.f9626 == ((C3020) obj).f9626;
     }
 
-    @Override // p286.InterfaceC8389
+    @Override // p286.InterfaceC8392
     public final int hashCode() {
-        return AbstractC7984.m13439(-569625254, AbstractC7984.m13439(this.f9626, 17));
+        return AbstractC7988.m13451(-569625254, AbstractC7988.m13451(this.f9626, 17));
     }
 
     @Override // com.bumptech.glide.load.resource.bitmap.AbstractC3024
@@ -46,7 +46,7 @@ public final class C3020 extends AbstractC3024 {
         Bitmap bitmapMo6401;
         Paint paint = AbstractC3018.f9624;
         int i3 = this.f9626;
-        AbstractC7984.m13431("roundingRadius must be greater than 0.", i3 > 0);
+        AbstractC7988.m13443("roundingRadius must be greater than 0.", i3 > 0);
         Lock lock = AbstractC3018.f9623;
         Bitmap.Config config = Bitmap.Config.RGBA_F16;
         Bitmap.Config config2 = config.equals(bitmap.getConfig()) ? config : Bitmap.Config.ARGB_8888;
@@ -85,7 +85,7 @@ public final class C3020 extends AbstractC3024 {
         }
     }
 
-    @Override // p286.InterfaceC8389
+    @Override // p286.InterfaceC8392
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final void mo6410(MessageDigest messageDigest) {
         messageDigest.update(f9625);

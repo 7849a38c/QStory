@@ -8,7 +8,7 @@ import java.util.function.BiFunction;
 import java.util.function.Function;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2743 implements Function {
 
@@ -69,7 +69,7 @@ public final class C2743 implements Function {
             int r9 = r8.getParameterCount()
             r1 = 1
             if (r9 != r1) goto L44
-            java.util.function.Function r8 = p293.AbstractC8572.m14118(r8)
+            java.util.function.Function r8 = p293.AbstractC8575.m14120(r8)
             r6 = r0
             r0 = r8
             r8 = r6
@@ -77,7 +77,7 @@ public final class C2743 implements Function {
         L44:
             r1 = 2
             if (r9 != r1) goto L4c
-            java.util.function.BiFunction r8 = p293.AbstractC8572.m14120(r8)
+            java.util.function.BiFunction r8 = p293.AbstractC8575.m14122(r8)
             goto L4d
         L4c:
             r8 = r0

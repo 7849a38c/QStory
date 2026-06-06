@@ -5,10 +5,10 @@ import android.view.View;
 import android.view.WindowInsets;
 import java.util.Objects;
 import java.util.WeakHashMap;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲兰世苏楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2225 {
 
@@ -59,12 +59,12 @@ public final class C2225 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static C7660 m4052(C7660 c7660, int i, int i2, int i3, int i4) {
-        int iMax = Math.max(0, c7660.f20813 - i);
-        int iMax2 = Math.max(0, c7660.f20812 - i2);
-        int iMax3 = Math.max(0, c7660.f20811 - i3);
-        int iMax4 = Math.max(0, c7660.f20810 - i4);
-        return (iMax == i && iMax2 == i2 && iMax3 == i3 && iMax4 == i4) ? c7660 : C7660.m12897(iMax, iMax2, iMax3, iMax4);
+    public static C7664 m4052(C7664 c7664, int i, int i2, int i3, int i4) {
+        int iMax = Math.max(0, c7664.f20815 - i);
+        int iMax2 = Math.max(0, c7664.f20814 - i2);
+        int iMax3 = Math.max(0, c7664.f20813 - i3);
+        int iMax4 = Math.max(0, c7664.f20812 - i4);
+        return (iMax == i && iMax2 == i2 && iMax3 == i3 && iMax4 == i4) ? c7664 : C7664.m12910(iMax, iMax2, iMax3, iMax4);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
@@ -107,28 +107,28 @@ public final class C2225 {
     public final C2225 m4054(int i, int i2, int i3, int i4) {
         int i5 = Build.VERSION.SDK_INT;
         AbstractC2223 c2220 = i5 >= 36 ? new C2220(this) : i5 >= 35 ? new C2221(this) : i5 >= 34 ? new C2233(this) : i5 >= 31 ? new C2232(this) : i5 >= 30 ? new C2235(this) : i5 >= 29 ? new C2234(this) : new C2231(this);
-        c2220.mo4048(C7660.m12897(i, i2, i3, i4));
+        c2220.mo4048(C7664.m12910(i, i2, i3, i4));
         return c2220.mo4046();
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
     public final int m4055() {
-        return this.f6520.mo4037().f20812;
+        return this.f6520.mo4037().f20814;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
     public final int m4056() {
-        return this.f6520.mo4037().f20811;
+        return this.f6520.mo4037().f20813;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
     public final int m4057() {
-        return this.f6520.mo4037().f20813;
+        return this.f6520.mo4037().f20815;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final int m4058() {
-        return this.f6520.mo4037().f20810;
+        return this.f6520.mo4037().f20812;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */

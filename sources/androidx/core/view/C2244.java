@@ -6,11 +6,11 @@ import android.os.Bundle;
 import android.view.ContentInfo;
 import androidx.activity.AbstractC0053;
 import java.util.Locale;
-import p035.C6335;
-import top.suzhelan.qstory.hook.item.C5880;
+import p022.C6267;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2244 implements InterfaceC2245, InterfaceC2261 {
 
@@ -39,18 +39,18 @@ public final class C2244 implements InterfaceC2245, InterfaceC2261 {
         int i = c2244.f6542;
         if (i < 0) {
             Locale locale = Locale.US;
-            C5880.m11230("source is out of range of [0, 5] (too low)");
+            C5919.m11249("source is out of range of [0, 5] (too low)");
             throw null;
         }
         if (i > 5) {
             Locale locale2 = Locale.US;
-            C5880.m11230("source is out of range of [0, 5] (too high)");
+            C5919.m11249("source is out of range of [0, 5] (too high)");
             throw null;
         }
         this.f6542 = i;
         int i2 = c2244.f6539;
         if ((i2 & 1) != i2) {
-            C6335.m11890("Requested flags 0x", Integer.toHexString(i2), ", but only 0x", Integer.toHexString(1), " are allowed");
+            C6267.m11758("Requested flags 0x", Integer.toHexString(i2), ", but only 0x", Integer.toHexString(1), " are allowed");
             throw null;
         }
         this.f6539 = i2;

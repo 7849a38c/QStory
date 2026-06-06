@@ -4,11 +4,11 @@ import com.esotericsoftware.kryo.util.DefaultClassResolver;
 import java.io.FilterInputStream;
 import java.io.IOException;
 import java.io.InputStream;
-import p007.AbstractC6133;
-import top.suzhelan.qstory.hook.item.C5880;
+import p007.AbstractC6136;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.data.飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2971 extends FilterInputStream {
 
@@ -27,7 +27,7 @@ public final class C2971 extends FilterInputStream {
     public C2971(InputStream inputStream, int i) {
         super(inputStream);
         if (i < -1 || i > 8) {
-            C5880.m11230(AbstractC6133.m11556(i, "Cannot add invalid orientation: "));
+            C5919.m11249(AbstractC6136.m11556(i, "Cannot add invalid orientation: "));
             throw null;
         }
         this.f9395 = (byte) i;

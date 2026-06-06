@@ -48,23 +48,23 @@ import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlin.jvm.internal.Ref$ObjectRef;
 import kotlin.reflect.jvm.internal.types.AbstractC4921;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p112.C7323;
-import p112.C7324;
-import p112.C7325;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
 import p112.C7326;
-import p175.AbstractC7734;
-import p205.C7903;
-import p205.InterfaceC7891;
-import p210.AbstractC7931;
-import p251.C8173;
-import p253.AbstractC8186;
-import top.suzhelan.qstory.hook.item.C5880;
+import p112.C7327;
+import p112.C7328;
+import p112.C7329;
+import p144.C7546;
+import p175.AbstractC7738;
+import p205.C7907;
+import p205.InterfaceC7895;
+import p210.AbstractC7935;
+import p253.AbstractC8189;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子苏世楪哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1655, InterfaceC1695, InterfaceC1804 {
 
@@ -78,7 +78,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     public C1775 f5245;
 
     /* JADX INFO: renamed from: 飘花落叶言子世兰苏楪哲, reason: contains not printable characters */
-    public C7326 f5246;
+    public C7329 f5246;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲兰楪苏, reason: contains not printable characters */
     public InterfaceC1657 f5247;
@@ -87,10 +87,10 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     public C0252 f5248;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪兰苏, reason: contains not printable characters */
-    public InterfaceC7891 f5249;
+    public InterfaceC7895 f5249;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰, reason: contains not printable characters */
-    public InterfaceC6554 f5250;
+    public InterfaceC6557 f5250;
 
     /* JADX INFO: renamed from: 飘花落叶言子世哲苏楪兰, reason: contains not printable characters */
     public LayoutDirection f5252;
@@ -129,10 +129,10 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     public InterfaceC1601 f5264;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪哲兰世, reason: contains not printable characters */
-    public InterfaceC6550 f5265;
+    public InterfaceC6553 f5265;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世楪兰哲, reason: contains not printable characters */
-    public static final InterfaceC6554 f5238 = new InterfaceC6554() { // from class: androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayerParams$1
+    public static final InterfaceC6557 f5238 = new InterfaceC6557() { // from class: androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayerParams$1
         public final void invoke(AbstractC1794 abstractC1794) throws Throwable {
             C1748 c1748 = abstractC1794.f5258;
             try {
@@ -145,7 +145,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             }
         }
 
-        @Override // p052.InterfaceC6554
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) throws Throwable {
             invoke((AbstractC1794) obj);
             return C5175.f14739;
@@ -153,7 +153,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     };
 
     /* JADX INFO: renamed from: 飘花落叶言子苏世哲楪兰, reason: contains not printable characters */
-    public static final InterfaceC6554 f5237 = new InterfaceC6554() { // from class: androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayer$1
+    public static final InterfaceC6557 f5237 = new InterfaceC6557() { // from class: androidx.compose.ui.node.NodeCoordinator$Companion$onCommitAffectingLayer$1
         public final void invoke(AbstractC1794 abstractC1794) {
             InterfaceC1806 interfaceC1806 = abstractC1794.f5259;
             if (interfaceC1806 != null) {
@@ -161,7 +161,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             }
         }
 
-        @Override // p052.InterfaceC6554
+        @Override // p052.InterfaceC6557
         public /* bridge */ /* synthetic */ Object invoke(Object obj) {
             invoke((AbstractC1794) obj);
             return C5175.f14739;
@@ -193,7 +193,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     public InterfaceC1569 f5241 = AbstractC1581.f4661;
 
     /* JADX INFO: renamed from: 飘花落叶言子苏楪兰世哲, reason: contains not printable characters */
-    public final InterfaceC6539 f5262 = new InterfaceC6539() { // from class: androidx.compose.ui.node.NodeCoordinator$invalidateParentLayer$1
+    public final InterfaceC6542 f5262 = new InterfaceC6542() { // from class: androidx.compose.ui.node.NodeCoordinator$invalidateParentLayer$1
         {
             super(0);
         }
@@ -206,7 +206,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             }
         }
 
-        @Override // p052.InterfaceC6539
+        @Override // p052.InterfaceC6542
         public /* bridge */ /* synthetic */ Object invoke() {
             m3150invoke();
             return C5175.f14739;
@@ -239,15 +239,15 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     /* JADX INFO: renamed from: 飘花落叶言子世哲楪苏兰 */
     public final long mo3066(long j) {
         if (!mo3272().f6278) {
-            AbstractC7931.m13382("LayoutCoordinate operations are only valid when isAttached is true");
+            AbstractC7935.m13395("LayoutCoordinate operations are only valid when isAttached is true");
         }
         m3373();
         while (this != null) {
             C1748 c1748 = this.f5258;
             if (this == c1748.f5093.f5284 && !c1748.f5123) {
                 long jM3678 = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).getRectManager().m3678(c1748);
-                if (!C7903.m13323(jM3678, 9223372034707292159L)) {
-                    return AbstractC7734.m13022(j, jM3678);
+                if (!C7907.m13336(jM3678, 9223372034707292159L)) {
+                    return AbstractC7738.m13035(j, jM3678);
                 }
             }
             InterfaceC1806 interfaceC1806 = this.f5259;
@@ -258,7 +258,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                     j = C1587.m2896(j, fArrM3601);
                 }
             }
-            j = AbstractC7734.m13022(j, this.f5244);
+            j = AbstractC7738.m13035(j, this.f5244);
             this = this.f5255;
         }
         return j;
@@ -279,19 +279,19 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏 */
     public final long mo3068(long j) {
         if (!mo3272().f6278) {
-            AbstractC7931.m13382("LayoutCoordinate operations are only valid when isAttached is true");
+            AbstractC7935.m13395("LayoutCoordinate operations are only valid when isAttached is true");
         }
         InterfaceC1695 interfaceC1695M3103 = AbstractC1670.m3103(this);
         ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC1884 = (ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(this.f5258);
         viewTreeObserverOnGlobalLayoutListenerC1884.m3516();
-        return mo3075(interfaceC1695M3103, C7325.m12500(C1587.m2896(j, viewTreeObserverOnGlobalLayoutListenerC1884.f5488), interfaceC1695M3103.mo3066(0L)));
+        return mo3075(interfaceC1695M3103, C7328.m12499(C1587.m2896(j, viewTreeObserverOnGlobalLayoutListenerC1884.f5488), interfaceC1695M3103.mo3066(0L)));
     }
 
     @Override // androidx.compose.ui.layout.InterfaceC1695
     /* JADX INFO: renamed from: 飘花落叶言子世苏兰哲楪 */
     public final long mo3069(long j) {
         if (!mo3272().f6278) {
-            AbstractC7931.m13382("LayoutCoordinate operations are only valid when isAttached is true");
+            AbstractC7935.m13395("LayoutCoordinate operations are only valid when isAttached is true");
         }
         return mo3075(AbstractC1670.m3103(this), ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(this.f5258)).m3524(j));
     }
@@ -313,7 +313,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 sb.append(" tail=");
                 sb.append(mo3272());
             }
-            AbstractC7931.m13382(sb.toString());
+            AbstractC7935.m13395(sb.toString());
         }
         m3373();
         return c1748.f5093.f5284.f5255;
@@ -429,7 +429,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             return;
         }
         AbstractC1286 abstractC1286M2221 = AbstractC1274.m2221();
-        InterfaceC6554 interfaceC6554Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
+        InterfaceC6557 interfaceC6557Mo2193 = abstractC1286M2221 != null ? abstractC1286M2221.mo2193() : null;
         AbstractC1286 abstractC1286M2233 = AbstractC1274.m2233(abstractC1286M2221);
         try {
             if (!zM3368) {
@@ -485,7 +485,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 }
             }
         } finally {
-            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6554Mo2193);
+            AbstractC1274.m2227(abstractC1286M2221, abstractC1286M2233, interfaceC6557Mo2193);
         }
     }
 
@@ -604,31 +604,31 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰哲世苏楪, reason: contains not printable characters */
-    public final C7324 m3375() {
+    public final C7327 m3375() {
         if (mo3272().f6278) {
             InterfaceC1695 interfaceC1695M3103 = AbstractC1670.m3103(this);
-            C7326 c7326 = this.f5246;
-            if (c7326 == null) {
-                c7326 = new C7326();
-                this.f5246 = c7326;
+            C7329 c7329 = this.f5246;
+            if (c7329 == null) {
+                c7329 = new C7329();
+                this.f5246 = c7329;
             }
             long jM3394 = m3394(m3393());
             int i = (int) (jM3394 >> 32);
-            c7326.f19549 = -Float.intBitsToFloat(i);
+            c7329.f19550 = -Float.intBitsToFloat(i);
             int i2 = (int) (jM3394 & 4294967295L);
-            c7326.f19548 = -Float.intBitsToFloat(i2);
-            c7326.f19547 = Float.intBitsToFloat(i) + mo3129();
-            c7326.f19546 = Float.intBitsToFloat(i2) + mo3128();
+            c7329.f19549 = -Float.intBitsToFloat(i2);
+            c7329.f19548 = Float.intBitsToFloat(i) + mo3129();
+            c7329.f19547 = Float.intBitsToFloat(i2) + mo3128();
             while (this != interfaceC1695M3103) {
-                this.m3387(c7326, false, true);
-                if (!c7326.m12508()) {
+                this.m3387(c7329, false, true);
+                if (!c7329.m12507()) {
                     this = this.f5255;
                     this.getClass();
                 }
             }
-            return new C7324(c7326.f19549, c7326.f19548, c7326.f19547, c7326.f19546);
+            return new C7327(c7329.f19550, c7329.f19549, c7329.f19548, c7329.f19547);
         }
-        return C7324.f19540;
+        return C7327.f19541;
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -800,7 +800,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             m3389(AbstractC1785.m3330(abstractC2128, interfaceC1810.mo3410()), interfaceC1810, j, c1780, i, z, f, false);
             return;
         }
-        InterfaceC6539 interfaceC6539 = new InterfaceC6539() { // from class: androidx.compose.ui.node.NodeCoordinator$speculativeHit$1
+        InterfaceC6542 interfaceC6542 = new InterfaceC6542() { // from class: androidx.compose.ui.node.NodeCoordinator$speculativeHit$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(0);
@@ -816,11 +816,11 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 int i3 = i;
                 boolean z2 = z;
                 float f2 = f;
-                InterfaceC6554 interfaceC6554 = AbstractC1794.f5238;
+                InterfaceC6557 interfaceC6557 = AbstractC1794.f5238;
                 abstractC1794.m3389(abstractC2128M3330, interfaceC18102, j2, c17802, i3, z2, f2, false);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3152invoke();
                 return C5175.f14739;
@@ -840,7 +840,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             c1780.f5219++;
             c0244.m774(abstractC2128);
             c0255.m818(AbstractC1785.m3333(f, z, false));
-            interfaceC6539.invoke();
+            interfaceC6542.invoke();
             c1780.f5219 = i7;
             long jM33222 = c1780.m3322();
             if (c1780.f5219 + 1 >= c0244.f1004 - 1 || AbstractC1785.m3347(jM3322, jM33222) <= 0) {
@@ -859,14 +859,14 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         c1780.f5219++;
         c0244.m774(abstractC2128);
         c0255.m818(AbstractC1785.m3333(f, z, false));
-        interfaceC6539.invoke();
+        interfaceC6542.invoke();
         c1780.f5219 = i3;
         if (i10 == c0244.f1004 - 1 || AbstractC1785.m3345(c1780.m3322())) {
             int i11 = c1780.f5219;
             int i12 = i11 + 1;
             c0244.m776(i12);
             if (i12 < 0 || i12 >= (i2 = c0255.f930)) {
-                C8173.m13642("Index must be between 0 and size");
+                C7546.m12743("Index must be between 0 and size");
                 return;
             }
             long[] jArr = c0255.f931;
@@ -885,7 +885,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             if (interfaceC1806 != null) {
                 C1587.m2893(fArr, ((C1911) interfaceC1806).m3601());
             }
-            if (!C7903.m13323(this.f5244, 0L)) {
+            if (!C7907.m13336(this.f5244, 0L)) {
                 float[] fArr2 = f5234;
                 C1587.m2894(fArr2);
                 C1587.m2892(fArr2, (int) (r0 >> 32), (int) (r0 & 4294967295L));
@@ -905,7 +905,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         AbstractC1794 abstractC17942 = this.f5255;
         abstractC17942.getClass();
         abstractC17942.m3379(abstractC1794, fArr);
-        if (!C7903.m13323(this.f5244, 0L)) {
+        if (!C7907.m13336(this.f5244, 0L)) {
             float[] fArr2 = f5234;
             C1587.m2894(fArr2);
             long j = this.f5244;
@@ -1049,11 +1049,11 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子兰苏世哲楪, reason: contains not printable characters */
-    public final void m3385(long j, float f, InterfaceC6554 interfaceC6554) {
-        m3401(interfaceC6554, false);
-        boolean zM13323 = C7903.m13323(this.f5244, j);
+    public final void m3385(long j, float f, InterfaceC6557 interfaceC6557) {
+        m3401(interfaceC6557, false);
+        boolean zM13336 = C7907.m13336(this.f5244, j);
         C1748 c1748 = this.f5258;
-        if (!zM13323) {
+        if (!zM13336) {
             ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).m3514(-4.0f);
             this.f5244 = j;
             InterfaceC1806 interfaceC1806 = this.f5259;
@@ -1099,7 +1099,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m3387(p112.C7326 r13, boolean r14, boolean r15) {
+    public final void m3387(p112.C7329 r13, boolean r14, boolean r15) {
         /*
             Method dump skipped, instruction units count: 274
             To view this dump add '--comments-level debug' option
@@ -1208,7 +1208,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         if (interfaceC1657 != null) {
             return interfaceC1657;
         }
-        C5880.m11233("Asking for measurement result of unmeasured layout modifier");
+        C5919.m11250("Asking for measurement result of unmeasured layout modifier");
         return null;
     }
 
@@ -1226,7 +1226,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             AbstractC2128 abstractC2128Mo3272 = abstractC1794.mo3272();
             AbstractC2128 abstractC2128Mo32722 = mo3272();
             if (!abstractC2128Mo32722.f6291.f6278) {
-                AbstractC7931.m13382("visitLocalAncestors called on an unattached node");
+                AbstractC7935.m13395("visitLocalAncestors called on an unattached node");
             }
             for (AbstractC2128 abstractC2128 = abstractC2128Mo32722.f6291.f6283; abstractC2128 != null; abstractC2128 = abstractC2128.f6283) {
                 if ((abstractC2128.f6290 & 2) != 0 && abstractC2128 == abstractC2128Mo3272) {
@@ -1248,7 +1248,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             c1748M3246 = c1748M3246.m3246();
             c1748M32462 = c1748M32462.m3246();
             if (c1748M3246 == null || c1748M32462 == null) {
-                C5880.m11230("layouts are not part of the same hierarchy");
+                C5919.m11249("layouts are not part of the same hierarchy");
                 return null;
             }
         }
@@ -1293,7 +1293,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         C1748 c1748 = this.f5258;
         c1748.getClass();
         C1758 sharedDrawScope = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).getSharedDrawScope();
-        long jM13653 = AbstractC8186.m13653(this.f4997);
+        long jM13654 = AbstractC8189.m13654(this.f4997);
         sharedDrawScope.getClass();
         C1224 c1224 = null;
         while (abstractC2128M3380 != null) {
@@ -1301,7 +1301,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 abstractC1794 = this;
                 interfaceC16012 = interfaceC1601;
                 c15162 = c1516;
-                sharedDrawScope.m3300(interfaceC16012, jM13653, abstractC1794, (InterfaceC1781) abstractC2128M3380, c15162);
+                sharedDrawScope.m3300(interfaceC16012, jM13654, abstractC1794, (InterfaceC1781) abstractC2128M3380, c15162);
             } else {
                 abstractC1794 = this;
                 interfaceC16012 = interfaceC1601;
@@ -1439,38 +1439,38 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子哲苏楪兰世, reason: contains not printable characters */
-    public final void m3398(AbstractC1794 abstractC1794, C7326 c7326, boolean z) {
+    public final void m3398(AbstractC1794 abstractC1794, C7329 c7329, boolean z) {
         if (abstractC1794 == this) {
             return;
         }
         AbstractC1794 abstractC17942 = this.f5255;
         if (abstractC17942 != null) {
-            abstractC17942.m3398(abstractC1794, c7326, z);
+            abstractC17942.m3398(abstractC1794, c7329, z);
         }
         long j = this.f5244;
         float f = (int) (j >> 32);
-        c7326.f19549 -= f;
-        c7326.f19547 -= f;
+        c7329.f19550 -= f;
+        c7329.f19548 -= f;
         float f2 = (int) (j & 4294967295L);
-        c7326.f19548 -= f2;
-        c7326.f19546 -= f2;
+        c7329.f19549 -= f2;
+        c7329.f19547 -= f2;
         InterfaceC1806 interfaceC1806 = this.f5259;
         if (interfaceC1806 != null) {
             C1911 c1911 = (C1911) interfaceC1806;
             float[] fArrM3602 = c1911.m3602();
             if (!c1911.f5641) {
                 if (fArrM3602 == null) {
-                    c7326.f19549 = 0.0f;
-                    c7326.f19548 = 0.0f;
-                    c7326.f19547 = 0.0f;
-                    c7326.f19546 = 0.0f;
+                    c7329.f19550 = 0.0f;
+                    c7329.f19549 = 0.0f;
+                    c7329.f19548 = 0.0f;
+                    c7329.f19547 = 0.0f;
                 } else {
-                    C1587.m2895(fArrM3602, c7326);
+                    C1587.m2895(fArrM3602, c7329);
                 }
             }
             if (this.f5253 && z) {
                 long j2 = this.f4997;
-                c7326.m12509(0.0f, 0.0f, (int) (j2 >> 32), (int) (j2 & 4294967295L));
+                c7329.m12508(0.0f, 0.0f, (int) (j2 >> 32), (int) (j2 & 4294967295L));
             }
         }
     }
@@ -1490,7 +1490,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         return C1587.m2896(jMo3066, viewTreeObserverOnGlobalLayoutListenerC1884.f5492);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final float mo1246() {
         return this.f5258.f5098.mo1246();
@@ -1506,7 +1506,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世 */
     public final long mo3074(long j) {
         if (!mo3272().f6278) {
-            AbstractC7931.m13382("LayoutCoordinate operations are only valid when isAttached is true");
+            AbstractC7935.m13395("LayoutCoordinate operations are only valid when isAttached is true");
         }
         return ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(this.f5258)).m3528(mo3066(j));
     }
@@ -1531,7 +1531,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                     j = C1587.m2896(j, fArrM3601);
                 }
             }
-            j = AbstractC7734.m13022(j, abstractC1794M3369.f5244);
+            j = AbstractC7738.m13035(j, abstractC1794M3369.f5244);
             abstractC1794M3369 = abstractC1794M3369.f5255;
             abstractC1794M3369.getClass();
         }
@@ -1568,38 +1568,38 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
 
     @Override // androidx.compose.ui.layout.InterfaceC1695
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰 */
-    public final C7324 mo3079(InterfaceC1695 interfaceC1695, boolean z) {
+    public final C7327 mo3079(InterfaceC1695 interfaceC1695, boolean z) {
         if (!mo3272().f6278) {
-            AbstractC7931.m13382("LayoutCoordinate operations are only valid when isAttached is true");
+            AbstractC7935.m13395("LayoutCoordinate operations are only valid when isAttached is true");
         }
         if (!interfaceC1695.mo3076()) {
-            AbstractC7931.m13382("LayoutCoordinates " + interfaceC1695 + " is not attached!");
+            AbstractC7935.m13395("LayoutCoordinates " + interfaceC1695 + " is not attached!");
         }
         AbstractC1794 abstractC1794M3369 = m3369(interfaceC1695);
         abstractC1794M3369.m3373();
         AbstractC1794 abstractC1794M3390 = m3390(abstractC1794M3369);
-        C7326 c7326 = this.f5246;
-        if (c7326 == null) {
-            c7326 = new C7326();
-            this.f5246 = c7326;
+        C7329 c7329 = this.f5246;
+        if (c7329 == null) {
+            c7329 = new C7329();
+            this.f5246 = c7329;
         }
-        c7326.f19549 = 0.0f;
-        c7326.f19548 = 0.0f;
-        c7326.f19547 = (int) (interfaceC1695.mo3078() >> 32);
-        c7326.f19546 = (int) (interfaceC1695.mo3078() & 4294967295L);
+        c7329.f19550 = 0.0f;
+        c7329.f19549 = 0.0f;
+        c7329.f19548 = (int) (interfaceC1695.mo3078() >> 32);
+        c7329.f19547 = (int) (interfaceC1695.mo3078() & 4294967295L);
         while (abstractC1794M3369 != abstractC1794M3390) {
-            abstractC1794M3369.m3387(c7326, z, false);
-            if (c7326.m12508()) {
-                return C7324.f19540;
+            abstractC1794M3369.m3387(c7329, z, false);
+            if (c7329.m12507()) {
+                return C7327.f19541;
             }
             abstractC1794M3369 = abstractC1794M3369.f5255;
             abstractC1794M3369.getClass();
         }
-        m3398(abstractC1794M3390, c7326, z);
-        return new C7324(c7326.f19549, c7326.f19548, c7326.f19547, c7326.f19546);
+        m3398(abstractC1794M3390, c7329, z);
+        return new C7327(c7329.f19550, c7329.f19549, c7329.f19548, c7329.f19547);
     }
 
-    @Override // p205.InterfaceC7891
+    @Override // p205.InterfaceC7895
     /* JADX INFO: renamed from: 飘花落叶言子苏楪世兰哲 */
     public final float mo1247() {
         return this.f5258.f5098.mo1247();
@@ -1626,18 +1626,18 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         boolean z2;
         ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC18842;
         InterfaceC1801 interfaceC1801;
-        InterfaceC6539 interfaceC6539;
-        InterfaceC6539 interfaceC65392;
+        InterfaceC6542 interfaceC6542;
+        InterfaceC6542 interfaceC65422;
         InterfaceC1806 interfaceC1806 = this.f5259;
-        final InterfaceC6554 interfaceC6554 = this.f5250;
+        final InterfaceC6557 interfaceC6557 = this.f5250;
         if (interfaceC1806 == null) {
-            if (interfaceC6554 == null) {
+            if (interfaceC6557 == null) {
                 return;
             }
-            AbstractC7931.m13382("null layer with a non-null layerBlock");
+            AbstractC7935.m13395("null layer with a non-null layerBlock");
             return;
         }
-        if (interfaceC6554 == null) {
+        if (interfaceC6557 == null) {
             throw AbstractC0053.m139("updateLayerParameters requires a non-null layerBlock");
         }
         C1573 c1573 = f5236;
@@ -1645,8 +1645,8 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         C1748 c1748 = this.f5258;
         c1573.f4642 = c1748.f5098;
         c1573.f4641 = c1748.f5099;
-        c1573.f4643 = AbstractC8186.m13653(this.f4997);
-        ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).getSnapshotObserver().f5273.m2236(this, f5238, new InterfaceC6539() { // from class: androidx.compose.ui.node.NodeCoordinator$updateLayerParameters$1
+        c1573.f4643 = AbstractC8189.m13654(this.f4997);
+        ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(c1748)).getSnapshotObserver().f5273.m2236(this, f5238, new InterfaceC6542() { // from class: androidx.compose.ui.node.NodeCoordinator$updateLayerParameters$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             {
                 super(0);
@@ -1654,9 +1654,9 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
 
             /* JADX INFO: renamed from: invoke, reason: collision with other method in class */
             public final void m3153invoke() {
-                InterfaceC6554 interfaceC65542 = interfaceC6554;
+                InterfaceC6557 interfaceC65572 = interfaceC6557;
                 C1573 c15732 = AbstractC1794.f5236;
-                interfaceC65542.invoke(c15732);
+                interfaceC65572.invoke(c15732);
                 boolean zM8917 = AbstractC4394.m8917(this.f5241, c15732.f4633);
                 AbstractC1794 abstractC1794 = this;
                 boolean z3 = abstractC1794.f5242;
@@ -1673,7 +1673,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 c15732.f4638 = c15732.f4633.mo1912(c15732.f4643, c15732.f4641, c15732.f4642);
             }
 
-            @Override // p052.InterfaceC6539
+            @Override // p052.InterfaceC6542
             public /* bridge */ /* synthetic */ Object invoke() {
                 m3153invoke();
                 return C5175.f14739;
@@ -1755,8 +1755,8 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 c15164.f4369 = true;
                 c15164.m2787();
             }
-            if (c1573.f4649 > 0.0f && !c1911.f5640 && (interfaceC65392 = c1911.f5645) != null) {
-                interfaceC65392.invoke();
+            if (c1573.f4649 > 0.0f && !c1911.f5640 && (interfaceC65422 = c1911.f5645) != null) {
+                interfaceC65422.invoke();
             }
         }
         if ((i & 64) != 0) {
@@ -1811,11 +1811,11 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             C1516 c151610 = c1911.f5653;
             if (!zM2975) {
                 long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (c1911.f5633 & 4294967295L)) * ((int) (c1911.f5649 & 4294967295L)))) & 4294967295L) | (((long) Float.floatToRawIntBits(Float.intBitsToFloat((int) (c1911.f5633 >> 32)) * ((int) (c1911.f5649 >> 32)))) << 32);
-                if (!C7325.m12502(c151610.f4361, jFloatToRawIntBits)) {
+                if (!C7328.m12501(c151610.f4361, jFloatToRawIntBits)) {
                     c151610.f4361 = jFloatToRawIntBits;
                     c151610.f4355.mo2739(jFloatToRawIntBits);
                 }
-            } else if (!C7325.m12502(c151610.f4361, 9205357640488583168L)) {
+            } else if (!C7328.m12501(c151610.f4361, 9205357640488583168L)) {
                 c151610.f4361 = 9205357640488583168L;
                 c151610.f4355.mo2739(9205357640488583168L);
             }
@@ -1874,11 +1874,11 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             } else {
                 C1516 c151614 = c1911.f5653;
                 if (abstractC1581 instanceof C1585) {
-                    C7324 c7324 = ((C1585) abstractC1581).f4671;
-                    float f9 = c7324.f19544;
-                    float f10 = c7324.f19543;
+                    C7327 c7327 = ((C1585) abstractC1581).f4671;
+                    float f9 = c7327.f19545;
+                    float f10 = c7327.f19544;
                     viewTreeObserverOnGlobalLayoutListenerC1884 = viewTreeObserverOnGlobalLayoutListenerC18843;
-                    c151614.m2788(0.0f, (((long) Float.floatToRawIntBits(f9)) << c) | (((long) Float.floatToRawIntBits(f10)) & 4294967295L), (((long) Float.floatToRawIntBits(c7324.f19542 - f9)) << c) | (((long) Float.floatToRawIntBits(c7324.f19541 - f10)) & 4294967295L));
+                    c151614.m2788(0.0f, (((long) Float.floatToRawIntBits(f9)) << c) | (((long) Float.floatToRawIntBits(f10)) & 4294967295L), (((long) Float.floatToRawIntBits(c7327.f19543 - f9)) << c) | (((long) Float.floatToRawIntBits(c7327.f19542 - f10)) & 4294967295L));
                 } else {
                     viewTreeObserverOnGlobalLayoutListenerC1884 = viewTreeObserverOnGlobalLayoutListenerC18843;
                     if (abstractC1581 instanceof C1586) {
@@ -1908,15 +1908,15 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                             c151614.f4371 = c16142;
                             c151614.m2787();
                         } else {
-                            C7323 c7323 = c1576.f4655;
-                            float f11 = c7323.f19536;
-                            float f12 = c7323.f19537;
-                            c151614.m2788(Float.intBitsToFloat((int) (c7323.f19538 >> c)), (((long) Float.floatToRawIntBits(f12)) << c) | (((long) Float.floatToRawIntBits(f11)) & 4294967295L), (((long) Float.floatToRawIntBits(c7323.f19535 - f12)) << c) | (((long) Float.floatToRawIntBits(c7323.f19534 - f11)) & 4294967295L));
+                            C7326 c7326 = c1576.f4655;
+                            float f11 = c7326.f19537;
+                            float f12 = c7326.f19538;
+                            c151614.m2788(Float.intBitsToFloat((int) (c7326.f19539 >> c)), (((long) Float.floatToRawIntBits(f12)) << c) | (((long) Float.floatToRawIntBits(f11)) & 4294967295L), (((long) Float.floatToRawIntBits(c7326.f19536 - f12)) << c) | (((long) Float.floatToRawIntBits(c7326.f19535 - f11)) & 4294967295L));
                         }
                     }
                 }
-                if (Build.VERSION.SDK_INT < 33 && (((abstractC1581 instanceof C1586) || ((abstractC1581 instanceof C1576) && !AbstractC4921.m9877(((C1576) abstractC1581).f4655))) && (interfaceC6539 = c1911.f5645) != null)) {
-                    interfaceC6539.invoke();
+                if (Build.VERSION.SDK_INT < 33 && (((abstractC1581 instanceof C1586) || ((abstractC1581 instanceof C1576) && !AbstractC4921.m9877(((C1576) abstractC1581).f4655))) && (interfaceC6542 = c1911.f5645) != null)) {
+                    interfaceC6542.invoke();
                 }
             }
             z2 = true;
@@ -1958,21 +1958,21 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
     }
 
     /* JADX INFO: renamed from: 飘花落叶言楪子世苏哲兰, reason: contains not printable characters */
-    public final void m3401(InterfaceC6554 interfaceC6554, boolean z) {
+    public final void m3401(InterfaceC6557 interfaceC6557, boolean z) {
         InterfaceC1801 interfaceC1801;
         C1224 c1224;
         Reference referencePoll;
-        InterfaceC6550 interfaceC6550;
+        InterfaceC6553 interfaceC6553;
         C1224 c12242;
         Reference referencePoll2;
         Object obj;
         C1748 c1748 = this.f5258;
-        boolean z2 = (!z && this.f5250 == interfaceC6554 && AbstractC4394.m8917(this.f5249, c1748.f5098) && this.f5252 == c1748.f5099) ? false : true;
+        boolean z2 = (!z && this.f5250 == interfaceC6557 && AbstractC4394.m8917(this.f5249, c1748.f5098) && this.f5252 == c1748.f5099) ? false : true;
         this.f5249 = c1748.f5098;
         this.f5252 = c1748.f5099;
         boolean zM3233 = c1748.m3233();
-        InterfaceC6539 interfaceC6539 = this.f5262;
-        if (!zM3233 || interfaceC6554 == null) {
+        InterfaceC6542 interfaceC6542 = this.f5262;
+        if (!zM3233 || interfaceC6557 == null) {
             this.f5250 = null;
             InterfaceC1806 interfaceC1806 = this.f5259;
             if (interfaceC1806 != null) {
@@ -2002,7 +2002,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 }
                 this.f5259 = null;
                 c1748.f5135 = true;
-                interfaceC6539.invoke();
+                interfaceC6542.invoke();
                 if (mo3272().f6278 && c1748.m3232() && (interfaceC1801 = c1748.f5104) != null) {
                     ((ViewTreeObserverOnGlobalLayoutListenerC1884) interfaceC1801).m3520(c1748);
                 }
@@ -2010,7 +2010,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             this.f5263 = false;
             return;
         }
-        this.f5250 = interfaceC6554;
+        this.f5250 = interfaceC6557;
         if (this.f5259 != null) {
             if (z2) {
                 m3400(true);
@@ -2019,9 +2019,9 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             return;
         }
         InterfaceC1801 interfaceC1801M3296 = AbstractC1757.m3296(c1748);
-        InterfaceC6550 interfaceC65502 = this.f5265;
-        if (interfaceC65502 == null) {
-            final InterfaceC6539 interfaceC65392 = new InterfaceC6539() { // from class: androidx.compose.ui.node.NodeCoordinator$drawBlock$drawBlockCallToDrawModifiers$1
+        InterfaceC6553 interfaceC65532 = this.f5265;
+        if (interfaceC65532 == null) {
+            final InterfaceC6542 interfaceC65422 = new InterfaceC6542() { // from class: androidx.compose.ui.node.NodeCoordinator$drawBlock$drawBlockCallToDrawModifiers$1
                 {
                     super(0);
                 }
@@ -2034,13 +2034,13 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                     abstractC1794.m3392(interfaceC1601, this.this$0.f5260);
                 }
 
-                @Override // p052.InterfaceC6539
+                @Override // p052.InterfaceC6542
                 public /* bridge */ /* synthetic */ Object invoke() {
                     m3149invoke();
                     return C5175.f14739;
                 }
             };
-            InterfaceC6550 interfaceC65503 = new InterfaceC6550() { // from class: androidx.compose.ui.node.NodeCoordinator$drawBlock$1
+            InterfaceC6553 interfaceC65533 = new InterfaceC6553() { // from class: androidx.compose.ui.node.NodeCoordinator$drawBlock$1
                 /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                 {
                     super(2);
@@ -2056,20 +2056,20 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                     abstractC1794.f5264 = interfaceC1601;
                     abstractC1794.f5260 = c1516;
                     C1803 snapshotObserver = ((ViewTreeObserverOnGlobalLayoutListenerC1884) AbstractC1757.m3296(abstractC1794.f5258)).getSnapshotObserver();
-                    snapshotObserver.f5273.m2236(this.this$0, AbstractC1794.f5237, interfaceC65392);
+                    snapshotObserver.f5273.m2236(this.this$0, AbstractC1794.f5237, interfaceC65422);
                     this.this$0.f5263 = false;
                 }
 
-                @Override // p052.InterfaceC6550
+                @Override // p052.InterfaceC6553
                 public /* bridge */ /* synthetic */ Object invoke(Object obj2, Object obj3) {
                     invoke((InterfaceC1601) obj2, (C1516) obj3);
                     return C5175.f14739;
                 }
             };
-            this.f5265 = interfaceC65503;
-            interfaceC6550 = interfaceC65503;
+            this.f5265 = interfaceC65533;
+            interfaceC6553 = interfaceC65533;
         } else {
-            interfaceC6550 = interfaceC65502;
+            interfaceC6553 = interfaceC65532;
         }
         ViewTreeObserverOnGlobalLayoutListenerC1884 viewTreeObserverOnGlobalLayoutListenerC18842 = (ViewTreeObserverOnGlobalLayoutListenerC1884) interfaceC1801M3296;
         C0076 c00762 = viewTreeObserverOnGlobalLayoutListenerC18842.f5469;
@@ -2101,12 +2101,12 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
                 throw AbstractC0053.m139("currently reuse is only supported when we manage the layer lifecycle");
             }
             if (!c19113.f5653.f4357) {
-                AbstractC7931.m13384("layer should have been released before reuse");
+                AbstractC7935.m13397("layer should have been released before reuse");
             }
             c19113.f5653 = interfaceC15832.mo2570();
             c19113.f5650 = false;
-            c19113.f5646 = interfaceC6550;
-            c19113.f5645 = interfaceC6539;
+            c19113.f5646 = interfaceC6553;
+            c19113.f5645 = interfaceC6542;
             c19113.f5643 = false;
             c19113.f5642 = false;
             c19113.f5641 = true;
@@ -2121,7 +2121,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
             c19113.f5644 = null;
             c19113.f5634 = 0;
         } else {
-            c19112 = new C1911(viewTreeObserverOnGlobalLayoutListenerC18842.getGraphicsContext().mo2570(), viewTreeObserverOnGlobalLayoutListenerC18842.getGraphicsContext(), viewTreeObserverOnGlobalLayoutListenerC18842, interfaceC6550, interfaceC6539);
+            c19112 = new C1911(viewTreeObserverOnGlobalLayoutListenerC18842.getGraphicsContext().mo2570(), viewTreeObserverOnGlobalLayoutListenerC18842.getGraphicsContext(), viewTreeObserverOnGlobalLayoutListenerC18842, interfaceC6553, interfaceC6542);
         }
         C1911 c19114 = (C1911) c19112;
         c19114.m3598(this.f4997);
@@ -2129,7 +2129,7 @@ public abstract class AbstractC1794 extends AbstractC1754 implements InterfaceC1
         this.f5259 = c19112;
         m3400(true);
         c1748.f5135 = true;
-        interfaceC6539.invoke();
+        interfaceC6542.invoke();
     }
 
     @Override // androidx.compose.ui.node.AbstractC1754

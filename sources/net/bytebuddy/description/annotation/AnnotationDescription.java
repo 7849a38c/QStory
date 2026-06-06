@@ -46,18 +46,18 @@ import net.bytebuddy.matcher.ElementMatchers;
 import net.bytebuddy.utility.nullability.AlwaysNull;
 import net.bytebuddy.utility.nullability.MaybeNull;
 import net.bytebuddy.utility.privilege.SetAccessibleAction;
-import p251.C8173;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import p330.C8796;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public interface AnnotationDescription {
 
     @AlwaysNull
     public static final Loadable<?> UNDEFINED = null;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class AnnotationInvocationHandler<T extends Annotation> implements InvocationHandler {
         private static final String ANNOTATION_TYPE = "annotationType";
         private static final String EQUALS = "equals";
@@ -99,7 +99,7 @@ public interface AnnotationDescription {
                 }
                 return true;
             } catch (IllegalAccessException e) {
-                C8890.m14523("Could not access annotation property", e);
+                C8796.m14449("Could not access annotation property", e);
                 return false;
             } catch (InvocationTargetException unused2) {
                 return false;
@@ -186,7 +186,7 @@ public interface AnnotationDescription {
             if (method.getName().equals(ANNOTATION_TYPE)) {
                 return this.annotationType;
             }
-            C8173.m13643(method, "Unexpected method: ");
+            C7546.m12745(method, "Unexpected method: ");
             return null;
         }
 
@@ -212,12 +212,12 @@ public interface AnnotationDescription {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class Latent extends AbstractBase {
         private final TypeDescription annotationType;
         private final Map<String, ? extends AnnotationValue<?, ?>> annotationValues;
 
-        /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+        /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
         public class Loadable<S extends Annotation> extends AbstractBase implements Loadable<S> {
             private final Class<S> annotationType;
 
@@ -259,7 +259,7 @@ public interface AnnotationDescription {
         @Override // net.bytebuddy.description.annotation.AnnotationDescription
         public AnnotationValue<?, ?> getValue(MethodDescription.InDefinedShape inDefinedShape) {
             if (!inDefinedShape.getDeclaringType().equals(this.annotationType)) {
-                C5553.m10813("Not a property of ", this.annotationType, ": ", inDefinedShape);
+                C5553.m10814("Not a property of ", this.annotationType, ": ", inDefinedShape);
                 return null;
             }
             AnnotationValue<?, ?> annotationValue = this.annotationValues.get(inDefinedShape.getName());
@@ -277,17 +277,17 @@ public interface AnnotationDescription {
             }
             StringBuilder sb = new StringBuilder();
             sb.append(cls);
-            C5553.m10818(sb, " does not represent ", this.annotationType);
+            C5553.m10819(sb, " does not represent ", this.annotationType);
             return null;
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public interface Loadable<S extends Annotation> extends AnnotationDescription {
         S load();
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum RenderingDispatcher {
         LEGACY_VM,
         JAVA_14_CAPABLE_VM { // from class: net.bytebuddy.description.annotation.AnnotationDescription.RenderingDispatcher.1
@@ -358,7 +358,7 @@ public interface AnnotationDescription {
 
     <T extends Annotation> Loadable<T> prepare(Class<T> cls);
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class ForLoadedAnnotation<S extends Annotation> extends AbstractBase implements Loadable<S> {
         private static final boolean ACCESS_CONTROLLER;
         private static final Object[] NO_ARGUMENT;
@@ -450,7 +450,7 @@ public interface AnnotationDescription {
             if (!inDefinedShape.getDeclaringType().represents(this.annotation.annotationType())) {
                 StringBuilder sb = new StringBuilder();
                 sb.append(inDefinedShape);
-                C5553.m10818(sb, " does not represent ", this.annotation.annotationType());
+                C5553.m10819(sb, " does not represent ", this.annotation.annotationType());
                 return null;
             }
             try {
@@ -480,10 +480,10 @@ public interface AnnotationDescription {
                     IncompleteAnnotationException incompleteAnnotationException = (IncompleteAnnotationException) targetException;
                     return new AnnotationValue.ForMissingValue(new TypeDescription.ForLoadedType(incompleteAnnotationException.annotationType()), incompleteAnnotationException.elementName());
                 }
-                C5553.m10817("Error reading annotation property ", inDefinedShape, targetException);
+                C5553.m10818("Error reading annotation property ", inDefinedShape, targetException);
                 return null;
             } catch (Exception e2) {
-                C5553.m10817("Cannot access annotation property ", inDefinedShape, e2);
+                C5553.m10818("Cannot access annotation property ", inDefinedShape, e2);
                 return null;
             }
         }
@@ -500,7 +500,7 @@ public interface AnnotationDescription {
             }
             StringBuilder sb = new StringBuilder();
             sb.append(cls);
-            C5553.m10818(sb, " does not represent ", this.annotation.annotationType());
+            C5553.m10819(sb, " does not represent ", this.annotation.annotationType());
             return null;
         }
 
@@ -515,7 +515,7 @@ public interface AnnotationDescription {
                 try {
                     map.put(method.getName(), asValue(method.invoke(annotation, NO_ARGUMENT), method.getReturnType()));
                 } catch (IllegalAccessException e) {
-                    C5553.m10817("Cannot access ", method, e);
+                    C5553.m10818("Cannot access ", method, e);
                     return null;
                 } catch (InvocationTargetException e2) {
                     Throwable targetException = e2.getTargetException();
@@ -528,7 +528,7 @@ public interface AnnotationDescription {
                         AnnotationTypeMismatchException annotationTypeMismatchException = (AnnotationTypeMismatchException) targetException;
                         map.put(method.getName(), new AnnotationValue.ForMismatchedType(new MethodDescription.ForLoadedMethod(annotationTypeMismatchException.element()), annotationTypeMismatchException.foundType()));
                     } else if (!(targetException instanceof IncompleteAnnotationException)) {
-                        C5553.m10817("Cannot read ", method, targetException);
+                        C5553.m10818("Cannot read ", method, targetException);
                         return null;
                     }
                 }
@@ -537,7 +537,7 @@ public interface AnnotationDescription {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     @HashCodeAndEqualsPlugin.Enhance
     public static class Builder {
         private final TypeDescription annotationType;
@@ -552,7 +552,7 @@ public interface AnnotationDescription {
             if (typeDescription.isAnnotation()) {
                 return new Builder(typeDescription, Collections.EMPTY_MAP);
             }
-            C5880.m11230(AbstractC2442.m4566("Not an annotation type: ", typeDescription));
+            C5919.m11249(AbstractC2442.m4566("Not an annotation type: ", typeDescription));
             return null;
         }
 
@@ -564,7 +564,7 @@ public interface AnnotationDescription {
                     return null;
                 }
                 if (annotationValue != null && annotationValue.filter(inDefinedShape).getState() != AnnotationValue.State.RESOLVED) {
-                    C5553.m10829("Illegal annotation value for ", inDefinedShape, ": ", annotationValue);
+                    C5553.m10830("Illegal annotation value for ", inDefinedShape, ": ", annotationValue);
                     return null;
                 }
             }
@@ -581,7 +581,7 @@ public interface AnnotationDescription {
             if (map.put(((MethodDescription.InDefinedShape) methodListFilter.getOnly()).getName(), annotationValue) == null) {
                 return new Builder(this.annotationType, map);
             }
-            C5880.m11230(AbstractC0053.m152("Property already defined: ", str));
+            C5919.m11249(AbstractC0053.m152("Property already defined: ", str));
             return null;
         }
 
@@ -595,7 +595,7 @@ public interface AnnotationDescription {
 
         public Builder defineEnumerationArray(String str, TypeDescription typeDescription, String... strArr) {
             if (!typeDescription.isEnum()) {
-                C5880.m11230(AbstractC2442.m4566("Not an enumeration type: ", typeDescription));
+                C5919.m11249(AbstractC2442.m4566("Not an enumeration type: ", typeDescription));
                 return null;
             }
             EnumerationDescription[] enumerationDescriptionArr = new EnumerationDescription[strArr.length];
@@ -754,7 +754,7 @@ public interface AnnotationDescription {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static abstract class AbstractBase implements AnnotationDescription {
         private static final Set<ElementType> DEFAULT_TARGET = new HashSet();
         private static final MethodDescription.InDefinedShape RETENTION_VALUE;
@@ -809,7 +809,7 @@ public interface AnnotationDescription {
             if (methodListFilter.size() == 1) {
                 return getValue((MethodDescription.InDefinedShape) methodListFilter.getOnly());
             }
-            C5553.m10813("Unknown property of ", getAnnotationType(), ": ", str);
+            C5553.m10814("Unknown property of ", getAnnotationType(), ": ", str);
             return null;
         }
 

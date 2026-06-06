@@ -2,10 +2,10 @@ package androidx.compose.ui.input.pointer;
 
 import androidx.activity.AbstractC0053;
 import java.util.ArrayList;
-import p112.C7325;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.ui.input.pointer.飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1636 {
 
@@ -72,7 +72,7 @@ public final class C1636 {
             return false;
         }
         C1636 c1636 = (C1636) obj;
-        return AbstractC1646.m3016(this.f4784, c1636.f4784) && this.f4783 == c1636.f4783 && C7325.m12502(this.f4782, c1636.f4782) && C7325.m12502(this.f4781, c1636.f4781) && this.f4780 == c1636.f4780 && Float.compare(this.f4779, c1636.f4779) == 0 && this.f4787 == c1636.f4787 && this.f4786 == c1636.f4786 && this.f4790.equals(c1636.f4790) && C7325.m12502(this.f4791, c1636.f4791) && Float.compare(this.f4788, c1636.f4788) == 0 && C7325.m12502(this.f4789, c1636.f4789) && C7325.m12502(this.f4785, c1636.f4785);
+        return AbstractC1646.m3016(this.f4784, c1636.f4784) && this.f4783 == c1636.f4783 && C7328.m12501(this.f4782, c1636.f4782) && C7328.m12501(this.f4781, c1636.f4781) && this.f4780 == c1636.f4780 && Float.compare(this.f4779, c1636.f4779) == 0 && this.f4787 == c1636.f4787 && this.f4786 == c1636.f4786 && this.f4790.equals(c1636.f4790) && C7328.m12501(this.f4791, c1636.f4791) && Float.compare(this.f4788, c1636.f4788) == 0 && C7328.m12501(this.f4789, c1636.f4789) && C7328.m12501(this.f4785, c1636.f4785);
     }
 
     public final int hashCode() {
@@ -80,6 +80,6 @@ public final class C1636 {
     }
 
     public final String toString() {
-        return "PointerInputEventData(id=" + ((Object) AbstractC1646.m3024(this.f4784)) + ", uptime=" + this.f4783 + ", positionOnScreen=" + ((Object) C7325.m12505(this.f4782)) + ", position=" + ((Object) C7325.m12505(this.f4781)) + ", down=" + this.f4780 + ", pressure=" + this.f4779 + ", type=" + ((Object) AbstractC1638.m3007(this.f4787)) + ", activeHover=" + this.f4786 + ", historical=" + this.f4790 + ", scrollDelta=" + ((Object) C7325.m12505(this.f4791)) + ", scaleGestureFactor=" + this.f4788 + ", panGestureOffset=" + ((Object) C7325.m12505(this.f4789)) + ", originalEventPosition=" + ((Object) C7325.m12505(this.f4785)) + ')';
+        return "PointerInputEventData(id=" + ((Object) AbstractC1646.m3024(this.f4784)) + ", uptime=" + this.f4783 + ", positionOnScreen=" + ((Object) C7328.m12504(this.f4782)) + ", position=" + ((Object) C7328.m12504(this.f4781)) + ", down=" + this.f4780 + ", pressure=" + this.f4779 + ", type=" + ((Object) AbstractC1638.m3007(this.f4787)) + ", activeHover=" + this.f4786 + ", historical=" + this.f4790 + ", scrollDelta=" + ((Object) C7328.m12504(this.f4791)) + ", scaleGestureFactor=" + this.f4788 + ", panGestureOffset=" + ((Object) C7328.m12504(this.f4789)) + ", originalEventPosition=" + ((Object) C7328.m12504(this.f4785)) + ')';
     }
 }

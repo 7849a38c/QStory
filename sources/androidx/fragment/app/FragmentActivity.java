@@ -25,15 +25,15 @@ import java.io.PrintWriter;
 import kotlin.jvm.internal.AbstractC4395;
 import kotlin.reflect.InterfaceC5092;
 import lin.xposed.hook.javaplugin.C5553;
-import p143.AbstractC7542;
-import p143.C7539;
-import p143.C7540;
-import p160.C7632;
-import p162.AbstractC7655;
-import p172.InterfaceC7726;
-import top.suzhelan.qstory.hook.item.C5880;
+import p143.AbstractC7545;
+import p143.C7542;
+import p143.C7543;
+import p160.C7636;
+import p162.AbstractC7659;
+import p172.InterfaceC7730;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class FragmentActivity extends ComponentActivity {
     static final String LIFECYCLE_TAG = "android:support:lifecycle";
@@ -51,7 +51,7 @@ public class FragmentActivity extends ComponentActivity {
     }
 
     private void init() {
-        getSavedStateRegistry().m12733(LIFECYCLE_TAG, new C2335(this, 0));
+        getSavedStateRegistry().m12732(LIFECYCLE_TAG, new C2335(this, 0));
         final int i = 0;
         addOnConfigurationChangedListener(new InterfaceC2188(this) { // from class: androidx.fragment.app.飘花落叶言子楪兰哲苏世
 
@@ -100,8 +100,8 @@ public class FragmentActivity extends ComponentActivity {
                 }
             }
         });
-        addOnContextAvailableListener(new InterfaceC7726() { // from class: androidx.fragment.app.飘花落叶言子世楪苏哲兰
-            @Override // p172.InterfaceC7726
+        addOnContextAvailableListener(new InterfaceC7730() { // from class: androidx.fragment.app.飘花落叶言子世楪苏哲兰
+            @Override // p172.InterfaceC7730
             /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
             public final void mo165(ComponentActivity componentActivity) {
                 this.f6820.lambda$init$3(componentActivity);
@@ -180,16 +180,16 @@ public class FragmentActivity extends ComponentActivity {
             if (getApplication() != null) {
                 C2423 viewModelStore = getViewModelStore();
                 viewModelStore.getClass();
-                C7632 c7632 = C7632.f20728;
-                c7632.getClass();
-                C0325 c0325 = new C0325(viewModelStore, C7540.f20429, c7632);
-                InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7540.class);
+                C7636 c7636 = C7636.f20730;
+                c7636.getClass();
+                C0325 c0325 = new C0325(viewModelStore, C7543.f20430, c7636);
+                InterfaceC5092 interfaceC5092Mo8927 = AbstractC4395.f12971.mo8927(C7543.class);
                 String strMo8895 = interfaceC5092Mo8927.mo8895();
                 if (strMo8895 == null) {
-                    C5880.m11230("Local and anonymous classes can not be ViewModels");
+                    C5919.m11249("Local and anonymous classes can not be ViewModels");
                     return;
                 }
-                C0282 c0282 = ((C7540) c0325.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20430;
+                C0282 c0282 = ((C7543) c0325.m958("androidx.lifecycle.ViewModelProvider.DefaultKey:".concat(strMo8895), interfaceC5092Mo8927)).f20431;
                 if (c0282.f991 > 0) {
                     printWriter.print(str2);
                     printWriter.println("Loaders:");
@@ -215,8 +215,8 @@ public class FragmentActivity extends ComponentActivity {
     }
 
     @Deprecated
-    public AbstractC7542 getSupportLoaderManager() {
-        return new C7539(this, getViewModelStore());
+    public AbstractC7545 getSupportLoaderManager() {
+        return new C7542(this, getViewModelStore());
     }
 
     public void markFragmentsCreated() {
@@ -341,11 +341,11 @@ public class FragmentActivity extends ComponentActivity {
         this.mFragmentLifecycleRegistry.m4489(Lifecycle$Event.ON_STOP);
     }
 
-    public void setEnterSharedElementCallback(AbstractC7655 abstractC7655) {
+    public void setEnterSharedElementCallback(AbstractC7659 abstractC7659) {
         setEnterSharedElementCallback((SharedElementCallback) null);
     }
 
-    public void setExitSharedElementCallback(AbstractC7655 abstractC7655) {
+    public void setExitSharedElementCallback(AbstractC7659 abstractC7659) {
         setExitSharedElementCallback((SharedElementCallback) null);
     }
 
@@ -355,7 +355,7 @@ public class FragmentActivity extends ComponentActivity {
             return;
         }
         if (abstractComponentCallbacksC2338.f6896 == null) {
-            C5553.m10825(abstractComponentCallbacksC2338, "Fragment ", " not attached to Activity");
+            C5553.m10826(abstractComponentCallbacksC2338, "Fragment ", " not attached to Activity");
             return;
         }
         AbstractC2313 abstractC2313M4449 = abstractComponentCallbacksC2338.m4449();
@@ -364,7 +364,7 @@ public class FragmentActivity extends ComponentActivity {
             if (bundle != null) {
                 intent.putExtra("androidx.activity.result.contract.extra.ACTIVITY_OPTIONS_BUNDLE", bundle);
             }
-            abstractC2313M4449.f6771.m13005(intent);
+            abstractC2313M4449.f6771.m13018(intent);
             return;
         }
         C2319 c2319 = abstractC2313M4449.f6790;
@@ -372,7 +372,7 @@ public class FragmentActivity extends ComponentActivity {
             c2319.f6819.startActivity(intent, bundle);
         } else {
             c2319.getClass();
-            C5880.m11233("Starting activity with a requestCode requires a FragmentActivity host");
+            C5919.m11250("Starting activity with a requestCode requires a FragmentActivity host");
         }
     }
 
@@ -384,7 +384,7 @@ public class FragmentActivity extends ComponentActivity {
             return;
         }
         if (abstractComponentCallbacksC2338.f6896 == null) {
-            C5553.m10825(abstractComponentCallbacksC2338, "Fragment ", " not attached to Activity");
+            C5553.m10826(abstractComponentCallbacksC2338, "Fragment ", " not attached to Activity");
             return;
         }
         if (AbstractC2313.m4352(2)) {
@@ -398,7 +398,7 @@ public class FragmentActivity extends ComponentActivity {
                 return;
             } else {
                 c2319.getClass();
-                C5880.m11233("Starting intent sender with a requestCode requires a FragmentActivity host");
+                C5919.m11250("Starting intent sender with a requestCode requires a FragmentActivity host");
                 return;
             }
         }
@@ -422,7 +422,7 @@ public class FragmentActivity extends ComponentActivity {
         if (AbstractC2313.m4352(2)) {
             Log.v("FragmentManager", "Fragment " + abstractComponentCallbacksC2338 + "is launching an IntentSender for result ");
         }
-        abstractC2313M4449.f6770.m13005(intentSenderRequest);
+        abstractC2313M4449.f6770.m13018(intentSenderRequest);
     }
 
     public void supportFinishAfterTransition() {

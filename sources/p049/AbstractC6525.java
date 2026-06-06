@@ -1,75 +1,118 @@
 package p049;
 
-import java.util.ArrayList;
-import java.util.HashMap;
-import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Set;
-import kotlin.Pair;
-import kotlin.collections.AbstractC4338;
-import kotlin.collections.AbstractC4343;
-import kotlin.jvm.internal.AbstractC4394;
-import kotlin.reflect.jvm.internal.impl.builtins.UnsignedArrayType;
-import kotlin.reflect.jvm.internal.impl.builtins.UnsignedType;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4465;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4476;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
+import kotlin.collections.AbstractC4346;
+import kotlin.reflect.jvm.internal.impl.name.AbstractC4683;
+import kotlin.reflect.jvm.internal.impl.name.C4686;
 import kotlin.reflect.jvm.internal.impl.name.C4690;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4881;
-import kotlin.reflect.jvm.internal.impl.types.AbstractC4916;
-import p079.AbstractC6982;
+import p253.AbstractC8189;
 
-/* JADX INFO: renamed from: 飘花落叶言世子兰苏哲楪.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言世子兰苏哲楪.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC6525 {
 
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
+    public static final C4686 f17842;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
+    public static final C4690 f17843;
+
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final LinkedHashSet f17919;
+    public static final C4690 f17844;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final HashMap f17920;
+    public static final C4690 f17845;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final HashMap f17921;
+    public static final C4690 f17846;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final Set f17922;
+    public static final C4690 f17847;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+    public static final C4686 f17848;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+    public static final C4686 f17849;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
+    public static final C4686 f17850;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public static final Set f17851;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
+    public static final C4686 f17852;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
+    public static final C4686 f17853;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
+    public static final C4686 f17854;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
+    public static final C4686 f17855;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
+    public static final C4690 f17856;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
+    public static final C4686 f17857;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
+    public static final C4686 f17858;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
+    public static final List f17859;
 
     static {
-        UnsignedType[] unsignedTypeArrValues = UnsignedType.values();
-        ArrayList arrayList = new ArrayList(unsignedTypeArrValues.length);
-        for (UnsignedType unsignedType : unsignedTypeArrValues) {
-            arrayList.add(unsignedType.getTypeName());
-        }
-        f17922 = AbstractC4343.m8800(arrayList);
-        UnsignedArrayType[] unsignedArrayTypeArrValues = UnsignedArrayType.values();
-        ArrayList arrayList2 = new ArrayList(unsignedArrayTypeArrValues.length);
-        for (UnsignedArrayType unsignedArrayType : unsignedArrayTypeArrValues) {
-            arrayList2.add(unsignedArrayType.getTypeName());
-        }
-        AbstractC4343.m8800(arrayList2);
-        f17921 = new HashMap();
-        f17920 = new HashMap();
-        AbstractC4338.m8784(new HashMap(AbstractC4338.m8779(4)), new Pair[]{new Pair(UnsignedArrayType.UBYTEARRAY, C4690.m9340("ubyteArrayOf")), new Pair(UnsignedArrayType.USHORTARRAY, C4690.m9340("ushortArrayOf")), new Pair(UnsignedArrayType.UINTARRAY, C4690.m9340("uintArrayOf")), new Pair(UnsignedArrayType.ULONGARRAY, C4690.m9340("ulongArrayOf"))});
-        UnsignedType[] unsignedTypeArrValues2 = UnsignedType.values();
-        LinkedHashSet linkedHashSet = new LinkedHashSet();
-        for (UnsignedType unsignedType2 : unsignedTypeArrValues2) {
-            linkedHashSet.add(unsignedType2.getArrayClassId().m9333());
-        }
-        f17919 = linkedHashSet;
-        for (UnsignedType unsignedType3 : UnsignedType.values()) {
-            f17921.put(unsignedType3.getArrayClassId(), unsignedType3.getClassId());
-            f17920.put(unsignedType3.getClassId(), unsignedType3.getArrayClassId());
-        }
-    }
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final boolean m11965(AbstractC4881 abstractC4881) {
-        InterfaceC4476 interfaceC4476Mo9221;
-        if (AbstractC4916.m9858(abstractC4881) || (interfaceC4476Mo9221 = abstractC4881.mo9732().mo9221()) == null) {
-            return false;
-        }
-        InterfaceC4498 interfaceC4498Mo9038 = interfaceC4476Mo9221.mo9038();
-        return (interfaceC4498Mo9038 instanceof InterfaceC4465) && AbstractC4394.m8917(((AbstractC6982) ((InterfaceC4465) interfaceC4498Mo9038)).f18691, AbstractC6522.f17856) && f17922.contains(interfaceC4476Mo9221.getName());
+        C4690.m9340("field");
+        C4690.m9340("value");
+        f17847 = C4690.m9340("values");
+        f17846 = C4690.m9340("entries");
+        f17845 = C4690.m9340("valueOf");
+        C4690.m9340("copy");
+        C4690.m9340("hashCode");
+        C4690.m9340("toString");
+        C4690.m9340("equals");
+        C4690.m9340("code");
+        f17844 = C4690.m9340("name");
+        C4690.m9340("main");
+        C4690.m9340("nextChar");
+        C4690.m9340("it");
+        f17843 = C4690.m9340("count");
+        C4690.m9340("DefaultImpls");
+        new C4686("<dynamic>");
+        C4686 c4686 = new C4686("kotlin.coroutines");
+        f17842 = c4686;
+        new C4686("kotlin.coroutines.jvm.internal");
+        new C4686("kotlin.coroutines.intrinsics");
+        C4690.m9340("COROUTINE_SUSPENDED");
+        f17855 = c4686.m9331(C4690.m9340("Continuation"));
+        f17854 = new C4686("kotlin.Result");
+        C4686 c46862 = new C4686("kotlin.reflect");
+        f17858 = c46862;
+        f17859 = AbstractC8189.m13659("KProperty", "KMutableProperty", "KFunction", "KSuspendFunction");
+        C4690 c4690M9340 = C4690.m9340("kotlin");
+        f17856 = c4690M9340;
+        C4690.m9340("key");
+        C4686 c4686M9318 = AbstractC4683.m9318(c4690M9340);
+        f17857 = c4686M9318;
+        C4686 c4686M9331 = c4686M9318.m9331(C4690.m9340("annotation"));
+        f17849 = c4686M9331;
+        C4686 c4686M93312 = c4686M9318.m9331(C4690.m9340("collections"));
+        f17848 = c4686M93312;
+        c4686M9318.m9331(C4690.m9340("sequences"));
+        C4686 c4686M93313 = c4686M9318.m9331(C4690.m9340("ranges"));
+        f17852 = c4686M93313;
+        c4686M9318.m9331(C4690.m9340("text"));
+        C4686 c4686M93314 = c4686M9318.m9331(C4690.m9340("internal"));
+        f17853 = c4686M93314;
+        C4686 c4686M93315 = c4686M9318.m9331(C4690.m9340("concurrent")).m9331(C4690.m9340("atomics"));
+        f17850 = c4686M93315;
+        new C4686("error.NonExistentClass");
+        f17851 = AbstractC4346.m8852(new C4686[]{c4686M9318, c4686M93312, c4686M93313, c4686M9331, c46862, c4686M93314, c4686, c4686M93315});
     }
 }

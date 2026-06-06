@@ -36,10 +36,10 @@ import java.util.Locale;
 import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.function.BiConsumer;
-import p279.InterfaceC8363;
+import p279.InterfaceC8366;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.reader.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC2761 implements Comparable {
 
@@ -439,10 +439,10 @@ public abstract class AbstractC2761 implements Comparable {
                                             }
                                         }
                                     }
-                                    InterfaceC8363 interfaceC8363 = (InterfaceC8363) AbstractC2864.m5773(method2, InterfaceC8363.class);
-                                    InterfaceC8363 interfaceC83632 = (InterfaceC8363) AbstractC2864.m5773(method, InterfaceC8363.class);
-                                    boolean z = interfaceC8363 != null;
-                                    if (z == (interfaceC83632 == null)) {
+                                    InterfaceC8366 interfaceC8366 = (InterfaceC8366) AbstractC2864.m5773(method2, InterfaceC8366.class);
+                                    InterfaceC8366 interfaceC83662 = (InterfaceC8366) AbstractC2864.m5773(method, InterfaceC8366.class);
+                                    boolean z = interfaceC8366 != null;
+                                    if (z == (interfaceC83662 == null)) {
                                         return z ? -1 : 1;
                                     }
                                 }

@@ -13,14 +13,14 @@ import java.util.function.UnaryOperator;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4381;
 import kotlin.jvm.internal.AbstractC4394;
-import p054.InterfaceC6563;
-import p251.C8173;
-import top.suzhelan.qstory.hook.item.C5880;
+import p054.InterfaceC6566;
+import p144.C7546;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.ui.node.飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C1780 implements List, InterfaceC6563 {
+public final class C1780 implements List, InterfaceC6566 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final C0244 f5220 = new C0244(16);
@@ -191,7 +191,7 @@ public final class C1780 implements List, InterfaceC6563 {
             int i3 = c0255.f930;
             if (i <= i3 && i2 >= 0 && i2 <= i3) {
                 if (i2 < i) {
-                    C5880.m11230("The end index must be < start index");
+                    C5919.m11249("The end index must be < start index");
                     return;
                 } else {
                     if (i2 != i) {
@@ -208,12 +208,12 @@ public final class C1780 implements List, InterfaceC6563 {
         } else {
             c0255.getClass();
         }
-        C8173.m13642("Index must be between 0 and size");
+        C7546.m12743("Index must be between 0 and size");
     }
 
     /* JADX WARN: Code restructure failed: missing block: B:20:0x003f, code lost:
     
-        p251.C8173.m13642("Index must be between 0 and size");
+        p144.C7546.m12743("Index must be between 0 and size");
      */
     /* JADX WARN: Code restructure failed: missing block: B:21:0x0046, code lost:
     
@@ -264,7 +264,7 @@ public final class C1780 implements List, InterfaceC6563 {
             r4.getClass()
         L3f:
             java.lang.String r7 = "Index must be between 0 and size"
-            p251.C8173.m13642(r7)
+            p144.C7546.m12743(r7)
             r0 = 0
         L46:
             return r0

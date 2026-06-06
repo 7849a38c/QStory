@@ -1,70 +1,75 @@
 package p079;
 
-import java.util.ArrayList;
-import java.util.Iterator;
-import java.util.List;
-import kotlin.collections.AbstractC4343;
-import kotlin.collections.AbstractC4344;
+import kotlin.jvm.internal.AbstractC4394;
+import kotlin.jvm.internal.PropertyReference1Impl;
 import kotlin.reflect.InterfaceC5087;
-import kotlin.reflect.jvm.internal.impl.descriptors.AbstractC4490;
-import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4465;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4496;
+import kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498;
+import kotlin.reflect.jvm.internal.impl.name.C4685;
 import kotlin.reflect.jvm.internal.impl.name.C4686;
+import kotlin.reflect.jvm.internal.impl.storage.C4844;
 import kotlin.reflect.jvm.internal.impl.storage.C4846;
-import p052.InterfaceC6539;
-import p101.C7251;
-import p253.AbstractC8186;
-import p392.AbstractC9121;
+import p046.C6481;
+import p101.C7264;
 
-/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+/* JADX INFO: renamed from: 飘花落叶言世楪子苏兰哲.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-public final class C7003 implements InterfaceC6539 {
+public final class C7003 extends AbstractC7008 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰世苏, reason: contains not printable characters */
-    public final C7000 f18829;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
+    public static final /* synthetic */ InterfaceC5087[] f18815 = {new PropertyReference1Impl(C7003.class, "fragments", "getFragments()Ljava/util/List;", 0), new PropertyReference1Impl(C7003.class, "empty", "getEmpty()Z", 0)};
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final /* synthetic */ int f18830;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏, reason: contains not printable characters */
+    public final C4846 f18816;
 
-    public /* synthetic */ C7003(C7000 c7000, int i) {
-        this.f18830 = i;
-        this.f18829 = c7000;
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
+    public final C4686 f18817;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
+    public final C4846 f18818;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰苏哲世, reason: contains not printable characters */
+    public final C7264 f18819;
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
+    public final C6987 f18820;
+
+    /* JADX WARN: Illegal instructions before constructor call */
+    public C7003(C6987 c6987, C4686 c4686, C4844 c4844) {
+        c4686.getClass();
+        c4844.getClass();
+        C4685 c4685 = c4686.f13692;
+        super(C6481.f17772, c4685.m9324() ? C4685.f13685 : c4685.m9328());
+        this.f18820 = c6987;
+        this.f18817 = c4686;
+        this.f18816 = new C4846(c4844, new C7006(this, 0));
+        this.f18818 = new C4846(c4844, new C7006(this, 1));
+        this.f18819 = new C7264(c4844, new C7006(this, 2));
     }
 
-    @Override // p052.InterfaceC6539
-    public final Object invoke() {
-        int i = this.f18830;
-        C7000 c7000 = this.f18829;
-        switch (i) {
-            case 0:
-                C6984 c6984 = c7000.f18819;
-                c6984.m12279();
-                C7013 c7013 = (C7013) c6984.f18700.getValue();
-                C4686 c4686 = c7000.f18816;
-                c7013.getClass();
-                c4686.getClass();
-                ArrayList arrayList = new ArrayList();
-                c7013.mo8963(c4686, arrayList);
-                return arrayList;
-            case 1:
-                C6984 c69842 = c7000.f18819;
-                c69842.m12279();
-                return Boolean.valueOf(AbstractC4490.m9091((C7013) c69842.f18700.getValue(), c7000.f18816));
-            default:
-                C4846 c4846 = c7000.f18817;
-                InterfaceC5087[] interfaceC5087Arr = C7000.f18814;
-                boolean zBooleanValue = ((Boolean) AbstractC9121.m14670(c4846, interfaceC5087Arr[1])).booleanValue();
-                C4686 c46862 = c7000.f18816;
-                C6984 c69843 = c7000.f18819;
-                if (zBooleanValue) {
-                    return C7251.f19340;
-                }
-                List list = (List) AbstractC9121.m14670(c7000.f18815, interfaceC5087Arr[0]);
-                ArrayList arrayList2 = new ArrayList(AbstractC4344.m8832(list, 10));
-                Iterator it = list.iterator();
-                while (it.hasNext()) {
-                    arrayList2.add(((InterfaceC4465) it.next()).mo8960());
-                }
-                return AbstractC8186.m13666("package view scope for " + c46862 + " in " + c69843.getName(), AbstractC4343.m8821(arrayList2, new C6976(c69843, c46862)));
+    public final boolean equals(Object obj) {
+        C7003 c7003 = obj instanceof C7003 ? (C7003) obj : null;
+        return c7003 != null && AbstractC4394.m8917(this.f18817, c7003.f18817) && AbstractC4394.m8917(this.f18820, c7003.f18820);
+    }
+
+    public final int hashCode() {
+        return this.f18817.hashCode() + (this.f18820.hashCode() * 31);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    /* JADX INFO: renamed from: 飘花落叶言子楪兰世哲苏 */
+    public final Object mo9037(InterfaceC4496 interfaceC4496, Object obj) {
+        return interfaceC4496.mo283(this, obj);
+    }
+
+    @Override // kotlin.reflect.jvm.internal.impl.descriptors.InterfaceC4498
+    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲 */
+    public final InterfaceC4498 mo9038() {
+        C4686 c4686 = this.f18817;
+        if (c4686.f13692.m9324()) {
+            return null;
         }
+        return this.f18820.mo9072(c4686.m9330());
     }
 }

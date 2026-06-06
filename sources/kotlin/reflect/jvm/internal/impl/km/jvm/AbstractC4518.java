@@ -8,13 +8,13 @@ import kotlin.reflect.jvm.internal.impl.km.C4535;
 import kotlin.reflect.jvm.internal.impl.km.C4548;
 import kotlin.reflect.jvm.internal.impl.km.internal.AbstractC4512;
 import kotlin.reflect.jvm.internal.impl.km.internal.C4511;
-import p067.AbstractC6884;
-import p070.AbstractC6895;
-import p070.C6898;
-import p251.AbstractC8170;
+import p067.AbstractC6887;
+import p070.AbstractC6898;
+import p070.C6901;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.km.jvm.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4518 {
 
@@ -25,49 +25,49 @@ public abstract class AbstractC4518 {
     public static final /* synthetic */ InterfaceC5087[] f13164 = {new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmClass;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmConstructor;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmFunction;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmProperty;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmPropertyAccessorAttributes;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasAnnotationsInBytecode", "getHasAnnotationsInBytecode(Lkotlin/metadata/KmValueParameter;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "isMovedFromInterfaceCompanion", "isMovedFromInterfaceCompanion(Lkotlin/metadata/KmProperty;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "hasMethodBodiesInInterface", "getHasMethodBodiesInInterface(Lkotlin/metadata/KmClass;)Z", 1), new MutablePropertyReference1Impl(AbstractC4518.class, "isCompiledInCompatibilityMode", "isCompiledInCompatibilityMode(Lkotlin/metadata/KmClass;)Z", 1)};
 
     static {
-        C6898 c6898 = AbstractC6895.f18386;
-        c6898.getClass();
-        AbstractC4512.m9130(new C4511(c6898, 1));
-        AbstractC4512.m9129(new C4511(c6898, 1));
-        AbstractC4512.m9128(new C4511(c6898, 1));
-        AbstractC4512.m9132(new C4511(c6898, 1));
-        AbstractC4512.m9125(new C4511(c6898, 1));
-        AbstractC4512.m9133(new C4511(c6898, 1));
+        C6901 c6901 = AbstractC6898.f18387;
+        c6901.getClass();
+        AbstractC4512.m9130(new C4511(c6901, 1));
+        AbstractC4512.m9129(new C4511(c6901, 1));
+        AbstractC4512.m9128(new C4511(c6901, 1));
+        AbstractC4512.m9132(new C4511(c6901, 1));
+        AbstractC4512.m9125(new C4511(c6901, 1));
+        AbstractC4512.m9133(new C4511(c6901, 1));
         JvmAttributes$isMovedFromInterfaceCompanion$2 jvmAttributes$isMovedFromInterfaceCompanion$2 = new MutablePropertyReference1Impl() { // from class: kotlin.reflect.jvm.internal.impl.km.jvm.JvmAttributes$isMovedFromInterfaceCompanion$2
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
             public Object get(Object obj) {
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                return Integer.valueOf(AbstractC8170.m13598((C4535) obj).f18948);
+                return Integer.valueOf(AbstractC8174.m13610((C4535) obj).f18949);
             }
 
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
             public void set(Object obj, Object obj2) {
                 int iIntValue = ((Number) obj2).intValue();
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                AbstractC8170.m13598((C4535) obj).f18948 = iIntValue;
+                AbstractC8174.m13610((C4535) obj).f18949 = iIntValue;
             }
         };
-        C6898 c68982 = AbstractC6884.f18343;
-        c68982.getClass();
-        f13163 = new C0137(jvmAttributes$isMovedFromInterfaceCompanion$2, new C4511(c68982.f18408, c68982.f18407, 1));
+        C6901 c69012 = AbstractC6887.f18344;
+        c69012.getClass();
+        f13163 = new C0137(jvmAttributes$isMovedFromInterfaceCompanion$2, new C4511(c69012.f18409, c69012.f18408, 1));
         JvmAttributes$hasMethodBodiesInInterface$2 jvmAttributes$hasMethodBodiesInInterface$2 = new MutablePropertyReference1Impl() { // from class: kotlin.reflect.jvm.internal.impl.km.jvm.JvmAttributes$hasMethodBodiesInInterface$2
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
             public Object get(Object obj) {
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                return Integer.valueOf(AbstractC8170.m13607((C4548) obj).f18956);
+                return Integer.valueOf(AbstractC8174.m13619((C4548) obj).f18957);
             }
 
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
             public void set(Object obj, Object obj2) {
                 int iIntValue = ((Number) obj2).intValue();
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                AbstractC8170.m13607((C4548) obj).f18956 = iIntValue;
+                AbstractC8174.m13619((C4548) obj).f18957 = iIntValue;
             }
         };
-        C6898 c68983 = AbstractC6884.f18342;
-        c68983.getClass();
-        int i = c68983.f18408;
-        int i2 = c68983.f18407;
+        C6901 c69013 = AbstractC6887.f18343;
+        c69013.getClass();
+        int i = c69013.f18409;
+        int i2 = c69013.f18408;
         C4511 c4511 = new C4511(i, i2, 1);
         jvmAttributes$hasMethodBodiesInInterface$2.getClass();
         if (i2 != 1) {
@@ -78,20 +78,20 @@ public abstract class AbstractC4518 {
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5101
             public Object get(Object obj) {
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                return Integer.valueOf(AbstractC8170.m13607((C4548) obj).f18956);
+                return Integer.valueOf(AbstractC8174.m13619((C4548) obj).f18957);
             }
 
             @Override // kotlin.jvm.internal.MutablePropertyReference1Impl, kotlin.jvm.internal.MutablePropertyReference1, kotlin.reflect.InterfaceC5111
             public void set(Object obj, Object obj2) {
                 int iIntValue = ((Number) obj2).intValue();
                 InterfaceC5087[] interfaceC5087Arr = AbstractC4518.f13164;
-                AbstractC8170.m13607((C4548) obj).f18956 = iIntValue;
+                AbstractC8174.m13619((C4548) obj).f18957 = iIntValue;
             }
         };
-        C6898 c68984 = AbstractC6884.f18341;
-        c68984.getClass();
-        int i3 = c68984.f18408;
-        int i4 = c68984.f18407;
+        C6901 c69014 = AbstractC6887.f18342;
+        c69014.getClass();
+        int i3 = c69014.f18409;
+        int i4 = c69014.f18408;
         C4511 c45112 = new C4511(i3, i4, 1);
         jvmAttributes$isCompiledInCompatibilityMode$2.getClass();
         if (i4 == 1) {

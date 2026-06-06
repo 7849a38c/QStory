@@ -1,15 +1,15 @@
 package androidx.core.view;
 
 import android.view.WindowInsets;
-import p164.C7660;
+import p164.C7664;
 
 /* JADX INFO: renamed from: androidx.core.view.飘花落叶言子哲世兰楪苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public class C2218 extends C2222 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public C7660 f6498;
+    public C7664 f6498;
 
     public C2218(C2225 c2225, C2218 c2218) {
         super(c2225, c2218);
@@ -19,8 +19,8 @@ public class C2218 extends C2222 {
 
     @Override // androidx.core.view.C2238
     /* JADX INFO: renamed from: 飘花落叶言子世楪苏兰哲, reason: contains not printable characters */
-    public void mo4006(C7660 c7660) {
-        this.f6498 = c7660;
+    public void mo4006(C7664 c7664) {
+        this.f6498 = c7664;
     }
 
     @Override // androidx.core.view.C2238
@@ -43,10 +43,10 @@ public class C2218 extends C2222 {
 
     @Override // androidx.core.view.C2238
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public final C7660 mo4010() {
+    public final C7664 mo4010() {
         if (this.f6498 == null) {
             WindowInsets windowInsets = this.f6507;
-            this.f6498 = C7660.m12897(windowInsets.getStableInsetLeft(), windowInsets.getStableInsetTop(), windowInsets.getStableInsetRight(), windowInsets.getStableInsetBottom());
+            this.f6498 = C7664.m12910(windowInsets.getStableInsetLeft(), windowInsets.getStableInsetTop(), windowInsets.getStableInsetRight(), windowInsets.getStableInsetBottom());
         }
         return this.f6498;
     }

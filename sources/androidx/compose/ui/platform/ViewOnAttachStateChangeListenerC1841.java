@@ -6,11 +6,11 @@ import android.view.ViewGroup;
 import androidx.compose.runtime.C1383;
 import com.kongzue.dialogx.util.views.C3752;
 import java.lang.ref.WeakReference;
-import p136.C7523;
-import p151.C7581;
+import p136.C7526;
+import p151.C7585;
 
 /* JADX INFO: renamed from: androidx.compose.ui.platform.飘花落叶言子兰世楪苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnAttachStateChangeListenerC1841 implements View.OnAttachStateChangeListener {
 
@@ -23,10 +23,10 @@ public final class ViewOnAttachStateChangeListenerC1841 implements View.OnAttach
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f5345;
 
-    public ViewOnAttachStateChangeListenerC1841(C7523 c7523, Activity activity) {
+    public ViewOnAttachStateChangeListenerC1841(C7526 c7526, Activity activity) {
         this.f5345 = 4;
-        c7523.getClass();
-        this.f5343 = c7523;
+        c7526.getClass();
+        this.f5343 = c7526;
         this.f5344 = new WeakReference(activity);
     }
 
@@ -53,7 +53,7 @@ public final class ViewOnAttachStateChangeListenerC1841 implements View.OnAttach
             }
         La:
             android.view.ViewGroup r2 = (android.view.ViewGroup) r2
-            飘花落叶言子哲世兰楪苏.飘花落叶言子楪世哲兰苏 r3 = (p151.C7581) r3
+            飘花落叶言子哲世兰楪苏.飘花落叶言子楪世哲兰苏 r3 = (p151.C7585) r3
             r2.addView(r3, r1)
             r7.removeOnAttachStateChangeListener(r6)
             return
@@ -79,8 +79,8 @@ public final class ViewOnAttachStateChangeListenerC1841 implements View.OnAttach
             if (r7 != 0) goto L3b
             goto L40
         L3b:
-            飘花落叶言子兰哲楪苏世.飘花落叶言子楪苏哲兰世 r2 = (p136.C7523) r2
-            r2.m12722(r7, r6)
+            飘花落叶言子兰哲楪苏世.飘花落叶言子楪苏哲兰世 r2 = (p136.C7526) r2
+            r2.m12721(r7, r6)
         L40:
             return
         L41:
@@ -164,7 +164,7 @@ public final class ViewOnAttachStateChangeListenerC1841 implements View.OnAttach
                 view.getClass();
                 break;
             default:
-                ((ViewGroup) obj2).addView((C7581) obj, 0);
+                ((ViewGroup) obj2).addView((C7585) obj, 0);
                 view.removeOnAttachStateChangeListener(this);
                 break;
         }

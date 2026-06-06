@@ -1,9 +1,9 @@
 package androidx.compose.runtime;
 
-import p052.InterfaceC6554;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1359 implements InterfaceC1339 {
 
@@ -11,10 +11,10 @@ public final class C1359 implements InterfaceC1339 {
     public InterfaceC1360 f3932;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public final InterfaceC6554 f3933;
+    public final InterfaceC6557 f3933;
 
-    public C1359(InterfaceC6554 interfaceC6554) {
-        this.f3933 = interfaceC6554;
+    public C1359(InterfaceC6557 interfaceC6557) {
+        this.f3933 = interfaceC6557;
     }
 
     @Override // androidx.compose.runtime.InterfaceC1339

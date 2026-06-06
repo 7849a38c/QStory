@@ -4,10 +4,10 @@ import androidx.compose.animation.core.C0299;
 import androidx.compose.animation.core.C0348;
 import androidx.compose.animation.core.C0357;
 import androidx.compose.foundation.text.C0995;
-import p112.C7325;
+import p112.C7328;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.text.selection.飘花落叶言子世苏兰楪哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public abstract class AbstractC0900 {
 
@@ -26,6 +26,6 @@ public abstract class AbstractC0900 {
     static {
         long jFloatToRawIntBits = (((long) Float.floatToRawIntBits(0.01f)) << 32) | (((long) Float.floatToRawIntBits(0.01f)) & 4294967295L);
         f2548 = jFloatToRawIntBits;
-        f2547 = new C0299(new C7325(jFloatToRawIntBits));
+        f2547 = new C0299(new C7328(jFloatToRawIntBits));
     }
 }

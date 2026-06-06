@@ -5,42 +5,42 @@ import android.window.OnBackInvokedCallback;
 import android.window.OnBackInvokedDispatcher;
 import androidx.appcompat.app.C0073;
 
-/* JADX INFO: renamed from: 飘花落叶言子兰楪苏哲世.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言子兰楪苏哲世.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C7553 extends AbstractC7551 {
+public final class C7553 extends AbstractC7554 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public boolean f20466;
+    public boolean f20450;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final OnBackInvokedCallback f20467;
+    public final OnBackInvokedCallback f20451;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f20468;
+    public final int f20452;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final OnBackInvokedDispatcher f20469;
+    public final OnBackInvokedDispatcher f20453;
 
     public C7553(OnBackInvokedDispatcher onBackInvokedDispatcher, int i) {
-        this.f20469 = onBackInvokedDispatcher;
-        this.f20468 = i;
-        this.f20467 = Build.VERSION.SDK_INT == 33 ? new C0073(this, 2) : new C7549(this);
+        this.f20453 = onBackInvokedDispatcher;
+        this.f20452 = i;
+        this.f20451 = Build.VERSION.SDK_INT == 33 ? new C0073(this, 2) : new C7552(this);
     }
 
-    @Override // p144.AbstractC7551
+    @Override // p144.AbstractC7554
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲 */
     public final void mo63(boolean z) {
-        OnBackInvokedCallback onBackInvokedCallback = this.f20467;
-        if (z && !this.f20466) {
-            this.f20469.registerOnBackInvokedCallback(this.f20468, onBackInvokedCallback);
-            this.f20466 = true;
+        OnBackInvokedCallback onBackInvokedCallback = this.f20451;
+        if (z && !this.f20450) {
+            this.f20453.registerOnBackInvokedCallback(this.f20452, onBackInvokedCallback);
+            this.f20450 = true;
         } else {
-            if (z || !this.f20466) {
+            if (z || !this.f20450) {
                 return;
             }
-            this.f20469.unregisterOnBackInvokedCallback(onBackInvokedCallback);
-            this.f20466 = false;
+            this.f20453.unregisterOnBackInvokedCallback(onBackInvokedCallback);
+            this.f20450 = false;
         }
     }
 }

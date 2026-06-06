@@ -6,12 +6,12 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import lin.xposed.hook.util.qq.QQNTSendMsgUtils;
 import lin.xposed.hook.util.qq.QQSessionUtils;
-import p032.AbstractC6313;
-import top.suzhelan.qstory.hook.item.C5880;
+import p032.AbstractC6317;
+import top.suzhelan.qstory.hook.item.C5919;
 import top.suzhelan.qstory.hook.item.chat.C5841;
 
 /* JADX INFO: renamed from: androidx.appcompat.app.飘花落叶言子世哲苏兰楪, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class ViewOnClickListenerC0070 implements View.OnClickListener {
 
@@ -31,18 +31,18 @@ public final class ViewOnClickListenerC0070 implements View.OnClickListener {
     public final /* synthetic */ int f223 = 0;
 
     public ViewOnClickListenerC0070(C5841 c5841, Object obj, Object obj2) {
-        AbstractC3056.m6668(-3540629615278313139L);
-        AbstractC3056.m6668(-3540591140961275571L);
+        AbstractC3056.m6668(-3937747568927442343L);
+        AbstractC3056.m6668(-3937783440494298535L);
         this.f219 = c5841;
         this.f221 = obj;
         this.f222 = obj2;
         try {
-            Object objM11826 = AbstractC6313.m11826(ArrayList.class, AbstractC3056.m6668(-3540515236004253363L), obj);
-            AbstractC3056.m6668(-3540665310751510195L);
-            objM11826.getClass();
-            this.f220 = (ArrayList) objM11826;
+            Object objM11831 = AbstractC6317.m11831(ArrayList.class, AbstractC3056.m6668(-3937563413614691751L), obj);
+            AbstractC3056.m6668(-3937727850732586407L);
+            objM11831.getClass();
+            this.f220 = (ArrayList) objM11831;
         } catch (Exception e) {
-            C5880.m11235(e);
+            C5919.m11252(e);
             throw null;
         }
     }
@@ -65,11 +65,11 @@ public final class ViewOnClickListenerC0070 implements View.OnClickListener {
     public boolean m244() {
         try {
             Iterator it = ((ArrayList) this.f220).iterator();
-            AbstractC3056.m6668(-3540419780356099763L);
+            AbstractC3056.m6668(-3937693916195980711L);
             it.getClass();
             while (it.hasNext()) {
                 Object next = it.next();
-                Integer num = (Integer) AbstractC6313.m11826(Integer.TYPE, AbstractC3056.m6668(-3540515197349547699L), next);
+                Integer num = (Integer) AbstractC6317.m11831(Integer.TYPE, AbstractC3056.m6668(-3937563452269397415L), next);
                 if (num != null && num.intValue() == 7) {
                     return false;
                 }
@@ -80,7 +80,7 @@ public final class ViewOnClickListenerC0070 implements View.OnClickListener {
                     }
                 }
                 Object obj = this.f221;
-                Long l = (Long) AbstractC6313.m11826(Long.TYPE, AbstractC3056.m6668(-3540511538037411507L), obj);
+                Long l = (Long) AbstractC6317.m11831(Long.TYPE, AbstractC3056.m6668(-3937565221795923367L), obj);
                 ArrayList arrayList = new ArrayList();
                 arrayList.add(l);
                 ArrayList arrayList2 = new ArrayList();
@@ -90,7 +90,7 @@ public final class ViewOnClickListenerC0070 implements View.OnClickListener {
             }
             return false;
         } catch (Exception e) {
-            C5880.m11235(e);
+            C5919.m11252(e);
             return false;
         }
     }

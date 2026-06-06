@@ -20,24 +20,24 @@ import kotlin.text.AbstractC5143;
 import kotlinx.serialization.SerializationException;
 import kotlinx.serialization.json.ClassDiscriminatorMode;
 import kotlinx.serialization.json.JsonEncodingException;
-import p007.AbstractC6133;
-import p087.AbstractC7140;
-import p088.AbstractC7155;
-import p088.C7148;
-import p088.InterfaceC7165;
-import p088.InterfaceC7166;
+import p007.AbstractC6136;
+import p087.AbstractC7143;
+import p088.AbstractC7158;
+import p088.C7151;
+import p088.InterfaceC7168;
 import p088.InterfaceC7169;
-import p089.InterfaceC7180;
-import p091.C7188;
-import p091.C7189;
+import p088.InterfaceC7172;
+import p089.InterfaceC7183;
+import p091.C7191;
 import p091.C7192;
-import p091.C7193;
-import p091.C7194;
-import p091.InterfaceC7187;
-import top.suzhelan.qstory.hook.item.C5880;
+import p091.C7195;
+import p091.C7196;
+import p091.C7197;
+import p091.InterfaceC7190;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: kotlinx.serialization.json.internal.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC5506 {
 
@@ -53,44 +53,44 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public static final InterfaceC7187 m10683(InterfaceC7187 interfaceC7187, C1245 c1245) {
-        interfaceC7187.getClass();
+    public static final InterfaceC7190 m10683(InterfaceC7190 interfaceC7190, C1245 c1245) {
+        interfaceC7190.getClass();
         c1245.getClass();
-        if (!AbstractC4394.m8917(interfaceC7187.getKind(), C7193.f19210)) {
-            return interfaceC7187.isInline() ? m10683(interfaceC7187.mo12357(0), c1245) : interfaceC7187;
+        if (!AbstractC4394.m8917(interfaceC7190.getKind(), C7196.f19211)) {
+            return interfaceC7190.isInline() ? m10683(interfaceC7190.mo12356(0), c1245) : interfaceC7190;
         }
-        InterfaceC5092 interfaceC5092M8322 = AbstractC3932.m8322(interfaceC7187);
+        InterfaceC5092 interfaceC5092M8322 = AbstractC3932.m8322(interfaceC7190);
         if (interfaceC5092M8322 == null) {
-            return interfaceC7187;
+            return interfaceC7190;
         }
         C1245.m2140(c1245, interfaceC5092M8322);
-        return interfaceC7187;
+        return interfaceC7190;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static final void m10684(AbstractC7155 abstractC7155, InterfaceC7180 interfaceC7180, InterfaceC7180 interfaceC71802, String str) {
-        InterfaceC7187 descriptor = interfaceC71802.getDescriptor();
+    public static final void m10684(AbstractC7158 abstractC7158, InterfaceC7183 interfaceC7183, InterfaceC7183 interfaceC71832, String str) {
+        InterfaceC7190 descriptor = interfaceC71832.getDescriptor();
         descriptor.getClass();
-        abstractC7155.getClass();
-        m10695(abstractC7155, descriptor);
-        if (AbstractC7140.m12389(descriptor).contains(str)) {
-            String strMo12356 = interfaceC7180.getDescriptor().mo12356();
-            String strMo123562 = interfaceC71802.getDescriptor().mo12356();
-            throw new JsonEncodingException(AbstractC0053.m146(AbstractC6133.m11551("Class '", strMo123562, "' cannot be serialized ", (abstractC7155.f19132.f19164 == ClassDiscriminatorMode.ALL_JSON_OBJECTS && AbstractC4394.m8917(strMo12356, strMo123562)) ? "in ALL_JSON_OBJECTS class discriminator mode" : AbstractC6133.m11558('\'', "as base class '", strMo12356), " because it has property name that conflicts with JSON class discriminator '"), str, "'."), strMo123562, "You can either change class discriminator in JsonConfiguration, or rename property with @SerialName annotation.");
+        abstractC7158.getClass();
+        m10695(abstractC7158, descriptor);
+        if (AbstractC7143.m12388(descriptor).contains(str)) {
+            String strMo12355 = interfaceC7183.getDescriptor().mo12355();
+            String strMo123552 = interfaceC71832.getDescriptor().mo12355();
+            throw new JsonEncodingException(AbstractC0053.m146(AbstractC6136.m11551("Class '", strMo123552, "' cannot be serialized ", (abstractC7158.f19133.f19165 == ClassDiscriminatorMode.ALL_JSON_OBJECTS && AbstractC4394.m8917(strMo12355, strMo123552)) ? "in ALL_JSON_OBJECTS class discriminator mode" : AbstractC6136.m11558('\'', "as base class '", strMo12355), " because it has property name that conflicts with JSON class discriminator '"), str, "'."), strMo123552, "You can either change class discriminator in JsonConfiguration, or rename property with @SerialName annotation.");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public static final C0191 m10685(AbstractC7155 abstractC7155, String str) {
-        abstractC7155.getClass();
+    public static final C0191 m10685(AbstractC7158 abstractC7158, String str) {
+        abstractC7158.getClass();
         str.getClass();
-        return new C0191(str, abstractC7155.f19132);
+        return new C0191(str, abstractC7158.f19133);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final JsonEncodingException m10686(InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        return new JsonEncodingException("Value of type '" + interfaceC7187.mo12356() + "' can't be used in JSON as a key in the map. It should have either primitive or enum kind, but its kind is '" + interfaceC7187.getKind() + '\'', interfaceC7187.mo12356(), "Use 'allowStructuredMapKeys = true' in 'Json {}' builder to convert such maps to [key1, value1, key2, value2,...] arrays.");
+    public static final JsonEncodingException m10686(InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        return new JsonEncodingException("Value of type '" + interfaceC7190.mo12355() + "' can't be used in JSON as a key in the map. It should have either primitive or enum kind, but its kind is '" + interfaceC7190.getKind() + '\'', interfaceC7190.mo12355(), "Use 'allowStructuredMapKeys = true' in 'Json {}' builder to convert such maps to [key1, value1, key2, value2,...] arrays.");
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
@@ -104,24 +104,24 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪兰世苏哲, reason: contains not printable characters */
-    public static final WriteMode m10689(AbstractC7155 abstractC7155, InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        AbstractC4921 kind = interfaceC7187.getKind();
-        if (kind instanceof C7189) {
+    public static final WriteMode m10689(AbstractC7158 abstractC7158, InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        AbstractC4921 kind = interfaceC7190.getKind();
+        if (kind instanceof C7192) {
             return WriteMode.POLY_OBJ;
         }
-        if (AbstractC4394.m8917(kind, C7194.f19211)) {
+        if (AbstractC4394.m8917(kind, C7197.f19212)) {
             return WriteMode.LIST;
         }
-        if (!AbstractC4394.m8917(kind, C7194.f19214)) {
+        if (!AbstractC4394.m8917(kind, C7197.f19215)) {
             return WriteMode.OBJ;
         }
-        InterfaceC7187 interfaceC7187M10683 = m10683(interfaceC7187.mo12357(0), abstractC7155.f19131);
-        AbstractC4921 kind2 = interfaceC7187M10683.getKind();
-        if ((kind2 instanceof C7188) || AbstractC4394.m8917(kind2, C7192.f19209)) {
+        InterfaceC7190 interfaceC7190M10683 = m10683(interfaceC7190.mo12356(0), abstractC7158.f19132);
+        AbstractC4921 kind2 = interfaceC7190M10683.getKind();
+        if ((kind2 instanceof C7191) || AbstractC4394.m8917(kind2, C7195.f19210)) {
             return WriteMode.MAP;
         }
-        throw m10686(interfaceC7187M10683);
+        throw m10686(interfaceC7190M10683);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
@@ -131,19 +131,19 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-    public static final boolean m10691(AbstractC7155 abstractC7155, InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        abstractC7155.getClass();
-        if (abstractC7155.f19132.f19160) {
+    public static final boolean m10691(AbstractC7158 abstractC7158, InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        abstractC7158.getClass();
+        if (abstractC7158.f19133.f19161) {
             return true;
         }
-        List annotations = interfaceC7187.getAnnotations();
+        List annotations = interfaceC7190.getAnnotations();
         if (annotations != null && annotations.isEmpty()) {
             return false;
         }
         Iterator it = annotations.iterator();
         while (it.hasNext()) {
-            if (((Annotation) it.next()) instanceof InterfaceC7166) {
+            if (((Annotation) it.next()) instanceof InterfaceC7169) {
                 return true;
             }
         }
@@ -158,10 +158,10 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲兰苏世, reason: contains not printable characters */
-    public static final Object m10693(AbstractC7155 abstractC7155, String str, C7148 c7148, InterfaceC7180 interfaceC7180) {
-        abstractC7155.getClass();
+    public static final Object m10693(AbstractC7158 abstractC7158, String str, C7151 c7151, InterfaceC7183 interfaceC7183) {
+        abstractC7158.getClass();
         str.getClass();
-        return new C5502(abstractC7155, c7148, str, interfaceC7180.getDescriptor()).mo10644(interfaceC7180);
+        return new C5502(abstractC7158, c7151, str, interfaceC7183.getDescriptor()).mo10644(interfaceC7183);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
@@ -194,60 +194,60 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-    public static final void m10695(AbstractC7155 abstractC7155, InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        abstractC7155.getClass();
-        AbstractC4394.m8917(interfaceC7187.getKind(), C7194.f19212);
+    public static final void m10695(AbstractC7158 abstractC7158, InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        abstractC7158.getClass();
+        AbstractC4394.m8917(interfaceC7190.getKind(), C7197.f19213);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final String m10696(AbstractC7155 abstractC7155, InterfaceC7187 interfaceC7187) {
-        interfaceC7187.getClass();
-        abstractC7155.getClass();
-        for (Annotation annotation : interfaceC7187.getAnnotations()) {
-            if (annotation instanceof InterfaceC7169) {
-                return ((InterfaceC7169) annotation).discriminator();
+    public static final String m10696(AbstractC7158 abstractC7158, InterfaceC7190 interfaceC7190) {
+        interfaceC7190.getClass();
+        abstractC7158.getClass();
+        for (Annotation annotation : interfaceC7190.getAnnotations()) {
+            if (annotation instanceof InterfaceC7172) {
+                return ((InterfaceC7172) annotation).discriminator();
             }
         }
-        return abstractC7155.f19132.f19163;
+        return abstractC7158.f19133.f19164;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public static final void m10697(AbstractC4921 abstractC4921) {
         abstractC4921.getClass();
-        if (abstractC4921 instanceof C7192) {
-            C5880.m11233("Enums cannot be serialized polymorphically with 'type' parameter. You can use 'JsonBuilder.useArrayPolymorphism' instead");
-        } else if (abstractC4921 instanceof C7188) {
-            C5880.m11233("Primitives cannot be serialized polymorphically with 'type' parameter. You can use 'JsonBuilder.useArrayPolymorphism' instead");
-        } else if (abstractC4921 instanceof C7189) {
-            C5880.m11233("Actual serializer for polymorphic cannot be polymorphic itself");
+        if (abstractC4921 instanceof C7195) {
+            C5919.m11250("Enums cannot be serialized polymorphically with 'type' parameter. You can use 'JsonBuilder.useArrayPolymorphism' instead");
+        } else if (abstractC4921 instanceof C7191) {
+            C5919.m11250("Primitives cannot be serialized polymorphically with 'type' parameter. You can use 'JsonBuilder.useArrayPolymorphism' instead");
+        } else if (abstractC4921 instanceof C7192) {
+            C5919.m11250("Actual serializer for polymorphic cannot be polymorphic itself");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final int m10698(InterfaceC7187 interfaceC7187, AbstractC7155 abstractC7155, String str) throws NoSuchMethodException {
-        interfaceC7187.getClass();
-        abstractC7155.getClass();
+    public static final int m10698(InterfaceC7190 interfaceC7190, AbstractC7158 abstractC7158, String str) throws NoSuchMethodException {
+        interfaceC7190.getClass();
+        abstractC7158.getClass();
         str.getClass();
-        m10695(abstractC7155, interfaceC7187);
-        int iMo12355 = interfaceC7187.mo12355(str);
-        if (iMo12355 != -3 || !abstractC7155.f19132.f19162) {
-            return iMo12355;
+        m10695(abstractC7158, interfaceC7190);
+        int iMo12354 = interfaceC7190.mo12354(str);
+        if (iMo12354 != -3 || !abstractC7158.f19133.f19163) {
+            return iMo12354;
         }
-        C2242 c2242 = abstractC7155.f19130;
-        C0004 c0004 = new C0004(interfaceC7187, 9, abstractC7155);
+        C2242 c2242 = abstractC7158.f19131;
+        C0004 c0004 = new C0004(interfaceC7190, 9, abstractC7158);
         c2242.getClass();
         ConcurrentHashMap concurrentHashMap = (ConcurrentHashMap) c2242.f6536;
-        Map map = (Map) concurrentHashMap.get(interfaceC7187);
+        Map map = (Map) concurrentHashMap.get(interfaceC7190);
         C5507 c5507 = f15230;
         Object obj = map != null ? map.get(c5507) : null;
         Object objInvoke = obj != null ? obj : null;
         if (objInvoke == null) {
             objInvoke = c0004.invoke();
-            Object concurrentHashMap2 = concurrentHashMap.get(interfaceC7187);
+            Object concurrentHashMap2 = concurrentHashMap.get(interfaceC7190);
             if (concurrentHashMap2 == null) {
                 concurrentHashMap2 = new ConcurrentHashMap(2);
-                concurrentHashMap.put(interfaceC7187, concurrentHashMap2);
+                concurrentHashMap.put(interfaceC7190, concurrentHashMap2);
             }
             ((Map) concurrentHashMap2).put(c5507, objInvoke);
         }
@@ -259,24 +259,24 @@ public abstract class AbstractC5506 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-    public static final int m10699(InterfaceC7187 interfaceC7187, AbstractC7155 abstractC7155, String str, String str2) throws NoSuchMethodException {
-        interfaceC7187.getClass();
-        abstractC7155.getClass();
+    public static final int m10699(InterfaceC7190 interfaceC7190, AbstractC7158 abstractC7158, String str, String str2) throws NoSuchMethodException {
+        interfaceC7190.getClass();
+        abstractC7158.getClass();
         str.getClass();
-        int iM10698 = m10698(interfaceC7187, abstractC7155, str);
+        int iM10698 = m10698(interfaceC7190, abstractC7158, str);
         if (iM10698 != -3) {
             return iM10698;
         }
-        throw new SerializationException(interfaceC7187.mo12356() + " does not contain element with name '" + str + '\'' + str2);
+        throw new SerializationException(interfaceC7190.mo12355() + " does not contain element with name '" + str + '\'' + str2);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static final void m10700(AbstractC7155 abstractC7155, C0107 c0107, InterfaceC7180 interfaceC7180, Object obj) {
-        interfaceC7180.getClass();
+    public static final void m10700(AbstractC7158 abstractC7158, C0107 c0107, InterfaceC7183 interfaceC7183, Object obj) {
+        interfaceC7183.getClass();
         WriteMode writeMode = WriteMode.OBJ;
-        InterfaceC7165[] interfaceC7165Arr = new InterfaceC7165[WriteMode.getEntries().size()];
+        InterfaceC7168[] interfaceC7168Arr = new InterfaceC7168[WriteMode.getEntries().size()];
         writeMode.getClass();
-        new C5495(abstractC7155.f19132.f19158 ? new C5504(c0107, abstractC7155) : new C0064(c0107), abstractC7155, writeMode, interfaceC7165Arr).mo10670(interfaceC7180, obj);
+        new C5495(abstractC7158.f19133.f19159 ? new C5504(c0107, abstractC7158) : new C0064(c0107), abstractC7158, writeMode, interfaceC7168Arr).mo10670(interfaceC7183, obj);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */

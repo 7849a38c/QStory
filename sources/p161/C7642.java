@@ -1,94 +1,122 @@
 package p161;
 
-/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+import android.graphics.Color;
+
+/* JADX INFO: renamed from: 飘花落叶言子哲楪世兰苏.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C7642 {
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-    public static final C7642 f20760;
-
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final float f20761;
+    public final float f20746;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final float f20762;
+    public final float f20747;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final float f20763;
+    public final float f20748;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final float f20764;
+    public final float f20749;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final float f20765;
+    public final float f20750;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final float f20766;
+    public final float f20751;
 
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public final float f20767;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public final float[] f20768;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final float f20769;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
-    public final float f20770;
-
-    static {
-        float[] fArr = AbstractC7637.f20740;
-        float fM12861 = (float) ((((double) AbstractC7637.m12861()) * 63.66197723675813d) / 100.0d);
-        float[][] fArr2 = AbstractC7637.f20742;
-        float f = fArr[0];
-        float[] fArr3 = fArr2[0];
-        float f2 = fArr3[0] * f;
-        float f3 = fArr[1];
-        float f4 = (fArr3[1] * f3) + f2;
-        float f5 = fArr[2];
-        float f6 = (fArr3[2] * f5) + f4;
-        float[] fArr4 = fArr2[1];
-        float f7 = (fArr4[2] * f5) + (fArr4[1] * f3) + (fArr4[0] * f);
-        float[] fArr5 = fArr2[2];
-        float f8 = (f5 * fArr5[2]) + (f3 * fArr5[1]) + (f * fArr5[0]);
-        float fExp = (1.0f - (((float) Math.exp(((-fM12861) - 42.0f) / 92.0f)) * 0.2777778f)) * 1.0f;
-        double d = fExp;
-        if (d > 1.0d) {
-            fExp = 1.0f;
-        } else if (d < 0.0d) {
-            fExp = 0.0f;
-        }
-        float[] fArr6 = {(((100.0f / f6) * fExp) + 1.0f) - fExp, (((100.0f / f7) * fExp) + 1.0f) - fExp, (((100.0f / f8) * fExp) + 1.0f) - fExp};
-        float f9 = 1.0f / ((5.0f * fM12861) + 1.0f);
-        float f10 = f9 * f9 * f9 * f9;
-        float f11 = 1.0f - f10;
-        float fCbrt = (0.1f * f11 * f11 * ((float) Math.cbrt(((double) fM12861) * 5.0d))) + (f10 * fM12861);
-        float fM128612 = AbstractC7637.m12861() / fArr[1];
-        double d2 = fM128612;
-        float fSqrt = ((float) Math.sqrt(d2)) + 1.48f;
-        float fPow = 0.725f / ((float) Math.pow(d2, 0.2d));
-        float[] fArr7 = {(float) Math.pow(((double) ((fArr6[0] * fCbrt) * f6)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[1] * fCbrt) * f7)) / 100.0d, 0.42d), (float) Math.pow(((double) ((fArr6[2] * fCbrt) * f8)) / 100.0d, 0.42d)};
-        float f12 = fArr7[0];
-        float f13 = (f12 * 400.0f) / (f12 + 27.13f);
-        float f14 = fArr7[1];
-        float f15 = (f14 * 400.0f) / (f14 + 27.13f);
-        float f16 = fArr7[2];
-        float[] fArr8 = {f13, f15, (400.0f * f16) / (f16 + 27.13f)};
-        f20760 = new C7642(fM128612, ((fArr8[2] * 0.05f) + (fArr8[0] * 2.0f) + fArr8[1]) * fPow, fPow, fPow, 0.69f, 1.0f, fArr6, fCbrt, (float) Math.pow(fCbrt, 0.25d), fSqrt);
+    public C7642(float f, float f2, float f3, float f4, float f5, float f6) {
+        this.f20751 = f;
+        this.f20750 = f2;
+        this.f20749 = f3;
+        this.f20748 = f4;
+        this.f20747 = f5;
+        this.f20746 = f6;
     }
 
-    public C7642(float f, float f2, float f3, float f4, float f5, float f6, float[] fArr, float f7, float f8, float f9) {
-        this.f20761 = f;
-        this.f20766 = f2;
-        this.f20765 = f3;
-        this.f20764 = f4;
-        this.f20763 = f5;
-        this.f20762 = f6;
-        this.f20768 = fArr;
-        this.f20767 = f7;
-        this.f20769 = f8;
-        this.f20770 = f9;
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
+    public static C7642 m12880(float f, float f2, float f3) {
+        C7646 c7646 = C7646.f20762;
+        float f4 = c7646.f20765;
+        Math.sqrt(((double) f) / 100.0d);
+        float f5 = c7646.f20768 + 4.0f;
+        float f6 = c7646.f20771 * f2;
+        Math.sqrt(((f2 / ((float) Math.sqrt(r1))) * c7646.f20765) / f5);
+        float f7 = (1.7f * f) / ((0.007f * f) + 1.0f);
+        float fLog = ((float) Math.log((((double) f6) * 0.0228d) + 1.0d)) * 43.85965f;
+        double d = (3.1415927f * f3) / 180.0f;
+        return new C7642(f3, f2, f, f7, fLog * ((float) Math.cos(d)), fLog * ((float) Math.sin(d)));
+    }
+
+    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
+    public static C7642 m12881(int i) {
+        C7646 c7646 = C7646.f20762;
+        float fM12869 = AbstractC7641.m12869(Color.red(i));
+        float fM128692 = AbstractC7641.m12869(Color.green(i));
+        float fM128693 = AbstractC7641.m12869(Color.blue(i));
+        float[][] fArr = AbstractC7641.f20741;
+        float[] fArr2 = fArr[0];
+        float f = (fArr2[2] * fM128693) + (fArr2[1] * fM128692) + (fArr2[0] * fM12869);
+        float[] fArr3 = fArr[1];
+        float f2 = (fArr3[2] * fM128693) + (fArr3[1] * fM128692) + (fArr3[0] * fM12869);
+        float[] fArr4 = fArr[2];
+        float f3 = (fM128693 * fArr4[2]) + (fM128692 * fArr4[1]) + (fM12869 * fArr4[0]);
+        float[][] fArr5 = AbstractC7641.f20744;
+        float[] fArr6 = fArr5[0];
+        float f4 = (fArr6[2] * f3) + (fArr6[1] * f2) + (fArr6[0] * f);
+        float[] fArr7 = fArr5[1];
+        float f5 = (fArr7[2] * f3) + (fArr7[1] * f2) + (fArr7[0] * f);
+        float[] fArr8 = fArr5[2];
+        float f6 = (f3 * fArr8[2]) + (f2 * fArr8[1]) + (f * fArr8[0]);
+        float[] fArr9 = c7646.f20770;
+        float f7 = c7646.f20771;
+        float f8 = c7646.f20765;
+        float f9 = c7646.f20768;
+        float f10 = fArr9[0] * f4;
+        float f11 = fArr9[1] * f5;
+        float f12 = fArr9[2] * f6;
+        float f13 = c7646.f20769;
+        float fPow = (float) Math.pow(((double) (Math.abs(f10) * f13)) / 100.0d, 0.42d);
+        float fPow2 = (float) Math.pow(((double) (Math.abs(f11) * f13)) / 100.0d, 0.42d);
+        float fPow3 = (float) Math.pow(((double) (Math.abs(f12) * f13)) / 100.0d, 0.42d);
+        float fSignum = ((Math.signum(f10) * 400.0f) * fPow) / (fPow + 27.13f);
+        float fSignum2 = ((Math.signum(f11) * 400.0f) * fPow2) / (fPow2 + 27.13f);
+        float fSignum3 = ((Math.signum(f12) * 400.0f) * fPow3) / (fPow3 + 27.13f);
+        double d = fSignum3;
+        float f14 = ((float) (((((double) fSignum2) * (-12.0d)) + (((double) fSignum) * 11.0d)) + d)) / 11.0f;
+        float f15 = ((float) (((double) (fSignum + fSignum2)) - (d * 2.0d))) / 9.0f;
+        float f16 = fSignum2 * 20.0f;
+        float f17 = ((21.0f * fSignum3) + ((fSignum * 20.0f) + f16)) / 20.0f;
+        float f18 = (((fSignum * 40.0f) + f16) + fSignum3) / 20.0f;
+        float fAtan2 = (((float) Math.atan2(f15, f14)) * 180.0f) / 3.1415927f;
+        if (fAtan2 < 0.0f) {
+            fAtan2 += 360.0f;
+        } else if (fAtan2 >= 360.0f) {
+            fAtan2 -= 360.0f;
+        }
+        float f19 = (3.1415927f * fAtan2) / 180.0f;
+        float fPow4 = ((float) Math.pow((f18 * c7646.f20767) / f9, c7646.f20772 * f8)) * 100.0f;
+        Math.sqrt(fPow4 / 100.0f);
+        float f20 = f9 + 4.0f;
+        float fPow5 = ((float) Math.pow(1.64d - Math.pow(0.29d, c7646.f20763), 0.73d)) * ((float) Math.pow((((((((float) (Math.cos(((((double) (((double) fAtan2) < 20.14d ? 360.0f + fAtan2 : fAtan2)) * 3.141592653589793d) / 180.0d) + 2.0d) + 3.8d)) * 0.25f) * 3846.1538f) * c7646.f20764) * c7646.f20766) * ((float) Math.sqrt((f15 * f15) + (f14 * f14)))) / (f17 + 0.305f), 0.9d)) * ((float) Math.sqrt(((double) fPow4) / 100.0d));
+        Math.sqrt((r0 * f8) / f20);
+        float f21 = (1.7f * fPow4) / ((0.007f * fPow4) + 1.0f);
+        float fLog = ((float) Math.log((f7 * fPow5 * 0.0228f) + 1.0f)) * 43.85965f;
+        double d2 = f19;
+        return new C7642(fAtan2, fPow5, fPow4, f21, fLog * ((float) Math.cos(d2)), fLog * ((float) Math.sin(d2)));
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:8:0x001f  */
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct add '--show-bad-code' argument
+    */
+    public final int m12882(p161.C7646 r20) {
+        /*
+            Method dump skipped, instruction units count: 377
+            To view this dump add '--comments-level debug' option
+        */
+        throw new UnsupportedOperationException("Method not decompiled: p161.C7642.m12882(飘花落叶言子哲楪世兰苏.飘花落叶言子楪苏兰哲世):int");
     }
 }

@@ -11,13 +11,13 @@ import androidx.activity.AbstractC0053;
 import androidx.compose.ui.platform.ViewOnAttachStateChangeListenerC1841;
 import androidx.fragment.app.strictmode.FragmentStrictMode$Flag;
 import androidx.fragment.app.strictmode.FragmentTagUsageViolation;
-import p156.AbstractC7617;
-import p156.C7618;
-import p159.AbstractC7629;
-import top.suzhelan.qstory.hook.item.C5880;
+import p156.AbstractC7621;
+import p156.C7622;
+import p159.AbstractC7633;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.fragment.app.飘花落叶言子世楪兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class LayoutInflaterFactory2C2316 implements LayoutInflater.Factory2 {
 
@@ -39,7 +39,7 @@ public final class LayoutInflaterFactory2C2316 implements LayoutInflater.Factory
         }
         if ("fragment".equals(str)) {
             String attributeValue = attributeSet.getAttributeValue(null, "class");
-            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7629.f20726);
+            TypedArray typedArrayObtainStyledAttributes = context.obtainStyledAttributes(attributeSet, AbstractC7633.f20728);
             if (attributeValue == null) {
                 attributeValue = typedArrayObtainStyledAttributes.getString(0);
             }
@@ -106,19 +106,19 @@ public final class LayoutInflaterFactory2C2316 implements LayoutInflater.Factory
                         }
                     }
                     ViewGroup viewGroup = (ViewGroup) view;
-                    C7618 c7618 = AbstractC7617.f20655;
+                    C7622 c7622 = AbstractC7621.f20657;
                     FragmentTagUsageViolation fragmentTagUsageViolation = new FragmentTagUsageViolation(abstractComponentCallbacksC2338M4366, viewGroup);
-                    AbstractC7617.m12813(fragmentTagUsageViolation);
-                    C7618 c7618M12815 = AbstractC7617.m12815(abstractComponentCallbacksC2338M4366);
-                    if (c7618M12815.f20658.contains(FragmentStrictMode$Flag.DETECT_FRAGMENT_TAG_USAGE) && AbstractC7617.m12811(c7618M12815, abstractComponentCallbacksC2338M4366.getClass(), FragmentTagUsageViolation.class)) {
-                        AbstractC7617.m12814(c7618M12815, fragmentTagUsageViolation);
+                    AbstractC7621.m12826(fragmentTagUsageViolation);
+                    C7622 c7622M12828 = AbstractC7621.m12828(abstractComponentCallbacksC2338M4366);
+                    if (c7622M12828.f20660.contains(FragmentStrictMode$Flag.DETECT_FRAGMENT_TAG_USAGE) && AbstractC7621.m12824(c7622M12828, abstractComponentCallbacksC2338M4366.getClass(), FragmentTagUsageViolation.class)) {
+                        AbstractC7621.m12827(c7622M12828, fragmentTagUsageViolation);
                     }
                     abstractComponentCallbacksC2338M4366.f6881 = viewGroup;
                     c2304M4374.m4334();
                     c2304M4374.m4337();
                     View view2 = abstractComponentCallbacksC2338M4366.f6880;
                     if (view2 == null) {
-                        C5880.m11233(AbstractC0053.m156("Fragment ", attributeValue, " did not create a view."));
+                        C5919.m11250(AbstractC0053.m156("Fragment ", attributeValue, " did not create a view."));
                         return null;
                     }
                     if (resourceId != 0) {

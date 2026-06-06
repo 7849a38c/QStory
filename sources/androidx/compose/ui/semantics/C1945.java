@@ -3,12 +3,12 @@ package androidx.compose.ui.semantics;
 import com.google.android.material.button.MaterialButton;
 import com.google.android.material.button.MaterialButtonToggleGroup;
 import java.util.Comparator;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p175.AbstractC7734;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p175.AbstractC7738;
 
 /* JADX INFO: renamed from: androidx.compose.ui.semantics.飘花落叶言子楪兰哲苏世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C1945 implements Comparator {
 
@@ -29,7 +29,7 @@ public final /* synthetic */ class C1945 implements Comparator {
         Object obj3 = this.f5752;
         switch (i) {
             case 0:
-                return ((Number) ((InterfaceC6550) obj3).invoke(obj, obj2)).intValue();
+                return ((Number) ((InterfaceC6553) obj3).invoke(obj, obj2)).intValue();
             case 1:
                 MaterialButtonToggleGroup materialButtonToggleGroup = (MaterialButtonToggleGroup) obj3;
                 MaterialButton materialButton = (MaterialButton) obj;
@@ -41,10 +41,10 @@ public final /* synthetic */ class C1945 implements Comparator {
                 int iCompareTo2 = Boolean.valueOf(materialButton.isPressed()).compareTo(Boolean.valueOf(materialButton2.isPressed()));
                 return iCompareTo2 != 0 ? iCompareTo2 : Integer.compare(materialButtonToggleGroup.indexOfChild(materialButton), materialButtonToggleGroup.indexOfChild(materialButton2));
             default:
-                for (InterfaceC6554 interfaceC6554 : (InterfaceC6554[]) obj3) {
-                    int iM13027 = AbstractC7734.m13027((Comparable) interfaceC6554.invoke(obj), (Comparable) interfaceC6554.invoke(obj2));
-                    if (iM13027 != 0) {
-                        return iM13027;
+                for (InterfaceC6557 interfaceC6557 : (InterfaceC6557[]) obj3) {
+                    int iM13040 = AbstractC7738.m13040((Comparable) interfaceC6557.invoke(obj), (Comparable) interfaceC6557.invoke(obj2));
+                    if (iM13040 != 0) {
+                        return iM13040;
                     }
                 }
                 return 0;

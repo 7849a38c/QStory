@@ -9,12 +9,12 @@ import java.util.Arrays;
 import kotlin.collections.AbstractC4346;
 import kotlin.jvm.internal.AbstractC4394;
 import kotlinx.serialization.json.internal.C5507;
-import p088.C7173;
-import p091.C7194;
-import p091.InterfaceC7187;
+import p088.C7176;
+import p091.C7197;
+import p091.InterfaceC7190;
 
 /* JADX INFO: renamed from: androidx.compose.ui.graphics.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1609 {
 
@@ -33,9 +33,9 @@ public final class C1609 {
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
     public final /* synthetic */ int f4717;
 
-    public C1609(C7173 c7173) {
+    public C1609(C7176 c7176) {
         this.f4717 = 2;
-        this.f4715 = c7173;
+        this.f4715 = c7176;
         this.f4714 = new Object[8];
         int[] iArr = new int[8];
         for (int i = 0; i < 8; i++) {
@@ -103,15 +103,15 @@ public final class C1609 {
         int i = this.f4716 + 1;
         for (int i2 = 0; i2 < i; i2++) {
             Object obj = ((Object[]) this.f4714)[i2];
-            if (obj instanceof InterfaceC7187) {
-                InterfaceC7187 interfaceC7187 = (InterfaceC7187) obj;
-                boolean zM8917 = AbstractC4394.m8917(interfaceC7187.getKind(), C7194.f19211);
+            if (obj instanceof InterfaceC7190) {
+                InterfaceC7190 interfaceC7190 = (InterfaceC7190) obj;
+                boolean zM8917 = AbstractC4394.m8917(interfaceC7190.getKind(), C7197.f19212);
                 int[] iArr = (int[]) this.f4713;
                 if (!zM8917) {
                     int i3 = iArr[i2];
                     if (i3 >= 0) {
                         sb.append(".");
-                        sb.append(interfaceC7187.mo12353(i3));
+                        sb.append(interfaceC7190.mo12352(i3));
                     }
                 } else if (iArr[i2] != -1) {
                     sb.append("[");

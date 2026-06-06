@@ -16,23 +16,23 @@ import java.util.Arrays;
 import java.util.Collections;
 import java.util.EnumSet;
 import java.util.HashSet;
-import p222.AbstractC7984;
-import p286.C8393;
-import p286.C8394;
+import p222.AbstractC7988;
+import p286.C8396;
+import p286.C8397;
 
 /* JADX INFO: renamed from: com.bumptech.glide.load.resource.bitmap.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3039 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-    public static final C8394 f9676;
+    public static final C8397 f9676;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
     public static final ArrayDeque f9678;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public static final C8394 f9679;
+    public static final C8397 f9679;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public static final C3885 f9680;
@@ -53,16 +53,16 @@ public final class C3039 {
     public final InterfaceC2978 f9685;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public static final C8394 f9675 = C8394.m13946(DecodeFormat.DEFAULT, "com.bumptech.glide.load.resource.bitmap.Downsampler.DecodeFormat");
+    public static final C8397 f9675 = C8397.m13948(DecodeFormat.DEFAULT, "com.bumptech.glide.load.resource.bitmap.Downsampler.DecodeFormat");
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-    public static final C8394 f9677 = new C8394("com.bumptech.glide.load.resource.bitmap.Downsampler.PreferredColorSpace", null, C8394.f23272);
+    public static final C8397 f9677 = new C8397("com.bumptech.glide.load.resource.bitmap.Downsampler.PreferredColorSpace", null, C8397.f23274);
 
     static {
         C3036 c3036 = C3036.f9667;
         Boolean bool = Boolean.FALSE;
-        f9676 = C8394.m13946(bool, "com.bumptech.glide.load.resource.bitmap.Downsampler.FixBitmapSize");
-        f9679 = C8394.m13946(bool, "com.bumptech.glide.load.resource.bitmap.Downsampler.AllowHardwareDecode");
+        f9676 = C8397.m13948(bool, "com.bumptech.glide.load.resource.bitmap.Downsampler.FixBitmapSize");
+        f9679 = C8397.m13948(bool, "com.bumptech.glide.load.resource.bitmap.Downsampler.AllowHardwareDecode");
         Collections.unmodifiableSet(new HashSet(Arrays.asList("image/vnd.wap.wbmp", "image/x-ico")));
         f9680 = new C3885(17);
         Collections.unmodifiableSet(EnumSet.of(ImageHeaderParser$ImageType.JPEG, ImageHeaderParser$ImageType.PNG_A, ImageHeaderParser$ImageType.PNG));
@@ -71,11 +71,11 @@ public final class C3039 {
 
     public C3039(ArrayList arrayList, DisplayMetrics displayMetrics, InterfaceC2978 interfaceC2978, C2973 c2973) {
         this.f9682 = arrayList;
-        AbstractC7984.m13429(displayMetrics, "Argument must not be null");
+        AbstractC7988.m13441(displayMetrics, "Argument must not be null");
         this.f9684 = displayMetrics;
-        AbstractC7984.m13429(interfaceC2978, "Argument must not be null");
+        AbstractC7988.m13441(interfaceC2978, "Argument must not be null");
         this.f9685 = interfaceC2978;
-        AbstractC7984.m13429(c2973, "Argument must not be null");
+        AbstractC7988.m13441(c2973, "Argument must not be null");
         this.f9683 = c2973;
     }
 
@@ -266,7 +266,7 @@ public final class C3039 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final C3025 m6524(C0108 c0108, int i, int i2, C8393 c8393, InterfaceC3035 interfaceC3035) {
+    public final C3025 m6524(C0108 c0108, int i, int i2, C8396 c8396, InterfaceC3035 interfaceC3035) {
         ArrayDeque arrayDeque;
         BitmapFactory.Options options;
         byte[] bArr = (byte[]) this.f9683.m6388(65536, byte[].class);
@@ -281,13 +281,13 @@ public final class C3039 {
             }
         }
         options.inTempStorage = bArr;
-        DecodeFormat decodeFormat = (DecodeFormat) c8393.m13945(f9675);
-        PreferredColorSpace preferredColorSpace = (PreferredColorSpace) c8393.m13945(f9677);
-        C3036 c3036 = (C3036) c8393.m13945(C3036.f9669);
-        boolean zBooleanValue = ((Boolean) c8393.m13945(f9676)).booleanValue();
-        C8394 c8394 = f9679;
+        DecodeFormat decodeFormat = (DecodeFormat) c8396.m13947(f9675);
+        PreferredColorSpace preferredColorSpace = (PreferredColorSpace) c8396.m13947(f9677);
+        C3036 c3036 = (C3036) c8396.m13947(C3036.f9669);
+        boolean zBooleanValue = ((Boolean) c8396.m13947(f9676)).booleanValue();
+        C8397 c8397 = f9679;
         try {
-            C3025 c3025M6476 = C3025.m6476(m6523(c0108, options, c3036, decodeFormat, preferredColorSpace, c8393.m13945(c8394) != null && ((Boolean) c8393.m13945(c8394)).booleanValue(), i, i2, zBooleanValue, interfaceC3035), this.f9685);
+            C3025 c3025M6476 = C3025.m6476(m6523(c0108, options, c3036, decodeFormat, preferredColorSpace, c8396.m13947(c8397) != null && ((Boolean) c8396.m13947(c8397)).booleanValue(), i, i2, zBooleanValue, interfaceC3035), this.f9685);
             m6520(options);
             synchronized (arrayDeque) {
                 arrayDeque.offer(options);

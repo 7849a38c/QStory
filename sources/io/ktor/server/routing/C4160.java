@@ -2,11 +2,11 @@ package io.ktor.server.routing;
 
 import androidx.activity.AbstractC0053;
 import kotlin.jvm.internal.AbstractC4394;
-import p236.C8113;
-import p236.InterfaceC8090;
+import p236.C8117;
+import p236.InterfaceC8094;
 
 /* JADX INFO: renamed from: io.ktor.server.routing.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4160 extends AbstractC4159 {
 
@@ -14,15 +14,15 @@ public final class C4160 extends AbstractC4159 {
     public final double f12603;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲世兰, reason: contains not printable characters */
-    public final InterfaceC8090 f12604;
+    public final InterfaceC8094 f12604;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪苏哲兰世, reason: contains not printable characters */
     public final int f12605;
 
     /* JADX WARN: 'this' call moved to the top of the method (can break code semantics) */
     public /* synthetic */ C4160(double d, int i, int i2) {
-        this(d, C8113.f22414, (i2 & 4) != 0 ? 0 : i);
-        InterfaceC8090.f22338.getClass();
+        this(d, C8117.f22416, (i2 & 4) != 0 ? 0 : i);
+        InterfaceC8094.f22340.getClass();
     }
 
     public final boolean equals(Object obj) {
@@ -49,9 +49,9 @@ public final class C4160 extends AbstractC4159 {
         return AbstractC0053.m154(sb, this.f12605, ')');
     }
 
-    public C4160(double d, InterfaceC8090 interfaceC8090, int i) {
+    public C4160(double d, InterfaceC8094 interfaceC8094, int i) {
         this.f12603 = d;
-        this.f12604 = interfaceC8090;
+        this.f12604 = interfaceC8094;
         this.f12605 = i;
     }
 }

@@ -19,11 +19,11 @@ import kotlin.jvm.internal.Ref$IntRef;
 import kotlinx.coroutines.AbstractC5398;
 import kotlinx.coroutines.InterfaceC5400;
 import kotlinx.coroutines.flow.InterfaceC5317;
-import p048.C6515;
-import p052.InterfaceC6554;
+import p048.C6518;
+import p052.InterfaceC6557;
 
 /* JADX INFO: renamed from: androidx.compose.material3.飘花落叶言子楪兰哲世苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1182 implements InterfaceC5317 {
 
@@ -36,10 +36,10 @@ public final class C1182 implements InterfaceC5317 {
     /* JADX INFO: renamed from: 飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
     public final /* synthetic */ int f3386;
 
-    public C1182(C0741 c0741, InterfaceC6554 interfaceC6554, C6515 c6515) {
+    public C1182(C0741 c0741, InterfaceC6557 interfaceC6557, C6518 c6518) {
         this.f3386 = 1;
         this.f3384 = c0741;
-        this.f3385 = c6515;
+        this.f3385 = c6518;
     }
 
     @Override // kotlinx.coroutines.flow.InterfaceC5317
@@ -74,7 +74,7 @@ public final class C1182 implements InterfaceC5317 {
                 C0741 c0741 = (C0741) obj3;
                 c0741.f2104.m1550();
                 c0741.f2104.m1550();
-                int i2 = ((C6515) obj2).f17821;
+                int i2 = ((C6518) obj2).f17822;
                 throw null;
             default:
                 InterfaceC0582 interfaceC05822 = (InterfaceC0582) obj;

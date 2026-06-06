@@ -2,83 +2,94 @@ package p347;
 
 import androidx.activity.AbstractC0053;
 import com.bumptech.glide.AbstractC3056;
-import kotlin.jvm.internal.AbstractC4394;
-import p007.AbstractC6133;
-import p087.AbstractC7140;
-import p089.InterfaceC7177;
+import java.util.Arrays;
+import p007.AbstractC6136;
+import p089.InterfaceC7180;
 
-/* JADX INFO: renamed from: 飘花落叶言苏哲子世楪兰.飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏哲子世楪兰.飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
-@InterfaceC7177
+@InterfaceC7180
 public final class C8854 {
-    public static final C8848 Companion = new C8848();
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏, reason: contains not printable characters */
-    public final int f24966;
+    public static final C8855 Companion = new C8855();
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final int f24967;
+    public final int f24961;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public final int f24968;
+    public final byte[] f24962;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final String f24969;
+    public final int f24963;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public final long f24970;
+    public final int f24964;
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final long f24971;
+    public final int f24965;
 
-    public /* synthetic */ C8854(int i, long j, long j2, String str, int i2, int i3, int i4) {
-        if (63 != (i & 63)) {
-            AbstractC7140.m12394(i, 63, C8849.f24957.getDescriptor());
-            throw null;
+    public /* synthetic */ C8854(byte[] bArr, int i, int i2, int i3, int i4, int i5) {
+        if ((i & 1) == 0) {
+            this.f24965 = 0;
+        } else {
+            this.f24965 = i2;
         }
-        this.f24971 = j;
-        this.f24970 = j2;
-        this.f24969 = str;
-        this.f24968 = i2;
-        this.f24967 = i3;
-        this.f24966 = i4;
+        if ((i & 2) == 0) {
+            this.f24964 = 0;
+        } else {
+            this.f24964 = i3;
+        }
+        if ((i & 4) == 0) {
+            this.f24963 = 0;
+        } else {
+            this.f24963 = i4;
+        }
+        if ((i & 8) == 0) {
+            this.f24962 = new byte[0];
+        } else {
+            this.f24962 = bArr;
+        }
+        if ((i & 16) == 0) {
+            this.f24961 = 0;
+        } else {
+            this.f24961 = i5;
+        }
     }
 
     public final boolean equals(Object obj) {
         if (this == obj) {
             return true;
         }
-        if (!(obj instanceof C8854)) {
+        if (!C8854.class.equals(obj != null ? obj.getClass() : null)) {
             return false;
         }
+        AbstractC3056.m6668(-3937278820491724199L);
+        obj.getClass();
         C8854 c8854 = (C8854) obj;
-        return this.f24971 == c8854.f24971 && this.f24970 == c8854.f24970 && AbstractC4394.m8917(this.f24969, c8854.f24969) && this.f24968 == c8854.f24968 && this.f24967 == c8854.f24967 && this.f24966 == c8854.f24966;
+        return this.f24965 == c8854.f24965 && this.f24964 == c8854.f24964 && Arrays.equals(this.f24962, c8854.f24962);
     }
 
     public final int hashCode() {
-        return Integer.hashCode(this.f24966) + AbstractC0053.m143(this.f24967, AbstractC0053.m143(this.f24968, AbstractC6133.m11539(AbstractC0053.m141(Long.hashCode(this.f24971) * 31, 31, this.f24970), 31, this.f24969), 31), 31);
+        return Arrays.hashCode(this.f24962) + (((this.f24965 * 31) + this.f24964) * 31);
     }
 
     public final String toString() {
         StringBuilder sb = new StringBuilder();
-        sb.append(AbstractC3056.m6668(-3540779857529294515L));
-        AbstractC6133.m11532(sb, this.f24971, -3540426257166782131L);
-        AbstractC6133.m11532(sb, this.f24970, -3540780312795827891L);
-        AbstractC6133.m11531(sb, this.f24969, -3540557571496890035L);
-        AbstractC6133.m11533(sb, this.f24968, -3540780248371318451L);
-        AbstractC6133.m11533(sb, this.f24967, -3540780239781383859L);
-        return AbstractC0053.m154(sb, this.f24966, ')');
+        sb.append(AbstractC3056.m6668(-3937278369520158119L));
+        AbstractC6136.m11533(sb, this.f24965, -3937278352340288935L);
+        AbstractC6136.m11533(sb, this.f24964, -3937278279325844903L);
+        AbstractC6136.m11533(sb, this.f24963, -3937278184836564391L);
+        sb.append(Arrays.toString(this.f24962));
+        sb.append(AbstractC3056.m6668(-3937278107527153063L));
+        return AbstractC0053.m154(sb, this.f24961, ')');
     }
 
-    public C8854(long j, long j2, String str, int i) {
-        AbstractC3056.m6668(-3540779934838705843L);
-        str.getClass();
-        this.f24971 = j;
-        this.f24970 = j2;
-        this.f24969 = str;
-        this.f24968 = i;
-        this.f24967 = 0;
-        this.f24966 = 0;
+    public C8854(byte[] bArr) {
+        AbstractC3056.m6668(-3937278902096102823L);
+        this.f24965 = 36994;
+        this.f24964 = 1;
+        this.f24963 = 0;
+        this.f24962 = bArr;
+        this.f24961 = 1;
     }
 }

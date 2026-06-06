@@ -5,10 +5,10 @@ import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.lang.reflect.Modifier;
 import java.util.Arrays;
-import p251.AbstractC8170;
+import p251.AbstractC8174;
 
 /* JADX INFO: renamed from: bsh.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2658 extends AbstractC2650 {
 
@@ -35,7 +35,7 @@ public final class C2658 extends AbstractC2650 {
         this.f7954 = z;
         Class<?> cls = z ? ((C2645) obj).f7917 : obj.getClass();
         this.f7956 = cls;
-        this.f7957 = cls.isInterface() ? (Method[]) AbstractC8170.m13594(cls.getMethods(), Object.class.getMethods()) : cls.getMethods();
+        this.f7957 = cls.isInterface() ? (Method[]) AbstractC8174.m13606(cls.getMethods(), Object.class.getMethods()) : cls.getMethods();
     }
 
     @Override // bsh.AbstractC2650
@@ -68,7 +68,7 @@ public final class C2658 extends AbstractC2650 {
                         if (AbstractC2661.m5337(method3.getParameterTypes(), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method3.getReturnType(), method.getGenericReturnType(), i)) {
                             return true;
                         }
-                    } else if (AbstractC2661.m5337((Class[]) AbstractC8170.m13594(new Class[]{cls}, method3.getParameterTypes()), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method3.getReturnType(), method.getGenericReturnType(), i)) {
+                    } else if (AbstractC2661.m5337((Class[]) AbstractC8174.m13606(new Class[]{cls}, method3.getParameterTypes()), method.getGenericParameterTypes(), i) && AbstractC2661.m5349(method3.getReturnType(), method.getGenericReturnType(), i)) {
                         return true;
                     }
                 }

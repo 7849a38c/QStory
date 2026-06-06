@@ -5,10 +5,10 @@ import com.alibaba.fastjson2.AbstractC2898;
 import com.alibaba.fastjson2.reader.InterfaceC2787;
 import java.lang.reflect.Type;
 import java.util.function.BiFunction;
-import p293.AbstractC8572;
+import p293.AbstractC8575;
 
 /* JADX INFO: renamed from: com.alibaba.fastjson2.util.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C2847 implements InterfaceC2787 {
 
@@ -31,7 +31,7 @@ public final class C2847 implements InterfaceC2787 {
         this.f8875 = type;
         this.f8874 = type2;
         try {
-            this.f8873 = AbstractC8572.m14120(cls.getMethod("of", Object.class, Object.class));
+            this.f8873 = AbstractC8575.m14122(cls.getMethod("of", Object.class, Object.class));
         } catch (NoSuchMethodException e) {
             C0276.m842("Pair.of method not found", e);
             throw null;

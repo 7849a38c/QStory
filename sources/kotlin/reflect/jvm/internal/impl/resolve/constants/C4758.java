@@ -11,15 +11,15 @@ import kotlin.reflect.jvm.internal.impl.types.C4873;
 import kotlin.reflect.jvm.internal.impl.types.C4884;
 import kotlin.reflect.jvm.internal.impl.types.Variance;
 import kotlin.reflect.jvm.internal.impl.types.error.ErrorTypeKind;
-import p049.AbstractC6523;
 import p049.AbstractC6526;
-import p079.AbstractC6985;
-import p098.C7236;
-import p175.AbstractC7734;
-import p253.AbstractC8186;
+import p049.AbstractC6529;
+import p079.AbstractC6988;
+import p098.C7239;
+import p175.AbstractC7738;
+import p253.AbstractC8189;
 
 /* JADX INFO: renamed from: kotlin.reflect.jvm.internal.impl.resolve.constants.飘花落叶言子楪兰苏世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C4758 extends AbstractC4767 {
     public C4758(C4687 c4687, int i) {
@@ -29,21 +29,21 @@ public final class C4758 extends AbstractC4767 {
     @Override // kotlin.reflect.jvm.internal.impl.resolve.constants.AbstractC4767
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰 */
     public final AbstractC4881 mo9501(InterfaceC4485 interfaceC4485) {
-        AbstractC4881 abstractC4881M12444;
+        AbstractC4881 abstractC4881M12443;
         interfaceC4485.getClass();
         C4873.f14171.getClass();
         C4873 c4873 = C4873.f14172;
-        AbstractC6526 abstractC6526Mo9071 = interfaceC4485.mo9071();
-        abstractC6526Mo9071.getClass();
-        AbstractC6985 abstractC6985M11997 = abstractC6526Mo9071.m11997(AbstractC6523.f17862.m9329());
-        if (abstractC6985M11997 == null) {
-            AbstractC6526.m11978(21);
+        AbstractC6529 abstractC6529Mo9071 = interfaceC4485.mo9071();
+        abstractC6529Mo9071.getClass();
+        AbstractC6988 abstractC6988M11996 = abstractC6529Mo9071.m11996(AbstractC6526.f17863.m9329());
+        if (abstractC6988M11996 == null) {
+            AbstractC6529.m11977(21);
             throw null;
         }
         Object obj = this.f13901;
         AbstractC4754 abstractC4754 = (AbstractC4754) obj;
         if (abstractC4754 instanceof C4763) {
-            abstractC4881M12444 = ((C4763) obj).f13898;
+            abstractC4881M12443 = ((C4763) obj).f13898;
         } else {
             if (!(abstractC4754 instanceof C4755)) {
                 C4210.m8621();
@@ -52,19 +52,19 @@ public final class C4758 extends AbstractC4767 {
             C4748 c4748 = ((C4755) obj).f13895;
             C4687 c4687 = c4748.f13892;
             int i = c4748.f13891;
-            AbstractC6985 abstractC6985M9087 = AbstractC4490.m9087(interfaceC4485, c4687);
-            if (abstractC6985M9087 == null) {
-                abstractC4881M12444 = C7236.m12444(ErrorTypeKind.UNRESOLVED_KCLASS_CONSTANT_VALUE, c4687.toString(), String.valueOf(i));
+            AbstractC6988 abstractC6988M9087 = AbstractC4490.m9087(interfaceC4485, c4687);
+            if (abstractC6988M9087 == null) {
+                abstractC4881M12443 = C7239.m12443(ErrorTypeKind.UNRESOLVED_KCLASS_CONSTANT_VALUE, c4687.toString(), String.valueOf(i));
             } else {
-                AbstractC4877 abstractC4877Mo9035 = abstractC6985M9087.mo9035();
+                AbstractC4877 abstractC4877Mo9035 = abstractC6988M9087.mo9035();
                 abstractC4877Mo9035.getClass();
-                AbstractC4881 abstractC4881M13020 = AbstractC7734.m13020(abstractC4877Mo9035);
+                AbstractC4881 abstractC4881M13033 = AbstractC7738.m13033(abstractC4877Mo9035);
                 for (int i2 = 0; i2 < i; i2++) {
-                    abstractC4881M13020 = interfaceC4485.mo9071().m11992(abstractC4881M13020, Variance.INVARIANT);
+                    abstractC4881M13033 = interfaceC4485.mo9071().m11991(abstractC4881M13033, Variance.INVARIANT);
                 }
-                abstractC4881M12444 = abstractC4881M13020;
+                abstractC4881M12443 = abstractC4881M13033;
             }
         }
-        return AbstractC4892.m9820(c4873, abstractC6985M11997, AbstractC8186.m13659(new C4884(abstractC4881M12444)));
+        return AbstractC4892.m9820(c4873, abstractC6988M11996, AbstractC8189.m13660(new C4884(abstractC4881M12443)));
     }
 }

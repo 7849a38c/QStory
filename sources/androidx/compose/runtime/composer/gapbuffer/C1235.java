@@ -19,7 +19,7 @@ import kotlin.jvm.internal.AbstractC4394;
 import net.bytebuddy.jar.asm.signature.SignatureVisitor;
 
 /* JADX INFO: renamed from: androidx.compose.runtime.composer.gapbuffer.飘花落叶言子楪苏兰世哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C1235 {
 
@@ -889,7 +889,7 @@ public final class C1235 {
 
     /* JADX WARN: Code restructure failed: missing block: B:69:0x0126, code lost:
     
-        p251.C8173.m13642("Index must be between 0 and size");
+        p144.C7546.m12743("Index must be between 0 and size");
      */
     /* JADX WARN: Code restructure failed: missing block: B:70:0x012b, code lost:
     
@@ -901,7 +901,7 @@ public final class C1235 {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final void m2115(int r20, p052.InterfaceC6550 r21) {
+    public final void m2115(int r20, p052.InterfaceC6553 r21) {
         /*
             Method dump skipped, instruction units count: 330
             To view this dump add '--comments-level debug' option

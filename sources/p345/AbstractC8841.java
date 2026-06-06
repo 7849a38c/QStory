@@ -1,41 +1,53 @@
 package p345;
 
-import top.yukonga.miuix.kmp.theme.ColorSchemeMode;
+import top.yukonga.miuix.kmp.theme.ThemePaletteStyle;
 
-/* JADX INFO: renamed from: 飘花落叶言苏哲兰楪子世.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言苏哲兰楪子世.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract /* synthetic */ class AbstractC8841 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final /* synthetic */ int[] f24931;
+    public static final /* synthetic */ int[] f24904;
 
     static {
-        int[] iArr = new int[ColorSchemeMode.values().length];
+        int[] iArr = new int[ThemePaletteStyle.values().length];
         try {
-            iArr[ColorSchemeMode.System.ordinal()] = 1;
+            iArr[ThemePaletteStyle.TonalSpot.ordinal()] = 1;
         } catch (NoSuchFieldError unused) {
         }
         try {
-            iArr[ColorSchemeMode.Light.ordinal()] = 2;
+            iArr[ThemePaletteStyle.Neutral.ordinal()] = 2;
         } catch (NoSuchFieldError unused2) {
         }
         try {
-            iArr[ColorSchemeMode.Dark.ordinal()] = 3;
+            iArr[ThemePaletteStyle.Vibrant.ordinal()] = 3;
         } catch (NoSuchFieldError unused3) {
         }
         try {
-            iArr[ColorSchemeMode.MonetSystem.ordinal()] = 4;
+            iArr[ThemePaletteStyle.Expressive.ordinal()] = 4;
         } catch (NoSuchFieldError unused4) {
         }
         try {
-            iArr[ColorSchemeMode.MonetLight.ordinal()] = 5;
+            iArr[ThemePaletteStyle.Rainbow.ordinal()] = 5;
         } catch (NoSuchFieldError unused5) {
         }
         try {
-            iArr[ColorSchemeMode.MonetDark.ordinal()] = 6;
+            iArr[ThemePaletteStyle.FruitSalad.ordinal()] = 6;
         } catch (NoSuchFieldError unused6) {
         }
-        f24931 = iArr;
+        try {
+            iArr[ThemePaletteStyle.Monochrome.ordinal()] = 7;
+        } catch (NoSuchFieldError unused7) {
+        }
+        try {
+            iArr[ThemePaletteStyle.Fidelity.ordinal()] = 8;
+        } catch (NoSuchFieldError unused8) {
+        }
+        try {
+            iArr[ThemePaletteStyle.Content.ordinal()] = 9;
+        } catch (NoSuchFieldError unused9) {
+        }
+        f24904 = iArr;
     }
 }

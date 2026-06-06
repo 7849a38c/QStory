@@ -4,12 +4,12 @@ import java.io.Serializable;
 import java.util.ArrayList;
 import java.util.Arrays;
 import okhttp3.TlsVersion;
-import p015.C6222;
-import p015.C6223;
-import top.suzhelan.qstory.hook.item.C5880;
+import p015.C6225;
+import p015.C6226;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.appcompat.widget.飘花落叶言子兰世楪哲苏, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public final class C0140 {
 
@@ -49,7 +49,7 @@ public final class C0140 {
         if (length != 0) {
             sb.setLength(length - 2);
         } else {
-            C5880.m11230(" Outdent() without matching Indent().");
+            C5919.m11249(" Outdent() without matching Indent().");
         }
     }
 
@@ -72,36 +72,36 @@ public final class C0140 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public void m593(C6223... c6223Arr) {
+    public void m593(C6226... c6226Arr) {
         if (!this.f602) {
-            C5880.m11230("no cipher suites for cleartext connections");
+            C5919.m11249("no cipher suites for cleartext connections");
             return;
         }
-        ArrayList arrayList = new ArrayList(c6223Arr.length);
-        for (C6223 c6223 : c6223Arr) {
-            arrayList.add(c6223.f17159);
+        ArrayList arrayList = new ArrayList(c6226Arr.length);
+        for (C6226 c6226 : c6226Arr) {
+            arrayList.add(c6226.f17160);
         }
         String[] strArr = (String[]) arrayList.toArray(new String[0]);
         String[] strArr2 = (String[]) Arrays.copyOf(strArr, strArr.length);
         if (!this.f602) {
-            C5880.m11230("no cipher suites for cleartext connections");
+            C5919.m11249("no cipher suites for cleartext connections");
         } else if (strArr2.length != 0) {
             this.f600 = (String[]) Arrays.copyOf(strArr2, strArr2.length);
         } else {
-            C5880.m11230("At least one cipher suite is required");
+            C5919.m11249("At least one cipher suite is required");
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public C6222 m594() {
-        return new C6222(this.f602, this.f601, (String[]) this.f600, (String[]) this.f599);
+    public C6225 m594() {
+        return new C6225(this.f602, this.f601, (String[]) this.f600, (String[]) this.f599);
     }
 
     /* JADX WARN: Type inference failed for: r7v7, types: [java.io.Serializable, java.lang.String[]] */
     /* JADX INFO: renamed from: 飘花落叶言子楪苏世哲兰, reason: contains not printable characters */
     public void m595(TlsVersion... tlsVersionArr) {
         if (!this.f602) {
-            C5880.m11230("no TLS versions for cleartext connections");
+            C5919.m11249("no TLS versions for cleartext connections");
             return;
         }
         ArrayList arrayList = new ArrayList(tlsVersionArr.length);
@@ -111,11 +111,11 @@ public final class C0140 {
         String[] strArr = (String[]) arrayList.toArray(new String[0]);
         String[] strArr2 = (String[]) Arrays.copyOf(strArr, strArr.length);
         if (!this.f602) {
-            C5880.m11230("no TLS versions for cleartext connections");
+            C5919.m11249("no TLS versions for cleartext connections");
         } else if (strArr2.length != 0) {
             this.f599 = (String[]) Arrays.copyOf(strArr2, strArr2.length);
         } else {
-            C5880.m11230("At least one TLS version is required");
+            C5919.m11249("At least one TLS version is required");
         }
     }
 

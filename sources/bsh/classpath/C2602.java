@@ -3,7 +3,7 @@ package bsh.classpath;
 import java.util.function.Predicate;
 
 /* JADX INFO: renamed from: bsh.classpath.飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final /* synthetic */ class C2602 implements Predicate {
 
@@ -28,7 +28,7 @@ public final /* synthetic */ class C2602 implements Predicate {
      */
     /* JADX WARN: Code restructure failed: missing block: B:287:0x03da, code lost:
     
-        if (p289.AbstractC8420.m13972(r0) == false) goto L289;
+        if (p289.AbstractC8423.m13974(r0) == false) goto L289;
      */
     /* JADX WARN: Removed duplicated region for block: B:233:0x0306 A[RETURN, SYNTHETIC] */
     /* JADX WARN: Removed duplicated region for block: B:251:0x0339  */

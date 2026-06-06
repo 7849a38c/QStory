@@ -1,6 +1,6 @@
 package com.esotericsoftware.asm;
 
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: loaded from: classes.dex */
 public class ByteVector {
@@ -46,7 +46,7 @@ public class ByteVector {
             i3++;
         }
         if (i4 > i2) {
-            C5880.m11226();
+            C5919.m11245();
             return null;
         }
         int i5 = this.b;
@@ -158,7 +158,7 @@ public class ByteVector {
     public ByteVector putUTF8(String str) {
         int length = str.length();
         if (length > 65535) {
-            C5880.m11226();
+            C5919.m11245();
             return null;
         }
         int i = this.b;

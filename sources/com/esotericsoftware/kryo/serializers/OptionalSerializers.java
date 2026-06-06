@@ -10,11 +10,11 @@ import java.util.OptionalDouble;
 import java.util.OptionalInt;
 import java.util.OptionalLong;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class OptionalSerializers {
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OptionalDoubleSerializer extends ImmutableSerializer<OptionalDouble> {
         @Override // com.esotericsoftware.kryo.Serializer
         public OptionalDouble read(Kryo kryo, Input input, Class cls) {
@@ -30,7 +30,7 @@ public final class OptionalSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OptionalIntSerializer extends ImmutableSerializer<OptionalInt> {
         @Override // com.esotericsoftware.kryo.Serializer
         public OptionalInt read(Kryo kryo, Input input, Class cls) {
@@ -46,7 +46,7 @@ public final class OptionalSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OptionalLongSerializer extends ImmutableSerializer<OptionalLong> {
         @Override // com.esotericsoftware.kryo.Serializer
         public OptionalLong read(Kryo kryo, Input input, Class cls) {
@@ -62,7 +62,7 @@ public final class OptionalSerializers {
         }
     }
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public static class OptionalSerializer extends Serializer<Optional> {
         public OptionalSerializer() {
             setAcceptsNull(false);

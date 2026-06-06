@@ -13,10 +13,10 @@ import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.node.InterfaceC1773;
 import io.ktor.util.C4210;
 import kotlin.collections.AbstractC4338;
-import top.suzhelan.qstory.hook.item.C5880;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: androidx.compose.foundation.lazy.layout.飘花落叶言子楪哲苏兰世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0719 extends AbstractC2128 implements InterfaceC1773, InterfaceC1702 {
 
@@ -43,7 +43,7 @@ public final class C0719 extends AbstractC2128 implements InterfaceC1773, Interf
                 return false;
             }
         } else if (i != 1 && i != 2) {
-            C5880.m11233("Lazy list does not support beyond bounds layout for the specified direction");
+            C5919.m11250("Lazy list does not support beyond bounds layout for the specified direction");
             return false;
         }
         if (m1505(i)) {
@@ -82,7 +82,7 @@ public final class C0719 extends AbstractC2128 implements InterfaceC1773, Interf
             return false;
         }
         if (i != 4) {
-            C5880.m11233("Lazy list does not support beyond bounds layout for the specified direction");
+            C5919.m11250("Lazy list does not support beyond bounds layout for the specified direction");
             return false;
         }
         int i3 = AbstractC0714.f2017[AbstractC1785.m3336(this).f5099.ordinal()];

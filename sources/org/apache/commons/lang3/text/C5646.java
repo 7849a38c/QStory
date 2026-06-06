@@ -10,7 +10,7 @@ import org.apache.commons.lang3.AbstractC5685;
 import org.apache.commons.lang3.AbstractC5694;
 
 /* JADX INFO: renamed from: org.apache.commons.lang3.text.飘花落叶言子楪苏世兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public class C5646 implements ListIterator, Cloneable {
 
@@ -78,7 +78,7 @@ public class C5646 implements ListIterator, Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲兰苏, reason: contains not printable characters */
-    public static boolean m10976(char[] cArr, int i, int i2, int i3, int i4) {
+    public static boolean m10977(char[] cArr, int i, int i2, int i3, int i4) {
         for (int i5 = 0; i5 < i4; i5++) {
             int i6 = i + i5;
             if (i6 >= i2 || cArr[i6] != cArr[i3 + i5]) {
@@ -110,13 +110,13 @@ public class C5646 implements ListIterator, Cloneable {
 
     @Override // java.util.ListIterator, java.util.Iterator
     public final boolean hasNext() {
-        m10978();
+        m10979();
         return this.f15536 < this.f15535.length;
     }
 
     @Override // java.util.ListIterator
     public final boolean hasPrevious() {
-        m10978();
+        m10979();
         return this.f15536 > 0;
     }
 
@@ -169,7 +169,7 @@ public class C5646 implements ListIterator, Cloneable {
             return "StrTokenizer[not tokenized yet]";
         }
         StringBuilder sb = new StringBuilder("StrTokenizer");
-        m10978();
+        m10979();
         ArrayList arrayList = new ArrayList(this.f15535.length);
         arrayList.addAll(Arrays.asList(this.f15535));
         sb.append(arrayList);
@@ -177,12 +177,12 @@ public class C5646 implements ListIterator, Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰哲苏 */
-    public List mo10975(int i, char[] cArr) {
+    public List mo10976(int i, char[] cArr) {
         C5646 c5646;
         int i2;
         char[] cArr2;
-        int iM10977;
-        if (AbstractC5685.m10994(cArr)) {
+        int iM10978;
+        if (AbstractC5685.m10995(cArr)) {
             return Collections.EMPTY_LIST;
         }
         StrBuilder strBuilder = new StrBuilder();
@@ -191,48 +191,48 @@ public class C5646 implements ListIterator, Cloneable {
         while (i3 >= 0 && i3 < i) {
             int i4 = i3;
             while (i4 < i) {
-                int iMax = Math.max(this.f15533.mo10974(i4, cArr), this.f15534.mo10974(i4, cArr));
-                if (iMax == 0 || this.f15531.mo10974(i4, cArr) > 0 || this.f15530.mo10974(i4, cArr) > 0) {
+                int iMax = Math.max(this.f15533.mo10975(i4, cArr), this.f15534.mo10975(i4, cArr));
+                if (iMax == 0 || this.f15531.mo10975(i4, cArr) > 0 || this.f15530.mo10975(i4, cArr) > 0) {
                     break;
                 }
                 i4 += iMax;
             }
             if (i4 >= i) {
-                this.m10979("", arrayList);
+                this.m10980("", arrayList);
                 c5646 = this;
-                iM10977 = -1;
+                iM10978 = -1;
                 i2 = i;
                 cArr2 = cArr;
             } else {
-                int iMo10974 = this.f15531.mo10974(i4, cArr);
-                if (iMo10974 > 0) {
-                    this.m10979("", arrayList);
-                    int i5 = i4 + iMo10974;
+                int iMo10975 = this.f15531.mo10975(i4, cArr);
+                if (iMo10975 > 0) {
+                    this.m10980("", arrayList);
+                    int i5 = i4 + iMo10975;
                     c5646 = this;
                     i2 = i;
                     cArr2 = cArr;
-                    iM10977 = i5;
+                    iM10978 = i5;
                 } else {
-                    int iMo109742 = this.f15530.mo10974(i4, cArr);
-                    if (iMo109742 > 0) {
+                    int iMo109752 = this.f15530.mo10975(i4, cArr);
+                    if (iMo109752 > 0) {
                         int i6 = i4;
                         c5646 = this;
                         i2 = i;
                         cArr2 = cArr;
-                        iM10977 = c5646.m10977(cArr2, i6 + iMo109742, i2, strBuilder, arrayList, i6, iMo109742);
+                        iM10978 = c5646.m10978(cArr2, i6 + iMo109752, i2, strBuilder, arrayList, i6, iMo109752);
                     } else {
                         c5646 = this;
                         i2 = i;
                         cArr2 = cArr;
-                        iM10977 = c5646.m10977(cArr2, i4, i2, strBuilder, arrayList, 0, 0);
+                        iM10978 = c5646.m10978(cArr2, i4, i2, strBuilder, arrayList, 0, 0);
                     }
                 }
             }
-            if (iM10977 >= i2) {
-                c5646.m10979("", arrayList);
+            if (iM10978 >= i2) {
+                c5646.m10980("", arrayList);
             }
             C5646 c56462 = c5646;
-            i3 = iM10977;
+            i3 = iM10978;
             this = c56462;
             cArr = cArr2;
             i = i2;
@@ -241,37 +241,37 @@ public class C5646 implements ListIterator, Cloneable {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世兰苏哲, reason: contains not printable characters */
-    public final int m10977(char[] cArr, int i, int i2, StrBuilder strBuilder, ArrayList arrayList, int i3, int i4) {
+    public final int m10978(char[] cArr, int i, int i2, StrBuilder strBuilder, ArrayList arrayList, int i3, int i4) {
         strBuilder.clear();
         boolean z = i4 > 0;
         int size = 0;
         while (i < i2) {
             if (!z) {
-                int iMo10974 = this.f15531.mo10974(i, cArr);
-                if (iMo10974 > 0) {
-                    m10979(strBuilder.substring(0, size), arrayList);
-                    return i + iMo10974;
+                int iMo10975 = this.f15531.mo10975(i, cArr);
+                if (iMo10975 > 0) {
+                    m10980(strBuilder.substring(0, size), arrayList);
+                    return i + iMo10975;
                 }
-                if (i4 <= 0 || !m10976(cArr, i, i2, i3, i4)) {
-                    int iMo109742 = this.f15533.mo10974(i, cArr);
-                    if (iMo109742 <= 0) {
-                        iMo109742 = this.f15534.mo10974(i, cArr);
-                        if (iMo109742 > 0) {
-                            strBuilder.append(cArr, i, iMo109742);
+                if (i4 <= 0 || !m10977(cArr, i, i2, i3, i4)) {
+                    int iMo109752 = this.f15533.mo10975(i, cArr);
+                    if (iMo109752 <= 0) {
+                        iMo109752 = this.f15534.mo10975(i, cArr);
+                        if (iMo109752 > 0) {
+                            strBuilder.append(cArr, i, iMo109752);
                         } else {
                             strBuilder.append(cArr[i]);
                             size = strBuilder.size();
                             i++;
                         }
                     }
-                    i += iMo109742;
+                    i += iMo109752;
                 } else {
                     i += i4;
                     z = true;
                 }
-            } else if (m10976(cArr, i, i2, i3, i4)) {
+            } else if (m10977(cArr, i, i2, i3, i4)) {
                 int i5 = i + i4;
-                if (m10976(cArr, i5, i2, i3, i4)) {
+                if (m10977(cArr, i5, i2, i3, i4)) {
                     strBuilder.append(cArr, i, i4);
                     i += i4 * 2;
                     size = strBuilder.size();
@@ -285,26 +285,26 @@ public class C5646 implements ListIterator, Cloneable {
                 i++;
             }
         }
-        m10979(strBuilder.substring(0, size), arrayList);
+        m10980(strBuilder.substring(0, size), arrayList);
         return -1;
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰, reason: contains not printable characters */
-    public final void m10978() {
+    public final void m10979() {
         if (this.f15535 == null) {
             char[] cArr = this.f15537;
             String[] strArr = AbstractC5685.f15617;
             if (cArr == null) {
-                this.f15535 = (String[]) mo10975(0, null).toArray(strArr);
+                this.f15535 = (String[]) mo10976(0, null).toArray(strArr);
             } else {
-                this.f15535 = (String[]) mo10975(cArr.length, cArr).toArray(strArr);
+                this.f15535 = (String[]) mo10976(cArr.length, cArr).toArray(strArr);
             }
         }
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public final void m10979(String str, ArrayList arrayList) {
-        if (AbstractC5694.m11001(str) && this.f15532) {
+    public final void m10980(String str, ArrayList arrayList) {
+        if (AbstractC5694.m11002(str) && this.f15532) {
             return;
         }
         arrayList.add(str);

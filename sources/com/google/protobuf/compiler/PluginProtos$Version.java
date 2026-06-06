@@ -18,12 +18,12 @@ import com.google.protobuf.InvalidProtocolBufferException;
 import com.google.protobuf.RuntimeVersion$RuntimeDomain;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
-import p262.AbstractC8245;
-import p262.InterfaceC8246;
+import p262.AbstractC8248;
+import p262.InterfaceC8249;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class PluginProtos$Version extends GeneratedMessage implements InterfaceC8246 {
+public final class PluginProtos$Version extends GeneratedMessage implements InterfaceC8249 {
     private static final PluginProtos$Version DEFAULT_INSTANCE;
     public static final int MAJOR_FIELD_NUMBER = 1;
     public static final int MINOR_FIELD_NUMBER = 2;
@@ -64,7 +64,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
     }
 
     public static final C3662 getDescriptor() {
-        return AbstractC8245.f22839;
+        return AbstractC8248.f22841;
     }
 
     public static C3327 newBuilder(PluginProtos$Version pluginProtos$Version) {
@@ -109,15 +109,15 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
 
     @Override // com.google.protobuf.GeneratedMessage, com.google.protobuf.AbstractC3532, com.google.protobuf.InterfaceC3452, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
     public C3662 getDescriptorForType() {
-        return AbstractC8245.f22839;
+        return AbstractC8248.f22841;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public int getMajor() {
         return this.major_;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public int getMinor() {
         return this.minor_;
     }
@@ -127,7 +127,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
         return PARSER;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public int getPatch() {
         return this.patch_;
     }
@@ -153,7 +153,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
         return serializedSize;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public String getSuffix() {
         Object obj = this.suffix_;
         if (obj instanceof String) {
@@ -167,7 +167,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
         return stringUtf8;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public ByteString getSuffixBytes() {
         Object obj = this.suffix_;
         if (!(obj instanceof String)) {
@@ -178,22 +178,22 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
         return byteStringCopyFromUtf8;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public boolean hasMajor() {
         return (this.bitField0_ & 1) != 0;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public boolean hasMinor() {
         return (this.bitField0_ & 2) != 0;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public boolean hasPatch() {
         return (this.bitField0_ & 4) != 0;
     }
 
-    @Override // p262.InterfaceC8246
+    @Override // p262.InterfaceC8249
     public boolean hasSuffix() {
         return (this.bitField0_ & 8) != 0;
     }
@@ -224,7 +224,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
 
     @Override // com.google.protobuf.GeneratedMessage
     public C3618 internalGetFieldAccessorTable() {
-        C3618 c3618 = AbstractC8245.f22838;
+        C3618 c3618 = AbstractC8248.f22840;
         c3618.m7840(PluginProtos$Version.class, C3327.class);
         return c3618;
     }
@@ -270,8 +270,8 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
     }
 
     /* JADX INFO: renamed from: com.google.protobuf.compiler.PluginProtos$Version$飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
-    public static final class C3327 extends GeneratedMessage.AbstractC3304 implements InterfaceC8246 {
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
+    public static final class C3327 extends GeneratedMessage.AbstractC3304 implements InterfaceC8249 {
         private int bitField0_;
         private int major_;
         private int minor_;
@@ -307,7 +307,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
         }
 
         public static final C3662 getDescriptor() {
-            return AbstractC8245.f22839;
+            return AbstractC8248.f22841;
         }
 
         @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3449, com.google.protobuf.InterfaceC3453
@@ -371,25 +371,25 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
 
         @Override // com.google.protobuf.GeneratedMessage.AbstractC3304, com.google.protobuf.AbstractC3532.AbstractC3533, com.google.protobuf.InterfaceC3453, com.google.protobuf.InterfaceC3441, com.google.protobuf.InterfaceC3551
         public C3662 getDescriptorForType() {
-            return AbstractC8245.f22839;
+            return AbstractC8248.f22841;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public int getMajor() {
             return this.major_;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public int getMinor() {
             return this.minor_;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public int getPatch() {
             return this.patch_;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public String getSuffix() {
             Object obj = this.suffix_;
             if (obj instanceof String) {
@@ -403,7 +403,7 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
             return stringUtf8;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public ByteString getSuffixBytes() {
             Object obj = this.suffix_;
             if (!(obj instanceof String)) {
@@ -414,29 +414,29 @@ public final class PluginProtos$Version extends GeneratedMessage implements Inte
             return byteStringCopyFromUtf8;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public boolean hasMajor() {
             return (this.bitField0_ & 1) != 0;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public boolean hasMinor() {
             return (this.bitField0_ & 2) != 0;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public boolean hasPatch() {
             return (this.bitField0_ & 4) != 0;
         }
 
-        @Override // p262.InterfaceC8246
+        @Override // p262.InterfaceC8249
         public boolean hasSuffix() {
             return (this.bitField0_ & 8) != 0;
         }
 
         @Override // com.google.protobuf.GeneratedMessage.AbstractC3304
         public C3618 internalGetFieldAccessorTable() {
-            C3618 c3618 = AbstractC8245.f22838;
+            C3618 c3618 = AbstractC8248.f22840;
             c3618.m7840(PluginProtos$Version.class, C3327.class);
             return c3618;
         }

@@ -2,13 +2,13 @@ package bsh;
 
 import bsh.util.ValueReferenceMap$Type;
 import java.util.concurrent.atomic.AtomicInteger;
-import p280.C8367;
+import p280.C8370;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class BlockNameSpace extends NameSpace {
     public static final AtomicInteger blockCount = new AtomicInteger();
-    private static C8367 blockspaces = new C8367(new C2640(0), ValueReferenceMap$Type.Weak);
+    private static C8370 blockspaces = new C8370(new C2640(0), ValueReferenceMap$Type.Weak);
     public final AtomicInteger used;
 
     public BlockNameSpace(NameSpace nameSpace, int i) {
@@ -18,11 +18,11 @@ class BlockNameSpace extends NameSpace {
     }
 
     public static NameSpace getInstance(NameSpace nameSpace, int i) {
-        C8367 c8367 = blockspaces;
+        C8370 c8370 = blockspaces;
         C2639 c2639 = new C2639();
         c2639.f7909 = nameSpace;
         c2639.f7908 = i;
-        BlockNameSpace blockNameSpace = (BlockNameSpace) c8367.m13851(c2639);
+        BlockNameSpace blockNameSpace = (BlockNameSpace) c8370.m13853(c2639);
         blockNameSpace.clear();
         return blockNameSpace;
     }

@@ -24,17 +24,17 @@ import java.util.Iterator;
 import java.util.Map;
 import java.util.Objects;
 import java.util.Set;
-import p222.AbstractC7984;
-import p225.C7998;
-import p225.InterfaceC7994;
-import p232.C8060;
-import p251.C8173;
-import p343.C8828;
-import p355.C8890;
-import top.suzhelan.qstory.hook.item.C5880;
+import p144.C7546;
+import p222.AbstractC7988;
+import p225.C8002;
+import p225.InterfaceC7998;
+import p232.C8064;
+import p330.C8796;
+import p343.C8832;
+import top.suzhelan.qstory.hook.item.C5919;
 
 /* JADX INFO: renamed from: com.bumptech.glide.飘花落叶言子楪哲世苏兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C3061 extends AbstractC3052 {
 
@@ -95,7 +95,7 @@ public final class C3061 extends AbstractC3052 {
         this.f9775 = componentCallbacks2C3057.f9764;
         Iterator it = componentCallbacks2C3063.f9788.iterator();
         while (it.hasNext()) {
-            m6740((C8828) it.next());
+            m6740((C8832) it.next());
         }
         synchronized (componentCallbacks2C3063) {
             c3048 = componentCallbacks2C3063.f9784;
@@ -114,7 +114,7 @@ public final class C3061 extends AbstractC3052 {
 
     @Override // com.bumptech.glide.request.AbstractC3052
     public final int hashCode() {
-        return AbstractC7984.m13439(this.f9772 ? 1 : 0, AbstractC7984.m13439(this.f9769 ? 1 : 0, AbstractC7984.m13436(AbstractC7984.m13436(AbstractC7984.m13436(AbstractC7984.m13436(AbstractC7984.m13436(AbstractC7984.m13436(AbstractC7984.m13436(super.hashCode(), this.f9776), this.f9778), this.f9777), this.f9773), this.f9774), this.f9770), null)));
+        return AbstractC7988.m13451(this.f9772 ? 1 : 0, AbstractC7988.m13451(this.f9769 ? 1 : 0, AbstractC7988.m13448(AbstractC7988.m13448(AbstractC7988.m13448(AbstractC7988.m13448(AbstractC7988.m13448(AbstractC7988.m13448(AbstractC7988.m13448(super.hashCode(), this.f9776), this.f9778), this.f9777), this.f9773), this.f9774), this.f9770), null)));
     }
 
     /* JADX WARN: Multi-variable type inference failed */
@@ -129,7 +129,7 @@ public final class C3061 extends AbstractC3052 {
     	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
      */
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰哲苏, reason: contains not printable characters */
-    public final InterfaceC3050 m6738(Object obj, InterfaceC7994 interfaceC7994, InterfaceC3049 interfaceC3049, C3059 c3059, Priority priority, int i, int i2, AbstractC3052 abstractC3052) {
+    public final InterfaceC3050 m6738(Object obj, InterfaceC7998 interfaceC7998, InterfaceC3049 interfaceC3049, C3059 c3059, Priority priority, int i, int i2, AbstractC3052 abstractC3052) {
         InterfaceC3049 interfaceC30492;
         InterfaceC3049 c3051;
         AbstractC3052 abstractC30522;
@@ -147,10 +147,10 @@ public final class C3061 extends AbstractC3052 {
             Context context = this.f9780;
             C3068 c3068 = this.f9775;
             abstractC30522 = abstractC3052;
-            c3047 = new C3047(context, c3068, obj, this.f9777, this.f9776, abstractC30522, i, i2, priority, interfaceC7994, this.f9773, c3051, c3068.f9818, c3059.f9766);
+            c3047 = new C3047(context, c3068, obj, this.f9777, this.f9776, abstractC30522, i, i2, priority, interfaceC7998, this.f9773, c3051, c3068.f9818, c3059.f9766);
         } else {
             if (this.f9771) {
-                C5880.m11233("You cannot use a request as both the main request and a thumbnail, consider using clone() on the request(s) passed to thumbnail()");
+                C5919.m11250("You cannot use a request as both the main request and a thumbnail, consider using clone() on the request(s) passed to thumbnail()");
                 return null;
             }
             C3059 c30592 = c3061.f9769 ? c3059 : c3061.f9778;
@@ -164,7 +164,7 @@ public final class C3061 extends AbstractC3052 {
                     priority2 = Priority.HIGH;
                 } else {
                     if (i3 != 3 && i3 != 4) {
-                        C8173.m13636(this.f9747, "unknown priority: ");
+                        C7546.m12735(this.f9747, "unknown priority: ");
                         return null;
                     }
                     priority2 = Priority.IMMEDIATE;
@@ -174,9 +174,9 @@ public final class C3061 extends AbstractC3052 {
             C3061 c30612 = this.f9774;
             int i4 = c30612.f9742;
             int i5 = c30612.f9745;
-            if (AbstractC7984.m13437(i, i2)) {
+            if (AbstractC7988.m13449(i, i2)) {
                 C3061 c30613 = this.f9774;
-                if (!AbstractC7984.m13437(c30613.f9742, c30613.f9745)) {
+                if (!AbstractC7988.m13449(c30613.f9742, c30613.f9745)) {
                     i4 = abstractC3052.f9742;
                     i5 = abstractC3052.f9745;
                 }
@@ -186,10 +186,10 @@ public final class C3061 extends AbstractC3052 {
             C3053 c3053 = new C3053(obj, c3051);
             Context context2 = this.f9780;
             C3068 c30682 = this.f9775;
-            C3047 c30472 = new C3047(context2, c30682, obj, this.f9777, this.f9776, abstractC3052, i, i2, priority, interfaceC7994, this.f9773, c3053, c30682.f9818, c3059.f9766);
+            C3047 c30472 = new C3047(context2, c30682, obj, this.f9777, this.f9776, abstractC3052, i, i2, priority, interfaceC7998, this.f9773, c3053, c30682.f9818, c3059.f9766);
             this.f9771 = true;
             C3061 c30614 = this.f9774;
-            InterfaceC3050 interfaceC3050M6738 = c30614.m6738(obj, interfaceC7994, c3053, c30592, priority3, i7, i6, c30614);
+            InterfaceC3050 interfaceC3050M6738 = c30614.m6738(obj, interfaceC7998, c3053, c30592, priority3, i7, i6, c30614);
             this.f9771 = false;
             c3053.f9752 = c30472;
             c3053.f9751 = interfaceC3050M6738;
@@ -202,16 +202,16 @@ public final class C3061 extends AbstractC3052 {
         C3061 c30615 = this.f9770;
         int i8 = c30615.f9742;
         int i9 = c30615.f9745;
-        if (AbstractC7984.m13437(i, i2)) {
+        if (AbstractC7988.m13449(i, i2)) {
             C3061 c30616 = this.f9770;
-            if (!AbstractC7984.m13437(c30616.f9742, c30616.f9745)) {
+            if (!AbstractC7988.m13449(c30616.f9742, c30616.f9745)) {
                 i8 = abstractC30522.f9742;
                 i9 = abstractC30522.f9745;
             }
         }
         C3061 c30617 = this.f9770;
         C3051 c30512 = interfaceC30492;
-        InterfaceC3050 interfaceC3050M67382 = c30617.m6738(obj, interfaceC7994, c30512, c30617.f9778, c30617.f9747, i8, i9, c30617);
+        InterfaceC3050 interfaceC3050M67382 = c30617.m6738(obj, interfaceC7998, c30512, c30617.f9778, c30617.f9747, i8, i9, c30617);
         c30512.f9727 = c3047;
         c30512.f9726 = interfaceC3050M67382;
         return c30512;
@@ -220,20 +220,20 @@ public final class C3061 extends AbstractC3052 {
     @Override // com.bumptech.glide.request.AbstractC3052
     /* JADX INFO: renamed from: 飘花落叶言子世楪兰苏哲, reason: contains not printable characters and merged with bridge method [inline-methods] */
     public final C3061 mo6559(AbstractC3052 abstractC3052) {
-        AbstractC7984.m13430(abstractC3052);
+        AbstractC7988.m13442(abstractC3052);
         return (C3061) super.mo6559(abstractC3052);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世楪哲兰苏, reason: contains not printable characters */
-    public final C3061 m6740(C8828 c8828) {
+    public final C3061 m6740(C8832 c8832) {
         if (this.f9738) {
-            return clone().m6740(c8828);
+            return clone().m6740(c8832);
         }
-        if (c8828 != null) {
+        if (c8832 != null) {
             if (this.f9773 == null) {
                 this.f9773 = new ArrayList();
             }
-            this.f9773.add(c8828);
+            this.f9773.add(c8832);
         }
         m6568();
         return this;
@@ -251,44 +251,44 @@ public final class C3061 extends AbstractC3052 {
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲兰楪, reason: contains not printable characters */
-    public final C3061 m6742(C8828 c8828) {
+    public final C3061 m6742(C8832 c8832) {
         if (this.f9738) {
-            return clone().m6742(c8828);
+            return clone().m6742(c8832);
         }
         this.f9773 = null;
-        return m6740(c8828);
+        return m6740(c8832);
     }
 
     /* JADX INFO: renamed from: 飘花落叶言子世苏哲楪兰, reason: contains not printable characters */
-    public final void m6743(InterfaceC7994 interfaceC7994, AbstractC3052 abstractC3052) {
-        AbstractC7984.m13430(interfaceC7994);
+    public final void m6743(InterfaceC7998 interfaceC7998, AbstractC3052 abstractC3052) {
+        AbstractC7988.m13442(interfaceC7998);
         if (!this.f9772) {
-            C5880.m11230("You must call #load() before calling #into()");
+            C5919.m11249("You must call #load() before calling #into()");
             return;
         }
-        InterfaceC3050 interfaceC3050M6738 = m6738(new Object(), interfaceC7994, null, this.f9778, abstractC3052.f9747, abstractC3052.f9742, abstractC3052.f9745, abstractC3052);
-        InterfaceC3050 interfaceC3050Mo6731 = interfaceC7994.mo6731();
+        InterfaceC3050 interfaceC3050M6738 = m6738(new Object(), interfaceC7998, null, this.f9778, abstractC3052.f9747, abstractC3052.f9742, abstractC3052.f9745, abstractC3052);
+        InterfaceC3050 interfaceC3050Mo6731 = interfaceC7998.mo6731();
         if (interfaceC3050M6738.mo6535(interfaceC3050Mo6731) && (abstractC3052.f9744 || !interfaceC3050Mo6731.mo6544())) {
-            AbstractC7984.m13429(interfaceC3050Mo6731, "Argument must not be null");
+            AbstractC7988.m13441(interfaceC3050Mo6731, "Argument must not be null");
             if (interfaceC3050Mo6731.isRunning()) {
                 return;
             }
             interfaceC3050Mo6731.mo6539();
             return;
         }
-        this.f9779.m6750(interfaceC7994);
-        interfaceC7994.mo6727(interfaceC3050M6738);
+        this.f9779.m6750(interfaceC7998);
+        interfaceC7998.mo6727(interfaceC3050M6738);
         ComponentCallbacks2C3063 componentCallbacks2C3063 = this.f9779;
         synchronized (componentCallbacks2C3063) {
-            componentCallbacks2C3063.f9789.f22248.add(interfaceC7994);
-            C8060 c8060 = componentCallbacks2C3063.f9786;
-            ((Set) c8060.f22246).add(interfaceC3050M6738);
-            if (c8060.f22245) {
+            componentCallbacks2C3063.f9789.f22250.add(interfaceC7998);
+            C8064 c8064 = componentCallbacks2C3063.f9786;
+            ((Set) c8064.f22248).add(interfaceC3050M6738);
+            if (c8064.f22247) {
                 interfaceC3050M6738.clear();
                 if (Log.isLoggable("RequestTracker", 2)) {
                     Log.v("RequestTracker", "Paused, delaying request");
                 }
-                ((HashSet) c8060.f22244).add(interfaceC3050M6738);
+                ((HashSet) c8064.f22246).add(interfaceC3050M6738);
             } else {
                 interfaceC3050M6738.mo6539();
             }
@@ -298,9 +298,9 @@ public final class C3061 extends AbstractC3052 {
     /* JADX INFO: renamed from: 飘花落叶言子世苏楪兰哲, reason: contains not printable characters */
     public final void m6744(ImageView imageView) {
         AbstractC3052 abstractC3052M6572;
-        InterfaceC7994 c7998;
-        AbstractC7984.m13433();
-        AbstractC7984.m13430(imageView);
+        InterfaceC7998 c8002;
+        AbstractC7988.m13445();
+        AbstractC7988.m13442(imageView);
         if (!AbstractC3052.m6550(this.f9748, 2048) && this.f9734 && imageView.getScaleType() != null) {
             switch (AbstractC3067.f9809[imageView.getScaleType().ordinal()]) {
                 case 1:
@@ -327,15 +327,15 @@ public final class C3061 extends AbstractC3052 {
         this.f9775.f9814.getClass();
         Class cls = this.f9776;
         if (Bitmap.class.equals(cls)) {
-            c7998 = new C7998(imageView, 0);
+            c8002 = new C8002(imageView, 0);
         } else {
             if (!Drawable.class.isAssignableFrom(cls)) {
-                C8890.m14524(cls, "Unhandled class: ", ", try .as*(Class).transcode(ResourceTranscoder)");
+                C8796.m14448(cls, "Unhandled class: ", ", try .as*(Class).transcode(ResourceTranscoder)");
                 return;
             }
-            c7998 = new C7998(imageView, 1);
+            c8002 = new C8002(imageView, 1);
         }
-        m6743(c7998, abstractC3052M6572);
+        m6743(c8002, abstractC3052M6572);
     }
 
     @Override // com.bumptech.glide.request.AbstractC3052

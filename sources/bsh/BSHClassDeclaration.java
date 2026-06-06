@@ -7,10 +7,10 @@ import java.util.Collection;
 import java.util.Iterator;
 import java.util.stream.Collectors;
 import java.util.stream.Stream;
-import p281.C8368;
-import p281.C8369;
+import p281.C8371;
+import p281.C8372;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 class BSHClassDeclaration extends SimpleNode {
     static final String CLASSINITNAME = "_bshClassInit";
@@ -35,9 +35,9 @@ class BSHClassDeclaration extends SimpleNode {
         if (this.extend) {
             Class<?> cls2 = ((BSHAmbiguousName) jjtGetChild(0)).toClass(callStack, interpreter);
             try {
-                Iterator it = Interpreter.mainSecurityGuard.f23116.iterator();
+                Iterator it = Interpreter.mainSecurityGuard.f23118.iterator();
                 while (it.hasNext()) {
-                    ((C8369) it.next()).getClass();
+                    ((C8372) it.next()).getClass();
                 }
                 if (AbstractC2666.m5387(cls2)) {
                     if (AbstractC2666.m5412(cls2).hasModifier("final")) {
@@ -64,12 +64,12 @@ class BSHClassDeclaration extends SimpleNode {
                 throw new EvalException(AbstractC0053.m146(new StringBuilder("Type: "), bSHAmbiguousName.text, " is not an interface!"), this, callStack);
             }
             try {
-                C8368 c8368 = Interpreter.mainSecurityGuard;
+                C8371 c8371 = Interpreter.mainSecurityGuard;
                 Class cls4 = clsArr[i2];
-                Iterator it2 = c8368.f23116.iterator();
+                Iterator it2 = c8371.f23118.iterator();
                 while (it2.hasNext()) {
-                    ((C8369) it2.next()).getClass();
-                    if (cls4 == C8369.class) {
+                    ((C8372) it2.next()).getClass();
+                    if (cls4 == C8372.class) {
                         throw SecurityError.cantImplements(cls4);
                     }
                 }

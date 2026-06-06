@@ -1,37 +1,20 @@
 package p228;
 
+import com.alibaba.fastjson2.C2928;
 import java.util.ArrayDeque;
 
-/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪哲苏世兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: renamed from: 飘花落叶言楪世子哲兰苏.飘花落叶言子楪哲世兰苏, reason: contains not printable characters */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-public final class C8030 {
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-    public static final ArrayDeque f22185 = new ArrayDeque(0);
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public Object f22186;
-
-    /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static C8030 m13479(Object obj) {
-        C8030 c8030;
-        ArrayDeque arrayDeque = f22185;
+public final class C8030 extends C2928 {
+    @Override // com.alibaba.fastjson2.C2928
+    /* JADX INFO: renamed from: 飘花落叶言子楪世哲苏兰 */
+    public final void mo6324(Object obj, Object obj2) {
+        C8034 c8034 = (C8034) obj;
+        c8034.getClass();
+        ArrayDeque arrayDeque = C8034.f22187;
         synchronized (arrayDeque) {
-            c8030 = (C8030) arrayDeque.poll();
+            arrayDeque.offer(c8034);
         }
-        if (c8030 == null) {
-            c8030 = new C8030();
-        }
-        c8030.f22186 = obj;
-        return c8030;
-    }
-
-    public final boolean equals(Object obj) {
-        return (obj instanceof C8030) && this.f22186.equals(((C8030) obj).f22186);
-    }
-
-    public final int hashCode() {
-        return this.f22186.hashCode();
     }
 }

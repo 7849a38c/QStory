@@ -5,9 +5,9 @@ import java.math.BigDecimal;
 import java.math.BigInteger;
 import java.util.HashMap;
 import java.util.Map;
-import p383.AbstractC9029;
+import p383.AbstractC9032;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class Primitive implements Serializable {
     public static final Primitive FALSE;
@@ -31,7 +31,7 @@ public final class Primitive implements Serializable {
     static final Map<Class<?>, Class<?>> wrapperMap;
     private Object value;
 
-    /* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+    /* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
     public enum Special {
         NULL_VALUE,
         VOID_TYPE
@@ -101,7 +101,7 @@ public final class Primitive implements Serializable {
         if (cls2 != null && !cls2.isPrimitive()) {
             return cls2;
         }
-        C2632.m5297(AbstractC9029.m14588(cls, "Not a primitive type: "));
+        C2632.m5297(AbstractC9032.m14590(cls, "Not a primitive type: "));
         return null;
     }
 
@@ -205,7 +205,7 @@ public final class Primitive implements Serializable {
         }
         Object objUnwrap = unwrap(obj);
         if (!isWrapperType(cls) && !cls.isPrimitive()) {
-            C2632.m5297(AbstractC9029.m14588(cls, "invalid type in castWrapper: "));
+            C2632.m5297(AbstractC9032.m14590(cls, "invalid type in castWrapper: "));
             return null;
         }
         if (objUnwrap instanceof Character) {
@@ -273,7 +273,7 @@ public final class Primitive implements Serializable {
         if (cls2 != null && (cls2.isPrimitive() || cls2 == cls)) {
             return cls2;
         }
-        C2632.m5297(AbstractC9029.m14588(cls, "Not a primitive wrapper type: "));
+        C2632.m5297(AbstractC9032.m14590(cls, "Not a primitive wrapper type: "));
         return null;
     }
 

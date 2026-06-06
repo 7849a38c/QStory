@@ -7,11 +7,11 @@ import androidx.collection.C0275;
 import androidx.compose.ui.node.AbstractC1785;
 import androidx.compose.ui.node.TraversableNode$Companion$TraverseDescendantsAction;
 import kotlin.jvm.internal.Ref$BooleanRef;
-import p052.InterfaceC6554;
-import p210.AbstractC7931;
+import p052.InterfaceC6557;
+import p210.AbstractC7935;
 
 /* JADX INFO: renamed from: androidx.compose.ui.draganddrop.飘花落叶言子楪世苏兰哲, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class ViewOnDragListenerC1428 implements View.OnDragListener, InterfaceC1425 {
 
@@ -41,19 +41,19 @@ public final class ViewOnDragListenerC1428 implements View.OnDragListener, Inter
         switch (action) {
             case 1:
                 final Ref$BooleanRef ref$BooleanRef = new Ref$BooleanRef();
-                InterfaceC6554 interfaceC6554 = new InterfaceC6554() { // from class: androidx.compose.ui.draganddrop.DragAndDropNode$acceptDragAndDropTransfer$1
+                InterfaceC6557 interfaceC6557 = new InterfaceC6557() { // from class: androidx.compose.ui.draganddrop.DragAndDropNode$acceptDragAndDropTransfer$1
                     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
                     {
                         super(1);
                     }
 
-                    @Override // p052.InterfaceC6554
+                    @Override // p052.InterfaceC6557
                     public final TraversableNode$Companion$TraverseDescendantsAction invoke(C1431 c14312) {
                         if (!c14312.f6278) {
                             return TraversableNode$Companion$TraverseDescendantsAction.SkipSubtreeAndContinueTraversal;
                         }
                         if (c14312.f4112 != null) {
-                            AbstractC7931.m13382("DragAndDropTarget self reference must be null at the start of a drag and drop session");
+                            AbstractC7935.m13395("DragAndDropTarget self reference must be null at the start of a drag and drop session");
                         }
                         c14312.f4112 = null;
                         Ref$BooleanRef ref$BooleanRef2 = ref$BooleanRef;
@@ -61,8 +61,8 @@ public final class ViewOnDragListenerC1428 implements View.OnDragListener, Inter
                         return TraversableNode$Companion$TraverseDescendantsAction.ContinueTraversal;
                     }
                 };
-                if (interfaceC6554.invoke(c1431) == TraversableNode$Companion$TraverseDescendantsAction.ContinueTraversal) {
-                    AbstractC1785.m3323(c1431, interfaceC6554);
+                if (interfaceC6557.invoke(c1431) == TraversableNode$Companion$TraverseDescendantsAction.ContinueTraversal) {
+                    AbstractC1785.m3323(c1431, interfaceC6557);
                 }
                 boolean z = ref$BooleanRef.element;
                 c0275.getClass();

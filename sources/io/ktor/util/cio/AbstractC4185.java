@@ -1,13 +1,13 @@
 package io.ktor.util.cio;
 
-import p057.C6849;
+import p057.C6852;
 import top.linl.dexparser.bean.DexMap;
 
 /* JADX INFO: renamed from: io.ktor.util.cio.飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes2.dex */
 public abstract class AbstractC4185 {
 
     /* JADX INFO: renamed from: 飘花落叶言子楪世苏哲兰, reason: contains not printable characters */
-    public static final C6849 f12650 = new C6849(2048, DexMap.TYPE_ANNOTATION_SET_REF_LIST, 0);
+    public static final C6852 f12650 = new C6852(2048, DexMap.TYPE_ANNOTATION_SET_REF_LIST, 0);
 }

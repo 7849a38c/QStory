@@ -13,11 +13,11 @@ import java.util.ArrayList;
 import java.util.List;
 import kotlin.C5175;
 import kotlin.collections.AbstractC4338;
-import p052.InterfaceC6554;
-import p205.C7901;
+import p052.InterfaceC6557;
+import p205.C7905;
 
 /* JADX INFO: renamed from: androidx.compose.animation.飘花落叶言子楪苏兰哲世, reason: contains not printable characters */
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
 public final class C0420 implements InterfaceC1658 {
 
@@ -96,11 +96,11 @@ public final class C0420 implements InterfaceC1658 {
         C0415 c0415 = this.f1373;
         if (zMo1487) {
             this.f1372 = true;
-            ((AbstractC1347) c0415.f1364).setValue(new C7901((((long) iMax2) & 4294967295L) | (((long) iMax) << 32)));
+            ((AbstractC1347) c0415.f1364).setValue(new C7905((((long) iMax2) & 4294967295L) | (((long) iMax) << 32)));
         } else if (!this.f1372) {
-            ((AbstractC1347) c0415.f1364).setValue(new C7901((((long) iMax2) & 4294967295L) | (((long) iMax) << 32)));
+            ((AbstractC1347) c0415.f1364).setValue(new C7905((((long) iMax2) & 4294967295L) | (((long) iMax) << 32)));
         }
-        return interfaceC1653.mo1485(iMax, iMax2, AbstractC4338.m8781(), new InterfaceC6554() { // from class: androidx.compose.animation.AnimatedEnterExitMeasurePolicy$measure$1
+        return interfaceC1653.mo1485(iMax, iMax2, AbstractC4338.m8781(), new InterfaceC6557() { // from class: androidx.compose.animation.AnimatedEnterExitMeasurePolicy$measure$1
             /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
             /* JADX WARN: Multi-variable type inference failed */
             {
@@ -115,7 +115,7 @@ public final class C0420 implements InterfaceC1658 {
                 }
             }
 
-            @Override // p052.InterfaceC6554
+            @Override // p052.InterfaceC6557
             public /* bridge */ /* synthetic */ Object invoke(Object obj) {
                 invoke((AbstractC1708) obj);
                 return C5175.f14739;

@@ -7,36 +7,36 @@ import kotlin.C5175;
 import kotlin.Metadata;
 import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.jvm.internal.RestrictedSuspendLambda;
-import p052.InterfaceC6539;
-import p052.InterfaceC6550;
-import p052.InterfaceC6554;
-import p063.InterfaceC6858;
-import p112.C7325;
+import p052.InterfaceC6542;
+import p052.InterfaceC6553;
+import p052.InterfaceC6557;
+import p063.InterfaceC6861;
+import p112.C7328;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt$detectDragGesturesAfterLongPress$5", f = "DragGestureDetector.kt", l = {384, 385, 390}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.DragGestureDetectorKt$detectDragGesturesAfterLongPress$5", f = "DragGestureDetector.kt", l = {384, 385, 390}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/ui/input/pointer/飘花落叶言子楪世苏兰哲;)V"}, k = 3, mv = {2, 1, 0})
-final class DragGestureDetectorKt$detectDragGesturesAfterLongPress$5 extends RestrictedSuspendLambda implements InterfaceC6550 {
-    final /* synthetic */ InterfaceC6550 $onDrag;
-    final /* synthetic */ InterfaceC6539 $onDragCancel;
-    final /* synthetic */ InterfaceC6539 $onDragEnd;
-    final /* synthetic */ InterfaceC6554 $onDragStart;
+final class DragGestureDetectorKt$detectDragGesturesAfterLongPress$5 extends RestrictedSuspendLambda implements InterfaceC6553 {
+    final /* synthetic */ InterfaceC6553 $onDrag;
+    final /* synthetic */ InterfaceC6542 $onDragCancel;
+    final /* synthetic */ InterfaceC6542 $onDragEnd;
+    final /* synthetic */ InterfaceC6557 $onDragStart;
     private /* synthetic */ Object L$0;
     int label;
 
     /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public DragGestureDetectorKt$detectDragGesturesAfterLongPress$5(InterfaceC6554 interfaceC6554, InterfaceC6539 interfaceC6539, InterfaceC6539 interfaceC65392, InterfaceC6550 interfaceC6550, InterfaceC4356<? super DragGestureDetectorKt$detectDragGesturesAfterLongPress$5> interfaceC4356) {
+    public DragGestureDetectorKt$detectDragGesturesAfterLongPress$5(InterfaceC6557 interfaceC6557, InterfaceC6542 interfaceC6542, InterfaceC6542 interfaceC65422, InterfaceC6553 interfaceC6553, InterfaceC4356<? super DragGestureDetectorKt$detectDragGesturesAfterLongPress$5> interfaceC4356) {
         super(2, interfaceC4356);
-        this.$onDragStart = interfaceC6554;
-        this.$onDragEnd = interfaceC6539;
-        this.$onDragCancel = interfaceC65392;
-        this.$onDrag = interfaceC6550;
+        this.$onDragStart = interfaceC6557;
+        this.$onDragEnd = interfaceC6542;
+        this.$onDragCancel = interfaceC65422;
+        this.$onDrag = interfaceC6553;
     }
 
     /* JADX INFO: Access modifiers changed from: private */
-    public static final C5175 invokeSuspend$lambda$0(InterfaceC6550 interfaceC6550, C1643 c1643) {
-        interfaceC6550.invoke(c1643, new C7325(AbstractC1646.m3021(c1643, false)));
+    public static final C5175 invokeSuspend$lambda$0(InterfaceC6553 interfaceC6553, C1643 c1643) {
+        interfaceC6553.invoke(c1643, new C7328(AbstractC1646.m3021(c1643, false)));
         c1643.m3014();
         return C5175.f14739;
     }
@@ -48,7 +48,7 @@ final class DragGestureDetectorKt$detectDragGesturesAfterLongPress$5 extends Res
         return dragGestureDetectorKt$detectDragGesturesAfterLongPress$5;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC1633 interfaceC1633, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((DragGestureDetectorKt$detectDragGesturesAfterLongPress$5) create(interfaceC1633, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -84,7 +84,7 @@ final class DragGestureDetectorKt$detectDragGesturesAfterLongPress$5 extends Res
             goto Laf
         L1c:
             java.lang.String r8 = "call to 'resume' before 'invoke' with coroutine"
-            top.suzhelan.qstory.hook.item.C5880.m11233(r8)
+            top.suzhelan.qstory.hook.item.C5919.m11250(r8)
             return r3
         L22:
             java.lang.Object r1 = r8.L$0

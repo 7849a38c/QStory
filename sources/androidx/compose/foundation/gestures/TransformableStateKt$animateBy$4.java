@@ -13,16 +13,16 @@ import kotlin.coroutines.InterfaceC4356;
 import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$ObjectRef;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p112.C7325;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p112.C7328;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.TransformableStateKt$animateBy$4", f = "TransformableState.kt", l = {413}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.TransformableStateKt$animateBy$4", f = "TransformableState.kt", l = {413}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子兰楪苏哲世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子兰楪苏哲世;)V"}, k = 3, mv = {2, 1, 0})
-final class TransformableStateKt$animateBy$4 extends SuspendLambda implements InterfaceC6550 {
+final class TransformableStateKt$animateBy$4 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ AbstractC0475 $animationSpec;
     final /* synthetic */ long $centroid;
     final /* synthetic */ Ref$ObjectRef<C0536> $previousState;
@@ -50,7 +50,7 @@ final class TransformableStateKt$animateBy$4 extends SuspendLambda implements In
         float f3 = ((C0536) ((AbstractC1347) interfaceC1395).getValue()).f1559;
         float f4 = ((C0536) ref$ObjectRef.element).f1559;
         AbstractC1347 abstractC1347 = (AbstractC1347) interfaceC1395;
-        C7325.m12500(((C0536) abstractC1347.getValue()).f1560, ((C0536) ref$ObjectRef.element).f1560);
+        C7328.m12499(((C0536) abstractC1347.getValue()).f1560, ((C0536) ref$ObjectRef.element).f1560);
         interfaceC0493.m1243();
         ref$ObjectRef.element = abstractC1347.getValue();
         return C5175.f14739;
@@ -63,7 +63,7 @@ final class TransformableStateKt$animateBy$4 extends SuspendLambda implements In
         return transformableStateKt$animateBy$4;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public /* synthetic */ Object invoke(Object obj, Object obj2) {
         if (obj == null) {
             return invoke((InterfaceC0493) null, (InterfaceC4356<? super C5175>) obj2);
@@ -91,7 +91,7 @@ final class TransformableStateKt$animateBy$4 extends SuspendLambda implements In
             }
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             AbstractC5184.m10206(obj);

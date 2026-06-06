@@ -8,16 +8,16 @@ import kotlin.coroutines.intrinsics.CoroutineSingletons;
 import kotlin.coroutines.jvm.internal.SuspendLambda;
 import kotlin.jvm.internal.Ref$LongRef;
 import kotlinx.coroutines.AbstractC5398;
-import p052.InterfaceC6550;
-import p063.InterfaceC6858;
-import p205.C7897;
-import top.suzhelan.qstory.hook.item.C5880;
+import p052.InterfaceC6553;
+import p063.InterfaceC6861;
+import p205.C7901;
+import top.suzhelan.qstory.hook.item.C5919;
 
-/* JADX INFO: compiled from: r8-map-id-8e5ce7c8abc92ac3b3b6b9eadbfc530e44d7bb0ed4020b291c750c8fca025ebe */
+/* JADX INFO: compiled from: r8-map-id-cb39a6809a634dd4ad3d163e22b2e3b526599fa3253f8854b17de2b335a1a776 */
 /* JADX INFO: loaded from: classes.dex */
-@InterfaceC6858(c = "androidx.compose.foundation.gestures.ScrollingLogic$doFlingAnimation$2", f = "Scrollable.kt", l = {921}, m = "invokeSuspend", v = 1)
+@InterfaceC6861(c = "androidx.compose.foundation.gestures.ScrollingLogic$doFlingAnimation$2", f = "Scrollable.kt", l = {921}, m = "invokeSuspend", v = 1)
 @Metadata(d1 = {"\u0000\f\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\b\u0002\u0010\u0002\u001a\u00020\u0001*\u00020\u0000H\n¢\u0006\u0004\b\u0002\u0010\u0003"}, d2 = {"Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;", "Lkotlin/飘花落叶言子楪兰苏哲世;", "<anonymous>", "(Landroidx/compose/foundation/gestures/飘花落叶言子苏哲兰楪世;)V"}, k = 3, mv = {2, 1, 0})
-final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements InterfaceC6550 {
+final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements InterfaceC6553 {
     final /* synthetic */ long $available;
     final /* synthetic */ Ref$LongRef $result;
     long J$0;
@@ -42,7 +42,7 @@ final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements I
         return scrollingLogic$doFlingAnimation$2;
     }
 
-    @Override // p052.InterfaceC6550
+    @Override // p052.InterfaceC6553
     public final Object invoke(InterfaceC0557 interfaceC0557, InterfaceC4356<? super C5175> interfaceC4356) {
         return ((ScrollingLogic$doFlingAnimation$2) create(interfaceC0557, interfaceC4356)).invokeSuspend(C5175.f14739);
     }
@@ -64,7 +64,7 @@ final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements I
             long j2 = this.$available;
             InterfaceC0560 interfaceC0560 = c0502.f1489;
             long j3 = ref$LongRef2.element;
-            float fM1254 = c0502.m1254(c0502.f1488 == Orientation.Horizontal ? C7897.m13310(j2) : C7897.m13309(j2));
+            float fM1254 = c0502.m1254(c0502.f1488 == Orientation.Horizontal ? C7901.m13323(j2) : C7901.m13322(j2));
             this.L$0 = c0502;
             this.L$1 = c0502;
             this.L$2 = ref$LongRef2;
@@ -81,7 +81,7 @@ final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements I
             c05022 = c0502;
         } else {
             if (i != 1) {
-                C5880.m11233("call to 'resume' before 'invoke' with coroutine");
+                C5919.m11250("call to 'resume' before 'invoke' with coroutine");
                 return null;
             }
             j = this.J$0;
@@ -91,7 +91,7 @@ final class ScrollingLogic$doFlingAnimation$2 extends SuspendLambda implements I
             AbstractC5184.m10206(obj);
         }
         float fM12542 = c05022.m1254(((Number) obj).floatValue());
-        ref$LongRef.element = c0502.f1488 == Orientation.Horizontal ? C7897.m13311(j, fM12542, 0.0f, 2) : C7897.m13311(j, 0.0f, fM12542, 1);
+        ref$LongRef.element = c0502.f1488 == Orientation.Horizontal ? C7901.m13324(j, fM12542, 0.0f, 2) : C7901.m13324(j, 0.0f, fM12542, 1);
         return C5175.f14739;
     }
 }
